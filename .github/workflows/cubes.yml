@@ -12,7 +12,7 @@ on:
         default: ""
       solver:
         description: "kissat or cadical"
-        default: "kissat"
+        default: "cadical"
       drop:
         description: "redundant constraint groups to omit (pt,t4,size or none); see ENCODING.md §6"
         default: "pt,t4"

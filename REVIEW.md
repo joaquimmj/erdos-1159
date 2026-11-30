@@ -111,6 +111,8 @@ in 16 s. The q=13 cubes are larger. Expect no verdict at 4.5 h on GitHub runners
 |---|---|---|
 | nothing | no verdict | no verdict |
 | pt (per-point bounds) | no verdict | no verdict |
-| pt,t4 | (pending) | **SAT, 326 s**, verify.py OK |
+| t4 | no verdict | no verdict |
+| pt,t4 | no verdict | **SAT, 326 s**, verify.py OK |
+| pt,t4,size | no verdict | SAT, 448 s, verify.py OK |
 
-Default in `cubes.yml` is therefore `--drop pt,t4`.
+Defaults in `cubes.yml` are therefore `--drop pt,t4` and CaDiCaL.
