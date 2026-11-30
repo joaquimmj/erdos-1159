@@ -1,0 +1,45 @@
+# erdos1159: is there a blocking set of PG(2,13) meeting every line in at most 4 points?
+
+Erdős problem [#1159](https://www.erdosproblems.com/1159) asks whether some constant C works for every finite
+projective plane: a point set S with 1 ≤ |S ∩ ℓ| ≤ C for every line ℓ. It is open. For one plane Π let
+c(Π) be the least such C. This repository targets the smallest open case, **c(PG(2,13)) ∈ {4, 5}**.
+
+## Known small values (see PRIOR_ART.md for sources)
+| q | c(PG(2,q)) | note |
+|---|---|---|
+| 2, 3, 4 | 3 | |
+| 5, 7, 8, 9, 11, 16 | 4 | q=11: Klein's 21-point configuration (Illés–Pisinger 1997); `results/q11_cap4.txt` re-finds it |
+| **13** | **4 or 5** | cap 5 known (Illés–Pisinger 1997, `results/q13_cap5_illes_pisinger24.txt`; Blokhuis–Brouwer–Wilbrink 2003); cap 4 open |
+| 17, 19 | 4 or 5 | cap 5: `results/q17_cap5.txt`, `results/q19_cap5.txt` |
+| 23, 29 | ≤ 5 | plasma-ai/erdos |
+
+No plane of order q ≥ 5 has cap 3 (ENCODING.md §2).
+
+Second open question tackled here: the **minimum size of a cap-4 blocking set of PG(2,11)** is 19, 20 or 21
+(Klein's set has 21). Seven small cases decide it: (k,s) = (5,18), (4,19), (5,19), (6,19), (4,20), (5,20), (6,20).
+
+Everything public on the problem is summarised in PRIOR_ART.md; local snapshots of the other repositories are in
+`prior_work/` (gitignored, reference only).
+
+## The reduction (ENCODING.md)
+Earlier work (pw/erdosproblemaday-verification) split q=13, cap 4 into six cubes; three of them ran 6 h without a
+verdict. Here the count identities give **t4 ≥ 29 four-secants** in any cap-4 blocking set of PG(2,13), so some
+point of S lies on k ≥ 6 of them. Normalising at a point with the most 4-secants leaves **37 cases (k, s)**,
+each with strong extra constraints (every point on ≤ k and ≥ s−27 four-secants, |S| = s, a t4 window).
+The whole question is UNSAT iff all 37 are UNSAT.
+
+## Reproduce
+```sh
+python3 src/verify.py results/q11_cap4.txt 11 4   # independent checker (stdlib only)
+python3 src/test_encoding.py                       # basic CNF encoding tests
+python3 src/test_cube.py                           # cube encoding accepts all 72 normalisations of the q=11 set
+python3 src/gen_cube.py 13 --list                  # the 37 cases
+python3 src/gen_cube.py 13 6 21 > c.cnf            # one case
+gcc -O2 -o bs src/bs.c && ./bs 13 4 600 1          # local search (SAT side)
+```
+GitHub Actions: `cubes.yml` (all cases in parallel, kissat or CaDiCaL, drat-trim check), `sat.yml` (single
+instance from `gen_cnf.py`).
+
+## Files
+`src/gen_cube.py` (cases + CNF), `src/test_cube.py`, `src/gen_cnf.py` (plain encoding), `src/test_encoding.py`,
+`src/verify.py`, `src/extract_model.py`, `src/bs.c`, `results/`, `ENCODING.md`, `PRIOR_ART.md`.

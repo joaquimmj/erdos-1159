@@ -1,0 +1,67 @@
+name: sat-cap
+# Manual run: Actions tab -> sat-cap -> Run workflow (p, C).
+# Free minutes are unlimited only on PUBLIC repos. Each job is capped at 6 h by GitHub.
+on:
+  workflow_dispatch:
+    inputs:
+      p:
+        description: "prime order of the plane"
+        required: true
+        default: "13"
+      cap:
+        description: "cap C (max points per line)"
+        required: true
+        default: "4"
+      minsize:
+        description: "lower bound on |S| (Blokhuis: 3(p+1)/2)"
+        required: true
+        default: "21"
+
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        solver: [kissat, cadical]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build solvers and drat-trim
+        run: |
+          git clone --depth 1 https://github.com/arminbiere/kissat.git
+          (cd kissat && ./configure && make -j2)
+          git clone --depth 1 https://github.com/arminbiere/cadical.git
+          (cd cadical && ./configure && make -j2)
+          git clone --depth 1 https://github.com/marijnheule/drat-trim.git
+          (cd drat-trim && make)
+      - name: Generate CNF
+        run: python3 src/gen_cnf.py ${{ inputs.p }} ${{ inputs.cap }} --flag --minsize ${{ inputs.minsize }} > inst.cnf
+      - name: Solve (with proof)
+        run: |
+          set +e
+          if [ "${{ matrix.solver }}" = kissat ]; then
+            timeout 20400 kissat/build/kissat inst.cnf proof.drat > solver.log
+          else
+            timeout 20400 cadical/build/cadical inst.cnf proof.drat > solver.log
+          fi
+          echo "exit=$?" | tee -a solver.log
+          grep '^s ' solver.log || echo "no verdict (timeout)"
+      - name: Check proof if UNSAT
+        run: |
+          if grep -q '^s UNSATISFIABLE' solver.log; then
+            timeout 600 drat-trim/drat-trim inst.cnf proof.drat -t 590 | tail -5 | tee drat.log
+          fi
+          if grep -q '^s SATISFIABLE' solver.log; then
+            python3 src/extract_model.py ${{ inputs.p }} solver.log > model.txt
+            python3 src/verify.py model.txt ${{ inputs.p }} ${{ inputs.cap }}
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: run-p${{ inputs.p }}-C${{ inputs.cap }}-${{ matrix.solver }}
+          path: |
+            solver.log
+            drat.log
+            model.txt
+          if-no-files-found: ignore

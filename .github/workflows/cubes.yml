@@ -1,0 +1,87 @@
+name: cubes-q13-cap4
+# Runs every surviving (k,s) case of PG(2,13), cap 4, as its own job (max 256 jobs, ~20 in parallel on free public repos).
+# Manual trigger. Optional input "only" = comma-separated list like "6-21,7-22" to rerun a subset.
+on:
+  workflow_dispatch:
+    inputs:
+      p:
+        description: "prime order"
+        default: "13"
+      only:
+        description: "subset k-s,k-s (empty = all cases)"
+        default: ""
+      solver:
+        description: "kissat or cadical"
+        default: "kissat"
+      drop:
+        description: "redundant constraint groups to omit (pt,t4,size or none); see ENCODING.md §6"
+        default: "pt,t4"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, subprocess, sys
+          sys.path.insert(0, "src")
+          from gen_cube import cases
+          only = "${{ inputs.only }}".strip()
+          want = {tuple(map(int, x.split("-"))) for x in only.split(",")} if only else None
+          allc = cases(int("${{ inputs.p }}"))
+          assert all(k >= 2 for k, _, _, _ in allc), "k=1 cases exist for this p: not covered, encode separately"
+          cs = [f"{k}-{s}" for k, s, _, _ in allc if want is None or (k, s) in want]
+          print("matrix=" + json.dumps({"case": cs}))
+          EOF
+
+  solve:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build solver and drat-trim
+        run: |
+          git clone --depth 1 https://github.com/arminbiere/${{ inputs.solver }}.git solver
+          (cd solver && ./configure && make -j2)
+          git clone --depth 1 https://github.com/marijnheule/drat-trim.git
+          (cd drat-trim && make)
+      - name: Generate cube
+        run: |
+          k=${{ matrix.case }}; s=${k#*-}; k=${k%-*}
+          python3 src/gen_cube.py ${{ inputs.p }} $k $s --drop ${{ inputs.drop }} > cube.cnf
+          head -2 cube.cnf
+      - name: Solve with proof
+        run: |
+          set +e
+          timeout 16200 solver/build/${{ inputs.solver }} cube.cnf proof.drat > solver.log
+          grep '^s ' solver.log || echo "NO VERDICT (time limit)" | tee -a solver.log
+      - name: Check
+        run: |
+          set +e
+          if grep -q '^s UNSATISFIABLE' solver.log; then
+            timeout 3600 drat-trim/drat-trim cube.cnf proof.drat -t 3590 | tr -d "\r" | tail -5 | tee drat.log
+            sha256sum cube.cnf proof.drat > sha256.txt
+          fi
+          if grep -q '^s SATISFIABLE' solver.log; then
+            python3 src/extract_model.py ${{ inputs.p }} solver.log > model.txt
+            python3 src/verify.py model.txt ${{ inputs.p }} 4 | tee verify.log
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q${{ inputs.p }}-k${{ matrix.case }}-${{ inputs.solver }}-drop${{ inputs.drop }}
+          path: |
+            solver.log
+            drat.log
+            sha256.txt
+            model.txt
+            verify.log
+          if-no-files-found: ignore

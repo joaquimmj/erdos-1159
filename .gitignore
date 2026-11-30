@@ -1,0 +1,6 @@
+bs
+*.cnf
+*.drat
+__pycache__/
+# third-party snapshots: local reference only, several have no licence
+prior_work/

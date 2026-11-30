@@ -1,0 +1,63 @@
+# Encoding and proofs (PG(2,p), p prime, cap C)
+
+Notation: S a set of s points, t_i the number of lines meeting S in exactly i points, N = p²+p+1.
+"Cap-C blocking set": 1 ≤ |S ∩ ℓ| ≤ C for every line ℓ.
+
+## 1. Count identities
+Σ t_i = N,  Σ i t_i = (p+1)s (count point-line incidences),  Σ i(i−1) t_i = s(s−1) (ordered pairs of points
+of S, each pair on exactly one line).
+
+## 2. Quadratic bound and c ≥ 4 for q ≥ 5
+Since 1 ≤ i ≤ C, Σ (i−1)(C−i) t_i ≥ 0. Expanding with §1: s² − (C(p+1)+1)s + C·N ≤ 0.
+For C = 3 the discriminant is (3q+4)² − 12(q²+q+1) = −3q² + 12q + 4 < 0 for q ≥ 5 (any plane of order q):
+**no cap-3 blocking set exists for q ≥ 5.** For C = 4, p = 13 this gives 20 ≤ s ≤ 37.
+(The same bound is recorded, unreviewed, on plasma-ai/erdos L27; this is our own derivation.)
+
+## 3. Minimal reduction
+If S is a cap-C blocking set, so is any inclusion-minimal blocking subset S' ⊆ S (intersections only shrink and
+stay ≥ 1). In a minimal blocking set every point P lies on a tangent (else S' \ {P} still blocks). All statements
+below are about such a minimal S, so a cap-4 set exists iff a minimal one does.
+
+## 4. Many 4-secants (p = 13, C = 4)
+`src/gen_cube.py` enumerates all integer solutions (t1,…,t4) of §1 for each s in [20,37]. Every solution has
+t4 ≥ 29 (exact table: `python3 src/gen_cube.py 13 --list`, and `t_solutions`). Let f(P) be the number of 4-secants
+through P ∈ S. Then Σ_{P∈S} f(P) = 4 t4, so k := max f(P) ≥ 4 t4 / s, and also 4 t4 ≤ k s.
+
+## 5. Normalisation (each step a collineation fixing everything fixed before)
+1. Choose P0 ∈ S with f(P0) = k and a tangent L0 at P0 (exists by §3). PGL(3,p) is transitive on flags:
+   P0 = (0,0,1), L0 = {x = 0}.
+2. The flag stabiliser acts as AGL(1,p) on the p lines through P0 other than L0, transitively: a 4-secant
+   L1 through P0 becomes {y = 0}.
+3. Elations with centre P0 and axis L0, (x,y,z) ↦ (x,y,z+ax), fix every line through P0 and move (1,0,b) to
+   (1,0,b+a): a point Q1 ∈ S ∩ L1 \ {P0} becomes (1,0,0).
+4. Q1 has a tangent M1 (≠ L1). M1 meets L0 at (0,1,r); (x,y,z) ↦ (x,y,z−ry) (centre P0, axis L1) fixes all lines
+   through P0 and sends M1 to {z = 0}.
+5. k ≥ 2, so a second 4-secant L2 through P0, y = μx, exists; diag(1,1/μ,1) sends it to {y = x} and fixes P0, L0,
+   L1, Q1, M1.
+6. L1 is a 4-secant, so besides P0 and Q1 it has two more points of S; pick one, (1,0,t) with t ≠ 0; diag(1,1,1/t) sends it
+   to R = (1,0,1) and fixes P0, L0, L1, Q1, M1, L2.
+`src/test_cube.py` re-derives these maps by linear algebra for all 72 admissible choices on the known PG(2,11)
+cap-4 set and checks every image satisfies the CNF.
+
+## 6. Constraints of a (k, s) cube
+- per line: Sinz counter with full equivalence, ≥ 1 and ≤ 4; y_ℓ ⇔ |ℓ ∩ S| = 4
+- units: P0, Q1, R ∈ S; other points of L0 and M1 ∉ S; y_{L1} = y_{L2} = 1
+- exactly k of the lines through P0 have y = 1
+- for every point P ≠ P0: x_P ⇒ Σ_{ℓ∋P} y_ℓ ≤ k (k is the maximum), and x_P ⇒ Σ_{ℓ∋P} y_ℓ ≥ s − 1 − 2p
+  (P has a tangent, j lines with 3 further points, the other p − j lines ≤ 2 further: s − 1 ≤ 3j + 2(p − j))
+- |S| = s exactly; t4 = Σ y_ℓ in the window of §4 restricted by 4 t4 ≤ k s
+- cases kept only if 1 + 3k ≤ s ≤ 1 + 3k + 2(p − k)
+Option `--drop pt,t4,size`: the per-point bounds, the t4 window and |S| = s are consequences of the case
+definition, so omitting them only enlarges the solution set: an UNSAT verdict on the reduced CNF still proves the case.
+Calibration (REVIEW.md): on the known-SAT q=11 case (4,21) the full CNF gets no verdict in 2 h, `--drop pt,t4` is
+solved in 326 s. `cubes.yml` uses `--drop pt,t4` by default.
+For p = 13 this leaves 37 cases (`results/cases_q13_cap4.txt`), k ∈ {6,…,12}. Cases are exhaustive: every
+minimal cap-4 set falls in the case (k, s) = (max f, |S|).
+
+**UNSAT for PG(2,13), cap 4, needs: all 37 cases UNSAT, each with a drat-trim `s VERIFIED` proof, plus this
+document checked by a human.**
+
+## 7. Comparison with the earlier cube split (pw/erdosproblemaday-verification, 1159)
+Their cubes fix the largest and second-largest further-point counts (c1, c2) on lines through P0. By §4, every
+P0 maximising f lies on ≥ 6 four-secants, so their open cubes (2,2) and (3,2) contain no such normalised
+solution once P0 is chosen to maximise f; their (3,3) cube is what our 37 cases split further.
