@@ -3,6 +3,13 @@
 Encoding: `src/gen_cube.py 13 k s --drop pt,t4`. A case counts as decided only with drat-trim `s VERIFIED` (UNSAT)
 or a model accepted by `src/verify.py` (SAT).
 
+Pipeline checked on GitHub with p=7 (run 46511080875): (4,16), (4,13) SAT with verify.py OK; (2,12), (3,10) UNSAT
+with drat-trim s VERIFIED.
+
+Running (CaDiCaL, `--drop pt,t4`, 16,200 s solver cap, 3,600 s drat-trim cap):
+- [46510821841](https://github.com/joaquimmj/erdos-1159/actions/runs/46510821841): 6-20, 6-21, 12-37
+- [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896): the other 34 cases
+
 | case (k-s) | verdict | solver | time | sha256 cnf / proof | drat-trim | run |
 |---|---|---|---|---|---|---|
 | 6-20, 6-21, 12-37 | not started (twice: runs 46470231590, 46509850399) | cadical | — | — | — | [46470231590](https://github.com/joaquimmj/erdos-1159/actions/runs/46470231590): GitHub refused to start jobs (billing / spending limit on a private repo) |
