@@ -68,7 +68,7 @@ jobs:
           set +e
           if grep -q '^s UNSATISFIABLE' solver.log; then
             timeout 3600 drat-trim/drat-trim cube.cnf proof.drat -t 3590 | tr -d "\r" | tail -5 | tee drat.log
-            sha256sum cube.cnf proof.drat > sha256.txt
+            sha256sum cube.cnf proof.drat | tee sha256.txt
           fi
           if grep -q '^s SATISFIABLE' solver.log; then
             python3 src/extract_model.py ${{ inputs.p }} solver.log > model.txt
