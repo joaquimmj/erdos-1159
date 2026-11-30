@@ -34,7 +34,7 @@ jobs:
           git clone --depth 1 https://github.com/arminbiere/cadical.git
           (cd cadical && ./configure && make -j2)
           git clone --depth 1 https://github.com/marijnheule/drat-trim.git
-          (cd drat-trim && make)
+          (cd drat-trim && gcc -std=gnu99 -O2 -o drat-trim drat-trim.c)  # its Makefile uses -std=c99, rejected by recent gcc
       - name: Generate CNF
         run: python3 src/gen_cnf.py ${{ inputs.p }} ${{ inputs.cap }} --flag --minsize ${{ inputs.minsize }} > inst.cnf
       - name: Solve (with proof)
