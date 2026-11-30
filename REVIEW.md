@@ -121,5 +121,6 @@ Defaults in `cubes.yml` are therefore `--drop pt,t4` and CaDiCaL.
 | case | verdict | time | check |
 |---|---|---|---|
 | (6,19) | UNSAT | 2,544 s | drat-trim s VERIFIED; sha256 cnf 42c6d9d3264ede58…, proof f0d6bf2f32a3eca8… |
-| (5,18), (4,19), (5,19) | no verdict | 7,000 s | — |
-| (4,20), (5,20), (6,20) | running | | |
+| (5,18), (4,19), (5,19), (4,20), (5,20), (6,20) | no verdict | 7,000 s each | — |
+
+So 19 ≤ min ≤ 21 still stands; the remaining six cases need longer runs or a finer split (ENCODING.md task 3).
