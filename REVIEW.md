@@ -116,3 +116,10 @@ in 16 s. The q=13 cubes are larger. Expect no verdict at 4.5 h on GitHub runners
 | pt,t4,size | no verdict | SAT, 448 s, verify.py OK |
 
 Defaults in `cubes.yml` are therefore `--drop pt,t4` and CaDiCaL.
+
+### Task 1b (minimum size of a cap-4 blocking set of PG(2,11)), `--drop pt,t4`, CaDiCaL, 7,000 s cap, local
+| case | verdict | time | check |
+|---|---|---|---|
+| (6,19) | UNSAT | 2,544 s | drat-trim s VERIFIED; sha256 cnf 42c6d9d3264ede58…, proof f0d6bf2f32a3eca8… |
+| (5,18), (4,19), (5,19) | no verdict | 7,000 s | — |
+| (4,20), (5,20), (6,20) | running | | |
