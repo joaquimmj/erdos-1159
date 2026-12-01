@@ -87,6 +87,7 @@ def test_known(p, fname):
     t4 = sum(1 for L in Lpts if sec(L) == 4)
     assert lo <= t4 <= hi
     _, _, cnf = build(p, k, s, lo, hi)
+    sub = [build(p, k, s, lo, hi, l1=t)[2] for t in range(2, p)]  # the --l1 split
     tried = ok = 0
     for P0 in S:
         if f[P0] != k: continue
@@ -104,7 +105,9 @@ def test_known(p, fname):
                             assert T is not None
                             TS = {apply(T, P, p) for P in S}
                             tried += 1
-                            ok += satisfied(cnf, [P in TS for P in pts])
+                            xs = [P in TS for P in pts]
+                            ok += satisfied(cnf, xs)
+                            assert sum(satisfied(c, xs) for c in sub) == 1  # exactly one --l1 subcase
             break
         if tried >= 40: break
     print(f"q={p}: {ok}/{tried} normalisations accepted by the cube CNF")

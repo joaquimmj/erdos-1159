@@ -61,3 +61,15 @@ document checked by a human.**
 Their cubes fix the largest and second-largest further-point counts (c1, c2) on lines through P0. By §4, every
 P0 maximising f lies on ≥ 6 four-secants, so their open cubes (2,2) and (3,2) contain no such normalised
 solution once P0 is chosen to maximise f; their (3,3) cube is what our 37 cases split further.
+
+## 8. Split on the fourth point of L1 (`--l1 t`)
+After §5, L1 = {y = 0} is a 4-secant whose points are P0 = (0,0,1) and (1,0,t), t ∈ F_p. S ∩ L1 contains P0,
+Q1 = (1,0,0), R = (1,0,1) and exactly one more point (1,0,t) with t ∉ {0, 1}. Fixing t (unit x_(1,0,t), the
+other (1,0,u), u ∉ {0,1,t}, negated) splits a (k, s) case into p − 2 subcases whose disjunction is the case.
+
+Symmetry: diag(1,1,1/t) fixes P0, Q1, L0 = {x = 0}, L1, M1 = {z = 0}, L2 = {y = x} and sends (1,0,t) ↦ R and
+R ↦ (1,0,1/t). So a solution of subcase t is mapped to a solution of subcase 1/t (the rest of the normal form is
+untouched, and the image is still minimal, cap-4, with the same k and s). Hence it suffices to solve one t in each
+pair {t, 1/t}: for p = 11, t ∈ {2, 3, 5, 7, 10}; for p = 13, t ∈ {2, 3, 4, 5, 6, 12}.
+Checked: `test_cube.py` asserts that each normalised image of the known q = 7 and q = 11 sets satisfies exactly one
+of the p − 2 subcases.
