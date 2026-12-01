@@ -8,7 +8,7 @@ with drat-trim s VERIFIED.
 
 **Round 1 (2026-11-30 → 2026-12-01), finished: all 37 cases ended with no verdict** (CaDiCaL, `--drop pt,t4`,
 16,200 s solver cap each; no UNSAT proof, no model). c(PG(2,13)) remains undecided. Next step: finer exhaustive
-splits (CLAUDE.md task 3). Runs:
+splits. Runs:
 - [46510821841](https://github.com/joaquimmj/erdos-1159/actions/runs/46510821841): 6-20, 6-21, 12-37
 - [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896): the other 34 cases
 
