@@ -24,3 +24,4 @@ A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model acc
 | 4-19-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 6-20-10 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 5-19-7 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 5-20-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
