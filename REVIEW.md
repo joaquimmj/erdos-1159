@@ -133,3 +133,9 @@ So 19 ≤ min ≤ 21 still stands; the remaining six cases need longer runs or a
 
 All five (6,19) proofs: drat-trim s VERIFIED. Sum 1,302 s against 2,544 s unsplit; longest 294 s, so about 8× faster
 in wall-clock time on parallel runners.
+
+### `--l2` split (ENCODING.md §9), local, CaDiCaL, `--drop pt,t4`, 600 s cap, 3 jobs in parallel, 2026-12-01
+q=11 (5,18), t = 10 (the whole subcase: solver UNSAT in 3,079 s on a GitHub runner), 8 of the 120 triples Z, drawn at
+random: Z = {1,4,7} UNSAT in 422 s (drat-trim s VERIFIED); {1,3,4}, {1,4,5}, {1,7,10}, {3,5,8}, {4,8,9}, {5,6,9},
+{5,8,10}: no verdict at 600 s. So fixing S ∩ L2 does **not** make the subcases easy: 120 subcases of ≥ 600 s each
+cost far more than the unsplit subcase. The `--l2` split is kept (it is sound and tested) but not used.
