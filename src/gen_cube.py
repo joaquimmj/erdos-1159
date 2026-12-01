@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Counting-strengthened cubes for "does PG(2,p) have a blocking set with every line meeting it in 1..4 points?"
 
-usage: python3 src/gen_cube.py p k s [--drop pt,t4] [--l1 t] [--l2 a,b,c] > cube.cnf   (C = 4 is fixed)
+usage: python3 src/gen_cube.py p k s [--drop pt,t4] [--l1 t] [--l2 a,b,c] [--p0 m1,..] > cube.cnf   (C = 4 is fixed)
        python3 src/gen_cube.py p --list               (print the (k,s) cases that survive counting)
 
 Mathematics (proofs in ENCODING.md):
@@ -96,10 +96,12 @@ class CNF:
             prev = cur
         return prev
 
-def build(p, k, s, t4min, t4max, C=4, drop=(), l1=None, l2=None):
+def build(p, k, s, t4min, t4max, C=4, drop=(), l1=None, l2=None, p0=None):
     """drop: subset of {'pt', 't4', 'size'} -- omit those (implied, redundant) constraint groups.
     l1: if given, the 4th point of S on L1 is (1,0,l1) (split of ENCODING.md section 8).
-    l2: if given, a set of 3 values z: S ∩ L2 = {P0} ∪ {(1,1,z) : z in l2} (ENCODING.md section 9)."""
+    l2: if given, a set of 3 values z: S ∩ L2 = {P0} ∪ {(1,1,z) : z in l2} (ENCODING.md section 9).
+    p0: if given, a set of k-2 values mu in 2..p-1: the 4-secants through P0 are exactly L1, L2 and
+        the lines y = mu x, mu in p0 (ENCODING.md section 10)."""
     pts, idx, lines = plane(p)
     N = len(pts)
     cnf = CNF(N)
@@ -135,6 +137,10 @@ def build(p, k, s, t4min, t4max, C=4, drop=(), l1=None, l2=None):
         for i in lines[L2]:
             if pts[i][0] == 1 and pts[i][2] != 0:  # (1,1,z), z != 0
                 cnf.add([X(i) if pts[i][2] in l2 else -X(i)])
+    if p0 is not None:
+        assert len(p0) == k - 2 and all(2 <= m < p for m in p0)
+        for m in range(2, p):
+            cnf.add([y[lid((m, p - 1, 0))] if m in p0 else -y[lid((m, p - 1, 0))]])  # line mu x - y = 0
     through = {P: [li for li, L in enumerate(lines) if P in L] for P in range(N)}
     # exactly k 4-secants through P0
     g = cnf.counter([y[li] for li in through[P0]], k + 1)
@@ -178,9 +184,10 @@ def main():
     drop = a[a.index('--drop') + 1].split(',') if '--drop' in a else ()
     l1 = int(a[a.index('--l1') + 1]) if '--l1' in a else None
     l2 = set(map(int, a[a.index('--l2') + 1].split(','))) if '--l2' in a else None
-    pts, lines, cnf = build(p, k, s, lo, hi, drop=drop, l1=l1, l2=l2)
+    p0 = set(map(int, a[a.index('--p0') + 1].split(','))) if '--p0' in a else None
+    pts, lines, cnf = build(p, k, s, lo, hi, drop=drop, l1=l1, l2=l2, p0=p0)
     w = sys.stdout.write
-    w(f"c PG(2,{p}) cap 4, k={k} s={s} t4 in [{lo},{hi}]{f" L1 4th point (1,0,{l1})" if l1 else ""}{f" L2 z={sorted(l2)}" if l2 else ""} (gen_cube.py)\n")
+    w(f"c PG(2,{p}) cap 4, k={k} s={s} t4 in [{lo},{hi}]{f" L1 4th point (1,0,{l1})" if l1 else ""}{f" L2 z={sorted(l2)}" if l2 else ""}{f" P0 4-secants y=mu x, mu={sorted(p0)}" if p0 else ""} (gen_cube.py)\n")
     w(f"p cnf {cnf.n} {len(cnf.cl)}\n")
     for c in cnf.cl:
         w(" ".join(map(str, c)) + " 0\n")

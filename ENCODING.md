@@ -82,3 +82,12 @@ into C(p − 1, 3) subcases (120 for p = 11, 220 for p = 13) whose disjunction i
 (fix t and Z). No symmetry is used here: after §8 no normalising freedom is left.
 Checked: `test_cube.py` asserts that each normalised image of the known q = 7 and q = 11 sets satisfies exactly one
 of the C(p − 1, 3) subcases.
+
+## 10. Split on the 4-secants through P0 (`--p0 m1,…,m_{k−2}`)
+The lines through P0 = (0,0,1) are L0 = {x = 0} and y = μx, μ ∈ F_p; L1 is μ = 0 and L2 is μ = 1. In a (k, s)
+case exactly k of them are 4-secants (§6). L0 is a tangent and L1, L2 are 4-secants, so the other k − 2 are
+y = μx for exactly one (k − 2)-subset M ⊆ {2, …, p − 1}. Fixing M (y_ℓ = 1 for ℓ: y = μx, μ ∈ M; y_ℓ = 0 for the
+other μ ∈ {2, …, p − 1}) splits a case into C(p − 2, k − 2) subcases whose disjunction is the case. It combines with
+§8 (fix t and M). No symmetry is used.
+Checked: `test_cube.py` asserts that each normalised image of the known q = 7 and q = 11 sets satisfies exactly one
+of the C(p − 2, k − 2) subcases.

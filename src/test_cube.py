@@ -89,6 +89,7 @@ def test_known(p, fname):
     _, _, cnf = build(p, k, s, lo, hi)
     sub = [build(p, k, s, lo, hi, l1=t)[2] for t in range(2, p)]  # the --l1 split
     sub2 = [build(p, k, s, lo, hi, l2=set(z))[2] for z in itertools.combinations(range(1, p), 3)]  # the --l2 split
+    sub3 = [build(p, k, s, lo, hi, p0=set(m))[2] for m in itertools.combinations(range(2, p), k - 2)]  # the --p0 split
     tried = ok = 0
     for P0 in S:
         if f[P0] != k: continue
@@ -110,6 +111,7 @@ def test_known(p, fname):
                             ok += satisfied(cnf, xs)
                             assert sum(satisfied(c, xs) for c in sub) == 1  # exactly one --l1 subcase
                             assert sum(satisfied(c, xs) for c in sub2) == 1  # exactly one --l2 subcase
+                            assert sum(satisfied(c, xs) for c in sub3) == 1  # exactly one --p0 subcase
             break
         if tried >= 40: break
     print(f"q={p}: {ok}/{tried} normalisations accepted by the cube CNF")
