@@ -43,3 +43,7 @@ Running (CaDiCaL, `--drop pt,t4`, 16,200 s solver cap, 3,600 s drat-trim cap):
 | 9-29 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
 | 8-30 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
 | 6-22 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 7-26 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 6-27 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 7-28 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 11-34 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
