@@ -8,7 +8,7 @@ on:
         description: "prime order"
         default: "13"
       only:
-        description: "subset k-s,k-s (empty = all cases)"
+        description: "subset k-s,k-s (empty = all cases); with split=l1 also k-s-t for one subcase"
         default: ""
       solver:
         description: "kissat or cadical"
@@ -34,14 +34,17 @@ jobs:
           sys.path.insert(0, "src")
           from gen_cube import cases
           only = "${{ inputs.only }}".strip()
-          want = {tuple(map(int, x.split("-"))) for x in only.split(",")} if only else None
+          items = [tuple(map(int, x.split("-"))) for x in only.split(",")] if only else []
+          want = {x[:2] for x in items} if items else None
+          subs = {x for x in items if len(x) == 3}  # k-s-t entries pick single --l1 subcases
           allc = cases(int("${{ inputs.p }}"))
           assert all(k >= 2 for k, _, _, _ in allc), "k=1 cases exist for this p: not covered, encode separately"
           cs = [f"{k}-{s}" for k, s, _, _ in allc if want is None or (k, s) in want]
           p = int("${{ inputs.p }}")
           if "${{ inputs.split }}" == "l1":
               reps = sorted({min(t, pow(t, -1, p)) for t in range(2, p)})
-              cs = [f"{c}-{t}" for c in cs for t in reps]
+              cs = [f"{c}-{t}" for c in cs for t in reps
+                    if not subs or tuple(map(int, f"{c}-{t}".split("-"))) in subs or not any(x[:2] == tuple(map(int, c.split("-"))) for x in subs)]
           print("matrix=" + json.dumps({"case": cs}))
           EOF
 
