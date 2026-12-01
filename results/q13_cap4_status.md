@@ -14,3 +14,8 @@ Running (CaDiCaL, `--drop pt,t4`, 16,200 s solver cap, 3,600 s drat-trim cap):
 |---|---|---|---|---|---|---|
 | 6-20, 6-21, 12-37 | not started (twice: runs 46470231590, 46509850399) | cadical | — | — | — | [46470231590](https://github.com/joaquimmj/erdos-1159/actions/runs/46470231590): GitHub refused to start jobs (billing / spending limit on a private repo) |
 | 6-20 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46510821841](https://github.com/joaquimmj/erdos-1159/actions/runs/46510821841) |
+| 6-21 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46510821841](https://github.com/joaquimmj/erdos-1159/actions/runs/46510821841) |
+| 12-37 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46510821841](https://github.com/joaquimmj/erdos-1159/actions/runs/46510821841) |
+| 6-24 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 7-24 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 8-27 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
