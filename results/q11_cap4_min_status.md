@@ -15,3 +15,8 @@ A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model acc
 | 5-18-5 | UNSAT | 3,770 s | **TIMEOUT at 3,590 s, not verified**; rerun [46659766484](https://github.com/joaquimmj/erdos-1159/actions/runs/46659766484) | 1001cae6… / 188d0af1… | 46629480199 |
 | 5-18-7 | UNSAT | 2,965 s | **TIMEOUT at 3,590 s, not verified**; rerun [46659766484](https://github.com/joaquimmj/erdos-1159/actions/runs/46659766484) | 2a90180a… / f921ce87… | 46629480199 |
 | 5-18-3 | UNSAT | 3,796 s | **TIMEOUT at 3,590 s, not verified**; rerun [46663725684](https://github.com/joaquimmj/erdos-1159/actions/runs/46663725684) | 203b10cb… / cc3b3d27… | 46629480199 |
+| 5-18-2 | UNSAT | 3,093 s | **TIMEOUT at 3,590 s, not verified**; rerun [46679985799](https://github.com/joaquimmj/erdos-1159/actions/runs/46679985799) | 26f765c2… / baf1e079… | 46629480199 |
+| 4-19-2 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 4-20-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 5-19-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 6-20-5 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
