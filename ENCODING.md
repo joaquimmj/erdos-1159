@@ -73,3 +73,12 @@ untouched, and the image is still minimal, cap-4, with the same k and s). Hence 
 pair {t, 1/t}: for p = 11, t ∈ {2, 3, 5, 7, 10}; for p = 13, t ∈ {2, 3, 4, 5, 6, 12}.
 Checked: `test_cube.py` asserts that each normalised image of the known q = 7 and q = 11 sets satisfies exactly one
 of the p − 2 subcases.
+
+## 9. Split on S ∩ L2 (`--l2 a,b,c`)
+L2 = {y = x} has the points P0 and (1,1,z), z ∈ F_p. (1,1,0) lies on M1 = {z = 0}, a tangent at Q1 ≠ (1,1,0), so it
+is not in S. L2 is a 4-secant through P0, so S ∩ L2 = {P0} ∪ {(1,1,z) : z ∈ Z} for exactly one 3-subset
+Z ⊆ {1, …, p − 1}. Fixing Z (three positive units, the other p − 4 points (1,1,z), z ≠ 0, negated) splits a case
+into C(p − 1, 3) subcases (120 for p = 11, 220 for p = 13) whose disjunction is the case. It combines with §8
+(fix t and Z). No symmetry is used here: after §8 no normalising freedom is left.
+Checked: `test_cube.py` asserts that each normalised image of the known q = 7 and q = 11 sets satisfies exactly one
+of the C(p − 1, 3) subcases.
