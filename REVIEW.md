@@ -124,3 +124,12 @@ Defaults in `cubes.yml` are therefore `--drop pt,t4` and CaDiCaL.
 | (5,18), (4,19), (5,19), (4,20), (5,20), (6,20) | no verdict | 7,000 s each | — |
 
 So 19 ≤ min ≤ 21 still stands; the remaining six cases need longer runs or a finer, exhaustive split of each case.
+
+### `--l1` split (ENCODING.md §8), local, CaDiCaL, `--drop pt,t4`, 2026-12-01
+| case | t = 2 | t = 3 | t = 5 | t = 7 | t = 10 | unsplit |
+|---|---|---|---|---|---|---|
+| q=11 (4,21) Klein | SAT 109 s, verify OK | no verdict 1,800 s | no verdict 1,800 s | no verdict 1,800 s | SAT 31 s, verify OK | SAT 326 s |
+| q=11 (6,19) | UNSAT 227 s | UNSAT 228 s | UNSAT 280 s | UNSAT 274 s | UNSAT 294 s | UNSAT 2,544 s |
+
+All five (6,19) proofs: drat-trim s VERIFIED. Sum 1,302 s against 2,544 s unsplit; longest 294 s, so about 8× faster
+in wall-clock time on parallel runners.
