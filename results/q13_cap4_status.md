@@ -6,7 +6,9 @@ or a model accepted by `src/verify.py` (SAT).
 Pipeline checked on GitHub with p=7 (run 46511080875): (4,16), (4,13) SAT with verify.py OK; (2,12), (3,10) UNSAT
 with drat-trim s VERIFIED.
 
-Running (CaDiCaL, `--drop pt,t4`, 16,200 s solver cap, 3,600 s drat-trim cap):
+**Round 1 (2026-11-30 → 2026-12-01), finished: all 37 cases ended with no verdict** (CaDiCaL, `--drop pt,t4`,
+16,200 s solver cap each; no UNSAT proof, no model). c(PG(2,13)) remains undecided. Next step: finer exhaustive
+splits (CLAUDE.md task 3). Runs:
 - [46510821841](https://github.com/joaquimmj/erdos-1159/actions/runs/46510821841): 6-20, 6-21, 12-37
 - [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896): the other 34 cases
 
@@ -47,3 +49,6 @@ Running (CaDiCaL, `--drop pt,t4`, 16,200 s solver cap, 3,600 s drat-trim cap):
 | 6-27 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
 | 7-28 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
 | 11-34 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 6-23 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 9-31 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
+| 10-34 | no verdict (solver timeout) | cadical | 16,200 s | — | — | [46511731896](https://github.com/joaquimmj/erdos-1159/actions/runs/46511731896) |
