@@ -1,47 +1,91 @@
-# Prior art for c(PG(2,q)), checked 2026-11-30 (second, deeper pass)
+# Prior art for c(PG(2,q)), checked 2026-12-02 (third pass; previous passes 2026-11-30)
 
 Rule: nothing may be called "new" unless this file is re-checked first and updated with the date.
 Local copies of every repository below: `prior_work/` (see `prior_work/PROVENANCE.md`).
 
 ## Bottom line
-- **c(PG(2,13)) ∈ {4,5} is open in every source found.** Upper bound 5: Illés–Pisinger (1997, 24 points,
-  `results/q13_cap5_illes_pisinger24.txt`, re-verified here) and Blokhuis–Brouwer–Wilbrink (2003, 21 points).
+- **c(PG(2,13)) ∈ {4,5} is open in every source found (re-checked 2026-12-02).** Upper bound 5: Illés–Pisinger
+  (1997, 24 points, `results/q13_cap5_illes_pisinger24.txt`, re-verified here) and Blokhuis–Brouwer–Wilbrink
+  (2003, 21 points; spectrum recomputed 2026-12-02 from dvgyl's witness: {1:126, 2:36, 4:9, 5:12}, cap 5).
 - The most serious attempt is pw/erdosproblemaday-verification: six cubes, three still without a verdict after
-  6 h CaDiCaL, 1 h kissat, 40 min CP-SAT (logs end 2026-10-15, status confirmed 2026-10-24, repo synced 2026-11-29).
+  6 h CaDiCaL, 1 h kissat, 40 min CP-SAT (logs end 2026-10-15). Repo synced 2026-12-01 and 2026-12-02, but the
+  `1159/` subtree is byte-identical to the 2026-11-29 snapshot (last change fc14c82, 2026-10-25).
+- Another failed q=13 attempt: zxl0714/proof-by-gacha (2026-11-14/15), all SAT/PB runs "remain UNKNOWN".
 - Symmetric solutions are excluded for many groups (pw `orbitzoo/`, dvgyl's Lean theorem for the Singer subgroup of
   order 3). Solutions with no symmetry remain possible.
+- Size range for q=13 (from the literature, not new): Blokhuis 1994 (nontrivial blocking set of PG(2,p) has
+  ≥ 3(p+1)/2 points) plus the BBW 2003 classification of minimal blocking sets of size 3(p+1)/2 for p < 41 (Rédei
+  type, plus sporadic sets at p=7 and p=13) exclude s = 20, 21 for cap 4: a Rédei-type 21-set has an 8-secant and
+  the sporadic 21-set has cap 5. So s ≥ 22; proof-by-gacha states the same ("leaving 22-37"). **Based on search
+  snippets of BBW only; confirm the theorem wording from the PDF before citing.** Not yet cited in ENCODING.md.
 - q = 11: c = 4 is Klein's configuration, published by Illés–Pisinger (1997), maybe Béres–Illés (1993). Not new.
-  **Open there: the minimum size of a cap-4 blocking set of PG(2,11), 19 ≤ min ≤ 21** (pw README item 6).
-- q = 17, 19: c ∈ {4,5}, undecided (pw: plain CaDiCaL UNKNOWN at 1,200 s; orbit models infeasible).
+  **Open there: the minimum size of a cap-4 blocking set of PG(2,11), 19 ≤ min ≤ 21** (pw README item 6);
+  still open in every source found on 2026-12-02.
+- q = 17, 19: c ∈ {4,5}, undecided (pw: plain CaDiCaL UNKNOWN at 1,200 s; orbit models infeasible). One unread lead
+  for q=17: Hamed's complete (k,4)-arcs of PG(2,17) (2021, 2023); an arc with t0 = 0 would be a cap-4 blocking set.
+  Their secant distributions have not been read.
+- **The erdosproblems.com forum thread for #1159 still has to be read by hand** (not readable from any session so
+  far; a GitHub mirror of it exists and was deliberately not read).
 
 ## Source by source
 | source | content | consequence |
 |---|---|---|
 | Klein 1879; Illés & Pisinger, DIKU TR 97-13 (1997) / J. Heuristics 7 (2001) 59–76 | simulated annealing, q ≤ 607; best ρ: 4 for q=7,8,9,11, **5 for q=13** (24 points); posted point files | q=11 known; q=13 ≤ 5 known |
-| Béres & Illés, Alk. Mat. Lapok 17 (1993) | greedy ILP values for prime q ≤ 89 (body never opened by anyone) | possible hidden data, unread |
-| Blokhuis, Brouwer & Wilbrink, Adv. Geom. 2003 §5.3 | 21-point blocking set of PG(2,13), cap 5 | upper bound |
+| Béres & Illés, Alk. Mat. Lapok 17 (1993) | greedy ILP values for prime q ≤ 89 (body never opened by anyone; still unconfirmed by any web result 2026-12-02; zbMATH not readable) | possible hidden data, unread |
+| Blokhuis, Brouwer & Wilbrink, Adv. Geom. 2003 §5.3 (emis.univie.ac.at/journals/AG/3-5/2003_245.pdf, not readable 2026-12-02) | 21-point blocking set of PG(2,13), cap 5; snippet: "all minimal blocking sets of size 3/2(p+1) in PG(2,p) for p < 41", one new sporadic example for p = 13 | upper bound; with Blokhuis 1994, cap-4 sets of PG(2,13) have s ≥ 22 (to confirm from PDF) |
 | Bruen–Fisher 1974; Boros 1988; Illés–Szőnyi–Wettl 1991; Abbott–Liu 1985; Szőnyi parabolas; Ughi 1988 | constructions for q = 3^r, 2^r, p^r (r ≥ 2) | none reach cap 4 at q = 13 |
-| Erdős–Silverman–Stein 1983; Heinz1729 (Lean, 2026-11-28) | O(log q) bounds, universal constant e | asymptotic |
-| Asgarli–Ghioca–Yip, arXiv:2510.15332 v2 (2026-09-30), DCC 94 (2026) 217 | unions of curves; "still wide open" | no small values |
+| Erdős–Silverman–Stein 1983; Heinz1729 (Lean, 2026-11-28, no commits since) | O(log q) bounds, universal constant e | asymptotic |
+| 1337isnot1337/solved-conjectures `results/erdos-bounded-blocking-set` (2026-11-26; mission files 2026-12-01) | translation planes, kernel F_{p^d}, d ≥ e+1: blocking set meeting each line in ≤ 1+p^e(p^{e+1}−1)/(p−1) points; "The absolute bound for all finite projective planes remains open"; "Independent proof review is pending" | structural; does not cover prime q (missed on 2026-11-30) |
+| Asgarli–Ghioca–Yip, arXiv:2510.15332 v2 (2026-09-30), DCC 94 (2026) no. 10, 217 | unions of curves; "still wide open"; "motivated by a question of Erdős ..." (no v3 as of 2026-12-02) | no small values |
 | arXiv:2605.23644 v2 (2026-09-01) | balanced intersection distributions, Θ(q^{3/2}) | not about caps |
-| Ball 1996; Daskalov–Wassermann; Hamed thesis (Sussex) | (k,4)-arcs of PG(2,13), max 38–40; 523 arcs, fewest external lines 9 | complement viewpoint; seeds |
-| plasma-ai/erdos E1159, L27 | cap 4 for q=5,7,11; 5 for 23,29; 6 for 31,37,67,79; count bound (unreviewed); q=13,17,19 "pending", no result | no q=13 value |
-| arhancanli/quantavane (2026-11-21) | exact c for q ≤ 11, 16, order-9 planes; "PG(2,13) and PG(2,17) are not decided here" | no q=13 value |
-| pw/erdosproblemaday-verification (2026-11-29) | see bottom line; referee says the six-cube reduction is sound; literature search (2026-10-14) "NOT FOUND" for q=13 | q=13 open; their cubes are a coarser split than ours |
-| dvgyl/math-and-theory (2026-11-04) | Lean: H-invariant (Singer order 3) ⇒ cap ≥ 5 | symmetric case only |
-| epoch-research LeanOpenProblems runs (2026-11-05) | 4 AI-agent attempts on the full formal problem, all failed | none |
-| formal-conjectures, teorth, lefttosolve2, rjwalters, mathdb, ryantuck | formal statements, reductions, templates | none |
-| erdosproblems.com/1159 (last edit 2026-04-10) | asymptotic question only; forum thread unreadable from here (robots), Wayback shows 1 comment (Green's list) | **check the live thread by hand before posting** |
+| arXiv:2610.28541 (Nagy–Weiner, 2026-10-20) | extremal secant size distributions in projective planes; no mention of Erdős, Silverman–Stein or #1159; formulas for p ≥ 19 only | context only |
+| Ball 1996; Daskalov–Wassermann; Hamed thesis (Sussex) | (k,4)-arcs of PG(2,13), max 38–40; 523 arcs, fewest external lines 9 ("This classification method may not produce all sd-inequivalent classes"); (38,4)-arc has 24 external lines | complement viewpoint; seeds; non-exhaustive |
+| Braun, arXiv:2106.05908 (2021) | putative (44,5)-arcs in PG(2,11) and (39,4)-arcs in PG(2,13) "would only admit the trivial automorphism group of order 1" | arc size only |
+| Daskalov–Contreras, J. Geom. 80 (2004) | new (35;4)-arcs in PG(2,13), nonexistence of (40;4)-arcs | arc size only |
+| Hamed & Hirschfeld, Baghdad Sci. J. 18(4) (2021); Hamed, BSJ 20(2) (2023) | complete (k,4)-arcs of PG(2,17), k up to 48; "minimum and the maximum sizes of complete (k,4)-arcs in PG(2,17) are obtained" (sd-inequivalence, not exhaustive) | **unread**: check for an arc with t0 = 0 (would give c(PG(2,17)) = 4) |
+| Daskalov–Wassermann table for PG(2,17) (epub.uni-bayreuth.de/3396) | r=4 entry seems 48–52 (garbled snippet) | not readable; q=19 r=4 cell not recovered |
+| zxl0714/proof-by-gacha `docs/research-iterations.md` (2026-11-15) | AI-agent log on #1159; q13 SAT/PB trials (20–180 s, CaDiCaL 1.9.5) "remain UNKNOWN ... not reported as exclusion proofs"; BBW excludes sizes 20, 21 "leaving 22-37"; a branch-scoped, unreviewed "pencil-count argument removes sizes 36 and 37" | failed attempt; size remarks to check against gen_cube's s-range (missed on 2026-11-30) |
+| plasma-ai/erdos E1159, L27 (last change 2026-10-19) | cap 4 for q=5,7,11; 5 for 23,29; 6 for 31,37,67,79; count bound (unreviewed); q=13,17,19 "pending", no result | no q=13 value |
+| arhancanli/quantavane (2026-11-21, no commits since) | exact c for q ≤ 11, 16, order-9 planes; "PG(2,13) and PG(2,17) are not decided here" | no q=13 value |
+| pw/erdosproblemaday-verification (1159/ unchanged since 2026-10-25; repo HEAD 49241d1, 2026-12-02) | see bottom line; referee says the six-cube reduction is sound; literature search (2026-10-14) "NOT FOUND" for q=13 | q=13 open; their cubes are a coarser split than ours |
+| erdosproblemaday.com/report/1159 | working report of the pw campaign | not readable 2026-12-02; check by hand whether it changed after 2026-11-29 |
+| dvgyl/math-and-theory (2026-11-04, no commits since) | Lean: H-invariant (Singer order 3) ⇒ cap ≥ 5 | symmetric case only |
+| epoch-research LeanOpenProblems runs (2026-11-05; 1159 runs last changed 2026-09-03) | 4 AI-agent attempts on the full formal problem, all failed | none |
+| lefttosolve2/open-math-agents: `proofs/Erdos1159.erdos_1159.R1.H1.lean` (2026-12-02); open PR #145941 (2026-11-30) | R1.H1: Lean transport lemma (Fin version ⇒ general ProjectivePlane); R1.H2, the problem itself, unproved. PR proves R2.H2 via Wanless–Wood; "The approximate blocking step R2.H1 remains open" | formal plumbing / asymptotic; no values |
+| grandchallenge/MATH-PROGRAMME editorial 1159.md (2026-10-15) | q=2, 3 exhaustive only; "General C absolute OPEN"; "UNACCEPTED editorial draft" | none |
+| formal-conjectures (1159.lean unchanged; issue #1986 closed 2026-09-07), teorth (entry last_update 2026-01-23, status open), rjwalters (Erdos1159Problem.lean "Status: OPEN", unchanged), mathdb, ryantuck, przchojecki ep1159.md (2026-05-10), catalogue imports (Aperturesurvivor etc.) | formal statements, reductions, templates | none. The two sweeps disagree on teorth's formal flag ("unformalized" vs "formalized yes (2026-09-07)"); cosmetic |
+| OEIS (5 searches, 2026-12-02) | no sequence for c(PG(2,q)) or minimum cap-k blocking sets | nothing to cite |
+| erdosproblems.com/1159 (last edit 2026-04-10) | asymptotic question only; forum thread not readable from here (robots on 2026-11-30, host not resolvable on 2026-12-02); Wayback shows 1 comment (Green's list) | **read the live thread by hand before posting**; mirror (erichou1/erdos-open-problems, 2026-07-11) deliberately not read |
 
-## Searches run on 2026-11-30
-GitHub code search: "PG(2,13)" blocking, "1159" erdos blocking, erdos1159, Erdos1159, erdos_1159, "Erdos 1159",
-"c(PG(2,13))", "cap 4" "PG(2,13)", Illés Pisinger blocking, "shallow blocking". GitHub repo search: erdos 1159,
-erdos-1159, blocking set projective plane, erdos problems (sorted by update). Web: Illés Pisinger 1997, arXiv 2026
-blocking sets bounded intersections, erdosproblems.com/1159, Béres Illés, Bruen Fisher, (k,n)-blocking sets,
-(k,4)-arcs PG(2,11)/PG(2,13).
+## Searches run on 2026-12-02
+GitHub code search: "PG(2,13)" blocking, erdos 1159, "1159" blocking, "(k,4)-arc" "PG(2,13)", "PG(2,17)" blocking,
+"PG(2,19)" blocking, erdos1159, Erdos1159, erdos_1159, "Erdos 1159", "Erdős 1159", "c(PG(2,13))", "cap 4" "PG(2,13)",
+Illés Pisinger blocking, "shallow blocking", ep1159, "erdos-1159", "PG(2,13)" "1159", "PG(2,11)" "cap-4", Pisinger
+"PG(2,13)", "blocking set" "PG(2,13)", "PG(2,11)" blocking minimal "19", cube_q13_c4, "PG(2,17)"/"PG(2,19)" "cap",
+Klein "PG(2,11)" blocking, Blokhuis Brouwer Wilbrink "PG(2,13)", "problem 1159" blocking.
+GitHub repo search (incl. pushed:>=2026-11-29/30): erdos 1159, erdos-1159, erdos1159, blocking set projective plane,
+erdos problems, shallow blocking, "PG(2,13)", projective plane, finite geometry, blocking sets, arcs projective,
+1159 in description/readme, Galois plane, kissat blocking. Issue/PR search (updated ≥ 2026-11-29): erdos 1159,
+"PG(2,13)", blocking set projective plane, "bounded blocking", Erdos1159. git log/diff since 2026-11-30 on 18 known
+repos (pw, plasma-ai, quantavane, dvgyl, Heinz1729, formal-conjectures, teorth, epoch, lefttosolve2, rjwalters,
+mathdb, ryantuck, earakely-scale, tavisrudd ×2, 1337isnot1337, eliottcassidy2000, elder-plinius).
+Web/arXiv: Erdős 1159 blocking set; at most 4 points PG(2,13); sets of type (1,n); Illés Pisinger; Béres Illés 1993;
+blocking arcs; Klein configuration PG(2,11); (k,4)-arc PG(2,13)/17/19 external lines; (n,r)-arc tables r=4
+(Ball, Daskalov–Wassermann, Braun, Braun–Kohnert–Wassermann); Hamed (k,4)-arcs; arXiv newest for "blocking set(s)",
+"projective plane", Erdos blocking set, (k,n)-arc / multiple blocking; arXiv API abs:"blocking set(s)" (newest
+2026-11-29); MathOverflow via web search; OEIS (5 queries).
+Not readable on 2026-12-02 (host not resolvable from the session): erdosproblems.com, erdosproblemaday.com,
+zbmath.org, web.mat.upc.edu (Ball), epub.uni-bayreuth.de, emis.univie.ac.at (BBW PDF), figshare, OpenAlex,
+StackExchange API, math.elte.hu. No archive or mirror was used.
+Not done: Google Scholar / MathSciNet / Springer full text, Lean Zulip, cited-by searches for Erdős–Silverman–Stein
+and Illés–Pisinger; code search covers default branches only and may lag.
 
 ## What would be new (as far as these searches go)
 - deciding c(PG(2,13)) (and 17, 19);
 - deciding the minimum size of a cap-4 blocking set of PG(2,11) (19, 20 or 21);
 - the (k,s) reduction (t4 ≥ 29 four-secants, normalise at a point on the most 4-secants): not in any script or
   report found; the counting itself is elementary, present it as a method.
+- **Not new:** s ≥ 22 for cap-4 sets of PG(2,13) (Blokhuis 1994 + BBW 2003, also in proof-by-gacha); s ≥ 19 for
+  PG(2,11). Cite them; the gen_cube cases they exclude (q=13 s=20, 21; q=11 s=18) are sanity checks only.
+- Before any such claim: read the erdosproblems.com #1159 forum thread and the erdosproblemaday report by hand,
+  and read Hamed's PG(2,17) (k,4)-arc tables.
