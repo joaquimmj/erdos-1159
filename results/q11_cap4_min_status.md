@@ -42,3 +42,11 @@ A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model acc
 | 4-20-10 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 4-19-7 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 4-20-7 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+
+## Second split `--p0` (ENCODING.md §10), workflow `p0batch.yml`
+Each k-s-t subcase is split into C(9, k−2) subsets M; per-subset results (verdict, drat-trim line, sha256 of
+CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when every subset is s VERIFIED.
+
+| subcase | subsets | verified UNSAT | run |
+|---|---|---|---|
+| 6-19-2 | 126 | 126 (pipeline test; 6-19-2 was already verified unsplit) | [46785028037](https://github.com/joaquimmj/erdos-1159/actions/runs/46785028037) |
