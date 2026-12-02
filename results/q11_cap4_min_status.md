@@ -56,3 +56,4 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 | 5-19-5 | 84 | **84, subcase decided UNSAT** (solve 27,232 s, check 29,296 s in total; max 509 s per subset) | [46814103316](https://github.com/joaquimmj/erdos-1159/actions/runs/46814103316) |
 | 5-19-7 | 84 | **84, subcase decided UNSAT** (solve 27,225 s, check 29,084 s in total; max 537 s per subset) | [46814113638](https://github.com/joaquimmj/erdos-1159/actions/runs/46814113638) |
 | 5-19-10 | 84 | **84, subcase decided UNSAT** (solve 25,582 s, check 27,259 s in total; max 451 s per subset) | [46814123970](https://github.com/joaquimmj/erdos-1159/actions/runs/46814123970) |
+| 5-20-2 | 84 | 2 (76 no verdict at 3,600 s per subset; 6 not reached before the 355 min job limit). Not decided: (5,20) needs a finer split (`--l2`). 5-20-3/5/7/10 runs cancelled. | [46814187932](https://github.com/joaquimmj/erdos-1159/actions/runs/46814187932) |
