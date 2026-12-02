@@ -19,7 +19,7 @@ A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model acc
 | 5-18-2 | UNSAT | 3,008 s | **s VERIFIED** (3,925 s) | 26f765c2d1b520ce0962f3079bbfea3c39a9dece14badcb9ee93715659b2ec8a / baf1e079ccc4c8a37336734cfb1e95d86a712c46b54fa1da4b0410a663ca23e6 | [46679985799](https://github.com/joaquimmj/erdos-1159/actions/runs/46679985799) |
 | 4-19-2 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 4-20-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
-| 5-19-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 5-19-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199; decided by `--p0`, see below |
 | 6-20-5 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 5-19-2 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 4-19-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
@@ -50,3 +50,4 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 | subcase | subsets | verified UNSAT | run |
 |---|---|---|---|
 | 6-19-2 | 126 | 126 (pipeline test; 6-19-2 was already verified unsplit) | [46785028037](https://github.com/joaquimmj/erdos-1159/actions/runs/46785028037) |
+| 5-19-3 | 84 | **84, subcase decided UNSAT** (solve 30,966 s, check 33,331 s in total; max 519 s per subset) | [46785044048](https://github.com/joaquimmj/erdos-1159/actions/runs/46785044048) |
