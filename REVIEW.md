@@ -139,3 +139,11 @@ q=11 (5,18), t = 10 (the whole subcase: solver UNSAT in 3,079 s on a GitHub runn
 random: Z = {1,4,7} UNSAT in 422 s (drat-trim s VERIFIED); {1,3,4}, {1,4,5}, {1,7,10}, {3,5,8}, {4,8,9}, {5,6,9},
 {5,8,10}: no verdict at 600 s. So fixing S ∩ L2 does **not** make the subcases easy: 120 subcases of ≥ 600 s each
 cost far more than the unsplit subcase. The `--l2` split is kept (it is sound and tested) but not used.
+
+## `--p0` split calibration (2026-12-02, local, CaDiCaL without proof, `--drop pt,t4`)
+ENCODING.md §10: fix which lines y = μx (μ ∈ {2..p−1}) through P0 are 4-secants. `test_cube.py` passes with the
+new exhaustiveness assert (each of the 72 normalisations of the q = 11 and q = 7 sets lies in exactly one subset).
+- (6,19), t = 2: unsplit 227 s. Split into 126 subsets: all UNSAT, 99 s in total, at most 3.8 s each.
+- (5,19), t = 3: unsplit no verdict at 16,200 s on Actions. Split into 84 subsets: all UNSAT, about 21,400 s in
+  total, at most 365 s each.
+These are solver verdicts without proofs (calibration only); verified results come from `p0batch.yml`.

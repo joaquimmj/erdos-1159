@@ -1,0 +1,101 @@
+name: p0-batch
+# One --l1 subcase k-s-t, split by --p0 (ENCODING.md §10) into C(p-2, k-2) subsets M of {2..p-1}.
+# The subsets are dealt round-robin into "chunks" jobs; each job runs its subsets nproc at a time:
+# solve with DRAT proof, drat-trim, sha256 of CNF and proof, one result line per subset (results.tsv).
+# A subset counts as decided only with "s VERIFIED" (UNSAT) or a model accepted by verify.py (SAT).
+on:
+  workflow_dispatch:
+    inputs:
+      p:
+        description: "prime order"
+        default: "11"
+      case:
+        description: "k-s-t (one --l1 subcase)"
+        required: true
+      chunks:
+        description: "number of jobs to spread the subsets over"
+        default: "4"
+      only:
+        description: "subsets to run, e.g. '2.3.4 5.6.7' (empty = all)"
+        default: ""
+      solve_cap:
+        description: "seconds per subset for the solver"
+        default: "3600"
+      check_cap:
+        description: "seconds per subset for drat-trim"
+        default: "7200"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json
+          n = int("${{ inputs.chunks }}")
+          print("matrix=" + json.dumps({"chunk": list(range(n))}))
+          EOF
+
+  solve:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build solver and drat-trim
+        run: |
+          git clone --depth 1 https://github.com/arminbiere/cadical.git solver
+          (cd solver && ./configure && make -j4)
+          git clone --depth 1 https://github.com/marijnheule/drat-trim.git
+          (cd drat-trim && gcc -std=gnu99 -O2 -o drat-trim drat-trim.c)  # its Makefile uses -std=c99, rejected by recent gcc
+      - name: Run subsets
+        run: |
+          IFS=- read k s t <<< "${{ inputs.case }}"
+          python3 - "$k" > subsets.txt <<'EOF'
+          import itertools, sys
+          p, k = int("${{ inputs.p }}"), int(sys.argv[1])
+          only = "${{ inputs.only }}".split()
+          allm = [".".join(map(str, m)) for m in itertools.combinations(range(2, p), k - 2)]
+          assert all(m in allm for m in only), "unknown subset in 'only'"
+          todo = only or allm
+          for i, m in enumerate(todo):
+              if i % int("${{ inputs.chunks }}") == ${{ matrix.chunk }}:
+                  print(m)
+          EOF
+          echo "$(wc -l < subsets.txt) subsets in this chunk ($(nproc) cores)"
+          export P=${{ inputs.p }} K=$k S=$s T=$t SC=${{ inputs.solve_cap }} CC=${{ inputs.check_cap }}
+          one() {
+            m=$1; d=w/$m; mkdir -p $d
+            python3 src/gen_cube.py $P $K $S --drop pt,t4 --l1 $T --p0 ${m//./,} > $d/cube.cnf
+            a=$(date +%s); timeout $SC solver/build/cadical $d/cube.cnf $d/proof.drat > $d/solver.log; b=$(date +%s)
+            v=$(grep -m1 '^s ' $d/solver.log); v=${v#s }; chk="-"; hc="-"; hp="-"; ct=0
+            if [ "$v" = UNSATISFIABLE ]; then
+              c=$(date +%s)
+              chk=$(timeout $CC drat-trim/drat-trim $d/cube.cnf $d/proof.drat -t $((CC-10)) | tr -d '\r' | grep -m1 -E '^s (VERIFIED|NOT VERIFIED)|TIMEOUT')
+              ct=$(( $(date +%s) - c )); chk=${chk:-"no check line (timeout)"}
+              hc=$(sha256sum < $d/cube.cnf | cut -c1-64); hp=$(sha256sum < $d/proof.drat | cut -c1-64)
+            elif [ "$v" = SATISFIABLE ]; then
+              python3 src/extract_model.py $P $d/solver.log > $d/model.txt
+              chk=$(python3 src/verify.py $d/model.txt $P 4 | tr '\n' ' ')
+              cp $d/model.txt model_$m.txt
+            fi
+            rm -f $d/proof.drat $d/cube.cnf
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$m" "${v:-NO VERDICT}" "$((b-a))" "$chk" "$ct" "$hc" "$hp"
+          }
+          export -f one
+          xargs -P "$(nproc)" -I{} bash -c 'one {}' < subsets.txt | tee results.tsv
+          echo "== summary: $(grep -c $'\ts VERIFIED\t' results.tsv) verified UNSAT of $(wc -l < subsets.txt)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p0-q${{ inputs.p }}-${{ inputs.case }}-chunk${{ matrix.chunk }}
+          path: |
+            results.tsv
+            model_*.txt
+          if-no-files-found: ignore
