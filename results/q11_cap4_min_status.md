@@ -52,7 +52,7 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 |---|---|---|---|
 | 6-19-2 | 126 | 126 (pipeline test; 6-19-2 was already verified unsplit) | [46785028037](https://github.com/joaquimmj/erdos-1159/actions/runs/46785028037) |
 | 5-19-3 | 84 | **84, subcase decided UNSAT** (solve 30,966 s, check 33,331 s in total; max 519 s per subset) | [46785044048](https://github.com/joaquimmj/erdos-1159/actions/runs/46785044048) |
-| 5-19-2 | 84 | **84, subcase decided UNSAT** (solve 25824 s, check 28264 s in total; max 474 s per subset) | [46814092580](https://github.com/joaquimmj/erdos-1159/actions/runs/46814092580) |
-| 5-19-5 | 84 | **84, subcase decided UNSAT** (solve 27232 s, check 29296 s in total; max 509 s per subset) | [46814103316](https://github.com/joaquimmj/erdos-1159/actions/runs/46814103316) |
-| 5-19-7 | 84 | **84, subcase decided UNSAT** (solve 27225 s, check 29084 s in total; max 537 s per subset) | [46814113638](https://github.com/joaquimmj/erdos-1159/actions/runs/46814113638) |
-| 5-19-10 | 84 | **84, subcase decided UNSAT** (solve 25582 s, check 27259 s in total; max 451 s per subset) | [46814123970](https://github.com/joaquimmj/erdos-1159/actions/runs/46814123970) |
+| 5-19-2 | 84 | **84, subcase decided UNSAT** (solve 25,824 s, check 28,264 s in total; max 474 s per subset) | [46814092580](https://github.com/joaquimmj/erdos-1159/actions/runs/46814092580) |
+| 5-19-5 | 84 | **84, subcase decided UNSAT** (solve 27,232 s, check 29,296 s in total; max 509 s per subset) | [46814103316](https://github.com/joaquimmj/erdos-1159/actions/runs/46814103316) |
+| 5-19-7 | 84 | **84, subcase decided UNSAT** (solve 27,225 s, check 29,084 s in total; max 537 s per subset) | [46814113638](https://github.com/joaquimmj/erdos-1159/actions/runs/46814113638) |
+| 5-19-10 | 84 | **84, subcase decided UNSAT** (solve 25,582 s, check 27,259 s in total; max 451 s per subset) | [46814123970](https://github.com/joaquimmj/erdos-1159/actions/runs/46814123970) |
