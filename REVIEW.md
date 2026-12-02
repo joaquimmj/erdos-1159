@@ -147,3 +147,11 @@ new exhaustiveness assert (each of the 72 normalisations of the q = 11 and q = 7
 - (5,19), t = 3: unsplit no verdict at 16,200 s on Actions. Split into 84 subsets: all UNSAT, about 21,400 s in
   total, at most 365 s each.
 These are solver verdicts without proofs (calibration only); verified results come from `p0batch.yml`.
+
+## k = 4: `--p0` alone is not enough, `--p0` + `--l2` is (2026-12-02)
+- On Actions (run 46814041194), 4-19-2 split by `--p0` only (36 subsets M): the 27 subsets that finished all had no
+  verdict at 3,600 s each. The k = 4 runs were cancelled.
+- Local, 4-19-2 with M = {2,3}, adding `--l2 Z` (ENCODING.md §9) for 9 random Z of the 120: all 9 UNSAT (no proof),
+  68–102 s each. One item (Z = {1,4,7}) run through the workflow script locally: UNSAT in 51 s, drat-trim
+  s VERIFIED in 50 s.
+`p0batch.yml` input `l2=yes` runs the items M/Z (36 × 120 = 4,320 per k = 4 subcase).
