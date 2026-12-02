@@ -6,6 +6,7 @@ A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model acc
 
 - (6,19): UNSAT, drat-trim s VERIFIED (local, unsplit, 2,544 s; and again split by `--l1`, 5/5 subcases VERIFIED). See REVIEW.md.
 - (5,18): UNSAT, all 5 `--l1` subcases (t = 2, 3, 5, 7, 10) drat-trim s VERIFIED (table below).
+- (5,19): UNSAT, all 5 `--l1` subcases decided by the `--p0` split, every subset drat-trim s VERIFIED (tables below).
 - The other six: split with `--l1` (ENCODING.md §8), t ∈ {2, 3, 5, 7, 10}, run
   [46629480199](https://github.com/joaquimmj/erdos-1159/actions/runs/46629480199) (CaDiCaL, `--drop pt,t4`,
   16,200 s solver cap, 3,600 s drat-trim cap). Later runs use 10,800 s + 9,000 s.
@@ -21,13 +22,13 @@ A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model acc
 | 4-20-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 5-19-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199; decided by `--p0`, see below |
 | 6-20-5 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
-| 5-19-2 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 5-19-2 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199; decided by `--p0`, see below |
 | 4-19-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 6-20-10 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
-| 5-19-7 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 5-19-7 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199; decided by `--p0`, see below |
 | 5-20-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 6-20-3 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
-| 5-19-10 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 5-19-10 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199; decided by `--p0`, see below |
 | 5-20-7 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 4-20-2 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 5-20-2 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
@@ -38,7 +39,7 @@ A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model acc
 | 4-19-10 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 6-20-2 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 4-20-5 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
-| 5-19-5 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
+| 5-19-5 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199; decided by `--p0`, see below |
 | 4-20-10 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 4-19-7 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
 | 4-20-7 | no verdict (solver timeout) | 16,200 s | — | — | 46629480199 |
@@ -51,3 +52,7 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 |---|---|---|---|
 | 6-19-2 | 126 | 126 (pipeline test; 6-19-2 was already verified unsplit) | [46785028037](https://github.com/joaquimmj/erdos-1159/actions/runs/46785028037) |
 | 5-19-3 | 84 | **84, subcase decided UNSAT** (solve 30,966 s, check 33,331 s in total; max 519 s per subset) | [46785044048](https://github.com/joaquimmj/erdos-1159/actions/runs/46785044048) |
+| 5-19-2 | 84 | **84, subcase decided UNSAT** (solve 25824 s, check 28264 s in total; max 474 s per subset) | [46814092580](https://github.com/joaquimmj/erdos-1159/actions/runs/46814092580) |
+| 5-19-5 | 84 | **84, subcase decided UNSAT** (solve 27232 s, check 29296 s in total; max 509 s per subset) | [46814103316](https://github.com/joaquimmj/erdos-1159/actions/runs/46814103316) |
+| 5-19-7 | 84 | **84, subcase decided UNSAT** (solve 27225 s, check 29084 s in total; max 537 s per subset) | [46814113638](https://github.com/joaquimmj/erdos-1159/actions/runs/46814113638) |
+| 5-19-10 | 84 | **84, subcase decided UNSAT** (solve 25582 s, check 27259 s in total; max 451 s per subset) | [46814123970](https://github.com/joaquimmj/erdos-1159/actions/runs/46814123970) |
