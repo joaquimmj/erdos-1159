@@ -76,9 +76,16 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 |---|---|---|---|
 | 4-19-2 | 4,320 | 3,390 so far, none failed (930 not reached before the 355 min job limit; rerun [47077550660](https://github.com/joaquimmj/erdos-1159/actions/runs/47077550660)) | [46979359950](https://github.com/joaquimmj/erdos-1159/actions/runs/46979359950) |
 | 4-19-3 | 4,320 | 3,484 so far, none failed (836 not reached before the 355 min job limit; rerun [47090367031](https://github.com/joaquimmj/erdos-1159/actions/runs/47090367031)) | [46979375610](https://github.com/joaquimmj/erdos-1159/actions/runs/46979375610) |
+| 4-19-5 | 4,320 | 3,403 so far, none failed (917 not reached before the 355 min job limit; rerun [47146001349](https://github.com/joaquimmj/erdos-1159/actions/runs/47146001349)) | [46979391147](https://github.com/joaquimmj/erdos-1159/actions/runs/46979391147) |
 
 ## (5,20) with `--p0` + `--l2` (items M/Z, 84 × 120 = 10,080 per subcase)
 - Calibration, 40 sampled items of 5-20-2 ([46990799833](https://github.com/joaquimmj/erdos-1159/actions/runs/46990799833)):
   40/40 drat-trim s VERIFIED; solve median 45 s, mean 129 s, max 1,603 s; check mean 105 s
   (`results/q11_p0/calibration/5-20-2-l2sample.tsv`). A sample decides nothing by itself.
 - Full 5-20-2: run [47098873470](https://github.com/joaquimmj/erdos-1159/actions/runs/47098873470) (32 jobs, 3,600 s solve and check caps).
+
+## (4,20) with `--p0` + `--l2` (items M/Z, 36 × 120 = 4,320 per subcase)
+- Calibration, 40 sampled items of 4-20-2 ([46990830903](https://github.com/joaquimmj/erdos-1159/actions/runs/46990830903)):
+  40/40 drat-trim s VERIFIED; solve mean 849 s, max 1,589 s; check mean 929 s
+  (`results/q11_p0/calibration/4-20-2-l2sample.tsv`). A sample decides nothing by itself.
+- Estimated cost of all of (4,20) this way: about 10,000 CPU-hours (21,600 items). Not started.
