@@ -40,7 +40,7 @@ is $\PG(2,13)$, where $c\in\{4,5\}$. We report partial
 results towards deciding $c(\PG(2,13))$ and the related question of the minimum size of a cap-$4$ blocking set of
 $\PG(2,11)$ (known to be $19$, $20$ or $21$).
 (i) Line-pair double-counting equations, with exact Farkas certificates, together with a short proof by hand for
-$22$ points, show that a minimal cap-$4$ blocking set of $\PG(2,13)$ has between $23$ and $34$ points and falls into
+the case $(k,s)=(7,22)$, show that a minimal cap-$4$ blocking set of $\PG(2,13)$ has between $23$ and $34$ points and falls into
 one of $26$ explicit cases. (Part of this range was known: $s\ge21$ is Blokhuis' theorem~\cite{Blo94}; $s=21$ is
 reported to be excluded by the classification of Blokhuis, Brouwer and Wilbrink~\cite{BBW03}, not confirmed by us
 from the paper; \cite{gacha} contains an unreviewed argument excluding $s=36,37$. Our proof uses none of these.)
@@ -65,12 +65,13 @@ $\Pi$ a \emph{cap-$C$ blocking set} if
 and let $c(\Pi)$ be the least $C$ for which one exists. The problem asks whether $c(\Pi)$ is bounded over all
 finite projective planes; it is open in the sources we found. Erdős, Silverman and Stein~\cite{ESS83} gave a bound of
 order $\log q$ for planes of order $q$; a Lean-verified universal bound $\lceil e\ln q-\tfrac12\ln\ln q+64\rceil$ is
-in~\cite{heinz}. Related constructions are in~\cite{AGY} (unions of curves) and~\cite{tp1337} (translation planes,
+in~\cite{heinz} (not checked by us). Related constructions are in~\cite{AGY} (unions of curves) and~\cite{tp1337} (translation planes,
 not prime $q$).
 
 \paragraph{Known values.} By a counting argument, no plane of order $q\ge5$ has a cap-$3$ blocking set
-(Bruen--Fisher~\cite{BF74}, Thm.~6(iv); see Proposition~\ref{prop:quad}), so $c\ge4$ there; for $q\le4$ the value
-$c=3$ is recorded in~\cite{pw} and~\cite{quantavane} (for $q=2$ a line, which is our own remark; for $q=4$ a Baer subplane, a classical
+(Bruen--Fisher~\cite{BF74}, Thm.~6(iv); see Proposition~\ref{prop:quad}), so $c\ge4$ there; with $C=2$ the same proposition gives $c\ge3$ for every $q\ge2$ (the discriminant
+$-4q^2+4q+1$ is negative). For $q\le4$ the value
+$c=3$ is recorded in~\cite{pw} and~\cite{quantavane} (for $q=2$ a line, as noted in~\cite{quantavane}; for $q=4$ a Baer subplane, a classical
 fact attributed to R.~H.~Bruck (1955) in~\cite{quantavane}). A Baer subplane of $\PG(2,9)$ is a cap-$4$ set, and Bruen and
 Fisher's construction~\cite{BF74} gives cap $4$ in $\PG(2,3^r)$ (both as recorded in~\cite{quantavane}, which takes the Bruen--Fisher statement from Szőnyi's 1992 survey; the
 Asgarli--Ghioca--Yip quotation in the literature search of~\cite{pw} states $k\le5$ for that construction, with
@@ -89,14 +90,14 @@ $7$ & $4$ & \cite{IP97}, \cite{pw}, \cite{plasma}, \cite{quantavane} \\
 $8, 9$ & $4$ & \cite{IP97}, \cite{quantavane}; $q=9$ also Bruen--Fisher~\cite{BF74} and a Baer subplane \\
 $11$ & $4$ & Klein's configuration~\cite{Klein1879}, \cite{IP97}, \cite{pw}, \cite{plasma}, \cite{quantavane} \\
 $16$ & $4$ & \cite{quantavane} (later than the record $\{4,5\}$ in~\cite{pw}, README, item~7) \\
-$13$ & $\{4,5\}$ & \cite{IP97} ($24$ points), \cite{BBW03} ($21$ points; set as given in~\cite{dvgyl}, cap-$5$ spectrum recomputed by us from it) \\
-$17, 19$ & $\{4,5\}$ & \cite{IP97}; earlier attempts in~\cite{pw} (no verdict); independent sets in \texttt{results/q17\_cap5.txt},
-\texttt{results/q19\_cap5.txt} of~\cite{repo} (exact check by \texttt{src/verify.py}) \\
+$13$ & $\{4,5\}$ & \cite{IP97} ($24$ points), \cite{BBW03} ($21$ points; set as given in~\cite{dvgyl}, cap-$5$ spectrum as recorded in \texttt{PRIOR\_ART.md}) \\
+$17, 19$ & $\{4,5\}$ & \cite{IP97} (as recorded in~\cite{pw}, README, item~7); earlier attempts in~\cite{pw} (no verdict); independent sets in \texttt{results/q17\_cap5.txt},
+\texttt{results/q19\_cap5.txt} of~\cite{repo} ($44$ and $50$ points, spectra $t_1,\dots,t_5$ $92,84,44,35,52$ and $123,77,66,50,65$, recomputed by \texttt{src/verify.py}; its output is not archived) \\
 $23, 29$ & $\{4,5\}$ & reported in~\cite{plasma}; sets not seen or re-checked by us \\
 \bottomrule
 \end{tabular}
 \end{center}
-For $q=11$ the cap-$4$ set is Klein's $(21_4)$ configuration~\cite{Klein1879}; Illés and Pisinger~\cite{IP97}
+For $q=11$ the known cap-$4$ set is Klein's $(21_4)$ configuration~\cite{Klein1879}; Illés and Pisinger~\cite{IP97}
 found and posted a $21$-point set (possibly already in~\cite{BI93}, which we have not read), and the identification of that set with Klein's configuration, with stabiliser
 $\mathrm{PSL}(2,7)$ of order $168$, is due to~\cite{pw} (README, items 2--3), who report that they did not find it in
 print. Sources and the dated search log are in
@@ -104,7 +105,7 @@ print. Sources and the dated search log are in
 
 \paragraph{Earlier computational work.} We build on and credit: the cube-and-conquer campaign on $q=13$ of the
 \texttt{pw/erdosproblemaday-verification} repository~\cite{pw} (six cubes, three UNSAT by the size floor and three
-without a verdict after $6$ hours of CaDiCaL; orbit-union CP-SAT models for many subgroups; the analogous cubes for
+without a verdict at a $6$-hour cap of CaDiCaL; orbit-union CP-SAT models for many subgroups; the analogous cubes for
 the minimum size at $q=11$, three of them UNSAT by the size floor, with DRAT proofs); the CNF and orbit encodings and the exact values of~\cite{quantavane}; the Lean proof
 of~\cite{dvgyl} for the Singer subgroup of order $3$ of $\PGL(3,13)$; the bounds collected by~\cite{plasma}; and the
 SAT and pseudo-Boolean trials of~\cite{gacha}, which ended without verdicts.
@@ -123,9 +124,9 @@ $\{19,20,21\}$~\cite{pw}.
 item & result & evidence \\
 \midrule
 Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certificates + proof by hand (case $7$-$22$) \\
-Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; only the involution class (class~$0$) depends on the lex-leader clauses \\
+Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $20$ or $21$ & computer-assisted: certificates + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
-(Q1) & open & no run in progress; round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict (\S\ref{sec:status}) \\
+(Q1) & open & no further $q=13$ run is recorded; round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict (\S\ref{sec:status}) \\
 (Q2) & open & subcase $t=2$ of $(5,20)$ launched (run 47098873470); no result recorded as of 3 December 2026 (\S\ref{sec:status}) \\
 \bottomrule
 \end{tabular}
@@ -174,14 +175,16 @@ Every minimal cap-$4$ blocking set is in exactly one case. If $S$ is in case $(k
 $P\in S$ with $v_4(P)=k$. The $k$ four-secants through $P$ carry $3k$ further points of $S$, so $1+3k\le s$.
 Moreover $P$ lies on a tangent (minimality), and the remaining $q-k$ lines through $P$ carry at most $2$ further
 points each, so $s\le 1+3k+2(q-k)$. The pairs $(k,s)$ with $1+3k\le s\le 1+3k+2(q-k)$ for which some nonnegative
-integer solution $t$ of Lemma~\ref{lem:std} has $4t_4\le ks$ are listed by \texttt{src/gen\_cube.py q --list}.
+integer solution $t$ of Lemma~\ref{lem:std} with $t_i=0$ for $i\notin\{1,2,3,4\}$ (blocking, cap $4$) has
+$4t_4\le ks$ are listed by \texttt{src/gen\_cube.py q --list}.
 
 For $q=13$ there are $37$ cases, with $20\le s\le37$ and $k\in\{6,\dots,12\}$. Indeed, eliminating $t_1$ and $t_3$
 from Lemma~\ref{lem:std} (with $t_i=0$ for $i\notin\{1,2,3,4\}$) gives
 \[ t_2 = 3t_4-\bigl(s^2-(3q+4)s+3N\bigr), \qquad\text{so}\qquad t_4\ \ge\ \Bigl\lceil \tfrac{s^2-43s+549}{3}\Bigr\rceil
 \quad (q=13), \]
-which is $30$ at $s=20$, at least $29$ for every $s$, and $109$ at $s=37$. Then $k\ge 4t_4/s$ gives $k\ge6$ for each
-$s\in[20,37]$, and $1+3k\le s\le 37$ gives $k\le 12$.
+which is $30$ at $s=20$, at least $29$ for every $s$, and $109$ at $s=37$. Then $k\ge 4t_4/s$, with the bound on
+$t_4$ for each value of $s$ (the uniform bound $29$ is not enough), gives $k\ge6$ for each $s\in[20,37]$ (checked
+for $s=20,\dots,37$), and $1+3k\le s\le 37$ gives $k\le 12$.
 
 \section{Line-pair equations and Farkas certificates}\label{sec:count}
 
@@ -220,9 +223,12 @@ $g_\tau=[b=1,\ v_4=k]$. A \emph{Farkas certificate} is a pair $(y,z)$ with $y\in
 If $x\ge0$ satisfied $Mx=r$ and $g\cdot x\ge1$, then
 $0\ge\sum_\tau x_\tau\bigl((M^{\top}y)_\tau+zg_\tau\bigr)=y\cdot r+z\,(g\cdot x)\ge y\cdot r+z>0$, a contradiction.
 So a certificate proves that the \emph{real} relaxation is infeasible, hence that no set $S$ with these $(s,t)$ (in
-this case) exists. Certificates that do not use the case have $z=0$ and keep all types. A case is excluded when
+this case) exists. Certificates that do not use the case have $z=0$ and keep all types (all such certificates in
+\texttt{certs\_p11.json} and \texttt{certs\_p13.json} have $z=0$, checked; neither checker tests this). A case is excluded when
 every solution $t$ with $4t_4\le ks$ is excluded by a certificate. These equations are the classical standard
-equations of finite geometry~\cite{Hir98}, used dually here. Without (E2) every system is feasible, as recorded in \texttt{results/counting/NOTE.md}; this is
+equations of finite geometry~\cite{Hir}, used dually here; \texttt{results/counting/NOTE.md} records
+their use for $(k;n)$-arcs by Hamed and Hirschfeld (it does not say which work; the works of
+these authors listed in \texttt{PRIOR\_ART.md} are~\cite{HH21,Ham}, not read by us). Without (E2) every system is feasible, as recorded in \texttt{results/counting/NOTE.md}; this is
 an observation from the runs, not a proof.
 
 \begin{theorem}[exact certificates and a proof by hand]\label{thm:count13}
@@ -234,7 +240,7 @@ $9$-$30$, $8$-$31$, $9$-$31$, $10$-$31$, $9$-$32$, $10$-$32$, $10$-$33$, $11$-$3
 \texttt{results/counting/NOTE.md}, \S3.
 \end{theorem}
 \begin{proof}
-The $10$ excluded cases other than $7$-$22$ follow from $67$ exact Farkas certificates in \texttt{results/counting/certs\_p13.json}, checked in
+The $10$ excluded cases other than $7$-$22$ follow from certificates among the $67$ exact Farkas certificates in \texttt{results/counting/certs\_p13.json}, checked in
 rational arithmetic by \texttt{results/counting/verify\_certs.py 13}. The certificates also leave only
 $t_4=29$ in case $7$-$22$. For that case Lemma~\ref{lem:std} gives $t=(135,0,19,29)$, so there are no $2$-secants.
 
@@ -243,12 +249,15 @@ $A=(7,0,0,7)$, $B=(6,0,3,5)$, $G=(5,0,6,3)$, $D=(4,0,9,1)$. For $P\notin S$, $2v
 four-secants (types $(10,0,4,0)$ and $(11,0,1,2)$).
 
 \emph{Counts.} With $\alpha,\beta,\gamma,\delta$ points of types $A,B,G,D$ and $u,w$ outside points of the two
-outside types, (E1) gives $w=145$, $u=16$, $7\alpha+5\beta+3\gamma+\delta=116$, $3\beta+6\gamma+9\delta=57$, and (E2)
+outside types, (E1) and the count rows give $w=145$, $u=16$, $7\alpha+5\beta+3\gamma+\delta=116$, $3\beta+6\gamma+9\delta=57$, and (E2)
 gives $21\alpha+10\beta+3\gamma+w=406$, $3\beta+15\gamma+36\delta+6u=171$, $15\beta+18\gamma+9\delta+2w=551$. With
 $\alpha+\beta+\gamma+\delta=22$, the nonnegative real solutions are $\alpha=5-\delta$, $\beta=15+3\delta$,
 $\gamma=2-3\delta$, $0\le\delta\le 2/3$, so the unique nonnegative \emph{integer} solution is $\alpha=5$, $\beta=15$,
 $\gamma=2$, $\delta=0$. (No Farkas certificate can exist for this case, since (E0)--(E2) have the nonnegative
-solutions above, including an integer one; integrality is used only to get $\delta=0$, and the contradiction needs (E3).)
+solutions above, including an integer one; integrality is used only to get $\delta=0$, and the contradiction needs (E3). The whole system of $20$
+equations, not only the rows displayed, holds identically in $\delta$ on this family: the $v_1$ rows
+$\sum v_1=1890$ (of which $135$ inside $S$), $\sum\binom{v_1}{2}=9045$, $\sum v_1v_3=2565$, $\sum v_1v_4=3915$
+hold, and the $v_2$ rows are $0$.)
 
 \emph{Four-secants.} By (E3), on a $4$-secant $\ell$ we have $\sum_{Q\in\ell}v_4(Q)=29+13=42$. Its $10$ outside
 points lie on $\ell$, hence on exactly two $4$-secants, contributing $20$. So the four points of $\ell\cap S$ have
@@ -261,10 +270,9 @@ pairs of $A$-points therefore span $10$ distinct $4$-secants, each through one o
 each $G$-point lies on only $3$ four-secants: at most $6$ lines. \qedhere
 \end{proof}
 
-The case $7$-$22$ argument is a proof by hand, checked by reading, not by machine. Two checks recorded only as
-sentences in \texttt{results/counting/NOTE.md}, \S4, support it without replacing it (no script or output of either
-is in the repository): a brute-force search found the same integer solution of the counting step, and a MILP with
-(E3) (\texttt{level2.py 13 7 22}) finds no solution, a solver verdict, not certified.
+The case $7$-$22$ argument is a proof by hand, checked by reading, not by machine. \texttt{results/counting/NOTE.md}, \S4, also mentions a
+brute-force search and a MILP (\texttt{level2.py 13 7 22}); these are unarchived, with no script in the repository,
+and are not evidence for the result.
 
 \begin{remark}
 Proposition~\ref{prop:quad} with Blokhuis' bound gives $21\le s\le 37$. According to search snippets of the
@@ -279,14 +287,15 @@ and the proof by hand are what give $23\le s\le 34$.
 \texttt{Fraction} arithmetic; it enumerates the admissible types itself and rebuilds every row; it calls
 \texttt{src/gen\_cube.py} (by a path relative to the repository) only to obtain the case list. A second,
 separately written checker, \texttt{results/independent\_checks/counting\_checker/mycheck.py}, enumerates types and
-spectra with different loops, enforces $z\ge0$, recomputes the case list from scratch, and accepts all $67$ ($q=13$)
-and $55$ ($q=11$) certificates, leaving $27$ open cases at $q=13$ before the proof for $7$-$22$. As soundness tests,
-it checks the row identities (E1)--(E2) on $30$ random point sets, and \texttt{sanity.py} in the same directory
-confirms that the cap-$4$ $21$-set of $\PG(2,11)$ in \texttt{results/q11\_cap4.txt} (line spectrum $(84,0,28,21)$,
+spectra with different loops, enforces $z\ge0$ and recomputes the case list from scratch; it is run as
+\texttt{python3 -I mycheck.py 13 ../../counting/certs\_p13.json} (and likewise for $q=11$). As soundness tests,
+it checks the row identities (E1)--(E2) on random point sets, and \texttt{sanity.py} in the same directory
+checks that the cap-$4$ $21$-set of $\PG(2,11)$ in \texttt{results/q11\_cap4.txt} (line spectrum $(84,0,28,21)$,
 $k=4$) is excluded by no certificate, as it must be. That set is already minimal: every point lies on $v_1=4$
-tangents. These tests do not exercise (E3), which is used only in the proof by hand. The outputs of
-\texttt{mycheck.py} and \texttt{sanity.py} are not archived in the repository (only those of \texttt{verify\_certs.py}
-are, in \texttt{results/counting/verify\_out\_p*.txt}); the numbers above are from re-running them.
+tangents. These tests do not exercise (E3), which is used only in the proof by hand. Their outputs are archived
+(\texttt{mycheck\_out\_p13.txt}, \texttt{mycheck\_out\_p11.txt}: all $67$ and $55$ certificates verified, the same
+cases excluded as by \texttt{verify\_certs.py}, row identities hold on $30$ random sets; \texttt{sanity\_out\_klein.txt}:
+the $21$-set is not excluded).
 
 \section{No symmetric cap-4 sets in PG(2,13)}\label{sec:sym}
 
@@ -302,7 +311,7 @@ of order $3$ ($\mathrm{diag}(1,\omega,\omega^2)$, the subgroup of order $3$ of a
 homology); class $4$ of order $7$; classes $5,6$ of order $13$ (elation, regular unipotent); class $7$ of order $61$
 (Singer). The classification is computed from rational canonical forms, with the class equation
 $\sum|GL|/|C_{GL}(A)|=|GL(3,13)|$ as a completeness check, cross-checked against brute force at $q=5$ and against
-closed-form element counts; it was also re-derived by hand.
+closed-form element counts; \texttt{NOTE.md} reports that it was also re-derived by hand.
 
 For each class the CNF has one variable per $\langle g\rangle$-orbit of points and exact constraints
 $1\le|S\cap\ell|\le4$ for one line $\ell$ of each $\langle g\rangle$-orbit of lines (equivalent for
@@ -320,23 +329,30 @@ sample (up to $300$ elements) of the stabiliser of $U$ in the normaliser inside 
 \noindent What is machine-checked here is only the unsatisfiability of each CNF. Not machine-checked: the reduction
 from the theorem to the eight classes (the class list is checked by the class equation, but the argument is by
 hand), the soundness of the lex-leader clauses (a standard argument), and the coverage of the $18$ involution cases
-(asserted in code: the orbit sizes add up to $\sum_{j\le5}\binom{15}{j}=4944$).
+(asserted in code: \texttt{split.py} picks representatives by scanning the subsets and skipping those already in
+an orbit found, so the orbits are pairwise distinct, and their sizes add up to $\sum_{j\le5}\binom{15}{j}=4944$; the separately written \texttt{mine.py} of
+\path{results/independent_checks/sym_involution/} asserts the same sum for its own cases).
 
 \paragraph{Independent re-checks.} The directory \texttt{results/independent\_checks/} of~\cite{repo} holds
 separately written code and its verdicts. (a) \texttt{sym\_odd\_classes\_nolex/}: the seven classes of odd order
 were re-encoded \emph{without any symmetry-breaking clauses}, with one variable per orbit and constraints for each
 of the $183$ lines rather than for each line orbit (for every line,
 ``at least one point'' and ``not all $5$ of any $5$ points''), solved with kissat (classes $1,4,5,6,7$) and CaDiCaL
-(classes $2,3$); all UNSAT, \texttt{s VERIFIED} (\texttt{VERDICTS.txt}, with the sha256 of each CNF). So for the odd
-classes the result does not depend on lex-leader clauses. (b) \texttt{sym\_involution/}: the involution split was
+(classes $2,3$); \texttt{VERDICTS.txt} reports all seven UNSAT with \texttt{s VERIFIED}, with the sha256 of each
+CNF; the final lines of the raw \texttt{drat-trim} outputs (each ending with \texttt{s VERIFIED}) are archived in
+\texttt{drat\_trim\_tails/} (classes $1,4,5,6,7$) and \texttt{res23.txt} (classes $2,3$). The log \texttt{results.txt}
+of \texttt{run.sh} has empty \texttt{drat} fields because the \texttt{grep} in \texttt{run.sh} missed
+\texttt{drat-trim}'s verdict line, and it stops before class $3$; classes $2,3$ were then run with \texttt{enc.py}.
+The proofs themselves are not stored. (b) \texttt{sym\_involution/}: the involution split was
 re-encoded with its own lex-leader clauses over the stabiliser of each case; all $18$ cases UNSAT, \texttt{s
-VERIFIED} (\texttt{results.txt}). Only the involution class therefore depends on lex-leader clauses.
+VERIFIED} (\texttt{results.txt}). So only the involution class depends on lex-leader clauses.
 
 \paragraph{Positive control.} The same pipeline at $q=11$ (\texttt{orbsat.py 11 4}) finds, for the classes of
 order $2$, $3$ and $7$ and for no other class, a $21$-point set accepted by \texttt{verify.py} with line spectrum
 $\{1{:}84,\,3{:}28,\,4{:}21\}$, the spectrum of Klein's configuration; the involution split finds it in exactly one
-case. This is consistent with a stabiliser $\mathrm{PSL}(2,7)$ of order $168$, as identified by~\cite{pw}. We did not
-check here that the sets found are projectively equivalent to Klein's set.
+case. This is consistent with a stabiliser $\mathrm{PSL}(2,7)$ of order $168$, as identified by~\cite{pw}. The models are \texttt{g00\_r2.model.txt}, \texttt{g01\_r3.model.txt}, \texttt{g04\_r7.model.txt}
+in \path{results/q13_symmetric/} (check with \texttt{python3 src/verify.py <file> 11 4}; spectra also in
+\texttt{run\_q11\_c4.jsonl}). We did not check here that the sets found are projectively equivalent to Klein's set.
 
 \begin{remark}[relation to earlier work]\label{rem:earlier}
 The orbit-union CP-SAT runs of~\cite{pw} (\texttt{orbitzoo/orbitzoo\_q13.log}, no proofs) report infeasibility for
@@ -384,6 +400,8 @@ pointwise (hence $Q_1$), and fixes $L_0$ and $M_1$ as sets.
 (6) $S\cap L_1$ consists of $P_0$, $Q_1$ and two points $(1,0,t)$, $(1,0,t')$ with $t,t'\ne0$. The map
 $\mathrm{diag}(1,1,t^{-1})$ sends $(1,0,t)$ to $R$ and fixes $P_0$, $Q_1$, and the lines $L_0$, $L_1$, $M_1$, $L_2$ (as sets).
 \end{proof}
+The proof does not use that $q$ is prime ($\PGL(3,q)$ is flag-transitive for every $q$); primality is used only
+for $\PGL(3,q)=\mathrm{P\Gamma L}(3,q)$ in Theorem~\ref{thm:sym}.
 
 All cases used below have $k\ge4$. In the normal form the other points of $L_0$ and of $M_1$ are not in $S$
 (tangents). The line $L_2$ consists of $P_0$ and the points $(1,1,z)$, $z\in\F_q$; the point $(1,1,0)$ lies on the
@@ -398,10 +416,10 @@ $t_4$. These are consequences of the case definition, and omitting them only enl
 the reduced CNF still proves the case. \emph{All verified runs reported below used \texttt{--drop pt,t4}}: the
 per-point bounds and the $t_4$ window were not in the solved CNFs.
 
-\paragraph{Splits.} Our cases $(k,s)$ refine the cube split of~\cite{pw}: their open cubes $(2,2)$ and $(3,2)$
-contain no solution normalised at a point maximising $v_4$ (at $q=13$ every case has $k\ge6$, so that point lies
-on at least two $4$-secants and falls in their cube $(3,3)$), and their cube $(3,3)$ is what our cases split further
-(\texttt{ENCODING.md} \S7). Each split below is a disjunction covering its case (\texttt{ENCODING.md} \S\S8--10).
+\paragraph{Splits.} (Remark, not used in any result here: our cases $(k,s)$ refine the cube split of~\cite{pw};
+with their choice of $P_0$ and lines, their open cubes $(2,2)$ and $(3,2)$ contain no solution normalised at a point
+maximising $v_4$, since at $q=13$ every case has $k\ge6$, so that point lies on at least two $4$-secants and falls in
+their cube $(3,3)$, which our cases split further; \texttt{ENCODING.md} \S7.) Each split below is a disjunction covering its case (\texttt{ENCODING.md} \S\S8--10).
 (\emph{$L_1$}) By Lemma~\ref{lem:norm}, $S\cap L_1=\{P_0,Q_1,R,(1,0,t)\}$ for exactly one $t\notin\{0,1\}$. The map
 $\mathrm{diag}(1,1,1/t)$ maps a solution of subcase $t$ to one of subcase $1/t$ and fixes the rest of the normal
 form, so one $t$ per pair $\{t,1/t\}$ suffices: $t\in\{2,3,5,7,10\}$ for $q=11$ and $\{2,3,4,5,6,12\}$ for $q=13$.
@@ -416,10 +434,12 @@ representative $t$.
 $k=4$ sets only (the $21$-set of $\PG(2,11)$ and \texttt{results/q7\_cap4.txt}, $s=16$), with a restricted sample (one
 $P_0$, one $L_0$, one tangent $M_1$ at each $Q_1$; $72$ normalisations for each of the two sets).
 \texttt{test\_combined} draws a random sample (up to $150$ at $q=11$, $200$ at $q=7$) from all admissible
-normalisations of these sets and of the $\PG(2,7)$ sets with $k=5,6$ in \texttt{results/test\_sets/}, maps each to the
+normalisations of these sets and of the $\PG(2,7)$ sets with $k=5,6$ in \texttt{results/test\_sets/} (cap-$4$
+blocking sets; three of the four, $s=17,19,20$, are not minimal, having points on no tangent, so they lie outside
+the hypothesis of Lemma~\ref{lem:norm} and their $k$ is just the maximum of $v_4$), maps each to the
 representative $t$, and checks that the image satisfies its own combined $(t,M,Z)$ CNF as it is run; it does not check
-exactly-one membership. So the exactly-one check of the $P_0$ split was not run at $k=5$ or $6$. The full suite passed when re-run on 3 December 2026; its output is not archived in the
-repository (\texttt{REVIEW.md} records an earlier run). These tests
+exactly-one membership. So the exactly-one check of the $P_0$ split was not run at $k=5$ or $6$. No output of the full suite is archived in the
+repository; \texttt{REVIEW.md} records that an earlier version passed. These tests
 sample the normalisations; they do not replace the proof of Lemma~\ref{lem:norm}.
 
 \paragraph{Certification.} A subcase counts as decided only with \texttt{drat-trim} \texttt{s VERIFIED} (UNSAT) or a
@@ -437,7 +457,8 @@ of \S\ref{sec:sym}, the unsplit $(6,19)$ run and its $L_1$ split were made local
 A cap-$4$ set of size $\le 20$ contains a minimal one of size $\le20$, and by Proposition~\ref{prop:quad}
 ($s^2-49s+532\le0$ at $q=11$) of size $\ge17$. The cases of \texttt{gen\_cube.py 11 --list} with $17\le s\le 20$ are
 $(5,17)$, $(5,18)$, $(4,19)$, $(5,19)$, $(6,19)$, $(4,20)$, $(5,20)$, $(6,20)$ (no other $k$ occurs: $1+3k\le s\le20$
-gives $k\le6$, and $k\le3$ would need $4t_4\le3s$, which no solution of Lemma~\ref{lem:std} allows in this range). Blokhuis' theorem excludes $s=17$
+gives $k\le6$, and $k\le3$ would need $4t_4\le3s$, which no solution of Lemma~\ref{lem:std} allows in this range; $(4,17)$ and $(4,18)$ are absent because
+$t_4\ge\lceil(s^2-37s+399)/3\rceil$ gives $t_4\ge20>17$ at $s=17$ and $t_4\ge19>18$ at $s=18$, so $4t_4\le4s$ fails). Blokhuis' theorem excludes $s=17$
 (\texttt{ENCODING.md} \S11), but we do not need it, since the certificates below exclude $(5,17)$.
 
 \begin{theorem}[computer-assisted]\label{thm:q11}
@@ -447,21 +468,22 @@ is $21$, Klein's configuration has minimum size.
 \end{theorem}
 \begin{proof}
 Klein's configuration gives the upper bound $21$. The cases $(5,17)$, $(5,18)$, $(4,19)$, $(5,19)$ and $(4,20)$ are
-excluded by the $55$ exact certificates (\texttt{results/counting/certs\_p11.json}, \texttt{verify\_certs.py 11}, and
-the second checker; \texttt{verify\_out\_p11.txt}); these certificates also
+excluded by the $55$ exact certificates (\texttt{results/counting/certs\_p11.json}, checked by \texttt{verify\_certs.py 11};
+output in \texttt{verify\_out\_p11.txt}); these certificates also
 leave $t_4\in\{21,22,23\}$ in
 $(5,20)$. Independently of the certificates, $(5,18)$ and $(5,19)$ are UNSAT with \texttt{s VERIFIED} proofs in
 every subcase. The cases $(6,19)$ and $(6,20)$, which the certificates do not exclude, are UNSAT with \texttt{s
-VERIFIED} proofs in every subcase of the $P_0$ split; $(6,19)$ was verified three times: unsplit, split by $L_1$, and
+VERIFIED} proofs in every $(t,M)$ subcase of the combined $L_1$ and $P_0$ split ($5\times\binom94=630$ CNFs each,
+with one $t$ per pair $\{t,1/t\}$ as justified in \S\ref{sec:sat}); $(6,19)$ was verified three times: unsplit, split by $L_1$, and
 split by $P_0$ (\texttt{results/q11\_cap4\_min\_status.md}); only the $P_0$ split has full hashes, so the other two
 runs are supplementary. Hence no cap-$4$ set has at most $19$ points, and one with
 $20$ points exists if and only if a minimal one in case $(5,20)$ exists.
 \end{proof}
 
 The exclusion of $(5,18)$, i.e.\ of minimal sets of size $3(q+1)/2=18$, was already noted in~\cite{pw} (README,
-item~6) from the structure of blocking sets of that size (``18 is Blokhuis's triangle'', which has a $7$-secant; as stated
-in~\cite{pw}, this rests on a classification of the minimal blocking sets of size $3(p+1)/2$, cf.~\cite{BBW03}, not
-confirmed by us from the paper); \cite{pw} also
+item~6) from the structure of blocking sets of that size (``18 is Blokhuis's triangle'', which has a $7$-secant, in the words
+of~\cite{pw}; we take this to rest on a classification of the minimal blocking sets of size $3(p+1)/2$,
+cf.~\cite{BBW03}, which we have not confirmed from the paper); \cite{pw} also
 proved three of its $q=11$ minimum-size cubes UNSAT by the size floor (with DRAT proofs) and recorded $19\le\min\le21$.
 
 For $(4,19)$, which the certificates already exclude, an independent DRAT check (split by $P_0$ and $L_2$, $4320$
@@ -491,9 +513,12 @@ independently of the search code.
 \item (Q2): case $(5,20)$ of $\PG(2,11)$, split by $L_1$, $P_0$ and $L_2$, has $5\times84\times120=50{,}400$ items. A
 sample of $40$ items of $t=2$ gave a mean of $129$\,s solving and $105$\,s proof checking per item, all \texttt{s
 VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from one sample). Only $t=2$ has been
-launched (run 47098873470, \texttt{results/q11\_cap4\_min\_status.md}); no result is recorded as of 3 December 2026.
+launched with this split (run 47098873470, \texttt{results/q11\_cap4\_min\_status.md}); no result is recorded as of 3 December 2026. Earlier, $t=2$
+was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
+\texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
+cancelled.
 \item (Q1): $26$ cases remain. In an initial round all $37$ cases ran $16{,}200$\,s each with CaDiCaL without a
-verdict, and no $q=13$ run is in progress. We have no measured cost for $q=13$. For comparison, at $q=11$ the case $(4,20)$, split as above, was
+verdict, and no further $q=13$ run is recorded. We have no measured cost for $q=13$. For comparison, at $q=11$ the case $(4,20)$, split as above, was
 estimated at about $10^4$ CPU-hours from a $40$-item sample (it is excluded by certificates and was not run). We are
 working on (a) further counting exclusions using integrality and the per-line equations (E3), (b) per-case
 restrictions of point types, certified by exact certificates, added as clauses, (c) starting with the cheapest
@@ -507,26 +532,28 @@ proof for case $7$-$22$ (checked by reading); the normalisation (Lemma~\ref{lem:
 splits (proved by hand, sampled by \texttt{test\_cube.py}); the correctness of the CNF generators (tested, not
 proved; \texttt{drat-trim} certifies only the CNF it is given); for Theorem~\ref{thm:sym}, the class list, the
 soundness of the lex-leader clauses and the coverage of the involution split. No result here depends on Blokhuis'
-theorem~\cite{Blo94} (it is cited for comparison only). The Farkas certificates are checked exactly by two separately written programs, which enumerate
-the admissible types themselves.
+theorem~\cite{Blo94} (it is cited for comparison only). The Farkas certificates are checked exactly by \texttt{verify\_certs.py}, which enumerates the
+admissible types itself (output archived in \texttt{results/counting/verify\_out\_p*.txt}); a second, separately
+written checker, \texttt{mycheck.py}, gives the same verdicts (output archived, \S\ref{sec:count}).
 
 \paragraph{Reproducibility.} All scripts, certificates, result tables and sha256 hashes are in~\cite{repo};
 the commands are listed in \texttt{README.md}, \texttt{results/counting/NOTE.md}, \texttt{results/q13\_symmetric/NOTE.md}
 and \texttt{results/independent\_checks/README.md}. CNFs and DRAT proofs are not stored; only their sha256 hashes are. The CNFs
 can be regenerated from the scripts and compared with the hashes; the proofs would have to be recomputed by running
-the solvers again. GitHub Actions logs are kept for a limited time (90 days by default), so the run links in the
+the solvers again. GitHub Actions logs are kept for a limited time, so the run links in the
 result tables will expire.
 
 \begin{thebibliography}{99}
 \bibitem{erdos1159} T.~F.~Bloom, Erdős problem \#1159, \url{https://www.erdosproblems.com/1159} (last edited
-2026-04-10 according to our search log \texttt{PRIOR\_ART.md}; not accessible to us on 2026-12-02).
+2026-04-10 according to our search log \texttt{PRIOR\_ART.md}; not accessible to us on 2026-12-02; its forum thread has not been read by us).
 \bibitem{Er81} P.~Erdős, On the combinatorial problems which I would most like to see solved, \emph{Combinatorica}
-(1981) 25--42 (as cited in the formal-conjectures file~\cite{fc} and in~\cite{plasma}; these two sources give no
-volume number; not checked by us; not read by us).
+(1981) 25--42 (as cited in the formal-conjectures file~\cite{fc} and in~\cite{plasma}, which give no volume number;
+vol.~1 per a review copy of that file by ryantuck on GitHub, commit 8c15e5b; not read by us).
 \bibitem{fc} google-deepmind, \texttt{formal-conjectures}, file \path{FormalConjectures/ErdosProblems/1159.lean},
 \url{https://github.com/google-deepmind/formal-conjectures}, commit d0fda09 (2026-11-29).
 \bibitem{ESS83} P.~Erdős, R.~Silverman, A.~Stein, Intersection properties of families containing sets of nearly
-the same size, \emph{Ars Combin.}\ 15 (1983) 247--259.
+the same size, \emph{Ars Combin.}\ 15 (1983) 247--259 (volume and pages as in the bibliography of
+the manuscript in~\cite{heinz}).
 \bibitem{Klein1879} F.~Klein, 1879 (the $(21_4)$ configuration); cited after~\cite{pw}; we have not checked the
 bibliographic details (title and journal not given in our sources). For coordinates over arbitrary fields the referee report of~\cite{pw} recommends Seceleanu,
 arXiv:1410.0312, \S4.2 (not read by us).
@@ -538,31 +565,40 @@ earlier report had 397--411; not seen by us; cited after~\cite{IP97}
 and~\cite{pw}).
 \bibitem{IP97} T.~Illés, D.~Pisinger, Upper bounds on the covering number of Galois-planes with small order,
 technical report DIKU 97-13, Copenhagen (1997); \emph{J.\ Heuristics} 7 (2001) 59--76, doi:10.1023/A:1026517829321 (cited after the referee reports of~\cite{pw},
-which read the DIKU report; journal version not opened by us or by them; our copy of the $24$-point set is taken from the referee files
+which cite the DIKU report; journal version not opened by us, so a better $q=13$ result in it would be unknown to us; our copy of the $24$-point set is taken from the referee files
 of~\cite{pw}).
 \bibitem{BBW03} A.~Blokhuis, A.~E.~Brouwer, H.~A.~Wilbrink, Blocking sets in $\PG(2,p)$ for small $p$, and partial
 spreads in $\PG(3,7)$, \emph{Adv.\ Geom.}\ 3 (2003), special issue, S245--S253,
 doi:10.1515/advg.2003.2003.s1.245 (reference as cited in~\cite{dvgyl}; paper not opened by us).
 \bibitem{Blo94} A.~Blokhuis, \emph{Combinatorica} 14 (1994) 111--114 (volume and pages as given in
 \texttt{ENCODING.md} \S11 of~\cite{repo}, which names no source for them; title not checked here).
-\bibitem{Hir98} J.~W.~P.~Hirschfeld, \emph{Projective Geometries over Finite Fields}, Ch.~12 (edition and year not
+\bibitem{HH21} Hamed and Hirschfeld, on complete $(k,4)$-arcs of $\PG(2,17)$, \emph{Baghdad Sci.\ J.}\ 18(4) (2021)
+(data as listed in \texttt{PRIOR\_ART.md}, which gives no title, initials or pages; not read by us).
+\bibitem{Ham} Z.~S.~Hamed, \emph{Arcs of degree four in a finite projective plane}, PhD thesis, Sussex,
+\url{https://sussex.figshare.com/articles/thesis/Arcs_of_degree_four_in_a_finite_projective_plane/23460560}
+(figshare 23460560; year not given in our sources; not read by us).
+\bibitem{Hir} J.~W.~P.~Hirschfeld, \emph{Projective Geometries over Finite Fields}, Ch.~12 (edition and year not
 checked here).
-\bibitem{pw} pw, \texttt{erdosproblemaday-verification}, directory
+\bibitem{pw} pw, \texttt{erdosproblemaday-verification} (verification bundles of erdosproblemaday.com, whose working
+report is \url{https://erdosproblemaday.com/report/1159}), directory
 \path{1159/1159-klein-blocks-pg2-11-and-the-q13-question},
 \url{https://github.com/pw/erdosproblemaday-verification}, commit e1a026a (2026-11-29).
-\bibitem{quantavane} A.~Canli, Computational results on Erdős problems, Quantavane, 2026,
+\bibitem{quantavane} A.~Canli, Computational results on Erdős Problems \#160, \#311, \#461, \#535, \#624, \#902,
+\#982, \#1159 and \#1210, Quantavane, November 2026 (the repository asks to be cited as ``Computational
+results on Erdős problems, Quantavane, 2026''),
 \url{https://github.com/arhancanli/quantavane-erdos-results}, directory \texttt{1159}, commit 6a4c61d (2026-11-21).
 \bibitem{dvgyl} Dev D.~Goyal, Blocking sets of $\PG(2,13)$ invariant under a fixed-point-free Singer subgroup meet
 some line in five points, preprint, Oct.\ 2026, \url{https://github.com/dvgyl/math-and-theory}, directory
-\texttt{papers/mathematics/singer-orbit-blocking}, commit 35f81bf (with Lean proof).
+\texttt{papers/mathematics/singer-orbit-blocking}, commit 35f81bf (2026-11-04) (with Lean proof).
 \bibitem{plasma} plasma-ai, \texttt{erdos}, \url{https://github.com/plasma-ai/erdos}, commit 6ca84ee (2026-11-16):
 page \path{wiki/problems/set_systems/E1159} (it reports cap $4$ for $p=5,7,11$ and cap $5$ for $p=23,29$ as examples
 held in the research lead \path{research/leads/projective_plane_bounded_blocking}, which we have not seen) and lead
 \path{wiki/theory/combinatorics/L27_blocking_set_cap} (count bound).
-\bibitem{gacha} zxl0714, \texttt{proof-by-gacha}, file \texttt{docs/research-iterations.md} (2026),
+\bibitem{gacha} zxl0714, \texttt{proof-by-gacha}, file \texttt{docs/research-iterations.md} (2026-11-14/15, dates as in \texttt{PRIOR\_ART.md}; no local copy),
 \url{https://github.com/zxl0714/proof-by-gacha}; it also contains an unreviewed argument excluding $s=36,37$ at
 $q=13$.
-\bibitem{heinz} Heinz1729, \texttt{erdos1159-shallow-blocking}, \url{https://github.com/Heinz1729/erdos1159-shallow-blocking},
+\bibitem{heinz} \texttt{Heinz1729/erdos1159-shallow-blocking} (GitHub repository), containing the manuscript \emph{A universal bound for shallow
+blocking sets in finite projective planes}, \url{https://github.com/Heinz1729/erdos1159-shallow-blocking},
 commit 136907e (2026-11-28) (Lean formalisation).
 \bibitem{AGY} S.~Asgarli, D.~Ghioca, C.~H.~Yip, Blocking sets from a union of plane curves, arXiv:2510.15332v2
 (30 Sep 2026); \emph{Des.\ Codes Cryptogr.}\ 94 (2026), article 217, doi:10.1007/s10623-026-01958-z (journal data
