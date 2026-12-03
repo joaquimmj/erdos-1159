@@ -71,3 +71,4 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 | subcase | items | verified UNSAT | run |
 |---|---|---|---|
 | 4-19-2 | 4,320 | 3,390 so far, none failed (930 not reached before the 355 min job limit; rerun [47077550660](https://github.com/joaquimmj/erdos-1159/actions/runs/47077550660)) | [46979359950](https://github.com/joaquimmj/erdos-1159/actions/runs/46979359950) |
+| 4-19-3 | 4,320 | 3,484 so far, none failed (836 not reached before the 355 min job limit; rerun [47090367031](https://github.com/joaquimmj/erdos-1159/actions/runs/47090367031)) | [46979375610](https://github.com/joaquimmj/erdos-1159/actions/runs/46979375610) |
