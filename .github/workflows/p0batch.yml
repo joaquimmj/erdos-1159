@@ -73,7 +73,7 @@ jobs:
               if i % int("${{ inputs.chunks }}") == ${{ matrix.chunk }}:
                   print(m)
           EOF
-          echo "$(wc -l < subsets.txt) subsets in this chunk ($(nproc) cores)"
+          echo "$(wc -l < subsets.txt) subsets in this chunk ($(nproc) cores): $(tr '\n' ' ' < subsets.txt)"
           export P=${{ inputs.p }} K=$k S=$s T=$t SC=${{ inputs.solve_cap }} CC=${{ inputs.check_cap }}
           one() {
             m=$1; d=w/${m//\//_}; mkdir -p $d; mm=${m%%/*}; z=${m#*/}; [ "$z" = "$m" ] && z=""
@@ -101,6 +101,7 @@ jobs:
         with:
           name: p0-q${{ inputs.p }}-${{ inputs.case }}-chunk${{ matrix.chunk }}
           path: |
+            subsets.txt
             results.tsv
             model_*.txt
           if-no-files-found: ignore

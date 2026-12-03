@@ -36,7 +36,8 @@ through P ∈ S. Then Σ_{P∈S} f(P) = 4 t4, so k := max f(P) ≥ 4 t4 / s, and
    L1, Q1, M1.
 6. L1 is a 4-secant, so besides P0 and Q1 it has two more points of S; pick one, (1,0,t) with t ≠ 0; diag(1,1,1/t) sends it
    to R = (1,0,1) and fixes P0, L0, L1, Q1, M1, L2.
-`src/test_cube.py` re-derives these maps by linear algebra for all 72 admissible choices on the known PG(2,11)
+`src/test_cube.py` re-derives these maps by linear algebra for 72 of the 24,192 admissible choices (`test_known`) and a
+random sample of 150 over all choices (`test_combined`) on the known PG(2,11)
 cap-4 set and checks every image satisfies the CNF.
 
 ## 6. Constraints of a (k, s) cube
@@ -79,7 +80,9 @@ L2 = {y = x} has the points P0 and (1,1,z), z ∈ F_p. (1,1,0) lies on M1 = {z =
 is not in S. L2 is a 4-secant through P0, so S ∩ L2 = {P0} ∪ {(1,1,z) : z ∈ Z} for exactly one 3-subset
 Z ⊆ {1, …, p − 1}. Fixing Z (three positive units, the other p − 4 points (1,1,z), z ≠ 0, negated) splits a case
 into C(p − 1, 3) subcases (120 for p = 11, 220 for p = 13) whose disjunction is the case. It combines with §8
-(fix t and Z). No symmetry is used here: after §8 no normalising freedom is left.
+(fix t and Z). No further symmetry is used: after §8 no normalising freedom is left. The map diag(1,1,1/t) of §8 sends
+(1,1,z) to (1,1,z/t), so it maps subcase (t, Z) to (1/t, Z/t): with t restricted to representatives, **all** C(p − 1, 3)
+sets Z must be run for each representative t (p0batch.yml with l2=yes does so).
 Checked: `test_cube.py` asserts that each normalised image of the known q = 7 and q = 11 sets satisfies exactly one
 of the C(p − 1, 3) subcases.
 
@@ -88,6 +91,21 @@ The lines through P0 = (0,0,1) are L0 = {x = 0} and y = μx, μ ∈ F_p; L1 is �
 case exactly k of them are 4-secants (§6). L0 is a tangent and L1, L2 are 4-secants, so the other k − 2 are
 y = μx for exactly one (k − 2)-subset M ⊆ {2, …, p − 1}. Fixing M (y_ℓ = 1 for ℓ: y = μx, μ ∈ M; y_ℓ = 0 for the
 other μ ∈ {2, …, p − 1}) splits a case into C(p − 2, k − 2) subcases whose disjunction is the case. It combines with
-§8 (fix t and M). No symmetry is used.
+§8 (fix t and M). No further symmetry is used. The t-reduction of §8 stays valid: diag(1,1,1/t) fixes every line
+y = μx through P0, so it maps subcase (t, M) to (1/t, M); hence every representative t must be run with **all** M.
 Checked: `test_cube.py` asserts that each normalised image of the known q = 7 and q = 11 sets satisfies exactly one
 of the C(p − 2, k − 2) subcases.
+Checked: `test_cube.py` (`test_combined`) samples all admissible normalisations of known cap-4 sets (q = 11 Klein set
+with k = 4; q = 7 sets with k = 4, 5, 6 in `results/test_sets/`), maps t to its representative with diag(1,1,1/t),
+asserts M is unchanged and Z ↦ Z/t, and checks that the image satisfies the CNF exactly as run
+(`--drop pt,t4 --l1 rep --p0 M --l2 Z`).
+
+## 11. q = 11: which (k, s) cases decide the minimum size
+Blokhuis (Combinatorica 14 (1994) 111–114): a nontrivial blocking set of PG(2,p), p prime, has at least 3(p + 1)/2
+points. A cap-4 set contains no line (a line has p + 1 > 4 points), so its minimal subset (§3) is nontrivial: for p = 11,
+s ≥ 18. This excludes the counting case (k, s) = (5, 17), which `gen_cube.py 11 --list` keeps. A cap-4 set of size ≤ 20
+therefore contains a minimal one of size 18, 19 or 20, and the cases of `gen_cube.py 11 --list` with 18 ≤ s ≤ 20 are
+(5,18), (4,19), (5,19), (6,19), (4,20), (5,20), (6,20); there is no case with k < 2 there. For s ≤ 20 the per-point lower
+bound s − 1 − 2p of §6 is ≤ 0, i.e. vacuous. If all seven are UNSAT, the minimum size is 21 (Klein's set).
+(The classification of Blokhuis–Brouwer–Wilbrink 2003 likely excludes s = 18 as well; it is not used here, see
+PRIOR_ART.md.)

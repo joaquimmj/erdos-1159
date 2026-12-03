@@ -32,7 +32,7 @@ The whole question is UNSAT iff all 37 are UNSAT.
 ```sh
 python3 src/verify.py results/q11_cap4.txt 11 4   # independent checker (stdlib only)
 python3 src/test_encoding.py                       # basic CNF encoding tests
-python3 src/test_cube.py                           # cube encoding accepts all 72 normalisations of the q=11 set
+python3 src/test_cube.py                           # cube encoding accepts sampled normalisations of known q=11, q=7 sets
 python3 src/gen_cube.py 13 --list                  # the 37 cases
 python3 src/gen_cube.py 13 6 21 > c.cnf            # one case
 gcc -O2 -o bs src/bs.c && ./bs 13 4 600 1          # local search (SAT side)

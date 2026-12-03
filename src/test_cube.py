@@ -4,7 +4,9 @@
 For every admissible choice (P0 with f(P0)=k, tangent L0, 4-secants L1 != L2 through P0, Q1 != P0 and
 R on L1 ∩ S, tangent M1 at Q1) we solve for the projectivity T of step (C) by linear algebra mod p and
 check that T(S) satisfies the CNF. One success shows the normalisation and encoding accept a real
-solution; checking ALL choices exercises every branch of the WLOG argument.
+solution. test_known checks a sample of the choices (one P0, one tangent L0 and one tangent M1; 72 of the
+24,192 admissible choices for q=11), test_combined a random sample over ALL choices, with the CNFs as they
+are actually run (--drop pt,t4, --l1 at the representative of {t,1/t}, --p0 M, --l2 Z).
 Also: the cap-5 set of PG(2,13) must be rejected by every (k,s) cube of PG(2,13).
 """
 import itertools, os, sys
@@ -117,6 +119,52 @@ def test_known(p, fname):
     print(f"q={p}: {ok}/{tried} normalisations accepted by the cube CNF")
     assert tried > 0 and ok == tried
 
+def test_combined(p, fname, cap):
+    """Sample ALL admissible normalisations of a known set; map t to its representative min(t, 1/t) with
+    diag(1,1,1/t) (ENCODING.md §8: keeps M, sends Z to Z/t); check the image satisfies exactly the CNF that
+    the runs solve: build(drop=pt,t4, l1=rep, p0=M, l2=Z)."""
+    import random
+    here = os.path.join(os.path.dirname(__file__), "..", "results")
+    S = set(load(f"{here}/{fname}", p))
+    pts, idx, lines = plane(p)
+    Lp = [set(pts[i] for i in L) for L in lines]
+    sec = lambda L: len(L & S)
+    assert all(1 <= sec(L) <= 4 for L in Lp)
+    f = {P: sum(1 for L in Lp if P in L and sec(L) == 4) for P in S}
+    k, s = max(f.values()), len(S)
+    _, _, lo, hi = [c for c in cases(p) if c[:2] == (k, s)][0]
+    def key(TS):  # (t, M, Z) read off a normalised set
+        t = [P[2] for P in TS if P[:2] == (1, 0) and P[2] not in (0, 1)]
+        M = tuple(m for m in range(2, p) if sum(1 for P in TS if P[:2] == (1, m)) == 3)
+        Z = tuple(sorted(P[2] for P in TS if P[:2] == (1, 1) and P[2] != 0))
+        assert len(t) == 1 and len(M) == k - 2 and len(Z) == 3
+        return t[0], M, Z
+    choices = [(P0, L0, L1, L2, Q1, R, M1) for P0 in S if f[P0] == k
+               for L0 in Lp if P0 in L0 and sec(L0) == 1
+               for L1, L2 in itertools.permutations([L for L in Lp if P0 in L and sec(L) == 4], 2)
+               for Q1 in (L1 & S) - {P0} for R in (L1 & S) - {P0, Q1}
+               for M1 in Lp if Q1 in M1 and sec(M1) == 1]
+    random.seed(1); random.shuffle(choices)
+    cache, mapped = {}, 0
+    for P0, L0, L1, L2, Q1, R, M1 in choices[:cap]:
+        T = find_T(p, P0, next(P for P in L0 if P != P0), Q1, R, next(P for P in M1 if P != Q1),
+                   next(P for P in L2 if P != P0))
+        TS = {apply(T, P, p) for P in S}
+        t, M, Z = key(TS)
+        rep = min(t, pow(t, -1, p))
+        if t != rep:  # diag(1,1,1/t)
+            c = pow(t, -1, p); mapped += 1
+            TS = {norm((P[0], P[1], P[2] * c), p) for P in TS}
+            t2, M2, Z2 = key(TS)
+            assert t2 == rep and M2 == M and Z2 == tuple(sorted(z * c % p for z in Z))
+            t, Z = t2, Z2
+        if (t, M, Z) not in cache:
+            cache[t, M, Z] = build(p, k, s, lo, hi, drop=('pt', 't4'), l1=t, p0=set(M), l2=set(Z))[2]
+        assert satisfied(cache[t, M, Z], [P in TS for P in pts]), (t, M, Z)
+    n = min(cap, len(choices))
+    print(f"q={p} k={k} s={s}: {n} of {len(choices)} normalisations accepted by the combined run CNF "
+          f"({mapped} mapped to the representative t)")
+
 def test_q13_reject():
     p = 13
     here = os.path.join(os.path.dirname(__file__), "..", "results")
@@ -131,4 +179,8 @@ if __name__ == "__main__":
     test_known(11, "q11_cap4.txt")
     test_known(7, "q7_cap4.txt")
     test_q13_reject()
+    test_combined(11, "q11_cap4.txt", 150)
+    for f in ("q7_cap4.txt", "test_sets/q7_cap4_k5_s16.txt", "test_sets/q7_cap4_k5_s17.txt",
+              "test_sets/q7_cap4_k6_s19.txt", "test_sets/q7_cap4_k6_s20.txt"):
+        test_combined(7, f, 200)
     print("cube tests passed")

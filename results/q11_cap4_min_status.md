@@ -1,7 +1,10 @@
 # PG(2,11), cap 4: is there a cap-4 blocking set with fewer than 21 points?
 
-Known: 19 ≤ min ≤ 21 (Klein's 21-set). A cap-4 set of size ≤ 20 contains a minimal one of size 18..20, so the
-cases (5,18), (4,19), (5,19), (6,19), (4,20), (5,20), (6,20) of `gen_cube.py 11 --list` cover it.
+**Overall: open.** (4,19), (4,20), (5,20) are not decided; nothing here claims min = 21 yet.
+
+Known: 19 ≤ min ≤ 21 (Klein's 21-set; lower bound as recorded in pw's README, see PRIOR_ART.md). By Blokhuis (1994), a
+cap-4 set of size ≤ 20 contains a minimal one of size 18..20, so the cases (5,18), (4,19), (5,19), (6,19), (4,20),
+(5,20), (6,20) of `gen_cube.py 11 --list` cover it (ENCODING.md §11).
 A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model accepted by `src/verify.py` (SAT).
 
 - (6,19): UNSAT, drat-trim s VERIFIED (local, unsplit, 2,544 s; and again split by `--l1`, 5/5 subcases VERIFIED). See REVIEW.md.
