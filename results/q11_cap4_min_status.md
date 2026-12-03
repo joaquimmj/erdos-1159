@@ -80,7 +80,7 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 ## k = 4: `--p0` + `--l2` (items M/Z, 36 × 120 = 4,320 per subcase; ENCODING.md §9, §10)
 | subcase | items | verified UNSAT | run |
 |---|---|---|---|
-| 4-19-2 | 4,320 | 3,390 so far, none failed (930 not reached before the 355 min job limit; rerun [47077550660](https://github.com/joaquimmj/erdos-1159/actions/runs/47077550660)) | [46979359950](https://github.com/joaquimmj/erdos-1159/actions/runs/46979359950) |
+| 4-19-2 | 4,320 | **4,320, subcase decided UNSAT** (3,390 in the first run, the remaining 930 in [47077550660](https://github.com/joaquimmj/erdos-1159/actions/runs/47077550660)) | [46979359950](https://github.com/joaquimmj/erdos-1159/actions/runs/46979359950) |
 | 4-19-3 | 4,320 | 3,484 so far, none failed (836 not reached before the 355 min job limit; rerun [47090367031](https://github.com/joaquimmj/erdos-1159/actions/runs/47090367031)) | [46979375610](https://github.com/joaquimmj/erdos-1159/actions/runs/46979375610) |
 | 4-19-5 | 4,320 | 3,403 so far, none failed (917 not reached before the 355 min job limit; rerun [47146001349](https://github.com/joaquimmj/erdos-1159/actions/runs/47146001349)) | [46979391147](https://github.com/joaquimmj/erdos-1159/actions/runs/46979391147) |
 
