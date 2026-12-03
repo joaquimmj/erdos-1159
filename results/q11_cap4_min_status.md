@@ -7,7 +7,7 @@ cap-4 set of size ≤ 20 contains a minimal one of size 18..20, so the cases (5,
 (5,20), (6,20) of `gen_cube.py 11 --list` cover it (ENCODING.md §11).
 A case counts as decided only with drat-trim `s VERIFIED` (UNSAT) or a model accepted by `src/verify.py` (SAT).
 
-- (6,19): UNSAT, drat-trim s VERIFIED (local, unsplit, 2,544 s; and again split by `--l1`, 5/5 subcases VERIFIED). See REVIEW.md.
+- (6,19): UNSAT, drat-trim s VERIFIED (local, unsplit, 2,544 s; and again split by `--l1`, 5/5 subcases VERIFIED; and a third time by the `--p0` split, all 5 × 126 subsets VERIFIED). See REVIEW.md.
 - (5,18): UNSAT, all 5 `--l1` subcases (t = 2, 3, 5, 7, 10) drat-trim s VERIFIED (table below).
 - (5,19): UNSAT, all 5 `--l1` subcases decided by the `--p0` split, every subset drat-trim s VERIFIED (tables below).
 - (6,20): UNSAT, all 5 `--l1` subcases decided by the `--p0` split, every subset drat-trim s VERIFIED (tables below).
@@ -55,6 +55,10 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 | subcase | subsets | verified UNSAT | run |
 |---|---|---|---|
 | 6-19-2 | 126 | 126 (pipeline test; 6-19-2 was already verified unsplit) | [46785028037](https://github.com/joaquimmj/erdos-1159/actions/runs/46785028037) |
+| 6-19-3 | 126 | **126, subcase decided UNSAT** (solve 100 s, check 63 s in total; max 7 s per subset) | [47003267248](https://github.com/joaquimmj/erdos-1159/actions/runs/47003267248) |
+| 6-19-5 | 126 | **126, subcase decided UNSAT** (solve 133 s, check 102 s in total; max 5 s per subset) | [47003278984](https://github.com/joaquimmj/erdos-1159/actions/runs/47003278984) |
+| 6-19-7 | 126 | **126, subcase decided UNSAT** (solve 187 s, check 145 s in total; max 28 s per subset) | [47003290672](https://github.com/joaquimmj/erdos-1159/actions/runs/47003290672) |
+| 6-19-10 | 126 | **126, subcase decided UNSAT** (solve 110 s, check 86 s in total; max 3 s per subset) | [47003302728](https://github.com/joaquimmj/erdos-1159/actions/runs/47003302728) |
 | 5-19-3 | 84 | **84, subcase decided UNSAT** (solve 30,966 s, check 33,331 s in total; max 519 s per subset) | [46785044048](https://github.com/joaquimmj/erdos-1159/actions/runs/46785044048) |
 | 5-19-2 | 84 | **84, subcase decided UNSAT** (solve 25,824 s, check 28,264 s in total; max 474 s per subset) | [46814092580](https://github.com/joaquimmj/erdos-1159/actions/runs/46814092580) |
 | 5-19-5 | 84 | **84, subcase decided UNSAT** (solve 27,232 s, check 29,296 s in total; max 509 s per subset) | [46814103316](https://github.com/joaquimmj/erdos-1159/actions/runs/46814103316) |
