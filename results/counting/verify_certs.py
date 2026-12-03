@@ -58,7 +58,7 @@ def tv(s):
             if r < 0 or r % 2: continue
             t2 = r//2; t1 = (p+1)*s - 2*t2 - 3*t3 - 4*t4
             if t1 >= 0 and t1+t2+t3+t4 == N: yield (t1, t2, t3, t4)
-cases = [tuple(int(w[2:]) for w in l.split()[:2]) for l in os.popen(f'python3 /home/user/erdos-1159/src/gen_cube.py {p} --list') if l.startswith('k=')]
+cases = [tuple(int(w[2:]) for w in l.split()[:2]) for l in os.popen(f'python3 {os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src", "gen_cube.py")} {p} --list') if l.startswith('k=')]
 alive = []
 for k, s in cases:
     rest = [t[3] for t in tv(s) if 4*t[3] <= k*s and (s, t, None) not in ok and (s, t, k) not in ok]

@@ -1,0 +1,11 @@
+case 7 kissat rc=20 time=.063629883
+case 7 drat: 
+case 6 kissat rc=20 time=.179975317
+case 6 drat: 
+case 5 kissat rc=20 time=.087193335
+case 5 drat: 
+case 4 kissat rc=20 time=.302532794
+case 4 drat: 
+case 1 kissat rc=20 time=133.570013834
+case 1 drat: 
+case 2 kissat rc=20 time=163.295324295

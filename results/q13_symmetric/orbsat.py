@@ -13,7 +13,7 @@ import sys, os, json, subprocess, time, hashlib, itertools
 TOOLS = os.environ.get('TOOLS', 'tools')  # holds cadical/build/cadical and drat-trim/drat-trim
 CADICAL = f'{TOOLS}/cadical/build/cadical'
 DRATTRIM = f'{TOOLS}/drat-trim/drat-trim'
-VERIFY = '/home/user/erdos-1159/src/verify.py'
+VERIFY = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'src', 'verify.py')
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 def norm(v, q):

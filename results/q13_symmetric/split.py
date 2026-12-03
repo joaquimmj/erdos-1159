@@ -89,7 +89,7 @@ for ci, (kind, U, m) in enumerate(cases):
         model = cnf[:-4] + '.model.txt'
         with open(model, 'w') as f:
             for x in S: f.write(' '.join(map(str, pts[x])) + '\n')
-        v = subprocess.run(['python3', '/home/user/erdos-1159/src/verify.py', model, str(q), str(C)], capture_output=True, text=True)
+        v = subprocess.run(['python3', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'src', 'verify.py'), model, str(q), str(C)], capture_output=True, text=True)
         res.update(verdict='SAT', model=model, verify=v.stdout.strip())
     else:
         res.update(verdict='UNKNOWN')

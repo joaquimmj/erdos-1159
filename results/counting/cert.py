@@ -54,7 +54,7 @@ def farkas(s, t, k):
 
 if __name__ == '__main__':
     out, fails = [], []
-    cases = [tuple(int(w[2:]) for w in l.split()[:2]) for l in os.popen(f'python3 /home/user/erdos-1159/src/gen_cube.py {p} --list') if l.startswith('k=')]
+    cases = [tuple(int(w[2:]) for w in l.split()[:2]) for l in os.popen(f'python3 {os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src", "gen_cube.py")} {p} --list') if l.startswith('k=')]
     for s in range(1, N):
         for t in I.tvecs(s):
             if not I.feasible(s, t)[0]:

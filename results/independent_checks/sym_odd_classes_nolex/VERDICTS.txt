@@ -1,0 +1,7 @@
+c1 (mycnf.py, kissat): s VERIFIED 521bd4399f9a7c7c99451ff76186e7d9cc61a2dab89ca4e28e73d0789e516118
+c4 (mycnf.py, kissat): s VERIFIED bd4f94e0d94e3d6dffcd91fa56a7956f6626303a6f09e55293464eba80bc53cf
+c5 (mycnf.py, kissat): s VERIFIED 75de0c9370c1c8504f9fd5e46669e7e9d7883c7f9c386a59cec5bdcfa035429b
+c6 (mycnf.py, kissat): s VERIFIED dd45f001eee87a730abbdcb6f37ee8d28469ba22b6985e530e6f37a9d88a2432
+c7 (mycnf.py, kissat): s VERIFIED 99cda4435dbc9c50871a6702f018ce3dca969e33f7cc282182872d2a0e945630
+g2 (enc.py, cadical): s VERIFIED dd4045627f65f0c828a8ad573d98bf4cd5d616c3cfaf252f42ccbfe550f8190a
+g3 (enc.py, cadical): s VERIFIED e54381a859fb0aaa30f7d6f753f14ce8195eceb123809ce2230d15af25f6091a
