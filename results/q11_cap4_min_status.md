@@ -1,6 +1,12 @@
 # PG(2,11), cap 4: is there a cap-4 blocking set with fewer than 21 points?
 
-**Overall: open.** (4,19), (4,20), (5,20) are not decided; nothing here claims min = 21 yet.
+**Overall: open, one case left: (5,20)** (with t4 ∈ {21,22,23}). Nothing here claims min = 21 yet.
+
+Counting exclusions (`results/counting/`, exact Farkas certificates checked by `verify_certs.py 11`, line-pair
+double-counting equations derived in `results/counting/NOTE.md` §2): no minimal cap-4 set of PG(2,11) falls in
+(5,17), (5,18), (4,19), (5,19) or (4,20). Re-checked independently (separate exact checker, and Klein's 21-set
+satisfies every equation and is not excluded). So (4,19) and (4,20) need no SAT run; the (4,19) runs below are kept as
+an independent second check. With (6,19) and (6,20) DRAT-closed, only (5,20) remains.
 
 Known: 19 ≤ min ≤ 21 (Klein's 21-set; lower bound as recorded in pw's README, see PRIOR_ART.md). By Blokhuis (1994), a
 cap-4 set of size ≤ 20 contains a minimal one of size 18..20, so the cases (5,18), (4,19), (5,19), (6,19), (4,20),
