@@ -40,6 +40,15 @@ gcc -O2 -o bs src/bs.c && ./bs 13 4 600 1          # local search (SAT side)
 GitHub Actions: `cubes.yml` (all cases in parallel, kissat or CaDiCaL, drat-trim check), `sat.yml` (single
 instance from `gen_cnf.py`).
 
+## Paper (working draft)
+`paper/paper.tex` (compiled: `paper/paper.pdf`) explains the problem, the reductions and every result so far, with the status of each claim. It is updated as computations finish.
+
+## Current results
+- PG(2,13): a minimal cap-4 blocking set has 23 ≤ |S| ≤ 34 (26 of the 37 cases remain): exact Farkas certificates, `results/counting/`.
+- PG(2,13): no cap-4 blocking set has a nontrivial collineation stabilizer: `results/q13_symmetric/`.
+- PG(2,11): the minimum-size question is reduced to the single case (5,20): `results/q11_cap4_min_status.md`.
+- Near misses for PG(2,13): `results/q13_nearmiss/`.
+
 ## Files
 `src/gen_cube.py` (cases + CNF), `src/test_cube.py`, `src/gen_cnf.py` (plain encoding), `src/test_encoding.py`,
 `src/verify.py`, `src/extract_model.py`, `src/bs.c`, `results/`, `ENCODING.md`, `PRIOR_ART.md`.

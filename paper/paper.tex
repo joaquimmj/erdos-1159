@@ -1,0 +1,314 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{url}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\PG}{\mathrm{PG}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\repo}{\url{https://github.com/joaquimmj/erdos-1159}}
+
+\title{Blocking sets of small line intersection in $\PG(2,11)$ and $\PG(2,13)$:\\
+counting certificates, symmetry, and verified SAT reductions\\[4pt]
+\large Working draft --- updated as computations finish}
+\author{Joaquim Manji Jung\\ Paris}
+\date{Version of 3 December 2026}
+
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{abstract}
+Erdős problem \#1159 asks whether there is a constant $C$ such that every finite projective plane contains a set of
+points meeting every line in at least $1$ and at most $C$ points. For a plane $\Pi$ let $c(\Pi)$ be the least such $C$.
+The smallest Desarguesian plane for which $c$ is unknown is $\PG(2,13)$, where $c\in\{4,5\}$. We report partial
+results towards deciding $c(\PG(2,13))$ and the related question of the minimum size of a cap-$4$ blocking set of
+$\PG(2,11)$ (known to be $19$, $20$ or $21$).
+(i) Line-pair double-counting equations, with exact Farkas certificates, show that a minimal cap-$4$ blocking set of
+$\PG(2,13)$ has between $23$ and $34$ points and fall into one of $26$ explicit cases; together with a short argument
+by hand for $22$ points.
+(ii) No cap-$4$ blocking set of $\PG(2,13)$ is invariant under a non-identity collineation (orbit SAT models for all
+eight classes of subgroups of prime order of $\PGL(3,13)$, all unsatisfiable with checked DRAT proofs).
+(iii) For $\PG(2,11)$, the same certificates and DRAT-checked SAT computations reduce the minimum-size question to a
+single case, $(k,s)=(5,20)$, which is being computed.
+Every claim is backed by a certificate or a checked proof in the accompanying repository~\cite{repo};
+the status of each item is stated explicitly. Nothing here decides $c(\PG(2,13))$.
+\end{abstract}
+
+\section{Introduction}
+
+A \emph{blocking set} of a projective plane is a set of points meeting every line. Following Erdős problem
+\#1159~\cite{erdos1159}, call a point set $S$ of a plane $\Pi$ a \emph{cap-$C$ blocking set} if
+\[ 1 \le |S\cap \ell| \le C \quad\text{for every line } \ell, \]
+and let $c(\Pi)$ be the least $C$ for which one exists. The problem asks whether $c(\Pi)$ is bounded over all
+finite projective planes; it is open.
+
+\paragraph{Known values.} For Desarguesian planes $\PG(2,q)$ the values recorded in the literature and in public
+repositories are: $c=3$ for $q=2,3,4$; $c=4$ for $q=5,7,8,9,11,16$; $c\in\{4,5\}$ for $q=13,17,19$; $c\le 5$ for
+$q=23,29$. For $q=11$ the value $4$ comes from Klein's $21$-point configuration, published by Illés and
+Pisinger~\cite{IP97}. For $q=13$ the upper bound $5$ is due to Illés and Pisinger~\cite{IP97} ($24$ points) and to
+Blokhuis, Brouwer and Wilbrink~\cite{BBW03} ($21$ points). Sources and the dated search log are in
+\texttt{PRIOR\_ART.md} of~\cite{repo}.
+
+\paragraph{Earlier computational work.} We build on and credit: the cube-and-conquer campaign on $q=13$ of the
+\texttt{pw/erdosproblemaday-verification} repository~\cite{pw} (six cubes, three without a verdict after $6$ hours of
+CaDiCaL); the independent CNF and orbit encodings of \texttt{quantavane}~\cite{quantavane}; the formal (Lean)
+treatment of the Singer subgroup of order $3$ by \texttt{dvgyl}~\cite{dvgyl}; and the bounds collected by
+\texttt{plasma-ai/erdos}~\cite{plasma}.
+
+\paragraph{Questions treated here.}
+\begin{enumerate}
+\item[(Q1)] Is $c(\PG(2,13))=4$, i.e.\ is there a cap-$4$ blocking set of $\PG(2,13)$?
+\item[(Q2)] What is the minimum size of a cap-$4$ blocking set of $\PG(2,11)$? It is known to lie in
+$\{19,20,21\}$~\cite{pw}.
+\end{enumerate}
+
+\paragraph{Status at this version.}
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+item & result & evidence \\
+\midrule
+Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certificates + hand proof \\
+Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & DRAT, independently re-encoded \\
+Thm.~\ref{thm:q11} & (Q2) reduced to the case $(5,20)$ & certificates + DRAT \\
+(Q1), (Q2) & open & computations in progress (\S\ref{sec:status}) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Preliminaries}\label{sec:prelim}
+
+Throughout, $p$ is a prime, $N=p^2+p+1$, $S$ is a point set of $\PG(2,p)$ with $|S|=s$, and $t_i$ is the number of
+lines meeting $S$ in exactly $i$ points.
+
+\begin{lemma}[standard equations]\label{lem:std}
+$\sum_i t_i = N$, $\sum_i i\,t_i=(p+1)s$, $\sum_i i(i-1)\,t_i = s(s-1)$.
+\end{lemma}
+\begin{proof}
+Count lines, point--line incidences with the point in $S$, and ordered pairs of distinct points of $S$ (each pair
+spans exactly one line).
+\end{proof}
+
+\begin{proposition}\label{prop:quad}
+If $S$ is a cap-$C$ blocking set of a projective plane of order $q$, then
+$s^2-(C(q+1)+1)s+CN\le 0$. In particular no plane of order $q\ge 5$ has a cap-$3$ blocking set, and a cap-$4$
+blocking set of $\PG(2,13)$ has $20\le s\le 37$.
+\end{proposition}
+\begin{proof}
+$\sum_i (i-1)(C-i)t_i\ge 0$ since $1\le i\le C$; expand with Lemma~\ref{lem:std}. For $C=3$ the discriminant is
+$-3q^2+12q+4<0$ for $q\ge5$.
+\end{proof}
+
+\paragraph{Minimal sets.} An inclusion-minimal blocking subset of a cap-$C$ blocking set is again a cap-$C$ blocking
+set, and in a minimal blocking set every point lies on a tangent line. Hence it suffices to look for minimal sets.
+A cap-$4$ set contains no line, so its minimal subset is a nontrivial blocking set and Blokhuis'
+theorem~\cite{Blo94} gives $s\ge 3(p+1)/2$.
+
+\paragraph{Cases.} For $P\in S$ let $f(P)$ be the number of $4$-secants through $P$, and $k=\max_{P\in S} f(P)$.
+Then $4t_4=\sum_{P\in S}f(P)\le ks$ and, since $P$ lies on a tangent, $1+3k\le s\le 1+3k+2(p-k)$. The pairs
+$(k,s)$ compatible with Lemma~\ref{lem:std} are listed by \texttt{src/gen\_cube.py p --list}: $37$ cases for $p=13$
+($k\in\{6,\dots,12\}$, since every solution has $t_4\ge 29$).
+
+\section{Line-pair equations and Farkas certificates}\label{sec:count}
+
+For a point $P$ let $v_i(P)$ be the number of lines through $P$ meeting $S$ in $i$ points, and call
+$\tau(P)=([P\in S],v_1,\dots,v_4)$ the \emph{type} of $P$.
+
+\begin{lemma}\label{lem:pairs}
+Let $S$ be a minimal cap-$4$ blocking set. Then
+\begin{enumerate}
+\item[(E0)] for $P\in S$: $\sum_i v_i=p+1$, $\sum_i (i-1)v_i=s-1$, $v_1\ge1$; for $P\notin S$: $\sum_i v_i=p+1$,
+$\sum_i i\,v_i=s$;
+\item[(E1)] $\sum_P v_i(P)=(p+1)t_i$ and $\sum_{P\in S}v_i(P)=i\,t_i$;
+\item[(E2)] $\sum_P v_i(P)v_j(P)=t_it_j$ for $i\ne j$, and $\sum_P \binom{v_i(P)}{2}=\binom{t_i}{2}$;
+\item[(E3)] for a line $\ell$ with $|\ell\cap S|=i$ and every $j$: $\sum_{Q\in\ell}v_j(Q)=t_j+p\,[i=j]$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(E0) and (E1) count the lines through a point and incidences. (E2): the left side counts pairs of distinct lines
+of the given types together with their unique common point. (E3): every line other than $\ell$ meets $\ell$ in
+exactly one point, and $\ell$ itself is counted once at each of its $p+1$ points.
+\end{proof}
+
+The equations (E0)--(E2) are linear in the numbers $x_\tau$ of points of each type. For fixed $(s,t)$, and for a
+case $(k,s)$ with the extra conditions $v_4\le k$ on $S$ and ``some point of $S$ has $v_4=k$'', infeasibility of
+the system over $x\ge 0$ is witnessed by a Farkas certificate $(y,z)$ with $M^{\top}y+zg\le 0$ on every type
+column and $y\cdot r+z>0$. Such equations are the classical standard equations of finite
+geometry~\cite{Hir98}, used dually here; (E2) is the ingredient that makes the systems infeasible.
+
+\begin{theorem}\label{thm:count13}
+Let $S$ be a minimal cap-$4$ blocking set of $\PG(2,13)$ in case $(k,s)$. Then $(k,s)$ is none of
+$6$-$20$, $6$-$21$, $6$-$22$, $7$-$22$, $6$-$26$, $7$-$29$, $9$-$33$, $10$-$34$, $11$-$35$, $11$-$36$, $12$-$37$.
+In particular $23\le s\le 34$, and $26$ cases remain. The remaining values of $t_4$ per case are listed in
+\texttt{results/counting/NOTE.md}, \S3.
+\end{theorem}
+\begin{proof}
+All cases except $7$-$22$: $67$ exact Farkas certificates, \texttt{results/counting/certs\_p13.json}, checked in
+rational arithmetic by \texttt{verify\_certs.py 13} (standard library only). The certificates also leave only
+$t_4=29$ in case $7$-$22$. For that case Lemma~\ref{lem:std} gives $t=(135,0,19,29)$, so there are no $2$-secants.
+
+\emph{Types.} For $P\in S$, $v_1+v_3+v_4=14$ and $2v_3+3v_4=21$, so $\tau(P)$ is one of
+$A=(7,0,0,7)$, $B=(6,0,3,5)$, $G=(5,0,6,3)$, $D=(4,0,9,1)$. For $P\notin S$, $2v_3+3v_4=8$, so $P$ lies on $0$ or $2$
+four-secants (types $(10,0,4,0)$ and $(11,0,1,2)$).
+
+\emph{Counts.} With $\alpha,\beta,\gamma,\delta$ points of types $A,B,G,D$ and $u,w$ outside points of the two
+outside types, (E1) gives $w=145$, $u=16$, $7\alpha+5\beta+3\gamma+\delta=116$, $3\beta+6\gamma+9\delta=57$, and (E2)
+gives $21\alpha+10\beta+3\gamma+w=406$, $3\beta+15\gamma+36\delta+6u=171$, $15\beta+18\gamma+9\delta+2w=551$. The
+unique nonnegative solution is $\alpha=5$, $\beta=15$, $\gamma=2$, $\delta=0$.
+
+\emph{Four-secants.} By (E3), on a $4$-secant $\ell$ we have $\sum_{Q\in\ell}v_4(Q)=29+13=42$. Its $10$ outside
+points lie on $\ell$, hence on exactly two $4$-secants, contributing $20$. So the four points of $\ell\cap S$ have
+$v_4$-values in $\{7,5,3\}$ summing to $22$: either $\{7,5,5,5\}$ or $\{7,7,5,3\}$. Thus every $4$-secant contains one
+or two points of type $A$, and if two, also a point of type $G$.
+
+\emph{Contradiction.} A point of type $A$ lies on $7$ four-secants carrying $21=s-1$ further points of $S$, so the
+line through two $A$-points is a $4$-secant; by the previous step it contains no third $A$-point. The $\binom52=10$
+pairs of $A$-points therefore span $10$ distinct $4$-secants, each through one of the $2$ points of type $G$. But
+each $G$-point lies on only $3$ four-secants: at most $6$ lines. \qedhere
+\end{proof}
+
+\begin{remark}
+Proposition~\ref{prop:quad} with Blokhuis' bound gives $21\le s\le 37$; the classification of minimal blocking sets
+of size $3(p+1)/2$ by Blokhuis--Brouwer--Wilbrink~\cite{BBW03} also excludes $s=21$. Theorem~\ref{thm:count13} does
+not use that classification.
+\end{remark}
+
+\paragraph{Checks.} The certificates were re-verified by two independent exact checkers written separately, which
+re-enumerate types and spectra and rebuild every row. As a soundness test, the minimal subset of Klein's $21$-set in
+$\PG(2,11)$ satisfies (E0)--(E3) literally and is excluded by no certificate, as it must be.
+
+\section{No symmetric cap-4 sets in PG(2,13)}\label{sec:sym}
+
+\begin{theorem}\label{thm:sym}
+If $S$ is a cap-$4$ blocking set of $\PG(2,13)$, its stabiliser in $\PGL(3,13)=\mathrm{P\Gamma L}(3,13)$ is trivial.
+\end{theorem}
+\begin{proof}[Method]
+A nontrivial stabiliser contains an element $g$ of prime order $r$, and $S$ is a union of $\langle g\rangle$-orbits.
+$|\PGL(3,13)|=2^5\cdot3^3\cdot7\cdot13^3\cdot61$. Up to conjugacy there are eight cyclic subgroups of prime order:
+one of order $2$ (homologies), three of order $3$ ($\mathrm{diag}(1,\omega,\omega^2)$, an order-$3$ homology, and the
+subgroup of a Singer cycle), one of order $7$, two of order $13$ (elation, regular unipotent), one of order $61$
+(Singer). The classification is computed from rational canonical forms with the class equation
+$\sum|GL|/|C_{GL}(A)|=|GL(3,13)|$ as a completeness check, cross-checked against brute force at $q=5$ and against
+closed-form element counts, and was re-derived by hand.
+
+For each class the CNF has one variable per $\langle g\rangle$-orbit of points and exact constraints
+$1\le|S\cap\ell|\le4$ for every line. All eight are unsatisfiable, each with a DRAT proof accepted by
+\texttt{drat-trim}. The involution class ($99$ orbit variables) is split into $18$ cases by $S\cap(\text{centre}\cup
+\text{axis})$ up to the normaliser, with lex-leader symmetry breaking inside each case; the seven other classes need
+no symmetry breaking. Files: \texttt{results/q13\_symmetric/}.
+\end{proof}
+
+\paragraph{Independent re-checks.} A second, separately written point-level encoder without any symmetry-breaking
+clauses re-derived the seven classes of odd order (UNSAT, \texttt{s VERIFIED}); a third re-encoded the involution
+split with its own lex-leader clauses (UNSAT, \texttt{s VERIFIED} in all $18$ cases). As a positive control, the same
+pipeline at $q=11$ recovers Klein's $21$-set exactly for the classes of order $2$, $3$ and $7$, consistent with its
+stabiliser $\mathrm{PSL}(2,7)$ of order $168$.
+
+\begin{remark}
+Earlier orbit computations~\cite{pw} gave no verdict for the Singer subgroup of order $3$ and for the involution at
+$q=13$ (CP-SAT, no proofs); the former agrees with~\cite{dvgyl}. Theorem~\ref{thm:sym} means that a cap-$4$ set of
+$\PG(2,13)$, if any, is \emph{asymmetric}: orbit constructions cannot find it.
+\end{remark}
+
+\section{A verified SAT reduction}\label{sec:sat}
+
+\paragraph{Normalisation.} For a minimal set in case $(k,s)$ choose $P_0\in S$ with $f(P_0)=k$ and a tangent $L_0$ at
+$P_0$. Using collineations that fix everything fixed so far, we may assume $P_0=(0,0,1)$, $L_0=\{x=0\}$, a
+$4$-secant $L_1=\{y=0\}$, a point $Q_1=(1,0,0)\in S\cap L_1$ with a tangent $M_1=\{z=0\}$, a second $4$-secant
+$L_2=\{y=x\}$ and $R=(1,0,1)\in S$ (\texttt{ENCODING.md} \S5).
+
+\paragraph{CNF.} One variable per point and per line ($y_\ell\Leftrightarrow|\ell\cap S|=4$); sequential counters
+for $1\le|\ell\cap S|\le4$; units for the normal form; exactly $k$ four-secants through $P_0$; $x_P\Rightarrow
+\sum_{\ell\ni P}y_\ell\le k$. Constraints implied by the case definition may be dropped (\texttt{--drop}); this only
+enlarges the solution set, so UNSAT still proves the case.
+
+\paragraph{Splits.} Each is a disjunction covering its case:
+(\emph{$L_1$}) the fourth point $(1,0,t)$ of $L_1$, with $t\leftrightarrow 1/t$ identified by
+$\mathrm{diag}(1,1,1/t)$, so $t\in\{2,3,5,7,10\}$ for $p=11$ and $\{2,3,4,5,6,12\}$ for $p=13$;
+(\emph{$P_0$}) the set $M$ of the other $k-2$ four-secants $y=\mu x$ through $P_0$, $\binom{p-2}{k-2}$ choices;
+(\emph{$L_2$}) the set $Z$ with $S\cap L_2=\{P_0\}\cup\{(1,1,z):z\in Z\}$, $\binom{p-1}{3}$ choices. Since
+$\mathrm{diag}(1,1,1/t)$ fixes $M$ and maps $Z\mapsto Z/t$, all $M$ and all $Z$ are run for each representative $t$.
+
+\paragraph{Soundness tests.} \texttt{src/test\_cube.py} samples admissible normalisations of known cap-$4$ sets
+(Klein's set in $\PG(2,11)$ with $k=4$; sets of $\PG(2,7)$ with $k=4,5,6$), maps them to the representative $t$, and
+checks that each image satisfies exactly one subcase CNF as it is run. All tests pass.
+
+\paragraph{Certification.} A subcase counts as decided only with \texttt{drat-trim} \texttt{s VERIFIED} (UNSAT) or a
+model accepted by the independent checker \texttt{src/verify.py} (SAT). Each result line records the sha256 of the
+CNF and of the proof. Computations run on GitHub Actions; logs are public.
+
+\section{The minimum size of a cap-4 blocking set of PG(2,11)}\label{sec:q11}
+
+By Blokhuis' theorem a cap-$4$ set of size $\le 20$ contains a minimal one with $18\le s\le 20$; the cases are
+$(5,18)$, $(4,19)$, $(5,19)$, $(6,19)$, $(4,20)$, $(5,20)$, $(6,20)$.
+
+\begin{theorem}\label{thm:q11}
+Every cap-$4$ blocking set of $\PG(2,11)$ with at most $20$ points contains a minimal one in case $(k,s)=(5,20)$
+with $t_4\in\{21,22,23\}$. Consequently, if case $(5,20)$ is unsatisfiable, the minimum size is $21$ and Klein's
+configuration is optimal.
+\end{theorem}
+\begin{proof}
+$(5,18)$, $(4,19)$, $(5,19)$, $(4,20)$ (and $(5,17)$) are excluded by $55$ exact certificates
+(\texttt{certs\_p11.json}, \texttt{verify\_certs.py 11}). Independently of the certificates, $(5,18)$, $(5,19)$,
+$(6,19)$ and $(6,20)$ are UNSAT with \texttt{s VERIFIED} proofs in every subcase; $(6,19)$ was verified three times,
+unsplit, split by $L_1$, and split by $P_0$. The certificates leave $t_4\in\{21,22,23\}$ in $(5,20)$.
+\end{proof}
+
+For $(4,19)$, which the certificates already exclude, an independent DRAT check is in progress: for $t=2$ all
+$4320$ subcases $(M,Z)$ are \texttt{s VERIFIED}; the other values of $t$ are partly done
+(\texttt{results/q11\_cap4\_min\_status.md}).
+
+\section{Search for a cap-4 set of PG(2,13)}\label{sec:search}
+
+Weighted local search (clause weighting on violated lines, restarts at sizes $20$--$37$) finds Klein's set in
+$\PG(2,11)$ in about $0.1$\,s and cap-$5$ sets of $\PG(2,13)$ immediately, but on cap $4$ in $\PG(2,13)$ every run
+stops at exactly four violated lines. Two such near misses are in \texttt{results/q13\_nearmiss/}: a $28$-point set
+meeting every line in at most $4$ points and missing exactly $4$ lines (line spectrum
+$t_0,\dots,t_4=4,81,33,15,50$), and a $29$-point blocking set whose only defect is one $8$-secant. Whether the
+persistent value four has a structural explanation is open.
+
+\section{Status and outlook}\label{sec:status}
+
+\begin{itemize}
+\item (Q2): case $(5,20)$ of $\PG(2,11)$ is being computed ($5\times84\times120$ subcases, about $4$ CPU-minutes
+each including proof checking).
+\item (Q1): $26$ cases remain. Measured costs with the present encoding are of the order of $10^4$ CPU-hours, beyond
+free CI resources. We are working on (a) further counting exclusions using integrality and the per-line equations
+(E3), (b) per-case restrictions of point types, certified by exact certificates, added as clauses, (c) the cheapest
+cases first.
+\item The same methods apply to $q=17$ and $q=19$.
+\end{itemize}
+
+\paragraph{Reproducibility.} All scripts, certificates, result tables and sha256 hashes are in~\cite{repo};
+\texttt{README.md} lists the commands. CNFs and DRAT proofs are regenerated deterministically from the scripts.
+
+\begin{thebibliography}{99}
+\bibitem{erdos1159} T.~Bloom, Erdős problem \#1159, \url{https://www.erdosproblems.com/1159}.
+\bibitem{IP97} T.~Illés, D.~Pisinger, technical report DIKU 97-13, Copenhagen (1997); \emph{J.\ Heuristics} 7 (2001)
+59--76.
+\bibitem{BBW03} A.~Blokhuis, A.~E.~Brouwer, H.~A.~Wilbrink, \emph{Adv.\ Geom.}\ (2003), special issue, \S5.3.
+\bibitem{Blo94} A.~Blokhuis, On the size of a blocking set in PG(2,p), \emph{Combinatorica} 14 (1994) 111--114.
+\bibitem{Hir98} J.~W.~P.~Hirschfeld, \emph{Projective Geometries over Finite Fields}, 2nd ed., Oxford, 1998.
+\bibitem{pw} pw, \texttt{erdosproblemaday-verification}, directory \texttt{1159},
+\url{https://github.com/pw/erdosproblemaday-verification}.
+\bibitem{quantavane} arhancanli, \texttt{quantavane}, \url{https://github.com/arhancanli/quantavane}, directory \texttt{1159}.
+\bibitem{dvgyl} dvgyl, \texttt{math-and-theory}, \url{https://github.com/dvgyl/math-and-theory} (Lean, Singer subgroup of order $3$).
+\bibitem{plasma} plasma-ai, \texttt{erdos}, \url{https://github.com/plasma-ai/erdos}.
+\bibitem{repo} \texttt{erdos-1159} repository, \repo.
+\end{thebibliography}
+
+\end{document}
