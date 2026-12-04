@@ -1,12 +1,12 @@
 #!/bin/bash
 # Smoke test for compute.yml: q=7, case k=4 s=16 must be SAT (model checked by verify.py),
 # and gen_cnf 5 3 must be UNSAT with drat-trim s VERIFIED.
-set -e
+set -eo pipefail
 chunk=$1
 if [ "$chunk" = 0 ]; then
   python3 src/gen_cnf.py 5 3 > out/q5.cnf
   $TOOLS/cadical out/q5.cnf out/q5.drat | grep '^s '
-  $TOOLS/drat-trim out/q5.cnf out/q5.drat | grep '^s '
+  $TOOLS/drat-trim out/q5.cnf out/q5.drat | tr -d "\r" | grep "^s "
   rm out/q5.drat
 else
   python3 src/gen_cube.py 7 4 16 > out/q7.cnf

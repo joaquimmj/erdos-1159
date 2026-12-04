@@ -3,6 +3,9 @@ name: compute
 # Each job runs:  bash compute/<name>/run.sh <chunk> <chunks>   from the repo root,
 # with $TOOLS/{cadical,kissat,drat-trim} built when tools=yes. Everything the script prints goes to
 # the job log; files it writes under out/ are uploaded as an artifact.
+# Results must be PRINTED (one line per item): the artifact storage host is not reachable from where results are
+# collected, only the job logs are.
+# drat-trim prefixes its lines with \r: pipe it through tr -d "\r" before grepping "^s VERIFIED".
 # Evidence standard is the script's own: UNSAT only with drat-trim "s VERIFIED", SAT only with src/verify.py OK.
 on:
   workflow_dispatch:
@@ -55,6 +58,7 @@ jobs:
           mkdir -p bin && ln -s ../cadical/build/cadical ../kissat/build/kissat ../drat-trim/drat-trim bin/
       - name: Run
         run: |
+          set -o pipefail
           export TOOLS=$PWD/tools/bin
           mkdir -p out
           test -f compute/${{ inputs.name }}/run.sh
