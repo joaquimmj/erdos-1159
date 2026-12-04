@@ -65,7 +65,7 @@ stated there): s ≤ 23 and s ≥ 35, so 24 cases remain (24 ≤ s ≤ 34). Rows
 | 8-25 (6,600 (t,K,Z) items) | `compute/q13_8_25` | [47406096813](https://github.com/joaquimmj/erdos-1159/actions/runs/47406096813) | queued |
 | 9-28, calibration (chunks 0, 1 of 80) | `compute/q13_9_28_lx` | [47406114028](https://github.com/joaquimmj/erdos-1159/actions/runs/47406114028) | queued |
 | 6-24, t4 = 36, calibration (49 of 1,416 items) | `compute/c624_t36` | [47395248964](https://github.com/joaquimmj/erdos-1159/actions/runs/47395248964) | 0 of 49 items decided in 3,600 s (`results/q13_624_t36_calibration.tsv`): this split is too weak |
-| all 208 open (case, t4) items, level-2 catalogue | `compute/l2cat` | [47380100182](https://github.com/joaquimmj/erdos-1159/actions/runs/47380100182) | running |
+| all 208 open (case, t4) items, level-2 catalogue | `compute/l2cat` | [47380100182](https://github.com/joaquimmj/erdos-1159/actions/runs/47380100182) | no t4 excluded: 54 with survivors, 129 timeouts, 25 not run (`results/counting/l2cat_q13/`) |
 
 A case counts as closed only when every item of its split is UNSAT with drat-trim s VERIFIED and the split's
 soundness argument is written in ENCODING.md (in preparation for the splits above).
