@@ -95,8 +95,9 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
   40/40 drat-trim s VERIFIED; solve median 45 s, mean 129 s, max 1,603 s; check mean 105 s
   (`results/q11_p0/calibration/5-20-2-l2sample.tsv`). A sample decides nothing by itself.
 - Full 5-20-2: run [47098873470](https://github.com/joaquimmj/erdos-1159/actions/runs/47098873470) (32 jobs, 3,600 s solve and check caps).
-  Partial (2026-12-04 11:30 UTC, 18 jobs done, 4 hit the 355 min job limit or were cancelled, 11 still running): 6,499 of 10,080 items
-  drat-trim s VERIFIED, none failed, no SAT (`results/q11_p0/5-20-2-l2.partial.tsv`).
+  Run ended (27 jobs done, 6 cancelled at the job limit): 9,918 of 10,080 items drat-trim s VERIFIED, none failed, no SAT
+  (`results/q11_p0/5-20-2-l2.partial.tsv`). The 162 missing items lie in 10 subsets M,
+  rerun in full in [47377491091](https://github.com/joaquimmj/erdos-1159/actions/runs/47377491091).
   Subcase t=3 with `--l2` ([47307857563](https://github.com/joaquimmj/erdos-1159/actions/runs/47307857563)), cancelled on
   2026-12-04 once (5,20) was excluded by the polynomial-method certificates (runners were needed for q=13): 4,587 of
   10,080 items drat-trim s VERIFIED, none failed, no SAT (`results/q11_p0/5-20-3-l2.partial.tsv`).
