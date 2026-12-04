@@ -5,6 +5,7 @@ name: compute
 # the job log; files it writes under out/ are uploaded as an artifact.
 # Results must be PRINTED (one line per item): the artifact storage host is not reachable from where results are
 # collected, only the job logs are.
+# Solvers exit 10 (SAT) / 20 (UNSAT) and the Run step uses pipefail: guard them with "|| true" inside pipes.
 # drat-trim prefixes its lines with \r: pipe it through tr -d "\r" before grepping "^s VERIFIED".
 # Evidence standard is the script's own: UNSAT only with drat-trim "s VERIFIED", SAT only with src/verify.py OK.
 on:
