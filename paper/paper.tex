@@ -132,7 +132,7 @@ Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted
 Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ cases & exact certificates; Lemmas~\ref{lem:P}, \ref{lem:Delta} proved by hand \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
 (Q1) & open & $24$ cases (Thm.~\ref{thm:poly}); round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict; level-$2$ survivor catalogue running (\S\ref{sec:status}) \\
-(Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$: $9{,}918$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (runs 47098873470, 47377491091); $t=3$: $4{,}587$, cancelled (\S\ref{sec:status}) \\
+(Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$: $9{,}918$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (runs 47098873470, 47378035660); $t=3$: $4{,}587$, cancelled (\S\ref{sec:status}) \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
 \bottomrule
 \end{tabular}
@@ -654,7 +654,7 @@ independently of the search code.
 sample of $40$ items of $t=2$ gave a mean of $129$\,s solving and $105$\,s proof checking per item, all \texttt{s
 VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from one sample). With this split, $t=2$ (run 47098873470) has $9{,}918$ of its $10{,}080$ items closed by DRAT-verified UNSAT runs and
 none satisfiable as of 4 December 2026 (\path{results/q11_p0/5-20-2-l2.partial.tsv}); the $10$ subsets $M$ holding the
-other $162$ items are being rerun (run 47377491091). $t=3$ (run 47307857563) was cancelled after $4{,}587$ items, all
+other $162$ items are being rerun (run 47378035660). $t=3$ (run 47307857563) was cancelled after $4{,}587$ items, all
 verified UNSAT, once Theorem~\ref{thm:poly} excluded $(5,20)$. Earlier, $t=2$
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
 \texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
