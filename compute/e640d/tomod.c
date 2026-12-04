@@ -1,6 +1,6 @@
 /* Config-level (tomography) search for an affine set A in AG(2,p) with prescribed column sizes ncol[x] and, for every
    slope m = 0..p-1, a list of allowed size multisets ("profiles") of the p lines y = m x + c.
-   Implied constraint used for pruning (proof in NOTE_t640.md): P_k(m) = sum_c n_m(c) c^k = sum_A (b - m a)^k, and
+   Implied constraint used for pruning (proof in DISPATCH.md): P_k(m) = sum_c n_m(c) c^k = sum_A (b - m a)^k, and
    Q_k(m) = P_k(m) - (-m)^k Sigma_k, Sigma_k = sum_x ncol[x] x^k, has degree <= k-1 in m (k = 1..p-1).
    Normalisation: slope s0 (if s0 >= 0) is restricted to lex-min translates (y -> y + delta shifts every intercept).
    At a leaf (all p slopes chosen) A is rebuilt (point (a,b) is in A iff ncol[a] + sum_m n_m(b - m a) = N + p, where

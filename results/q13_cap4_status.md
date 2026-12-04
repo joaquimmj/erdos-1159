@@ -60,11 +60,12 @@ stated there): s ≤ 23 and s ≥ 35, so 24 cases remain (24 ≤ s ≤ 34). Rows
 | case / item | experiment | run | result |
 |---|---|---|---|
 | 11-34, t4 = 82 (typed CNF, triangle frame, 462 items) | `compute/u_t1134_82`, chunks 0, 1 (48 items, kissat 2,400 s) | [47364864857](https://github.com/joaquimmj/erdos-1159/actions/runs/47364864857) | 0 verdicts in 48 items: route abandoned |
-| 6-27, t4 = 39 (3,346 cubes) | `compute/e627t39` | [47400317213](https://github.com/joaquimmj/erdos-1159/actions/runs/47400317213) | **all 3,346 UNSAT, drat-trim s VERIFIED** (`results/q13_627/`); split proof under review |
+| 6-27, t4 = 39 (3,346 cubes) | `compute/e627t39` | [47400317213](https://github.com/joaquimmj/erdos-1159/actions/runs/47400317213) | **all 3,346 UNSAT, drat-trim s VERIFIED** (`results/q13_627/`); split proof in ENCODING §14-17 (reviewed) |
 | 8-25, 8-26 (cube-and-conquer) | `compute/w_cnc8` | [47426266247](https://github.com/joaquimmj/erdos-1159/actions/runs/47426266247) (runs 47400332776, 47420395839 failed: march_cu build with gcc 15) | queued |
 | 8-25 (6,600 (t,K,Z) items) | `compute/q13_8_25` | [47406096813](https://github.com/joaquimmj/erdos-1159/actions/runs/47406096813) | **all 6,600 UNSAT, drat-trim s VERIFIED** (`results/q13_825/`); reductions R4, R5, R8, R9 under review |
 | 9-28, calibration (chunks 0, 1 of 80) | `compute/q13_9_28_lx` | [47406114028](https://github.com/joaquimmj/erdos-1159/actions/runs/47406114028) | 116 of 4,620 Z-items UNSAT-VERIFIED (all 220 leaves each), 1.2-1.8 h per chunk (`results/q13_928/`) |
 | 9-28, chunks 2-79 | `compute/q13_9_28_lx` | [47441490578](https://github.com/joaquimmj/erdos-1159/actions/runs/47441490578) | queued |
+| 6-27, t4 = 40 (exact search, D-frame) | `compute/e640d` | local (two programs) + [47432469250](https://github.com/joaquimmj/erdos-1159/actions/runs/47432469250) | **no set**: 112/112 items sols=0; third program agrees; reduction reviewed |
 | 6-24, t4 = 36, calibration (49 of 1,416 items) | `compute/c624_t36` | [47395248964](https://github.com/joaquimmj/erdos-1159/actions/runs/47395248964) | 0 of 49 items decided in 3,600 s (`results/q13_624_t36_calibration.tsv`): this split is too weak |
 | all 208 open (case, t4) items, level-2 catalogue | `compute/l2cat` | [47380100182](https://github.com/joaquimmj/erdos-1159/actions/runs/47380100182) | no t4 excluded: 54 with survivors, 129 timeouts, 25 not run (`results/counting/l2cat_q13/`) |
 

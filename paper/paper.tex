@@ -694,9 +694,11 @@ cancelled.
 \item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}). Case $8$-$25$ is split, by symmetry reductions on top of Lemma~\ref{lem:norm} (the fourth point of $L_1$ up to the
 anharmonic group, a canonical set of $4$-secant slopes through $P_0$, a lexicographically minimal $S\cap L_2$, and
 $|S|$ counted on the pencil of $P_0$), into $6{,}600$ items, all UNSAT with \texttt{drat-trim s VERIFIED} (run
-47406096813, \path{results/q13_825/}); the written proofs of these reductions are under review. In case $6$-$27$ (where the certificates leave $t_4\in\{39,40\}$), the subcase $t_4=39$ is split
-into $3{,}346$ cubes, all UNSAT with \texttt{drat-trim s VERIFIED} (run 47400317213, \path{results/q13_627/}); the
-written proof of this split is under review, and $t_4=40$ is open. A lemma-free split of $6$-$24$, $t_4=36$, into
+47406096813, \path{results/q13_825/}); the written proofs of these reductions are under review. Case $6$-$27$ is excluded (the certificates leave $t_4\in\{39,40\}$): $t_4=39$ is split into $3{,}346$ cubes,
+all UNSAT with \texttt{drat-trim s VERIFIED} (run 47400317213, \path{results/q13_627/}, split argument in
+\texttt{ENCODING.md} \S14--17, reviewed); for $t_4=40$, with the middle $2$-secant at infinity and a point of type
+$(9,1,0,4)$ on it as vertical direction, the column sizes are rigid and a power-sum condition holds, and an exhaustive
+exact search (three independently written programs) finds no set; there is no DRAT proof for this part. A lemma-free split of $6$-$24$, $t_4=36$, into
 $1{,}416$ items decided none of $49$ sampled items in $3{,}600$\,s. Lemmas~\ref{lem:P} and~\ref{lem:Delta} add nothing at the second level for
 $s\ge24$: their filters are vacuous for $s\ge26$ (a finite check) and leave survivors at every window edge for $s=24,25$.
 A full level-$2$ catalogue of the $208$ open $(k,s,t_4)$ items is running (\path{compute/l2cat}, run 47380100182). In an initial round all $37$ cases ran $16{,}200$\,s each with CaDiCaL without a
