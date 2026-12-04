@@ -124,3 +124,18 @@ other repositories was not possible. Web-search results seen only as snippets ar
   and records the number of external lines, it may already settle the PG(2,11) minimum.
 - Wording until the owner has read the live erdosproblems.com thread and these papers: "we did not find this in the
   sources we searched (list dated 2026-12-03)", never "new" or "first".
+
+## Fifth pass, 2026-12-04 (Lemmas P and Δ)
+Only arXiv was reachable (CWI, UPC, Elsevier, Springer, core.ac.uk, the Iraqi journal hosts: proxy 403).
+- **(P1)** = Blokhuis–Brouwer, Bull. LMS 18 (1986) 132–134 (seen through abstract and citations).
+- **(P2)/(P3):** the standard derivative device for lacunary polynomials (Blokhuis, ICM 2002, arXiv:math/0304463 §3–4,
+  read; Ball 1996, Ball–Blokhuis 1996, Blokhuis–Storme–Szőnyi 1999 on multiple blocking sets, unread). Not found stated.
+- **Lemma Δ (iii)–(v):** a variant of the resultant lemma: Weiner, FFA 10 (2004) 390–404, Lemma 3.4; Szőnyi–Weiner,
+  Adv. Math. 267 (2014) 381–394; restated in Szőnyi–Weiner, arXiv:1901.09649 (read), Result 2.1 and Remark 2.4, with
+  u = G, v = G_X, m = 1, s = n = e. G is Szőnyi's reduced Rédei polynomial.
+- **Not found in the sources read:** step (ii) of Δ (squarefreeness from cap 4, minimality and s < 3p+3−2w), the
+  resulting inequalities on line spectra, and the minimum 21 for cap-4 blocking sets of PG(2,11).
+- **Unread, to check before a paper:** Kiss–Szőnyi, *Finite Geometries* (CRC 2019); Ball, *Finite Geometry and
+  Combinatorial Applications* (2015); Ball, "Polynomials in finite geometries" (Surveys in Combinatorics 1999);
+  Szőnyi–Weiner, JACO 40 (2014); the Iraqi (k,4)-arc classifications of PG(2,11) listed above.
+- Wording: "(P1) is known; (P2), (P3) and step (ii) of Δ were not found in the sources we searched (2026-12-04)".

@@ -51,7 +51,7 @@ DRAT proofs accepted by \texttt{drat-trim}); earlier partial results for some of
 runs of~\cite{pw} and the Lean theorem of~\cite{dvgyl} (Remark~\ref{rem:earlier}).
 (iii) Computer-assisted: the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$, so Klein's configuration
 is optimal. The last case, $(k,s)=(5,20)$, is excluded by exact certificates that use the two polynomial conditions;
-an independent SAT check of that case without them is in progress ($6{,}499$ of the $10{,}080$ items of its first
+an independent SAT check of that case without them is in progress ($9{,}918$ of the $10{,}080$ items of its first
 subcase DRAT-verified UNSAT, none satisfiable, as of 4 December 2026).
 (iv) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
@@ -131,8 +131,8 @@ Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certific
 Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
 Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ cases & exact certificates; Lemmas~\ref{lem:P}, \ref{lem:Delta} proved by hand \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
-(Q1) & open & no further $q=13$ run is recorded; round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict (\S\ref{sec:status}) \\
-(Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$: $6{,}499$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (run 47098873470); $t=3$ launched (\S\ref{sec:status}) \\
+(Q1) & open & $24$ cases (Thm.~\ref{thm:poly}); round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict; level-$2$ survivor catalogue running (\S\ref{sec:status}) \\
+(Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$: $9{,}918$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (runs 47098873470, 47377491091); $t=3$: $4{,}587$, cancelled (\S\ref{sec:status}) \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
 \bottomrule
 \end{tabular}
@@ -351,7 +351,7 @@ Let $P\in S$ and $e=s-p-1$. Then (P1) $v_2+v_3+v_4\le e+1$, i.e.\ $v_1(P)\ge 2p+
 and otherwise $v_3+v_4\le e-1$ or $v_2=0$; (P3) $v_4\le e-1$ if $p\nmid e(e-1)$, and otherwise $v_4\le e-2$ or $v_3=0$.
 \end{lemma}
 \begin{proof}
-(P1) is the bound of Blokhuis and Brouwer; we reprove it because (P2) and (P3) come from the same polynomial. Take
+(P1) is the bound of Blokhuis and Brouwer~\cite{BB86}; we reprove it because (P2) and (P3) come from the same polynomial. Take
 $P=(0,0,1)$ with the tangent $x=0$ at $P$ (minimality). For a line $u=(u_0,u_1,u_2)$ put
 $F(U)=\prod_{b\in S\setminus\{P\}}(b_0U_0+b_1U_1+b_2U_2)$, homogeneous of degree $p+e$. Every line with $u_2\ne0$
 misses $P$ and so meets $S\setminus\{P\}$: $F(u_0,u_1,1)=0$ on $\mathrm{GF}(p)^2$. Reducing by $X^p-X$ and $Y^p-Y$
@@ -381,13 +381,13 @@ satisfies $R(X,m)=\prod_c(X-c)^{n_m(c)}=(X^p-X)Q_m$ with $Q_m=\prod_c(X-c)^{e_m(
 the coefficients of $X^{p+e},\dots,X^p$ in $R(X,m)$ are those of $Q_m$, so $G(X,Y):=\sum_{j=0}^{e}(-1)^j\sigma_j(Y)X^{e-j}$
 satisfies $G(X,m)=Q_m$ for every $m\in M$.
 (ii) $G$ is squarefree. Otherwise $\pi^2\mid G$ with $\pi$ irreducible, monic in $X$ of degree $h\ge1$ and of total
-degree $h$ (a factor of the homogenisation of $G$). For $m\in M$, $\pi(X,m)^2\mid Q_m$ and $e_m\le3$, so $\pi(X,m)$ has
+degree $h$ (by Gauss's lemma $\pi\in\mathrm{GF}(p)[X,Y]$; total degree $h$ since it is a factor of the homogenisation of $G$). For $m\in M$, $\pi(X,m)^2\mid Q_m$ and $e_m\le3$, so $\pi(X,m)$ has
 $h$ distinct roots $c$, each with $e_m(c)\ge2$: we get $h|M|$ lines that are at least $3$-secants. If $h\ge2$,
 $\pi$ has no factor $X-b+aY$, so each affine point lies on at most $h$ of these lines, and double counting gives
 $3h|M|\le h|A|$, i.e.\ $s\ge3p+3-2w$. If $h=1$, all these lines pass through one affine point $Q_0$; if
 $Q_0\in S$ it lies on no tangent (its other lines meet $\ell_\infty\cap S$), against minimality; if $Q_0\notin S$,
 counting $S$ on the lines through $Q_0$ gives $s\ge3(p+1-w)+w$. Both contradict the hypothesis.
-(iii) Since $e<p$, $D(Y)=\mathrm{Disc}_XG$ is non-zero, and it has degree $\le e(e-1)$ (isobaric of weight $e(e-1)$,
+(iii) Every irreducible factor of $G$ has $X$-degree $\le e<p$, so it is separable; with (ii), $D(Y)=\mathrm{Disc}_XG$ is non-zero, and it has degree $\le e(e-1)$ (isobaric of weight $e(e-1)$,
 with $\sigma_j$ of weight $j$ and degree $\le j$).
 (iv) For $m\in M$, $\mathrm{ord}_{Y=m}D\ge\sum_c(e_m(c)-1)_+$: by Hensel, $G(X,m+T)=\prod_cf_c$ over
 $\mathrm{GF}(p)[[T]]$ with $f_c\equiv(X-c)^{e_m(c)}$; the resultants between different factors are units, and after
@@ -402,8 +402,15 @@ and for $w=1$ (a tangent at $P$) the type restriction $v_1(P)\ge\beta_1$. On Kle
 $q=11$) both lemmas were checked at every point and on every line, including the polynomials $g,h_i$, $G$ and $D$
 (\texttt{check\_real.py --algebra}); there ($\Delta$) reads $28\le30$ on every $4$-secant. Random minimal
 blocking sets of $\PG(2,p)$, $p=7,11,13$, were used to test the steps (iii)--(iv) (\texttt{test\_random.py}).
-We have not yet searched the literature for Lemma~\ref{lem:Delta}, nor for (P2) and (P3), and make no claim of
-novelty.
+Three independent re-derivations of both proofs found no gap. An exhaustive search ($p=5$; $p=7$ with $e\le3$) and
+random minimal blocking sets of $\PG(2,p)$, $p=5,7,11,13$ (about $10^7$ lines and $1.5\cdot10^7$ points) gave no
+counterexample. ($\Delta$) is attained with equality in small cases, and it fails without minimality (already at $p=5$).
+\emph{Literature.} (P1) is~\cite{BB86}. (P2) and (P3) use the standard derivative device of lacunary polynomials
+(Rédei; see~\cite{Blo02}); we could not find them stated in the sources we could read. Steps (iii)--(v) of
+Lemma~\ref{lem:Delta} are a variant of the resultant lemma of Weiner and of Szőnyi--Weiner (\cite{We04}, Lemma~3.4;
+\cite{SzW19}, Result~2.1 and Remark~2.4) with $u=G$, $v=G_X$, here by the discriminant route and with squarefreeness
+over $\mathrm{GF}(p)(Y)$ in place of a specialisation; $G$ is the usual reduced Rédei polynomial. We could not find
+step (ii) or the resulting inequalities for cap-$4$ sets in the sources we searched, and we make no claim of novelty.
 
 \begin{theorem}[exact certificates using Lemmas~\ref{lem:P} and~\ref{lem:Delta}]\label{thm:poly}
 (a) At $q=11$, no minimal cap-$4$ blocking set is in case $(5,20)$ or $(6,19)$. (b) At $q=13$, none is in case
@@ -645,13 +652,16 @@ independently of the search code.
 \begin{itemize}
 \item (Q2): case $(5,20)$ of $\PG(2,11)$, split by $L_1$, $P_0$ and $L_2$, has $5\times84\times120=50{,}400$ items. A
 sample of $40$ items of $t=2$ gave a mean of $129$\,s solving and $105$\,s proof checking per item, all \texttt{s
-VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from one sample). With this split, $t=2$ (run 47098873470) has $6{,}499$ of its $10{,}080$ items closed by DRAT-verified UNSAT runs and
-none satisfiable as of 4 December 2026 (\path{results/q11_p0/5-20-2-l2.partial.tsv}); $t=3$ has been launched
-(run 47307857563). Earlier, $t=2$
+VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from one sample). With this split, $t=2$ (run 47098873470) has $9{,}918$ of its $10{,}080$ items closed by DRAT-verified UNSAT runs and
+none satisfiable as of 4 December 2026 (\path{results/q11_p0/5-20-2-l2.partial.tsv}); the $10$ subsets $M$ holding the
+other $162$ items are being rerun (run 47377491091). $t=3$ (run 47307857563) was cancelled after $4{,}587$ items, all
+verified UNSAT, once Theorem~\ref{thm:poly} excluded $(5,20)$. Earlier, $t=2$
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
 \texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
 cancelled.
-\item (Q1): $26$ cases remain. In an initial round all $37$ cases ran $16{,}200$\,s each with CaDiCaL without a
+\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}). Lemmas~\ref{lem:P} and~\ref{lem:Delta} add nothing at the second level for
+$s\ge24$: their filters are vacuous for $s\ge26$ (a finite check) and leave survivors at every window edge for $s=24,25$.
+A full level-$2$ catalogue of the $208$ open $(k,s,t_4)$ items is running (\path{compute/l2cat}, run 47377710788). In an initial round all $37$ cases ran $16{,}200$\,s each with CaDiCaL without a
 verdict, and no further $q=13$ run is recorded. We have no measured cost for $q=13$. For comparison, at $q=11$ the case $(4,20)$, split as above, was
 estimated at about $10^4$ CPU-hours from a $40$-item sample (it is excluded by certificates and was not run). We are
 working on (a) further counting exclusions using integrality and the per-line equations (E3), (b) per-case
@@ -750,6 +760,12 @@ ICM 2002}, vol.~III, 537--545, arXiv:math/0304463.
 arXiv:2106.05908 (2021), \S4.
 \bibitem{AGY22} S.~Asgarli, D.~Ghioca, C.~H.~Yip, Plane curves giving rise to blocking sets over finite fields,
 arXiv:2208.13299 (2022, revised 2023).
+\bibitem{BB86} A.~Blokhuis, A.~E.~Brouwer, Blocking sets in Desarguesian projective planes, \emph{Bull.\ London
+Math.\ Soc.}\ 18 (1986) 132--134.
+\bibitem{We04} Zs.~Weiner, On $(k,p^e)$-arcs in Galois planes of order $p^h$, \emph{Finite Fields Appl.}\ 10 (2004)
+390--404 (Lemma~3.4, as quoted in~\cite{SzW19}).
+\bibitem{SzW19} T.~Szőnyi, Zs.~Weiner, Stability of $k$ mod $p$ multisets and small weight codewords of the code
+generated by the lines of $\PG(2,q)$, arXiv:1901.09649.
 \bibitem{repo} \texttt{erdos-1159} repository, \repo.
 \end{thebibliography}
 

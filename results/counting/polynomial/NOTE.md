@@ -76,7 +76,8 @@ e+1 ≤ p−1 < p. Hence with G(X,Y) := Σ_{j=0}^{e} (−1)^j σ_j(Y) X^{e−j}
 (monic in X, coefficient of X^{e−j} of degree ≤ j): **G(X,m) = Π_c (X−c)^{e_m(c)} for every m ∈ M.**
 (ii) G is squarefree over GF(p)(Y). Else G = π²K with π irreducible, monic in X, of X-degree h ≥ 1 and total degree
 h (homogenise: a factor of a homogeneous polynomial with constant X^e-coefficient is homogeneous with constant
-leading X-coefficient). (Separability: e < p, so G_X ≠ 0 and a common factor of G and G_X is a repeated factor.)
+leading X-coefficient). (Separability: every irreducible factor of G has X-degree ≤ e < p, so it is separable; with (ii), Disc_X G ≠ 0.
+The repeated factor π can be taken in GF(p)[X,Y], monic in X, by Gauss's lemma.)
 For m ∈ M, π(X,m)² divides Π (X−c)^{e_m(c)} with e_m ≤ 3, so π(X,m) has h distinct roots c, each with
 e_m(c) ≥ 2, i.e. the h lines are ≥3-secants of A. Let L_π be these h|M| lines.
  - If h ≥ 2, π has no linear factor, so for an affine point Q = (a,b), π(b − aY, Y) is a nonzero polynomial of
@@ -150,12 +151,17 @@ y·col + λ_k[v4 = k] + Σ λ_Dw v_w v1 ≤ 0 and y·rhs + λ_k + Σ λ_Dw t_w �
 - Weil/Homma–Kim type point counts on the curve G = 0: need t3'+2t4' < p−1; far from true.
 
 ## 7. Not done / risks / suggestions
-- Lemma Δ is the load-bearing new ingredient (q=11 (5,20), q=13 s=23). Its proof (section 3) should be re-read by a
-  human, in particular (ii) (squarefreeness via (b) and minimality) and (iv). Tests exercise every step except the
-  cap-4-specific claim D ≠ 0 at sizes other than Klein's (no other real cap-4 set exists in the range); the affine
-  test covers it with the weaker hypothesis |A| < 2|M|+1.
-- I did not check the literature for Lemma Δ; (P1) is Blokhuis–Brouwer; (P2)/(P3) are the standard multiplicity
-  refinement, probably known. Do not call them new without a search.
+- Lemma Δ is the load-bearing ingredient (q=11 (5,20), q=13 s=23). Independent checks on 2026-12-04: three separate
+  re-derivations of the proofs found no gap; an exhaustive search (p=5; p=7, e ≤ 3), random minimal blocking sets of
+  PG(2,p), p=5,7,11,13 (about 10^7 lines), and the double-swap neighbourhoods of Klein's set and the Illés–Pisinger
+  24-set gave no counterexample; (Δ) is attained with equality in small cases and fails without minimality (p=5).
+  A separate exact checker re-validated all certificates (and all 14 new ones fail without the lemma rows).
+  A human re-read before publication is still advised.
+- Literature (2026-12-04, PRIOR_ART.md): (P1) is Blokhuis–Brouwer (Bull. LMS 18 (1986) 132–134); (P2)/(P3) use the
+  standard derivative device (Rédei; Blokhuis ICM 2002), not found stated; steps (iii)–(v) of Δ are a variant of the
+  Weiner / Szőnyi–Weiner resultant lemma (Weiner, FFA 10 (2004), Lemma 3.4; Szőnyi–Weiner, arXiv:1901.09649,
+  Result 2.1, Remark 2.4) with u = G, v = G_X. Step (ii) and the cap-4 inequalities were not found in the sources read.
+  Never call any of this new.
 - Per-line use (stronger): a line of type w must carry S-points with Σ v1 ≥ β_w. This filters line compositions in
   level 2 (the level-2 generator): drop compositions of type w violating it, and restrict S-types by Lemma P and Δ_1.
   Tried with a patched copy of the level-2 generator/verifier (not included here: S-types filtered by
