@@ -40,17 +40,19 @@ is $\PG(2,13)$, where $c\in\{4,5\}$. We report partial
 results towards deciding $c(\PG(2,13))$ and the related question of the minimum size of a cap-$4$ blocking set of
 $\PG(2,11)$ (known to be $19$, $20$ or $21$).
 (i) Line-pair double-counting equations, with exact Farkas certificates, together with a short proof by hand for
-the case $(k,s)=(7,22)$, show that a minimal cap-$4$ blocking set of $\PG(2,13)$ has between $23$ and $34$ points and falls into
-one of $26$ explicit cases. (Part of this range was known: $s\ge21$ is Blokhuis' theorem~\cite{Blo94}; $s=21$ is
+the case $(k,s)=(7,22)$ and two conditions from the polynomial method (a pencil lemma and a discriminant bound on the
+Rédei polynomial, \S\ref{sec:poly}), show that a minimal cap-$4$ blocking set of $\PG(2,13)$ has between $24$ and $34$ points and falls into
+one of $24$ explicit cases. (Part of this range was known: $s\ge21$ is Blokhuis' theorem~\cite{Blo94}; $s=21$ is
 reported to be excluded by the classification of Blokhuis, Brouwer and Wilbrink~\cite{BBW03}, not confirmed by us
 from the paper; \cite{gacha} contains an unreviewed argument excluding $s=36,37$. Our proof uses none of these.)
 (ii) Computer-assisted: no cap-$4$ blocking set of $\PG(2,13)$ is invariant under a non-identity collineation (orbit
 SAT models for all eight conjugacy classes of subgroups of prime order of $\PGL(3,13)$, all unsatisfiable with
 DRAT proofs accepted by \texttt{drat-trim}); earlier partial results for some of these classes are the orbit-union
 runs of~\cite{pw} and the Lean theorem of~\cite{dvgyl} (Remark~\ref{rem:earlier}).
-(iii) Computer-assisted: the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $20$ or $21$, and it is $21$ if
-and only if a single case, $(k,s)=(5,20)$, has no solution; of its first subcase ($10{,}080$ items), $6{,}499$ items
-are closed by DRAT-verified UNSAT runs and none is satisfiable, as of 4 December 2026.
+(iii) Computer-assisted: the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$, so Klein's configuration
+is optimal. The last case, $(k,s)=(5,20)$, is excluded by exact certificates that use the two polynomial conditions;
+an independent SAT check of that case without them is in progress ($6{,}499$ of the $10{,}080$ items of its first
+subcase DRAT-verified UNSAT, none satisfiable, as of 4 December 2026).
 (iv) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
 Each result states its status (exact certificate, DRAT-verified solver run, proof by hand, solver verdict, or
@@ -127,9 +129,10 @@ item & result & evidence \\
 \midrule
 Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certificates + proof by hand (case $7$-$22$) \\
 Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
-Thm.~\ref{thm:q11} & (Q2): minimum is $20$ or $21$ & computer-assisted: certificates + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
+Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ cases & exact certificates; Lemmas~\ref{lem:P}, \ref{lem:Delta} proved by hand \\
+Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
 (Q1) & open & no further $q=13$ run is recorded; round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict (\S\ref{sec:status}) \\
-(Q2) & open & subcase $t=2$ of $(5,20)$: $6{,}499$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (run 47098873470); $t=3$ launched (\S\ref{sec:status}) \\
+(Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$: $6{,}499$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (run 47098873470); $t=3$ launched (\S\ref{sec:status}) \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
 \bottomrule
 \end{tabular}
@@ -334,6 +337,96 @@ Three separately written checkers reproduced all level-one and level-two certifi
 lists; their outputs are not archived. Blokhuis' bound gives only $s\ge27$ and $s\ge30$. Neither $c(\PG(2,17))$
 nor $c(\PG(2,19))$ is decided.
 
+\section{Two conditions from the polynomial method}\label{sec:poly}
+
+Lemma~\ref{lem:pairs} and its consequences are linear in the type counts. Every $\mathrm{GF}(p)$-linear identity in
+the line sizes that holds for all point sets follows from the pencil sums (E0) taken mod $p$ (the dual of the code
+spanned by the pencils is spanned by their differences; \path{results/counting/polynomial/NOTE.md}, \S6). So
+power-sum and Rédei-coefficient identities give nothing new. The two conditions below use non-linear information:
+root multiplicities and a discriminant. In this section $q=p$ is prime, $S$ is a minimal cap-$4$ blocking set,
+$s=|S|$, and $m_\ell=|\ell\cap S|-1$.
+
+\begin{lemma}[pencil]\label{lem:P}
+Let $P\in S$ and $e=s-p-1$. Then (P1) $v_2+v_3+v_4\le e+1$, i.e.\ $v_1(P)\ge 2p+1-s$; (P2) $v_3+v_4\le e$ if $p\nmid e$,
+and otherwise $v_3+v_4\le e-1$ or $v_2=0$; (P3) $v_4\le e-1$ if $p\nmid e(e-1)$, and otherwise $v_4\le e-2$ or $v_3=0$.
+\end{lemma}
+\begin{proof}
+(P1) is the bound of Blokhuis and Brouwer; we reprove it because (P2) and (P3) come from the same polynomial. Take
+$P=(0,0,1)$ with the tangent $x=0$ at $P$ (minimality). For a line $u=(u_0,u_1,u_2)$ put
+$F(U)=\prod_{b\in S\setminus\{P\}}(b_0U_0+b_1U_1+b_2U_2)$, homogeneous of degree $p+e$. Every line with $u_2\ne0$
+misses $P$ and so meets $S\setminus\{P\}$: $F(u_0,u_1,1)=0$ on $\mathrm{GF}(p)^2$. Reducing by $X^p-X$ and $Y^p-Y$
+gives $F(X,Y,1)=(X^p-X)A+(Y^p-Y)B$ with $\deg A,\deg B\le e$; homogenising and setting $U_2=0$,
+$g(X):=F(X,1,0)=X^pa(X)+b(X)$ with $\deg a,\deg b\le e$. The roots $x\in\mathrm{GF}(p)$ of $g$ are the lines
+$(x,1,0)$ through $P$, with multiplicity $m_\ell\le 3<p$; the tangent $x=0$ gives $\deg g=p+e$, so the leading
+coefficient $a_e$ of $a$ is non-zero. Since $(X^p)'=0$, $g^{(i)}(x)=h_i(x)$ for $x\in\mathrm{GF}(p)$, where
+$h_i=Xa^{(i)}+b^{(i)}$ has degree $\le e+1-i$ and $X^{e+1-i}$-coefficient $e(e-1)\cdots(e-i+1)a_e$. A root has
+multiplicity $\ge j$ iff $h_0,\dots,h_{j-1}$ vanish there. $h_0$ has degree exactly $e+1$: (P1). If $p\nmid e$, $h_1$
+has degree $e$; otherwise $h_1\ne0$ has degree $\le e-1$, or $h_1=0$ and every root of $g$ is at least double, i.e.\
+$v_2=0$: (P2). (P3) is the same with $h_2$.
+\end{proof}
+
+\begin{lemma}[discriminant]\label{lem:Delta}
+Let $\ell_\infty$ be a line with $w=|\ell_\infty\cap S|\ge1$, put $e=s-w-p$, and assume $0\le e\le p-2$ and
+$s<3p+3-2w$. Then
+\[\sum_{R\in\ell_\infty\setminus S}\ \sum_{\ell\ni R,\,\ell\ne\ell_\infty}(|\ell\cap S|-2)_+\ \le\ e(e-1).\tag{$\Delta$}\]
+Equivalently, by (E3) on $\ell_\infty$ and $v_3+2v_4=s-p-2+v_1$ on $S$ (Lemma~\ref{lem:std}),
+$\sum_{Q\in\ell_\infty\cap S}v_1(Q)\ge\beta_w:=t_3+2t_4+(w-1)(w-2)-w(s-p-2)-e(e-1)$.
+\end{lemma}
+\begin{proof}
+Let $\ell_\infty=\{z=0\}$ with $(0,1,0)\in S$, $A=S\setminus\ell_\infty$ (so $|A|=p+e$), and
+$M=\{m:(1,m,0)\notin S\}$, $|M|=p+1-w$. For $m\in M$ every line $y=mx+c$ meets $S$ only in $A$, in
+$n_m(c)\in\{1,\dots,4\}$ points; put $e_m(c)=n_m(c)-1$.
+(i) The Rédei polynomial $R(X,Y)=\prod_{(a,b)\in A}(X-b+aY)=\sum_j(-1)^j\sigma_j(Y)X^{p+e-j}$, $\deg\sigma_j\le j$,
+satisfies $R(X,m)=\prod_c(X-c)^{n_m(c)}=(X^p-X)Q_m$ with $Q_m=\prod_c(X-c)^{e_m(c)}$ of degree $e$. As $\deg XQ_m=e+1<p$,
+the coefficients of $X^{p+e},\dots,X^p$ in $R(X,m)$ are those of $Q_m$, so $G(X,Y):=\sum_{j=0}^{e}(-1)^j\sigma_j(Y)X^{e-j}$
+satisfies $G(X,m)=Q_m$ for every $m\in M$.
+(ii) $G$ is squarefree. Otherwise $\pi^2\mid G$ with $\pi$ irreducible, monic in $X$ of degree $h\ge1$ and of total
+degree $h$ (a factor of the homogenisation of $G$). For $m\in M$, $\pi(X,m)^2\mid Q_m$ and $e_m\le3$, so $\pi(X,m)$ has
+$h$ distinct roots $c$, each with $e_m(c)\ge2$: we get $h|M|$ lines that are at least $3$-secants. If $h\ge2$,
+$\pi$ has no factor $X-b+aY$, so each affine point lies on at most $h$ of these lines, and double counting gives
+$3h|M|\le h|A|$, i.e.\ $s\ge3p+3-2w$. If $h=1$, all these lines pass through one affine point $Q_0$; if
+$Q_0\in S$ it lies on no tangent (its other lines meet $\ell_\infty\cap S$), against minimality; if $Q_0\notin S$,
+counting $S$ on the lines through $Q_0$ gives $s\ge3(p+1-w)+w$. Both contradict the hypothesis.
+(iii) Since $e<p$, $D(Y)=\mathrm{Disc}_XG$ is non-zero, and it has degree $\le e(e-1)$ (isobaric of weight $e(e-1)$,
+with $\sigma_j$ of weight $j$ and degree $\le j$).
+(iv) For $m\in M$, $\mathrm{ord}_{Y=m}D\ge\sum_c(e_m(c)-1)_+$: by Hensel, $G(X,m+T)=\prod_cf_c$ over
+$\mathrm{GF}(p)[[T]]$ with $f_c\equiv(X-c)^{e_m(c)}$; the resultants between different factors are units, and after
+$X\mapsto X+c$ every non-leading coefficient of $f_c$ is divisible by $T$, so the isobaric form of the discriminant
+gives $T^{e_m(c)-1}\mid\mathrm{Disc}f_c$.
+(v) Summing over $m\in M$ gives ($\Delta$), since the lines through $(1,m,0)$ other than $\ell_\infty$ are the lines
+$y=mx+c$.
+\end{proof}
+
+Summing the second form over the $w$-secants gives the linear inequality $\sum_{P\in S}v_w(P)v_1(P)\ge t_w\beta_w$,
+and for $w=1$ (a tangent at $P$) the type restriction $v_1(P)\ge\beta_1$. On Klein's $21$-set (case $(4,21)$,
+$q=11$) both lemmas were checked at every point and on every line, including the polynomials $g,h_i$, $G$ and $D$
+(\texttt{check\_real.py --algebra}); there ($\Delta$) reads $28\le30$ on every $4$-secant. Random minimal
+blocking sets of $\PG(2,p)$, $p=7,11,13$, were used to test the steps (iii)--(iv) (\texttt{test\_random.py}).
+We have not yet searched the literature for Lemma~\ref{lem:Delta}, nor for (P2) and (P3), and make no claim of
+novelty.
+
+\begin{theorem}[exact certificates using Lemmas~\ref{lem:P} and~\ref{lem:Delta}]\label{thm:poly}
+(a) At $q=11$, no minimal cap-$4$ blocking set is in case $(5,20)$ or $(6,19)$. (b) At $q=13$, none is in case
+$6$-$23$, $7$-$23$ or $7$-$22$; hence $24\le s\le34$ and $24$ cases remain. (c) At $q=17$ the cases $9$-$30$ and $9$-$31$
+lose $t_4\in\{61,62\}$ and $t_4\in\{60,61\}$; at $q=19$, $10$-$33$ is excluded at level one, $10$-$34$ loses $t_4=80$
+and $11$-$34$ loses $t_4=86$.
+\end{theorem}
+\begin{proof}[Evidence]
+For each case and each $t_4$ left by \S\ref{sec:count}, the level-one system is extended by the type restrictions of
+Lemma~\ref{lem:P} and of ($\Delta$) with $w=1$, and by the inequalities $\sum v_wv_1\ge t_w\beta_w$, $w=2,3,4$, where
+the hypotheses of Lemma~\ref{lem:Delta} hold. The certificates (\path{results/counting/polynomial/certs_o_p*.json})
+are checked in exact arithmetic by \texttt{verify\_o.py}, which enumerates the types itself, rebuilds the rows,
+re-derives the restrictions from the statements of the lemmas, and also re-checks all level-one certificates
+(outputs \texttt{verify\_o\_p*.txt}). The actual type counts of Klein's set satisfy the whole extended system
+(\texttt{check\_known\_o.py}). An example that can be checked by hand: in $(5,20)$ with $t_4=23$,
+$t=(86,10,14,23)$, (P1) gives $v_1\ge3$ on $S$ and $\beta_4=18$; on every admitted type of a point of $S$,
+$19v_1v_4+50v_2+5v_3-97v_4\le0$, while summing over $S$ with Lemma~\ref{lem:std} and $\sum v_4v_1\ge t_4\beta_4$ gives
+$19\cdot23\cdot18+50\cdot20+5\cdot42-97\cdot92=152>0$.
+\end{proof}
+
+The lemmas say nothing once $s\ge2p-1$ (Lemma~\ref{lem:P}) or $e>p-2$ (Lemma~\ref{lem:Delta}); at $q=13$ they are
+empty for $s\ge29$, and adding them to the second level of \S\ref{sec:count1719} gave no new exclusion at $s=24,25$.
+
 \section{No symmetric cap-4 sets in PG(2,13)}\label{sec:sym}
 
 \begin{theorem}[computer-assisted]\label{thm:sym}
@@ -502,23 +595,23 @@ $t_4\ge\lceil(s^2-37s+399)/3\rceil$ gives $t_4\ge20>17$ at $s=17$ and $t_4\ge19>
 (\texttt{ENCODING.md} \S11), but we do not need it, since the certificates below exclude $(5,17)$.
 
 \begin{theorem}[computer-assisted]\label{thm:q11}
-The minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $20$ or $21$. It is $21$ if and only if no minimal
-cap-$4$ blocking set of $\PG(2,11)$ is in case $(5,20)$; such a set would have $t_4\in\{21,22,23\}$. If the minimum
-is $21$, Klein's configuration has minimum size.
+The minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$; Klein's configuration has minimum size.
 \end{theorem}
 \begin{proof}
 Klein's configuration gives the upper bound $21$. The cases $(5,17)$, $(5,18)$, $(4,19)$, $(5,19)$ and $(4,20)$ are
 excluded by the $55$ exact certificates (\texttt{results/counting/certs\_p11.json}, checked by \texttt{verify\_certs.py 11};
-output in \texttt{verify\_out\_p11.txt}); these certificates also
-leave $t_4\in\{21,22,23\}$ in
-$(5,20)$. Independently of the certificates, $(5,18)$ and $(5,19)$ are UNSAT with \texttt{s VERIFIED} proofs in
-every subcase. The cases $(6,19)$ and $(6,20)$, which the certificates do not exclude, are UNSAT with \texttt{s
+output in \texttt{verify\_out\_p11.txt}); these certificates also leave $t_4\in\{21,22,23\}$ in $(5,20)$, and
+Theorem~\ref{thm:poly}(a) excludes these three values. Independently of the certificates, $(5,18)$ and $(5,19)$ are
+UNSAT with \texttt{s VERIFIED} proofs in every subcase. The cases $(6,19)$ and $(6,20)$ are UNSAT with \texttt{s
 VERIFIED} proofs in every $(t,M)$ subcase of the combined $L_1$ and $P_0$ split ($5\times\binom94=630$ CNFs each,
 with one $t$ per pair $\{t,1/t\}$ as justified in \S\ref{sec:sat}); $(6,19)$ was verified three times: unsplit, split by $L_1$, and
 split by $P_0$ (\texttt{results/q11\_cap4\_min\_status.md}); only the $P_0$ split has full hashes, so the other two
-runs are supplementary. Hence no cap-$4$ set has at most $19$ points, and one with
-$20$ points exists if and only if a minimal one in case $(5,20)$ exists.
+runs are supplementary; Theorem~\ref{thm:poly}(a) excludes $(6,19)$ once more. Hence no cap-$4$ set has at most $20$ points.
 \end{proof}
+
+The result rests on the proofs of Lemmas~\ref{lem:P} and~\ref{lem:Delta} (by hand), on exact certificates, on the
+DRAT proofs for $(6,19)$ and $(6,20)$, and on the case split. Case $(5,20)$ is also being run with the SAT split of
+\S\ref{sec:sat}, which does not use the lemmas, as an independent check (\S\ref{sec:status}).
 
 The exclusion of $(5,18)$, i.e.\ of minimal sets of size $3(q+1)/2=18$, was already noted in~\cite{pw} (README,
 item~6) from the structure of blocking sets of that size (``18 is Blokhuis's triangle'', which has a $7$-secant, in the words

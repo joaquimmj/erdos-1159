@@ -44,10 +44,14 @@ instance from `gen_cnf.py`).
 `paper/paper.tex` (compiled: `paper/paper.pdf`) explains the problem, the reductions and every result so far, with the status of each claim. It is updated as computations finish.
 
 ## Current results
-- PG(2,13): a minimal cap-4 blocking set has 23 ≤ |S| ≤ 34 (26 of the 37 cases remain): exact Farkas certificates, `results/counting/`.
+- PG(2,11): **the minimum size of a cap-4 blocking set is 21** (Klein's set is optimal): the last case (5,20) is excluded
+  by exact certificates using two polynomial-method lemmas (Rédei / lacunary polynomials), `results/counting/polynomial/`;
+  the other cases by counting certificates and DRAT proofs, `results/q11_cap4_min_status.md`.
+- PG(2,13): a minimal cap-4 blocking set has 24 ≤ |S| ≤ 34 (24 of the 37 cases remain): exact Farkas certificates,
+  `results/counting/` and `results/counting/polynomial/`.
 - PG(2,13): no cap-4 blocking set has a nontrivial collineation stabilizer: `results/q13_symmetric/`.
-- PG(2,11): the minimum-size question is reduced to the single case (5,20): `results/q11_cap4_min_status.md`.
-  Its first subcase (t=2): 6,499 of 10,080 items DRAT-verified UNSAT so far, none SAT.
+- PG(2,11), independent check of (5,20) by SAT without the lemmas: first subcase (t=2), 6,499 of 10,080 items
+  DRAT-verified UNSAT so far, none SAT.
 - PG(2,17): a minimal cap-4 blocking set has 30 ≤ |S| ≤ 43; PG(2,19): 34 ≤ |S| ≤ 47 (exact certificates, `results/counting/` §8).
 - Near misses for PG(2,13): `results/q13_nearmiss/`.
 

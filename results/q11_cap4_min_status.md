@@ -1,6 +1,11 @@
 # PG(2,11), cap 4: is there a cap-4 blocking set with fewer than 21 points?
 
-**Overall: open, one case left: (5,20)** (with t4 ∈ {21,22,23}). Nothing here claims min = 21 yet.
+**Overall (2026-12-04): the minimum is 21 (Klein's set is optimal).** The last case, (5,20) (t4 ∈ {21,22,23}), is
+excluded by exact Farkas certificates that use two polynomial-method lemmas, Lemma P and Lemma Δ
+(`results/counting/polynomial/`: written proofs in NOTE.md §2–3, certificates `certs_o_p11.json`, exact checker
+`verify_o.py 11`). This rests on (i) the proofs of Lemmas P and Δ (re-read twice independently, a deeper review is
+running), (ii) the exact certificates, (iii) the DRAT-verified UNSAT of (6,19) and (6,20) below, (iv) the case split
+(ENCODING.md §11). The SAT campaign for (5,20) below continues as an independent check that does not use the lemmas.
 
 Counting exclusions (`results/counting/`, exact Farkas certificates checked by `verify_certs.py 11`, line-pair
 double-counting equations derived in `results/counting/NOTE.md` §2): no minimal cap-4 set of PG(2,11) falls in

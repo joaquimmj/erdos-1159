@@ -1,0 +1,18 @@
+p=17: 87 level-1 certificates of results/counting and 4 certificates of results/counting/polynomial verified exactly
+k=8 s=28: t4 [] -> []  EXCLUDED  (already excluded)
+k=9 s=28: t4 [] -> []  EXCLUDED  (already excluded)
+k=8 s=29: t4 [] -> []  EXCLUDED  (already excluded)
+k=9 s=29: t4 [] -> []  EXCLUDED  (already excluded)
+k=8 s=30: t4 [] -> []  EXCLUDED  (already excluded)
+k=9 s=30: t4 [61, 62, 63] -> [63]
+k=8 s=31: t4 [] -> []  EXCLUDED  (already excluded)
+k=9 s=31: t4 [60, 61, 65, 66, 67, 68, 69] -> [65, 66, 67, 68, 69]
+k=8 s=32: t4 [] -> []  EXCLUDED  (already excluded)
+k=9 s=35: t4 [] -> []  EXCLUDED  (already excluded)
+k=10 s=38: t4 [] -> []  EXCLUDED  (already excluded)
+k=12 s=42: t4 [] -> []  EXCLUDED  (already excluded)
+k=13 s=43: t4 [] -> []  EXCLUDED  (already excluded)
+k=14 s=44: t4 [] -> []  EXCLUDED  (already excluded)
+k=14 s=45: t4 [] -> []  EXCLUDED  (already excluded)
+k=15 s=46: t4 [] -> []  EXCLUDED  (already excluded)
+30 of 44 cases remain open (cases not listed are unchanged)
