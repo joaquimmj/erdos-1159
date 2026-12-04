@@ -128,3 +128,24 @@ exactly one line).
   `pats_*.txt` in this directory were **not written in this session** (timestamps 00:29–00:42, before my files) and
   were not reviewed. Their "Lemma B" (lacunary e_j conditions on pencils) is unverified here.
 - The literature hosts listed in §1 were unreachable. Hamed's thesis and Béres–Illés remain unread.
+
+## 8. q = 17 and q = 19 (added 2026-12-04) [proved, exact certificates]
+Same method, same verifier (`verify_certs.py 17`, `verify_certs.py 19`; outputs `verify_out_p17.txt`,
+`verify_out_p19.txt`), plus level-2 certificates checked exactly by `verify_l2.py` (stdlib, Fraction; it re-derives the
+type bounds from dual certificates, re-enumerates the integer box by a pruned search, and checks one level-2 Farkas
+vector per integer type vector). `final_status.py p` combines both (outputs `final_status_p17.txt`, `final_status_p19.txt`).
+- Case lists: `gen_cube.py 17 --list` gives 44 cases (s = 28..46), `gen_cube.py 19 --list` 47 cases (s = 31..50).
+  The count identities alone allow s = 27 (q=17) and s = 30 (q=19), Blokhuis's bound 3(q+1)/2; these sizes go out
+  because of 4·t4 ≤ k·s together with 1+3k ≤ s (s = 27 forces k ≤ 8, and k·s ≤ 216 < 4·55).
+- q = 17: 87 level-1 certificates exclude 14 cases (8-28, 9-28, 8-29, 9-29, 8-30, 8-31, 8-32, 9-35, 10-38, 12-42,
+  13-43, 14-44, 14-45, 15-46); level 2 removes t4 = 60 from 9-31. **A minimal cap-4 blocking set of PG(2,17) has
+  30 ≤ |S| ≤ 43.**
+- q = 19: 100 level-1 certificates exclude 13 cases (10-31, 9-32, 10-32, 9-33, 9-34, 9-35, 10-38, 11-41, 12-44, 13-45,
+  14-47, 15-48, 16-50); level 2 excludes 10-33 (t4=81), 9-36 (t4=81) and 16-49 (t4=185), the only t4 left by level 1.
+  **A minimal cap-4 blocking set of PG(2,19) has 34 ≤ |S| ≤ 47.** 31 of 47 cases remain.
+- Hand proof of 9-36 at q = 19 (`hand_p19_k9_s36.py`, each step checked by brute force): t4 = 81 is forced, so
+  t = (252,0,48,81) and every point of S has type (v1..v4) = (7,0,4,9); the outside counts are forced, and (E3) on a
+  3-secant needs 17 values in {0,4} with sum 54, impossible.
+- Checks: three separate re-implementations (own row builders, own type enumeration, Fraction arithmetic) reproduce
+  all 87 + 100 level-1 certificates and the 4 level-2 files; the rows were tested on real sets (Klein's 21-set, cap-4
+  sets of PG(2,7), random sets); perturbing a certificate makes it fail. c(PG(2,17)) and c(PG(2,19)) stay open.
