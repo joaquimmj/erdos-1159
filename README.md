@@ -50,6 +50,8 @@ instance from `gen_cnf.py`).
 - PG(2,13): a minimal cap-4 blocking set has 24 ≤ |S| ≤ 34 (24 of the 37 cases remain): exact Farkas certificates,
   `results/counting/` and `results/counting/polynomial/`.
 - PG(2,13): no cap-4 blocking set has a nontrivial collineation stabilizer: `results/q13_symmetric/`.
+- PG(2,13), case 6-27: the subcase t4 = 39 is excluded by 3,346 DRAT-verified cubes (`results/q13_627/`; the written
+  proof of the split is under review), so 6-27 reduces to t4 = 40 (open).
 - PG(2,11), independent check of (5,20) by SAT without the lemmas: subcase t=2 complete (all 10,080 items
   DRAT-verified UNSAT, none SAT); t=3, 5, 7, 10 in progress.
 - Quartic curves (`results/quartics/`): for q = 11, 13, 17, 19 no plane quartic over F_q without an F_q-line

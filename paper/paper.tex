@@ -691,7 +691,10 @@ verified UNSAT, once Theorem~\ref{thm:poly} excluded $(5,20)$. Earlier, $t=2$
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
 \texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
 cancelled.
-\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}). Lemmas~\ref{lem:P} and~\ref{lem:Delta} add nothing at the second level for
+\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}). In case $6$-$27$ (where the certificates leave $t_4\in\{39,40\}$), the subcase $t_4=39$ is split
+into $3{,}346$ cubes, all UNSAT with \texttt{drat-trim s VERIFIED} (run 47400317213, \path{results/q13_627/}); the
+written proof of this split is under review, and $t_4=40$ is open. A lemma-free split of $6$-$24$, $t_4=36$, into
+$1{,}416$ items decided none of $49$ sampled items in $3{,}600$\,s. Lemmas~\ref{lem:P} and~\ref{lem:Delta} add nothing at the second level for
 $s\ge24$: their filters are vacuous for $s\ge26$ (a finite check) and leave survivors at every window edge for $s=24,25$.
 A full level-$2$ catalogue of the $208$ open $(k,s,t_4)$ items is running (\path{compute/l2cat}, run 47380100182). In an initial round all $37$ cases ran $16{,}200$\,s each with CaDiCaL without a
 verdict, and no further $q=13$ run is recorded. We have no measured cost for $q=13$. For comparison, at $q=11$ the case $(4,20)$, split as above, was
