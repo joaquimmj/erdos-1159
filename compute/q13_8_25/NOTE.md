@@ -32,7 +32,7 @@ these M). R4 is applied afterwards on the chosen L1 (it does not change K), and 
 through P0 and every point of L1, so it changes neither K nor t). Subcase counts for p = 13 (3 values of t times the
 canonical K): k = 6: 42, 7: 42, 8: 30, 9: 21, 10: 9, 11: 3, 12: 3.
 
-**R8 (`--elz`).** part C NOTES.md R8 (independently verified). Choose M1 among the tangents {z = c y} at Q1 so that Z
+**R8 (`--elz`).** NOTE_R8_R9.md (independently verified). Choose M1 among the tangents {z = c y} at Q1 so that Z
 is lexmin among its translates Z − c (c a tangent); clauses: for c ∉ Z with sorted(Z − c) <lex Z, line z = cy is not a
 tangent. The elations (x,y,z) ↦ (x,y,z − cy) fix P0, L0, every point of L1 and every line through P0.
 
