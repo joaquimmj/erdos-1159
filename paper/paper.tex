@@ -135,7 +135,7 @@ Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ c
 Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
 (Q1) & open & $24$ cases (Thm.~\ref{thm:poly}); round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict; level-$2$ survivor catalogue running (\S\ref{sec:status}) \\
 (Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$ complete: all $10{,}080$ items DRAT-verified UNSAT (runs 47098873470, 47378035660); $t=3$: $4{,}587$, cancelled (\S\ref{sec:status}) \\
-Thm.~\ref{thm:quartic} & no blocking quartic, $q=11,13,17,19$ & computer-assisted: exhaustive up to $\PGL(3,q)$, reduction by hand; two independent programs ($q\le17$) \\
+Thm.~\ref{thm:quartic} & no blocking quartic, $q=11,13,17,19$ & computer-assisted: exhaustive up to $\PGL(3,q)$, reduction by hand; two independent programs \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
 \bottomrule
 \end{tabular}
@@ -675,10 +675,9 @@ $\{(0,0),(0,1)\}\cup\{(1,t)\}$. The other six coefficients are free: $(\#\lambda
 All these forms were tested (\path{results/quartics/}): $46{,}060{,}586$, $217{,}206{,}405$, $1{,}375{,}841{,}433$
 and $3{,}951{,}854{,}004$ forms for $q=11,13,17,19$, none blocking with all lines at most $4$-secant. The same program
 finds $2{,}390$ and $35$ such forms for $q=5$ and $7$ (accepted by \texttt{verify.py}). A second program written
-independently reproduces the counts and the absence of hits for $q=11,13,17$, and a third, evaluating $f$ directly,
+independently reproduces the counts and the absence of hits for $q=11,13,17,19$, and a third, evaluating $f$ directly,
 reproduces the full histogram of missed lines for $q\le13$; random quartics from the full $15$-coefficient space
-with a blocking cap-$4$ zero set ($q=5,7$) all normalise onto a found form. The independent rerun for $q=19$ is in
-progress. At $q=13$ the best quartic misses $7$ lines ($25$ points). We did not find this answered in the sources
+with a blocking cap-$4$ zero set ($q=5,7$) all normalise onto a found form. At $q=13$ the best quartic misses $7$ lines ($25$ points). We did not find this answered in the sources
 we could search, and $q=16$ is not covered. For $\PG(2,13)$ this excludes one natural family only.
 
 \section{Status and outlook}\label{sec:status}

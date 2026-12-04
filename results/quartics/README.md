@@ -3,7 +3,7 @@
 **Statement.** For q ∈ {11, 13, 17, 19} there is no nonzero ternary quartic form f over F_q whose set Z(f) of
 F_q-rational points meets every line of PG(2,q) in 1 to 4 points. Equivalently: no plane quartic curve over F_q
 without an F_q-line component (smooth or singular, irreducible or reducible, e.g. two conics) has F_q-points that
-block every line. Computer-assisted; q = 19 is checked by one program so far (independent rerun: `compute/quartic19`).
+block every line. Computer-assisted; every q is checked by two independently written programs.
 
 **Context.** Asgarli, Ghioca and Yip (arXiv:2208.13299, Remark 3.8) write that they do not know whether smooth or
 irreducible blocking quartics exist over F_q for q ∈ {11, 13, 16, 17} and that brute force is infeasible; their
@@ -38,7 +38,7 @@ Positive controls: q = 5 and 7 hits written as point sets pass `src/verify.py` (
 
 **Independent checks (`independent/`).**
 - `qv.c` + `check.py`: written from the statement without reading `quartic.c`. Same counts and 0 hits for q = 11,
-  13, 17; same positive-control hits; `check.py` normalises random quartics with a 4-secant (q = 5..17) by explicit
+  13, 17, and for q = 19 on GitHub Actions (run 47400011646, `q19_qv_actions.out`: 3,951,854,004 forms, 0 hits, best 35); same positive-control hits; `check.py` normalises random quartics with a 4-secant (q = 5..17) by explicit
   projectivities and asserts they land on the family member with the same line spectrum.
 - `indep.c`: direct evaluation at every point (no bucket trick); reproduces the full miss histogram of `quartic.c`
   for q = 5, 7, 11, 13. `rnd.py`: 8M random quartics from the full 15-coefficient space for q = 5 and 7; every
