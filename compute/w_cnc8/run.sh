@@ -10,7 +10,7 @@ cmp -s $D/gen_cube.py src/gen_cube.py || { echo "ABORT: $D/gen_cube.py differs f
 python3 $D/test_knuth.py || { echo "ABORT: test_knuth failed"; exit 1; }
 if [ ! -x "$TOOLS/march_cu" ]; then  # march_cu (Heule, github.com/marijnheule/CnC); -fcommon needed with gcc >= 10
   git clone -q https://github.com/marijnheule/CnC.git /tmp/CnC && git -C /tmp/CnC checkout -q 705b60c6491ef2b61988b3ce6ac674be1b90571d \
-  && { make -s -C /tmp/CnC/march_cu CFLAGS="-O3 -fno-strict-aliasing -DNDEBUG -fcommon -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wno-error=incompatible-pointer-types" > /tmp/march_build.log 2>&1 || { gcc --version | head -1; tail -30 /tmp/march_build.log; }; }
+  && { make -s -C /tmp/CnC/march_cu CFLAGS="-std=gnu17 -O3 -fno-strict-aliasing -DNDEBUG -fcommon -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=int-conversion -Wno-error=incompatible-pointer-types" > /tmp/march_build.log 2>&1 || { gcc --version | head -1; tail -30 /tmp/march_build.log; }; }
   mkdir -p /tmp/wtools; ln -sf $TOOLS/cadical $TOOLS/drat-trim /tmp/CnC/march_cu/march_cu /tmp/wtools/; export TOOLS=/tmp/wtools
 fi
 test -x $TOOLS/march_cu || { echo "ABORT: march_cu build failed"; exit 1; }
