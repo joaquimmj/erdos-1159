@@ -1,0 +1,183 @@
+ITEM 7-24-33 SURVIVORS lemmas=1 x=936 certified=494 survivors=442 roundfail=0 gen=39s verify=56s cert=b2c93b2113296864 VERIFIER-OK 936 integer level-1 type vectors, 494 level-2 certificates verified exactly, 442 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 6-24-35 SURVIVORS lemmas=1 x=201 certified=22 survivors=179 roundfail=0 gen=5s verify=3s cert=4223687d978b9341 VERIFIER-OK 201 integer level-1 type vectors, 22 level-2 certificates verified exactly, 179 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-24-35 SURVIVORS lemmas=1 x=5007 certified=136 survivors=4871 roundfail=0 gen=286s verify=67s cert=9b3bd25fc744e74d VERIFIER-OK 5007 integer level-1 type vectors, 136 level-2 certificates verified exactly, 4871 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 6-24-36 SURVIVORS lemmas=1 x=597 certified=172 survivors=425 roundfail=0 gen=36s verify=47s cert=1542eefa1c223114 VERIFIER-OK 597 integer level-1 type vectors, 172 level-2 certificates verified exactly, 425 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-24-36 TIMEOUT gen>3000s lemmas=1 last: ... 4132000 nodes, 207882 x, surv 0, comb 0/0
+ITEM 7-24-37 TIMEOUT gen>3000s lemmas=1 last: ... 4008000 nodes, 190462 x, surv 0, comb 0/0
+ITEM 7-24-38 TIMEOUT gen>3000s lemmas=1 last: ... 3916000 nodes, 177591 x, surv 0, comb 0/0
+ITEM 7-24-39 SURVIVORS lemmas=1 x=3822 certified=904 survivors=2918 roundfail=0 gen=217s verify=239s cert=1ab0bdf3741e2b85 VERIFIER-OK 3822 integer level-1 type vectors, 904 level-2 certificates verified exactly, 2918 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-24-40 SURVIVORS lemmas=1 x=15 certified=0 survivors=15 roundfail=0 gen=2s verify=0s cert=540e55298b25e4f8 VERIFIER-OK 15 integer level-1 type vectors, 0 level-2 certificates verified exactly, 15 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 6-25-35 SURVIVORS lemmas=1 x=705 certified=251 survivors=454 roundfail=0 gen=76s verify=132s cert=9cccfa57c7eeaba7 VERIFIER-OK 705 integer level-1 type vectors, 251 level-2 certificates verified exactly, 454 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-25-35 SURVIVORS lemmas=1 x=6969 certified=3810 survivors=3159 roundfail=0 gen=1029s verify=2400s cert=ff77bbc4a28a3e81 VERIFIER-TIMEOUT >2400s
+ITEM 8-25-35 SURVIVORS lemmas=1 x=4905 certified=3179 survivors=1726 roundfail=0 gen=899s verify=2265s cert=72bbe912dbc5f4b7 VERIFIER-OK 4905 integer level-1 type vectors, 3179 level-2 certificates verified exactly, 1726 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 6-25-36 SURVIVORS lemmas=1 x=2538 certified=384 survivors=2154 roundfail=0 gen=385s verify=325s cert=6f0f0107a9f3c58c VERIFIER-OK 2538 integer level-1 type vectors, 384 level-2 certificates verified exactly, 2154 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-25-36 TIMEOUT gen>3000s lemmas=1 last: ... 3502000 nodes, 137493 x, surv 0, comb 0/0
+ITEM 8-25-36 TIMEOUT gen>3000s lemmas=1 last: ... 3416000 nodes, 130278 x, surv 0, comb 0/0
+ITEM 7-25-37 TIMEOUT gen>3000s lemmas=1 last: ... 4544000 nodes, 149245 x, surv 0, comb 0/0
+ITEM 8-25-37 TIMEOUT gen>3000s lemmas=1 last: ... 3834000 nodes, 113416 x, surv 0, comb 0/0
+ITEM 7-25-38 TIMEOUT gen>3000s lemmas=1 last: ... 4016000 nodes, 172957 x, surv 0, comb 0/0
+ITEM 8-25-38 TIMEOUT gen>3000s lemmas=1 last: ... 3134000 nodes, 122133 x, surv 0, comb 0/0
+ITEM 7-25-39 TIMEOUT gen>3000s lemmas=1 last: ... 4436000 nodes, 210477 x, surv 0, comb 0/0
+ITEM 8-25-39 TIMEOUT gen>3000s lemmas=1 last: ... 3158000 nodes, 138588 x, surv 0, comb 0/0
+ITEM 7-25-40 TIMEOUT gen>3000s lemmas=1 last: ... 3456000 nodes, 166041 x, surv 0, comb 0/0
+ITEM 8-25-40 TIMEOUT gen>3000s lemmas=1 last: ... 3286000 nodes, 151341 x, surv 0, comb 0/0
+ITEM 7-25-41 TIMEOUT gen>3000s lemmas=1 last: ... 3470000 nodes, 151804 x, surv 0, comb 0/0
+ITEM 7-25-42 TIMEOUT gen>3000s lemmas=1 last: ... 4416000 nodes, 188353 x, surv 0, comb 0/0
+ITEM 8-25-42 TIMEOUT gen>3000s lemmas=1 last: ... 4240000 nodes, 208927 x, surv 0, comb 0/0
+ITEM 7-25-43 SURVIVORS lemmas=1 x=6843 certified=3430 survivors=3413 roundfail=0 gen=287s verify=571s cert=82ee6b651c556a8f VERIFIER-OK 6843 integer level-1 type vectors, 3430 level-2 certificates verified exactly, 3413 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-25-43 TIMEOUT gen>3000s lemmas=1 last: ... 638000 nodes, 43862 x, surv 0, comb 0/0
+ITEM 8-25-44 SURVIVORS lemmas=1 x=241 certified=133 survivors=108 roundfail=0 gen=7s verify=8s cert=be8c7c5d7f552a73 VERIFIER-OK 241 integer level-1 type vectors, 133 level-2 certificates verified exactly, 108 not certified | CONDITIONAL ON LEMMA P AND LEMMA DELTA | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-26-36 SURVIVORS lemmas=0 x=17 certified=5 survivors=12 roundfail=0 gen=2s verify=1s cert=95ee768eb8ab327c VERIFIER-OK 17 integer level-1 type vectors, 5 level-2 certificates verified exactly, 12 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-26-37 SURVIVORS lemmas=0 x=561 certified=94 survivors=467 roundfail=0 gen=31s verify=25s cert=bc7fd13c2ef46cb6 VERIFIER-OK 561 integer level-1 type vectors, 94 level-2 certificates verified exactly, 467 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-26-38 TIMEOUT gen>3000s lemmas=0 last: ... 446000 nodes, 31821 x, surv 0, comb 0/0
+ITEM 7-26-39 TIMEOUT gen>3000s lemmas=0 last: ... 3842000 nodes, 128158 x, surv 0, comb 0/0
+ITEM 8-26-39 TIMEOUT gen>3000s lemmas=0 last: ... 2876000 nodes, 114586 x, surv 0, comb 0/0
+ITEM 7-26-40 TIMEOUT gen>3000s lemmas=0 last: ... 3202000 nodes, 93750 x, surv 0, comb 0/0
+ITEM 8-26-40 TIMEOUT gen>3000s lemmas=0 last: ... 3038000 nodes, 39454 x, surv 0, comb 0/0
+ITEM 7-26-41 TIMEOUT gen>3000s lemmas=0 last: ... 3448000 nodes, 98326 x, surv 0, comb 0/0
+ITEM 8-26-41 TIMEOUT gen>3000s lemmas=0 last: ... 2506000 nodes, 51640 x, surv 0, comb 0/0
+ITEM 7-26-42 TIMEOUT gen>3000s lemmas=0 last: ... 2398000 nodes, 50523 x, surv 0, comb 0/0
+ITEM 8-26-42 TIMEOUT gen>3000s lemmas=0 last: ... 2442000 nodes, 39807 x, surv 0, comb 0/0
+ITEM 7-26-43 TIMEOUT gen>3000s lemmas=0 last: ... 2746000 nodes, 65431 x, surv 0, comb 0/0
+ITEM 8-26-43 TIMEOUT gen>3000s lemmas=0 last: ... 2452000 nodes, 55262 x, surv 0, comb 0/0
+ITEM 7-26-44 TIMEOUT gen>3000s lemmas=0 last: ... 3764000 nodes, 130951 x, surv 0, comb 0/0
+ITEM 7-26-45 TIMEOUT gen>3000s lemmas=0 last: ... 5386000 nodes, 240209 x, surv 0, comb 0/0
+ITEM 8-26-45 TIMEOUT gen>3000s lemmas=0 last: ... 3730000 nodes, 146936 x, surv 0, comb 0/0
+ITEM 8-26-46 TIMEOUT gen>3000s lemmas=0 last: ... 2830000 nodes, 144757 x, surv 0, comb 0/0
+ITEM 8-26-47 SURVIVORS lemmas=0 x=17892 certified=6572 survivors=11320 roundfail=0 gen=2715s verify=2135s cert=538ef6101ca28e4e VERIFIER-OK 17892 integer level-1 type vectors, 6572 level-2 certificates verified exactly, 11320 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 6-27-39 SURVIVORS lemmas=0 x=1 certified=0 survivors=1 roundfail=0 gen=1s verify=0s cert=b2e1ebf4ae303438 VERIFIER-OK 1 integer level-1 type vectors, 0 level-2 certificates verified exactly, 1 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-27-39 SURVIVORS lemmas=0 x=3 certified=1 survivors=2 roundfail=0 gen=2s verify=0s cert=742a5b03e4f6cd6f VERIFIER-OK 3 integer level-1 type vectors, 1 level-2 certificates verified exactly, 2 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 6-27-40 SURVIVORS lemmas=0 x=4 certified=0 survivors=4 roundfail=0 gen=2s verify=0s cert=13f6b7b9461c0d9c VERIFIER-OK 4 integer level-1 type vectors, 0 level-2 certificates verified exactly, 4 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-27-40 SURVIVORS lemmas=0 x=192 certified=41 survivors=151 roundfail=0 gen=9s verify=8s cert=87521837ae0bc2aa VERIFIER-OK 192 integer level-1 type vectors, 41 level-2 certificates verified exactly, 151 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-27-40 SURVIVORS lemmas=0 x=2451 certified=263 survivors=2188 roundfail=0 gen=146s verify=87s cert=c40a508f3e36519f VERIFIER-OK 2451 integer level-1 type vectors, 263 level-2 certificates verified exactly, 2188 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-27-41 SURVIVORS lemmas=0 x=22292 certified=6978 survivors=15314 roundfail=0 gen=2752s verify=2400s cert=925b262ba5ae2079 VERIFIER-TIMEOUT >2400s
+ITEM 8-27-41 TIMEOUT gen>3000s lemmas=0 last: ... 3026000 nodes, 124445 x, surv 0, comb 0/0
+ITEM 7-27-42 TIMEOUT gen>3000s lemmas=0 last: ... 3738000 nodes, 213362 x, surv 0, comb 0/0
+ITEM 8-27-42 TIMEOUT gen>3000s lemmas=0 last: ... 2802000 nodes, 89090 x, surv 0, comb 0/0
+ITEM 7-27-43 TIMEOUT gen>3000s lemmas=0 last: ... 2896000 nodes, 125394 x, surv 0, comb 0/0
+ITEM 8-27-43 TIMEOUT gen>3000s lemmas=0 last: ... 2786000 nodes, 119081 x, surv 0, comb 0/0
+ITEM 7-27-44 TIMEOUT gen>3000s lemmas=0 last: ... 2818000 nodes, 125689 x, surv 0, comb 0/0
+ITEM 7-27-45 TIMEOUT gen>3000s lemmas=0 last: ... 3264000 nodes, 88053 x, surv 0, comb 0/0
+ITEM 8-27-45 TIMEOUT gen>3000s lemmas=0 last: ... 3212000 nodes, 85202 x, surv 0, comb 0/0
+ITEM 7-27-46 TIMEOUT gen>3000s lemmas=0 last: ... 4552000 nodes, 108815 x, surv 0, comb 0/0
+ITEM 8-27-46 TIMEOUT gen>3000s lemmas=0 last: ... 2552000 nodes, 77200 x, surv 0, comb 0/0
+ITEM 7-27-47 TIMEOUT gen>3000s lemmas=0 last: ... 2782000 nodes, 126078 x, surv 0, comb 0/0
+ITEM 8-27-47 TIMEOUT gen>3000s lemmas=0 last: ... 2332000 nodes, 25791 x, surv 0, comb 0/0
+ITEM 8-27-49 TIMEOUT gen>3000s lemmas=0 last: ... 2940000 nodes, 129821 x, surv 0, comb 0/0
+ITEM 8-27-50 TIMEOUT gen>3000s lemmas=0 last: ... 3018000 nodes, 119038 x, surv 0, comb 0/0
+ITEM 8-27-51 SURVIVORS lemmas=0 x=768 certified=62 survivors=706 roundfail=0 gen=48s verify=26s cert=97b2bf822348a0bd VERIFIER-OK 768 integer level-1 type vectors, 62 level-2 certificates verified exactly, 706 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-27-52 SURVIVORS lemmas=0 x=1 certified=0 survivors=1 roundfail=0 gen=2s verify=0s cert=96187a59125cc74f VERIFIER-OK 1 integer level-1 type vectors, 0 level-2 certificates verified exactly, 1 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-28-44 SURVIVORS lemmas=0 x=31 certified=1 survivors=30 roundfail=0 gen=2s verify=0s cert=84aa2081a2c0f514 VERIFIER-OK 31 integer level-1 type vectors, 1 level-2 certificates verified exactly, 30 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 7-28-45 TIMEOUT gen>3000s lemmas=0 last: ... 1572000 nodes, 62884 x, surv 0, comb 0/0
+ITEM 8-28-45 TIMEOUT gen>3000s lemmas=0 last: ... 2998000 nodes, 118451 x, surv 0, comb 0/0
+ITEM 9-28-45 TIMEOUT gen>3000s lemmas=0 last: ... 3186000 nodes, 120983 x, surv 0, comb 0/0
+ITEM 7-28-46 TIMEOUT gen>3000s lemmas=0 last: ... 3066000 nodes, 95128 x, surv 0, comb 0/0
+ITEM 8-28-46 TIMEOUT gen>3000s lemmas=0 last: ... 3666000 nodes, 94504 x, surv 0, comb 0/0
+ITEM 9-28-46 TIMEOUT gen>3000s lemmas=0 last: ... 3266000 nodes, 78819 x, surv 0, comb 0/0
+ITEM 7-28-47 TIMEOUT gen>3000s lemmas=0 last: ... 3940000 nodes, 105544 x, surv 0, comb 0/0
+ITEM 8-28-47 TIMEOUT gen>3000s lemmas=0 last: ... 2658000 nodes, 39609 x, surv 0, comb 0/0
+ITEM 9-28-47 TIMEOUT gen>3000s lemmas=0 last: ... 3438000 nodes, 37567 x, surv 0, comb 0/0
+ITEM 7-28-48 TIMEOUT gen>3000s lemmas=0 last: ... 4754000 nodes, 120852 x, surv 0, comb 0/0
+ITEM 8-28-48 TIMEOUT gen>3000s lemmas=0 last: ... 2956000 nodes, 33458 x, surv 0, comb 0/0
+ITEM 9-28-48 TIMEOUT gen>3000s lemmas=0 last: ... 2460000 nodes, 35287 x, surv 0, comb 0/0
+ITEM 7-28-49 TIMEOUT gen>3000s lemmas=0 last: ... 2568000 nodes, 88214 x, surv 0, comb 0/0
+ITEM 8-28-49 TIMEOUT gen>3000s lemmas=0 last: ... 2480000 nodes, 51156 x, surv 0, comb 0/0
+ITEM 9-28-49 TIMEOUT gen>3000s lemmas=0 last: ... 2568000 nodes, 56228 x, surv 0, comb 0/0
+ITEM 9-28-50 TIMEOUT gen>3000s lemmas=0 last: ... 3254000 nodes, 108585 x, surv 0, comb 0/0
+ITEM 8-28-51 TIMEOUT gen>3000s lemmas=0 last: ... 3454000 nodes, 99535 x, surv 0, comb 0/0
+ITEM 9-28-51 TIMEOUT gen>3000s lemmas=0 last: ... 4386000 nodes, 86643 x, surv 0, comb 0/0
+ITEM 8-28-52 TIMEOUT gen>3000s lemmas=0 last: ... 2486000 nodes, 93828 x, surv 0, comb 0/0
+ITEM 9-28-52 TIMEOUT gen>3000s lemmas=0 last: ... 2604000 nodes, 62197 x, surv 0, comb 0/0
+ITEM 8-28-53 TIMEOUT gen>3000s lemmas=0 last: ... 2834000 nodes, 97721 x, surv 0, comb 0/0
+ITEM 9-28-53 TIMEOUT gen>3000s lemmas=0 last: ... 2782000 nodes, 110579 x, surv 0, comb 0/0
+ITEM 9-28-54 TIMEOUT gen>3000s lemmas=0 last: ... 3602000 nodes, 129177 x, surv 0, comb 0/0
+ITEM 8-28-55 SURVIVORS lemmas=0 x=10106 certified=1418 survivors=8688 roundfail=0 gen=1264s verify=880s cert=48c111120ae35e1d VERIFIER-OK 10106 integer level-1 type vectors, 1418 level-2 certificates verified exactly, 8688 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-28-55 TIMEOUT gen>3000s lemmas=0 last: ... 598000 nodes, 35936 x, surv 0, comb 0/0
+ITEM 8-28-56 SURVIVORS lemmas=0 x=16 certified=0 survivors=16 roundfail=0 gen=2s verify=0s cert=60e7a47c446fc979 VERIFIER-OK 16 integer level-1 type vectors, 0 level-2 certificates verified exactly, 16 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-28-56 SURVIVORS lemmas=0 x=90 certified=0 survivors=90 roundfail=0 gen=5s verify=1s cert=06f6a1d3ccba4dd6 VERIFIER-OK 90 integer level-1 type vectors, 0 level-2 certificates verified exactly, 90 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-29-48 SURVIVORS lemmas=0 x=418 certified=211 survivors=207 roundfail=0 gen=21s verify=23s cert=a66b6cf28e3c9dfd VERIFIER-OK 418 integer level-1 type vectors, 211 level-2 certificates verified exactly, 207 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-29-48 SURVIVORS lemmas=0 x=316 certified=122 survivors=194 roundfail=0 gen=16s verify=16s cert=1591c5d208fad581 VERIFIER-OK 316 integer level-1 type vectors, 122 level-2 certificates verified exactly, 194 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-29-49 TIMEOUT gen>3000s lemmas=0 last: ... 560000 nodes, 37402 x, surv 0, comb 0/0
+ITEM 8-29-50 TIMEOUT gen>3000s lemmas=0 last: ... 3950000 nodes, 165754 x, surv 0, comb 0/0
+ITEM 9-29-50 TIMEOUT gen>3000s lemmas=0 last: ... 4016000 nodes, 188453 x, surv 0, comb 0/0
+ITEM 8-29-51 TIMEOUT gen>3000s lemmas=0 last: ... 2622000 nodes, 89301 x, surv 0, comb 0/0
+ITEM 8-29-52 TIMEOUT gen>3000s lemmas=0 last: ... 2874000 nodes, 90286 x, surv 0, comb 0/0
+ITEM 9-29-52 TIMEOUT gen>3000s lemmas=0 last: ... 2772000 nodes, 93664 x, surv 0, comb 0/0
+ITEM 9-29-53 TIMEOUT gen>3000s lemmas=0 last: ... 2334000 nodes, 53233 x, surv 0, comb 0/0
+ITEM 8-29-54 TIMEOUT gen>3000s lemmas=0 last: ... 2522000 nodes, 68853 x, surv 0, comb 0/0
+ITEM 9-29-54 TIMEOUT gen>3000s lemmas=0 last: ... 2950000 nodes, 32046 x, surv 0, comb 0/0
+ITEM 8-29-55 TIMEOUT gen>3000s lemmas=0 last: ... 2356000 nodes, 47832 x, surv 0, comb 0/0
+ITEM 9-29-55 TIMEOUT gen>3000s lemmas=0 last: ... 2588000 nodes, 83800 x, surv 0, comb 0/0
+ITEM 8-29-56 TIMEOUT gen>3000s lemmas=0 last: ... 3572000 nodes, 105197 x, surv 0, comb 0/0
+ITEM 9-29-56 TIMEOUT gen>3000s lemmas=0 last: ... 2532000 nodes, 48473 x, surv 0, comb 0/0
+ITEM 8-29-57 TIMEOUT gen>3000s lemmas=0 last: ... 3564000 nodes, 112241 x, surv 0, comb 0/0
+ITEM 9-29-57 TIMEOUT gen>3000s lemmas=0 last: ... 2406000 nodes, 74755 x, surv 0, comb 0/0
+ITEM 8-29-58 TIMEOUT gen>3000s lemmas=0 last: ... 4264000 nodes, 229219 x, surv 0, comb 0/0
+ITEM 9-29-59 TIMEOUT gen>3000s lemmas=0 last: ... 3444000 nodes, 219643 x, surv 0, comb 0/0
+ITEM 9-29-60 TIMEOUT gen>3000s lemmas=0 last: ... 376000 nodes, 28396 x, surv 0, comb 0/0
+ITEM 9-29-61 SURVIVORS lemmas=0 x=20 certified=10 survivors=10 roundfail=0 gen=2s verify=1s cert=26f63021e42a6ada VERIFIER-OK 20 integer level-1 type vectors, 10 level-2 certificates verified exactly, 10 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-30-53 SURVIVORS lemmas=0 x=9 certified=0 survivors=9 roundfail=0 gen=2s verify=0s cert=1efa33bb45a8d049 VERIFIER-OK 9 integer level-1 type vectors, 0 level-2 certificates verified exactly, 9 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-30-54 SURVIVORS lemmas=0 x=6207 certified=218 survivors=5989 roundfail=0 gen=420s verify=136s cert=1a940d47d693448b VERIFIER-OK 6207 integer level-1 type vectors, 218 level-2 certificates verified exactly, 5989 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-30-55 SURVIVORS lemmas=0 x=8053 certified=2249 survivors=5804 roundfail=0 gen=889s verify=1087s cert=786c511dbe8eb9af VERIFIER-OK 8053 integer level-1 type vectors, 2249 level-2 certificates verified exactly, 5804 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-30-56 TIMEOUT gen>3000s lemmas=0 last: ... 3308000 nodes, 134140 x, surv 0, comb 0/0
+ITEM 9-30-56 TIMEOUT gen>3000s lemmas=0 last: ... 2950000 nodes, 116735 x, surv 0, comb 0/0
+ITEM 8-30-57 TIMEOUT gen>3000s lemmas=0 last: ... 5128000 nodes, 188268 x, surv 0, comb 0/0
+ITEM 9-30-57 TIMEOUT gen>3000s lemmas=0 last: ... 2926000 nodes, 130716 x, surv 0, comb 0/0
+ITEM 8-30-58 TIMEOUT gen>3000s lemmas=0 last: ... 4136000 nodes, 145891 x, surv 0, comb 0/0
+ITEM 9-30-58 TIMEOUT gen>3000s lemmas=0 last: ... 3244000 nodes, 98873 x, surv 0, comb 0/0
+ITEM 8-30-59 TIMEOUT gen>3000s lemmas=0 last: ... 4038000 nodes, 143980 x, surv 0, comb 0/0
+ITEM 9-30-59 TIMEOUT gen>3000s lemmas=0 last: ... 2648000 nodes, 113462 x, surv 0, comb 0/0
+ITEM 8-30-60 TIMEOUT gen>3000s lemmas=0 last: ... 2724000 nodes, 130163 x, surv 0, comb 0/0
+ITEM 9-30-60 TIMEOUT gen>3000s lemmas=0 last: ... 2908000 nodes, 50829 x, surv 0, comb 0/0
+ITEM 9-30-61 TIMEOUT gen>3000s lemmas=0 last: ... 2408000 nodes, 36697 x, surv 0, comb 0/0
+ITEM 9-30-63 TIMEOUT gen>3000s lemmas=0 last: ... 3382000 nodes, 78931 x, surv 0, comb 0/0
+ITEM 9-30-64 TIMEOUT gen>3000s lemmas=0 last: ... 2652000 nodes, 119337 x, surv 0, comb 0/0
+ITEM 9-30-65 SURVIVORS lemmas=0 x=383 certified=55 survivors=328 roundfail=0 gen=35s verify=23s cert=23f8e78abeac8f93 VERIFIER-OK 383 integer level-1 type vectors, 55 level-2 certificates verified exactly, 328 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-31-60 SURVIVORS lemmas=0 x=199 certified=33 survivors=166 roundfail=0 gen=19s verify=13s cert=77200de58d5e2068 VERIFIER-OK 199 integer level-1 type vectors, 33 level-2 certificates verified exactly, 166 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 8-31-60 SURVIVORS lemmas=0 x=103 certified=26 survivors=77 roundfail=0 gen=8s verify=9s cert=e8f551abfb62d916 VERIFIER-OK 103 integer level-1 type vectors, 26 level-2 certificates verified exactly, 77 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-31-60 SURVIVORS lemmas=0 x=171 certified=10 survivors=161 roundfail=0 gen=13s verify=6s cert=2042e9ce78a92d71 VERIFIER-OK 171 integer level-1 type vectors, 10 level-2 certificates verified exactly, 161 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-31-61 TIMEOUT gen>3000s lemmas=0 last: ... 3206000 nodes, 143750 x, surv 0, comb 0/0
+ITEM 8-31-61 SURVIVORS lemmas=0 x=3491 certified=1725 survivors=1766 roundfail=0 gen=633s verify=1677s cert=45b1c621b9dd45f8 VERIFIER-OK 3491 integer level-1 type vectors, 1725 level-2 certificates verified exactly, 1766 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-31-61 TIMEOUT gen>3000s lemmas=0 last: ... 2252000 nodes, 99236 x, surv 0, comb 0/0
+ITEM 8-31-62 SURVIVORS lemmas=0 x=16525 certified=9928 survivors=6597 roundfail=0 gen=1843s verify=2227s cert=b5da0bef659428cf VERIFIER-OK 16525 integer level-1 type vectors, 9928 level-2 certificates verified exactly, 6597 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-31-62 TIMEOUT gen>3000s lemmas=0 last: ... 2984000 nodes, 72511 x, surv 0, comb 0/0
+ITEM 10-31-63 TIMEOUT gen>3000s lemmas=0 last: ... 3756000 nodes, 79225 x, surv 0, comb 0/0
+ITEM 9-31-63 TIMEOUT gen>3000s lemmas=0 last: ... 2944000 nodes, 98550 x, surv 0, comb 0/0
+ITEM 10-31-64 TIMEOUT gen>3000s lemmas=0 last: ... 2632000 nodes, 80493 x, surv 0, comb 0/0
+ITEM 9-31-64 TIMEOUT gen>3000s lemmas=0 last: ... 3494000 nodes, 120661 x, surv 0, comb 0/0
+ITEM 10-31-65 TIMEOUT gen>3000s lemmas=0 last: ... 3820000 nodes, 144927 x, surv 0, comb 0/0
+ITEM 9-31-66 TIMEOUT gen>3000s lemmas=0 last: ... 2982000 nodes, 129255 x, surv 0, comb 0/0
+ITEM 10-31-67 TIMEOUT gen>3000s lemmas=0 last: ... 4182000 nodes, 165899 x, surv 0, comb 0/0
+ITEM 9-31-67 TIMEOUT gen>3000s lemmas=0 last: ... 2690000 nodes, 92214 x, surv 0, comb 0/0
+ITEM 10-31-68 TIMEOUT gen>3000s lemmas=0 last: ... 3008000 nodes, 107131 x, surv 0, comb 0/0
+ITEM 9-31-68 TIMEOUT gen>3000s lemmas=0 last: ... 3634000 nodes, 109943 x, surv 0, comb 0/0
+ITEM 10-31-69 TIMEOUT gen>3000s lemmas=0 last: ... 4274000 nodes, 176930 x, surv 0, comb 0/0
+ITEM 9-31-69 TIMEOUT gen>3000s lemmas=0 last: ... 4130000 nodes, 162041 x, surv 0, comb 0/0
+ITEM 10-31-70 SURVIVORS lemmas=0 x=6346 certified=851 survivors=5495 roundfail=0 gen=630s verify=299s cert=3d52b8c6644d9f84 VERIFIER-OK 6346 integer level-1 type vectors, 851 level-2 certificates verified exactly, 5495 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-31-71 SURVIVORS lemmas=0 x=20 certified=0 survivors=20 roundfail=0 gen=2s verify=0s cert=8611e8623f17d648 VERIFIER-OK 20 integer level-1 type vectors, 0 level-2 certificates verified exactly, 20 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-32-66 SURVIVORS lemmas=0 x=15 certified=0 survivors=15 roundfail=0 gen=1s verify=0s cert=4c4956728350f413 VERIFIER-OK 15 integer level-1 type vectors, 0 level-2 certificates verified exactly, 15 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-32-66 SURVIVORS lemmas=0 x=28 certified=5 survivors=23 roundfail=0 gen=3s verify=1s cert=909efb25bc544f25 VERIFIER-OK 28 integer level-1 type vectors, 5 level-2 certificates verified exactly, 23 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-32-67 SURVIVORS lemmas=0 x=262 certified=69 survivors=193 roundfail=0 gen=19s verify=18s cert=3a4ccbf7755b4fad VERIFIER-OK 262 integer level-1 type vectors, 69 level-2 certificates verified exactly, 193 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 9-32-67 SURVIVORS lemmas=0 x=1147 certified=343 survivors=804 roundfail=0 gen=88s verify=106s cert=e1614b6ebd792f7a VERIFIER-OK 1147 integer level-1 type vectors, 343 level-2 certificates verified exactly, 804 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-32-68 TIMEOUT gen>3000s lemmas=0 last: ... 1804000 nodes, 100808 x, surv 0, comb 0/0
+ITEM 9-32-68 TIMEOUT gen>3000s lemmas=0 last: ... 2298000 nodes, 121386 x, surv 0, comb 0/0
+ITEM 10-32-70 TIMEOUT gen>3000s lemmas=0 last: ... 5614000 nodes, 224251 x, surv 0, comb 0/0
+ITEM 9-32-70 TIMEOUT gen>3000s lemmas=0 last: ... 2794000 nodes, 70587 x, surv 0, comb 0/0
+ITEM 10-32-71 TIMEOUT gen>3000s lemmas=0 last: ... 5482000 nodes, 154087 x, surv 0, comb 0/0
+ITEM 9-32-71 TIMEOUT gen>3000s lemmas=0 last: ... 2968000 nodes, 62323 x, surv 0, comb 0/0
+ITEM 10-32-72 TIMEOUT gen>3000s lemmas=0 last: ... 3220000 nodes, 132604 x, surv 0, comb 0/0
+ITEM 9-32-72 TIMEOUT gen>3000s lemmas=0 last: ... 3864000 nodes, 101566 x, surv 0, comb 0/0
+ITEM 10-32-74 TIMEOUT gen>3000s lemmas=0 last: ... 3934000 nodes, 167253 x, surv 0, comb 0/0
+ITEM 10-32-75 TIMEOUT gen>3000s lemmas=0 last: ... 378000 nodes, 24942 x, surv 0, comb 0/0
+ITEM 10-32-76 SURVIVORS lemmas=0 x=247 certified=63 survivors=184 roundfail=0 gen=15s verify=13s cert=53fe2eb20131a450 VERIFIER-OK 247 integer level-1 type vectors, 63 level-2 certificates verified exactly, 184 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-32-77 SURVIVORS lemmas=0 x=6 certified=3 survivors=3 roundfail=0 gen=2s verify=0s cert=d2d47fbb5b539015 VERIFIER-OK 6 integer level-1 type vectors, 3 level-2 certificates verified exactly, 3 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-33-74 SURVIVORS lemmas=0 x=2216 certified=1961 survivors=255 roundfail=0 gen=83s verify=179s cert=f84e67158e9afb8a VERIFIER-OK 2216 integer level-1 type vectors, 1961 level-2 certificates verified exactly, 255 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-33-75 SURVIVORS lemmas=0 x=18314 certified=7426 survivors=10888 roundfail=0 gen=1789s verify=2126s cert=4be352a41997fdb6 VERIFIER-OK 18314 integer level-1 type vectors, 7426 level-2 certificates verified exactly, 10888 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-33-76 SURVIVORS lemmas=0 x=18419 certified=2838 survivors=15581 roundfail=0 gen=1881s verify=1150s cert=ff3d5be3de7e548b VERIFIER-OK 18419 integer level-1 type vectors, 2838 level-2 certificates verified exactly, 15581 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-33-77 TIMEOUT gen>3000s lemmas=0 last: ... 1460000 nodes, 94111 x, surv 0, comb 0/0
+ITEM 10-33-79 TIMEOUT gen>3000s lemmas=0 last: ... 4540000 nodes, 205492 x, surv 0, comb 0/0
+ITEM 10-33-80 TIMEOUT gen>3000s lemmas=0 last: ... 1104000 nodes, 48446 x, surv 0, comb 0/0
+ITEM 10-33-81 SURVIVORS lemmas=0 x=1320 certified=414 survivors=906 roundfail=0 gen=71s verify=105s cert=4cd7f62435391729 VERIFIER-OK 1320 integer level-1 type vectors, 414 level-2 certificates verified exactly, 906 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 10-33-82 SURVIVORS lemmas=0 x=7 certified=0 survivors=7 roundfail=0 gen=2s verify=0s cert=d19beaa03ec093c1 VERIFIER-OK 7 integer level-1 type vectors, 0 level-2 certificates verified exactly, 7 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 11-34-82 SURVIVORS lemmas=0 x=2 certified=0 survivors=2 roundfail=0 gen=2s verify=0s cert=28722ec6c1c498a3 VERIFIER-OK 2 integer level-1 type vectors, 0 level-2 certificates verified exactly, 2 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+ITEM 11-34-83 SURVIVORS lemmas=0 x=194 certified=78 survivors=116 roundfail=0 gen=10s verify=14s cert=cd56a97e04831cf9 VERIFIER-OK 194 integer level-1 type vectors, 78 level-2 certificates verified exactly, 116 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
