@@ -706,7 +706,9 @@ working on (a) further counting exclusions using integrality and the per-line eq
 restrictions of point types, certified by exact certificates, added as clauses, (c) starting with the cheapest
 cases.
 \item $q=17$, $19$: Theorem~\ref{thm:count1719} leaves $30$ and $31$ cases. No quartic curve gives a cap-$4$ blocking set for $q=11,13,17,19$
-(Theorem~\ref{thm:quartic}).
+(Theorem~\ref{thm:quartic}). The orbit SAT of \S\ref{sec:sym} shows that no cap-$4$ blocking set of $\PG(2,17)$ or $\PG(2,19)$ is
+invariant under a collineation of prime order $\ge5$ (all $7$ such classes UNSAT with \texttt{drat-trim s VERIFIED}, two
+independent encodings; \path{results/symmetric_q17_19_23/}); the $6$ classes of order $2$ and $3$ are open.
 \end{itemize}
 
 \paragraph{What is not machine-checked.} The following steps are proofs by hand or rely on tests only:
