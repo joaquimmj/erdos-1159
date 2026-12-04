@@ -139,3 +139,11 @@ Only arXiv was reachable (CWI, UPC, Elsevier, Springer, core.ac.uk, the Iraqi jo
   Combinatorial Applications* (2015); Ball, "Polynomials in finite geometries" (Surveys in Combinatorics 1999);
   Szőnyi–Weiner, JACO 40 (2014); the Iraqi (k,4)-arc classifications of PG(2,11) listed above.
 - Wording: "(P1) is known; (P2), (P3) and step (ii) of Δ were not found in the sources we searched (2026-12-04)".
+
+## Sixth pass, 2026-12-04 (blocking quartics)
+- Asgarli–Ghioca–Yip, arXiv:2208.13299 (read): Thm 1.3 (irreducible cubics not blocking, q ≥ 5), Thm 1.4 (smooth
+  quartics not blocking, q ≥ 19), Remark 3.8: smooth/irreducible blocking quartics unknown for q ∈ {11,13,16,17},
+  "brute force ... infeasible". arXiv:2510.15332 v2 (read): asymptotic, no small-q data.
+- arXiv API searches, the 2301.06019 abstract and the 2211.08523 listing: no later answer to Remark 3.8 found.
+  Semantic Scholar (citations of 2208.13299) not reachable; journal-only follow-ups cannot be ruled out.
+- Wording for results/quartics: "we did not find this answered in the sources we could search (2026-12-04)".

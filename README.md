@@ -52,6 +52,8 @@ instance from `gen_cnf.py`).
 - PG(2,13): no cap-4 blocking set has a nontrivial collineation stabilizer: `results/q13_symmetric/`.
 - PG(2,11), independent check of (5,20) by SAT without the lemmas: subcase t=2 complete (all 10,080 items
   DRAT-verified UNSAT, none SAT); t=3, 5, 7, 10 in progress.
+- Quartic curves (`results/quartics/`): for q = 11, 13, 17, 19 no plane quartic over F_q without an F_q-line
+  component has F_q-points blocking every line (exhaustive up to PGL(3,q); independent rerun for q = 19 in progress).
 - PG(2,17): a minimal cap-4 blocking set has 30 ≤ |S| ≤ 43; PG(2,19): 34 ≤ |S| ≤ 47 (exact certificates, `results/counting/` §8).
 - Near misses for PG(2,13): `results/q13_nearmiss/`.
 

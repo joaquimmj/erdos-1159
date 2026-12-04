@@ -52,7 +52,10 @@ runs of~\cite{pw} and the Lean theorem of~\cite{dvgyl} (Remark~\ref{rem:earlier}
 (iii) Computer-assisted: the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$, so Klein's configuration
 is optimal. The last case, $(k,s)=(5,20)$, is excluded by exact certificates that use the two polynomial conditions;
 an independent SAT check of that case without them is in progress (its first subcase $t=2$ is complete: all $10{,}080$ items DRAT-verified UNSAT).
-(iv) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
+(iv) Computer-assisted: for $q\in\{11,13,17,19\}$ no plane quartic curve over $\mathbb{F}_q$ without an
+$\mathbb{F}_q$-line component has $\mathbb{F}_q$-points blocking every line (a question of Asgarli, Ghioca and Yip for
+$q=11,13,17$).
+(v) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
 Each result states its status (exact certificate, DRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
@@ -132,6 +135,7 @@ Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ c
 Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
 (Q1) & open & $24$ cases (Thm.~\ref{thm:poly}); round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict; level-$2$ survivor catalogue running (\S\ref{sec:status}) \\
 (Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$ complete: all $10{,}080$ items DRAT-verified UNSAT (runs 47098873470, 47378035660); $t=3$: $4{,}587$, cancelled (\S\ref{sec:status}) \\
+Thm.~\ref{thm:quartic} & no blocking quartic, $q=11,13,17,19$ & computer-assisted: exhaustive up to $\PGL(3,q)$, reduction by hand; two independent programs ($q\le17$) \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
 \bottomrule
 \end{tabular}
@@ -646,6 +650,37 @@ points and missing exactly $4$ lines (line spectrum $t_0,\dots,t_4=4,81,33,15,50
 whose only defect is one $8$-secant ($t_1,\dots,t_4=81,33,21,47$, $t_8=1$). Their spectra were recomputed
 independently of the search code.
 
+
+\subsection{Quartic curves}\label{sec:quartic}
+A plane curve of degree $4$ without an $\mathbb{F}_q$-line component meets every line in at most $4$ points, so its
+$\mathbb{F}_q$-points would be a cap-$4$ blocking set as soon as they block every line. Asgarli, Ghioca and
+Yip~\cite{AGY22} (Remarks~3.8) do not know whether a smooth or irreducible blocking quartic exists for
+$q\in\{11,13,16,17\}$; their Theorem~1.4 excludes smooth quartics for $q\ge19$.
+
+\begin{theorem}[computer-assisted]\label{thm:quartic}
+For $q\in\{11,13,17,19\}$ there is no ternary quartic form $f$ over $\mathbb{F}_q$ whose zero set in $\PG(2,q)$ meets
+every line in $1$ to $4$ points. In particular no quartic curve over $\mathbb{F}_q$ without an $\mathbb{F}_q$-line
+component (smooth or not, irreducible or not, e.g.\ two conics) is a blocking set.
+\end{theorem}
+\begin{proof}[Reduction]
+Let $Z=Z(f)$ meet every line in $1$ to $4$ points. If $t_4=0$, then $\sum_k(k-1)(3-k)t_k\ge0$ gives
+$N^2-(3q+4)N+3(q^2+q+1)\le0$, impossible since $-3q^2+12q+4<0$; so $Z$ has a $4$-secant $L$, and $f|_L\ne0$ is a
+constant times a product of four linear forms. A collineation maps $L$ to $z=0$ and its four points to $(0:1:0)$,
+$(1:0:0)$, $(1:1:0)$, $(\lambda:1:0)$, with $\lambda$ any element of its cross-ratio orbit (representatives
+$2,3$ for $q=11$; $2,3,4$ for $q=13,17$; $2,3,4,8$ for $q=19$); after scaling $f=xy(x-y)(x-\lambda y)+zg$.
+The substitutions $x\mapsto x+az$, $y\mapsto y+bz$ change the coefficients of $x^3z$, $y^3z$ by $(b,\lambda a)$ and
+make them $0$; $z\mapsto cz$ scales the pair of coefficients of $(x^2yz,xy^2z)$ by $c$, so it lies in
+$\{(0,0),(0,1)\}\cup\{(1,t)\}$. The other six coefficients are free: $(\#\lambda)(q+2)q^6$ forms in total.
+\end{proof}
+All these forms were tested (\path{results/quartics/}): $46{,}060{,}586$, $217{,}206{,}405$, $1{,}375{,}841{,}433$
+and $3{,}951{,}854{,}004$ forms for $q=11,13,17,19$, none blocking with all lines at most $4$-secant. The same program
+finds $2{,}390$ and $35$ such forms for $q=5$ and $7$ (accepted by \texttt{verify.py}). A second program written
+independently reproduces the counts and the absence of hits for $q=11,13,17$, and a third, evaluating $f$ directly,
+reproduces the full histogram of missed lines for $q\le13$; random quartics from the full $15$-coefficient space
+with a blocking cap-$4$ zero set ($q=5,7$) all normalise onto a found form. The independent rerun for $q=19$ is in
+progress. At $q=13$ the best quartic misses $7$ lines ($25$ points). We did not find this answered in the sources
+we could search, and $q=16$ is not covered. For $\PG(2,13)$ this excludes one natural family only.
+
 \section{Status and outlook}\label{sec:status}
 
 \begin{itemize}
@@ -665,10 +700,8 @@ estimated at about $10^4$ CPU-hours from a $40$-item sample (it is excluded by c
 working on (a) further counting exclusions using integrality and the per-line equations (E3), (b) per-case
 restrictions of point types, certified by exact certificates, added as clauses, (c) starting with the cheapest
 cases.
-\item $q=17$, $19$: Theorem~\ref{thm:count1719} leaves $30$ and $31$ cases. A related open question is whether a
-smooth or irreducible plane quartic over $\mathbb{F}_{13}$ or $\mathbb{F}_{17}$ is a blocking set (Asgarli, Ghioca and
-Yip~\cite{AGY22}, Remarks~3.8, list $q\in\{11,13,16,17\}$ as open); the points of such a quartic, which has no line
-component, would form a cap-$4$ blocking set, so a search among quartics is a natural SAT-side test.
+\item $q=17$, $19$: Theorem~\ref{thm:count1719} leaves $30$ and $31$ cases. No quartic curve gives a cap-$4$ blocking set for $q=11,13,17,19$
+(Theorem~\ref{thm:quartic}).
 \end{itemize}
 
 \paragraph{What is not machine-checked.} The following steps are proofs by hand or rely on tests only:
