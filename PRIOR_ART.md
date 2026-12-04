@@ -1,4 +1,4 @@
-# Prior art for c(PG(2,q)), checked 2026-12-02 (third pass; previous passes 2026-11-30)
+# Prior art for c(PG(2,q)), checked 2026-12-03 (fourth pass; previous passes 2026-11-30, 2026-12-02)
 
 Rule: nothing may be called "new" unless this file is re-checked first and updated with the date.
 Local copies of every repository below: `prior_work/` (see `prior_work/PROVENANCE.md`).
@@ -16,8 +16,8 @@ Local copies of every repository below: `prior_work/` (see `prior_work/PROVENANC
 - Size range for q=13 (from the literature, not new): Blokhuis 1994 (nontrivial blocking set of PG(2,p) has
   ≥ 3(p+1)/2 points) plus the BBW 2003 classification of minimal blocking sets of size 3(p+1)/2 for p < 41 (Rédei
   type, plus sporadic sets at p=7 and p=13) exclude s = 20, 21 for cap 4: a Rédei-type 21-set has an 8-secant and
-  the sporadic 21-set has cap 5. So s ≥ 22; proof-by-gacha states the same ("leaving 22-37"). **Based on search
-  snippets of BBW only; confirm the theorem wording from the PDF before citing.** Not yet cited in ENCODING.md.
+  the sporadic 21-set has cap 5. So s ≥ 22; proof-by-gacha states the same ("leaving 22-37"). **Wording confirmed 2026-12-03 from
+  a readable source: Blokhuis, ICM 2002 survey, arXiv:math/0304463 (see the fourth pass below).** Not yet cited in ENCODING.md.
 - q = 11: c = 4 is Klein's configuration, published by Illés–Pisinger (1997), maybe Béres–Illés (1993). Not new.
   **Open there: the minimum size of a cap-4 blocking set of PG(2,11), 19 ≤ min ≤ 21** (pw README item 6);
   still open in every source found on 2026-12-02.
@@ -89,3 +89,38 @@ and Illés–Pisinger; code search covers default branches only and may lag.
   PG(2,11). Cite them; the gen_cube cases they exclude (q=13 s=20, 21; q=11 s=18) are sanity checks only.
 - Before any such claim: read the erdosproblems.com #1159 forum thread and the erdosproblemaday report by hand,
   and read Hamed's PG(2,17) (k,4)-arc tables.
+
+## Fourth pass, 2026-12-03
+Readable: arXiv (abstracts and PDFs), GitHub (clone, raw files, REST code search), OEIS. Not reachable (no archive or
+mirror used): erdosproblems.com, the Baghdad Science Journal (Hamed), Bayreuth (Daskalov–Wassermann tables), UPC (Ball),
+Sussex (Hamed's thesis), EMIS (BBW PDF), Springer, ScienceDirect, zbMATH, Semantic Scholar. Issue and PR search of
+other repositories was not possible. Web-search results seen only as snippets are marked as such and not cited.
+- **c(PG(2,13)), c(PG(2,17)), c(PG(2,19)): open in every source read.** teorth/erdosproblems @c1515ff
+  (`data/problems.yaml`: #1159 open, last update 2026-01-23); FrontierMath Erdős, arXiv:2609.25050 (lists #1159 among
+  problems open as of August 2026); pw/erdosproblemaday-verification HEAD e67fea8: `1159/` unchanged; plasma-ai/erdos,
+  formal-conjectures, quantavane, dvgyl: no relevant change.
+- **Blokhuis, ICM 2002 survey, arXiv:math/0304463 (read):** |B| ≥ 3(p+1)/2 for nontrivial blocking sets of PG(2,p);
+  the only non-Rédei examples of that size are a 12-point set in PG(2,7) and the 21-point BBW set in PG(2,13), both
+  unique, and none for other primes below 37. So s = 20, 21 for q = 13 are known (the 21-point sets have an 8-secant or
+  cap 5). The survey also quotes Erdős's question.
+- **Asgarli–Ghioca–Yip, arXiv:2208.13299 (read), Remarks 3.8:** they do not know whether a smooth or irreducible
+  blocking plane quartic exists over F_q for q ∈ {11, 13, 16, 17}. The F_q-points of such a quartic would be a cap-4
+  blocking set (a line meets a quartic without line components in ≤ 4 points). Thm 1.4: no smooth blocking quartic
+  for q ≥ 19. Remark 3.7: no (k,3)-arc is blocking for q ≥ 5 (cap 3 impossible; cite with Bruen–Fisher).
+- **Braun, arXiv:2106.05908 (read), §4:** excludes automorphisms of putative (n,r)-arcs of PG(2,11) and PG(2,13) with
+  one cyclic subgroup per conjugacy class of PGL(3,q) and an ILP. Same method as our stabilizer result
+  (`results/q13_symmetric/`), different objects (arcs of maximal size, (39,4) and up, no "no external line" condition).
+  Cite it for the method.
+- **zxl0714/proof-by-gacha @961a2a5 (read), `docs/research-iterations.md`:** L672–675 claim that a "pencil-count
+  argument" removes sizes 36 and 37 for q = 13 (scoped, unreviewed, no derivation in the log); L2375–2383 and
+  L4255–4262 use point types with flag and line-pair equations for q = 13 (one histogram integer- and real-infeasible,
+  others feasible; no size exclusion beyond 36, 37). Credit it for the method and for 36, 37.
+- **Not found in any source read on 2026-12-03:** the exclusion of s = 22 and s = 35 for q = 13 (so 23 ≤ s ≤ 34);
+  the reduction of the PG(2,11) minimum-size question to the single case (5,20); the absence of nontrivial
+  stabilizers for cap-4 blocking sets of PG(2,13); the size windows 30..43 (q=17) and 34..47 (q=19).
+- **Unread leads (hosts blocked):** Hamed's complete (k,4)-arcs of PG(2,17) (BSJ 2021, 2023; an arc with no external
+  line would give c(PG(2,17)) = 4) and his Sussex thesis on (k;4)-arcs of PG(2,13) (non-exhaustive by its own
+  account); Iraqi-journal classifications of (k,4)-arcs of PG(2,11) (Mahammad 2009, Fiadh 2017): if one is exhaustive
+  and records the number of external lines, it may already settle the PG(2,11) minimum.
+- Wording until the owner has read the live erdosproblems.com thread and these papers: "we did not find this in the
+  sources we searched (list dated 2026-12-03)", never "new" or "first".

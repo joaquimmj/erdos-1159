@@ -26,7 +26,7 @@
 counting certificates, symmetry, and SAT reductions with DRAT-checked cases\\[4pt]
 \large Working draft --- updated as computations finish}
 \author{Joaquim Manji Jung\\ Paris}
-\date{Version of 3 December 2026}
+\date{Version of 4 December 2026}
 
 \begin{document}
 \sloppy
@@ -35,7 +35,7 @@ counting certificates, symmetry, and SAT reductions with DRAT-checked cases\\[4p
 \begin{abstract}
 Erdős problem \#1159 asks whether there is a constant $C$ such that every finite projective plane contains a set of
 points meeting every line in at least $1$ and at most $C$ points. For a plane $\Pi$ let $c(\Pi)$ be the least such $C$.
-In the sources we found (search log of 2 December 2026), the smallest Desarguesian plane for which $c$ is unknown
+In the sources we found (search log of 3 December 2026), the smallest Desarguesian plane for which $c$ is unknown
 is $\PG(2,13)$, where $c\in\{4,5\}$. We report partial
 results towards deciding $c(\PG(2,13))$ and the related question of the minimum size of a cap-$4$ blocking set of
 $\PG(2,11)$ (known to be $19$, $20$ or $21$).
@@ -49,8 +49,10 @@ SAT models for all eight conjugacy classes of subgroups of prime order of $\PGL(
 DRAT proofs accepted by \texttt{drat-trim}); earlier partial results for some of these classes are the orbit-union
 runs of~\cite{pw} and the Lean theorem of~\cite{dvgyl} (Remark~\ref{rem:earlier}).
 (iii) Computer-assisted: the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $20$ or $21$, and it is $21$ if
-and only if a single case, $(k,s)=(5,20)$, has no solution; one of the five subcases of that case has been
-launched on GitHub Actions, with no result recorded as of 3 December 2026.
+and only if a single case, $(k,s)=(5,20)$, has no solution; of its first subcase ($10{,}080$ items), $5{,}584$ items
+are closed by DRAT-verified UNSAT runs and none is satisfiable, as of 4 December 2026.
+(iv) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
+$\PG(2,19)$ has $34$ to $47$ points.
 Each result states its status (exact certificate, DRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
 $c(\PG(2,13))$.
@@ -127,7 +129,8 @@ Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certific
 Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $20$ or $21$ & computer-assisted: certificates + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
 (Q1) & open & no further $q=13$ run is recorded; round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict (\S\ref{sec:status}) \\
-(Q2) & open & subcase $t=2$ of $(5,20)$ launched (run 47098873470); no result recorded as of 3 December 2026 (\S\ref{sec:status}) \\
+(Q2) & open & subcase $t=2$ of $(5,20)$: $5{,}584$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (run 47098873470); $t=3$ launched (\S\ref{sec:status}) \\
+Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -275,10 +278,11 @@ brute-force search and a MILP (\texttt{level2.py 13 7 22}); these are unarchived
 and are not evidence for the result.
 
 \begin{remark}
-Proposition~\ref{prop:quad} with Blokhuis' bound gives $21\le s\le 37$. According to search snippets of the
-Blokhuis--Brouwer--Wilbrink paper~\cite{BBW03} (we could not open the paper; see \texttt{PRIOR\_ART.md}), its
-classification of minimal blocking sets of size $3(p+1)/2$ in $\PG(2,p)$, $p<41$, also excludes $s=21$, as stated
-in~\cite{gacha}; this has to be confirmed from the paper. \cite{gacha} also contains an unreviewed argument
+Proposition~\ref{prop:quad} with Blokhuis' bound gives $21\le s\le 37$. Blokhuis' ICM survey~\cite{Blo02} states
+that the only nontrivial blocking sets of size $3(p+1)/2$ in $\PG(2,p)$ that are not of Rédei type are a $12$-point
+set in $\PG(2,7)$ and the $21$-point set of $\PG(2,13)$ of~\cite{BBW03}, both unique, with no others for primes below
+$37$. A Rédei-type $21$-set of $\PG(2,13)$ has an $8$-secant and the sporadic one has cap $5$, so $s=21$ is excluded
+by the literature, as also stated in~\cite{gacha}. \cite{gacha} also contains an unreviewed argument
 excluding $s=36,37$. Theorem~\ref{thm:count13} uses neither the classification nor that argument; the certificates
 and the proof by hand are what give $23\le s\le 34$.
 \end{remark}
@@ -296,6 +300,39 @@ tangents. These tests do not exercise (E3), which is used only in the proof by h
 (\texttt{mycheck\_out\_p13.txt}, \texttt{mycheck\_out\_p11.txt}: all $67$ and $55$ certificates verified, the same
 cases excluded as by \texttt{verify\_certs.py}, row identities hold on $30$ random sets; \texttt{sanity\_out\_klein.txt}:
 the $21$-set is not excluded).
+
+\subsection{The planes of order 17 and 19}\label{sec:count1719}
+The same systems apply verbatim to $q=17$ and $q=19$. For a few spectra left by the certificates we use a second
+level: after the type counts $x$ are fixed to one of the finitely many integer solutions of $Mx=r$, $g\cdot x\ge1$
+(enumerated inside a box whose bounds are themselves certified by Farkas vectors), the unknowns are the numbers
+$y_c$ of lines of each \emph{composition} $c$ (line type and multiset of point types on it), subject to (E3), to
+$\sum_c y_c=t_i$ over compositions of type $i$, to the flag counts, and to the condition that two points lie on
+exactly one line ($\sum_c n_a(c)n_b(c)y_c=x_ax_b$ for $a\ne b$, $\sum_c\binom{n_a(c)}{2}y_c=\binom{x_a}{2}$). A
+Farkas vector for this system, one per integer $x$, excludes the spectrum.
+
+\begin{theorem}[exact certificates]\label{thm:count1719}
+A minimal cap-$4$ blocking set of $\PG(2,17)$ has $30\le |S|\le 43$; at most $30$ of the $44$ cases of
+\texttt{gen\_cube.py 17 --list} remain. A minimal cap-$4$ blocking set of $\PG(2,19)$ has $34\le|S|\le47$; at most
+$31$ of the $47$ cases of \texttt{gen\_cube.py 19 --list} remain.
+\end{theorem}
+\begin{proof}[Evidence]
+$q=17$: $87$ level-one certificates (\texttt{certs\_p17.json}) exclude the $14$ cases $8$-$28$, $9$-$28$, $8$-$29$,
+$9$-$29$, $8$-$30$, $8$-$31$, $8$-$32$, $9$-$35$, $10$-$38$, $12$-$42$, $13$-$43$, $14$-$44$, $14$-$45$, $15$-$46$, which
+removes every case with $s\in\{28,29,44,45,46\}$. $q=19$: $100$ level-one certificates (\texttt{certs\_p19.json})
+exclude $13$ cases ($10$-$31$, $9$-$32$, $10$-$32$, $9$-$33$, $9$-$34$, $9$-$35$, $10$-$38$, $11$-$41$, $12$-$44$,
+$13$-$45$, $14$-$47$, $15$-$48$, $16$-$50$) and leave a single $t_4$ in $10$-$33$, $9$-$36$ and $16$-$49$; three
+level-two certificates (\texttt{cert\_l2\_p19\_*.json}) exclude these. All files are in \texttt{results/counting/}
+and are checked by \texttt{verify\_certs.py} and \texttt{verify\_l2.py} (standard library, exact arithmetic; outputs
+\texttt{verify\_out\_p17.txt}, \texttt{verify\_out\_p19.txt}, \texttt{final\_status\_p17.txt}, \texttt{final\_status\_p19.txt}).
+(A fourth level-two certificate removes $t_4=60$ from case $9$-$31$ at $q=17$, without closing the case.) The count
+identities of Lemma~\ref{lem:std} alone allow $s=27$ at $q=17$ and $s=30$ at $q=19$; these sizes do not occur in the
+case lists because $1+3k\le s$ and $4t_4\le ks$ are incompatible there. For case $9$-$36$ at $q=19$ there is also a short argument, checked step by step by
+\texttt{hand\_p19\_k9\_s36.py}: $t=(252,0,48,81)$ is forced, every point of $S$ then has type $(1;7,0,4,9)$, and (E3)
+on a $3$-secant would need $17$ values in $\{0,4\}$ with sum $54$.
+\end{proof}
+Three separately written checkers reproduced all level-one and level-two certificates and the remaining case
+lists; their outputs are not archived. Blokhuis' bound gives only $s\ge27$ and $s\ge30$. Neither $c(\PG(2,17))$
+nor $c(\PG(2,19))$ is decided.
 
 \section{No symmetric cap-4 sets in PG(2,13)}\label{sec:sym}
 
@@ -363,7 +400,10 @@ $5$ do not appear there. Class $2$ is covered by the Lean theorem of~\cite{dvgyl
 with it. Infeasibility for a group does not cover its subgroups, so groups of~\cite{pw} that contain, e.g., an
 involution or an order-$3$ homology do not settle our classes; classes $0$, $3$ and $5$ needed their own runs. Theorem~\ref{thm:sym} gives a
 DRAT-checked UNSAT result for each of the eight classes. It means that a cap-$4$ set of $\PG(2,13)$, if any, is
-\emph{asymmetric}: orbit constructions cannot find it.
+\emph{asymmetric}: orbit constructions cannot find it. The method (one cyclic subgroup per conjugacy class of
+$\PGL(3,q)$, prescribed automorphisms, exhaustive solving) is the one Braun~\cite{Braun21} uses to show that putative
+$(n,r)$-arcs of $\PG(2,11)$ and $\PG(2,13)$ of maximal size are rigid; those arcs are not blocking sets, so his
+results do not cover ours.
 \end{remark}
 
 \section{A SAT reduction with DRAT-verified subcases}\label{sec:sat}
@@ -512,8 +552,9 @@ independently of the search code.
 \begin{itemize}
 \item (Q2): case $(5,20)$ of $\PG(2,11)$, split by $L_1$, $P_0$ and $L_2$, has $5\times84\times120=50{,}400$ items. A
 sample of $40$ items of $t=2$ gave a mean of $129$\,s solving and $105$\,s proof checking per item, all \texttt{s
-VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from one sample). Only $t=2$ has been
-launched with this split (run 47098873470, \texttt{results/q11\_cap4\_min\_status.md}); no result is recorded as of 3 December 2026. Earlier, $t=2$
+VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from one sample). With this split, $t=2$ (run 47098873470) has $5{,}584$ of its $10{,}080$ items closed by DRAT-verified UNSAT runs and
+none satisfiable as of 4 December 2026 (\path{results/q11_p0/5-20-2-l2.partial.tsv}); $t=3$ has been launched
+(run 47307857563). Earlier, $t=2$
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
 \texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
 cancelled.
@@ -523,7 +564,10 @@ estimated at about $10^4$ CPU-hours from a $40$-item sample (it is excluded by c
 working on (a) further counting exclusions using integrality and the per-line equations (E3), (b) per-case
 restrictions of point types, certified by exact certificates, added as clauses, (c) starting with the cheapest
 cases.
-\item The same methods apply to $q=17$ and $q=19$.
+\item $q=17$, $19$: Theorem~\ref{thm:count1719} leaves $30$ and $31$ cases. A related open question is whether a
+smooth or irreducible plane quartic over $\mathbb{F}_{13}$ or $\mathbb{F}_{17}$ is a blocking set (Asgarli, Ghioca and
+Yip~\cite{AGY22}, Remarks~3.8, list $q\in\{11,13,16,17\}$ as open); the points of such a quartic, which has no line
+component, would form a cap-$4$ blocking set, so a search among quartics is a natural SAT-side test.
 \end{itemize}
 
 \paragraph{What is not machine-checked.} The following steps are proofs by hand or rely on tests only:
@@ -607,6 +651,12 @@ not checked against the journal).
 \bibitem{tp1337} 1337isnot1337, \texttt{solved-conjectures}, directory \texttt{results/erdos-bounded-blocking-set}
 (2026-11-26), \url{https://github.com/1337isnot1337/solved-conjectures} (the repository reports that independent
 proof review is pending).
+\bibitem{Blo02} A.~Blokhuis, Combinatorial problems in finite geometry and lacunary polynomials, \emph{Proc.\
+ICM 2002}, vol.~III, 537--545, arXiv:math/0304463.
+\bibitem{Braun21} M.~Braun, Update: some new results on lower bounds on $(n,r)$-arcs in $\PG(2,q)$ for $q\le31$,
+arXiv:2106.05908 (2021), \S4.
+\bibitem{AGY22} S.~Asgarli, D.~Ghioca, C.~H.~Yip, Plane curves giving rise to blocking sets over finite fields,
+arXiv:2208.13299 (2022, revised 2023).
 \bibitem{repo} \texttt{erdos-1159} repository, \repo.
 \end{thebibliography}
 
