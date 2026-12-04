@@ -1,4 +1,5 @@
 # compute/u_t1134_82: case 11-34, t4 = 82 of PG(2,13), typed CNF in the triangle frame 
+- **2026-12-04, calibration:** chunks 0 and 1 (48 items) gave no verdict for any item within 2,400 s (run 47364864857). The remaining chunks were not dispatched.
 
 - name: `u_t1134_82`
 - chunks: 20 (items are interleaved, so any subset of chunks samples every (a,b) class)
