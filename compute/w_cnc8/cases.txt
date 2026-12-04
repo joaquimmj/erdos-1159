@@ -1,0 +1,3 @@
+# k s depth depth2 caps [items]   (one case per line, processed in order; items = comma list of (t,K) item indices, default all)
+8 25 8 6 900,2400
+8 26 8 6 900,2400
