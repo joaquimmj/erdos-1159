@@ -24,6 +24,9 @@ on:
       l2:
         description: "yes = also split by S ∩ L2 (--l2, ENCODING.md §9): items M/Z, 120 Z per M"
         default: "no"
+      skip:
+        description: "repo path of a results .tsv: items listed there with s VERIFIED are skipped (resume)"
+        default: ""
       check_cap:
         description: "seconds per subset for drat-trim"
         default: "7200"
@@ -69,6 +72,10 @@ jobs:
               allm = [f"{m}/{'.'.join(map(str, z))}" for m in allm for z in itertools.combinations(range(1, p), 3)]
           assert all(m in allm for m in only), "unknown subset in 'only'"
           todo = only or allm
+          skipf = "${{ inputs.skip }}"
+          if skipf:
+              done = {l.split("\t")[0] for l in open(skipf) if "\ts VERIFIED\t" in l}
+              todo = [m for m in todo if m not in done]
           for i, m in enumerate(todo):
               if i % int("${{ inputs.chunks }}") == ${{ matrix.chunk }}:
                   print(m)
