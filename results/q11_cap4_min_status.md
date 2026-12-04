@@ -97,6 +97,9 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
 - Full 5-20-2: run [47098873470](https://github.com/joaquimmj/erdos-1159/actions/runs/47098873470) (32 jobs, 3,600 s solve and check caps).
   Partial (2026-12-04 11:30 UTC, 18 jobs done, 4 hit the 355 min job limit or were cancelled, 11 still running): 6,499 of 10,080 items
   drat-trim s VERIFIED, none failed, no SAT (`results/q11_p0/5-20-2-l2.partial.tsv`).
+  Subcase t=3 with `--l2` ([47307857563](https://github.com/joaquimmj/erdos-1159/actions/runs/47307857563)), cancelled on
+  2026-12-04 once (5,20) was excluded by the polynomial-method certificates (runners were needed for q=13): 4,587 of
+  10,080 items drat-trim s VERIFIED, none failed, no SAT (`results/q11_p0/5-20-3-l2.partial.tsv`).
 
 ## (4,20) with `--p0` + `--l2` (items M/Z, 36 × 120 = 4,320 per subcase)
 - Calibration, 40 sampled items of 4-20-2 ([46990830903](https://github.com/joaquimmj/erdos-1159/actions/runs/46990830903)):
