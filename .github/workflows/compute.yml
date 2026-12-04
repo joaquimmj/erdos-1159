@@ -1,0 +1,67 @@
+name: compute
+# Generic runner for one experiment directory compute/<name>/ of this repo.
+# Each job runs:  bash compute/<name>/run.sh <chunk> <chunks>   from the repo root,
+# with $TOOLS/{cadical,kissat,drat-trim} built when tools=yes. Everything the script prints goes to
+# the job log; files it writes under out/ are uploaded as an artifact.
+# Evidence standard is the script's own: UNSAT only with drat-trim "s VERIFIED", SAT only with src/verify.py OK.
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "experiment directory compute/<name>"
+        required: true
+      chunks:
+        description: "number of parallel jobs"
+        default: "1"
+      only:
+        description: "comma-separated chunk indices to run (empty = all)"
+        default: ""
+      tools:
+        description: "yes = build cadical, kissat, drat-trim"
+        default: "yes"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json
+          n = int("${{ inputs.chunks }}")
+          only = [int(x) for x in "${{ inputs.only }}".replace(" ", "").split(",") if x]
+          print("matrix=" + json.dumps({"chunk": only or list(range(n))}))
+          EOF
+
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build tools
+        if: inputs.tools == 'yes'
+        run: |
+          mkdir -p tools && cd tools
+          git clone --depth 1 https://github.com/arminbiere/cadical.git && (cd cadical && ./configure && make -j4)
+          git clone --depth 1 https://github.com/arminbiere/kissat.git && (cd kissat && ./configure && make -j4)
+          git clone --depth 1 https://github.com/marijnheule/drat-trim.git
+          (cd drat-trim && gcc -std=gnu99 -O2 -o drat-trim drat-trim.c)
+          mkdir -p bin && ln -s ../cadical/build/cadical ../kissat/build/kissat ../drat-trim/drat-trim bin/
+      - name: Run
+        run: |
+          export TOOLS=$PWD/tools/bin
+          mkdir -p out
+          test -f compute/${{ inputs.name }}/run.sh
+          bash compute/${{ inputs.name }}/run.sh ${{ matrix.chunk }} ${{ inputs.chunks }} 2>&1 | tee out/log_${{ matrix.chunk }}.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: compute-${{ inputs.name }}-chunk${{ matrix.chunk }}
+          path: out/
+          if-no-files-found: ignore
