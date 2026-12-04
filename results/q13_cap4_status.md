@@ -61,7 +61,7 @@ stated there): s ≤ 23 and s ≥ 35, so 24 cases remain (24 ≤ s ≤ 34). Rows
 |---|---|---|---|
 | 11-34, t4 = 82 (typed CNF, triangle frame, 462 items) | `compute/u_t1134_82`, chunks 0, 1 (48 items, kissat 2,400 s) | [47364864857](https://github.com/joaquimmj/erdos-1159/actions/runs/47364864857) | 0 verdicts in 48 items: route abandoned |
 | 6-27, t4 = 39 (3,346 cubes) | `compute/e627t39` | [47400317213](https://github.com/joaquimmj/erdos-1159/actions/runs/47400317213) | **all 3,346 UNSAT, drat-trim s VERIFIED** (`results/q13_627/`); split proof under review |
-| 8-25, 8-26 (cube-and-conquer) | `compute/w_cnc8` | [47420395839](https://github.com/joaquimmj/erdos-1159/actions/runs/47420395839) (first run 47400332776 failed: march_cu build) | queued |
+| 8-25, 8-26 (cube-and-conquer) | `compute/w_cnc8` | [47426266247](https://github.com/joaquimmj/erdos-1159/actions/runs/47426266247) (runs 47400332776, 47420395839 failed: march_cu build with gcc 15) | queued |
 | 8-25 (6,600 (t,K,Z) items) | `compute/q13_8_25` | [47406096813](https://github.com/joaquimmj/erdos-1159/actions/runs/47406096813) | queued |
 | 9-28, calibration (chunks 0, 1 of 80) | `compute/q13_9_28_lx` | [47406114028](https://github.com/joaquimmj/erdos-1159/actions/runs/47406114028) | queued |
 | 6-24, t4 = 36, calibration (49 of 1,416 items) | `compute/c624_t36` | [47395248964](https://github.com/joaquimmj/erdos-1159/actions/runs/47395248964) | 0 of 49 items decided in 3,600 s (`results/q13_624_t36_calibration.tsv`): this split is too weak |
