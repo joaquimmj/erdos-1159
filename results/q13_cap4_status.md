@@ -63,7 +63,8 @@ stated there): s ≤ 23 and s ≥ 35, so 24 cases remain (24 ≤ s ≤ 34). Rows
 | 6-27, t4 = 39 (3,346 cubes) | `compute/e627t39` | [47400317213](https://github.com/joaquimmj/erdos-1159/actions/runs/47400317213) | **all 3,346 UNSAT, drat-trim s VERIFIED** (`results/q13_627/`); split proof under review |
 | 8-25, 8-26 (cube-and-conquer) | `compute/w_cnc8` | [47426266247](https://github.com/joaquimmj/erdos-1159/actions/runs/47426266247) (runs 47400332776, 47420395839 failed: march_cu build with gcc 15) | queued |
 | 8-25 (6,600 (t,K,Z) items) | `compute/q13_8_25` | [47406096813](https://github.com/joaquimmj/erdos-1159/actions/runs/47406096813) | **all 6,600 UNSAT, drat-trim s VERIFIED** (`results/q13_825/`); reductions R4, R5, R8, R9 under review |
-| 9-28, calibration (chunks 0, 1 of 80) | `compute/q13_9_28_lx` | [47406114028](https://github.com/joaquimmj/erdos-1159/actions/runs/47406114028) | queued |
+| 9-28, calibration (chunks 0, 1 of 80) | `compute/q13_9_28_lx` | [47406114028](https://github.com/joaquimmj/erdos-1159/actions/runs/47406114028) | 116 of 4,620 Z-items UNSAT-VERIFIED (all 220 leaves each), 1.2-1.8 h per chunk (`results/q13_928/`) |
+| 9-28, chunks 2-79 | `compute/q13_9_28_lx` | [47441490578](https://github.com/joaquimmj/erdos-1159/actions/runs/47441490578) | queued |
 | 6-24, t4 = 36, calibration (49 of 1,416 items) | `compute/c624_t36` | [47395248964](https://github.com/joaquimmj/erdos-1159/actions/runs/47395248964) | 0 of 49 items decided in 3,600 s (`results/q13_624_t36_calibration.tsv`): this split is too weak |
 | all 208 open (case, t4) items, level-2 catalogue | `compute/l2cat` | [47380100182](https://github.com/joaquimmj/erdos-1159/actions/runs/47380100182) | no t4 excluded: 54 with survivors, 129 timeouts, 25 not run (`results/counting/l2cat_q13/`) |
 
