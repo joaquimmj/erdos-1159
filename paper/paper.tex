@@ -49,7 +49,7 @@ SAT models for all eight conjugacy classes of subgroups of prime order of $\PGL(
 DRAT proofs accepted by \texttt{drat-trim}); earlier partial results for some of these classes are the orbit-union
 runs of~\cite{pw} and the Lean theorem of~\cite{dvgyl} (Remark~\ref{rem:earlier}).
 (iii) Computer-assisted: the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $20$ or $21$, and it is $21$ if
-and only if a single case, $(k,s)=(5,20)$, has no solution; of its first subcase ($10{,}080$ items), $5{,}584$ items
+and only if a single case, $(k,s)=(5,20)$, has no solution; of its first subcase ($10{,}080$ items), $6{,}499$ items
 are closed by DRAT-verified UNSAT runs and none is satisfiable, as of 4 December 2026.
 (iv) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
@@ -129,7 +129,7 @@ Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certific
 Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $20$ or $21$ & computer-assisted: certificates + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
 (Q1) & open & no further $q=13$ run is recorded; round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict (\S\ref{sec:status}) \\
-(Q2) & open & subcase $t=2$ of $(5,20)$: $5{,}584$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (run 47098873470); $t=3$ launched (\S\ref{sec:status}) \\
+(Q2) & open & subcase $t=2$ of $(5,20)$: $6{,}499$ of $10{,}080$ items DRAT-verified UNSAT, none SAT (run 47098873470); $t=3$ launched (\S\ref{sec:status}) \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
 \bottomrule
 \end{tabular}
@@ -552,7 +552,7 @@ independently of the search code.
 \begin{itemize}
 \item (Q2): case $(5,20)$ of $\PG(2,11)$, split by $L_1$, $P_0$ and $L_2$, has $5\times84\times120=50{,}400$ items. A
 sample of $40$ items of $t=2$ gave a mean of $129$\,s solving and $105$\,s proof checking per item, all \texttt{s
-VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from one sample). With this split, $t=2$ (run 47098873470) has $5{,}584$ of its $10{,}080$ items closed by DRAT-verified UNSAT runs and
+VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from one sample). With this split, $t=2$ (run 47098873470) has $6{,}499$ of its $10{,}080$ items closed by DRAT-verified UNSAT runs and
 none satisfiable as of 4 December 2026 (\path{results/q11_p0/5-20-2-l2.partial.tsv}); $t=3$ has been launched
 (run 47307857563). Earlier, $t=2$
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
