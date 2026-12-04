@@ -1,6 +1,6 @@
 # compute/l2cat: level-2 catalogue of the 24 open q=13 cases
 
-- name: `l2cat`, tools: `no` (no SAT solver needed; run.sh makes a venv with numpy 2.2.6, scipy 1.15.3, highspy 1.16.1)
+- name: `l2cat`, tools: `no` (no SAT solver needed; run.sh makes a venv with binary wheels of numpy, scipy, highspy; versions are printed in the log; the exact verifier is stdlib only)
 - items: 208 `k-s-t4` (items.py: every t4 still open after level 1, the polynomial certificates and the verified level-2
   kills). Items already finished locally are skipped by putting only the missing ones into `compute/l2cat/todo.txt`
   (one `k-s-t4` per line; the chunk split is by index in items.py, so keep the same `chunks` value).
