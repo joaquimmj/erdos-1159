@@ -1,0 +1,15 @@
+#!/bin/bash
+# Level-2 catalogue of the 24 open q=13 cases: 208 items k-s-t4 (items.py), each = full level-1 enumeration +
+# level-2 LP certificates (l2bb.py) + exact verification (verify_l2bb.py). usage (repo root):
+#   bash compute/l2cat/run.sh <chunk> <chunks>      env: PAR (4), GL (gen s, 3000), VL (verify s, 2400), BUDGET (15500)
+set -o pipefail
+D=compute/l2cat; chunk=$1; chunks=$2
+mkdir -p out
+python3 -m venv ${VENV:-/tmp/venv} >/dev/null && ${VENV:-/tmp/venv}/bin/pip -q install numpy==2.2.6 scipy==1.15.3 highspy==1.16.1 || { echo "pip failed"; exit 1; }
+export PY=${VENV:-/tmp/venv}/bin/python PAR=${PAR:-4} GL VL BUDGET=${BUDGET:-15500} D
+$PY $D/items.py $chunk $chunks > out/items_$chunk.txt
+if [ -f $D/todo.txt ]; then grep -Fxf $D/todo.txt out/items_$chunk.txt > out/items_$chunk.tmp || true; mv out/items_$chunk.tmp out/items_$chunk.txt; fi
+echo "chunk $chunk/$chunks: $(wc -l < out/items_$chunk.txt) items, PAR=$PAR, $($PY -c 'import highspy,scipy;print(scipy.__version__)')"
+start=$(date +%s); export start
+xargs -P $PAR -I{} bash -c 'if [ $(( $(date +%s) - start )) -gt $BUDGET ]; then echo "ITEM {} NOT-STARTED (budget)"; else $PY $D/item.py {} > out/r_{}.txt 2>&1; cat out/r_{}.txt; fi' < out/items_$chunk.txt | tee out/result_$chunk.txt || true
+echo "summary chunk $chunk: $(grep -c '^ITEM .* IMPOSSIBLE-VERIFIED' out/result_$chunk.txt) impossible-verified, $(grep -c '^ITEM .* SURVIVORS' out/result_$chunk.txt) with survivors, $(grep -c '^ITEM .* \(TIMEOUT\|MAXX\|ERROR\|NOT-STARTED\|KILLED-UNVERIFIED\)' out/result_$chunk.txt) other"
