@@ -1,0 +1,35 @@
+11:5-17 t4=20 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.0	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-17 t4=21 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-18 t4=19 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-18 t4=20 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-18 t4=21 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.0	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-18 t4=22 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:4-19 t4=19 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.1	s VERIFIED UNSATISFIABLE
+11:5-19 t4=19 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-19 t4=20 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-19 t4=21 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-19 t4=22 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-19 t4=23 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-19 t4=19 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.1	s VERIFIED UNSATISFIABLE
+11:6-19 t4=20 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-19 t4=21 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-19 t4=22 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-19 t4=23 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.2	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-19 t4=24 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-19 t4=25 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.1	check=0.0	s VERIFIED UNSATISFIABLE
+11:4-20 t4=20 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.2	check=0.1	s VERIFIED UNSATISFIABLE
+11:5-20 t4=20 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.2	check=0.1	s VERIFIED UNSATISFIABLE
+11:5-20 t4=21 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.2	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-20 t4=22 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.3	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-20 t4=23 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.3	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-20 t4=24 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.5	check=0.0	s VERIFIED UNSATISFIABLE
+11:5-20 t4=25 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.4	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-20 t4=20 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.2	check=0.1	s VERIFIED UNSATISFIABLE
+11:6-20 t4=21 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.2	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-20 t4=22 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.4	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-20 t4=23 [--ext --e2 --lem]	UNKNOWN	solve=240.0	check=0.0	-
+11:6-20 t4=24 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.7	check=0.0	s VERIFIED UNSATISFIABLE
+11:6-20 t4=25 [--ext --e2 --lem]	UNSATISFIABLE	solve=82.5	check=0.8	s VERIFIED UNSATISFIABLE
+11:6-20 t4=26 [--ext --e2 --lem]	UNKNOWN	solve=240.1	check=0.0	-
+11:6-20 t4=27 [--ext --e2 --lem]	UNSATISFIABLE	solve=0.3	check=0.0	s VERIFIED UNSATISFIABLE
+11:4-21 t4=21 [--ext --e2 --lem]	UNKNOWN	solve=240.0	check=0.0	-
