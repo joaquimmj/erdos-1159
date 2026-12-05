@@ -147,3 +147,33 @@ Only arXiv was reachable (CWI, UPC, Elsevier, Springer, core.ac.uk, the Iraqi jo
 - arXiv API searches, the 2301.06019 abstract and the 2211.08523 listing: no later answer to Remark 3.8 found.
   Semantic Scholar (citations of 2208.13299) not reachable; journal-only follow-ups cannot be ruled out.
 - Wording for results/quartics: "we did not find this answered in the sources we could search (2026-12-04)".
+
+## Seventh pass, 2026-12-05 (research brief v3, `notes/RESEARCH_BRIEF_2026-12-05.md`)
+Reading status as recorded in the brief ([read] = primary text read in that sweep; the rest second-hand).
+- **Béres–Illés, Alk. Mat. Lapok 17 (1993) 397–411** [read; open access, real-j.mtak.hu/456/1/ALKMAT_17.pdf, PDF
+  pp. 405–419]. Pages are 397–411 (the 379 of the earlier entry is wrong). ILP + greedy for primes 7 ≤ q ≤ 89 and
+  q = 8, 9, 16. Priority: **cap-4 set in PG(2,8), 18 points (Table 2), 1993**; **cap-5 set in PG(2,13), 30 points
+  (Table 3, line-type vector only)**, before Illés–Pisinger's 24; Állítás 2.1 = cap 3 impossible (q ≥ 5); Állítás 2.2 =
+  cap-4 size window (credited to E. Boros, 1992). Best caps: 11→5, 13→5, 16→6, 17–23→6, 29–47→7, 53–89→8.
+  The "unread" row above is superseded.
+- **Fixed characteristic is bounded**: Bruen–Fisher 1974 Thm 12 (q = 3^r, cap 4) [read]; Boros 1988 (p odd: 2p^r points,
+  ≤ p+1 per line) and Illés–Szőnyi–Wettl 1991 (q = 2^r: cap 5 / 6) [reported]. q = 13 is the smallest undecided order.
+- **plasma-ai/erdos lead `wiki/research/leads/projective_plane_bounded_blocking/_index.md`** (2026-10-16/17,
+  unreviewed) [read]: Rédei identity with multiplicities, G_m = ∏(T−c)^{x_{m,c}−1}, near-cube form G_m = U_m³V_m at cap 4
+  = the G of Lemma Δ (i); steps (ii)–(v) not there. Must be cited with Szőnyi–Weiner. Also: Singer-orbit witnesses cap 5
+  (p = 23, 29), cap 6 (31, 37, 67); Singer-family exhaustion (PG(2,13) cap 4: none, M = 61).
+- **Green, 100 open problems, Problem 68** [read]: expects no O(1)-cap blocking sets in PG(2,p), p large prime.
+- **Abbott–Liu 1985** (Ars Combin. 20, 217–220) [reported via BI93]: cap < 2h(p)+3 (h = longest run of non-residues).
+- Szőnyi 1992 (Combinatorica 12) [abstract]; Ughi 1988, ESS 1983 [reported]; BBW 2003 [read, method + sporadic set];
+  Blokhuis ICM 2002 [read]; Alon, blocking partial designs + Conj. 3.2 [read]; Moorhouse plane list [read];
+  Bright et al. arXiv 2012.04715 (certified SAT, Lam) [reported].
+- **Quantavane 1159** [read]: c = 4 for all four planes of order 9; PG(2,8) "new" claim predated by BI93.
+- **Watch list for any announcement**: erdosproblemaday.com/report/1159 (2026-07-29 wave: c ≥ 4, c(PG(2,3^r)) = 4,
+  q = 11 open on their side), grandchallenge/MATH-PROGRAMME #2430, teorth/erdosproblems #618 (did not load
+  2026-12-05), google-deepmind/formal-conjectures #1986, the Hungarian group (Szőnyi, Weiner, Nagy, Kiss, Somlai, Markó).
+- **Checked, no gain** (brief Part II): Ghidelli rich/poor directions, arXiv 1808.07424 Lemma 4, Delsarte/MacWilliams
+  dual positivity (all line-type vectors pass at q = 11, 13; `results/counting/delsarte_check.py`), Ball's t-fold
+  bound for the complement, Nagy–Weiner secant distributions.
+- **Open priority check for Lemma Δ (ii)**: Adriaensen–Szőnyi–Weiner arXiv 2411.19201 (multisets with few special
+  directions), not read.
+- Wording unchanged: "not found in the sources we searched (2026-12-05)", never "new" or "first".

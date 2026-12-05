@@ -86,7 +86,11 @@ fact attributed to R.~H.~Bruck (1955) in~\cite{quantavane}). A Baer subplane of 
 Fisher's construction~\cite{BF74} gives cap $4$ in $\PG(2,3^r)$ (both as recorded in~\cite{quantavane}, which takes the Bruen--Fisher statement from Szőnyi's 1992 survey; the
 Asgarli--Ghioca--Yip quotation in the literature search of~\cite{pw} states $k\le5$ for that construction, with
 their convention $k=\rho+1$ as recorded there, i.e.\ cap $4$; we rely on it only for $q=9$, where the Baer subplane
-suffices). The
+suffices). In every fixed characteristic $c$ is bounded: Bruen--Fisher~\cite{BF74}, Thm.~12 ($q=3^r$), Boros~\cite{Bo88}
+($2p^r$ points, at most $p+1$ per line, $p$ odd) and Illés--Szőnyi--Wettl~\cite{ISW91} ($q=2^r$, cap $5$ or $6$), the last two as
+reported in~\cite{BI93} and Szőnyi's 1992 survey; so $q=13$ is the smallest order whose value is undecided, and only
+large characteristic is open. Green~\cite{Gr68} suspects that no blocking set of $\PG(2,p)$, $p$ a large prime, has $O(1)$
+points on every line. The
 upper bounds below are constructions; ``$\{4,5\}$'' means that no cap-$4$ set is known. The values for
 $\PG(2,q)$ that we found recorded, with their sources, are:
 \begin{center}
@@ -97,10 +101,10 @@ $q$ & $c(\PG(2,q))$ & source of the upper bound \\
 $2,3,4$ & $3$ & \cite{pw}, \cite{quantavane} ($q=4$: Baer subplane) \\
 $5$ & $4$ & \cite{pw}, \cite{plasma}, \cite{quantavane} \\
 $7$ & $4$ & \cite{IP97}, \cite{pw}, \cite{plasma}, \cite{quantavane} \\
-$8, 9$ & $4$ & \cite{IP97}, \cite{quantavane}; $q=9$ also Bruen--Fisher~\cite{BF74} and a Baer subplane \\
+$8, 9$ & $4$ & \cite{IP97}, \cite{quantavane}; $q=8$ already in~\cite{BI93} (1993, $18$ points, Table~2); $q=9$ also Bruen--Fisher~\cite{BF74} and a Baer subplane \\
 $11$ & $4$ & Klein's configuration~\cite{Klein1879}, \cite{IP97}, \cite{pw}, \cite{plasma}, \cite{quantavane} \\
 $16$ & $4$ & \cite{quantavane} (later than the record $\{4,5\}$ in~\cite{pw}, README, item~7) \\
-$13$ & $\{4,5\}$ & \cite{IP97} ($24$ points), \cite{BBW03} ($21$ points; set as given in~\cite{dvgyl}, cap-$5$ spectrum as recorded in \texttt{PRIOR\_ART.md}) \\
+$13$ & $\{4,5\}$ & \cite{BI93} ($30$ points, 1993, Table~3; coordinates not printed), \cite{IP97} ($24$ points), \cite{BBW03} ($21$ points; set as given in~\cite{dvgyl}, cap-$5$ spectrum as recorded in \texttt{PRIOR\_ART.md}) \\
 $17, 19$ & $\{4,5\}$ & \cite{IP97} (as recorded in~\cite{pw}, README, item~7); earlier attempts in~\cite{pw} (no verdict); independent sets in \texttt{results/q17\_cap5.txt},
 \texttt{results/q19\_cap5.txt} of~\cite{repo} ($44$ and $50$ points, spectra $t_1,\dots,t_5$ $92,84,44,35,52$ and $123,77,66,50,65$, recomputed by \texttt{src/verify.py}; its output is not archived) \\
 $23, 29$ & $\{4,5\}$ & reported in~\cite{plasma}; sets not seen or re-checked by us \\
@@ -168,8 +172,8 @@ blocking set of $\PG(2,13)$ has $20\le s\le 37$.
 $\sum_i (i-1)(C-i)t_i\ge 0$ since $1\le i\le C$; expand with Lemma~\ref{lem:std}. For $C=3$ the discriminant is
 $-3q^2+12q+4<0$ for $q\ge5$. For $C=4$, $q=13$ the roots are $(57\pm\sqrt{321})/2\approx19.54,\ 37.46$.
 \end{proof}
-The size window is reported by the referee literature search of~\cite{pw} as Result~1 of Béres and
-Illés~\cite{BI93}, as quoted in~\cite{IP97}; we have seen neither paper. The cap-$3$ statement is Bruen--Fisher~\cite{BF74}, Thm.~6(iv); the bound is also recorded
+The size window is Állítás~2.2 of Béres and Illés~\cite{BI93} (credited there to a 1992 communication of
+E.~Boros); their Állítás~2.1 is the cap-$3$ statement, which is also Bruen--Fisher~\cite{BF74}, Thm.~6(iv); the bound is also recorded
 in~\cite{plasma}. We include the short proof for completeness.
 
 \paragraph{Minimal sets.} An inclusion-minimal blocking subset of a cap-$C$ blocking set is again a cap-$C$ blocking
@@ -416,7 +420,9 @@ counterexample. ($\Delta$) is attained with equality in small cases, and it fail
 (Rédei; see~\cite{Blo02}); we could not find them stated in the sources we could read. Steps (iii)--(v) of
 Lemma~\ref{lem:Delta} are a variant of the resultant lemma of Weiner and of Szőnyi--Weiner (\cite{We04}, Lemma~3.4;
 \cite{SzW19}, Result~2.1 and Remark~2.4) with $u=G$, $v=G_X$, here by the discriminant route and with squarefreeness
-over $\mathrm{GF}(p)(Y)$ in place of a specialisation; $G$ is the usual reduced Rédei polynomial. We could not find
+over $\mathrm{GF}(p)(Y)$ in place of a specialisation; $G$ is the usual reduced Rédei polynomial. The identity
+$\prod(T-b+ma)=(T^p-T)G_m(T)$ with $G_m=\prod_c(T-c)^{x_{m,c}-1}$, and its near-cube form at cap~$4$, are also written
+in the research lead of~\cite{plasmalead} (Oct.\ 2026, marked unreviewed there). We could not find
 step (ii) or the resulting inequalities for cap-$4$ sets in the sources we searched, and we make no claim of novelty.
 
 \begin{theorem}[exact certificates using Lemmas~\ref{lem:P} and~\ref{lem:Delta}]\label{thm:poly}
@@ -793,7 +799,7 @@ $\Delta_k$ (\path{results/counting/polynomial/EXTENSIONS.md}): proved, no exclus
 $1$ or $4$ points, the intercepts of its $4$-lines. At $s=24$ on $2$-secants ($f=3$): at most $6$ triple points; T6
 (\path{compute/n6tomo}, $4{,}092$ frames DRAT), T5 (\path{compute/n5h}, $69{,}375$ candidates), T4 (\path{compute/n4h},
 $7{,}259$ canonical candidates all \texttt{s VERIFIED}, every CNF hash rebuilt; independent C search over $135{,}715$
-candidates, no set) lower this to $3$. Each of T4, T5, T6 was re-derived and recomputed by independent reviewers. The
+candidates, no set) lower this to $3$. Each of T4, T5, T6 was re-derived and recomputed by independent reviewer agents (programs; no human referee). The
 same lemma applies to $3$-secants at $s=25$ and $4$-secants at $s=26$ (still $f=3$): the natural next step.
 \item \emph{Tomography} (power sums over parallel classes, \path{compute/e640d}, \path{compute/t827_39}): choose
 $\ell_\infty$ and a vertical direction so that column sizes and per-direction line-size multisets are (nearly) forced;
@@ -875,9 +881,15 @@ arXiv:1410.0312, \S4.2 (not read by us).
 \bibitem{BF74} A.~A.~Bruen, J.~C.~Fisher, \emph{Pacific J.\ Math.}\ 53 (1974), Theorem~6(iv) (as checked in the
 referee report of~\cite{pw}; title and pages not checked here).
 \bibitem{BI93} L.~Béres, T.~Illés, Computational investigation of the covering number of finite projective planes
-with small order, \emph{Alkalmazott Matematikai Lapok} 17(3/4) (1993) 379--411 (pages per IAOR, as recorded in~\cite{pw}, whose
-earlier report had 397--411; not seen by us; cited after~\cite{IP97}
-and~\cite{pw}).
+with small order, \emph{Alkalmazott Matematikai Lapok} 17(3/4) (1993) 397--411 (in Hungarian, English abstract p.~411;
+open access, \url{https://real-j.mtak.hu/456/1/ALKMAT_17.pdf}, PDF pp.~405--419; read 2026-12-05).
+\bibitem{Bo88} E.~Boros, 1988 (not seen by us; statement and year as reported in~\cite{BI93} and Szőnyi's 1992 survey).
+\bibitem{ISW91} T.~Illés, T.~Szőnyi, F.~Wettl, 1991 (not seen by us; statement and year as reported in~\cite{BI93} and
+Szőnyi's 1992 survey).
+\bibitem{Gr68} B.~Green, 100 open problems, Problem~68 and its commentary,
+\url{https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf} (read 2026-12-05).
+\bibitem{plasmalead} plasma-ai, \texttt{erdos}, \path{wiki/research/leads/projective_plane_bounded_blocking/_index.md}
+(created 2026-10-16/17, unreviewed, read 2026-12-05).
 \bibitem{IP97} T.~Illés, D.~Pisinger, Upper bounds on the covering number of Galois-planes with small order,
 technical report DIKU 97-13, Copenhagen (1997); \emph{J.\ Heuristics} 7 (2001) 59--76, doi:10.1023/A:1026517829321 (cited after the referee reports of~\cite{pw},
 which cite the DIKU report; journal version not opened by us, so a better $q=13$ result in it would be unknown to us; our copy of the $24$-point set is taken from the referee files
@@ -907,7 +919,7 @@ some line in five points, preprint, Oct.\ 2026, \url{https://github.com/dvgyl/ma
 \texttt{papers/mathematics/singer-orbit-blocking}, commit 35f81bf (2026-11-04) (with Lean proof).
 \bibitem{plasma} plasma-ai, \texttt{erdos}, \url{https://github.com/plasma-ai/erdos}, commit 6ca84ee (2026-11-16):
 page \path{wiki/problems/set_systems/E1159} (it reports cap $4$ for $p=5,7,11$ and cap $5$ for $p=23,29$ as examples
-held in the research lead \path{research/leads/projective_plane_bounded_blocking}, which we have not seen) and lead
+held in the research lead~\cite{plasmalead}) and lead
 \path{wiki/theory/combinatorics/L27_blocking_set_cap} (count bound).
 \bibitem{gacha} zxl0714, \texttt{proof-by-gacha}, file \texttt{docs/research-iterations.md} (2026-11-14/15, dates as in \texttt{PRIOR\_ART.md}; no local copy),
 \url{https://github.com/zxl0714/proof-by-gacha}; it also contains an unreviewed argument excluding $s=36,37$ at
