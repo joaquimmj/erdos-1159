@@ -5,7 +5,8 @@ by a unique Moebius map g (the pencil action of the normalising collineation, EN
 frame; steps 3, 4, 6 fix every line through P0). Keep tau iff its string (tau(2..p-1)) is lexicographically minimal over
 the strings of tau o g^-1 for all frames.
 usage: python3 pencilreps724.py n4 n1 n2 n3  (counts among the slopes 2..p-1)  > reps.txt; lines 'M T B2 B3'
-self-test: python3 pencilreps724.py --test (reproduces compute/c624_t36/reps.txt)."""
+self-test: python3 pencilreps724.py --test (reproduces compute/c624_t36/reps.txt).
+orbit check: python3 pencilreps724.py --orbits n4 n1 n2 n3 (added in compute/c724_t39; independent of the lex-min rule)."""
 import itertools, sys
 p = 13; INF = p; PTS = list(range(p)) + [INF]
 def act(m, x):
@@ -42,7 +43,20 @@ def reps(n4, n1, n2, n3):
     return out, total
 fmt = lambda r: ' '.join(','.join(map(str, part)) for part in r)
 if __name__ == '__main__':
-    if sys.argv[1] == '--test':
+    if sys.argv[1] == '--orbits':  # independent completeness check: the PGL(2,p)-orbits of the reps partition all pencils
+        n = tuple(map(int, sys.argv[2:6])); r, tot = reps(*n); seen = {}
+        for ri, (M, T, B2, B3) in enumerate(r):
+            tau = {INF: 1, 0: 4, 1: 4}
+            for S_, v in ((M, 4), (T, 1), (B2, 2), (B3, 3)):
+                for m in S_: tau[m] = v
+            for gi in G.values():  # every element of PGL(2,p) occurs as some gi (x -> g^-1(x))
+                img = {gi[x]: tau[x] for x in PTS}   # the pencil tau o g
+                if img[INF] == 1 and img[0] == 4 and img[1] == 4:
+                    key = tuple(img[m] for m in range(2, p)); assert seen.setdefault(key, ri) == ri, 'two reps in one orbit'
+        cnt = {v: list(n)[i] for i, v in enumerate((4, 1, 2, 3))}
+        assert len(seen) == tot and all(sum(1 for c in key if c == v) == cnt[v] for key in seen for v in cnt)
+        print(f'orbit check ok: the {len(r)} reps lie in distinct orbits whose normalised members are all {tot} pencils')
+    elif sys.argv[1] == '--test':
         r, tot = reps(4, 4, 1, 2)
         ref = [l.split() for l in open(__import__('os').environ.get('REPO', __import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../..'))) + '/compute/c624_t36/reps.txt') if l.strip()]
         assert [fmt(x).split() for x in r] == ref, 'mismatch with c624_t36/reps.txt'
