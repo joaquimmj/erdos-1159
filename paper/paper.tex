@@ -691,7 +691,11 @@ VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from o
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
 \texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
 cancelled.
-\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}). Case $8$-$25$ is split, by symmetry reductions on top of Lemma~\ref{lem:norm} (the fourth point of $L_1$ up to the
+\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}). For $s=24$, a Rédei-type lemma on a $2$-secant $\ell$ ($|S\setminus\ell|=22=13+3\cdot3$: the cube polynomial $H$ of
+degree $\le3$ whose roots at an outside point of type $(10,1,0,3)$ on $\ell$ are its three $4$-secants) shows that $\ell$
+carries at most $6$ such points; exhaustive tomography computations (DRAT-checked, two independent searches) lower this
+to $4$, and level-$2$ certificates with this bound exclude $6$-$24$ with $t_4=35$ and $7$-$24$ with $t_4=33$
+(\path{results/counting/lemmaT/}). Case $8$-$25$ is split, by symmetry reductions on top of Lemma~\ref{lem:norm} (the fourth point of $L_1$ up to the
 anharmonic group, a canonical set of $4$-secant slopes through $P_0$, a lexicographically minimal $S\cap L_2$, and
 $|S|$ counted on the pencil of $P_0$), into $6{,}600$ items, all UNSAT with \texttt{drat-trim s VERIFIED} (run
 47406096813, \path{results/q13_825/}); the written proofs of these reductions are under review. Case $6$-$27$ is excluded (the certificates leave $t_4\in\{39,40\}$): $t_4=39$ is split into $3{,}346$ cubes,

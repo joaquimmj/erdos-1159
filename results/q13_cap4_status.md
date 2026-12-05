@@ -71,3 +71,8 @@ stated there): s ≤ 23 and s ≥ 35, so 24 cases remain (24 ≤ s ≤ 34). Rows
 
 A case counts as closed only when every item of its split is UNSAT with drat-trim s VERIFIED and the split's
 soundness argument is written in ENCODING.md (in preparation for the splits above).
+
+### Exclusions by Lemma T (2026-12-05)
+- 6-24, t4 = 35 and 7-24, t4 = 33: excluded by level-2 certificates with the bound "at most 4 triple points on a
+  2-secant", which is proved by Lemma T (by hand) and the DRAT-checked tomography computations T5/T6
+  (`results/counting/lemmaT/`, `compute/n6tomo`, `compute/n5h`). Open in these cases: 6-24 t4 = 36; 7-24 t4 = 35..40.
