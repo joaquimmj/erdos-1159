@@ -11,6 +11,8 @@ set -u
 chunk=$1; chunks=$2
 HERE=$(cd "$(dirname "$0")" && pwd)
 export TOOLS=${TOOLS:-tools/bin} PYTHONDONTWRITEBYTECODE=1
+python3 -c 'import numpy' 2>/dev/null || { python3 -m venv /tmp/symvenv && /tmp/symvenv/bin/pip -q install --only-binary :all: numpy && export PATH=/tmp/symvenv/bin:$PATH; }
+python3 -c 'import numpy' || { echo "ABORT: numpy not available"; exit 1; }
 SOLVE=${SOLVE:-11000}; DRAT=${DRAT:-8000}; VARIANTS=${VARIANTS:-"0 300"}
 if [ -z "${OUT:-}" ]; then
   OUT=/mnt/sym1719
@@ -23,6 +25,7 @@ import sys; sys.path.insert(0, 'results/symmetric_q17_19_23'); import cyc
 print(' '.join(f'{q}:{i}' for q in (17, 19) for i, (d, t, A) in enumerate(cyc.classes(q)) if d in (2, 3)))")
 fi
 echo "ITEMS: $ITEMS"
+[ -n "$ITEMS" ] || { echo "ABORT: empty ITEMS"; exit 1; }
 n=0
 for it in $ITEMS; do
   if [ $((n % chunks)) -eq "$chunk" ]; then
