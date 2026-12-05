@@ -1,0 +1,30 @@
+LEAVES by #non-triple slopes with an empty line: 3:2 6:22 7:14 8:512 9:928
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 24680 H-candidates, 24680 searches, 451140124 nodes, 1478 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 3:2 5:8 6:12 7:22 8:415 9:886
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 22192 H-candidates, 22192 searches, 404758424 nodes, 1345 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 3:3 5:5 6:14 7:18 8:369 9:782
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 19729 H-candidates, 19729 searches, 358819699 nodes, 1191 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 3:1 5:7 6:11 7:14 8:334 9:690
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 17291 H-candidates, 17291 searches, 315222061 nodes, 1057 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 3:2 5:1 6:14 7:16 8:284 9:597
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 14803 H-candidates, 14803 searches, 269493923 nodes, 914 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 3:1 6:11 7:6 8:261 9:452
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 12340 H-candidates, 12340 searches, 227890304 nodes, 731 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 5:7 6:2 7:10 8:183 9:406
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 9877 H-candidates, 9877 searches, 180720161 nodes, 608 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 3:1 5:1 6:5 7:14 8:123 9:288
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 7389 H-candidates, 7389 searches, 134322193 nodes, 432 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 5:1 6:1 7:10 8:63 9:170
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 4926 H-candidates, 4926 searches, 89250774 nodes, 245 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
+LEAVES by #non-triple slopes with an empty line: 6:4 7:2 8:69 9:93
+EXTENDABLE NL=2: 0 NL=3: 0 NL=4: 0
+TOTAL 2488 H-candidates, 2488 searches, 45888390 nodes, 168 leaves (A with 4 exact X-rays, vertical <= 3, slope lines <= 4), 0 cap-4 sets
