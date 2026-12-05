@@ -21,8 +21,10 @@ An earlier exclusion of the same subcase by an exhaustive exact search (two impl
 (9,1,0,4) of XY as vertical direction, the columns are rigid and a power-sum condition applies; an exhaustive exact
 search finds no set (two programs, 112 items, all leaves = 0, sols = 0). The reduction was re-derived by an independent
 reviewer, and a third program written independently gives the same result
-(`results/independent_checks/e640d_tomv/`). No DRAT proof exists for this part. A confirmation run on Actions is
-queued.
+(`results/independent_checks/e640d_tomv/`). No DRAT proof exists for this part. The confirmation run on Actions
+([47432469250](https://github.com/joaquimmj/erdos-1159/actions/runs/47432469250), `6-27-t40-actions_47432469250.txt`) gives the
+same: 112/112 items rc = 0, leaves = 0, sols = 0 (sources tomod.c 67327e6e…, tomo2d.c bdf72312…, in_d.py 134eec48…;
+the current tomod.c/tomo2d.c differ from these only in a header comment).
 
 With the level-1 counting certificates (`results/counting/`: t4 ∈ {39, 40} for 6-27), **case 6-27 is excluded**:
 t4 = 39 by DRAT-checked cubes, t4 = 40 by exhaustive exact search (three implementations).
