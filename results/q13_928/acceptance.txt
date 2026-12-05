@@ -1,0 +1,2 @@
+items 4620, verified lines 4620, missing 0, extra 0
+checked 4620 base CNFs [0,4620): 0 mismatches; ACCEPT

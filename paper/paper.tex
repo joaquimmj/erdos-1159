@@ -57,10 +57,10 @@ $\mathbb{F}_q$-line component has $\mathbb{F}_q$-points blocking every line (a q
 $q=11,13,17$).
 (v) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
-(vi) Of the $24$ cases of (i), three are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
+(vi) Of the $24$ cases of (i), four are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
 $2$-secants with DRAT-checked tomography computations and level-$2$ certificates), $6$-$27$ (DRAT-checked cubes for
 $t_4=39$, an exhaustive exact search by three programs for $t_4=40$) and $8$-$25$ (two independent DRAT-checked
-splits); a fourth, $9$-$28$, is $85\%$ done. \S\ref{sec:handoff} records the full state of the work.
+splits) and $9$-$28$ ($1{,}016{,}400$ DRAT-checked leaves). \S\ref{sec:handoff} records the full state of the work.
 Each result states its status (exact certificate, DRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
 $c(\PG(2,13))$.
@@ -141,7 +141,7 @@ Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certific
 Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
 Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ cases & exact certificates; Lemmas~\ref{lem:P}, \ref{lem:Delta} proved by hand \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
-(Q1) & open & of the $24$ cases, $6$-$24$, $6$-$27$, $8$-$25$ closed by computation; $9$-$28$ at $3{,}936/4{,}620$ items; per-case state in \S\ref{sec:handoff} \\
+(Q1) & open & of the $24$ cases, $6$-$24$, $6$-$27$, $8$-$25$, $9$-$28$ closed by computation; per-case state in \S\ref{sec:handoff} \\
 (Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$ complete: all $10{,}080$ items DRAT-verified UNSAT (runs 47098873470, 47378035660); $t=3$: $8{,}692$ of $10{,}080$ (\S\ref{sec:status}) \\
 Thm.~\ref{thm:quartic} & no blocking quartic, $q=11,13,17,19$ & computer-assisted: exhaustive up to $\PGL(3,q)$, reduction by hand; two independent programs \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
@@ -769,10 +769,10 @@ $7$-$27$ & $40$--$47$ & open. \\
 $8$-$27$ & $39$--$52$ & $t_4=39$: no set by an exhaustive tomography search with two programs
 (\path{compute/t827_39}, local logs) --- \emph{not yet reviewed}, not counted. Others open. \\
 $7$-$28$, $8$-$28$ & $44$--$49$; $45$--$56$ & open. \\
-$9$-$28$ & $45$--$56$ & tight ($s=3k+1$); split $(t,K)\times Z\times Z_m$, $4{,}620$ Z-items of $220$ DRAT leaves
-(\path{compute/q13_9_28_lx}). $3{,}936$ Z-items UNSAT-VERIFIED (runs 47406114028, 47441490578; list
-\path{results/q13_928/items_done.txt}); $684$ left (\path{compute/q13_9_28_lx/todo_remaining.txt}; 12 jobs were still
-running): collect the run's logs, then rerun the rest with \texttt{todo.txt}. \\
+$9$-$28$ & $45$--$56$ & \textbf{closed.} Tight ($s=3k+1$); split $(t,K)\times Z\times Z_m$ (\texttt{ENCODING.md} \S19),
+$4{,}620$ Z-items of $220$ leaves (\path{compute/q13_9_28_lx}), all \texttt{UNSAT-VERIFIED leaves=220/220} (runs 47406114028,
+47441490578; \path{results/q13_928/items_done.txt}); acceptance check \path{check_base.py}: all $4{,}620$ base CNF
+hashes rebuilt and equal (\path{results/q13_928/acceptance.txt}). \\
 $8$-$29$, $9$-$29$ & $48$--$58$; $48$--$61$ & open. $9$-$29$ with the Lemma~X split: $\approx10^4$ core-h. \\
 $8$-$30$, $9$-$30$ & $54$--$60$; $53$--$66$ & open. \\
 $8$-$31$, $9$-$31$ & $60$--$62$; $60$--$69$ & open. \\
@@ -838,7 +838,6 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 
 \subsection{Suggested next steps, in order}
 \begin{enumerate}
-\item Collect run 47441490578 and finish $9$-$28$ (684 Z-items) $\Rightarrow$ case closed.
 \item Rerun \path{compute/l2T24} with $TMAX=3$ for $7$-$24$, $t_4=35$--$40$; run the $7$-$24/40$ split if needed.
 \item Review and run $8$-$27/39$ (\path{compute/t827_39}) and $8$-$26/36$ (\path{compute/t826_36}).
 \item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$, $8$-$26$), with
