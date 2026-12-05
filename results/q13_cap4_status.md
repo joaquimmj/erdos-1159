@@ -124,6 +124,13 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   Files: `results/counting/c724_l2box/`. **Open in 7-24: t4 = 39 only.**
   Split for 39 (`compute/c724_t39`, 18,480 SAT items) reviewed by four reviewer agents (no blocker/major finding,
   NOTE.md §7); calibration dispatched (run 47541192060, 440 items).
+- **7-24 t4 = 39 excluded** (DRAT): calibration run 47541192060 (440 items) + full run 47559221123 (16 chunks, 18,040
+  items, every `summary chunk` line `0 not started, 0 models`): all 18,480 items `s UNSATISFIABLE` + drat-trim
+  `s VERIFIED`, 18,480 distinct indices with the (rep, l1, Z) run.sh derives
+  (`python3 compute/c724_t39/accept739.py results/q13_724_t39/items_done.txt` -> ACCEPTED). Per item on Actions: solve
+  <= 28 s, check <= 21 s. Split argument: `compute/c724_t39/NOTE.md` (§1-§3, reviewed §7).
+  **7-24 closed** (t4 = 33, 35, 36, 37, 38, 39, 40), modulo the Actions confirmation of the t4 = 37 verifier (local
+  CASE IMPOSSIBLE; Actions regenerated the identical certificate; verification retry queued).
 - **8-26 t4 = 36 excluded** (exact search, two programs, no DRAT): Actions run 47522162043, 20/20 items `rc=0 leaves=0
   sols=0`; reduction checked by hand; `results/q13_826/NOTE_t36.md`. Open in 8-26: t4 = 39..48.
 - Lemma T at s = 25 / 26 (workflow, not yet reviewed by hand): cube types (10,0,1,3) / (10,0,0,4); hand bound TMAX = 6,

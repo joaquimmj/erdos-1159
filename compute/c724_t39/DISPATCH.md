@@ -23,4 +23,5 @@
   distinct indices; Actions: solve 18.6 s + check 13.5 s per item on average, max 44 s; 1 h 3 min for the job.
   Lines in results/q13_724_t39/items_done.txt.
 - full run: todo.txt = `220-9239 9460-18479` (the 18,040 items not in the calibration), chunks=16 (1,127-1,128 items per
-  chunk, ~2.5 h at PAR=4).
+  chunk, ~2.5 h at PAR=4). Run 47559221123: 16/16 chunks `0 not started, 0 models`, 18,040 items UNSAT + VERIFIED
+  (2 h 13 min to 2 h 35 min per chunk). Merged with the calibration: `accept739.py` ACCEPTED, 18,480/18,480.

@@ -1,6 +1,6 @@
 # q = 13, case 7-24, t4 = 39 only (k = 7, s = 24): facts, split, encoding, calibration (2026-12-05)
 
-Scope: **only t4 = 39** of case 7-24 (36, 37, 38 see §6). Status: **prepared, not dispatched; not closed.** Split of
+Scope: **only t4 = 39** of case 7-24 (36, 37, 38 see §6). Status: **closed 2026-12-05: all 18,480 items UNSAT + drat-trim `s VERIFIED` on Actions (runs 47541192060, 47559221123; `accept739.py`).** Original status: prepared, not dispatched. Split of
 18,480 items; 20 sampled items (all 14 pencils, all six l1) closed locally with drat-trim `s VERIFIED` (§5). Modelled on `../c724_t40/NOTE724.md`.
 
 ## 1. Facts (exact; `facts739.py`)
