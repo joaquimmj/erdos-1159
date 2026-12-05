@@ -9,7 +9,7 @@ D = os.path.dirname(os.path.abspath(__file__)); PY = os.environ.get('PY', sys.ex
 GL, VL = int(os.environ.get('GL', 3000)), int(os.environ.get('VL', 2400)); SM = int(os.environ.get('SURVMAX', 3000))
 os.makedirs('out', exist_ok=True); f = f'out/p13_k{k}_s{s}_t{t4}.json'
 env = dict(os.environ, P='13'); env.pop('SCREEN', None); env.pop('FIRSTSURV', None)
-env['TMAX'] = os.environ.get('TMAX', '4')  # Lemma T + T5/T6 (results/counting/lemmaT): at most 4 triple points on a 2-secant at s = 24
+env['TMAX'] = os.environ.get('TMAX', '3')  # Lemma T + T4/T5/T6 (results/counting/lemmaT): at most 3 triple points on a 2-secant at s = 24 (was 4 until 2026-12-05)
 env.pop('LEMMAS', None)  # lemma-free
 t0 = time.time()
 try:
