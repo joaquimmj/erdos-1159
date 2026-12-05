@@ -746,10 +746,10 @@ case & $t_4$ window & state \\
 $6$-$24$ & $35,36$ & \textbf{closed.} $t_4=35$: level-$2$ certificates with ``at most $4$ triple points on a $2$-secant''
 ($TMAX=4$). $t_4=36$: forces $\ge60$ outside points of type $(10,1,0,3)$ but $t_2=15$ and $TMAX=3$ give $\le45$; also
 level-$2$ certificates with $TMAX=3$ ($597/597$). $TMAX\le3$: Lemma T (by hand) + T6, T5, T4 below. Reviewed. \\
-$7$-$24$ & $33,35$--$40$ & $t_4=33$ excluded ($TMAX=5$ certificates). $t_4=35$--$40$ open. Run 47465196321
-(\path{compute/l2T24}, level~$2$ with $TMAX=4$) queued: \emph{rerun with $TMAX=3$}, now proved. $t_4=40$: exhaustive split
-into $50{,}160$ DRAT items (\path{compute/c724_t40}, $\approx460$ core-h, $20/20$ local samples UNSAT); calibration run
-47438316447 in progress. \\
+$7$-$24$ & $33,35$--$40$ & $t_4=33$ excluded ($TMAX=5$ certificates). With $TMAX=3$ (\path{compute/l2T24}, run 47508316774,
+\path{results/counting/l2T24/}): $t_4=35$ ($11{,}363/11{,}363$ certificates) and $t_4=40$ ($19/19$) \textbf{excluded};
+$t_4=39$: $11$ survivors of $8{,}015$; $t_4=36,37,38$: level~$1$ exceeds $4\cdot10^5$ type vectors (abort). Open: $36$--$39$.
+$t_4=40$ split \path{compute/c724_t40} no longer needed (calibration 47438316447: $440/440$ \texttt{s VERIFIED}). \\
 $6$-$25$ & $35$--$37$ & open. Lemma~T applies to $3$-secants at $s=25$ ($|S\setminus\ell|=22$): not yet tried. \\
 $7$-$25$ & $35$--$43$ & open; same remark. \\
 $8$-$25$ & $35$--$44$ & \textbf{closed} twice: $6{,}600$ items (\path{compute/q13_8_25}, run 47406096813, all \texttt{s
@@ -838,7 +838,7 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 
 \subsection{Suggested next steps, in order}
 \begin{enumerate}
-\item Rerun \path{compute/l2T24} with $TMAX=3$ for $7$-$24$, $t_4=35$--$40$; run the $7$-$24/40$ split if needed.
+\item $7$-$24$, $t_4=36$--$39$: a \path{c724_t40}-type split (facts F1--F7 redone for each $t_4$), or level~$1$ with a larger \texttt{MAXX} and a split of the enumeration.
 \item Review and run $8$-$27/39$ (\path{compute/t827_39}) and $8$-$26/36$ (\path{compute/t826_36}).
 \item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$, $8$-$26$), with
 tomography bounds as for $s=24$.

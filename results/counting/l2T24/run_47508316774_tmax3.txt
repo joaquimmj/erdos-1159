@@ -1,0 +1,21 @@
+# compute/l2T24 with TMAX = 3, Actions run 47508316774 (dev 651de16), ITEM and SURVHASH lines; 7-24-35 also locally (same cert)
+ITEM 7-24-36 MAXX k=7 s=24 t=(117, 15, 15, 36): more than 400000 integer type vectors, abort (3802s)
+ITEM 7-24-40 IMPOSSIBLE-VERIFIED lemmas=0 tmax=3 x=19 certified=19 survivors=0 roundfail=0 gen=1s verify=1s cert=1da9f91ea020b0f2 VERIFIER-OK 19 integer level-1 type vectors, 19 level-2 certificates verified exactly, 0 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = (7, 24, 40)
+SURVHASH 7-24-40 n=0 printed=0 sha256=e3b0c44298fc1c14
+ITEM 7-24-39 SURVIVORS lemmas=0 tmax=3 x=8015 certified=8004 survivors=11 roundfail=0 gen=483s verify=1396s cert=73558a2cd38ff920 VERIFIER-OK 8015 integer level-1 type vectors, 8004 level-2 certificates verified exactly, 11 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = NO: survivors remain
+SURV 7-24-39 0 11:2,16:2,20:2,24:12,25:6,34:28,37:52,38:7,39:72
+SURV 7-24-39 1 16:6,24:12,25:6,34:30,37:48,38:9,39:72
+SURV 7-24-39 2 11:1,16:4,20:1,24:12,25:6,34:29,37:50,38:8,39:72
+SURV 7-24-39 3 5:2,20:4,24:12,25:6,34:24,37:60,38:3,39:72
+SURV 7-24-39 4 11:3,16:1,20:1,22:1,24:12,25:6,34:26,37:56,38:5,39:72
+SURV 7-24-39 5 5:1,11:1,16:2,20:1,22:1,24:12,25:6,34:25,37:58,38:4,39:72
+SURV 7-24-39 6 5:1,16:4,22:1,24:12,25:6,34:26,37:56,38:5,39:72
+SURV 7-24-39 7 5:1,11:1,16:1,20:3,24:12,25:6,34:26,37:56,38:5,39:72
+SURV 7-24-39 8 11:3,20:3,24:12,25:6,34:27,37:54,38:6,39:72
+SURV 7-24-39 9 5:1,16:3,20:2,24:12,25:6,34:27,37:54,38:6,39:72
+SURV 7-24-39 10 11:2,16:3,22:1,24:12,25:6,34:27,37:54,38:6,39:72
+SURVHASH 7-24-39 n=11 printed=11 sha256=0118c51adde38652
+ITEM 7-24-37 MAXX k=7 s=24 t=(116, 18, 12, 37): more than 400000 integer type vectors, abort (5712s)
+ITEM 7-24-38 MAXX k=7 s=24 t=(115, 21, 9, 38): more than 400000 integer type vectors, abort (6236s)
+ITEM 7-24-35 IMPOSSIBLE-VERIFIED lemmas=0 tmax=3 x=11363 certified=11363 survivors=0 roundfail=0 gen=403s verify=525s cert=e8ff4d6237e9d62d VERIFIER-OK 11363 integer level-1 type vectors, 11363 level-2 certificates verified exactly, 0 not certified | unconditional (no lemma filters) | CASE IMPOSSIBLE (k,s,t4) = (7, 24, 35)
+SURVHASH 7-24-35 n=0 printed=0 sha256=e3b0c44298fc1c14
