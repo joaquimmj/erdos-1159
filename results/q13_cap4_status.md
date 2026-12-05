@@ -105,7 +105,8 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   verdict in 7,000 s. Open in 8-27: t4 = 40..52.
 - 10-31: calibration run 47508137619, chunks 0, 1: 20/20 Z-items UNSAT-VERIFIED, ~2.1 h per chunk of 10 Z-items
   (≈ 400 job-hours for all 198 chunks); chunks 2-21 dispatched (run 47522173324).
-- 8-26 t4 = 36: tomography `compute/t826_36` dispatched (run 47522162043).
+- **8-26 t4 = 36 excluded** (exact search, two programs, no DRAT): Actions run 47522162043, 20/20 items `rc=0 leaves=0
+  sols=0`; reduction checked by hand; `results/q13_826/NOTE_t36.md`. Open in 8-26: t4 = 39..48.
 - Lemma T at s = 25 / 26 (workflow, not yet reviewed by hand): cube types (10,0,1,3) / (10,0,0,4); hand bound TMAX = 6,
   T5 transfers (TMAX = 4); no open s = 25, 26 item is excluded by these; 8-26 t4 = 36 would fall to TMAX = 3 (T4 at
   s = 26 not run). Plan: `notes/workflow_2026-12-05/lemmaT_s25_s26_PLAN.txt`.
