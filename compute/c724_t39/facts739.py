@@ -82,7 +82,7 @@ print('  so every S-point has type (3,4,2,5), (5,2,0,7) or (6,0,1,7)  (= --stype
 if len(sys.argv) > 2:
     raw = open(sys.argv[2], 'rb').read(); assert hashlib.sha256(raw).hexdigest()[:16] == '73558a2cd38ff920', 'not the verified file'
     d = json.loads(raw); assert (d['p'], d['k'], d['s'], tuple(d['t'])) == (p, k, s, t) and [(a, tuple(v)) for a, v in d['types']] == T
-    XS = [e['x'] for e in d['xs']]; assert len(XS) == 8015 and sum('sol' in e for e in d['xs']) == 11
+    XS = [e['x'] for e in d['xs']]; assert len(XS) == 8015 and sum('sol' in e for e in d['xs']) == 11 and all(('u' in e) != ('sol' in e) for e in d['xs'])  # uncertified = survivors
     assert sorted(map(tuple, SV)) == sorted(tuple(e['x']) for e in d['xs'] if 'sol' in e)
     for x in XS:
         assert level1(x)

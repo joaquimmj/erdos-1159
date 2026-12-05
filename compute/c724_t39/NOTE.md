@@ -1,7 +1,7 @@
 # q = 13, case 7-24, t4 = 39 only (k = 7, s = 24): facts, split, encoding, calibration (2026-12-05)
 
 Scope: **only t4 = 39** of case 7-24 (36, 37, 38 see §6). Status: **prepared, not dispatched; not closed.** Split of
-18,480 items; 14 sampled items closed locally with drat-trim `s VERIFIED` (§5). Modelled on `../c724_t40/NOTE724.md`.
+18,480 items; 20 sampled items (all 14 pencils, all six l1) closed locally with drat-trim `s VERIFIED` (§5). Modelled on `../c724_t40/NOTE724.md`.
 
 ## 1. Facts (exact; `facts739.py`)
 `python3 facts739.py results/counting/l2T24/run_47508316774_tmax3.txt [p13_k7_s24_t39.json]` recomputes the type list
@@ -75,3 +75,11 @@ prints it). On 7-24-39: 120 vectors instead of 8,015 (exactly those with x = 72 
 survivors, 5 s instead of 483 s. Locally: 7-24-38: 2,820 vectors, 1 survivor (verified), which has S-points with
 v1 ∈ {1,2} and so violates BB86; 7-24-37: 30,114 vectors, 0 survivors; 7-24-36: 13,800 vectors, 0 survivors (generator
 results; the exact verification of 36/37 was still running locally when this was written). Details and the recommendation: compute/c724_l2box/README.md.
+
+## 7. Review (2026-12-05, reviewer agents, programs; no human referee)
+Four independent reviewer agents (facts, exhaustiveness of the split, CNF clauses, T4 root bound) re-derived the facts
+with their own MILP/LP model (unique spectrum; 72 ≤ #outside v4 = 3 ≤ 78, LP minimum already 72; the 120 vectors and the
+11 survivors reproduced independently), re-ran `pencilreps724.py` and `--orbits`, and checked every run.sh flag against
+the fact it cites. No blocker or major finding. Minor points taken: facts739 now asserts uncertified entries = survivor
+entries; the P0 choice (6,0,1,7) already follows from A+T (each of the 120 vectors has ≥ 2 such S-points), so only
+`--v4min 5` and `--nov4 6` need tier B.

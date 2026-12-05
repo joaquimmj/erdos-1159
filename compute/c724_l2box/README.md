@@ -20,7 +20,7 @@ N − s triple points; for 7-24-36/37/38 it exceeded MAXX = 400,000 vectors.
 | 7-24-39 | (114,24,6,39) | 120 (8,015) | 5 s | 109 certified, 11 survivors (the same 11 as run 47508316774) | OK, 13 s |
 | 7-24-38 | (115,21,9,38) | 2,820 (> 400,000) | 231 s | 2,819 certified, 1 survivor | OK, 900 s, cert 2e0924568cdcf968 |
 | 7-24-37 | (116,18,12,37) | 30,114 (> 400,000) | 602 s + 2,850 s level 2 | 30,114 certified, **0 survivors** | NOT YET VERIFIED (local run started 14:22, still running at 15:42) |
-| 7-24-36 | (117,15,15,36) | 13,800 (> 400,000) | 1,424 s | 13,800 certified, **0 survivors** | NOT YET VERIFIED (local run started 14:22, still running at 15:42) |
+| 7-24-36 | (117,15,15,36) | 13,800 (> 400,000) | 1,424 s | 13,800 certified, **0 survivors** | **CASE IMPOSSIBLE**, local, 5,080 s (results/counting/c724_l2box/local_7-24-36.txt) |
 
 7-24-39: the 120 vectors are exactly those of the old list with x_(10,1,0,3) = 72.
 7-24-38: the survivor is S: (1,7,2,4)×1, (2,5,3,4)×2, (4,2,3,5)×2, (5,1,2,6)×3, (5,2,0,7)×9, (6,0,1,7)×7; outside:
