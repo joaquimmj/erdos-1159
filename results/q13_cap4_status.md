@@ -105,8 +105,8 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   verdict in 7,000 s. Open in 8-27: t4 = 40..52.
 - 10-31: calibration run 47508137619, chunks 0, 1: 20/20 Z-items UNSAT-VERIFIED, ~2.1 h per chunk of 10 Z-items
   (≈ 400 job-hours for all 198 chunks); chunks 2-21 dispatched (run 47522173324).
-  Run 47522173324: 19/20 chunks back, all `10 Z-items UNSAT-VERIFIED (all 220 leaves), 0 open, 0 SAT leaves`,
-  gen_cube df71d9b2c88e2ca0 in every log (chunk 11 still running). Total 210/1,980 Z-items UNSAT-VERIFIED
+  Run 47522173324: 20/20 chunks back, all `10 Z-items UNSAT-VERIFIED (all 220 leaves), 0 open, 0 SAT leaves`,
+  gen_cube df71d9b2c88e2ca0 in every log; chunk 11 too (20/20). Total 220/1,980 Z-items UNSAT-VERIFIED
   (`results/q13_1031/items_done.txt`). Chunks 22-41 dispatched (run 47537921423).
 - 7-24 t4 = 36..39 with the root bound x_(10,1,0,3) <= 3 t2 (T4; `compute/c724_l2box`, reviewer: agent, diff of one
   deduction (B4) against compute/l2T24): locally 39: 120 level-1 vectors, the same 11 survivors; 38: 2,820 vectors,
