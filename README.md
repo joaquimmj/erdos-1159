@@ -55,7 +55,7 @@ instance from `gen_cnf.py`).
 - PG(2,13), case 6-27 is excluded: t4 = 39 by 3,346 DRAT-verified cubes, t4 = 40 by an exhaustive exact search
   (three independent programs, no DRAT proof); splits written in ENCODING.md §14-17 and reviewed (`results/q13_627/`).
 - PG(2,11), independent check of (5,20) by SAT without the lemmas: subcase t=2 complete (all 10,080 items
-  DRAT-verified UNSAT, none SAT); t=3, 5, 7, 10 in progress.
+  DRAT-verified UNSAT, none SAT); t=3: 8,692 of 10,080 items so far; t=5, 7, 10 not started.
 - Quartic curves (`results/quartics/`): for q = 11, 13, 17, 19 no plane quartic over F_q without an F_q-line
   component has F_q-points blocking every line (exhaustive up to PGL(3,q), two independent programs).
 - PG(2,17): a minimal cap-4 blocking set has 30 ≤ |S| ≤ 43; PG(2,19): 34 ≤ |S| ≤ 47 (exact certificates, `results/counting/` §8).

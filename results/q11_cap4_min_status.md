@@ -100,8 +100,10 @@ CNF and proof) in `results/q11_p0/<k-s-t>.tsv`. A k-s-t subcase is decided when 
   items UNSATISFIABLE with drat-trim s VERIFIED, none SAT** (`results/q11_p0/5-20-2-l2.tsv`). This part of (5,20) is
   thus excluded without Lemmas P and Δ.
   Subcase t=3 with `--l2` ([47307857563](https://github.com/joaquimmj/erdos-1159/actions/runs/47307857563)), cancelled on
-  2026-12-04 once (5,20) was excluded by the polynomial-method certificates (runners were needed for q=13): 4,587 of
-  10,080 items drat-trim s VERIFIED, none failed, no SAT (`results/q11_p0/5-20-3-l2.partial.tsv`).
+  2026-12-04 once (5,20) was excluded by the polynomial-method certificates (runners were needed for q=13): 4,587 items; resumed with `skip`
+  in [47423473685](https://github.com/joaquimmj/erdos-1159/actions/runs/47423473685) (cancelled at 01:18 UTC on 2026-12-05
+  to free runners for q = 13): now 8,692 of 10,080 items drat-trim s VERIFIED, none failed, no SAT
+  (`results/q11_p0/5-20-3-l2.partial.tsv`).
 
 ## (4,20) with `--p0` + `--l2` (items M/Z, 36 × 120 = 4,320 per subcase)
 - Calibration, 40 sampled items of 4-20-2 ([46990830903](https://github.com/joaquimmj/erdos-1159/actions/runs/46990830903)):
