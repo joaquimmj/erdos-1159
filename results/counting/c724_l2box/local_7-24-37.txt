@@ -1,0 +1,76 @@
+# 7-24-37, local run (container), compute/c724_l2box l2bbT4.py T4BOX=1 TMAX=3, then verify_l2bbT4.py
+# certificate b37.json sha256/16 1a0527d3534bcf6b (173 MB, not committed)
+## generator log
+   ... 20000 nodes, 333 x, surv 0, comb 0/0
+   ... 40000 nodes, 718 x, surv 0, comb 0/0
+   ... 60000 nodes, 1239 x, surv 0, comb 0/0
+   ... 80000 nodes, 1852 x, surv 0, comb 0/0
+   ... 100000 nodes, 2389 x, surv 0, comb 0/0
+   ... 120000 nodes, 2652 x, surv 0, comb 0/0
+   ... 140000 nodes, 3116 x, surv 0, comb 0/0
+   ... 160000 nodes, 3637 x, surv 0, comb 0/0
+   ... 180000 nodes, 4194 x, surv 0, comb 0/0
+   ... 200000 nodes, 4719 x, surv 0, comb 0/0
+   ... 220000 nodes, 5230 x, surv 0, comb 0/0
+   ... 240000 nodes, 5625 x, surv 0, comb 0/0
+   ... 260000 nodes, 6159 x, surv 0, comb 0/0
+   ... 280000 nodes, 6576 x, surv 0, comb 0/0
+   ... 300000 nodes, 7163 x, surv 0, comb 0/0
+   ... 320000 nodes, 7564 x, surv 0, comb 0/0
+   ... 340000 nodes, 8013 x, surv 0, comb 0/0
+   ... 360000 nodes, 8449 x, surv 0, comb 0/0
+   ... 380000 nodes, 8981 x, surv 0, comb 0/0
+   ... 400000 nodes, 9349 x, surv 0, comb 0/0
+   ... 420000 nodes, 9737 x, surv 0, comb 0/0
+   ... 440000 nodes, 10040 x, surv 0, comb 0/0
+   ... 460000 nodes, 10490 x, surv 0, comb 0/0
+   ... 480000 nodes, 10903 x, surv 0, comb 0/0
+   ... 500000 nodes, 11267 x, surv 0, comb 0/0
+   ... 520000 nodes, 11644 x, surv 0, comb 0/0
+   ... 540000 nodes, 12147 x, surv 0, comb 0/0
+   ... 560000 nodes, 12701 x, surv 0, comb 0/0
+   ... 580000 nodes, 12946 x, surv 0, comb 0/0
+   ... 600000 nodes, 13212 x, surv 0, comb 0/0
+   ... 620000 nodes, 13673 x, surv 0, comb 0/0
+   ... 640000 nodes, 14194 x, surv 0, comb 0/0
+   ... 660000 nodes, 14673 x, surv 0, comb 0/0
+   ... 680000 nodes, 15226 x, surv 0, comb 0/0
+   ... 700000 nodes, 15792 x, surv 0, comb 0/0
+   ... 720000 nodes, 16314 x, surv 0, comb 0/0
+   ... 740000 nodes, 16739 x, surv 0, comb 0/0
+   ... 760000 nodes, 17200 x, surv 0, comb 0/0
+   ... 780000 nodes, 17694 x, surv 0, comb 0/0
+   ... 800000 nodes, 18111 x, surv 0, comb 0/0
+   ... 820000 nodes, 18581 x, surv 0, comb 0/0
+   ... 840000 nodes, 19062 x, surv 0, comb 0/0
+   ... 860000 nodes, 19662 x, surv 0, comb 0/0
+   ... 880000 nodes, 20266 x, surv 0, comb 0/0
+   ... 900000 nodes, 20769 x, surv 0, comb 0/0
+   ... 920000 nodes, 21244 x, surv 0, comb 0/0
+   ... 940000 nodes, 21686 x, surv 0, comb 0/0
+   ... 960000 nodes, 22133 x, surv 0, comb 0/0
+   ... 980000 nodes, 22590 x, surv 0, comb 0/0
+   ... 1000000 nodes, 23149 x, surv 0, comb 0/0
+   ... 1020000 nodes, 23563 x, surv 0, comb 0/0
+   ... 1040000 nodes, 24012 x, surv 0, comb 0/0
+   ... 1060000 nodes, 24423 x, surv 0, comb 0/0
+   ... 1080000 nodes, 24810 x, surv 0, comb 0/0
+   ... 1100000 nodes, 25233 x, surv 0, comb 0/0
+   ... 1120000 nodes, 25631 x, surv 0, comb 0/0
+   ... 1140000 nodes, 26126 x, surv 0, comb 0/0
+   ... 1160000 nodes, 26643 x, surv 0, comb 0/0
+   ... 1180000 nodes, 27023 x, surv 0, comb 0/0
+   ... 1200000 nodes, 27527 x, surv 0, comb 0/0
+   ... 1220000 nodes, 27974 x, surv 0, comb 0/0
+   ... 1240000 nodes, 28566 x, surv 0, comb 0/0
+   ... 1260000 nodes, 28994 x, surv 0, comb 0/0
+   ... 1280000 nodes, 29368 x, surv 0, comb 0/0
+   ... 1300000 nodes, 29984 x, surv 0, comb 0/0
+k=7 s=24 t=(116, 18, 12, 37): 40 types, presolve 43 bounds, box [] nodes 1304667, combined-LP leaves 0/0, 30114 integer x  (602s)
+  level 2: 30114 certified infeasible, 0 unchecked (FIRSTSURV=1000000000), 0 LP-feasible (survivors), 0 rounding failures  (3452s)
+## verifier
+p=13 k=7 s=24 t=(116, 18, 12, 37): 40 types, [43] presolve bounds, 1 file(s), tree leaves {'f': 498098, 'e': 0, 'p': 0, 'x': 30114, 'i': 124122}; 30114 integer level-1 type vectors, 30114 level-2 certificates verified exactly, 0 not certified
+unconditional (no lemma filters)
+root bound (B4): x_(10,1,0,3) <= TMAX*t2 = 54
+CASE IMPOSSIBLE (k,s,t4) = (7, 24, 37)
+rc=0 secs=12612

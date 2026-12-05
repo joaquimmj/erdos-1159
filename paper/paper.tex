@@ -748,7 +748,13 @@ $6$-$24$ & $35,36$ & \textbf{closed.} $t_4=35$: level-$2$ certificates with ``at
 level-$2$ certificates with $TMAX=3$ ($597/597$). $TMAX\le3$: Lemma T (by hand) + T6, T5, T4 below. Reviewed. \\
 $7$-$24$ & $33,35$--$40$ & $t_4=33$ excluded ($TMAX=5$ certificates). With $TMAX=3$ (\path{compute/l2T24}, run 47508316774,
 \path{results/counting/l2T24/}): $t_4=35$ ($11{,}363/11{,}363$ certificates) and $t_4=40$ ($19/19$) \textbf{excluded};
-$t_4=39$: $11$ survivors of $8{,}015$; $t_4=36,37,38$: level~$1$ exceeds $4\cdot10^5$ type vectors (abort). Open: $36$--$39$.
+$t_4=39$: $11$ survivors of $8{,}015$; $t_4=36,37,38$: level~$1$ exceeds $4\cdot10^5$ type vectors (abort). With the
+root bound $x_{(10,1,0,3)}\le TMAX\cdot t_2$ (T4: each such point is on exactly one $2$-secant; \path{compute/c724_l2box},
+\path{results/counting/c724_l2box/}): $t_4=36$ \textbf{excluded} ($13{,}800/13{,}800$ certificates verified exactly,
+locally and on Actions run 47537866724, same certificate hash); $t_4=37$ \textbf{excluded} ($30{,}114/30{,}114$, local
+verifier; Actions rerun pending); $t_4=38$: $1$ survivor of $2{,}820$, which has $S$-points with $v_1\in\{1,2\}$ and is
+excluded by the Blokhuis--Brouwer bound. Open: $39$ (split of $18{,}480$ SAT items in \path{compute/c724_t39}, reviewed by
+agents, calibration running).
 $t_4=40$ split \path{compute/c724_t40} no longer needed (calibration 47438316447: $440/440$ \texttt{s VERIFIED}). \\
 $6$-$25$ & $35$--$37$ & open. Lemma~T applies to $3$-secants at $s=25$ ($|S\setminus\ell|=22$): not yet tried. \\
 $7$-$25$ & $35$--$43$ & open; same remark. \\
@@ -839,7 +845,7 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 
 \subsection{Suggested next steps, in order}
 \begin{enumerate}
-\item $7$-$24$, $t_4=36$--$39$: a \path{c724_t40}-type split (facts F1--F7 redone for each $t_4$), or level~$1$ with a larger \texttt{MAXX} and a split of the enumeration.
+\item $7$-$24$, $t_4=39$: the split \path{compute/c724_t39} ($14$ pencils $\times$ $6$ values of $l_1$ $\times$ $220$ sets $Z$); independent Actions confirmation of $t_4=37$.
 \item Collect the $10$-$31$ batches (\path{compute/q13_10_31_lx}).
 \item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$, $8$-$26$), with
 tomography bounds as for $s=24$.
