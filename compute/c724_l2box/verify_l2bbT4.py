@@ -17,7 +17,7 @@ x_a <= N-s (outside types) since the rows 'in S' and 'not in S' sum to s and N-s
      Equations: sum_{c of type i} y_c = t_i;  sum_{c of type j} n_a(c) y_c = v_j(a) x_a (flags (point, line of type j));
      a != b: sum_c n_a n_b y_c = x_a x_b, sum_c C(n_a,2) y_c = C(x_a,2) (two distinct points lie on exactly one line).
      Also 0 <= y_c <= t_{i(c)}.  Certificate u: w = A^T u; sum_c max(w_c,0) t_{i(c)} < u.b contradicts u.b = w.y.
-(B4) Files with "t4box" (compute/c724_t39/l2box/l2bbT4.py, env T4BOX=1) start from the box with x_q <= TMAX * t2 for
+(B4) Files with "t4box" (compute/c724_l2box/l2bbT4.py, env T4BOX=1) start from the box with x_q <= TMAX * t2 for
 q = outside type (10,1,0,3) (a 'triple point'): such a point has v2 = 1, so it lies on exactly one 2-secant, and every
 2-secant carries at most TMAX triple points (Lemma T + T4 for TMAX = 3, results/counting/lemmaT/README.md; the same
 statement the composition filter below uses); counting pairs (triple point, 2-secant on it) gives x_q <= TMAX t2.

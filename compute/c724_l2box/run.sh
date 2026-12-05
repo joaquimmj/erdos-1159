@@ -1,12 +1,12 @@
 #!/bin/bash
-# compute/c724_t39/l2box: 7-24 t4 = 36..39 (items.py), each = level-1 enumeration with the root bound T4BOX (README.md) +
+# compute/c724_l2box: 7-24 t4 = 36..39 (items.py), each = level-1 enumeration with the root bound T4BOX (README.md) +
 # level-2 LP certificates (l2bbT4.py, TMAX = 3) + exact verification (verify_l2bbT4.py). usage (repo root):
-#   bash compute/c724_t39/l2box/run.sh <chunk> <chunks>   env: PAR (4), GL (gen s, 17000), VL (verify s, 3600), BUDGET (15500)
+#   bash compute/c724_l2box/run.sh <chunk> <chunks>   env: PAR (4), GL (gen s, 7000), VL (verify s, 14000), BUDGET (15500)
 set -o pipefail
-D=$(dirname "$0"); chunk=$1; chunks=$2   # = compute/c724_t39/l2box when run as in the usage line
+D=$(dirname "$0"); chunk=$1; chunks=$2   # = compute/c724_l2box when run as in the usage line
 mkdir -p out
 python3 -m venv ${VENV:-/tmp/venv} >/dev/null && ${VENV:-/tmp/venv}/bin/pip -q install --only-binary :all: numpy scipy highspy || { echo "pip failed"; exit 1; }
-export PY=${VENV:-/tmp/venv}/bin/python PAR=${PAR:-4} GL=${GL:-17000} VL=${VL:-3600} BUDGET=${BUDGET:-15500} D
+export PY=${VENV:-/tmp/venv}/bin/python PAR=${PAR:-4} GL=${GL:-7000} VL=${VL:-14000} BUDGET=${BUDGET:-15500} D
 $PY $D/items.py $chunk $chunks > out/items_$chunk.txt
 if [ -f $D/todo.txt ]; then grep -Fxf $D/todo.txt out/items_$chunk.txt > out/items_$chunk.tmp || true; mv out/items_$chunk.tmp out/items_$chunk.txt; fi
 echo "chunk $chunk/$chunks: $(wc -l < out/items_$chunk.txt) items, PAR=$PAR, $($PY -c 'import sys,numpy,scipy,highspy;print(sys.version.split()[0],numpy.__version__,scipy.__version__)')"

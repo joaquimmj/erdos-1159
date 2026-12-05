@@ -66,10 +66,12 @@ Extrapolation (not a bound): 18,480 × 20 s ≈ **103 core-hours** locally; × 1
 P0 (5,2,0,7) (not used): item 55: 19 + 15 s; with --sec2tri 3-3 --stypes: 25 + 19 s; the whole (rep 1, l1 = 2) group
 without Z split (with sec2tri/stypes): no verdict in 900 s (kissat). Same per-item cost as c724_t40, 50,160 items.
 
-## 6. t4 = 36, 37, 38: the root bound T4BOX (`l2box/`)
+## 6. t4 = 36, 37, 38: the root bound T4BOX (`compute/c724_l2box/`)
 The level-1 enumeration of compute/l2T24 does not know T4; the bound x_(10,1,0,3) ≤ 3 t2 (A+T above, valid in every
-case 7-24 / 6-24 item since T4 holds for every 24-point cap-4 set) can be put on the root box. `l2box/l2bbT4.py`
-(env T4BOX=1) and `l2box/verify_l2bbT4.py` are copies of compute/l2T24's l2bbT.py / verify_l2bbT.py with exactly that
+case 7-24 / 6-24 item since T4 holds for every 24-point cap-4 set) can be put on the root box. `compute/c724_l2box/l2bbT4.py`
+(env T4BOX=1) and `compute/c724_l2box/verify_l2bbT4.py` are copies of compute/l2T24's l2bbT.py / verify_l2bbT.py with exactly that
 addition (assertion p = 13, s = 24, TMAX = 3; the certificate records "t4box": 3 t2 and the verifier re-imposes it and
 prints it). On 7-24-39: 120 vectors instead of 8,015 (exactly those with x = 72 of the old list), the same 11
-survivors, 5 s instead of 483 s. Results for 36, 37, 38: see l2box/README.md.
+survivors, 5 s instead of 483 s. Locally: 7-24-38: 2,820 vectors, 1 survivor (verified), which has S-points with
+v1 ∈ {1,2} and so violates BB86; 7-24-37: 30,114 vectors, 0 survivors; 7-24-36: 13,800 vectors, 0 survivors (generator
+results; the exact verification of 36/37 was still running locally when this was written). Details and the recommendation: compute/c724_l2box/README.md.

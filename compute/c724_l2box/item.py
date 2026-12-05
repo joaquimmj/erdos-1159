@@ -1,4 +1,4 @@
-"""Copy of compute/l2T24/item.py for compute/c724_t39/l2box: runs l2bbT4.py / verify_l2bbT4.py with T4BOX=1 (root bound
+"""Copy of compute/l2T24/item.py for compute/c724_l2box: runs l2bbT4.py / verify_l2bbT4.py with T4BOX=1 (root bound
 x_(10,1,0,3) <= 3 t2, README.md).  One item k-s-t4: full level-1 enumeration + level 2 (l2bb.py, LEMMAS=1 only for s <= 25 where the filters can act;
 for s >= 26 they are provably vacuous), then the exact verifier on the certificate file.
 Prints: ITEM <k-s-t4> <STATUS> ... (STATUS: IMPOSSIBLE-VERIFIED | SURVIVORS | MAXX | TIMEOUT | ERROR)

@@ -355,7 +355,7 @@ if __name__ == '__main__':
     lo = [0]*L.n; hi = [s if a[0] else N-s for a in T]
     if os.environ.get('T4BOX'):
         assert (p, s, TMAX) == (13, 24, 3), 'T4 is proved for p = 13, s = 24, TMAX = 3 only'
-    if os.environ.get('T4BOX'):  # compute/c724_t39/l2box/README.md: x_(10,1,0,3) <= TMAX * t2 (each triple point is on exactly
+    if os.environ.get('T4BOX'):  # compute/c724_l2box/README.md: x_(10,1,0,3) <= TMAX * t2 (each triple point is on exactly
         qT = T.index((0, TRIPLE)); hi[qT] = min(hi[qT], TMAX * t[1])  # one 2-secant, each 2-secant carries <= TMAX of them)
     pre, ok = presolve(L, lo, hi)
     out = {'p': p, 'k': k, 's': s, 't': list(t), 'types': [[a[0], list(a[1])] for a in T], 'presolve': pre}
