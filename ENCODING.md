@@ -329,3 +329,40 @@ no soundness error was found. Points to keep in mind:
   (`results/q13_627/`).
 - `gen2.py --size2` would fail for k = p (empty pencil remainder); this cannot occur at p = 13 (k ≤ 12).
 - DRAT proofs are deleted after drat-trim; closures rest on the drat-trim lines in the CI logs (sha256 recorded).
+
+## 19. Case 9-28: the split (t, M) × Z × Zm and why it closes the case (`compute/q13_9_28_lx/`)
+**19.1 Claim.** PG(2,13) has no minimal cap-4 blocking set in case (k, s) = (9, 28); since every cap-4 blocking set
+contains a minimal one (§3) with the same cap, none in this case at all.
+
+**19.2 Split.** Let S be a minimal cap-4 set of case (9, 28) and (P0, L0) a flag with f(P0) = 9.
+1. *(t, M).* By 12.8 (lemmas 12.3 R5 and 12.4 R4) S has a normal form satisfying F(t, M) for some
+   t ∈ reps_t(13) = {3, 2, 4} and M ∈ canon_X(13, 9) (7 sets; 21 items in all, `items.py`).
+2. *Z (§9).* In that normal form S ∩ L2 = {P0} ∪ {(1,1,z) : z ∈ Z} for exactly one 3-set Z ⊆ {1, …, 12}. All 220 sets
+   Z are run for every (t, M): R4 and R5 choose t and K without any condition on Z (§9 explains why diag(1,1,1/t) does
+   not allow a reduction of Z either).
+3. *R8 (12.6, `--elz`).* M1 is still free among the tangents at Q1 after the choices of 1 (12.4: "M1 is then any
+   tangent at Q1"). The elations e_c of 12.6 fix P0, L0, every point of L1 (so Q1, R and t) and every line through P0
+   (so K and L2), and send Z to Z − c. Choose the tangent giving the lexmin Z − c: the normal form keeps t and M and
+   satisfies the R8 clauses of its Z. Steps 1–3 together: every S has a normal form satisfying the Z-item CNF
+   `gen2.py 13 9 28 --drop pt,t4 --l1 t --p0 M --size2 --l2 Z --elz` (`--size2` = 12.5, an equivalence).
+4. *Zm (12.7).* With m = min M, S ∩ {y = mx} \ {P0} = {(1,m,z) : z ∈ Zm} for exactly one 3-set Zm ⊆ {1, …, 12}: the
+   220 leaves of a Z-item partition it. Leaf CNF = Z-item CNF + the 13 unit clauses of `units.py m Zm`, identical as a
+   clause multiset to `gen2.py … --lx m:Zm` (`test_units.py`).
+So 21 × 220 = 4,620 Z-items and 1,016,400 leaves; if every leaf CNF is UNSAT, case 9-28 is empty. Exhaustiveness of
+steps 1–4 on real sets: `test_G.py` (`test_G.out`), as described in `compute/q13_9_28_lx/NOTE.md` §1.
+
+**19.3 What was run and checked.** `item.sh` prints `ITEM <k-s-t-M-Z> UNSAT-VERIFIED leaves=220/220` only when all 220
+leaves have CaDiCaL exit code 20 **and** drat-trim prints `s VERIFIED` on the leaf's CNF and proof; any other leaf
+outcome makes the item `OPEN` (and a SAT leaf is decoded and checked with `src/verify.py`). Runs: Actions 47406114028
+(chunks 0, 1) and 47441490578 (chunks 2–79), 80 chunks of 80, all logs collected on 2026-12-05.
+Acceptance (`compute/q13_9_28_lx/check_base.py results/q13_928/items_done.txt`):
+- the 4,620 items of `items.py all` each have exactly one `UNSAT-VERIFIED leaves=220/220` line, none is missing,
+  no extra or conflicting line; every chunk summary reads `0 open, 0 SAT leaves, 0 not started`;
+- every job log prints `gen_cube sha256 df71d9b2c88e2ca0 (expected df71d9b2c88e2ca0), gen2 810d49911b5e37f3`, the
+  hashes of the files in the repository;
+- the `base=` hash of every item equals sha256/16 of its Z-item CNF rebuilt locally with the flags of `item.sh`
+  (result of the full rebuild in `results/q13_928/acceptance.txt`).
+**19.4 What the closure rests on.** §§3–6, 9, 12 (reviewed, §18); `units.py` and the leaf assembly in `item.sh`
+(`test_units.py`); the drat-trim verdicts in the CI job logs (proofs and per-leaf files are not kept: per-leaf lines
+with CNF/proof sha256 were in the run artifacts, the job log keeps the digest `leafdigest=` of that file); the
+integrity of the logs.
