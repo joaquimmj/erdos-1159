@@ -93,8 +93,13 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   `0 open, 0 SAT leaves, 0 not started`); all logs print the expected gen_cube / gen2 hashes; acceptance check
   `compute/q13_9_28_lx/check_base.py`: every base CNF rebuilt, 0 mismatches (`results/q13_928/acceptance.txt`);
   split argument ENCODING.md §19.
-- 7-24 (TMAX = 3, `compute/l2T24`): t4 = 40 IMPOSSIBLE-VERIFIED (19/19, local and Actions run 47508316774, cert
-  1da9f91ea020b0f2); t4 = 35 IMPOSSIBLE-VERIFIED locally (11,363/11,363, cert e8ff4d6237e9d62d);   Actions run 47508316774 (TMAX = 3): 35 and 40 IMPOSSIBLE-VERIFIED, 39 SURVIVORS (11 of 8,015), 36/37/38 MAXX (> 400,000 level-1 vectors); lines in `results/counting/l2T24/`. Open in 7-24: t4 = 36..39. TMAX = 4 run 47465196321: survivors for 35 (3,021), 39 (5,360), 40 (18). c724_t40 calibration 47438316447:
-  440/440 items UNSAT-VERIFIED (superseded for t4 = 40).
+- 7-24 (TMAX = 3, `compute/l2T24`, Actions run 47508316774; lines in `results/counting/l2T24/`): t4 = 35
+  IMPOSSIBLE-VERIFIED (11,363/11,363, cert e8ff4d6237e9d62d, also locally) and t4 = 40 IMPOSSIBLE-VERIFIED (19/19, cert
+  1da9f91ea020b0f2, also locally); t4 = 39 SURVIVORS (11 of 8,015); t4 = 36, 37, 38 MAXX (> 400,000 level-1 vectors).
+  **Open in 7-24: t4 = 36..39.** (TMAX = 4 run 47465196321: survivors for 35 (3,021), 39 (5,360), 40 (18).)
+  c724_t40 calibration 47438316447: 440/440 items UNSAT-VERIFIED (no longer needed for t4 = 40).
 - 10-31 calibration dispatched (run 47508137619, chunks 0, 1 of 198).
-- 8-27 t4 = 39: third, independent check by SAT running (`compute/t827_39/sat_t2zero`: at s = 27, t4 = 39 iff t2 = 0).
+- 8-27 t4 = 39: reduction (steps 1-6) and code (steps 7-8, tomo14/tomo14b) re-checked by two independent reviewer
+  agents (programs, not human referees): no gap; they found the local logs incomplete (tomo14 stdout not kept,
+  tomo14b lines without input hash), so the 20 items were dispatched on Actions (run 47518061211). A direct SAT check
+  (`compute/t827_39/sat_t2zero`: at s = 27, t4 = 39 iff t2 = 0) gave no verdict in 7,000 s (CaDiCaL, local).
