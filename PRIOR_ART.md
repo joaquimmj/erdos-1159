@@ -174,6 +174,8 @@ Reading status as recorded in the brief ([read] = primary text read in that swee
 - **Checked, no gain** (brief Part II): Ghidelli rich/poor directions, arXiv 1808.07424 Lemma 4, Delsarte/MacWilliams
   dual positivity (all line-type vectors pass at q = 11, 13; `results/counting/delsarte_check.py`), Ball's t-fold
   bound for the complement, Nagy–Weiner secant distributions.
-- **Open priority check for Lemma Δ (ii)**: Adriaensen–Szőnyi–Weiner arXiv 2411.19201 (multisets with few special
-  directions), not read.
+- **Lemma Δ (ii) vs Adriaensen–Szőnyi–Weiner arXiv 2411.19201 v3** (full LaTeX source read 2026-12-05 by a reviewer
+  agent, two skeptics concur): related, not contained. Their tools are projection polynomials and degree bounds; no
+  squarefreeness, discriminant or resultant; nothing on bounded line intersections. Closest: Cor. on minimal weighted
+  n-fold Rédei-type blocking sets (mod-p conclusion, e = 0). Published DCC version not checked.
 - Wording unchanged: "not found in the sources we searched (2026-12-05)", never "new" or "first".

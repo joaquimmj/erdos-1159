@@ -98,8 +98,16 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   1da9f91ea020b0f2, also locally); t4 = 39 SURVIVORS (11 of 8,015); t4 = 36, 37, 38 MAXX (> 400,000 level-1 vectors).
   **Open in 7-24: t4 = 36..39.** (TMAX = 4 run 47465196321: survivors for 35 (3,021), 39 (5,360), 40 (18).)
   c724_t40 calibration 47438316447: 440/440 items UNSAT-VERIFIED (no longer needed for t4 = 40).
-- 10-31 calibration dispatched (run 47508137619, chunks 0, 1 of 198).
-- 8-27 t4 = 39: reduction (steps 1-6) and code (steps 7-8, tomo14/tomo14b) re-checked by two independent reviewer
-  agents (programs, not human referees): no gap; they found the local logs incomplete (tomo14 stdout not kept,
-  tomo14b lines without input hash), so the 20 items were dispatched on Actions (run 47518061211). A direct SAT check
-  (`compute/t827_39/sat_t2zero`: at s = 27, t4 = 39 iff t2 = 0) gave no verdict in 7,000 s (CaDiCaL, local).
+- **8-27 t4 = 39 excluded** (exact search, no DRAT, same standard as 6-27 t4 = 40): Actions run 47518061211, 20/20
+  items (tomo14 and tomo14b, 10 vertical orbits each) `rc=0 leaves=0 sols=0`, input sha 1f10cf9680c89aa0
+  (`results/q13_827/t39_run_47518061211.txt`); reduction and both programs re-checked by reviewer agents, 2 skeptic
+  votes each not refuted (`notes/workflow_2026-12-05/`). A direct SAT check (`compute/t827_39/sat_t2zero`) gave no
+  verdict in 7,000 s. Open in 8-27: t4 = 40..52.
+- 10-31: calibration run 47508137619, chunks 0, 1: 20/20 Z-items UNSAT-VERIFIED, ~2.1 h per chunk of 10 Z-items
+  (≈ 400 job-hours for all 198 chunks); chunks 2-21 dispatched (run 47522173324).
+- 8-26 t4 = 36: tomography `compute/t826_36` dispatched (run 47522162043).
+- Lemma T at s = 25 / 26 (workflow, not yet reviewed by hand): cube types (10,0,1,3) / (10,0,0,4); hand bound TMAX = 6,
+  T5 transfers (TMAX = 4); no open s = 25, 26 item is excluded by these; 8-26 t4 = 36 would fall to TMAX = 3 (T4 at
+  s = 26 not run). Plan: `notes/workflow_2026-12-05/lemmaT_s25_s26_PLAN.txt`.
+- Lemma Δ priority (L03): Adriaensen–Szőnyi–Weiner arXiv:2411.19201 v3 source read: step (ii) and the cap-4
+  inequalities not contained (related, not contained).

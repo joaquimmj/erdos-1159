@@ -1,0 +1,22 @@
+# compute/t827_39 on Actions, run 47518061211 (dev), 20 items; build line then RESULT lines
+build ok: tomo14.c 41ed70411971cd6a tomo14b.c 8157dc6e8d7667be in_827.py 89f882d250e2e788 in 1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 0 impl=tomo14 sub=0/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23623579 59662875 15072 0 0 0 0 0 0 0 0] time=242.5s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 1 impl=tomo14 sub=1/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23623579 59654244 15129 0 0 0 0 0 0 0 0] time=166.7s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 2 impl=tomo14 sub=2/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23770747 60048914 19746 2 0 0 0 0 0 0 0] time=195.4s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 3 impl=tomo14 sub=3/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23770747 60032341 15372 0 0 0 0 0 0 0 0] time=245.7s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 4 impl=tomo14 sub=4/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23623579 59652589 15388 0 0 0 0 0 0 0 0] time=243.6s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 5 impl=tomo14 sub=5/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23770747 60035195 20717 32 0 0 0 0 0 0 0] time=168.0s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 6 impl=tomo14 sub=6/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23623579 59721255 17456 0 0 0 0 0 0 0 0] time=194.4s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 7 impl=tomo14 sub=7/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23623579 59652589 15914 0 0 0 0 0 0 0 0] time=245.2s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 8 impl=tomo14 sub=8/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23770747 60007557 15703 0 0 0 0 0 0 0 0] time=246.5s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 9 impl=tomo14 sub=9/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 23336671 58962493 22372 16 0 0 0 0 0 0 0] time=164.0s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 10 impl=tomo14b sub=0/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28113631 118903829 38664204 969665 1907 0 0 0 0 0 0] time=368.9s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 11 impl=tomo14b sub=1/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28122991 119059257 38707755 982991 1913 24 0 0 0 0 0] time=359.8s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 12 impl=tomo14b sub=2/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28113631 118905795 38654139 982974 2004 18 0 0 0 0 0] time=354.5s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 13 impl=tomo14b sub=3/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28120183 119009792 38786459 970909 1883 0 0 0 0 0 0] time=274.5s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 14 impl=tomo14b sub=4/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28113631 118901478 38640923 967672 1888 0 0 0 0 0 0] time=368.5s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 15 impl=tomo14b sub=5/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28113631 118901569 38665589 965808 1851 0 0 0 0 0 0] time=360.0s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 16 impl=tomo14b sub=6/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28120183 119011572 38771197 973251 1940 0 0 0 0 0 0] time=354.8s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 17 impl=tomo14b sub=7/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28120183 119008221 38767123 974732 1928 0 0 0 0 0 0] time=273.9s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 18 impl=tomo14b sub=8/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28113631 118901569 38652701 965319 1846 0 0 0 0 0 0] time=367.7s in_sha=1f10cf9680c89aa0
+RESULT 8-27 t4=39 item 19 impl=tomo14b sub=9/10 rc=0 leaves=0 sols=0 nodes=[1 1 715 511225 28120183 119012967 38767363 981707 1974 24 0 0 0 0 0] time=358.9s in_sha=1f10cf9680c89aa0

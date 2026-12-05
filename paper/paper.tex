@@ -141,7 +141,7 @@ Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certific
 Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
 Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ cases & exact certificates; Lemmas~\ref{lem:P}, \ref{lem:Delta} proved by hand \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
-(Q1) & open & of the $24$ cases, $6$-$24$, $6$-$27$, $8$-$25$, $9$-$28$ closed by computation; per-case state in \S\ref{sec:handoff} \\
+(Q1) & open & of the $24$ cases, $6$-$24$, $6$-$27$, $8$-$25$, $9$-$28$ closed by computation; $8$-$27/39$, $7$-$24/35,40$ excluded; per-case state in \S\ref{sec:handoff} \\
 (Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$ complete: all $10{,}080$ items DRAT-verified UNSAT (runs 47098873470, 47378035660); $t=3$: $8{,}692$ of $10{,}080$ (\S\ref{sec:status}) \\
 Thm.~\ref{thm:quartic} & no blocking quartic, $q=11,13,17,19$ & computer-assisted: exhaustive up to $\PGL(3,q)$, reduction by hand; two independent programs \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
@@ -766,8 +766,9 @@ hashes rebuilt and equal (run 47445502240), proof \texttt{ENCODING.md} \S14--18,
 tomography, three independent programs and an Actions rerun (47432469250), no set; no DRAT
 (\path{results/q13_627/}). \\
 $7$-$27$ & $40$--$47$ & open. \\
-$8$-$27$ & $39$--$52$ & $t_4=39$: no set by an exhaustive tomography search with two programs
-(\path{compute/t827_39}, local logs) --- \emph{not yet reviewed}, not counted. Others open. \\
+$8$-$27$ & $39$--$52$ & $t_4=39$ \textbf{excluded}: exhaustive tomography search, two programs, Actions run 47518061211
+($20/20$ items, no set; \path{results/q13_827/}); reduction and code re-checked by reviewer agents (programs); no DRAT.
+$t_4=40$--$52$ open. \\
 $7$-$28$, $8$-$28$ & $44$--$49$; $45$--$56$ & open. \\
 $9$-$28$ & $45$--$56$ & \textbf{closed.} Tight ($s=3k+1$); split $(t,K)\times Z\times Z_m$ (\texttt{ENCODING.md} \S19),
 $4{,}620$ Z-items of $220$ leaves (\path{compute/q13_9_28_lx}), all \texttt{UNSAT-VERIFIED leaves=220/220} (runs 47406114028,
@@ -839,7 +840,7 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 \subsection{Suggested next steps, in order}
 \begin{enumerate}
 \item $7$-$24$, $t_4=36$--$39$: a \path{c724_t40}-type split (facts F1--F7 redone for each $t_4$), or level~$1$ with a larger \texttt{MAXX} and a split of the enumeration.
-\item Review and run $8$-$27/39$ (\path{compute/t827_39}) and $8$-$26/36$ (\path{compute/t826_36}).
+\item Collect $8$-$26/36$ (\path{compute/t826_36}, run 47522162043) and the $10$-$31$ batches.
 \item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$, $8$-$26$), with
 tomography bounds as for $s=24$.
 \item Review R11, then run $10$-$31$ (and $11$-$34$); $8$-$26$ with the Lemma~X split.
