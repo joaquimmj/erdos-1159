@@ -105,6 +105,15 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   verdict in 7,000 s. Open in 8-27: t4 = 40..52.
 - 10-31: calibration run 47508137619, chunks 0, 1: 20/20 Z-items UNSAT-VERIFIED, ~2.1 h per chunk of 10 Z-items
   (≈ 400 job-hours for all 198 chunks); chunks 2-21 dispatched (run 47522173324).
+  Run 47522173324: 19/20 chunks back, all `10 Z-items UNSAT-VERIFIED (all 220 leaves), 0 open, 0 SAT leaves`,
+  gen_cube df71d9b2c88e2ca0 in every log (chunk 11 still running). Total 210/1,980 Z-items UNSAT-VERIFIED
+  (`results/q13_1031/items_done.txt`). Chunks 22-41 dispatched (run 47537921423).
+- 7-24 t4 = 36..39 with the root bound x_(10,1,0,3) <= 3 t2 (T4; `compute/c724_l2box`, reviewer: agent, diff of one
+  deduction (B4) against compute/l2T24): locally 39: 120 level-1 vectors, the same 11 survivors; 38: 2,820 vectors,
+  1 survivor, verified, which violates BB86 (S-points with v1 = 1, 2), so 38 is excluded given BB86; 37: 30,114
+  vectors and 36: 13,800 vectors, 0 survivors each from the generator, exact verification still running (not a proof
+  yet). Independent rerun on Actions (run 47537866724). Split for 39 prepared (`compute/c724_t39`, 18,480 SAT items,
+  20/20 local calibration items verified, about 150 runner core-hours), not dispatched.
 - **8-26 t4 = 36 excluded** (exact search, two programs, no DRAT): Actions run 47522162043, 20/20 items `rc=0 leaves=0
   sols=0`; reduction checked by hand; `results/q13_826/NOTE_t36.md`. Open in 8-26: t4 = 39..48.
 - Lemma T at s = 25 / 26 (workflow, not yet reviewed by hand): cube types (10,0,1,3) / (10,0,0,4); hand bound TMAX = 6,
