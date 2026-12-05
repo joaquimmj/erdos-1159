@@ -50,10 +50,12 @@ instance from `gen_cnf.py`).
 - PG(2,13): a minimal cap-4 blocking set has 24 ≤ |S| ≤ 34 (24 of the 37 cases remain): exact Farkas certificates,
   `results/counting/` and `results/counting/polynomial/`.
 - PG(2,13): no cap-4 blocking set has a nontrivial collineation stabilizer: `results/q13_symmetric/`.
-- PG(2,13), case 8-25: all 6,600 items of its split are UNSAT with drat-trim s VERIFIED (`results/q13_825/`; the
-  written proofs of the split's reductions are under review).
-- PG(2,13), cases 6-24 with t4 = 35 and 7-24 with t4 = 33 are excluded (Lemma T on 2-secants with DRAT-checked
-  tomography computations, plus level-2 certificates: `results/counting/lemmaT/`).
+- PG(2,13), case 8-25 is excluded by two independent DRAT-checked splits (`results/q13_825/`, reductions in
+  ENCODING.md §12, reviewed). Case 9-28: 3,936 of 4,620 items done (`results/q13_928/`).
+- **State of the work and next steps: `paper/paper.pdf`, section "State of the work on 5 December 2026".**
+- PG(2,13), case 6-24 is excluded and 7-24 with t4 = 33 is excluded: Lemma T on 2-secants with DRAT-checked
+  tomography computations (at most 3 triple points on a 2-secant at s = 24) and level-2 certificates
+  (`results/counting/lemmaT/`, `compute/n4h`, `compute/n5h`, `compute/n6tomo`).
 - PG(2,13), case 6-27 is excluded: t4 = 39 by 3,346 DRAT-verified cubes, t4 = 40 by an exhaustive exact search
   (three independent programs, no DRAT proof); splits written in ENCODING.md §14-17 and reviewed (`results/q13_627/`).
 - PG(2,11), independent check of (5,20) by SAT without the lemmas: subcase t=2 complete (all 10,080 items

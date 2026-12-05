@@ -57,6 +57,10 @@ $\mathbb{F}_q$-line component has $\mathbb{F}_q$-points blocking every line (a q
 $q=11,13,17$).
 (v) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
+(vi) Of the $24$ cases of (i), three are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
+$2$-secants with DRAT-checked tomography computations and level-$2$ certificates), $6$-$27$ (DRAT-checked cubes for
+$t_4=39$, an exhaustive exact search by three programs for $t_4=40$) and $8$-$25$ (two independent DRAT-checked
+splits); a fourth, $9$-$28$, is $85\%$ done. \S\ref{sec:handoff} records the full state of the work.
 Each result states its status (exact certificate, DRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
 $c(\PG(2,13))$.
@@ -133,7 +137,7 @@ Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certific
 Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
 Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ cases & exact certificates; Lemmas~\ref{lem:P}, \ref{lem:Delta} proved by hand \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
-(Q1) & open & $24$ cases (Thm.~\ref{thm:poly}); round 1 ($37$ cases, $16{,}200$\,s each) gave no verdict; level-$2$ survivor catalogue running (\S\ref{sec:status}) \\
+(Q1) & open & of the $24$ cases, $6$-$24$, $6$-$27$, $8$-$25$ closed by computation; $9$-$28$ at $3{,}936/4{,}620$ items; per-case state in \S\ref{sec:handoff} \\
 (Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$ complete: all $10{,}080$ items DRAT-verified UNSAT (runs 47098873470, 47378035660); $t=3$: $8{,}692$ of $10{,}080$ (\S\ref{sec:status}) \\
 Thm.~\ref{thm:quartic} & no blocking quartic, $q=11,13,17,19$ & computer-assisted: exhaustive up to $\PGL(3,q)$, reduction by hand; two independent programs \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
@@ -716,6 +720,126 @@ cases.
 invariant under a collineation of prime order $\ge5$ (all $7$ such classes UNSAT with \texttt{drat-trim s VERIFIED}, two
 independent encodings; \path{results/symmetric_q17_19_23/}); the $6$ classes of order $2$ and $3$ are open.
 \end{itemize}
+
+\section{State of the work on 5 December 2026 (hand-off)}\label{sec:handoff}
+This section is meant for whoever continues. All paths are relative to the repository~\cite{repo}; run identifiers are
+GitHub Actions runs of that repository (their logs hold the printed results; the artifact store is not used).
+\emph{Evidence standard throughout:} UNSAT only with \texttt{drat-trim s VERIFIED} (or an exact search by at least two
+independently written programs, said so explicitly); SAT only with \texttt{src/verify.py} OK; counting exclusions only
+with exactly verified Farkas certificates; every reduction written out and tested on real sets (Klein's $21$-set of
+$\PG(2,11)$, \path{results/q11_cap4.txt}; the cap-$4$ sets of $\PG(2,7)$ in \path{results/test_sets/}).
+
+\subsection{PG(2,13): the 24 cases, one by one}
+Cases are $k$-$s$ ($k=\max_{P\in S}v_4(P)$, $s=|S|$); the $t_4$ windows are those left by the certificates
+(\path{compute/l2cat/items.py}); for given $(s,t_4)$ the line spectrum is unique.
+\begin{center}\small
+\begin{tabular}{l>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{9.6cm}}
+\toprule
+case & $t_4$ window & state \\
+\midrule
+$6$-$24$ & $35,36$ & \textbf{closed.} $t_4=35$: level-$2$ certificates with ``at most $4$ triple points on a $2$-secant''
+($TMAX=4$). $t_4=36$: forces $\ge60$ outside points of type $(10,1,0,3)$ but $t_2=15$ and $TMAX=3$ give $\le45$; also
+level-$2$ certificates with $TMAX=3$ ($597/597$). $TMAX\le3$: Lemma T (by hand) + T6, T5, T4 below. Reviewed. \\
+$7$-$24$ & $33,35$--$40$ & $t_4=33$ excluded ($TMAX=5$ certificates). $t_4=35$--$40$ open. Run 47465196321
+(\path{compute/l2T24}, level~$2$ with $TMAX=4$) queued: \emph{rerun with $TMAX=3$}, now proved. $t_4=40$: exhaustive split
+into $50{,}160$ DRAT items (\path{compute/c724_t40}, $\approx460$ core-h, $20/20$ local samples UNSAT); calibration run
+47438316447 in progress. \\
+$6$-$25$ & $35$--$37$ & open. Lemma~T applies to $3$-secants at $s=25$ ($|S\setminus\ell|=22$): not yet tried. \\
+$7$-$25$ & $35$--$43$ & open; same remark. \\
+$8$-$25$ & $35$--$44$ & \textbf{closed} twice: $6{,}600$ items (\path{compute/q13_8_25}, run 47406096813, all \texttt{s
+VERIFIED}, \path{results/q13_825/}) and, independently, cube-and-conquer (\path{compute/w_cnc8}, run 47426266247,
+\texttt{check\_cnc.py}: 30/30 items, \texttt{CASE CLOSED}, \path{results/q13_825/cnc/}). Reductions R4, R5, R8, R9:
+\texttt{ENCODING.md} \S12, reviewed. \\
+$7$-$26$ & $36$--$45$ & open. \\
+$8$-$26$ & $36,39$--$48$ & open. Cube-and-conquer run 47426266247: $0/30$ items closed, about $150/256$ top cubes
+open per item (resume with \texttt{todo.txt}, \path{results/q13_826_cnc/}). Cheaper: the split of Lemma~X (the unique
+point off the $4$-secants through $P_0$, $\approx790$ core-h estimated). $t_4=36$: tomography input ready
+(\path{compute/t826_36}, $\approx2$ core-h, not run). \\
+$6$-$27$ & $39,40$ & \textbf{closed.} $t_4=39$: $3{,}346$ cubes, all \texttt{s VERIFIED} (run 47400317213), all CNF
+hashes rebuilt and equal (run 47445502240), proof \texttt{ENCODING.md} \S14--18, reviewed. $t_4=40$: D-frame
+tomography, three independent programs and an Actions rerun (47432469250), no set; no DRAT
+(\path{results/q13_627/}). \\
+$7$-$27$ & $40$--$47$ & open. \\
+$8$-$27$ & $39$--$52$ & $t_4=39$: no set by an exhaustive tomography search with two programs
+(\path{compute/t827_39}, local logs) --- \emph{not yet reviewed}, not counted. Others open. \\
+$7$-$28$, $8$-$28$ & $44$--$49$; $45$--$56$ & open. \\
+$9$-$28$ & $45$--$56$ & tight ($s=3k+1$); split $(t,K)\times Z\times Z_m$, $4{,}620$ Z-items of $220$ DRAT leaves
+(\path{compute/q13_9_28_lx}). $3{,}936$ Z-items UNSAT-VERIFIED (runs 47406114028, 47441490578; list
+\path{results/q13_928/items_done.txt}); $684$ left (\path{compute/q13_9_28_lx/todo_remaining.txt}; 12 jobs were still
+running): collect the run's logs, then rerun the rest with \texttt{todo.txt}. \\
+$8$-$29$, $9$-$29$ & $48$--$58$; $48$--$61$ & open. $9$-$29$ with the Lemma~X split: $\approx10^4$ core-h. \\
+$8$-$30$, $9$-$30$ & $54$--$60$; $53$--$66$ & open. \\
+$8$-$31$, $9$-$31$ & $60$--$62$; $60$--$69$ & open. \\
+$10$-$31$ & $60$--$71$ & tight. Ready: \path{compute/q13_10_31_lx} ($1{,}980$ Z-items, $435{,}600$ leaves,
+$\approx1{,}000$--$2{,}000$ core-h; dispatch \texttt{chunks=198}, \texttt{only=0,1} first). With R11 (below)
+$\approx580$ core-h. \\
+$9$-$32$, $10$-$32$ & $66$--$72$; $66$--$77$ & open. $10$-$32$: $\approx2.8\cdot10^4$ core-h with X$+Z_m$. \\
+$10$-$33$ & $74$--$82$ & open. \\
+$11$-$34$ & $82$--$84$ & tight; leaves of the $Z_m$ split take $66$--$330$\,s ($\approx7{,}500$ core-h); with R11
+$\approx3{,}300$. Earlier typed-CNF route for $t_4=82$ gave no verdict ($48$ items, $2{,}400$\,s). \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Tools that worked, and where they are}
+\begin{itemize}
+\item \emph{Counting.} Level~1 (\path{results/counting/}), level~2 branch and bound with exact verifier
+(\path{compute/l2cat}: \texttt{l2bb.py}, \texttt{verify\_l2bb.py}); full survivor catalogue of all $208$ open
+$(k,s,t_4)$ items: \path{results/counting/l2cat_q13/} (no $t_4$ excluded; $129$ items timed out). Lemmas P and $\Delta$
+(\S\ref{sec:poly}) are vacuous for $s\ge26$ and add nothing at level~2 for $s=24,25$. Lemma~$\Gamma$ and
+$\Delta_k$ (\path{results/counting/polynomial/EXTENSIONS.md}): proved, no exclusion.
+\item \emph{Lemma T} (\path{results/counting/lemmaT/}): on a line $\ell$ with $|S\setminus\ell|=p+3f$, $3f\le p-2$, the
+``cube polynomial'' $H$ of total degree $\le f$ has as roots, at every direction whose lines all meet $S\setminus\ell$ in
+$1$ or $4$ points, the intercepts of its $4$-lines. At $s=24$ on $2$-secants ($f=3$): at most $6$ triple points; T6
+(\path{compute/n6tomo}, $4{,}092$ frames DRAT), T5 (\path{compute/n5h}, $69{,}375$ candidates), T4 (\path{compute/n4h},
+$7{,}259$ canonical candidates all \texttt{s VERIFIED}, every CNF hash rebuilt; independent C search over $135{,}715$
+candidates, no set) lower this to $3$. Each of T4, T5, T6 was re-derived and recomputed by independent reviewers. The
+same lemma applies to $3$-secants at $s=25$ and $4$-secants at $s=26$ (still $f=3$): the natural next step.
+\item \emph{Tomography} (power sums over parallel classes, \path{compute/e640d}, \path{compute/t827_39}): choose
+$\ell_\infty$ and a vertical direction so that column sizes and per-direction line-size multisets are (nearly) forced;
+the power sums $\sum_c n_m(c)c^k$ are then values of a binary form of degree $k$, so few directions determine the rest
+and an exhaustive search is small. A survey of frames (\texttt{kframe.py} in the scratch work) found only $8$-$27/39$
+and $8$-$26/36$ cheap; $7$-$24/40$ with a $3$-secant frame was too large as set up.
+\item \emph{SAT splits with DRAT} (\texttt{ENCODING.md} \S5--18): normal form (Lemma~\ref{lem:norm}), splits on $L_1$,
+$P_0$, $L_2$, reductions R4 (anharmonic $t$), R5 (canonical $K$), R8 (\texttt{--elz}), R9 (\texttt{--size2}), the
+$Z_m$ split (\texttt{--lx}). For tight cases a further reduction R11 (re-choice of $L_0$ among the tangents at $P_0$,
+smallest cross-ratio class on the orbit of $0$ under $\mathrm{Stab}(K)$) speeds $t=2,4$ leaves $4$--$25\times$; it is
+proved in the scratch note \texttt{NOTE\_tight.md} but \emph{not reviewed and not in the repository}. For $s=3k+2$,
+Lemma~X splits each item by the unique point $(1,\mu_0,z_0)$, $\mu_0\notin K$, $z_0\ne0$.
+\item \emph{Symmetric sets} (\S\ref{sec:sym}, \path{results/symmetric_q17_19_23/}): $q=17,19$ all prime-order classes
+$\ge5$ closed; the job for orders $2$, $3$ (\path{compute/sym1719}, run 47461194313) was in progress.
+\item \emph{q=11 lemma-free check} of $(5,20)$: $t=2$ complete; $t=3$ at $8{,}692/10{,}080$ (resume:
+\texttt{p0batch.yml} with \texttt{skip=results/q11\_p0/5-20-3-l2.partial.tsv}); $t=5,7,10$ not started. A
+pseudo-Boolean (VeriPB) confirmation of the $s\le20$ exclusions is in \path{results/independent_checks/pb_q11/}.
+\end{itemize}
+
+\subsection{Routes that did not work (do not repeat without a new idea)}
+Whole-case SAT ($37$ cases, $16{,}200$\,s, no verdict); pseudo-Boolean solving (RoundingSat$+$SoPlex) at $q=13$ (no
+verdict at $s=24$, $10\times$ slower than CaDiCaL on search); level-$2$ counting alone (no $t_4$ excluded);
+integrality of level~$2$ (integer solutions exist); polynomial-method extensions (Bézout between two curves,
+Stöhr--Voloch, Weil, subresultants: wrong direction or too weak); typed CNF for $11$-$34/82$; the pencil split of
+$6$-$24/36$ ($0/49$ items in $3{,}600$\,s); local search (\texttt{src/bs.c}) stalls at cost $4$ (best near-miss: $28$
+points missing $4$ lines, \path{results/q13_nearmiss/}); quartics and two conics (Theorem~\ref{thm:quartic}).
+
+\subsection{Practical notes for the computations}
+\texttt{.github/workflows/compute.yml} runs \texttt{compute/<name>/run.sh <chunk> <chunks>} (inputs \texttt{name},
+\texttt{chunks}, \texttt{only}, \texttt{tools}); \texttt{p0batch.yml} runs the $q=11$ items (input \texttt{skip} to
+resume). Results must be \emph{printed} to the job log; read them with the GitHub API (job logs), not artifacts.
+Solvers exit $10/20$: guard with \texttt{|| true} in pipes. \texttt{drat-trim} prefixes lines with \verb|\r|. The
+runners have gcc~15 (C23: build \texttt{march\_cu} with \texttt{-std=gnu17}) and no \texttt{numpy} (use a venv with
+binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a large low-priority run blocks the queue
+(cancel and resume: finished items are in the logs). Files named \texttt{*.log} are ignored by \texttt{.gitignore}.
+
+\subsection{Suggested next steps, in order}
+\begin{enumerate}
+\item Collect run 47441490578 and finish $9$-$28$ (684 Z-items) $\Rightarrow$ case closed.
+\item Rerun \path{compute/l2T24} with $TMAX=3$ for $7$-$24$, $t_4=35$--$40$; run the $7$-$24/40$ split if needed.
+\item Review and run $8$-$27/39$ (\path{compute/t827_39}) and $8$-$26/36$ (\path{compute/t826_36}).
+\item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$, $8$-$26$), with
+tomography bounds as for $s=24$.
+\item Review R11, then run $10$-$31$ (and $11$-$34$); $8$-$26$ with the Lemma~X split.
+\item $q=11$: finish $t=3,5,7,10$ of $(5,20)$ without lemmas. $q=17,19$: orders $2,3$ of the symmetric search.
+\end{enumerate}
 
 \paragraph{What is not machine-checked.} The following steps are proofs by hand or rely on tests only:
 Lemmas~\ref{lem:std} and~\ref{lem:pairs}; the case definition and the bounds on $k$ (\S\ref{sec:prelim}); the

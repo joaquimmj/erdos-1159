@@ -76,3 +76,14 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
 - 6-24, t4 = 35 and 7-24, t4 = 33: excluded by level-2 certificates with the bound "at most 4 triple points on a
   2-secant", which is proved by Lemma T (by hand) and the DRAT-checked tomography computations T5/T6
   (`results/counting/lemmaT/`, `compute/n6tomo`, `compute/n5h`). Open in these cases: 6-24 t4 = 36; 7-24 t4 = 35..40.
+
+### State on 2026-12-05 (see paper/paper.pdf, section "State of the work")
+- Closed: 6-24 (Lemma T, TMAX = 3), 6-27 (t4 = 39 DRAT, t4 = 40 exact search), 8-25 (two DRAT splits:
+  `compute/q13_8_25` and cube-and-conquer run 47426266247, check_cnc CASE CLOSED).
+- 7-24: t4 = 33 excluded; 35..40 open (l2T24 run 47465196321 queued with TMAX = 4: rerun with TMAX = 3;
+  c724_t40 calibration run 47438316447).
+- 9-28: 3,936 / 4,620 Z-items UNSAT-VERIFIED (run 47441490578 still had 12 jobs running); remaining list
+  `compute/q13_9_28_lx/todo_remaining.txt`.
+- 8-26: cube-and-conquer 0/30 items closed (partial, `results/q13_826_cnc/`).
+- 8-27 t4 = 39: no set by two tomography programs (`compute/t827_39`), not reviewed.
+- 10-31 prepared (`compute/q13_10_31_lx`), not dispatched.

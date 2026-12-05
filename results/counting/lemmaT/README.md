@@ -25,3 +25,11 @@ A* that cannot be completed; two independent enumerations agree). Each of T6, T5
 checked by an independent adversarial reader with their own code. Hence **case 6-24 with t4 = 35 and case 7-24 with
 t4 = 33 are excluded** (no lemma P/Δ is used; Lemma T is proved by hand).
 Usage: `gunzip -c certs/l2_6_35_T4.json.gz > c.json; TMAX=4 python3 verify_l2bbT.py c.json`.
+
+**TMAX = 3 is proved** (T4, `compute/n4h`, `n4/`): no 2-secant of a 24-point cap-4 set carries 4 triple points. All
+7,259 canonical candidates of the Lemma T frame with 4 triple slopes are UNSAT with drat-trim s VERIFIED
+(`n4/drat_items.txt`; `check4.py` rebuilt every CNF hash); an independent C search over all 135,715 candidates
+(`h4.c`, `n4/h4_*.txt`) finds no set. Tests: `test4.py ../../results/q11_cap4.txt 11 4`, `test_enum4.py cand4.txt 100
+canon4.txt`. Reviewed by three independent readers with their own code. Consequence: **case 6-24 with t4 = 36 is
+impossible** (it needs at least 60 triple points, but t2 = 15 gives at most 45; the level-2 verifier with TMAX = 3 also
+certifies it, 597/597), so case 6-24 is closed.
