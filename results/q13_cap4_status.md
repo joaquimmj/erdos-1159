@@ -116,7 +116,10 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   **7-24 t4 = 36 excluded**: verify_l2bbT4.py CASE IMPOSSIBLE, 13,800/13,800 certificates verified exactly, locally
   (5,080 s) and on Actions run 47537866724 (6,777 s), same certificate sha eabdecca2f31636f.
   **7-24 t4 = 37 excluded** (local verifier only so far): CASE IMPOSSIBLE, 30,114/30,114 certificates, 12,612 s,
-  certificate sha 1a0527d3534bcf6b; Actions job for 37 still running (its VL = 14,000 s may be too short).
+  certificate sha 1a0527d3534bcf6b. The Actions job for 37 (run 47537866724) regenerated the byte-identical certificate
+  (same sha 1a0527d3534bcf6b, 30,114 certified, 0 survivors, 4,121 s) but its verifier hit VL = 14,000 s
+  (KILLED-UNVERIFIED). So the certificate is reproduced on Actions and verified exactly once, locally. Retry on
+  Actions with VL = 17,200 s (todo.txt = 7-24-37; tight against the 355-min job limit).
   7-24 t4 = 38: Actions reproduces the local result (cert 2e0924568cdcf968, 1 survivor) -> excluded given BB86.
   Files: `results/counting/c724_l2box/`. **Open in 7-24: t4 = 39 only.**
   Split for 39 (`compute/c724_t39`, 18,480 SAT items) reviewed by four reviewer agents (no blocker/major finding,
