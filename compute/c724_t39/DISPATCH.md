@@ -1,4 +1,4 @@
-# compute/c724_t39: q=13 case 7-24, t4 = 39 only (NOTE.md) -- prepared, NOT dispatched
+# compute/c724_t39: q=13 case 7-24, t4 = 39 only (NOTE.md) -- dispatched 2026-12-05
 
 - name `c724_t39`, tools `yes` (kissat + drat-trim; cadical with SOLVER=cadical).
 - items: 18,480 = 14 canonical P0-pencils (reps.txt, P0 of type (6,0,1,7)) x l1 in {2,3,4,5,6,12} x 220 sets
@@ -17,3 +17,10 @@
   src/verify.py would be a cap-4 set).
 - scope: only t4 = 39 of case 7-24; soundness of the side constraints is NOTE.md §1-§3 (uses TMAX = 3 = T4, the
   verified level-2 certificates of 7-24-39, and the Blokhuis-Brouwer bound).
+
+## Runs
+- calibration run 47541192060 (chunks=1, todo `0-219 9240-9459`): 440/440 items `s UNSATISFIABLE` + `s VERIFIED`, 440
+  distinct indices; Actions: solve 18.6 s + check 13.5 s per item on average, max 44 s; 1 h 3 min for the job.
+  Lines in results/q13_724_t39/items_done.txt.
+- full run: todo.txt = `220-9239 9460-18479` (the 18,040 items not in the calibration), chunks=16 (1,127-1,128 items per
+  chunk, ~2.5 h at PAR=4).
