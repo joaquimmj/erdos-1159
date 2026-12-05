@@ -14,8 +14,9 @@ What the exclusion of 6-27 with t4 = 39 rests on:
 3. these DRAT proofs.
 Two reviewers reproduced a 12-cube sample (one with an independently written CNF). The written proof of steps 1–2 is
 ENCODING.md §14–17, reviewed by two independent readers (no soundness error). The acceptance checker
-`compute/e627t39/check627.py` rebuilds every cube CNF and compares its sha256 with this table (sample of 21 cubes: all
-OK; full run: `compute/chk627`).
+`compute/e627t39/check627.py` rebuilds every cube CNF and compares its sha256 with this table full run on Actions
+[47445502240](https://github.com/joaquimmj/erdos-1159/actions/runs/47445502240): all 3,346 rebuilt CNFs match, 0 mismatches,
+table and pinned sources OK (`check627_actions_47445502240*.txt`).
 An earlier exclusion of the same subcase by an exhaustive exact search (two implementations) is described in
 `NOTE_structure.md` §5. **t4 = 40** (`compute/e640d`, `6-27-t40-local.txt`): with the middle 2-secant XY at infinity and a point of type
 (9,1,0,4) of XY as vertical direction, the columns are rigid and a power-sum condition applies; an exhaustive exact

@@ -1,0 +1,18 @@
+DONE chk627 chunk 0 of 2 (workers 4): 1674 OK, 0 MISMATCH, 4/4 clean summaries
+DONE chk627 chunk 1 of 2 (workers 4): 1672 OK, 0 MISMATCH, 4/4 clean summaries
+HEADER chk627 chunk 0/8 cubes=3346 rows=3346 table=OK sources=OK table_sha256=c6e637cbaf590d3e4cb92ca52b49f837bb7645e4ecd2be4553487e8e5ea7ce01
+HEADER chk627 chunk 1/8 cubes=3346 rows=3346 table=OK sources=OK table_sha256=c6e637cbaf590d3e4cb92ca52b49f837bb7645e4ecd2be4553487e8e5ea7ce01
+HEADER chk627 chunk 2/8 cubes=3346 rows=3346 table=OK sources=OK table_sha256=c6e637cbaf590d3e4cb92ca52b49f837bb7645e4ecd2be4553487e8e5ea7ce01
+HEADER chk627 chunk 3/8 cubes=3346 rows=3346 table=OK sources=OK table_sha256=c6e637cbaf590d3e4cb92ca52b49f837bb7645e4ecd2be4553487e8e5ea7ce01
+HEADER chk627 chunk 4/8 cubes=3346 rows=3346 table=OK sources=OK table_sha256=c6e637cbaf590d3e4cb92ca52b49f837bb7645e4ecd2be4553487e8e5ea7ce01
+HEADER chk627 chunk 5/8 cubes=3346 rows=3346 table=OK sources=OK table_sha256=c6e637cbaf590d3e4cb92ca52b49f837bb7645e4ecd2be4553487e8e5ea7ce01
+HEADER chk627 chunk 6/8 cubes=3346 rows=3346 table=OK sources=OK table_sha256=c6e637cbaf590d3e4cb92ca52b49f837bb7645e4ecd2be4553487e8e5ea7ce01
+HEADER chk627 chunk 7/8 cubes=3346 rows=3346 table=OK sources=OK table_sha256=c6e637cbaf590d3e4cb92ca52b49f837bb7645e4ecd2be4553487e8e5ea7ce01
+SUMMARY chk627 chunk 0/8 checked=419 ok=419 mismatch=0 table=OK sources=OK time=1250s
+SUMMARY chk627 chunk 1/8 checked=419 ok=419 mismatch=0 table=OK sources=OK time=1249s
+SUMMARY chk627 chunk 2/8 checked=418 ok=418 mismatch=0 table=OK sources=OK time=1241s
+SUMMARY chk627 chunk 3/8 checked=418 ok=418 mismatch=0 table=OK sources=OK time=1241s
+SUMMARY chk627 chunk 4/8 checked=418 ok=418 mismatch=0 table=OK sources=OK time=1869s
+SUMMARY chk627 chunk 5/8 checked=418 ok=418 mismatch=0 table=OK sources=OK time=1861s
+SUMMARY chk627 chunk 6/8 checked=418 ok=418 mismatch=0 table=OK sources=OK time=1855s
+SUMMARY chk627 chunk 7/8 checked=418 ok=418 mismatch=0 table=OK sources=OK time=1863s

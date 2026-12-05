@@ -325,6 +325,7 @@ no soundness error was found. Points to keep in mind:
   c ↦ c + g leaves P_1 unchanged (all 3,346 entries of T1 were checked to have P_1 = P_1(R[i])).
 - §17.6: the acceptance rule (every cube 0..3345 present, UNSAT, `s VERIFIED`, and its cnf_sha256 equal to the sha256 of
   the CNF rebuilt exactly as `cube39.py` writes it, comment line included) needs a checker that rebuilds the 3,346 CNFs;
-  until it has run, 6-27 with t4 = 39 rests on the logged drat-trim lines and the tests, not on rebuilt hashes.
+  `compute/e627t39/check627.py` implements it; its full run (Actions 47445502240) found all 3,346 hashes equal
+  (`results/q13_627/`).
 - `gen2.py --size2` would fail for k = p (empty pencil remainder); this cannot occur at p = 13 (k ≤ 12).
 - DRAT proofs are deleted after drat-trim; closures rest on the drat-trim lines in the CI logs (sha256 recorded).
