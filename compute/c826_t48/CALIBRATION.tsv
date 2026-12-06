@@ -1,0 +1,37 @@
+# local calibration 2026-12-06 (this machine, 4 cores shared with another session's 2 kissat jobs; 1 core per item, nice 10), kissat 4.0.4, drat-trim (scratchpad build), cadical 3.1.0
+# through a copy of run.sh with scratch paths (same gen826.py line, same SC/CC = 1800 s limits); columns as run.sh ITEM lines:
+# idx	rep	l1	Z	verdict	drat	solve_s	check_s	sha_cnf16	sha_proof16	sample
+# item 0 (first line) was generated before the last edit of gen826.py, which changed only the comment line 1 of the CNF (now it also lists 'sec4thr': 4):
+#   removing that key from line 1 of the current CNF gives 2da09f7ee8c0a7fd, so the clauses are identical; the cadical line for item 0 uses the current CNF (e98ac2b84b808281).
+0	1	2	1,2,3	s UNSATISFIABLE	s VERIFIED	54	55	2da09f7ee8c0a7fd	85d5ed7fc68be2fb	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+5	1	2	1,2,8	s UNSATISFIABLE	s VERIFIED	53	49	a6107f650111e02f	d4a9e900b10ea3b9	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+405	1	3	6,7,8	s UNSATISFIABLE	s VERIFIED	52	50	f729711d6126113a	58e2c1792b99b194	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+535	1	4	2,9,11	s UNSATISFIABLE	s VERIFIED	48	48	442dc0e2beae4902	3a3eb8cc02cec641	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+852	2	2	6,8,11	s UNSATISFIABLE	s VERIFIED	37	38	666544fa81a3c405	3c9906043cc34678	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+982	2	3	3,4,7	s UNSATISFIABLE	s VERIFIED	47	51	b1da6bbc12b34a3c	e5b797db98767326	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+1162	2	4	2,3,11	s UNSATISFIABLE	s VERIFIED	48	53	ad849649a54f6353	d05c3d3b11153918	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+1479	3	2	4,9,11	s UNSATISFIABLE	s VERIFIED	55	56	edabb7cb9c9a1479	1388e73f9be9e2d4	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+1609	3	3	2,4,10	s UNSATISFIABLE	s VERIFIED	55	60	0d8c76ad4517bacb	4603cab05f75faca	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+1959	3	4	6,11,12	s UNSATISFIABLE	s VERIFIED	49	52	17370015cb097b6f	a07af50de6729a0f	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+2056	4	2	2,5,10	s UNSATISFIABLE	s VERIFIED	47	50	93113f9cdaee541e	02ca8f37dc6263de	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+2236	4	3	1,6,9	s UNSATISFIABLE	s VERIFIED	49	53	b103bd6a4995521d	b8abe8c585a08749	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+2586	4	4	5,6,9	s UNSATISFIABLE	s VERIFIED	41	42	f569f0340a65e9ef	2c73c64ed85a8e48	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+2683	5	2	1,7,11	s UNSATISFIABLE	s VERIFIED	41	51	834fec234a14c754	82cbef149b283339	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+3033	5	3	5,7,11	s UNSATISFIABLE	s VERIFIED	48	51	ab5a40aa18a2c86a	1c9fc94e43ca2e9c	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+3660	6	3	4,5,10	s UNSATISFIABLE	s VERIFIED	66	65	ba8f0aa5ef2d94dd	ae61e106dae28ac5	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+3790	6	4	1,9,11	s UNSATISFIABLE	s VERIFIED	59	63	8630600239acb234	57318ddead9064e4	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+4107	7	2	4,6,11	s UNSATISFIABLE	s VERIFIED	46	47	cf6155ccf5c85c1b	c297c74769e66337	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+4417	7	4	1,3,11	s UNSATISFIABLE	s VERIFIED	50	54	9f4b02ff17b2b409	3b0c64cc34964d62	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+4734	8	2	3,5,12	s UNSATISFIABLE	s VERIFIED	42	41	46830b48222c33b6	fb4d74f0b7952679	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+4864	8	3	1,4,10	s UNSATISFIABLE	s VERIFIED	42	42	8e1b1b190cbc8217	4647d0bba98f14a0	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+5711	9	3	8,9,11	s UNSATISFIABLE	s VERIFIED	54	56	be8672be3ea54962	4cdfc8e3187e6a02	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+5841	9	4	3,7,8	s UNSATISFIABLE	s VERIFIED	47	53	8cf1710c5e024d91	fe075146fae00c3a	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+6158	10	2	9,11,12	s UNSATISFIABLE	s VERIFIED	60	63	7c4d8c940eb31733	56e41df89b76844b	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+6468	10	4	2,7,11	s UNSATISFIABLE	s VERIFIED	39	43	5e6cdfdee3b7836d	8af13c253f145355	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+6599	10	4	10,11,12	s UNSATISFIABLE	s VERIFIED	54	54	9737459397f01043	1e470900ed65019a	spread (26 items: all 10 reps, all 3 t, 24 (rep,t) pairs; first and last index)
+3614	6	3	2,9,10	s UNSATISFIABLE	s VERIFIED	68	66	cca20e43ba818f00	59ecbe4cc48deb9f	hardest 4 of a 40-item solve-only screening (screen_solve_only.tsv)
+2637	4	4	9,10,12	s UNSATISFIABLE	s VERIFIED	66	65	662505826ac52aa8	ed5c7c069b664a03	hardest 4 of a 40-item solve-only screening (screen_solve_only.tsv)
+5225	8	4	5,6,8	s UNSATISFIABLE	s VERIFIED	58	62	6bd1a9d0b7001711	835efeb973e0dba4	hardest 4 of a 40-item solve-only screening (screen_solve_only.tsv)
+124	1	2	3,7,11	s UNSATISFIABLE	s VERIFIED	64	58	091a5d98cd553f68	c049006af25e19ed	hardest 4 of a 40-item solve-only screening (screen_solve_only.tsv)
+0	1	2	1,2,3	s UNSATISFIABLE	s VERIFIED	57	39	e98ac2b84b808281	e98674c8b9c58cf5	SOLVER=cadical
+4417	7	4	1,3,11	s UNSATISFIABLE	s VERIFIED	58	44	9f4b02ff17b2b409	5eff55688af777d2	SOLVER=cadical
