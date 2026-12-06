@@ -179,3 +179,98 @@ Reading status as recorded in the brief ([read] = primary text read in that swee
   squarefreeness, discriminant or resultant; nothing on bounded line intersections. Closest: Cor. on minimal weighted
   n-fold Rédei-type blocking sets (mod-p conclusion, e = 0). Published DCC version not checked.
 - Wording unchanged: "not found in the sources we searched (2026-12-05)", never "new" or "first".
+
+## Eighth pass, 2026-12-06 (bookkeeping of the research brief v3, Part I §7–§8 and Part II)
+Entries added 2026-12-06 from `notes/RESEARCH_BRIEF_2026-12-05.md`. Nothing was re-read on 2026-12-06: each read
+status is copied from the brief (Part I labels; Part II marks "not read in full" and "summary"). Bibliographic data are
+only those the brief gives; "not recorded" means the brief gives none. The brief says the DOIs in its Part II links
+were resolved against Crossref on 2026-12-05. Part II carries no literal [NEW] mark, so every Part II reference not
+already in this file is added below.
+
+**Part I §7–§8 references not yet in this file**
+- **Szőnyi 1992, survey, Ratio Mathematica** — status: not read (plasma read p. 102; the Bruen–Fisher, Boros and
+  Illés–Szőnyi–Wettl statements in Part I §0 item 3 are reported through it). Title, volume, pages not recorded.
+- **Silverman–Stein 1992, IJCGA 2** (O(n³) blocking-set algorithm; World Scientific) — status: not read. Title and
+  pages not recorded.
+
+**plasma-ai/erdos research lead (fuller record; the seventh pass has the identity only)**
+- `wiki/research/leads/projective_plane_bounded_blocking/_index.md`, github.com/plasma-ai/erdos, created
+  2026-10-16/17, **unreviewed** ("author proofs by Plasma AI"); status in the brief: read. Content as recorded there:
+  Rédei identity with multiplicities, ∏(T − b + ma) = (T^p − T)·G_m(T), G_m = ∏_c (T − c)^{x_{m,c} − 1},
+  deg G_m = |S'| − p, near-cube form G_m = U_m³V_m at cap 4 (= the G of Lemma Δ (i); steps (ii)–(v) not there);
+  exact Singer-orbit witnesses cap 4 (p = 5, 7, 11), cap 5 (p = 23, 29), cap 6 (p = 31, 37, 67); exhaustive within
+  Singer-orbit families: PG(2,13) cap 4 none (M = 61), PG(2,37), PG(2,47) cap 5 none, PG(2,61), PG(2,67) (M = 93)
+  cap 6 none; single-orbit scan p ≤ 2000 (bounded caps only for (p,m) = (7,3), (13,3), (37,7), (67,21), (79,21),
+  (83,19), (283,73)); first-moment heuristic (≈ 23, 70, 168, 360 for C = 5..8; explicitly not a bound); Singer-orbit
+  reduction to covering Z/M by translates of one histogram; pencil identity, variance identity, modular lemma (m = 3 at
+  q = 13); curve reduction (pencil count; bounded-cap sets have ≥ q − O(√q) points off any bounded union of lines and
+  conics) and the unproved positive-proportion extraction premise for a negative answer. Cite in the paper with
+  Szőnyi–Weiner for the G_m identity (done in `drafts/paper_section7_corrections.patch`, not applied).
+
+**Part II references (brief, second session 2026-12-05)**
+| ref | data given in the brief | status (as in the brief) | use |
+|---|---|---|---|
+| Kiss–Somlai 2024 | doi 10.1007/s10623-024-01404-y | not read in full | L01: only for sets of size divisible by p |
+| arXiv 2609.21779 | authors not recorded | not read in full | L01, same remark |
+| arXiv 2609.40023 | authors not recorded | not read in full | L01, same remark |
+| Braun–Kohnert–Wassermann 2005 | doi 10.2140/iig.2005.1.133 | not read in full | L04: prescribed-automorphism ILP |
+| Braun, arXiv 1808.02702 | — | not read in full | L04; also Part I §4 (ILP with prescribed automorphisms) |
+| Bachoc–Passuello–Vallentin, SDP bounds for projective codes | arXiv 1205.6406 | not read in full | L06, low priority |
+| arXiv 2512.24689 | quotes Ball's t-fold bound (≥ tq + √(tq) + 1, no line) | not recorded | L07, checked, no gain |
+| Bishnoi–Mattheus–Schillewaert 2018 | doi 10.37236/7810 | not read in full | L07, goes the wrong way |
+| Blokhuis–Markó–Szőnyi–Weiner | arXiv 2610.41357 | summary | L09, context; natural expert readers for Lemma Δ |
+| Ball–Blokhuis–Mazzocca 1997 | doi 10.1007/BF01196129 | not read in full (mark in L23) | L12, L23: no maximal arcs in PG(2,q), q odd |
+| Ball–Blokhuis, "easier proof", Proc. AMS 1998 | year and journal only | not read in full | L23 |
+| arXiv 2403.03189 | 2-(52,4,1) designs as maximal arcs in order-16 planes | not read in full | L12 |
+| Marcugini–Milani–Pambianco | arXiv 1005.3412 (complete 15-arc in PG(2,13)) | not read in full | L13: seeds only |
+| Glock–Joos–Kim–Kühn–Lichev 2023 | doi 10.1137/1.9781611977554.ch115 | not recorded | L14: does not apply directly |
+| Kahn 1992, random lines in a projective plane | doi 10.1007/BF01305234 | not read in full | L14 |
+| Kahn 1994, n(r) = O(r) | doi 10.1090/S0894-0347-1994-1224593-5 | not read in full | L14: template for o(log q) |
+| Barát | arXiv 2011.04444 | not read in full | L14 |
+| Bucić–Jain–Sivashankar | arXiv 2503.14918 | not read in full | L14 |
+| arXiv 2606.24878 (2026, part formalised in Lean) | authors not recorded | not read in full | L14 |
+| Spencer 1985, projective-plane discrepancy | doi 10.1090/S0002-9947-1985-0784009-0 | not recorded | L15 |
+| Burgess 1957 | doi 10.1112/S0025579300001157 | not recorded | L17: h(p) ≤ p^{1/4+o(1)} |
+| arXiv 1311.7016 | quotes Graham–Ringrose (h(p) ≥ c log p log log log p i.o.) | not read in full | L17 |
+| Chatzidakis–van den Dries–Macintyre, Crelle 427 (1992) | pages not recorded | not read in full | L18 |
+| Kowalski | arXiv math/0504316 | not read in full | L18, quantitative version |
+| "A Szemerédi–Trotter theorem in arbitrary fields" (2026) | arXiv 2609.27023 | not read in full | L20, likely weak |
+| Alon–Tarsi 1989 | doi 10.1007/BF02125351 | not read in full | L22 |
+| Nagy–Pach, JEMS 2025 | arXiv 2107.03956 | not read in full | L22 |
+| Jafari (2026) | arXiv 2608.23647 | not read in full (L22); abstract and theorem list read (L31) | L31: checked, no direct use |
+| Bruen 1971 | doi 10.1137/0121041 | not recorded | L25: size floor |
+
+**Data the brief adds to references already in this file** (status as in the brief)
+- Béres–Illés 1993: open question stated there (minimal blocking sets of PG(2,p) larger than ~ p log p?); Table 1
+  lists Abbott–Liu AL2 values (p = 13: B(11); 17: B(7); 29, 37: B(9)); CPLEX failed at q = 7–17 in 1993 (Part I §5).
+- Abbott–Liu 1985, Ars Combin. 20, 217–220: AL1 (constant c > 2/log 2 in ESS for odd q = p^k, k odd) and AL2
+  (cap < 2h(p)+3) — "reported in BI93, read there" (Part I §3); "not read" in the §8 table.
+- Szőnyi 1992, Combinatorica 12, 227–235, doi 10.1007/BF01204725 — abstract only.
+- Illés–Pisinger 2001, doi 10.1023/A:1026517829321 — abstract + refs only (paywall).
+- Bruen–Fisher 1974: msp.org/pjm/1974/53-1/pjm-v53-n1-p06-p.pdf, doi 10.2140/pjm.1974.53.73 — read; Thm 1
+  (dual of the secants of a complete k-arc: C(k,2) points, ≤ k − 1 per line) as a seed family.
+- BBW 2003: emis.univie.ac.at/journals/AG/3-5/2003_245.pdf — read (method + sporadic set).
+- Blokhuis 1994: doi 10.1007/BF01305953.
+- Asgarli–Ghioca–Yip 2026: doi 10.1007/s10623-026-01958-z; Question 5.4 (sharp constant; gcd(d, q−1) = 1 open) — summary.
+- Ghidelli, "On rich and poor directions determined by a subset of a finite plane", arXiv 1903.03881 — abstract read.
+- Green, 100 open problems: people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf — read (#68).
+- Alon, blocking partial designs: web.math.princeton.edu/~nalon/PDFS/remark191.pdf — read (#664 answered negatively;
+  Conjecture 3.2).
+- Moorhouse's list of known planes of order < 34: https://www.ericmoorhouse.org/pub/planes/ — read (4 planes of order
+  9, 22 of order 16, 193 of order 25, 13 of order 27).
+- Ball's (n,r)-arc tables: https://web.mat.upc.edu/simeon.michael.ball/codebounds.html — status not recorded.
+- Daskalov–Jiménez Contreras, J. Geom. 80 (2004): (40,4)-arcs in PG(2,13) excluded; Braun arXiv 2106.05908: a (39,4)-arc
+  would be rigid; m₄(2,13) ∈ {38, 39}.
+- Heinz1729/erdos1159-shallow-blocking and 1337isnot1337/solved-conjectures — README read.
+- erdosproblems.com/1159 forum thread: Part I §1 records it as "[read via browser]": one comment (Zach Hunter,
+  1 Feb 2026, pointing to Green's list, Problem 68); posting suspended. Who read it and when is not stated; the
+  earlier "still has to be read by hand" note above is not cleared by this entry.
+
+**Searches recorded in the brief**
+- Tao's AI-contributions wiki: no entry for #1159 or #664 (checked 2026-12-05).
+- L32 (2026-12-05): web search for definable / pseudofinite-field statements about blocking sets found nothing; not a
+  proof of absence.
+
+**Named in the brief without bibliographic data (no entry made):** Entin (Chebotarev), Voloch (arcs), Lovett–Meka,
+Srinivasan, Balogh–Samotij, Balogh–Solymosi, Graham–Ringrose (via arXiv 1311.7016), Szőnyi 1997 (1 mod p; Part I §3).
+Wording unchanged: "not found in the sources we searched", never "new" or "first".

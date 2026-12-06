@@ -1,0 +1,197 @@
+--- a/paper/paper.tex	2026-12-06 05:29:09.749907231 +0000
++++ b/paper/paper.tex	2026-12-06 05:30:23.442889733 +0000
+@@ -76,21 +76,31 @@
+ finite projective planes; it is open in the sources we found. Erdős, Silverman and Stein~\cite{ESS83} gave a bound of
+ order $\log q$ for planes of order $q$; a Lean-verified universal bound $\lceil e\ln q-\tfrac12\ln\ln q+64\rceil$ is
+ in~\cite{heinz} (not checked by us). Related constructions are in~\cite{AGY} (unions of curves) and~\cite{tp1337} (translation planes,
+-not prime $q$).
++not prime $q$). The related problem on blocking partial designs (Erdős problem \#664) was answered negatively by
++Alon~\cite{Alon}, whose note also states a conjecture (Conjecture~3.2 there); a negative answer to a design version
++would not settle \#1159.
+ 
+ \paragraph{Known values.} By a counting argument, no plane of order $q\ge5$ has a cap-$3$ blocking set
+ (Bruen--Fisher~\cite{BF74}, Thm.~6(iv); see Proposition~\ref{prop:quad}), so $c\ge4$ there; with $C=2$ the same proposition gives $c\ge3$ for every $q\ge2$ (the discriminant
+ $-4q^2+4q+1$ is negative). For $q\le4$ the value
+ $c=3$ is recorded in~\cite{pw} and~\cite{quantavane} (for $q=2$ a line, as noted in~\cite{quantavane}; for $q=4$ a Baer subplane, a classical
+ fact attributed to R.~H.~Bruck (1955) in~\cite{quantavane}). A Baer subplane of $\PG(2,9)$ is a cap-$4$ set, and Bruen and
+-Fisher's construction~\cite{BF74} gives cap $4$ in $\PG(2,3^r)$ (both as recorded in~\cite{quantavane}, which takes the Bruen--Fisher statement from Szőnyi's 1992 survey; the
++Fisher's construction~\cite{BF74} gives cap $4$ in $\PG(2,3^r)$ (both as recorded in~\cite{quantavane}, which takes the Bruen--Fisher statement from Szőnyi's 1992 survey~\cite{Sz92s}; the
+ Asgarli--Ghioca--Yip quotation in the literature search of~\cite{pw} states $k\le5$ for that construction, with
+ their convention $k=\rho+1$ as recorded there, i.e.\ cap $4$; we rely on it only for $q=9$, where the Baer subplane
+-suffices). In every fixed characteristic $c$ is bounded: Bruen--Fisher~\cite{BF74}, Thm.~12 ($q=3^r$), Boros~\cite{Bo88}
++suffices). For the three non-Desarguesian planes of order $9$ (Moorhouse's list of the known planes of order less
++than $34$~\cite{Moor} has four planes of order $9$), \cite{quantavane} also computes $c=4$. In every fixed characteristic $c$ is bounded: Bruen--Fisher~\cite{BF74}, Thm.~12 ($q=3^r$), Boros~\cite{Bo88}
+ ($2p^r$ points, at most $p+1$ per line, $p$ odd) and Illés--Szőnyi--Wettl~\cite{ISW91} ($q=2^r$, cap $5$ or $6$), the last two as
+-reported in~\cite{BI93} and Szőnyi's 1992 survey; so $q=13$ is the smallest order whose value is undecided, and only
+-large characteristic is open. Green~\cite{Gr68} suspects that no blocking set of $\PG(2,p)$, $p$ a large prime, has $O(1)$
+-points on every line. The
++reported in~\cite{BI93} and Szőnyi's 1992 survey~\cite{Sz92s}; so $q=13$ is the smallest order whose value is undecided, and only
++large characteristic is open. For $p$ prime, Abbott and Liu~\cite{AL85} give a blocking set of $\PG(2,p)$ with fewer
++than $2h(p)+3$ points on every line, where $h(p)$ is the length of the longest run of consecutive quadratic
++non-residues modulo $p$ (a union of parabolas; their result AL2 as reported in~\cite{BI93}, which also lists their
++result AL1 on the constant in the bound of~\cite{ESS83}); Szőnyi~\cite{Sz92} builds minimal blocking sets from unions of
++conics (we read only its abstract); and a bounded number of curves of bounded degree does not block for large $q$
++(Ughi~\cite{Ug88}, not read by us, and~\cite{AGY}). Green~\cite{Gr68} suspects that no blocking set of $\PG(2,p)$, $p$ a large prime, has $O(1)$
++points on every line. The research lead~\cite{plasmalead} (marked unreviewed there) reduces a negative answer for large
++primes to an unproved premise: that a fixed fraction of every set of at least $(1-\varepsilon)p$ points of $\PG(2,p)$
++meeting every line in at most $C$ points lies on a curve of degree bounded in terms of $C$. The
+ upper bounds below are constructions; ``$\{4,5\}$'' means that no cap-$4$ set is known. The values for
+ $\PG(2,q)$ that we found recorded, with their sources, are:
+ \begin{center}
+@@ -112,12 +122,16 @@
+ \end{tabular}
+ \end{center}
+ For $q=11$ the known cap-$4$ set is Klein's $(21_4)$ configuration~\cite{Klein1879}; Illés and Pisinger~\cite{IP97}
+-found and posted a $21$-point set (possibly already in~\cite{BI93}, which we have not read), and the identification of that set with Klein's configuration, with stabiliser
++found and posted a $21$-point set (it is not in~\cite{BI93}, whose best set for $q=11$ has cap $5$), and the identification of that set with Klein's configuration, with stabiliser
+ $\mathrm{PSL}(2,7)$ of order $168$, is due to~\cite{pw} (README, items 2--3), who report that they did not find it in
+ print. Sources and the dated search log are in
+ \texttt{PRIOR\_ART.md} of~\cite{repo}.
+ 
+-\paragraph{Earlier computational work.} We build on and credit: the cube-and-conquer campaign on $q=13$ of the
++\paragraph{Earlier computational work.} The earliest computational study we know of is that of Béres and
++Illés~\cite{BI93} (1993): an integer linear programming formulation of the problem and a greedy delete-and-extend
++heuristic, run for all primes $7\le q\le89$ and for $q=8,9,16$; their best sets have cap $4$ for $q=8$, cap $5$ for
++$q=11,13$, cap $6$ for $q=16,17,19,23$, cap $7$ for $29\le q\le47$ and cap $8$ for $53\le q\le89$.
++We build on and credit: the cube-and-conquer campaign on $q=13$ of the
+ \texttt{pw/erdosproblemaday-verification} repository~\cite{pw} (six cubes, three UNSAT by the size floor and three
+ without a verdict at a $6$-hour cap of CaDiCaL; orbit-union CP-SAT models for many subgroups; the analogous cubes for
+ the minimum size at $q=11$, three of them UNSAT by the size floor, with DRAT proofs); the CNF and orbit encodings and the exact values of~\cite{quantavane}; the Lean proof
+@@ -387,7 +401,8 @@
+ Let $\ell_\infty=\{z=0\}$ with $(0,1,0)\in S$, $A=S\setminus\ell_\infty$ (so $|A|=p+e$), and
+ $M=\{m:(1,m,0)\notin S\}$, $|M|=p+1-w$. For $m\in M$ every line $y=mx+c$ meets $S$ only in $A$, in
+ $n_m(c)\in\{1,\dots,4\}$ points; put $e_m(c)=n_m(c)-1$.
+-(i) The Rédei polynomial $R(X,Y)=\prod_{(a,b)\in A}(X-b+aY)=\sum_j(-1)^j\sigma_j(Y)X^{p+e-j}$, $\deg\sigma_j\le j$,
++(i) (This step is the reduced Rédei polynomial set-up of Szőnyi and Weiner~\cite{SzW19}; with multiplicities it is
++also written in~\cite{plasmalead}; see the literature note below.) The Rédei polynomial $R(X,Y)=\prod_{(a,b)\in A}(X-b+aY)=\sum_j(-1)^j\sigma_j(Y)X^{p+e-j}$, $\deg\sigma_j\le j$,
+ satisfies $R(X,m)=\prod_c(X-c)^{n_m(c)}=(X^p-X)Q_m$ with $Q_m=\prod_c(X-c)^{e_m(c)}$ of degree $e$. As $\deg XQ_m=e+1<p$,
+ the coefficients of $X^{p+e},\dots,X^p$ in $R(X,m)$ are those of $Q_m$, so $G(X,Y):=\sum_{j=0}^{e}(-1)^j\sigma_j(Y)X^{e-j}$
+ satisfies $G(X,m)=Q_m$ for every $m\in M$.
+@@ -413,17 +428,24 @@
+ $q=11$) both lemmas were checked at every point and on every line, including the polynomials $g,h_i$, $G$ and $D$
+ (\texttt{check\_real.py --algebra}); there ($\Delta$) reads $28\le30$ on every $4$-secant. Random minimal
+ blocking sets of $\PG(2,p)$, $p=7,11,13$, were used to test the steps (iii)--(iv) (\texttt{test\_random.py}).
+-Three independent re-derivations of both proofs found no gap. An exhaustive search ($p=5$; $p=7$ with $e\le3$) and
++Three independent re-derivations of both proofs, each made by a separate reviewer agent (a program, not a human
++referee), found no gap; no human expert has checked the proofs yet. An exhaustive search ($p=5$; $p=7$ with $e\le3$) and
+ random minimal blocking sets of $\PG(2,p)$, $p=5,7,11,13$ (about $10^7$ lines and $1.5\cdot10^7$ points) gave no
+ counterexample. ($\Delta$) is attained with equality in small cases, and it fails without minimality (already at $p=5$).
+ \emph{Literature.} (P1) is~\cite{BB86}. (P2) and (P3) use the standard derivative device of lacunary polynomials
+ (Rédei; see~\cite{Blo02}); we could not find them stated in the sources we could read. Steps (iii)--(v) of
+ Lemma~\ref{lem:Delta} are a variant of the resultant lemma of Weiner and of Szőnyi--Weiner (\cite{We04}, Lemma~3.4;
+ \cite{SzW19}, Result~2.1 and Remark~2.4) with $u=G$, $v=G_X$, here by the discriminant route and with squarefreeness
+-over $\mathrm{GF}(p)(Y)$ in place of a specialisation; $G$ is the usual reduced Rédei polynomial. The identity
+-$\prod(T-b+ma)=(T^p-T)G_m(T)$ with $G_m=\prod_c(T-c)^{x_{m,c}-1}$, and its near-cube form at cap~$4$, are also written
+-in the research lead of~\cite{plasmalead} (Oct.\ 2026, marked unreviewed there). We could not find
+-step (ii) or the resulting inequalities for cap-$4$ sets in the sources we searched, and we make no claim of novelty.
++over $\mathrm{GF}(p)(Y)$ in place of a specialisation. We credit the identity of step (i),
++$\prod(T-b+ma)=(T^p-T)G_m(T)$ with $G_m=\prod_c(T-c)^{x_{m,c}-1}$ (our $G(X,m)=Q_m$), to
++Szőnyi--Weiner~\cite{SzW19}, where $G$ is the usual reduced Rédei polynomial, and to the research lead
++of~\cite{plasmalead} (created 16--17 Oct.\ 2026, marked unreviewed there), which writes it with multiplicities and
++also gives its near-cube form $G_m=U_m^3V_m$ at cap~$4$. We make no claim of novelty for step (ii) (squarefreeness
++of $G$) or for the discriminant count of steps (iii)--(v) and the resulting inequalities for cap-$4$ sets. We did not
++find step (ii) or these inequalities in the sources we searched (dated list in \texttt{PRIOR\_ART.md} of~\cite{repo}); a comparison with
++Adriaensen, Szőnyi and Weiner~\cite{ASW24}, made by reviewer agents (programs, not human referees), found related results on
++multisets but not step (ii). A check by a human expert in the polynomial method is pending, and until it is done
++these steps are not presented as a contribution of this paper.
+ 
+ \begin{theorem}[exact certificates using Lemmas~\ref{lem:P} and~\ref{lem:Delta}]\label{thm:poly}
+ (a) At $q=11$, no minimal cap-$4$ blocking set is in case $(5,20)$ or $(6,19)$. (b) At $q=13$, none is in case
+@@ -510,7 +532,9 @@
+ \texttt{conic:13}, \texttt{singer:61}), and for further groups such as the Hessian group; they report no verdict at
+ $90$\,s for the Singer subgroup of order $3$ and for the involution (our classes $2$ and $0$), and classes $3$ and
+ $5$ do not appear there. Class $2$ is covered by the Lean theorem of~\cite{dvgyl}, and our class-$2$ result agrees
+-with it. Infeasibility for a group does not cover its subgroups, so groups of~\cite{pw} that contain, e.g., an
++with it. The research lead~\cite{plasmalead} (marked unreviewed there) reports an exhaustive search, with no cap-$4$
++set found, over the unions of residue classes modulo $M=61$ of a Singer cycle of $\PG(2,13)$; since $183=3\cdot61$,
++these are the unions of orbits of the Singer subgroup of order $3$, again our class $2$. Infeasibility for a group does not cover its subgroups, so groups of~\cite{pw} that contain, e.g., an
+ involution or an order-$3$ homology do not settle our classes; classes $0$, $3$ and $5$ needed their own runs. Theorem~\ref{thm:sym} gives a
+ DRAT-checked UNSAT result for each of the eight classes. It means that a cap-$4$ set of $\PG(2,13)$, if any, is
+ \emph{asymmetric}: orbit constructions cannot find it. The method (one cyclic subgroup per conjugacy class of
+@@ -592,11 +616,14 @@
+ the hypothesis of Lemma~\ref{lem:norm} and their $k$ is just the maximum of $v_4$), maps each to the
+ representative $t$, and checks that the image satisfies its own combined $(t,M,Z)$ CNF as it is run; it does not check
+ exactly-one membership. So the exactly-one check of the $P_0$ split was not run at $k=5$ or $6$. No output of the full suite is archived in the
+-repository; \texttt{REVIEW.md} records that an earlier version passed. These tests
++repository; \texttt{REVIEW.md} (a review written by a reviewer agent, i.e.\ a program, not a human referee) records
++that an earlier version passed. These tests
+ sample the normalisations; they do not replace the proof of Lemma~\ref{lem:norm}.
+ 
+ \paragraph{Certification.} A subcase counts as decided only with \texttt{drat-trim} \texttt{s VERIFIED} (UNSAT) or a
+-model accepted by the independent checker \texttt{src/verify.py} (SAT). Each UNSAT result line of the GitHub Actions tables
++model accepted by the independent checker \texttt{src/verify.py} (SAT). This follows the pattern of Bright et
++al.~\cite{Bright} for Lam's problem (cube-and-conquer with DRAT proofs), where, as reported in our sources, an earlier
++independent check had missed cases; the case splits used here are proved by hand, and the tests above only sample them. Each UNSAT result line of the GitHub Actions tables
+ (\path{results/q11_p0/*.tsv}, \path{results/q11_cap4_min_status.md}) and of
+ \path{results/q13_symmetric/*.jsonl} records the full sha256 of the CNF and of the proof (SAT, UNKNOWN and no-verdict
+ lines have no proof hash). The local $(6,19)$ runs in
+@@ -708,9 +735,10 @@
+ (\path{results/counting/lemmaT/}). Case $8$-$25$ is split, by symmetry reductions on top of Lemma~\ref{lem:norm} (the fourth point of $L_1$ up to the
+ anharmonic group, a canonical set of $4$-secant slopes through $P_0$, a lexicographically minimal $S\cap L_2$, and
+ $|S|$ counted on the pencil of $P_0$), into $6{,}600$ items, all UNSAT with \texttt{drat-trim s VERIFIED} (run
+-47406096813, \path{results/q13_825/}); the written proofs of these reductions are under review. Case $6$-$27$ is excluded (the certificates leave $t_4\in\{39,40\}$): $t_4=39$ is split into $3{,}346$ cubes,
++47406096813, \path{results/q13_825/}); the written proofs of these reductions are under review by reviewer agents
++(programs; no human referee is involved). Case $6$-$27$ is excluded (the certificates leave $t_4\in\{39,40\}$): $t_4=39$ is split into $3{,}346$ cubes,
+ all UNSAT with \texttt{drat-trim s VERIFIED} (run 47400317213, \path{results/q13_627/}, split argument in
+-\texttt{ENCODING.md} \S14--17, reviewed); for $t_4=40$, with the middle $2$-secant at infinity and a point of type
++\texttt{ENCODING.md} \S14--17, reviewed by independent reviewer agents, i.e.\ programs, not human referees); for $t_4=40$, with the middle $2$-secant at infinity and a point of type
+ $(9,1,0,4)$ on it as vertical direction, the column sizes are rigid and a power-sum condition holds, and an exhaustive
+ exact search (three independently written programs) finds no set; there is no DRAT proof for this part. A lemma-free split of $6$-$24$, $t_4=36$, into
+ $1{,}416$ items decided none of $49$ sampled items in $3{,}600$\,s. Lemmas~\ref{lem:P} and~\ref{lem:Delta} add nothing at the second level for
+@@ -885,25 +913,49 @@
+ \bibitem{Klein1879} F.~Klein, 1879 (the $(21_4)$ configuration); cited after~\cite{pw}; we have not checked the
+ bibliographic details (title and journal not given in our sources). For coordinates over arbitrary fields the referee report of~\cite{pw} recommends Seceleanu,
+ arXiv:1410.0312, \S4.2 (not read by us).
+-\bibitem{BF74} A.~A.~Bruen, J.~C.~Fisher, \emph{Pacific J.\ Math.}\ 53 (1974), Theorem~6(iv) (as checked in the
+-referee report of~\cite{pw}; title and pages not checked here).
++\bibitem{BF74} A.~A.~Bruen, J.~C.~Fisher, \emph{Pacific J.\ Math.}\ 53 (1974), doi:10.2140/pjm.1974.53.73,
++\url{https://msp.org/pjm/1974/53-1/pjm-v53-n1-p06-p.pdf}, Theorems~6(iv) and~12 (read 2026-12-05; title and page
++range not recorded in our notes).
+ \bibitem{BI93} L.~Béres, T.~Illés, Computational investigation of the covering number of finite projective planes
+ with small order, \emph{Alkalmazott Matematikai Lapok} 17(3/4) (1993) 397--411 (in Hungarian, English abstract p.~411;
+ open access, \url{https://real-j.mtak.hu/456/1/ALKMAT_17.pdf}, PDF pp.~405--419; read 2026-12-05).
+-\bibitem{Bo88} E.~Boros, 1988 (not seen by us; statement and year as reported in~\cite{BI93} and Szőnyi's 1992 survey).
++\bibitem{Bo88} E.~Boros, 1988 (not seen by us; statement and year as reported in~\cite{BI93} and Szőnyi's 1992
++survey~\cite{Sz92s}).
+ \bibitem{ISW91} T.~Illés, T.~Szőnyi, F.~Wettl, 1991 (not seen by us; statement and year as reported in~\cite{BI93} and
+-Szőnyi's 1992 survey).
++Szőnyi's 1992 survey~\cite{Sz92s}).
++\bibitem{AL85} Abbott, Liu, \emph{Ars Combin.}\ 20 (1985) 217--220 (not read by us; statement, volume and pages as
++reported in~\cite{BI93}; authors' initials and title not recorded in our notes).
++\bibitem{Sz92} T.~Szőnyi, \emph{Combinatorica} 12 (1992) 227--235, doi:10.1007/BF01204725 (abstract only read;
++title not recorded in our notes).
++\bibitem{Sz92s} T.~Szőnyi, survey, \emph{Ratio Mathematica}, 1992 (not read by us; its p.~102 is quoted in the
++plasma-ai repository~\cite{plasma}; title, volume and pages not recorded in our notes).
++\bibitem{Ug88} Ughi, 1988 (not read by us; author's initial, title and journal not recorded in our notes; statement
++as reported in secondary sources).
++\bibitem{Alon} N.~Alon, note on blocking partial designs, \url{https://web.math.princeton.edu/~nalon/PDFS/remark191.pdf},
++Conjecture~3.2 (read 2026-12-05; exact title and date not recorded in our notes).
++\bibitem{Moor} Moorhouse, list of the known projective planes of order less than $34$, with incidence files and
++automorphism groups, \url{https://www.ericmoorhouse.org/pub/planes/} (read 2026-12-05).
++\bibitem{Bright} Bright, Cheung, Stevens, Kotsireas, Ganesh, on Lam's problem (SAT solving with cube-and-conquer,
++symmetry breaking and DRAT proofs), arXiv:2012.04715 (not read by us; content as reported in our notes; initials
++and title not recorded there).
++\bibitem{ASW24} Adriaensen, T.~Szőnyi, Zs.~Weiner, arXiv:2411.19201, v3 (full source read on 2026-12-05 by a
++reviewer agent, a program; first author's initial and title not recorded in our notes; published version not
++checked).
+ \bibitem{Gr68} B.~Green, 100 open problems, Problem~68 and its commentary,
+ \url{https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf} (read 2026-12-05).
+-\bibitem{plasmalead} plasma-ai, \texttt{erdos}, \path{wiki/research/leads/projective_plane_bounded_blocking/_index.md}
+-(created 2026-10-16/17, unreviewed, read 2026-12-05).
++\bibitem{plasmalead} plasma-ai, \texttt{erdos}, \path{wiki/research/leads/projective_plane_bounded_blocking/_index.md},
++\url{https://github.com/plasma-ai/erdos} (created 2026-10-16/17, marked unreviewed there, read 2026-12-05): Rédei
++identity with multiplicities and near-cube form, Singer-orbit witnesses and exhaustive searches, reduction of a
++negative answer to a curve-extraction premise.
+ \bibitem{IP97} T.~Illés, D.~Pisinger, Upper bounds on the covering number of Galois-planes with small order,
+ technical report DIKU 97-13, Copenhagen (1997); \emph{J.\ Heuristics} 7 (2001) 59--76, doi:10.1023/A:1026517829321 (cited after the referee reports of~\cite{pw},
+ which cite the DIKU report; journal version not opened by us, so a better $q=13$ result in it would be unknown to us; our copy of the $24$-point set is taken from the referee files
+ of~\cite{pw}).
+ \bibitem{BBW03} A.~Blokhuis, A.~E.~Brouwer, H.~A.~Wilbrink, Blocking sets in $\PG(2,p)$ for small $p$, and partial
+ spreads in $\PG(3,7)$, \emph{Adv.\ Geom.}\ 3 (2003), special issue, S245--S253,
+-doi:10.1515/advg.2003.2003.s1.245 (reference as cited in~\cite{dvgyl}; paper not opened by us).
++doi:10.1515/advg.2003.2003.s1.245 (reference as cited in~\cite{dvgyl}), PDF at
++\url{https://emis.univie.ac.at/journals/AG/3-5/2003_245.pdf} (read 2026-12-05: the classification for $p<41$, the
++sporadic $21$-point set of $\PG(2,13)$ and the enumeration method).
+ \bibitem{Blo94} A.~Blokhuis, \emph{Combinatorica} 14 (1994) 111--114 (volume and pages as given in
+ \texttt{ENCODING.md} \S11 of~\cite{repo}, which names no source for them; title not checked here).
+ \bibitem{HH21} Hamed and Hirschfeld, on complete $(k,4)$-arcs of $\PG(2,17)$, \emph{Baghdad Sci.\ J.}\ 18(4) (2021)
