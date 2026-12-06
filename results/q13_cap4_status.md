@@ -164,3 +164,10 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   from v4(P0) = 8 alone); same 6,600 items without --t4/--t3/--v4min (a clause-prefix relaxation of every t4
   sub-case, test826all.py). Locally 8/8 items UNSAT + VERIFIED, ≈ 60 s solve each. Three skeptic agents (programs):
   not refuted, minor fixes applied. Dispatched: run 47643074726 (chunks = 24). If accepted, 8-26 is closed.
+- 9-29 and 10-32 with the same split (P0 of type (4,1,0,9), 7 lex-min pencils, 4,620 items; resp. (3,1,0,10), 3
+  pencils, 1,980 items), no t4 constraint, local measurements 2026-12-06 (1 core, nice 10, not evidence):
+  9-29 items 0, 2417, 4000 `s UNSATISFIABLE` with kissat in 825-1,340 s (cadical 2,085 s on item 2417);
+  drat-trim ran to completion in 1,417-3,170 s on proofs of 0.84-1.34 GB, but the verdict line was lost in the
+  scratch script (CR not stripped; run.sh strips it). Projection for 9-29: ≈ 3,500 core-hours ≈ 900 job-hours
+  (4 items per job) ≈ 2 days of the Actions queue. Not prepared, not dispatched: awaits a decision.
+  10-32 items 0, 1500: no verdict within 1,800 s.
