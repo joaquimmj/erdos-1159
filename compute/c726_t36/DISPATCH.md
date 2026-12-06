@@ -1,4 +1,4 @@
-# compute/c726_t36: q=13 case 7-26, t4 = 36 only (NOTE.md) -- prepared 2026-12-06, NOT dispatched -- calibration dispatched 2026-12-06 (chunks=2, committed todo.txt); full run awaits a decision (≈2,000-2,300 job-hours)
+# compute/c726_t36: q=13 case 7-26, t4 = 36 only (NOTE.md) -- prepared 2026-12-06; calibration dispatched 2026-12-06 (chunks=2, committed todo.txt); full run awaits a decision (≈2,000-2,300 job-hours)
 
 - name `c726_t36`, tools `yes` (kissat + drat-trim; cadical with SOLVER=cadical).
 - items: 332,710 canonical leaves of frame D (NOTE.md §2), one per line of `leaves726.txt.gz` ('lam Zinf Z0 Z1');
@@ -17,3 +17,6 @@
   `python3 compute/c726_t36/accept726.py <ITEM lines>` (a MODEL line passing src/verify.py would be a cap-4 set).
 - scope: only t4 = 36 of case 7-26; soundness of the side constraints is NOTE.md §1-§3 (tier 0, tier A, and the
   lemma-free level-2 survivors B0; no Lemma T, no BB86 beyond the trivial v1 >= 1). Not reviewed yet.
+
+2026-12-06, local check: dropping S-type (2,1,9,2) from --stypes (justified only by Lemma T with TMAX = 4) gives no speed-up
+on the 4 slowest calibration items (kissat -n solve: 34.8/35.0/36.4/34.2 s baseline vs 32.4/33.0/45.4/35.9 s). Not used.
