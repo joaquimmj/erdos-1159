@@ -108,7 +108,8 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   Run 47522173324: 20/20 chunks back, all `10 Z-items UNSAT-VERIFIED (all 220 leaves), 0 open, 0 SAT leaves`,
   gen_cube df71d9b2c88e2ca0 in every log; chunk 11 too (20/20). Total 220/1,980 Z-items UNSAT-VERIFIED
   (`results/q13_1031/items_done.txt`). Run 47537921423 (chunks 22-41): 20/20 chunks, 200 Z-items UNSAT-VERIFIED, same
-  gen_cube hash; total 420/1,980. Chunks 42-61 dispatched (run 47560745779).
+  gen_cube hash; total 420/1,980. Run 47560745779 (chunks 42-61): 20/20 chunks, 200 Z-items UNSAT-VERIFIED, same
+  gen_cube hash; total 620/1,980. Chunks 62-81 dispatched (run 47574224098).
 - 7-24 t4 = 36..39 with the root bound x_(10,1,0,3) <= 3 t2 (T4; `compute/c724_l2box`, reviewer: agent, diff of one
   deduction (B4) against compute/l2T24): locally 39: 120 level-1 vectors, the same 11 survivors; 38: 2,820 vectors,
   1 survivor, verified, which violates BB86 (S-points with v1 = 1, 2), so 38 is excluded given BB86; 37: 30,114
