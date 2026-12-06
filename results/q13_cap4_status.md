@@ -138,7 +138,7 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   verified exactly, cert 1a0527d3534bcf6b (= local), gen 2,775 s + verify 10,393 s
   (`results/counting/c724_l2box/run_47567655728.txt`). Every 7-24 exclusion is now reproduced on Actions.
 - **8-26 t4 = 36 excluded** (exact search, two programs, no DRAT): Actions run 47522162043, 20/20 items `rc=0 leaves=0
-  sols=0`; reduction checked by hand; `results/q13_826/NOTE_t36.md`. Open in 8-26: t4 = 39..48.
+  sols=0`; reduction checked by hand; `results/q13_826/NOTE_t36.md`. Open in 8-26: t4 = 39..48 (48 closed below).
 - Lemma T at s = 25 / 26 (workflow, not yet reviewed by hand): cube types (10,0,1,3) / (10,0,0,4); hand bound TMAX = 6,
   T5 transfers (TMAX = 4); no open s = 25, 26 item is excluded by these; 8-26 t4 = 36 would fall to TMAX = 3 (T4 at
   s = 26 not run). Plan: `notes/workflow_2026-12-05/lemmaT_s25_s26_PLAN.txt`.
@@ -151,3 +151,12 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   6-25-36 2,000, 6-25-37 2,388, 7-25-35 2,694, 7-25-43 921 (155 violate BB86), 7-26-36 1, 7-26-37 366, 8-26-47
   11,317, 8-26-48 24; level 1 > 240 s for 7-25-36..42, 7-26-38..45, 8-26-39..46. The s = 24 output is byte-identical
   (regression on 7-24-39, 7-24-40). Conclusion: at s = 25, 26 the counting route does not close cases; SAT splits needed.
+- **8-26 t4 = 48 excluded** (DRAT): split of 6,600 SAT items (`compute/c826_t48`, NOTE.md §1-§3: P0 of type (5,1,0,8),
+  10 lex-min pencils x l1 in {2,3,4} (R4) x 220 Z; side constraints tier A0 only, no level-2 certificate, no Lemma T,
+  no BB86; reviewed by two skeptic agents, not refuted). Actions run 47610916472: 24/24 chunks `275 unsat-verified,
+  0 not started, 0 models`; all 6,600 items `s UNSATISFIABLE` + drat-trim `s VERIFIED` (solve <= 122 s, check <= 118 s);
+  `python3 compute/c826_t48/accept826.py results/q13_826_t48/items_done.txt` -> ACCEPTED.
+  **Open in 8-26: t4 = 39..47.**
+- 7-26 t4 = 36: frame-D split `compute/c726_t36` (332,710 items, side constraints from tier 0 and the lemma-free
+  level-2 certificate); calibration run 47623016251 (922 items) queued. Full run (≈ 2,000-2,300 job-hours) not
+  dispatched: awaits a decision.

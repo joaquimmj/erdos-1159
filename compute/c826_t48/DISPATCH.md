@@ -24,3 +24,4 @@
   (fail-safe: the item stays missing unless a re-run is UNSAT + VERIFIED).
 - Separate calibration skipped: 30 items are DRAT-verified locally and the Actions/local ratio is known from c724.
   todo.txt = `0-6599`, chunks=24 (275 items per job, est. ~3 h per job at PAR=4).
+- Run 47610916472: 24/24 jobs, 6,600/6,600 items UNSAT + VERIFIED, accept826.py ACCEPTED. Case closed (NOTE.md §7).

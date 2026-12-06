@@ -1,7 +1,7 @@
 # q = 13, case 8-26, t4 = 48 only (k = 8, s = 26): facts, split, encoding, calibration (2026-12-06)
 
-Scope: **only t4 = 48** of case 8-26 (t4 = 36 excluded, results/q13_826/NOTE_t36.md; 39..47 open). Status: **dispatched on Actions
-2026-12-06 (all 6,600 items, chunks=24; DISPATCH.md).** Split of 6,600 SAT items; 30 items (all 10
+Scope: **only t4 = 48** of case 8-26 (t4 = 36 excluded, results/q13_826/NOTE_t36.md; 39..47 open). Status: **closed 2026-12-06: all 6,600
+items `s UNSATISFIABLE` + drat-trim `s VERIFIED` (Actions run 47610916472; §7).** Split of 6,600 SAT items; 30 items (all 10
 pencils, all three t, the 4 slowest of a 40-item screening among them) closed locally with drat-trim `s VERIFIED` (§5).
 **The side constraints use only the spectrum and per-point arithmetic (tier A0): no level-2 certificate, no Lemma T,
 no BB86.** Projected cost on Actions ≈ 70-80 job-hours (§6). Modelled on `../c724_t39/NOTE.md`.
@@ -132,3 +132,13 @@ Plan (DISPATCH.md): calibration chunks = 2 with todo.txt = `0-219 4620-4839` (44
 todo.txt = `220-4619 4840-6599` (6,160 items), chunks = 20 (308 items per job, ≈ 3.2-3.5 h at PAR = 4; BUDGET = 17,000 s
 leaves room for a 2x slowdown), one wave of 20 concurrent jobs ≈ 3.5-4 h wall. Acceptance: `accept826.py` on all ITEM
 lines (6,600 distinct indices, each with the (rep, t, Z) of run.sh, `s UNSATISFIABLE` and `s VERIFIED`).
+
+## 7. Result (2026-12-06)
+Actions run 47610916472 (commit 59ec354, chunks = 24, todo.txt `0-6599`): 24/24 jobs, every `summary chunk` line
+`275 unsat-verified, 0 not started, 0 models, of 275`. All 6,600 items `s UNSATISFIABLE` + drat-trim `s VERIFIED`;
+solve 31-122 s (mean 65.0), check mean 65.7 s, about 1 h 50 per job.
+`python3 compute/c826_t48/accept826.py results/q13_826_t48/items_done.txt` -> `items 6600/6600, missing 0, bad 0`,
+ACCEPTED (`results/q13_826_t48/acceptance.txt`; chunk summaries `results/q13_826_t48/summaries_run_47610916472.txt`).
+With the split argument of §1-§3: **8-26 t4 = 48 is excluded.** Side constraints: tier A0 only (no level-2
+certificate, no Lemma T, no BB86). Reviewers: agents (programs), no human referee.
+
