@@ -1,14 +1,22 @@
 # q = 13, case 8-26, all t4 at once (k = 8, s = 26): same split as ../c826_t48, without the t4 sub-case (2026-12-06)
 
-Status: **prepared, not dispatched.** 6,600 SAT items, the split of `../c826_t48/NOTE.md` §2 unchanged, with every
+Status: **prepared; dispatch per DISPATCH.md.** 6,600 SAT items, the split of `../c826_t48/NOTE.md` §2 unchanged, with every
 constraint that depended on t4 removed (no `--t4`, no `--t3`, no `--v4min`). If all 6,600 items are `s UNSATISFIABLE`
 with drat-trim `s VERIFIED`, **case 8-26 is closed for every t4** (this would include t4 = 36, already excluded by
 tomography without DRAT, and t4 = 48, already excluded by ../c826_t48 with DRAT).
-Reviewers so far: none for this directory (the split itself: ../c826_t48, two skeptic agents, not refuted).
+Reviewers: three skeptic agents (programs, no human referee; lenses mathematics, encoding, pipeline), 2026-12-06: not
+refuted; minor findings fixed (minimality stated in §1; accept826all.py skips drat-trim timeouts, rejects out-of-range
+indices and exits 1 unless ACCEPTED; todo.txt and DISPATCH.md). One reviewer recomputed the 10 pencil orbits by
+union-find over all 18,018 labelings and 2,184 elements of PGL(2,13), and checked the run.sh option set on 14
+normalisations of the PG(2,11) and PG(2,7) test sets (all accepted; 56 wrong-Z / wrong-t variants rejected).
+(The split itself: ../c826_t48, two skeptic agents, not refuted.)
 
 ## 1. Why the split of ../c826_t48 does not depend on t4
-Setting: S a cap-4 blocking set of PG(2,13) (every line meets S in 1..4 points) with |S| = 26 and
-k = max_{P∈S} v4(P) = 8; t4 arbitrary.
+Setting: S a **minimal** cap-4 blocking set of PG(2,13) (every line meets S in 1..4 points; minimal: every point
+of S is on a tangent, ENCODING.md §3) with |S| = 26 and k = max_{P∈S} v4(P) = 8; t4 arbitrary. Minimality is used by
+normal-form step 4 (M1 = a tangent at Q1) and by R4 (any of the three points of S ∩ L1 \ {P0} may be Q1). In
+../c826_t48 it also followed from t3 = 0 (v1 = 2v4 − 11 ≥ 1); for general t3, v1 = v3 + 2v4 − 11 can be 0, so here it
+comes from minimality, which the global case framework assumes (ENCODING.md §3, §6).
 - **P0.** Choose P0 ∈ S with v4(P0) = k = 8 (exists by the definition of k; ENCODING.md §5 step 1).
 - **Type of P0.** For P ∈ S the 14 lines through P partition S \ {P}: v1 + v2 + v3 + v4 = 14 and v2 + 2v3 + 3v4 = 25.
   With v4 = 8: v2 + 2v3 = 1, so v3 = 0, v2 = 1, v1 = 5: **type (5,1,0,8)** whatever t4 and t3 are.
@@ -34,7 +42,11 @@ k = max_{P∈S} v4(P) = 8; t4 arbitrary.
 - Solve only (`-n`, not checked), items 0, 2417, 4417, 6599: 57, 62, 69, 63 s, all `s UNSATISFIABLE`.
   For comparison, with t4 fixed (../c826_t48 gen826, same items): t4 = 48 mean ≈ 50 s (c826_t48 §5); t4 = 47: 71-76 s;
   t4 = 46: 75, 79 s; t4 = 43: 68 s; t4 = 39: 72 s. Dropping t4 is not slower than fixing it.
-- Through run.sh with drat-trim: §2a (below, filled after the run).
+- Through run.sh with drat-trim (PAR = 4, `CALIBRATION_local.tsv`): items 0, 1234, 2417, 3333, 4417, 5000, 5555,
+  6599 (all 10 reps not covered; 8 reps, all three t): **8/8 `s UNSATISFIABLE` + `s VERIFIED`**, solve 52-72 s, check
+  53-89 s. (Item 6599's hash fields are missing: a reviewer's dry run of run.sh used the same /tmp paths at the same
+  time; the verdict lines are kissat's and drat-trim's, but this local sample is calibration only, not evidence.)
+- Projection: like ../c826_t48 (Actions mean 65 + 66 s per item, 24 jobs of 275 items, ≈ 1 h 50 each, ≈ 44 job-hours).
 
 ## 3. Reproduce
     python3 compute/c826_all/test826all.py           # ~6 s
