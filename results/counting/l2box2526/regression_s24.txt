@@ -1,0 +1,9 @@
+# s = 24 regression (byte-identical certificates): old = compute/c724_l2box/l2bbT4.py, new = compute/l2box2526/l2bbC4.py; TMAX=3 P=13; old_/new_ with T4BOX=1, oldnb_/newnb_ without T4BOX; items 7-24-39 (from compute/c724_l2box/items.py) and 7-24-40
+8d57d5cc93d56cfe8c86ce542c656e2f4a7a711b40fcd4075cc7b78a5ee8278a  new_39.json
+7d33c2f38be0dce67717223409730dfd57a4994ca0778f357378d8b2d4ed5157  new_40.json
+73558a2cd38ff920e6c43839e8fef598aab583a1876d52b25705b7e74d4e19ea  newnb_39.json
+1da9f91ea020b0f2865f18a6b1ededb2a34a069832d91ef4981470c00a0ec2e9  newnb_40.json
+8d57d5cc93d56cfe8c86ce542c656e2f4a7a711b40fcd4075cc7b78a5ee8278a  old_39.json
+7d33c2f38be0dce67717223409730dfd57a4994ca0778f357378d8b2d4ed5157  old_40.json
+73558a2cd38ff920e6c43839e8fef598aab583a1876d52b25705b7e74d4e19ea  oldnb_39.json
+1da9f91ea020b0f2865f18a6b1ededb2a34a069832d91ef4981470c00a0ec2e9  oldnb_40.json

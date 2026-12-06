@@ -1,0 +1,44 @@
+# level-1 sizes, compute/l2box2526/measure.py (L1 = 240 s cap, MAXX = 400000, T4BOX=1, lemma-free), local, 1 core, nice 10, 2026-12-05/06
+# TIMEOUT x>=N: N vectors listed when the cap hit (lower bound). TMAX=4 not run for TIMEOUT items: its box contains the TMAX=3 box, so its count is >= the TMAX=3 count.
+L1 7-25-43 TMAX=3 t=(106, 30, 4, 43) cube=(10, 0, 1, 3)@3-secant box=12 x=3980 27s
+L1 7-25-42 TMAX=3 t=(107, 27, 7, 42) cube=(10, 0, 1, 3)@3-secant box=21 TIMEOUT>240s x>=26798 240s
+L1 7-25-41 TMAX=3 t=(108, 24, 10, 41) cube=(10, 0, 1, 3)@3-secant box=30 TIMEOUT>240s x>=27016 240s
+L1 7-25-40 TMAX=3 t=(109, 21, 13, 40) cube=(10, 0, 1, 3)@3-secant box=39 TIMEOUT>240s x>=28505 240s
+L1 7-25-39 TMAX=3 t=(110, 18, 16, 39) cube=(10, 0, 1, 3)@3-secant box=48 TIMEOUT>240s x>=19421 240s
+L1 7-25-38 TMAX=3 t=(111, 15, 19, 38) cube=(10, 0, 1, 3)@3-secant box=57 TIMEOUT>240s x>=20693 240s
+L1 6-25-37 TMAX=3 t=(112, 12, 22, 37) cube=(10, 0, 1, 3)@3-secant box=66 x=2675 17s
+L1 6-25-36 TMAX=3 t=(113, 9, 25, 36) cube=(10, 0, 1, 3)@3-secant box=75 x=2835 30s
+L1 6-25-35 TMAX=3 t=(114, 6, 28, 35) cube=(10, 0, 1, 3)@3-secant box=84 x=743 6s
+L1 7-25-37 TMAX=3 t=(112, 12, 22, 37) cube=(10, 0, 1, 3)@3-secant box=66 TIMEOUT>240s x>=19546 240s
+L1 7-25-36 TMAX=3 t=(113, 9, 25, 36) cube=(10, 0, 1, 3)@3-secant box=75 TIMEOUT>240s x>=16608 240s
+L1 7-25-35 TMAX=3 t=(114, 6, 28, 35) cube=(10, 0, 1, 3)@3-secant box=84 x=7050 68s
+L1 7-26-36 TMAX=3 t=(110, 1, 36, 36) cube=(10, 0, 0, 4)@4-secant box=27 x=39 1s
+L1 7-26-37 TMAX=3 t=(109, 4, 33, 37) cube=(10, 0, 0, 4)@4-secant box=27 x=561 4s
+L1 7-26-38 TMAX=3 t=(108, 7, 30, 38) cube=(10, 0, 0, 4)@4-secant box=28 x=31901 200s
+L1 7-26-39 TMAX=3 t=(107, 10, 27, 39) cube=(10, 0, 0, 4)@4-secant box=29 TIMEOUT>240s x>=11888 240s
+L1 7-26-40 TMAX=3 t=(106, 13, 24, 40) cube=(10, 0, 0, 4)@4-secant box=30 TIMEOUT>240s x>=11436 240s
+L1 7-26-41 TMAX=3 t=(105, 16, 21, 41) cube=(10, 0, 0, 4)@4-secant box=30 TIMEOUT>240s x>=18873 240s
+L1 7-26-42 TMAX=3 t=(104, 19, 18, 42) cube=(10, 0, 0, 4)@4-secant box=31 TIMEOUT>240s x>=9079 240s
+L1 7-26-43 TMAX=3 t=(103, 22, 15, 43) cube=(10, 0, 0, 4)@4-secant box=32 TIMEOUT>240s x>=9824 240s
+L1 7-26-44 TMAX=3 t=(102, 25, 12, 44) cube=(10, 0, 0, 4)@4-secant box=33 TIMEOUT>240s x>=12930 240s
+L1 7-26-45 TMAX=3 t=(101, 28, 9, 45) cube=(10, 0, 0, 4)@4-secant box=33 TIMEOUT>240s x>=20503 240s
+L1 8-26-39 TMAX=3 t=(107, 10, 27, 39) cube=(10, 0, 0, 4)@4-secant box=29 TIMEOUT>240s x>=22709 240s
+L1 8-26-40 TMAX=3 t=(106, 13, 24, 40) cube=(10, 0, 0, 4)@4-secant box=30 TIMEOUT>240s x>=4851 240s
+L1 8-26-41 TMAX=3 t=(105, 16, 21, 41) cube=(10, 0, 0, 4)@4-secant box=30 TIMEOUT>240s x>=8271 240s
+L1 8-26-42 TMAX=3 t=(104, 19, 18, 42) cube=(10, 0, 0, 4)@4-secant box=31 TIMEOUT>240s x>=8122 240s
+L1 8-26-43 TMAX=3 t=(103, 22, 15, 43) cube=(10, 0, 0, 4)@4-secant box=32 TIMEOUT>240s x>=8980 240s
+L1 8-26-44 TMAX=3 t=(102, 25, 12, 44) cube=(10, 0, 0, 4)@4-secant box=33 TIMEOUT>240s x>=10183 240s
+L1 8-26-45 TMAX=3 t=(101, 28, 9, 45) cube=(10, 0, 0, 4)@4-secant box=33 TIMEOUT>240s x>=15055 240s
+L1 8-26-46 TMAX=3 t=(100, 31, 6, 46) cube=(10, 0, 0, 4)@4-secant box=34 TIMEOUT>240s x>=26200 240s
+L1 8-26-47 TMAX=3 t=(99, 34, 3, 47) cube=(10, 0, 0, 4)@4-secant box=35 x=17892 113s
+L1 8-26-48 TMAX=3 t=(98, 37, 0, 48) cube=(10, 0, 0, 4)@4-secant box=36 x=57 1s
+L1 7-26-36 TMAX=4 t=(110, 1, 36, 36) cube=(10, 0, 0, 4)@4-secant box=36 x=39 1s
+L1 8-26-48 TMAX=4 t=(98, 37, 0, 48) cube=(10, 0, 0, 4)@4-secant box=48 x=57 1s
+L1 7-26-37 TMAX=4 t=(109, 4, 33, 37) cube=(10, 0, 0, 4)@4-secant box=37 x=561 4s
+L1 6-25-35 TMAX=4 t=(114, 6, 28, 35) cube=(10, 0, 1, 3)@3-secant box=112 x=743 6s
+L1 6-25-37 TMAX=4 t=(112, 12, 22, 37) cube=(10, 0, 1, 3)@3-secant box=88 x=2675 18s
+L1 6-25-36 TMAX=4 t=(113, 9, 25, 36) cube=(10, 0, 1, 3)@3-secant box=100 x=2835 31s
+L1 7-25-43 TMAX=4 t=(106, 30, 4, 43) cube=(10, 0, 1, 3)@3-secant box=16 x=7653 51s
+L1 7-25-35 TMAX=4 t=(114, 6, 28, 35) cube=(10, 0, 1, 3)@3-secant box=112 x=7050 67s
+L1 8-26-47 TMAX=4 t=(99, 34, 3, 47) cube=(10, 0, 0, 4)@4-secant box=47 x=17892 111s
+L1 7-26-38 TMAX=4 t=(108, 7, 30, 38) cube=(10, 0, 0, 4)@4-secant box=38 x=31901 186s

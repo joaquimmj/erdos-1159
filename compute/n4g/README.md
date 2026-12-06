@@ -10,4 +10,10 @@ EXTENDABLE NL=2: 0, NL=3: 0, NL=4: 0 in every slice. h4g.c sha256 523adf959f472f
 
 Consequence, if the leaf test and the frame are right: at most 3 cube directions on a 3-secant at s = 25 (cube type
 (10,0,1,3)) and on a 4-secant at s = 26 (cube type (10,0,0,4)), i.e. TMAX = 3 as at s = 24.
-Status: **not yet reviewed** (reviewer agents running; programs, not human referees).
+Review (2026-12-05, workflow lemmaT-s25-s26; reviewer agents = programs, no human referee): the leaf test is exact
+(by hand and by brute force, 0 mismatches in 600,000 random cases); outside the leaf test h4g.c is identical to h4.c;
+the frame (V a point of S on l, two cube slopes to 0 and 1 by AGL(1,13), e1 = 0) does not use NL. The T5 transfer
+(`ext5g.py`, NL = 3, 4: all 102 h5/py solutions fail) gives TMAX = 4 at s = 25, 26 (two skeptic votes, not refuted).
+TMAX = 3 at s = 25, 26 rests on this single exact search (no DRAT, no second program); at s = 24 T4 also has DRAT
+certificates (`compute/n4h/cnf4.py`). To reach the same standard: run cnf4 with s = 25, nq = 2 and s = 26, nq = 3.
+Not used for any exclusion so far: no s = 25, 26 item is excluded even with TMAX = 3 (`compute/l2box2526`).

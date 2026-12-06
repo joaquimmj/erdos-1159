@@ -141,3 +141,10 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   s = 26 not run). Plan: `notes/workflow_2026-12-05/lemmaT_s25_s26_PLAN.txt`.
 - Lemma Δ priority (L03): Adriaensen–Szőnyi–Weiner arXiv:2411.19201 v3 source read: step (ii) and the cap-4
   inequalities not contained (related, not contained).
+- Lemma T at s = 25, 26 (`compute/n4g`, `compute/l2box2526`, workflow lemmaT-s25-s26, reviewer agents): TMAX = 4
+  transfers (T5, reviewed); TMAX = 3 by h4g (all 55 T sets, 0 extendable leaves for |S cap l| = 2, 3, 4; one program,
+  no DRAT). Level 2 with the Lemma T filter and the root bounds x_(10,0,1,3) <= TMAX t3 (s = 25),
+  4 x_(10,0,0,4) <= TMAX t4 (s = 26), TMAX = 3, lemma-free, verifier OK: **no item excluded**. Survivors: 6-25-35 348,
+  6-25-36 2,000, 6-25-37 2,388, 7-25-35 2,694, 7-25-43 921 (155 violate BB86), 7-26-36 1, 7-26-37 366, 8-26-47
+  11,317, 8-26-48 24; level 1 > 240 s for 7-25-36..42, 7-26-38..45, 8-26-39..46. The s = 24 output is byte-identical
+  (regression on 7-24-39, 7-24-40). Conclusion: at s = 25, 26 the counting route does not close cases; SAT splits needed.
