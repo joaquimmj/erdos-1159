@@ -130,8 +130,10 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   `s VERIFIED`, 18,480 distinct indices with the (rep, l1, Z) run.sh derives
   (`python3 compute/c724_t39/accept739.py results/q13_724_t39/items_done.txt` -> ACCEPTED). Per item on Actions: solve
   <= 28 s, check <= 21 s. Split argument: `compute/c724_t39/NOTE.md` (§1-§3, reviewed §7).
-  **7-24 closed** (t4 = 33, 35, 36, 37, 38, 39, 40), modulo the Actions confirmation of the t4 = 37 verifier (local
-  CASE IMPOSSIBLE; Actions regenerated the identical certificate; verification retry queued).
+  **7-24 closed** (t4 = 33, 35, 36, 37, 38, 39, 40).
+- 7-24 t4 = 37 confirmed on Actions: run 47567655728 (VL = 17,200 s), `IMPOSSIBLE-VERIFIED`, 30,114/30,114 certificates
+  verified exactly, cert 1a0527d3534bcf6b (= local), gen 2,775 s + verify 10,393 s
+  (`results/counting/c724_l2box/run_47567655728.txt`). Every 7-24 exclusion is now reproduced on Actions.
 - **8-26 t4 = 36 excluded** (exact search, two programs, no DRAT): Actions run 47522162043, 20/20 items `rc=0 leaves=0
   sols=0`; reduction checked by hand; `results/q13_826/NOTE_t36.md`. Open in 8-26: t4 = 39..48.
 - Lemma T at s = 25 / 26 (workflow, not yet reviewed by hand): cube types (10,0,1,3) / (10,0,0,4); hand bound TMAX = 6,

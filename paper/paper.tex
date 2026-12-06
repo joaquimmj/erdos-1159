@@ -751,12 +751,12 @@ $7$-$24$ & $33,35$--$40$ & $t_4=33$ excluded ($TMAX=5$ certificates). With $TMAX
 $t_4=39$: $11$ survivors of $8{,}015$; $t_4=36,37,38$: level~$1$ exceeds $4\cdot10^5$ type vectors (abort). With the
 root bound $x_{(10,1,0,3)}\le TMAX\cdot t_2$ (T4: each such point is on exactly one $2$-secant; \path{compute/c724_l2box},
 \path{results/counting/c724_l2box/}): $t_4=36$ \textbf{excluded} ($13{,}800/13{,}800$ certificates verified exactly,
-locally and on Actions run 47537866724, same certificate hash); $t_4=37$ \textbf{excluded} ($30{,}114/30{,}114$, local
-verifier; Actions rerun pending); $t_4=38$: $1$ survivor of $2{,}820$, which has $S$-points with $v_1\in\{1,2\}$ and is
+locally and on Actions run 47537866724, same certificate hash); $t_4=37$ \textbf{excluded} ($30{,}114/30{,}114$,
+locally and on Actions run 47567655728, same certificate hash); $t_4=38$: $1$ survivor of $2{,}820$, which has $S$-points with $v_1\in\{1,2\}$ and is
 excluded by the Blokhuis--Brouwer bound. $t_4=39$ \textbf{excluded}: split of $18{,}480$ SAT items
 (\path{compute/c724_t39}, NOTE.md; reviewed by agents), all $18{,}480$ \texttt{s UNSATISFIABLE} with \texttt{drat-trim s VERIFIED}
 (Actions runs 47541192060 and 47559221123; \path{results/q13_724_t39/items_done.txt}, checked by \path{accept739.py}).
-\textbf{Closed}, modulo the Actions confirmation of the $t_4=37$ verifier.
+\textbf{Closed.}
 $t_4=40$ split \path{compute/c724_t40} no longer needed (calibration 47438316447: $440/440$ \texttt{s VERIFIED}). \\
 $6$-$25$ & $35$--$37$ & open. Lemma~T applies to $3$-secants at $s=25$ ($|S\setminus\ell|=22$): not yet tried. \\
 $7$-$25$ & $35$--$43$ & open; same remark. \\
@@ -847,7 +847,6 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 
 \subsection{Suggested next steps, in order}
 \begin{enumerate}
-\item $7$-$24$: independent Actions confirmation of the $t_4=37$ verifier ($t_4=39$ is done: \path{compute/c724_t39}).
 \item Collect the $10$-$31$ batches (\path{compute/q13_10_31_lx}).
 \item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$, $8$-$26$), with
 tomography bounds as for $s=24$.
