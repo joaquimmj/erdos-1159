@@ -111,7 +111,8 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   gen_cube hash; total 420/1,980. Run 47560745779 (chunks 42-61): 20/20 chunks, 200 Z-items UNSAT-VERIFIED, same
   gen_cube hash; total 620/1,980. Run 47574224098 (chunks 62-81): 20/20 chunks,
   200 Z-items UNSAT-VERIFIED, same hash; total 820/1,980. Run 47589320556 (chunks 82-101): 20/20 chunks,
-  200 Z-items UNSAT-VERIFIED, same hash; total 1,020/1,980. Chunks 102-121 (run 47601292695) and 122-141 dispatched.
+  200 Z-items UNSAT-VERIFIED, same hash; total 1,020/1,980. Run 47601292695 (chunks 102-121): 20/20 chunks,
+  200 Z-items UNSAT-VERIFIED, same hash; total 1,220/1,980. Chunks 122-141 (run 47613693738) and 142-161 dispatched.
 - 7-24 t4 = 36..39 with the root bound x_(10,1,0,3) <= 3 t2 (T4; `compute/c724_l2box`, reviewer: agent, diff of one
   deduction (B4) against compute/l2T24): locally 39: 120 level-1 vectors, the same 11 survivors; 38: 2,820 vectors,
   1 survivor, verified, which violates BB86 (S-points with v1 = 1, 2), so 38 is excluded given BB86; 37: 30,114
