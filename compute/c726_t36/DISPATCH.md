@@ -20,3 +20,8 @@
 
 2026-12-06, local check: dropping S-type (2,1,9,2) from --stypes (justified only by Lemma T with TMAX = 4) gives no speed-up
 on the 4 slowest calibration items (kissat -n solve: 34.8/35.0/36.4/34.2 s baseline vs 32.4/33.0/45.4/35.9 s). Not used.
+- calibration result (2026-12-07): run 47623016251, 2/2 chunks, 922/922 items `s UNSATISFIABLE` + `s VERIFIED`, no
+  duplicate, none missing, (lam, Zinf, Z0, Z1) equal to leaves726.txt.gz; solve mean 38.2 s (median 37, max 94), check
+  mean 58.5 s (median 59, max 116); the 25 items also run locally have equal CNF hashes. Projection for the 331,788
+  other items: ≈ 97 s per item ≈ 8,900 core-hours ≈ 2,240 job-hours at PAR=4 (≈ 4.7 days at 20 concurrent jobs).
+  Calibration items are evidence for those 922 indices only (accept726.py needs all 332,710, deduplicated).

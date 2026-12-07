@@ -1,6 +1,6 @@
 # q = 13, case 7-26, t4 = 36 only (k = 7, s = 26): facts, split, encoding, calibration (2026-12-06)
 
-Scope: **only t4 = 36** of case 7-26. Status: **prepared; calibration (922 items, chunks=2) dispatched 2026-12-06; full run not dispatched.** Split: 332,710 SAT items (frame D, §2);
+Scope: **only t4 = 36** of case 7-26. Status: **prepared; calibration (922 items, chunks=2) done 2026-12-06 (Actions run 47623016251: 922/922 `s UNSATISFIABLE` + `s VERIFIED`, solve mean 38.2 s, check mean 58.5 s; `../../results/q13_726_t36/calibration_run_47623016251.txt`); full run not dispatched.** Split: 332,710 SAT items (frame D, §2);
 25 sampled items (all three lam classes x all seven Z0 classes, plus 4 more) closed locally, every one `s UNSATISFIABLE`
 + drat-trim `s VERIFIED` (§5). Projected cost on Actions ≈ 2,000-2,300 job-hours (§6): at the edge of what the task
 allows. Modelled on `../c724_t39/NOTE.md`. Reviewers so far: two skeptic agents (programs; 2026-12-06), not refuted, minor findings only (unused gen726
