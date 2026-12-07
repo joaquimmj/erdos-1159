@@ -18,11 +18,14 @@ CNF is `gen826all.py 13 K S --p0type ...` with no t4 constraint. Not reviewed fo
 | 9-29 | 0 | kissat | UNSAT | 1,165 | 1,967 (verdict line lost*) | 1,173 MB |
 | 9-29 | 4000 | kissat | UNSAT | 825 | 1,417 (verdict line lost*) | 841 MB |
 | 9-29 | 2417 | cadical | UNSAT | 2,085 | 3,170 (verdict line lost*) | 1,344 MB |
+| 9-29 | 4000 | kissat (`probe.sh`, 2026-12-07) | UNSAT | 805 | 1,516, **`s VERIFIED`** | 841 MB |
 | 10-32 | 0, 1500 | kissat (-n) | none in 1,800 s | — | — | — |
 
 \* The first scratch script grepped drat-trim's output without removing the `\r` that drat-trim prints before its
 `s VERIFIED` line, so the verdict was not captured (the run ended normally, within its timeout). `probe.sh` strips it
 (as ../c826_all/run.sh does); tested on 8-26 item 0: `s VERIFIED`, solve 52 s, check 56 s.
+Re-run of 9-29 item 4000 with `probe.sh`: `s UNSATISFIABLE` + `s VERIFIED` (same proof size, 841 MB), so the DRAT
+check of this split goes through at 9-29; times as in the first run.
 
 **Projection for 9-29:** ≈ 1,000 s solve + ≈ 1,700 s check per item ≈ 45 core-minutes; 4,620 items ≈ 3,500
 core-hours ≈ 900 job-hours (4 items in parallel per job) ≈ 2 days of the Actions queue at 20 concurrent jobs. Runner
