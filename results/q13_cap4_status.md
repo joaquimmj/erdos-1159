@@ -161,8 +161,8 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   `python3 compute/c826_t48/accept826.py results/q13_826_t48/items_done.txt` -> ACCEPTED.
   **Open in 8-26: t4 = 39..47.**
 - 7-26 t4 = 36: frame-D split `compute/c726_t36` (332,710 items, side constraints from tier 0 and the lemma-free
-  level-2 certificate); calibration run 47623016251 (922 items) queued. Full run (≈ 2,000-2,300 job-hours) not
-  dispatched: awaits a decision.
+  level-2 certificate); calibration run 47623016251: 922/922 items UNSAT + VERIFIED (solve 38 s, check 59 s mean;
+  `results/q13_726_t36/`). Full run (331,788 more items, ≈ 2,240 job-hours) not dispatched: awaits a decision.
 - 8-26, all t4 at once (`compute/c826_all`): the c826_t48 split does not depend on t4 (P0 of type (5,1,0,8) follows
   from v4(P0) = 8 alone); same 6,600 items without --t4/--t3/--v4min (a clause-prefix relaxation of every t4
   sub-case, test826all.py). Locally 8/8 items UNSAT + VERIFIED, ≈ 60 s solve each. Three skeptic agents (programs):
