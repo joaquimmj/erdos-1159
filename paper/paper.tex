@@ -794,7 +794,9 @@ $8$-$25$ & $35$--$44$ & \textbf{closed} twice: $6{,}600$ items (\path{compute/q1
 VERIFIED}, \path{results/q13_825/}) and, independently, cube-and-conquer (\path{compute/w_cnc8}, run 47426266247,
 \texttt{check\_cnc.py}: 30/30 items, \texttt{CASE CLOSED}, \path{results/q13_825/cnc/}). Reductions R4, R5, R8, R9:
 \texttt{ENCODING.md} \S12, reviewed. \\
-$7$-$26$ & $36$--$45$ & open. $t_4=36$: split of $332{,}710$ SAT items prepared (\path{compute/c726_t36}), calibration only. \\
+$7$-$26$ & $36$--$45$ & open. $t_4=36$: split of $332{,}710$ SAT items prepared (\path{compute/c726_t36}); calibration run 47623016251:
+$922/922$ items \texttt{s UNSATISFIABLE} with \texttt{drat-trim s VERIFIED} (mean $38$\,s solve, $59$\,s check); the
+full run ($\approx2{,}240$ job-hours) is not dispatched. \\
 $8$-$26$ & $36,39$--$48$ & \textbf{closed} (all $t_4$ at once). $P_0$ with $v_4(P_0)=8$ has type $(5,1,0,8)$ by the two
 point equations alone, so the split of \path{compute/c826_t48} ($10$ pencils $\times$ $t\in\{2,3,4\}$ (R4) $\times$ $220$
 sets $Z$, $6{,}600$ SAT items) does not depend on $t_4$; \path{compute/c826_all} drops every $t_4$, $t_3$ constraint
@@ -879,8 +881,8 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 
 \subsection{Suggested next steps, in order}
 \begin{enumerate}
-\item Collect the $10$-$31$ batches (\path{compute/q13_10_31_lx}).
-\item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$, $8$-$26$), with
+\item Collect the $10$-$31$ batches (\path{compute/q13_10_31_lx}): $1{,}820/1{,}980$ Z-items done, chunks $182$--$197$ left.
+\item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$; $8$-$26$ is now closed), with
 tomography bounds as for $s=24$.
 \item Review R11, then run $10$-$31$ (and $11$-$34$). ($8$-$26$: closed on 7 December by the all-$t_4$ split.)
 \item $q=11$: finish $t=3,5,7,10$ of $(5,20)$ without lemmas. $q=17,19$: orders $2,3$ of the symmetric search.
