@@ -57,11 +57,12 @@ $\mathbb{F}_q$-line component has $\mathbb{F}_q$-points blocking every line (a q
 $q=11,13,17$).
 (v) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
-(vi) Of the $24$ cases of (i), five are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
+(vi) Of the $24$ cases of (i), six are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
 $2$-secants with DRAT-checked tomography computations and level-$2$ certificates), $6$-$27$ (DRAT-checked cubes for
 $t_4=39$, an exhaustive exact search by three programs for $t_4=40$), $8$-$25$ (two independent DRAT-checked
-splits), $9$-$28$ ($1{,}016{,}400$ DRAT-checked leaves) and $7$-$24$ (level-$2$ certificates with Lemma~T, with the
-Blokhuis--Brouwer bound for $t_4=38$, and $18{,}480$ DRAT-checked items for $t_4=39$). \S\ref{sec:handoff} records the full state of the work.
+splits), $9$-$28$ ($1{,}016{,}400$ DRAT-checked leaves), $7$-$24$ (level-$2$ certificates with Lemma~T, with the
+Blokhuis--Brouwer bound for $t_4=38$, and $18{,}480$ DRAT-checked items for $t_4=39$) and $8$-$26$ ($6{,}600$
+DRAT-checked items covering every $t_4$). \S\ref{sec:handoff} records the full state of the work.
 Each result states its status (exact certificate, DRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
 $c(\PG(2,13))$.
@@ -156,7 +157,7 @@ Thm.~\ref{thm:count13} & $23\le |S|\le 34$, $26$ cases for (Q1) & exact certific
 Thm.~\ref{thm:sym} & no symmetric cap-$4$ set in $\PG(2,13)$ & computer-assisted: DRAT; re-encoded separately (\path{results/independent_checks/}); class list and lex-leader soundness by hand; re-encoding of the odd classes without lex-leader clauses reported UNSAT in \texttt{VERDICTS.txt}, raw \texttt{drat-trim} output not archived \\
 Thm.~\ref{thm:poly} & $q=11$: $(5,20)$ excluded; $q=13$: $24\le|S|\le34$, $24$ cases & exact certificates; Lemmas~\ref{lem:P}, \ref{lem:Delta} proved by hand \\
 Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (with Thm.~\ref{thm:poly}) + DRAT; normalisation (Lemma~\ref{lem:norm}) and split coverage proved by hand \\
-(Q1) & open & of the $24$ cases, $6$-$24$, $6$-$27$, $7$-$24$, $8$-$25$, $9$-$28$ closed by computation; $8$-$27/39$, $8$-$26/36,48$ excluded; per-case state in \S\ref{sec:handoff} \\
+(Q1) & open & of the $24$ cases, $6$-$24$, $6$-$27$, $7$-$24$, $8$-$25$, $8$-$26$, $9$-$28$ closed by computation; $8$-$27/39$ excluded; per-case state in \S\ref{sec:handoff} \\
 (Q2), SAT check & in progress & subcase $t=2$ of $(5,20)$ complete: all $10{,}080$ items DRAT-verified UNSAT (runs 47098873470, 47378035660); $t=3$: $8{,}692$ of $10{,}080$ (\S\ref{sec:status}) \\
 Thm.~\ref{thm:quartic} & no blocking quartic, $q=11,13,17,19$ & computer-assisted: exhaustive up to $\PGL(3,q)$, reduction by hand; two independent programs \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
@@ -794,14 +795,13 @@ VERIFIED}, \path{results/q13_825/}) and, independently, cube-and-conquer (\path{
 \texttt{check\_cnc.py}: 30/30 items, \texttt{CASE CLOSED}, \path{results/q13_825/cnc/}). Reductions R4, R5, R8, R9:
 \texttt{ENCODING.md} \S12, reviewed. \\
 $7$-$26$ & $36$--$45$ & open. $t_4=36$: split of $332{,}710$ SAT items prepared (\path{compute/c726_t36}), calibration only. \\
-$8$-$26$ & $36,39$--$48$ & $t_4=36$ \textbf{excluded}: exhaustive tomography, two programs, Actions run 47522162043 ($20/20$, no set; \path{results/q13_826/}); no DRAT. $t_4=48$ \textbf{excluded}: split of $6{,}600$ SAT items
-(\path{compute/c826_t48}, NOTE.md; $P_0$ of type $(5,1,0,8)$, $10$ pencils $\times$ $t\in\{2,3,4\}$ (R4) $\times$ $220$ sets $Z$; side
-constraints from the spectrum and point types only; reviewed by agents), all \texttt{s UNSATISFIABLE} with \texttt{drat-trim s
-VERIFIED} (Actions run 47610916472; \path{results/q13_826_t48/items_done.txt}, checked by \path{accept826.py}).
-$t_4=39$--$47$ open. Cube-and-conquer run 47426266247: $0/30$ items closed, about $150/256$ top cubes
-open per item (resume with \texttt{todo.txt}, \path{results/q13_826_cnc/}). Cheaper: the split of Lemma~X (the unique
-point off the $4$-secants through $P_0$, $\approx790$ core-h estimated). $t_4=36$: tomography input ready
-(\path{compute/t826_36}, $\approx2$ core-h, not run). \\
+$8$-$26$ & $36,39$--$48$ & \textbf{closed} (all $t_4$ at once). $P_0$ with $v_4(P_0)=8$ has type $(5,1,0,8)$ by the two
+point equations alone, so the split of \path{compute/c826_t48} ($10$ pencils $\times$ $t\in\{2,3,4\}$ (R4) $\times$ $220$
+sets $Z$, $6{,}600$ SAT items) does not depend on $t_4$; \path{compute/c826_all} drops every $t_4$, $t_3$ constraint
+(a clause-prefix relaxation of each $t_4$ sub-case, checked by \path{test826all.py}; reviewed by agents). All $6{,}600$
+items \texttt{s UNSATISFIABLE} with \texttt{drat-trim s VERIFIED} (Actions run 47643074726; \path{accept826all.py}
+ACCEPTED; all $6{,}600$ CNF hashes rebuilt and equal; \path{results/q13_826_all/}). Earlier, separately: $t_4=36$ by
+exhaustive tomography (two programs, no DRAT) and $t_4=48$ by the same split with $t_4$ fixed (run 47610916472). \\
 $6$-$27$ & $39,40$ & \textbf{closed.} $t_4=39$: $3{,}346$ cubes, all \texttt{s VERIFIED} (run 47400317213), all CNF
 hashes rebuilt and equal (run 47445502240), proof \texttt{ENCODING.md} \S14--18, reviewed. $t_4=40$: D-frame
 tomography, three independent programs and an Actions rerun (47432469250), no set; no DRAT
@@ -882,7 +882,7 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 \item Collect the $10$-$31$ batches (\path{compute/q13_10_31_lx}).
 \item Extend Lemma~T to $3$-secants at $s=25$ ($6$-$25$, $7$-$25$) and $4$-secants at $s=26$ ($7$-$26$, $8$-$26$), with
 tomography bounds as for $s=24$.
-\item Review R11, then run $10$-$31$ (and $11$-$34$); $8$-$26$ with the Lemma~X split.
+\item Review R11, then run $10$-$31$ (and $11$-$34$). ($8$-$26$: closed on 7 December by the all-$t_4$ split.)
 \item $q=11$: finish $t=3,5,7,10$ of $(5,20)$ without lemmas. $q=17,19$: orders $2,3$ of the symmetric search.
 \end{enumerate}
 
