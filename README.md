@@ -51,7 +51,14 @@ instance from `gen_cnf.py`).
   `results/counting/` and `results/counting/polynomial/`.
 - PG(2,13): no cap-4 blocking set has a nontrivial collineation stabilizer: `results/q13_symmetric/`.
 - PG(2,13), case 8-25 is excluded by two independent DRAT-checked splits (`results/q13_825/`, reductions in
-  ENCODING.md §12, reviewed). Case 9-28: 3,936 of 4,620 items done (`results/q13_928/`).
+  ENCODING.md §12, reviewed). Case 9-28 is excluded: all 4,620 Z-items DRAT-verified UNSAT, split argument in
+  ENCODING.md §19 (`results/q13_928/`).
+- PG(2,13), case 7-24 is excluded: t4 = 33, 35..38, 40 by level-2 certificates with Lemma T (t4 = 38 given the
+  BB86 bound) and t4 = 39 by 18,480 DRAT-verified items (`compute/c724_t39`, `results/counting/c724_l2box/`).
+- PG(2,13), case 8-27 with t4 = 39 and case 8-26 with t4 = 36 are excluded by exact search (no DRAT); 8-26 with
+  t4 = 48 by 6,600 DRAT-verified items (`compute/c826_t48`).
+- PG(2,13), case 10-31: 1,820 of 1,980 Z-items DRAT-verified UNSAT so far (`results/q13_1031/`).
+- Detailed, dated log of every case: `results/q13_cap4_status.md`.
 - **State of the work and next steps: `paper/paper.pdf`, section "State of the work on 5 December 2026".**
 - PG(2,13), case 6-24 is excluded and 7-24 with t4 = 33 is excluded: Lemma T on 2-secants with DRAT-checked
   tomography computations (at most 3 triple points on a 2-secant at s = 24) and level-2 certificates
