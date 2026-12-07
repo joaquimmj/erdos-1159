@@ -366,3 +366,26 @@ Acceptance (`compute/q13_9_28_lx/check_base.py results/q13_928/items_done.txt`):
 (`test_units.py`); the drat-trim verdicts in the CI job logs (proofs and per-leaf files are not kept: per-leaf lines
 with CNF/proof sha256 were in the run artifacts, the job log keeps the digest `leafdigest=` of that file); the
 integrity of the logs.
+
+## 20. Case 8-26: one split for every t4 (`compute/c826_all/`)
+**20.1 Claim.** PG(2,13) has no minimal cap-4 blocking set in case (k, s) = (8, 26), whatever t4; with §3, none at all.
+
+**20.2 Why t4 can be dropped.** For P ∈ S the 14 lines through P partition S \ {P}: v1 + v2 + v3 + v4 = 14 and
+v2 + 2v3 + 3v4 = s − 1. Take P0 with v4(P0) = k = 8 (§5 step 1): v2 + 2v3 = 1, so v3 = 0, v2 = 1, v1 = 5 and P0 has
+type **(5,1,0,8)** with no use of t4, t3 or the types of the other points. The normal form (§5), the 10 lex-min
+pencils (`pencilreps826.py 6 4 1 0`, 10 orbits of PGL(2,13) by Burnside and by union-find), Lemma R4 (12.4: t = l1 ∈
+{2,3,4}) and the 220 sets Z (§9) use only that type and minimality (§3: step 4 takes M1 a tangent at Q1). So the 6,600
+items (rep, t, Z), idx = ((rep − 1)·3 + pos(t))·220 + pos(Z), cover every minimal S of case 8-26 for every t4.
+
+**20.3 Encoding.** `gen826all.py` = `compute/c826_t48/gen826.py` with `--t4` optional; without it no t4 or t3
+cardinality constraint is added. For each item the CNF is a proper prefix of the c826_t48 CNF with `--t4 T --t3 144−3T`
+for T = 48, 47, 43, 39, 36 (`test826all.py`): a relaxation of every t4 sub-case, so UNSAT here implies UNSAT for each.
+
+**20.4 What was run and checked.** Actions run 47643074726 (24 chunks of 275 items): every item `s UNSATISFIABLE`
+(kissat 4.0.4) and drat-trim `s VERIFIED`; `accept826all.py` ACCEPTED (6,600 distinct indices, each with the (rep, t,
+Z) of the index map); `rehash826all.py` rebuilt all 6,600 CNFs from the repository, sha256/16 equal to the job logs.
+**20.5 What the closure rests on.** §§3, 5, 9, 12.4; `compute/c826_t48/NOTE.md` §1–§3 (the split, reviewed by agents)
+and `compute/c826_all/NOTE.md` §1 (the t4-free argument, reviewed by agents, programs, no human referee); the
+drat-trim verdicts in the CI job logs (proofs are not kept); the integrity of the logs.
+**20.6 Same type argument elsewhere.** It gives a unique P0 type whenever v2 + 2v3 = s − 1 − 3k ≤ 1: 9-29 gives (4,1,0,9),
+7 pencils, 4,620 items; 10-32 gives (3,1,0,10), 3 pencils, 1,980 items. Cost probes only (`compute/probe_929_1032/`).
