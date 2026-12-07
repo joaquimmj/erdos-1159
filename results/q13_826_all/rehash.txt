@@ -1,0 +1,2 @@
+items 6600, hash or label mismatches 0
+REHASH OK: all 6,600 CNF hashes rebuilt and equal
