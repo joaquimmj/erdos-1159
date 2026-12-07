@@ -67,5 +67,5 @@ comes from minimality, which the global case framework assumes (ENCODING.md §3,
 - Per item on Actions: solve mean 81.9 s (max 173), drat-trim mean 90.1 s (max 198).
 - With §1 (the split is exhaustive for every minimal cap-4 blocking set with |S| = 26 and k = 8, whatever t4) this
   **excludes case 8-26**. It re-proves t4 = 36 (previously exact search without DRAT) and t4 = 48 (../c826_t48) inside
-  one DRAT-checked computation. Reviewers of the split: §0 above (agents, programs; no human referee).
+  one DRAT-checked computation. Reviewers of the split: see the header of this note (agents, programs; no human referee).
 

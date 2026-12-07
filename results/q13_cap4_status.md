@@ -159,14 +159,17 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   no BB86; reviewed by two skeptic agents, not refuted). Actions run 47610916472: 24/24 chunks `275 unsat-verified,
   0 not started, 0 models`; all 6,600 items `s UNSATISFIABLE` + drat-trim `s VERIFIED` (solve <= 122 s, check <= 118 s);
   `python3 compute/c826_t48/accept826.py results/q13_826_t48/items_done.txt` -> ACCEPTED.
-  **Open in 8-26: t4 = 39..47.**
+  **Open in 8-26: t4 = 39..47** (closed on 2026-12-07 by compute/c826_all, below).
 - 7-26 t4 = 36: frame-D split `compute/c726_t36` (332,710 items, side constraints from tier 0 and the lemma-free
   level-2 certificate); calibration run 47623016251: 922/922 items UNSAT + VERIFIED (solve 38 s, check 59 s mean;
   `results/q13_726_t36/`). Full run (331,788 more items, ≈ 2,240 job-hours) not dispatched: awaits a decision.
 - 8-26, all t4 at once (`compute/c826_all`): the c826_t48 split does not depend on t4 (P0 of type (5,1,0,8) follows
   from v4(P0) = 8 alone); same 6,600 items without --t4/--t3/--v4min (a clause-prefix relaxation of every t4
   sub-case, test826all.py). Locally 8/8 items UNSAT + VERIFIED, ≈ 60 s solve each. Three skeptic agents (programs):
-  not refuted, minor fixes applied. Dispatched: run 47643074726 (chunks = 24). If accepted, 8-26 is closed.
+  not refuted, minor fixes applied. Run 47643074726 (chunks = 24): 25/25 jobs, all 6,600 items `s UNSATISFIABLE` + drat-trim
+  `s VERIFIED` (accept826all.py ACCEPTED), all 6,600 CNF hashes rebuilt and equal (rehash826all.py); solve mean 82 s,
+  check mean 90 s (`results/q13_826_all/`).
+- **8-26 closed** (2026-12-07, DRAT, every t4 at once: `compute/c826_all/NOTE.md` §1 and §4).
 - 9-29 and 10-32 with the same split (P0 of type (4,1,0,9), 7 lex-min pencils, 4,620 items; resp. (3,1,0,10), 3
   pencils, 1,980 items), no t4 constraint, local measurements 2026-12-06 (1 core, nice 10, not evidence):
   9-29 items 0, 2417, 4000 `s UNSATISFIABLE` with kissat in 825-1,340 s (cadical 2,085 s on item 2417);
