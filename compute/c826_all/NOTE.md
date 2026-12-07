@@ -1,6 +1,6 @@
 # q = 13, case 8-26, all t4 at once (k = 8, s = 26): same split as ../c826_t48, without the t4 sub-case (2026-12-06)
 
-Status: **prepared; dispatch per DISPATCH.md.** 6,600 SAT items, the split of `../c826_t48/NOTE.md` §2 unchanged, with every
+Status: **closed 2026-12-07: all 6,600 items UNSAT + DRAT-verified (Actions run 47643074726; §4).** 6,600 SAT items, the split of `../c826_t48/NOTE.md` §2 unchanged, with every
 constraint that depended on t4 removed (no `--t4`, no `--t3`, no `--v4min`). If all 6,600 items are `s UNSATISFIABLE`
 with drat-trim `s VERIFIED`, **case 8-26 is closed for every t4** (this would include t4 = 36, already excluded by
 tomography without DRAT, and t4 = 48, already excluded by ../c826_t48 with DRAT).
@@ -54,3 +54,18 @@ comes from minimality, which the global case framework assumes (ENCODING.md §3,
     TOOLS=<dir with kissat, drat-trim> bash compute/c826_all/run.sh 0 1     # items of todo.txt
     python3 compute/c826_all/accept826all.py <files with the ITEM lines>   # ACCEPTED iff 6,600/6,600 UNSAT + VERIFIED
 `reps.txt`, `pencilreps826.py`, `split826.py` are byte copies of ../c826_t48.
+
+## 4. Result (2026-12-07)
+- Actions run 47643074726 (`compute.yml`, name=c826_all, chunks=24, tools=yes): 25/25 jobs success; 24 lines
+  `summary chunk c: 275 unsat-verified, 0 not started, 0 models, of 275`.
+- 6,600 ITEM lines, one per idx 0..6599, every one `s UNSATISFIABLE` + drat-trim `s VERIFIED`, with the (rep, t, Z)
+  that run.sh derives: `python3 compute/c826_all/accept826all.py results/q13_826_all/items_done.txt` -> **ACCEPTED**
+  (`results/q13_826_all/acceptance.txt`).
+- CNF hashes: `rehash826all.py` rebuilds each of the 6,600 CNFs from the repository and compares sha256 (16 hex
+  digits) with the ITEM line: **6,600/6,600 equal** (`results/q13_826_all/rehash.txt`). So each verified proof refers to
+  the CNF this repository generates for that item.
+- Per item on Actions: solve mean 81.9 s (max 173), drat-trim mean 90.1 s (max 198).
+- With §1 (the split is exhaustive for every minimal cap-4 blocking set with |S| = 26 and k = 8, whatever t4) this
+  **excludes case 8-26**. It re-proves t4 = 36 (previously exact search without DRAT) and t4 = 48 (../c826_t48) inside
+  one DRAT-checked computation. Reviewers of the split: §0 above (agents, programs; no human referee).
+
