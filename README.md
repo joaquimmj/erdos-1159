@@ -55,8 +55,9 @@ instance from `gen_cnf.py`).
   ENCODING.md §19 (`results/q13_928/`).
 - PG(2,13), case 7-24 is excluded: t4 = 33, 35..38, 40 by level-2 certificates with Lemma T (t4 = 38 given the
   BB86 bound) and t4 = 39 by 18,480 DRAT-verified items (`compute/c724_t39`, `results/counting/c724_l2box/`).
-- PG(2,13), case 8-27 with t4 = 39 and case 8-26 with t4 = 36 are excluded by exact search (no DRAT); 8-26 with
-  t4 = 48 by 6,600 DRAT-verified items (`compute/c826_t48`).
+- PG(2,13), case 8-26 is excluded for every t4 at once: P0 has type (5,1,0,8), so one split of 6,600 SAT items
+  covers all t4; all DRAT-verified UNSAT, all CNF hashes rebuilt (`compute/c826_all`, `results/q13_826_all/`).
+- PG(2,13), case 8-27 with t4 = 39 is excluded by exact search (no DRAT).
 - PG(2,13), case 10-31: 1,820 of 1,980 Z-items DRAT-verified UNSAT so far (`results/q13_1031/`).
 - Detailed, dated log of every case: `results/q13_cap4_status.md`.
 - **State of the work and next steps: `paper/paper.pdf`, section "State of the work on 5 December 2026".**
