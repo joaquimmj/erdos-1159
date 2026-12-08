@@ -4,12 +4,15 @@
 # Item idx = ((rep-1)*3 + position of l1)*220 + index of Z in itertools.combinations(range(1,13),3).
 # Each item: gen826all.py (byte copy of ../c826_all) -> kissat (SOLVER=cadical possible) -> drat-trim.
 # usage (repo root): bash compute/c929_all/run.sh <chunk> <chunks>
-#   env PAR (4), SC solve s (3600), CC check s (7200), BUDGET s (9500: no item starts later; +SC+CC+tool build stays under the 355-min job limit), SOLVER (kissat)
+#   env PAR (4), SC solve s (3600), CC check s (7200), BUDGET s (9000: no item starts later; +SC+CC+tool build stays under the 355-min job limit), SOLVER (kissat)
 # Items: compute/c929_all/todo.txt if present (whitespace-separated indices or ranges a-b), else all; chunk = j % chunks.
 # One printed line per item (tab separated):
 #   ITEM idx rep l1 Z verdict drat solve_s check_s sha_cnf sha_proof    (or ITEM idx NOT-STARTED budget)
 D=compute/c929_all; chunk=$1; chunks=$2
-export PAR=${PAR:-4} SC=${SC:-3600} CC=${CC:-7200} BUDGET=${BUDGET:-9500} SOLVER=${SOLVER:-kissat} D
+export PAR=${PAR:-4} SC=${SC:-3600} CC=${CC:-7200} BUDGET=${BUDGET:-9000} SOLVER=${SOLVER:-kissat} D
+# record what produced the evidence: repo commit and tool versions (tools are built from upstream HEAD by compute.yml)
+echo "repo $(git rev-parse HEAD 2>/dev/null) gen826all $(sha256sum $D/gen826all.py | cut -c1-16) reps $(sha256sum $D/reps.txt | cut -c1-16)"
+for t in kissat drat-trim; do src=$(dirname "$(readlink -f $TOOLS/$t)"); echo "tool $t $(git -C "$src" rev-parse HEAD 2>/dev/null || echo '?') $($TOOLS/$t --version 2>/dev/null | head -1)"; done
 python3 - $chunk $chunks > /tmp/items.txt <<'PY'
 import sys, os
 ch, n = map(int, sys.argv[1:3]); D = os.environ['D']

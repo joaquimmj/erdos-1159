@@ -31,11 +31,15 @@ def cnf_hash(i):
 
 
 def main():
-    items = {}
+    items, dup = {}, []
     for line in open(sys.argv[1]):
         c = line.rstrip('\n').split('\t')
-        if len(c) == 11 and c[0] == 'ITEM':
-            items[int(c[1])] = c
+        # same lines as accept929all.py counts: UNSAT + VERIFIED only (timeouts / NOT-STARTED lines are ignored there too)
+        if len(c) == 11 and c[0] == 'ITEM' and c[5] == 's UNSATISFIABLE' and c[6] == 's VERIFIED':
+            i = int(c[1])
+            if i in items and items[i][9] != c[9]:
+                dup.append(i)
+            items[i] = c
     jobs = int(sys.argv[2]) if len(sys.argv) > 2 else os.cpu_count()
     bad = []
     with ThreadPoolExecutor(jobs) as ex:
@@ -46,6 +50,7 @@ def main():
                 bad.append((i, h, c and c[9]))
             if i % 500 == 0:
                 print(f'c {i}/{N}', file=sys.stderr, flush=True)
+    bad += [(i, 'duplicate verified line with a different CNF hash', '') for i in dup]
     print(f'items {N}, hash or label mismatches {len(bad)}')
     for b in bad[:20]:
         print('mismatch', *b)
