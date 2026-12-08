@@ -1,0 +1,38 @@
+# P0-type pruning of the all-t4 pencil split by counting (q = 13; branch explore/typeprune)
+
+## 1. What is pruned
+The all-t4 split of case (k, s) (`compute/allt4/`, ENCODING.md §20) takes P0 ∈ S with v4(P0) = k. Its type
+(v1, v2, v3, k) is in the list T(k, s) = {v1 + v2 + v3 = 14 − k, v2 + 2v3 = s − 1 − 3k, v1 ≥ 1}, and the split runs every
+type in T(k, s). Here we prove, for some cases, that a smaller list K' ⊆ T(k, s) suffices.
+
+## 2. The logical step
+**Claim.** Let U = T(k, s) \ K'. Suppose that for every spectrum t = (t1..t4) (t_i ≥ 0, Σ t_i = 183, Σ i t_i = 14s,
+Σ i(i−1) t_i = s(s−1), 4 t4 ≤ ks) there is an exact certificate that no minimal cap-4 blocking set S of case (k, s)
+with spectrum t has *all* its k-points (S-points on k four-secants) of a type in U. Then every minimal S of case (k, s)
+has a k-point P0 whose type is in K', and the items (type ∈ K', pencil, t, Z) of `mkcase.py` cover every such S.
+
+*Proof.* Let S be minimal of case (k, s) with spectrum t. Then t satisfies the three standard equations (ENCODING §1)
+and 4 t4 = Σ_{P∈S} v4(P) ≤ ks, so a certificate for t exists. S has a k-point (k is the maximum of v4 on S), and the type
+of each k-point lies in T(k, s) (the two point equations and v1 ≥ 1 by minimality, §3). If no k-point had a type in K',
+all would have types in U, contradicting the certificate. Choose P0 as a k-point with type in K'. The normal form
+(§5, §12.1–12.4) and the pencil/Z split (§9, §20) accept *any* S-point with v4 = k as P0 (no choice among k-points is
+used anywhere: 12.1 lists the admissible data, and P0 only needs f(P0) = k and a tangent), so the normal form of S is in
+an item with P0-type in K'. ∎
+
+What a certificate means: `verify_l2bbK.py` (stdlib, Fraction; a byte copy of `compute/l2cat/verify_l2bb.py`, the
+reviewed level-2 verifier, with one change: S-types with v4 = k are restricted to the file's `ktypes` = U) checks that
+level-1 (E0–E2 of results/counting/NOTE.md) has no integer solution in which every v4 = k type lies in U and some S-point
+has v4 = k, or that every such integer solution fails level 2. No lemma filters (LEMMAS off), no split files.
+`check_prune.py k s K'` enumerates the spectra itself (stdlib), requires one certificate per spectrum with ktypes = U
+and the right (k, s, t), and runs the verifier on each; it prints `PRUNING VERIFIED`.
+
+## 3. Pencils
+A pencil representative only says which slopes μ at P0 carry which line type; its multiset of line types is the P0
+type. The counting systems (level 1 and level 2) are invariant under PGL(3,13) and see a point only through its type
+(and at level 2 the multisets of types on lines), so they cannot distinguish two pencils of the same type: counting
+cannot prune pencil representatives beyond the type. (Not attempted further.)
+
+## 4. Files
+`l2bbK.py` (generator, diff to l2cat/l2bb.py: the KTYPES filter), `verify_l2bbK.py`, `run.py k s U [t4,..]`
+(generator + verifier per t4, writes `certs/<k>-<s>_<U>_t<t4>.json.gz` and a log line in `certs/<k>-<s>_<U>.txt`),
+`check_prune.py`, `explore1.py`/`explore2.py` (LP/MILP exploration of which subsets U are feasible; not evidence).
