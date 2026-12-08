@@ -1,0 +1,18 @@
+case 6-25: types [(2, 6, 0), (3, 4, 1), (4, 2, 2), (5, 0, 3)]; kept [(5, 0, 3)]; excluded-for-all-k-points U = [(2, 6, 0), (3, 4, 1), (4, 2, 2)]; 5 spectra (t4 = 33..37)
+PRUNING VERIFIED
+case 7-26: types [(3, 4, 0), (4, 2, 1), (5, 0, 2)]; kept [(4, 2, 1), (5, 0, 2)]; excluded-for-all-k-points U = [(3, 4, 0)]; 10 spectra (t4 = 36..45)
+PRUNING VERIFIED
+case 7-27: types [(2, 5, 0), (3, 3, 1), (4, 1, 2)]; kept [(3, 3, 1), (4, 1, 2)]; excluded-for-all-k-points U = [(2, 5, 0)]; 9 spectra (t4 = 39..47)
+PRUNING VERIFIED
+case 7-28: types [(1, 6, 0), (2, 4, 1), (3, 2, 2), (4, 0, 3)]; kept [(4, 0, 3)]; excluded-for-all-k-points U = [(1, 6, 0), (2, 4, 1), (3, 2, 2)]; 7 spectra (t4 = 43..49)
+PRUNING VERIFIED
+case 8-29: types [(2, 4, 0), (3, 2, 1), (4, 0, 2)]; kept [(3, 2, 1), (4, 0, 2)]; excluded-for-all-k-points U = [(2, 4, 0)]; 11 spectra (t4 = 48..58)
+PRUNING VERIFIED
+case 8-30: types [(1, 5, 0), (2, 3, 1), (3, 1, 2)]; kept [(3, 1, 2)]; excluded-for-all-k-points U = [(1, 5, 0), (2, 3, 1)]; 8 spectra (t4 = 53..60)
+PRUNING VERIFIED
+case 8-31: types [(1, 4, 1), (2, 2, 2), (3, 0, 3)]; kept [(3, 0, 3)]; excluded-for-all-k-points U = [(1, 4, 1), (2, 2, 2)]; 4 spectra (t4 = 59..62)
+PRUNING VERIFIED
+case 9-32: types [(1, 4, 0), (2, 2, 1), (3, 0, 2)]; kept [(3, 0, 2)]; excluded-for-all-k-points U = [(1, 4, 0), (2, 2, 1)]; 7 spectra (t4 = 66..72)
+PRUNING VERIFIED
+case 10-33: types [(2, 2, 0), (3, 0, 1)]; kept [(3, 0, 1)]; excluded-for-all-k-points U = [(2, 2, 0)]; 10 spectra (t4 = 73..82)
+PRUNING VERIFIED
