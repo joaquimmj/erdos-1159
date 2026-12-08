@@ -5,6 +5,8 @@
 \usepackage[margin=2.6cm]{geometry}
 \usepackage{booktabs}
 \usepackage{array}
+\newif\ifarxiv
+\ifdefined\ARXIV\arxivtrue\fi
 \usepackage{longtable}
 \usepackage{tabularx}
 \usepackage[hidelinks]{hyperref}
@@ -25,16 +27,30 @@
 \newcommand{\repo}{\url{https://github.com/joaquimmj/erdos-1159}}
 
 \title{Blocking sets of small line intersection in $\PG(2,11)$ and $\PG(2,13)$:\\
-counting certificates, symmetry, and SAT reductions with DRAT-checked cases\\[4pt]
-\large Working draft --- updated as computations finish}
+counting certificates, symmetry, and SAT reductions with DRAT-checked cases\ifarxiv\else\\[4pt]
+\large Working draft --- updated as computations finish\fi}
 \author{Joaquim Manji-Jung\\ Paris}
-\date{Version of 4 December 2026}
+\date{\ifarxiv December 2026\else Version of 4 December 2026\fi}
 
 \begin{document}
 \sloppy
 \maketitle
 
 \begin{abstract}
+\ifarxiv
+Erd\H{o}s problem \#1159 asks whether there is a constant $C$ such that every finite projective plane contains a
+set of points meeting every line in at least $1$ and at most $C$ points. For a plane $\Pi$ let $c(\Pi)$ be the least
+such $C$. The smallest Desarguesian plane for which $c$ is unknown is $\PG(2,13)$, where $c\in\{4,5\}$. We combine
+line-pair double-counting equations with exact Farkas certificates, two conditions from the polynomial method, SAT
+models whose unsatisfiable cases are checked with DRAT proofs, and exhaustive searches. We show that a minimal
+cap-$4$ blocking set of $\PG(2,13)$ has between $24$ and $34$ points, falls into one of $24$ explicit cases, and is
+invariant under no non-identity collineation; several of the $24$ cases are closed by DRAT-checked computation. We
+show that the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$, so Klein's configuration is optimal.
+For $q\in\{11,13,17,19\}$ no plane quartic over $\mathbb{F}_q$ without a line component blocks every line, which
+answers a question of Asgarli, Ghioca and Yip for $q=11,13,17$, and we bound the size of minimal cap-$4$ blocking
+sets of $\PG(2,17)$ and $\PG(2,19)$. Each result states whether it rests on an exact certificate, a DRAT-verified
+solver run or a proof by hand.
+\else
 Erdős problem \#1159 asks whether there is a constant $C$ such that every finite projective plane contains a set of
 points meeting every line in at least $1$ and at most $C$ points. For a plane $\Pi$ let $c(\Pi)$ be the least such $C$.
 In the sources we found (search log of 3 December 2026), the smallest Desarguesian plane for which $c$ is unknown
@@ -68,6 +84,7 @@ DRAT-checked items covering every $t_4$). \S\ref{sec:handoff} records the full s
 Each result states its status (exact certificate, DRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
 $c(\PG(2,13))$.
+\fi
 \end{abstract}
 
 \section{Introduction}
@@ -759,7 +776,7 @@ invariant under a collineation of prime order $\ge5$ (all $7$ such classes UNSAT
 independent encodings; \path{results/symmetric_q17_19_23/}); the $6$ classes of order $2$ and $3$ are open.
 \end{itemize}
 
-\section{State of the work on 5 December 2026 (hand-off)}\label{sec:handoff}
+\ifarxiv\section{Detailed state of the computations}\else\section{State of the work on 5 December 2026 (hand-off)}\fi\label{sec:handoff}
 This section is meant for whoever continues. All paths are relative to the repository~\cite{repo}; run identifiers are
 GitHub Actions runs of that repository (their logs hold the printed results; the artifact store is not used).
 \emph{Evidence standard throughout:} UNSAT only with \texttt{drat-trim s VERIFIED} (or an exact search by at least two
@@ -865,7 +882,7 @@ $\ge5$ closed; the job for orders $2$, $3$ (\path{compute/sym1719}, run 47461194
 pseudo-Boolean (VeriPB) confirmation of the $s\le20$ exclusions is in \path{results/independent_checks/pb_q11/}.
 \end{itemize}
 
-\subsection{Routes that did not work (do not repeat without a new idea)}
+\subsection{Routes that did not work\ifarxiv\else{} (do not repeat without a new idea)\fi}
 Whole-case SAT ($37$ cases, $16{,}200$\,s, no verdict); pseudo-Boolean solving (RoundingSat$+$SoPlex) at $q=13$ (no
 verdict at $s=24$, $10\times$ slower than CaDiCaL on search); level-$2$ counting alone (no $t_4$ excluded);
 integrality of level~$2$ (integer solutions exist); polynomial-method extensions (Bézout between two curves,
@@ -873,6 +890,7 @@ Stöhr--Voloch, Weil, subresultants: wrong direction or too weak); typed CNF for
 $6$-$24/36$ ($0/49$ items in $3{,}600$\,s); local search (\texttt{src/bs.c}) stalls at cost $4$ (best near-miss: $28$
 points missing $4$ lines, \path{results/q13_nearmiss/}); quartics and two conics (Theorem~\ref{thm:quartic}).
 
+\ifarxiv\else
 \subsection{Practical notes for the computations}
 \texttt{.github/workflows/compute.yml} runs \texttt{compute/<name>/run.sh <chunk> <chunks>} (inputs \texttt{name},
 \texttt{chunks}, \texttt{only}, \texttt{tools}); \texttt{p0batch.yml} runs the $q=11$ items (input \texttt{skip} to
@@ -891,6 +909,7 @@ tomography bounds as for $s=24$.
 \item $q=11$: finish $t=3,5,7,10$ of $(5,20)$ without lemmas. $q=17,19$: orders $2,3$ of the symmetric search.
 \end{enumerate}
 
+\fi
 \paragraph{What is not machine-checked.} The following steps are proofs by hand or rely on tests only:
 Lemmas~\ref{lem:std} and~\ref{lem:pairs}; the case definition and the bounds on $k$ (\S\ref{sec:prelim}); the
 proof for case $7$-$22$ (checked by reading); the normalisation (Lemma~\ref{lem:norm}) and the coverage of the
