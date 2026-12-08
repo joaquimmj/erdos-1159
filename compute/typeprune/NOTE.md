@@ -36,3 +36,31 @@ cannot prune pencil representatives beyond the type. (Not attempted further.)
 `l2bbK.py` (generator, diff to l2cat/l2bb.py: the KTYPES filter), `verify_l2bbK.py`, `run.py k s U [t4,..]`
 (generator + verifier per t4, writes `certs/<k>-<s>_<U>_t<t4>.json.gz` and a log line in `certs/<k>-<s>_<U>.txt`),
 `check_prune.py`, `explore1.py`/`explore2.py` (LP/MILP exploration of which subsets U are feasible; not evidence).
+
+## 5. Results (all level 1; `check_all.txt`: 9 × PRUNING VERIFIED)
+Every exclusion below is a level-1 certificate (Farkas leaves / bound propagation in the l2bb tree format), one per
+spectrum, checked by `verify_l2bbK.py`; `check_prune.py` re-enumerates the spectra. Items = reps × 660.
+
+| case | kept P0 types K' (reps) | excluded U | items before → after |
+|---|---|---|---|
+| 6-25 | (5,0,3):83 | (2,6,0),(3,4,1),(4,2,2) | 749,100 → 54,780 |
+| 7-26 | (4,2,1):170, (5,0,2):38 | (3,4,0) | 178,200 → 137,280 |
+| 7-27 | (3,3,1):222, (4,1,2):170 | (2,5,0) | 283,800 → 258,720 |
+| 7-28 | (4,0,3):62 | (1,6,0),(2,4,1),(3,2,2) | 386,760 → 40,920 |
+| 8-29 | (3,2,1):85, (4,0,2):29 | (2,4,0) | 94,380 → 75,240 |
+| 8-30 | (3,1,2):85 | (1,5,0),(2,3,1) | 118,800 → 56,100 |
+| 8-31 | (3,0,3):31 | (1,4,1),(2,2,2) | 141,240 → 20,460 |
+| 9-32 | (3,0,2):12 | (1,4,0),(2,2,1) | 32,340 → 7,920 |
+| 10-33 | (3,0,1):3 | (2,2,0) | 5,940 → 1,980 |
+| 7-25, 8-27, 8-28, 9-30, 9-31 | unchanged | — | 84,480; 25,740; 48,840; 12,540; 20,460 |
+
+Total over the 14 multi-type cases: 2,182,620 → 845,460 items.
+
+**Limits (screening, not evidence).** The level-1 choices are optimal for level 1 (`explore1.py`: K' must meet every
+minimal LP-feasible U; integer level 1, `explore2.py`, gives the same sets). Level 2 does not prune further: for every
+further candidate U a level-2 survivor (an integer level-1 type vector feasible for the level-2 LP) was found
+(`screen.py`, SCREEN=1): 7-25 U={(4,3,0)} t4=35 (full run: 356 survivors), U={(5,1,1)} t4=35; 7-26 U={(3,4,0),(4,2,1)}
+t4=43, U={(4,2,1)} t4=43,44,45; 7-27 U={(2,5,0),(3,3,1)} t4=40,41 (full runs: 1 and 21 survivors; t4=42 excluded),
+U={(2,5,0),(4,1,2)} t4=40; 8-29 U={(2,4,0),(3,2,1)} t4=56, U={(3,2,1)} t4=56; 8-27, 8-28, 9-30, 9-31: each single
+type has a survivor at the first L1-feasible t4. A t4-dependent split (add a t4 constraint to items of a type) or
+level-3 arguments would be needed to go further.
