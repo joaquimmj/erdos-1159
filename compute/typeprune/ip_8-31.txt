@@ -1,0 +1,3 @@
+8 31 t4 60 minimal IP-feasible U: [((3, 0, 3),)]
+8 31 t4 61 minimal IP-feasible U: [((3, 0, 3),)]
+8 31 t4 62 minimal IP-feasible U: [((2, 2, 2), (3, 0, 3))]
