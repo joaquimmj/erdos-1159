@@ -5,8 +5,10 @@
 \usepackage[margin=2.6cm]{geometry}
 \usepackage{booktabs}
 \usepackage{array}
-\usepackage{hyperref}
-\usepackage{url}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
 
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -25,7 +27,7 @@
 \title{Blocking sets of small line intersection in $\PG(2,11)$ and $\PG(2,13)$:\\
 counting certificates, symmetry, and SAT reductions with DRAT-checked cases\\[4pt]
 \large Working draft --- updated as computations finish}
-\author{Joaquim Manji Jung\\ Paris}
+\author{Joaquim Manji-Jung\\ Paris}
 \date{Version of 4 December 2026}
 
 \begin{document}
@@ -148,8 +150,8 @@ $\{19,20,21\}$~\cite{pw}.
 \end{enumerate}
 
 \paragraph{Status at this version.}
-\begin{center}
-\begin{tabular}{ll>{\raggedright\arraybackslash}p{5.6cm}}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}X@{}}
 \toprule
 item & result & evidence \\
 \midrule
@@ -162,7 +164,7 @@ Thm.~\ref{thm:q11} & (Q2): minimum is $21$ & computer-assisted: certificates (wi
 Thm.~\ref{thm:quartic} & no blocking quartic, $q=11,13,17,19$ & computer-assisted: exhaustive up to $\PGL(3,q)$, reduction by hand; two independent programs \\
 Thm.~\ref{thm:count1719} & $q=17$: $30\le|S|\le43$; $q=19$: $34\le|S|\le47$ & exact certificates (levels one and two) \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{center}
 
 \section{Preliminaries}\label{sec:prelim}
@@ -768,11 +770,14 @@ $\PG(2,11)$, \path{results/q11_cap4.txt}; the cap-$4$ sets of $\PG(2,7)$ in \pat
 \subsection{PG(2,13): the 24 cases, one by one}
 Cases are $k$-$s$ ($k=\max_{P\in S}v_4(P)$, $s=|S|$); the $t_4$ windows are those left by the certificates
 (\path{compute/l2cat/items.py}); for given $(s,t_4)$ the line spectrum is unique.
-\begin{center}\small
-\begin{tabular}{l>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{9.6cm}}
+{\small
+\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}p{10.4cm}@{}}
 \toprule
 case & $t_4$ window & state \\
 \midrule
+\endhead
+\bottomrule
+\endfoot
 $6$-$24$ & $35,36$ & \textbf{closed.} $t_4=35$: level-$2$ certificates with ``at most $4$ triple points on a $2$-secant''
 ($TMAX=4$). $t_4=36$: forces $\ge60$ outside points of type $(10,1,0,3)$ but $t_2=15$ and $TMAX=3$ give $\le45$; also
 level-$2$ certificates with $TMAX=3$ ($597/597$). $TMAX\le3$: Lemma T (by hand) + T6, T5, T4 below. Reviewed. \\
@@ -826,9 +831,7 @@ $9$-$32$, $10$-$32$ & $66$--$72$; $66$--$77$ & open. $10$-$32$: $\approx2.8\cdot
 $10$-$33$ & $74$--$82$ & open. \\
 $11$-$34$ & $82$--$84$ & tight; leaves of the $Z_m$ split take $66$--$330$\,s ($\approx7{,}500$ core-h); with R11
 $\approx3{,}300$. Earlier typed-CNF route for $t_4=82$ gave no verdict ($48$ items, $2{,}400$\,s). \\
-\bottomrule
-\end{tabular}
-\end{center}
+\end{longtable}}
 
 \subsection{Tools that worked, and where they are}
 \begin{itemize}
