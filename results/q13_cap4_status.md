@@ -275,3 +275,16 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   yet started were re-dispatched with it; all 15 open cases are now running or queued (runs 48297275457 for 8-27 with
   1.0; 48320935150..48321846345 with 1.2).
 - Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 9-28, 9-29, 10-31 (10 of 24).
+
+## 2026-12-09 (20:30 UTC): 8-27 and 11-34 closed by the xcc route
+- **8-27 closed.** Actions run 48297275457 (`compute/x827`, xccl 1.0, 24/24 chunks success): all 24,180 items kept by
+  D1 (1,560 of 25,740 dropped) `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 8 27 <logs> --drop d1`: verified 24,180/24,180, missing 0, bad 0, every CNF rebuilt by
+  dcnf.py with 0 sha mismatches, plan verified, **ACCEPTED** (`results/q13_827/acceptance_xcc.txt`, logs
+  `results/q13_827/xcc_48297275457/`).
+- **11-34 closed.** Actions run 48320935150 (`compute/x1134`, xccl 1.2, 100/100 chunks success): all 620 items kept by
+  D1 (40 of 660 dropped) `UNSAT`, both checkers VERIFIED, 0 other verdicts. `accept.py 11 34 <logs> --drop d1`:
+  verified 620/620, missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_1134/acceptance_xcc.txt`, logs
+  `results/q13_1134/xcc_48320935150/`).
+- Split argument for both: `compute/allt4q/NOTE.md` (coverage and the D1 paragraph) + `compute/xcc/NOTE.md` §2, §3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 11-34 (12 of 24).
