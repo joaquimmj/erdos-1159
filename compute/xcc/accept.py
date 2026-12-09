@@ -13,10 +13,14 @@
      with different data or CNF sha; malformed XITEM lines (including the 13-field lines of the unpatched-checker
      version, which must be re-run).  TIMEOUT / ERROR / CHECK-FAIL / NOT-STARTED lines are skipped (re-run them through
      todo.txt) and counted.
-usage: python3 compute/xcc/accept.py k s <log files> [--subset a-b,c,...] [--drop d1|d1m1|d1r11d|d1m1r11d]
+usage: python3 compute/xcc/accept.py k s <log files> [--subset a-b,c,...] [--drop d1|d1m1|d1r11d|d1m1r11d|d1o|d1or11d]
   --drop: the items dropped by compute/allt4q/dropd1.py (rule D1 = Lemma R8g + tangent count, m = max(1, 2p+1-s) with
   Blokhuis-Brouwer 1986, or m = 1 with 'm1'; R11d with 'r11d'; proofs in its docstring) need no XITEM line; the drop set
   is recomputed here from the rows. Every other idx must be verified as in (3).
+  --drop d1o / d1or11d: the drop set of rule D1o (compute/allt4q/dropd1o.py: D1 with the pinned per-t key table
+  compute/allt4q/d1o_keys.tsv in place of the lex order; R11d with 'r11d'), computed from dropd1o.py ALONE (one pinned
+  key, never unioned with the D1 drop set); the shas of dropd1o.py and of the key table are printed (dropd1o.py refuses
+  a key table whose sha differs from its pin). m = max(1, 2p+1-s) as for d1 (m = 1 for s >= 26).
   --subset: only the listed indices must be present (for tests); the verdict then reads 'ACCEPTED (SUBSET ...)' and does
   NOT close the case."""
 import hashlib, os, subprocess, sys
@@ -41,7 +45,7 @@ def main(argv):
     drop = None
     if '--drop' in argv:
         j = argv.index('--drop'); drop = argv[j + 1]; argv = argv[:j] + argv[j + 2:]
-        if drop not in ('d1', 'd1m1', 'd1r11d', 'd1m1r11d'): print('bad --drop'); return 1
+        if drop not in ('d1', 'd1m1', 'd1r11d', 'd1m1r11d', 'd1o', 'd1or11d'): print('bad --drop'); return 1
     k, s, files = argv[0], argv[1], argv[2:]
     case = f'{k}-{s}'
     _, src = plan(int(k), int(s)); planok = True
@@ -57,7 +61,16 @@ def main(argv):
     exp = [r[1:] for r in dcnf.rows(int(k), int(s))]
     N = len(exp); want = set(range(N)) if subset is None else subset
     ndrop = 0
-    if drop is not None:
+    if drop in ('d1o', 'd1or11d'):
+        sys.path.insert(0, os.path.join(D, '..', 'allt4q')); import dropd1o
+        rows = [[str(i)] + [str(x) for x in exp[i]] for i in range(N)]
+        dropped = {int(r[0]) for r, d1o, r11 in dropd1o.keep_rows(rows, int(s), r11d=drop == 'd1or11d') if d1o or r11}
+        ndrop = len(dropped & want); want = want - dropped
+        print(f'drop {drop}: {ndrop} items dropped by compute/allt4q/dropd1o.py alone (dropd1o sha '
+              f'{dropd1o.sha16(os.path.join(D, "..", "allt4q", "dropd1o.py"))}, key table d1o_keys.tsv sha '
+              f'{dropd1o.sha16(dropd1o.KEYS_PATH)}, m = {dropd1o.m_of(13, int(s))})'
+              + ('; uses Blokhuis-Brouwer 1986 since 2p+1-s >= 2' if dropd1o.m_of(13, int(s)) > 1 else ''))
+    elif drop is not None:
         sys.path.insert(0, os.path.join(D, '..', 'allt4q')); import dropd1
         rows = [[str(i)] + [str(x) for x in exp[i]] for i in range(N)]
         dropped = {int(r[0]) for r, d1, r11 in dropd1.keep_rows(rows, int(s), r11d='r11d' in drop, bb='m1' not in drop) if d1 or r11}

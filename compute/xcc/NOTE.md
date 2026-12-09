@@ -137,9 +137,11 @@ formula), on 8-26 #0, 9-29 #0, #2417, #4619 and one item each of 7-25, 8-27, 11-
   `compute/x<K><S>/run.sh` (compute.yml name `x<K><S>`), `../x929/` for 9-29.
 - `accept.py k s <logs> [--subset …]`: plan check, TOOLS lines of both pinned checkers, every idx UNSAT + `c VERIFIED`
   + `s VERIFIED` with the row's data, CNF sha rebuilt by dcnf.py; MODEL/RSOL/RELAXED-SAT/ANOMALY lines, conflicting
-  duplicates and 13-field lines (unpatched-checker version) rejected.
+  duplicates and 13-field lines (unpatched-checker version) rejected. `--drop d1|d1m1|d1r11d|d1m1r11d` (rule D1,
+  `../allt4q/dropd1.py`) or `--drop d1o|d1or11d` (rule D1o, `../allt4q/dropd1o.py` alone with its pinned key table, both
+  shas printed; run dirs `../y<KS>/`): the dropped items need no XITEM line.
 - `test_xcc.py [--skip-long]`: tests (0), (a)–(f) of its docstring; ALL TESTS PASSED (2026-12-09: 74 checks in full,
-  72 with --skip-long).
+  72 with --skip-long; with (g), accept.py --drop d1o on the 11-34 logs: 78 with --skip-long).
 
 ## 6. Measurements (this container: 4 cores shared with other jobs, load ≈ 10–13, nice 10)
 Smoke run with both checkers (`run_item.sh`, 2026-12-09; every line UNSAT, `c VERIFIED`, `s VERIFIED`, all guards met;
