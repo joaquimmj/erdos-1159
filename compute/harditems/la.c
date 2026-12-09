@@ -5,7 +5,10 @@
 // A failed literal l (propagation conflict) is printed as its own cube (path + l) and the search goes on with -l, so the
 // cubes always form a complete decision tree and their negations alone are UNSAT (cover-pure, ENCODING.md §13.1 (b)).
 // The cubes are a heuristic only: every run proves (a) each cube UNSAT with DRAT and (b) the cover (negated cubes UNSAT).
+// Input is parsed strictly: a malformed header or body (bad token, literal beyond nv, clause count != header) exits 2.
+// Candidates are clamped to min(NV, nv).  Output lines are "a <lits> 0"; "a 0" (the empty cube) only as the sole line.
 // usage: la <cnf> <depth> [NV]     build: gcc -O2 -o la la.c
+#define _GNU_SOURCE
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -69,28 +72,41 @@ static void node(int depth) {
   }
   (void)base;
 }
+static int fail(const char *m) { fprintf(stderr, "la: %s\n", m); exit(2); }
 int main(int argc, char **argv) {
   if (argc < 3) { fprintf(stderr, "usage: la cnf depth [NV]\n"); return 1; }
-  FILE *f = fopen(argv[1], "r"); if (!f) return 1;
+  FILE *f = fopen(argv[1], "r"); if (!f) fail("cannot open input");
   int depth = atoi(argv[2]); NVc = argc > 3 ? atoi(argv[3]) : 183;
-  char line[1 << 16]; int cap = 1 << 20, used = 0, c = 0;
-  while (fgets(line, sizeof line, f)) {
+  // header: comment lines ('c ...', any length) until the first 'p cnf nv nc' line; anything else is an error
+  char *line = NULL; size_t lcap = 0; ssize_t ln; int hdr = 0;
+  while ((ln = getline(&line, &lcap, f)) > 0) {
     if (line[0] == 'c') continue;
-    if (line[0] == 'p') { sscanf(line, "p cnf %d %d", &nv, &nc); break; }
+    if (sscanf(line, "p cnf %d %d", &nv, &nc) == 2 && nv > 0 && nc >= 0) { hdr = 1; break; }
+    fail("bad line before the p cnf header");
   }
+  free(line);
+  if (!hdr) fail("no p cnf header");
+  if (NVc > nv) NVc = nv;                       // candidates are variables 1..min(NV, nv)
+  int cap = 1 << 20, used = 0, c = 0, ncl = 0;  // ncl: clauses read (units included), must equal nc
   cls = malloc(cap * sizeof(int)); cstart = malloc((nc + 1) * sizeof(int)); clen = calloc(nc + 1, sizeof(int));
   watch = calloc(2 * nv + 2, sizeof(int *)); nwatch = calloc(2 * nv + 2, sizeof(int)); capw = calloc(2 * nv + 2, sizeof(int));
   val = calloc(nv + 1, sizeof(int)); trail = malloc((nv + 1) * sizeof(int));
   int lit, start = 0; cstart[0] = 0;
   int *unit = malloc((nc + 1) * sizeof(int)), nunit = 0;
-  while (fscanf(f, "%d", &lit) == 1) {
+  int r;
+  while ((r = fscanf(f, "%d", &lit)) == 1) {
+    if (lit > nv || lit < -nv) fail("literal out of range");
     if (used == cap) { cap *= 2; cls = realloc(cls, cap * sizeof(int)); }
     if (lit) { cls[used++] = lit; continue; }
+    if (++ncl > nc) fail("more clauses than the header says");
     int n = used - start;
-    if (n == 0) { fprintf(stderr, "empty clause\n"); return 1; }
+    if (n == 0) fail("empty clause");
     if (n == 1) { unit[nunit++] = cls[start]; used = start; continue; }
     cstart[c] = start; clen[c] = n; c++; start = used;
   }
+  if (r != EOF || !feof(f)) fail("unexpected token in the clause body");
+  if (used != start) fail("last clause not terminated by 0");
+  if (ncl != nc) fail("fewer clauses than the header says");
   nc = c;
   for (int i = 0; i < nc; i++) { addw(cls[cstart[i]], i); addw(cls[cstart[i] + 1], i); }
   for (int i = 0; i < nunit; i++) if (!assign(unit[i])) { fprintf(stderr, "c root conflict\n"); emit(); return 0; }
