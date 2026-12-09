@@ -115,7 +115,13 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   200 Z-items UNSAT-VERIFIED, same hash; total 1,220/1,980. Run 47613693738 (chunks 122-141): 20/20 chunks,
   200 Z-items UNSAT-VERIFIED, same hash; total 1,420/1,980. Run 47626723125 (chunks 142-161): 20/20 chunks,
   200 Z-items UNSAT-VERIFIED, same hash; total 1,620/1,980. Run 47655600049 (chunks 162-181): 20/20 chunks,
-  200 Z-items UNSAT-VERIFIED, same hash; total 1,820/1,980. Remaining: chunks 182-197 (160 Z-items), not dispatched.
+  200 Z-items UNSAT-VERIFIED, same hash; total 1,820/1,980. Remaining: chunks 182-197 (160 Z-items), run 48166230932
+  dispatched 2026-12-08.
+  Run 48166230932 (chunks 182-197): 17/17 jobs success, 16 chunk summaries `10 Z-items UNSAT-VERIFIED (all 220 leaves),
+  0 open, 0 SAT leaves`, gen_cube hash df71d9b2c88e2ca0 in all 16; 160 new Z-items, no overlap. Total 1,980/1,980.
+  **10-31 closed (2026-12-09)**: `check_base.py` (byte copy of compute/q13_9_28_lx/check_base.py; item.sh, items.py,
+  gen2.py identical to 9-28's): 1,980 verified lines, missing 0, extra 0, all 1,980 base CNF hashes rebuilt, 0
+  mismatches, ACCEPT (`results/q13_1031/acceptance.txt`). Split argument: ENCODING.md §19 (same as 9-28).
 - 7-24 t4 = 36..39 with the root bound x_(10,1,0,3) <= 3 t2 (T4; `compute/c724_l2box`, reviewer: agent, diff of one
   deduction (B4) against compute/l2T24): locally 39: 120 level-1 vectors, the same 11 survivors; 38: 2,820 vectors,
   1 survivor, verified, which violates BB86 (S-points with v1 = 1, 2), so 38 is excluded given BB86; 37: 30,114
@@ -177,3 +183,108 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   scratch script (CR not stripped; run.sh strips it). Projection for 9-29: ≈ 3,500 core-hours ≈ 900 job-hours
   (4 items per job) ≈ 2 days of the Actions queue. Not prepared, not dispatched: awaits a decision.
   10-32 items 0, 1500: no verdict within 1,800 s.
+
+## 2026-12-09 (night): pruning, cost probe, runs started
+- 10-31 closed (above). P0-type pruning and t4 plans (`compute/typeprune`, NOTE §2, §6; three verifier agents + one
+  re-run: confirmed) merged; pruned item lists: 2,185,260 → 848,100 items over the 16 open cases (`compute/allt4p`).
+- Cost probe (`compute/probe_allt4p/NOTE.md`): `--t4set` gives no speed-up; per-item times: s ≤ 26 cheap
+  (6-25 ~85 s, 7-25 54-111 s, 7-26 152-276 s), 7-27 and 8-27/8-28 0.2-1.3 ks, all sampled items of k ≥ 8 with s ≥ 29
+  (and 10-32, 10-33, 11-34) time out at 1,800 s.
+- `compute/allt4q` (kept types, frame-class lex-leader `--clsvec`, `--drop pt` from `compute/harditems`; review: three
+  agents, sound). Full runs dispatched: 9-29 (`compute/c929_q`, 4,620 items, run 48209388076, 120 chunks) and 6-25
+  (`compute/c625_q`, 54,780 items, run 48209403040, 240 chunks).
+- Lemma T at s = 25, 26 (agent study, scratch only): TMAX = 6 proved by hand at both sizes; with TMAX = 3 (not proved
+  to the DRAT standard) every open item of 6-25, 7-25, 7-26 still has exactly confirmed level-2 survivors, so the
+  counting route gives nothing there. Only TMAX = 2 (no 3-secant at s = 25 with 3 cube directions) would close 6-25
+  and 7-25 t4 = 35, 36; not proved, possibly false. The paper sentence "the natural next step" (Lemma T at s = 25, 26)
+  is superseded by this.
+- Constructive search (sibling session, branch explore/constructive): no cap-4 blocking set found; best cost 4;
+  ~50 random SAT items all UNSAT or timeout.
+- Correction to the runs above: the 6-25 allt4q run 48209403040 and the first 9-29 run 48209388076 were cancelled
+  (they would have queued ahead of T3); 9-29 re-dispatched as run 48210343286 (120 chunks, `compute/c929_q`).
+- 9-29 base calibration (`compute/c929_all`, kept-type-free all-t4 split, run 48169146180, before allt4q): 17 items
+  `s UNSATISFIABLE` + drat-trim `s VERIFIED`, mean 2,186 s solve + 3,010 s check per item; the other items of those
+  chunks NOT-STARTED (budget). Not evidence for a closure; it calibrates allt4q.
+
+## 2026-12-09 (morning): 6-25 closed by Lemma T with TMAX = 2
+- **T3** (`compute/lemmaT25`, README §2, RESULTS.md §1): three triple points on a line l with |S \ l| = 22 are
+  impossible for |S| ∈ {24, 25, 26}. 1,711 canonical frames (`canon3.txt`), Actions run 48210142728 (24 jobs, commit
+  4106b37): all 1,711 `UNSATISFIABLE` + drat-trim `s VERIFIED` (solve mean 51 s, check mean 42 s); `accept_t3.py`:
+  candidates 1711, verified 1711, missing 0, bad 0, cnf hash mismatches 0, **T3 ACCEPTED**
+  (`compute/lemmaT25/out/t3_actions_48210142728.txt`, `out/t3_acceptance.txt`). With Lemma T (README §1, by hand):
+  **TMAX = 2** on 2-secants (s = 24), 3-secants (s = 25) and 4-secants (s = 26).
+- Level 2 with TMAX = 2 (`itemg.py`, lemma-free, exact verifier; `results/counting/lemmaT25/`): 6-25 t4 = 33..37 and
+  7-25 t4 = 33..35 have no integer level-1 vector under the root bound x_(10,0,1,3) ≤ 2 t3; 7-25 t4 = 36: 2,848/2,848
+  level-2 certificates verified exactly (cert b022406a471302bb, regenerated by a reviewer with the same hash).
+- **6-25 closed** (every t4 of its window 33..37). **7-25: t4 = 33..36 excluded; open t4 = 37..43.**
+- Review: three reviewer agents (mathematics, code, level 2), all sound; orbit completeness of canon3 re-checked by an
+  independent brute force over 3,045,328 frames (`notes/workflow_2026-12-09/T3_review.md`). Cosmetic points (stale
+  docstrings, a vacuous assert, the l2bbTg provenance guard) are listed in RESULTS.md §2, §4.
+- Reproduction of all level-2 items with TMAX = 2 on Actions (6-25-33..37, 7-25-33..43, 7-26-36..45):
+  `compute/lemmaT25/l2act`, run 48218734753 (queued behind 9-29). 7-25-37..43 and 7-26 are also being run locally by
+  the lemmaT25 sibling session.
+- The c625_q split (54,780 items) is no longer needed.
+- Level 2 with TMAX = 2, further items (local; this session and the lemmaT25 sibling session, branch explore/lemmaT25):
+  **7-26 t4 = 36 excluded** (1 integer level-1 vector, 1 level-2 certificate verified exactly, cert 825b03d006989999;
+  `results/counting/lemmaT25/l2_T2_7-26-36.txt`), so the c726_t36 SAT split is no longer needed. Survivors: 7-25-43
+  1 of 630 (cert 504b38f86422e99a; its S-points have v1 ≥ 2, so BB86 does not exclude it), 7-25-42 1,998, 7-26-37
+  57; 7-25-37 level 1 too large. Open: 7-25 t4 = 37..43, 7-26 t4 = 37..45.
+
+## 2026-12-09, 08:00 UTC
+- 9-29 by the xcc route (branch `xccl-route`, compute/xcc/NOTE.md: xccl LRAT refutation of the direct CNF, checked by
+  lrat-check-strict and lrat-trim): run 48253101405 (`compute/x929`, 40 chunks, all 4,620 items) dispatched. The kissat
+  run 48210343286 (`compute/c929_q`) was cancelled after 21 of 120 jobs (420 items UNSAT + drat-trim s VERIFIED, kept as
+  a cross-check; not a closure).
+- D1 / R11d item filter (Lemma R8g, `compute/allt4q/dropd1.py`, branch `d1-drop`): two independent reviews sound;
+  solver-time saving from D1 only (−6.1 % for 9-29 and 8-27, −15.8 % for 7-25 with Blokhuis–Brouwer 1986). Not yet used.
+- l2act run 48218734753: jobs end "failure" only at the artifact upload (name with '/'); the ITEM lines are in the job logs.
+- 09:05 UTC. l2act Actions run 48218734753 (TMAX = 2, lemma-free level 2): every certificate hash equals the local one
+  for the 11 items with a local file (6-25-33..37, 7-25-33..36, 7-25-43, 7-26-36), so the 6-25 closure and the 7-25 /
+  7-26 exclusions are reproduced on Actions; new: 7-26-38 SURVIVORS (11,745 of 31,578). The 12 jobs still running
+  (7-25-37..41, 7-26-39..45) were cancelled to free runners. Lines: `results/counting/lemmaT25/actions_48218734753.txt`.
+- x929 (xcc route, run 48253101405): 7 of 40 chunks back, 695 items UNSAT with lrat-check-strict `c VERIFIED` and
+  lrat-trim `s VERIFIED`, 0 other verdicts; accept.py --subset on the first 231: CNF rebuilt, 0 mismatches. About 130 s
+  search (checkers in parallel) per item. Calibration runs (8 D1-kept items each, 5.5 h cap) queued for 7-25, 7-26,
+  8-27, 10-32, 10-33, 11-34 (runs 48258252694 .. 48258298862).
+- Lemma T2 (TMAX = 1) probe: would close 7-25 t4 = 37..43 and 7-26 t4 = 36, 37, not 7-26 t4 ≥ 38; 0 of 8 T2 frames
+  (of 26) decided in 900 CPU s by CaDiCaL or Kissat (≥ 1,500 core-h estimated): not pursued; 7-25 goes by the xcc route.
+
+## 2026-12-09 (noon): 9-29 closed by the xcc route
+- **9-29 closed.** Actions run 48253101405 (`compute/x929`, branch xccl-route merged into dev, 40/40 jobs success): all
+  4,620 items of `compute/allt4q/mkcaseq.py 9 29` (items.sha 149700b205897b43) `UNSAT`, lrat-check-strict `c VERIFIED`
+  and lrat-trim `s VERIFIED`, 0 other verdicts, 0 model lines. `python3 compute/xcc/accept.py 9 29 <logs>`:
+  verified 4,620/4,620, missing 0, bad 0, every CNF rebuilt by dcnf.py with 0 sha mismatches, **ACCEPTED**
+  (`results/q13_929/acceptance_xcc.txt`, logs `results/q13_929/xcc_48253101405/`). Split argument:
+  `compute/allt4q/NOTE.md` (coverage) + `compute/xcc/NOTE.md` §2 (the direct CNF is a relaxation of each item), §3
+  (checkers and guards). Mean per item on Actions: 130 s search, checks streamed in parallel.
+- Calibration of the xcc route on the other 15 open cases (8 D1-kept items each, runs 48258252694..48268154382,
+  `results/xcc_calibration/`): **120/120 items UNSAT, both checkers VERIFIED**. Mean time per item (s): 7-25 8, 7-26 22,
+  8-27 38, 8-28 94, 7-27 95, 7-28 154, 8-29 333, 9-30 350, 8-30 680, 9-31 1,280, 8-31 1,333, 10-32 1,339, 9-32 1,872,
+  10-33 2,482, 11-34 3,080. Estimated total for all 15 cases with D1: ≈ 48,000 runner-slot hours (≈ 600 h of wall time
+  on 20 four-core runners).
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 8-25, 8-26, 9-28, 9-29, 10-31 (9 of 24). Open: the 15 cases above.
+
+## 2026-12-09 (17:15 UTC): 7-25 closed by the xcc route; xccl 1.2; all 15 open cases running
+- **7-25 closed.** Actions run 48297263855 (`compute/x725`, xccl 1.0, 16/16 jobs success): all 71,168 items kept by
+  D1 (`compute/allt4q/dropd1.py 7 25`; 13,312 of 84,480 dropped, Lemma R8g with m = 2, using Blokhuis–Brouwer 1986)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts. `python3 compute/xcc/accept.py
+  7 25 <logs> --drop d1`: verified 71,168/71,168, missing 0, bad 0, every CNF rebuilt by dcnf.py with 0 sha mismatches,
+  plan verified, **ACCEPTED** (`results/q13_725/acceptance_xcc.txt`, logs `results/q13_725/xcc_48297263855/`). Split
+  argument: `compute/allt4q/NOTE.md` (coverage and the D1 paragraph) + `compute/xcc/NOTE.md` §2, §3.
+- xccl 1.2 (7c401a4, `compute/xcc/NOTE.md` §6): about 4.5x faster full checks, adversarially reviewed (GO). Runs not
+  yet started were re-dispatched with it; all 15 open cases are now running or queued (runs 48297275457 for 8-27 with
+  1.0; 48320935150..48321846345 with 1.2).
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 9-28, 9-29, 10-31 (10 of 24).
+
+## 2026-12-09 (20:30 UTC): 8-27 and 11-34 closed by the xcc route
+- **8-27 closed.** Actions run 48297275457 (`compute/x827`, xccl 1.0, 24/24 chunks success): all 24,180 items kept by
+  D1 (1,560 of 25,740 dropped) `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 8 27 <logs> --drop d1`: verified 24,180/24,180, missing 0, bad 0, every CNF rebuilt by
+  dcnf.py with 0 sha mismatches, plan verified, **ACCEPTED** (`results/q13_827/acceptance_xcc.txt`, logs
+  `results/q13_827/xcc_48297275457/`).
+- **11-34 closed.** Actions run 48320935150 (`compute/x1134`, xccl 1.2, 100/100 chunks success): all 620 items kept by
+  D1 (40 of 660 dropped) `UNSAT`, both checkers VERIFIED, 0 other verdicts. `accept.py 11 34 <logs> --drop d1`:
+  verified 620/620, missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_1134/acceptance_xcc.txt`, logs
+  `results/q13_1134/xcc_48320935150/`).
+- Split argument for both: `compute/allt4q/NOTE.md` (coverage and the D1 paragraph) + `compute/xcc/NOTE.md` §2, §3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 11-34 (12 of 24).

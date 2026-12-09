@@ -1,0 +1,2 @@
+T3: candidates 1711, verified 1711, missing 0, bad 0, cnf hash mismatches 0
+T3 ACCEPTED: all candidates UNSAT, DRAT-verified, CNF hashes rebuilt

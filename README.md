@@ -58,7 +58,11 @@ instance from `gen_cnf.py`).
 - PG(2,13), case 8-26 is excluded for every t4 at once: P0 has type (5,1,0,8), so one split of 6,600 SAT items
   covers all t4; all DRAT-verified UNSAT, all CNF hashes rebuilt (`compute/c826_all`, `results/q13_826_all/`).
 - PG(2,13), case 8-27 with t4 = 39 is excluded by exact search (no DRAT).
-- PG(2,13), case 10-31: 1,820 of 1,980 Z-items DRAT-verified UNSAT so far (`results/q13_1031/`).
+- PG(2,13), case 10-31 is excluded: 1,980 Z-items (435,600 leaves), all DRAT-verified UNSAT, all base CNF hashes
+  rebuilt (`compute/q13_10_31_lx`, `results/q13_1031/`).
+- PG(2,13), case 6-25 is excluded, and 7-25 with t4 = 33..36: a 3-secant (s = 25) carries at most 2 triple points
+  (Lemma T + T3: 1,711 frames, all DRAT-verified UNSAT, CNF hashes rebuilt), then lemma-free level-2 certificates
+  (`compute/lemmaT25/RESULTS.md`, `results/counting/lemmaT25/`).
 - Detailed, dated log of every case: `results/q13_cap4_status.md`.
 - **State of the work and next steps: `paper/paper.pdf`, section "State of the work on 5 December 2026".**
 - PG(2,13), case 6-24 is excluded and 7-24 with t4 = 33 is excluded: Lemma T on 2-secants with DRAT-checked
