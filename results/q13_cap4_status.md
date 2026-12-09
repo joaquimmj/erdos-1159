@@ -238,3 +238,13 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
 - D1 / R11d item filter (Lemma R8g, `compute/allt4q/dropd1.py`, branch `d1-drop`): two independent reviews sound;
   solver-time saving from D1 only (−6.1 % for 9-29 and 8-27, −15.8 % for 7-25 with Blokhuis–Brouwer 1986). Not yet used.
 - l2act run 48218734753: jobs end "failure" only at the artifact upload (name with '/'); the ITEM lines are in the job logs.
+- 09:05 UTC. l2act Actions run 48218734753 (TMAX = 2, lemma-free level 2): every certificate hash equals the local one
+  for the 11 items with a local file (6-25-33..37, 7-25-33..36, 7-25-43, 7-26-36), so the 6-25 closure and the 7-25 /
+  7-26 exclusions are reproduced on Actions; new: 7-26-38 SURVIVORS (11,745 of 31,578). The 12 jobs still running
+  (7-25-37..41, 7-26-39..45) were cancelled to free runners. Lines: `results/counting/lemmaT25/actions_48218734753.txt`.
+- x929 (xcc route, run 48253101405): 7 of 40 chunks back, 695 items UNSAT with lrat-check-strict `c VERIFIED` and
+  lrat-trim `s VERIFIED`, 0 other verdicts; accept.py --subset on the first 231: CNF rebuilt, 0 mismatches. About 130 s
+  search (checkers in parallel) per item. Calibration runs (8 D1-kept items each, 5.5 h cap) queued for 7-25, 7-26,
+  8-27, 10-32, 10-33, 11-34 (runs 48258252694 .. 48258298862).
+- Lemma T2 (TMAX = 1) probe: would close 7-25 t4 = 37..43 and 7-26 t4 = 36, 37, not 7-26 t4 ≥ 38; 0 of 8 T2 frames
+  (of 26) decided in 900 CPU s by CaDiCaL or Kissat (≥ 1,500 core-h estimated): not pursued; 7-25 goes by the xcc route.
