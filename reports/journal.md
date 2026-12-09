@@ -1,0 +1,28 @@
+# Journal
+
+## 2026-12-09 (23:00 UTC)
+
+PG(2,13), cap 4. 13 of 24 cases are closed (6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 10-32,
+11-34; `results/q13_cap4_status.md`). 11 are open.
+
+Open cases, cheapest first. Items are the D1o+R11d-kept items (`compute/y<KS>/todo.txt`). Cost is the estimate from
+120 calibration items with xccl 1.2 (CPU-h); xccl 1.3 uses about 0.6 of that, and D1o keeps about 0.75 of the items.
+
+| order | case | items | est. CPU-h (1.2, D1 items) | run (xccl 1.3, dispatched 22:58 UTC) |
+|---|---|---|---|---|
+| 1 | 7-26 | 95,440 | 165 | 48425434935 |
+| 2 | 9-30 | 8,620 | 239 | 48425447829 |
+| 3 | 8-28 | 33,920 | 251 | 48425459836 |
+| 4 | 10-33 | 1,380 | 253 | 48425474078 |
+| 5 | 7-28 | 28,280 | 325 | 48425487538 |
+| 6 | 9-32 | 5,520 | 765 | 48425500294 |
+| 7 | 7-27 | 179,960 | 1,242 | 48425514246 |
+| 8 | 9-31 | 14,260 | 1,281 | 48425527450 |
+| 9 | 8-29 | 52,080 | 1,291 | 48425540705 |
+| 10 | 8-31 | 14,140 | 1,406 | 48425553111 |
+| 11 | 8-30 | 39,100 | 1,967 | 48425567189 |
+
+7-27 has the most items, but its items are cheap; 8-30 is the most expensive case.
+Solver for every run: xccl 1.3 (`compute/xcc/xccl.c`, sha16 in each log's TOOLS line), flags as in
+`compute/xcc/run_item.sh`, deterministic (no seed). Every UNSAT carries an LRAT proof checked by lrat-check-strict and
+lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
