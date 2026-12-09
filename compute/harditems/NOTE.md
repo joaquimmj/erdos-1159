@@ -116,3 +116,13 @@ item CNF, so every model of the item CNF is a model of it: UNSAT of the relaxed 
   UNSAT + VERIFIED, an independent pure cover check (DPLL on the leaf cubes), CNF rehash of sampled items and leaves.
   Tested on the real run of 11-34 idx 440 (accepted for that item) and three tamperings (a leaf verdict, a deleted leaf,
   a deleted leaf with the digest recomputed: rejected by digest, digest, cover).
+- Review (2026-12-09, workflow: 3 reviews + verdict) and fixes A1-A7: the CnC logic is sound, acceptance was not.
+  Now: la parses DIMACS strictly and clamps the candidates to nv; cnc_item.sh parses la output strictly ("a 0" = the
+  empty cube, any other malformed line: item OPEN), uses an explicit split flag, cubes the item after any whole-item
+  result that is not UNSAT + VERIFIED, keeps a SAT leaf's model (verdict SAT), runs the cover under `timeout $CCC` and
+  logs its sha256; run_cnc.sh deduplicates todo.txt, uses per-item `mktemp -d` dirs, always rebuilds la (binary hash
+  in the header), checks the index map against `$D/items.sha` and `../allt4q/mkcaseq.py`, and PRINTS every leaf row
+  (`LEAF idx <row>`) before the item's ITEM line, one block per item under flock (job logs are collectable, artifacts
+  are not); ITEM lines now have 17 fields with the case and full sha256 hashes. `accept_cnc.py` reads only the old
+  format (14-field ITEM lines + leaf files) and is not evidence for a closure; 9-29 is accepted by
+  `../c929_cnc/accept929.py` (both c929_q and c929_cnc logs, full item and leaf rehash, `../c929_cnc/NOTE.md`).

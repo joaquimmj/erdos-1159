@@ -6,6 +6,8 @@ sha256/16 of the leaf log = the ITEM digest; every leaf line `s UNSATISFIABLE` +
 drat-trim cover run, that the leaf cubes cover the whole space (a DPLL on the negated cubes, pure; ENCODING.md §13.1 (b)).
 With --rehash n it rebuilds the item CNF of n sampled items (genh.py with the run flags) and compares sha256/16, and
 the leaf CNF (item CNF + unit clauses of the cube, header recomputed) of one sampled leaf per such item.
+NOTE: reads the format of run_cnc.sh before the 2026-12-09 review fixes only (14-field ITEM lines, leaf files); it samples
+the rehash and is not evidence for a closure. Case 9-29: compute/c929_cnc/accept929.py (reads the job logs, full rehash).
 usage: python3 compute/harditems/accept_cnc.py K S NREP <files with ITEM lines> [--leaves DIR] [--rehash n] [--flags "..."]"""
 import sys, os, itertools, hashlib, random, subprocess
 a = sys.argv[1:]
