@@ -248,3 +248,18 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   8-27, 10-32, 10-33, 11-34 (runs 48258252694 .. 48258298862).
 - Lemma T2 (TMAX = 1) probe: would close 7-25 t4 = 37..43 and 7-26 t4 = 36, 37, not 7-26 t4 ≥ 38; 0 of 8 T2 frames
   (of 26) decided in 900 CPU s by CaDiCaL or Kissat (≥ 1,500 core-h estimated): not pursued; 7-25 goes by the xcc route.
+
+## 2026-12-09 (noon): 9-29 closed by the xcc route
+- **9-29 closed.** Actions run 48253101405 (`compute/x929`, branch xccl-route merged into dev, 40/40 jobs success): all
+  4,620 items of `compute/allt4q/mkcaseq.py 9 29` (items.sha 149700b205897b43) `UNSAT`, lrat-check-strict `c VERIFIED`
+  and lrat-trim `s VERIFIED`, 0 other verdicts, 0 model lines. `python3 compute/xcc/accept.py 9 29 <logs>`:
+  verified 4,620/4,620, missing 0, bad 0, every CNF rebuilt by dcnf.py with 0 sha mismatches, **ACCEPTED**
+  (`results/q13_929/acceptance_xcc.txt`, logs `results/q13_929/xcc_48253101405/`). Split argument:
+  `compute/allt4q/NOTE.md` (coverage) + `compute/xcc/NOTE.md` §2 (the direct CNF is a relaxation of each item), §3
+  (checkers and guards). Mean per item on Actions: 130 s search, checks streamed in parallel.
+- Calibration of the xcc route on the other 15 open cases (8 D1-kept items each, runs 48258252694..48268154382,
+  `results/xcc_calibration/`): **120/120 items UNSAT, both checkers VERIFIED**. Mean time per item (s): 7-25 8, 7-26 22,
+  8-27 38, 8-28 94, 7-27 95, 7-28 154, 8-29 333, 9-30 350, 8-30 680, 9-31 1,280, 8-31 1,333, 10-32 1,339, 9-32 1,872,
+  10-33 2,482, 11-34 3,080. Estimated total for all 15 cases with D1: ≈ 48,000 runner-slot hours (≈ 600 h of wall time
+  on 20 four-core runners).
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 8-25, 8-26, 9-28, 9-29, 10-31 (9 of 24). Open: the 15 cases above.
