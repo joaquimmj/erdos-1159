@@ -183,3 +183,20 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   scratch script (CR not stripped; run.sh strips it). Projection for 9-29: ≈ 3,500 core-hours ≈ 900 job-hours
   (4 items per job) ≈ 2 days of the Actions queue. Not prepared, not dispatched: awaits a decision.
   10-32 items 0, 1500: no verdict within 1,800 s.
+
+## 2026-12-09 (night): pruning, cost probe, runs started
+- 10-31 closed (above). P0-type pruning and t4 plans (`compute/typeprune`, NOTE §2, §6; three verifier agents + one
+  re-run: confirmed) merged; pruned item lists: 2,185,260 → 848,100 items over the 16 open cases (`compute/allt4p`).
+- Cost probe (`compute/probe_allt4p/NOTE.md`): `--t4set` gives no speed-up; per-item times: s ≤ 26 cheap
+  (6-25 ~85 s, 7-25 54-111 s, 7-26 152-276 s), 7-27 and 8-27/8-28 0.2-1.3 ks, all sampled items of k ≥ 8 with s ≥ 29
+  (and 10-32, 10-33, 11-34) time out at 1,800 s.
+- `compute/allt4q` (kept types, frame-class lex-leader `--clsvec`, `--drop pt` from `compute/harditems`; review: three
+  agents, sound). Full runs dispatched: 9-29 (`compute/c929_q`, 4,620 items, run 48209388076, 120 chunks) and 6-25
+  (`compute/c625_q`, 54,780 items, run 48209403040, 240 chunks).
+- Lemma T at s = 25, 26 (agent study, scratch only): TMAX = 6 proved by hand at both sizes; with TMAX = 3 (not proved
+  to the DRAT standard) every open item of 6-25, 7-25, 7-26 still has exactly confirmed level-2 survivors, so the
+  counting route gives nothing there. Only TMAX = 2 (no 3-secant at s = 25 with 3 cube directions) would close 6-25
+  and 7-25 t4 = 35, 36; not proved, possibly false. The paper sentence "the natural next step" (Lemma T at s = 25, 26)
+  is superseded by this.
+- Constructive search (sibling session, branch explore/constructive): no cap-4 blocking set found; best cost 4;
+  ~50 random SAT items all UNSAT or timeout.
