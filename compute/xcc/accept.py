@@ -13,10 +13,13 @@
      with different data or CNF sha; malformed XITEM lines (including the 13-field lines of the unpatched-checker
      version, which must be re-run).  TIMEOUT / ERROR / CHECK-FAIL / NOT-STARTED lines are skipped (re-run them through
      todo.txt) and counted.
-usage: python3 compute/xcc/accept.py k s <log files> [--subset a-b,c,...]
+usage: python3 compute/xcc/accept.py k s <log files> [--subset a-b,c,...] [--drop d1|d1m1|d1r11d|d1m1r11d]
+  --drop: the items dropped by compute/allt4q/dropd1.py (rule D1 = Lemma R8g + tangent count, m = max(1, 2p+1-s) with
+  Blokhuis-Brouwer 1986, or m = 1 with 'm1'; R11d with 'r11d'; proofs in its docstring) need no XITEM line; the drop set
+  is recomputed here from the rows. Every other idx must be verified as in (3).
   --subset: only the listed indices must be present (for tests); the verdict then reads 'ACCEPTED (SUBSET ...)' and does
   NOT close the case."""
-import os, subprocess, sys
+import hashlib, os, subprocess, sys
 D = os.path.dirname(os.path.abspath(__file__)); TP = os.path.join(D, '..', 'typeprune')
 sys.path.insert(0, D); sys.path.insert(0, os.path.join(D, '..', 'allt4p'))
 import dcnf
@@ -35,6 +38,10 @@ def main(argv):
         subset = set()
         for t in spec.split(','):
             a, _, b = t.partition('-'); subset |= set(range(int(a), int(b or a) + 1))
+    drop = None
+    if '--drop' in argv:
+        j = argv.index('--drop'); drop = argv[j + 1]; argv = argv[:j] + argv[j + 2:]
+        if drop not in ('d1', 'd1m1', 'd1r11d', 'd1m1r11d'): print('bad --drop'); return 1
     k, s, files = argv[0], argv[1], argv[2:]
     case = f'{k}-{s}'
     _, src = plan(int(k), int(s)); planok = True
@@ -45,11 +52,19 @@ def main(argv):
         print('plan:', out[0] if out else 'no output')
     else:
         print('plan: none (all P0 types kept)')
-    import hashlib
     DCNF16 = hashlib.sha256(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dcnf.py'), 'rb').read()).hexdigest()[:16]
     RUNITEM16 = hashlib.sha256(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'run_item.sh'), 'rb').read()).hexdigest()[:16]
     exp = [r[1:] for r in dcnf.rows(int(k), int(s))]
     N = len(exp); want = set(range(N)) if subset is None else subset
+    ndrop = 0
+    if drop is not None:
+        sys.path.insert(0, os.path.join(D, '..', 'allt4q')); import dropd1
+        rows = [[str(i)] + [str(x) for x in exp[i]] for i in range(N)]
+        dropped = {int(r[0]) for r, d1, r11 in dropd1.keep_rows(rows, int(s), r11d='r11d' in drop, bb='m1' not in drop) if d1 or r11}
+        ndrop = len(dropped & want); want = want - dropped
+        print(f'drop {drop}: {ndrop} items dropped by compute/allt4q/dropd1.py (dropd1 sha '
+              f'{hashlib.sha256(open(os.path.join(D, "..", "allt4q", "dropd1.py"), "rb").read()).hexdigest()[:16]})'
+              + ('' if 'm1' in drop else '; uses Blokhuis-Brouwer 1986 when 2p+1-s >= 2'))
     seen, bad, skipped = {}, [], {}
     for f in files:
         lines = open(f).read().split('\n')
@@ -98,6 +113,7 @@ def main(argv):
     if miss: print('first missing', miss[:10])
     if not ok: print('NOT ACCEPTED')
     elif subset is not None: print(f'ACCEPTED (SUBSET of {len(want)} indices; not a case closure): all UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt')
+    elif drop is not None: print(f'ACCEPTED: all {len(want):,} items kept by --drop {drop} ({ndrop:,} of {N:,} dropped) UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt by dcnf.py')
     else: print(f'ACCEPTED: all {N:,} items UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt by dcnf.py')
     return 0 if ok else 1
 
