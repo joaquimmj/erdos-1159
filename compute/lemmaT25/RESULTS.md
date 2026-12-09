@@ -33,6 +33,6 @@ Not run: 7-25-38, 7-25-39 (root LP min of x_triple 25, 20 vs box 38, 32: level 1
 
 **With T3 (now computed and DRAT-verified):** case **6-25 is closed** (t4 = 35, 36, 37); **7-25 t4 = 35, 36 and 7-26 t4 = 36
 excluded**; 7-25 reduced to t4 = 37..43, 7-26 to t4 = 37..45. These exclusions rest on Lemma T (by hand), T3 (DRAT) and
-the exact level-2 certificates; certificates are local (not committed, regenerate with `TMAX=2 python3 itemg.py k-s-t4`),
+the exact level-2 certificates; certificates: `results/counting/lemmaT25/certs/*.json.gz` (check: `gunzip -c f.json.gz > c.json; TMAX=2 python3 verify_l2bbTg.py c.json`),
 the item lines with certificate hashes are in `results/counting/lemmaT25/l2_T2_*.txt`. Not yet independently reviewed. Independent context: `compute/l2box2526` (dev) found
 that TMAX = 3 excludes no item at s = 25, 26, consistent with the 6-25-35 TMAX = 3 row above.
