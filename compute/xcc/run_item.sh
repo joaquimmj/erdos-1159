@@ -27,13 +27,14 @@ if ! python3 compute/xcc/dcnf.py --p $P $K $S "$ty" "$M" "$T" "$B2" "$B3" "$t" "
   out ERROR-dcnf - - - - 0 0; cat $w/d.err >&2; rm -rf $w; exit 1
 fi
 h=$(sha256sum $w/c.cnf | cut -c1-16)
+chmod a-w $w/c.cnf; cp $w/c.cnf $w/x.cnf
 mkfifo $w/p2
 a=$(date +%s.%N)
 timeout -k 30 $XC bash -c '
   w=$1; XCCL=$2; LRAT=$3; TRIM=$4
   { "$TRIM" --rup -S --no-trim -q "$w/c.cnf" "$w/p2" > "$w/t.out" 2>&1; echo $? > "$w/t.rc"; date +%s.%N > "$w/t.end"; } &
   tp=$!
-  { "$XCCL" "$w/c.cnf" 2> "$w/x.err"; echo $? > "$w/x.rc"; date +%s.%N > "$w/x.end"; } | tee "$w/p2" |
+  { "$XCCL" "$w/x.cnf" 2> "$w/x.err"; echo $? > "$w/x.rc"; date +%s.%N > "$w/x.end"; } | tee "$w/p2" |
     { "$LRAT" "$w/c.cnf" > "$w/l.out" 2>&1; echo $? > "$w/l.rc"; date +%s.%N > "$w/l.end"; }
   wait $tp' _ $w "$XCCL" "$LRAT" "$TRIM"
 trc=$?
@@ -49,12 +50,14 @@ xok=0; grep -q 'CNF matches the canonical CNF' $w/x.err 2>/dev/null && grep -q '
 ncl=$(grep -m1 '^p cnf' $w/c.cnf | awk '{print $4}')
 added=$(grep -oE 'Added clauses = [0-9]+' $w/l.out 2>/dev/null | grep -oE '[0-9]+$'); added=${added:--}
 deleted=$(grep -oE 'Deleted clauses = [0-9]+' $w/l.out 2>/dev/null | grep -oE '[0-9]+$'); deleted=${deleted:--}
+h2=$(sha256sum $w/c.cnf | cut -c1-16)
 cnt=0
 if [ "$nodes" != - ] && [ "$added" != - ] && [ "$deleted" != - ] && [ $((added - ncl)) = "$nodes" ] && [ "$deleted" = $((nodes - 1)) ]; then cnt=1; fi
 if [ "$trc" = 124 ] || [ "$trc" = 137 ]; then v=TIMEOUT
 elif [ "$xrc" = 4 ]; then v=RELAXED-SAT
 elif [ "$xrc" != 0 ]; then
   if [ "$lv" = "c VERIFIED" ] || [ "$tv" = "s VERIFIED" ]; then v=ANOMALY-xccl$xrc; else v=ERROR-xccl$xrc; fi
+elif [ "$h2" != "$h" ]; then v=CHECK-FAIL-cnf-changed
 elif [ $xok != 1 ]; then v=CHECK-FAIL-xccl-stderr
 elif [ "$lrc" != 0 ] || [ "$nlv" != 1 ] || [ "$lbad" != 0 ] || [ "$lv" != "c VERIFIED" ]; then v=CHECK-FAIL-lrat-check
 elif [ "$mrc" != 20 ] || [ "$tv" != "s VERIFIED" ]; then v=CHECK-FAIL-lrat-trim
@@ -79,5 +82,5 @@ fi
 grep -v '^RELAXED-SAT SOL' $w/x.err | grep -v 'nodes\|matches the canonical' | sed "s/^/XERR\t$case\t$i\t/" | head -5
 [ "$v" != UNSAT ] && grep -m3 -iE 'STRICT|failed|ERROR|NOT VERIFIED' $w/l.out | sed "s/^/XERR\t$case\t$i\tlrat-check: /"
 [ "$v" != UNSAT ] && grep -m2 -vE '^s VERIFIED$' $w/t.out | sed "s/^/XERR\t$case\t$i\tlrat-trim: /"
-[ "$KEEP" = 1 ] && echo "KEPT $w" >&2 || rm -rf $w
+[ "$KEEP" = 1 ] && echo "KEPT $w" >&2 || { chmod -R u+w $w; rm -rf $w; }
 exit 0

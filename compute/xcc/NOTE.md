@@ -98,6 +98,12 @@ proof is checked against the file built by dcnf.py. The CNF is bound by its sha:
 acceptance, guarantees they read the same formula. Clause ids are C `int` in lrat-check: xccl aborts (exit 6) past
 2·10⁹ ids.
 
+**Input isolation (final review, F1).** run_item.sh hashes c.cnf, makes it read-only, gives xccl a private copy x.cnf, lets
+the two checkers read c.cnf, and re-hashes c.cnf after the run (CHECK-FAIL-cnf-changed otherwise). So xccl is untrusted for its
+proof and cannot alter the CNF the checkers read without being detected. accept.py also requires each log's
+`TOOLS dcnf <sha> run_item <sha>` line to equal the current files (F2). Logs are collected with `collect.sh <run> <dir>`,
+which strips GitHub's timestamp prefixes (F3).
+
 ## 4. Design: which CNF the checkers read
 `run_item.sh`: `dcnf.py` writes `c.cnf` from the item row; its sha256/16 is logged; `xccl c.cnf | tee fifo |
 lrat-check-strict c.cnf` and `lrat-trim … c.cnf fifo`.

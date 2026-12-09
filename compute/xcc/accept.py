@@ -45,6 +45,9 @@ def main(argv):
         print('plan:', out[0] if out else 'no output')
     else:
         print('plan: none (all P0 types kept)')
+    import hashlib
+    DCNF16 = hashlib.sha256(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dcnf.py'), 'rb').read()).hexdigest()[:16]
+    RUNITEM16 = hashlib.sha256(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'run_item.sh'), 'rb').read()).hexdigest()[:16]
     exp = [r[1:] for r in dcnf.rows(int(k), int(s))]
     N = len(exp); want = set(range(N)) if subset is None else subset
     seen, bad, skipped = {}, [], {}
@@ -56,6 +59,8 @@ def main(argv):
             bad.append(f'{f}: no TOOLS line of the pinned lrat-check-strict')
         if has_x and ['TOOLS', 'lrat-trim', CADICAL_PIN, 'src', TRIM_SRC16, 'bin'] not in tl:
             bad.append(f'{f}: no TOOLS line of the pinned lrat-trim')
+        if has_x and ['TOOLS', 'dcnf', DCNF16, 'run_item', RUNITEM16] not in [t[:5] for t in tl]:
+            bad.append(f'{f}: no TOOLS line with the current dcnf.py / run_item.sh shas')
         for ln in lines:
             c = ln.split('\t')
             if c[0] in ('MODEL', 'RSOL', 'RSOL-VERIFY') and len(c) > 1 and c[1] == case:
