@@ -229,3 +229,12 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   `results/counting/lemmaT25/l2_T2_7-26-36.txt`), so the c726_t36 SAT split is no longer needed. Survivors: 7-25-43
   1 of 630 (cert 504b38f86422e99a; its S-points have v1 ≥ 2, so BB86 does not exclude it), 7-25-42 1,998, 7-26-37
   57; 7-25-37 level 1 too large. Open: 7-25 t4 = 37..43, 7-26 t4 = 37..45.
+
+## 2026-12-09, 08:00 UTC
+- 9-29 by the xcc route (branch `xccl-route`, compute/xcc/NOTE.md: xccl LRAT refutation of the direct CNF, checked by
+  lrat-check-strict and lrat-trim): run 48253101405 (`compute/x929`, 40 chunks, all 4,620 items) dispatched. The kissat
+  run 48210343286 (`compute/c929_q`) was cancelled after 21 of 120 jobs (420 items UNSAT + drat-trim s VERIFIED, kept as
+  a cross-check; not a closure).
+- D1 / R11d item filter (Lemma R8g, `compute/allt4q/dropd1.py`, branch `d1-drop`): two independent reviews sound;
+  solver-time saving from D1 only (−6.1 % for 9-29 and 8-27, −15.8 % for 7-25 with Blokhuis–Brouwer 1986). Not yet used.
+- l2act run 48218734753: jobs end "failure" only at the artifact upload (name with '/'); the ITEM lines are in the job logs.
