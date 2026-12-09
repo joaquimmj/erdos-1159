@@ -2,8 +2,12 @@
 # All-t4 pencil split (index map of ../c929_all) with --clsvec --drop pt (NOTE.md §2-§3); every item solved by
 # cube-and-conquer (cnc_item.sh: look-ahead cubes from la.c, each leaf kissat + drat-trim, cover-pure drat-trim).
 # usage (repo root): bash compute/harditems/<dir>/run.sh <chunk> <chunks>   (wrapper sets D K S TYPE; MODE=cnc)
-#   env PAR (4), BUDGET s (12000: no item starts later), FLAGS ("--clsvec --drop pt"), DEPTH (8), DEPTH2 (4), CT (60), MONO_T (120),
-#   CSC (3600), CCC (7200), OUT (out: optional copies of the per-item leaf logs for the artifact)
+#   env PAR (4), BUDGET s (12000: no item starts later), HARD s (20100: DEADLINE of cnc_item.sh = start + HARD, no solver
+#   runs past it, items still running end OPEN and are printed before the 355-min job limit), FLAGS ("--clsvec --drop pt"),
+#   DEPTH (8), DEPTH2 (4), CT (60), MONO_T (120), CSC (3600), CCC (7200), OUT (out: optional copies of the per-item leaf
+#   logs for the artifact)
+# $TOOLS/kissat and $TOOLS/drat-trim must run, otherwise nothing runs. Stderr of the items goes to a file that is printed
+#   at the end with the prefix "stderr: ", so no unlocked write can split a block of the job log.
 # Items: $D/todo.txt if present (indices or ranges a-b; deduplicated and sorted), else all; chunk = j % chunks.
 # If $D/items.sha exists, the index map of this script (idx, type, M, T, B2, B3, l1, Z) must have that sha256/16, and so
 # must `compute/allt4q/mkcaseq.py K S` (the c<k><s>_q item list); otherwise nothing runs.
@@ -17,7 +21,9 @@
 #     sha256; verdict UNSAT-VERIFIED iff the cover (or s_trivial) and every leaf are drat-trim s VERIFIED; SAT; OPEN)
 #   or ITEM idx NOT-STARTED budget
 chunk=$1; chunks=$2; H=compute/harditems
-export PAR=${PAR:-4} BUDGET=${BUDGET:-12000} FLAGS=${FLAGS:---clsvec --drop pt} DEPTH=${DEPTH:-8} DEPTH2=${DEPTH2:-4} CT=${CT:-60} MONO_T=${MONO_T:-120} CSC=${CSC:-3600} CCC=${CCC:-7200} OUT=${OUT:-out} D K S TYPE H
+export PAR=${PAR:-4} BUDGET=${BUDGET:-12000} HARD=${HARD:-20100} FLAGS=${FLAGS:---clsvec --drop pt} DEPTH=${DEPTH:-8} DEPTH2=${DEPTH2:-4} CT=${CT:-60} MONO_T=${MONO_T:-120} CSC=${CSC:-3600} CCC=${CCC:-7200} OUT=${OUT:-out} D K S TYPE H
+for t in kissat drat-trim; do [ -x "$TOOLS/$t" ] || { echo "$TOOLS/$t missing or not executable: abort"; exit 1; }; done
+[ -n "$("$TOOLS/kissat" --version 2>/dev/null)" ] || { echo "$TOOLS/kissat does not run: abort"; exit 1; }
 NREP=$(grep -c . $D/reps.txt); export NREP; mkdir -p $OUT
 TMP=$(mktemp -d ${TMPDIR:-/tmp}/hc_${K}_${S}_XXXXXX); export TMP
 gcc -O2 -o $TMP/la $H/la.c || { echo "la build failed: abort"; exit 1; }      # always rebuilt from the logged source
@@ -51,8 +57,8 @@ if os.path.exists(f'{D}/todo.txt'):
 for j, i in enumerate(idx):
     if j % n == ch: print(i)
 PY
-echo "chunk $chunk/$chunks: $(wc -l < $TMP/items.txt) items, PAR=$PAR BUDGET=$BUDGET"
-start=$(date +%s); export start
+echo "chunk $chunk/$chunks: $(wc -l < $TMP/items.txt) items, PAR=$PAR BUDGET=$BUDGET HARD=$HARD"
+start=$(date +%s); DEADLINE=$((start + HARD)); export start DEADLINE
 one() {
   i=$1
   if [ $(( $(date +%s) - start )) -gt $BUDGET ]; then flock $TMP/print.lock printf 'ITEM\t%s\tNOT-STARTED\tbudget\n' $i; return; fi
@@ -66,7 +72,7 @@ one() {
   [ -n "$verd" ] || verd=OPEN
   { while IFS= read -r row; do printf 'LEAF\t%s\t%s\n' $i "$row"; done < $w/cnc/cubes.log
     if [ "$verd" = SAT ]; then
-      python3 src/extract_model.py 13 $w/cnc/sat.out > $w/m.txt
+      python3 src/extract_model.py 13 $w/cnc/sat.out > $w/m.txt 2> $w/m.err
       printf 'MODEL\t%s\t%s\n' $i "$(tr '\n' ' ' < $w/m.txt)"
       printf 'MODELCHECK\t%s\t%s\n' $i "$(python3 src/verify.py $w/m.txt 13 4 2>&1 | tr '\n' ' ')"
     fi
@@ -79,6 +85,7 @@ one() {
   rm -rf $w
 }
 export -f one
-xargs -P $PAR -I{} bash -c 'one {}' < $TMP/items.txt | tee $TMP/res.txt || true
+xargs -P $PAR -I{} bash -c 'one {}' < $TMP/items.txt 2> $TMP/err.log | tee $TMP/res.txt || true
+[ -s $TMP/err.log ] && sed 's/^/stderr: /' $TMP/err.log | head -200
 echo "summary chunk $chunk: $(grep -c $'^ITEM\t.*\tUNSAT-VERIFIED\t' $TMP/res.txt) unsat-verified, $(grep -c $'\tNOT-STARTED\t' $TMP/res.txt) not started, $(grep -c $'^ITEM\t.*\tOPEN\t' $TMP/res.txt) open, $(grep -c $'^MODEL\t' $TMP/res.txt) SAT, of $(wc -l < $TMP/items.txt)"
 rm -rf $TMP

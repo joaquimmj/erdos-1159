@@ -6,4 +6,5 @@ __pycache__/
 prior_work/
 *.aux
 *.log
+!compute/c929_cnc/test/*.log
 *.out

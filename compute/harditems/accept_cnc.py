@@ -7,7 +7,8 @@ drat-trim cover run, that the leaf cubes cover the whole space (a DPLL on the ne
 With --rehash n it rebuilds the item CNF of n sampled items (genh.py with the run flags) and compares sha256/16, and
 the leaf CNF (item CNF + unit clauses of the cube, header recomputed) of one sampled leaf per such item.
 NOTE: reads the format of run_cnc.sh before the 2026-12-09 review fixes only (14-field ITEM lines, leaf files); it samples
-the rehash and is not evidence for a closure. Case 9-29: compute/c929_cnc/accept929.py (reads the job logs, full rehash).
+the rehash and is NOT evidence for a closure: it never prints ACCEPTED and always exits 1 (the last line says whether the
+old-format files are consistent). Case 9-29: compute/c929_cnc/accept929.py (reads the job logs, full rehash).
 usage: python3 compute/harditems/accept_cnc.py K S NREP <files with ITEM lines> [--leaves DIR] [--rehash n] [--flags "..."]"""
 import sys, os, itertools, hashlib, random, subprocess
 a = sys.argv[1:]
@@ -67,5 +68,5 @@ print(f'items {len(seen)}/{N}, missing {len(miss)}, bad {len(bad)}')
 for b in bad[:10]: print('BAD', b)
 if miss: print('first missing', miss[:10])
 ok = not miss and not bad and len(seen) == N
-print(f'ACCEPTED: all {N} items UNSAT by DRAT-verified cube-and-conquer' if ok else 'NOT ACCEPTED')
-sys.exit(0 if ok else 1)
+print(f'OLD FORMAT, NOT EVIDENCE: {N} items consistent' + ('' if LD and RH >= N else ' (leaf logs not read or rehash sampled)') if ok else 'OLD FORMAT, NOT EVIDENCE: NOT CONSISTENT')
+sys.exit(1)                                                         # never an acceptance (see NOTE above)

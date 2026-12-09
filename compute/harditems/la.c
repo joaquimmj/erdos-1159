@@ -7,6 +7,7 @@
 // The cubes are a heuristic only: every run proves (a) each cube UNSAT with DRAT and (b) the cover (negated cubes UNSAT).
 // Input is parsed strictly: a malformed header or body (bad token, literal beyond nv, clause count != header) exits 2.
 // Candidates are clamped to min(NV, nv).  Output lines are "a <lits> 0"; "a 0" (the empty cube) only as the sole line.
+// A CNF with an empty clause (and otherwise well formed) is trivially UNSAT: the output is the empty cube "a 0" alone.
 // usage: la <cnf> <depth> [NV]     build: gcc -O2 -o la la.c
 #define _GNU_SOURCE
 #include <stdio.h>
@@ -93,20 +94,21 @@ int main(int argc, char **argv) {
   val = calloc(nv + 1, sizeof(int)); trail = malloc((nv + 1) * sizeof(int));
   int lit, start = 0; cstart[0] = 0;
   int *unit = malloc((nc + 1) * sizeof(int)), nunit = 0;
-  int r;
+  int r, hasempty = 0;
   while ((r = fscanf(f, "%d", &lit)) == 1) {
     if (lit > nv || lit < -nv) fail("literal out of range");
     if (used == cap) { cap *= 2; cls = realloc(cls, cap * sizeof(int)); }
     if (lit) { cls[used++] = lit; continue; }
     if (++ncl > nc) fail("more clauses than the header says");
     int n = used - start;
-    if (n == 0) fail("empty clause");
+    if (n == 0) { hasempty = 1; continue; }
     if (n == 1) { unit[nunit++] = cls[start]; used = start; continue; }
     cstart[c] = start; clen[c] = n; c++; start = used;
   }
   if (r != EOF || !feof(f)) fail("unexpected token in the clause body");
   if (used != start) fail("last clause not terminated by 0");
   if (ncl != nc) fail("fewer clauses than the header says");
+  if (hasempty) { printf("a 0\n"); return 0; }
   nc = c;
   for (int i = 0; i < nc; i++) { addw(cls[cstart[i]], i); addw(cls[cstart[i] + 1], i); }
   for (int i = 0; i < nunit; i++) if (!assign(unit[i])) { fprintf(stderr, "c root conflict\n"); emit(); return 0; }

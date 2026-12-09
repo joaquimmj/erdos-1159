@@ -1,0 +1,6 @@
+repo c38ae592b8dc5746ad45a2dd3b5f75acce0a3cc3 (fixture: the steps of compute/allt4q/run_case.sh one() for idx 1235, run locally; the idx 593 line is a synthetic no-verdict line)
+items 9-29: 4620 lines, sha 149700b205897b43 (expected 149700b205897b43)
+chunk 0/1: 2 items, PAR=1 SC=3600 CC=7200 BUDGET=9000 SOLVER=kissat
+ITEM	1235	4,1,0	4,7,8,9,10,11,12	2,3,6	5	-	4	3,11,12	s UNSATISFIABLE	s VERIFIED	0	1	c444cf845d5bf022	35086d590303ca3b
+ITEM	593	4,1,0	4,7,8,9,10,11,12	2,3,5	6	-	4	4,7,12	s NO VERDICT	-	3600	0	cbd1496e6d7c5592	-
+summary chunk 0: 1 unsat-verified, 0 not started, 0 models, of 2

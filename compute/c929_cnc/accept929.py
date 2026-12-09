@@ -21,8 +21,14 @@ Every item with evidence is rebuilt with genh.py (args of the mkcaseq row, --cls
 sha256/16, (C) sha_cnf = its sha256; leaf hashes use the body of the rebuilt CNF (lines that are not comments, header or
 empty), hashed once per cube length k. If both kinds exist for an idx their sha_cnf must agree.
 BAD (blocks acceptance): any MODEL/MODELCHECK line, any SAT verdict (c929_q 's SATISFIABLE', CnC verdict SAT, a LEAF row
-'s SATISFIABLE'), any evidence claim failing a check, an unrecognised ITEM line, a claim outside a valid run header.
-Not evidence (the idx stays to do): NOT-STARTED, OPEN, no verdict, drat-trim '-' / NOT VERIFIED / timeout.
+'s SATISFIABLE'), a claim outside a valid run header (any header line closes the scope of both kinds), and any check of a
+well-formed claim failing: index map fields, and for CnC, once the digest binds the rows to the ITEM line, every check
+of the rows, the cover and the rebuilt hashes.
+Damaged (WARN, not evidence, not BAD; e.g. a line cut by a cancelled job or split by stray stderr): a LEAF/ITEM line with
+a non-canonical idx (ASCII digits, no leading zero), an ITEM line with the wrong number of fields, an unrecognised ITEM
+line, a CnC claim whose LEAF rows do not match its counts and digest, or whose hash fields are not hex.
+Not evidence (the idx stays to do): NOT-STARTED, OPEN, no verdict, drat-trim '-' / NOT VERIFIED / timeout; a c929_q line
+'s UNSATISFIABLE' + 's NOT VERIFIED' is counted separately and printed as WARN (proof rejected: tool fault).
 Prints ACCEPTED only if all 4,620 idx are accepted and nothing is BAD.
 
 usage: python3 compute/c929_cnc/accept929.py [--jobs n] [--todo FILE [--no-rehash]] [--subset LIST] <job logs...>
@@ -37,7 +43,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); COMP = os.path.dirname(HERE)
 K, S, CASE, TYPE, FLAGS = 9, 29, '9-29', '4,1,0', '--clsvec --drop pt'
 GENH = os.path.join(COMP, 'harditems', 'genh.py'); MKCASEQ = os.path.join(COMP, 'allt4q', 'mkcaseq.py')
 TS = re.compile(r'^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?Z ')
-LIT = re.compile(r'-?[1-9][0-9]*\Z'); HEX16 = re.compile(r'[0-9a-f]{16}\Z'); HEX64 = re.compile(r'[0-9a-f]{64}\Z')
+LIT = re.compile(r'-?[1-9][0-9]*\Z'); IDX = re.compile(r'(?:0|[1-9][0-9]*)\Z'); HEX16 = re.compile(r'[0-9a-f]{16}\Z'); HEX64 = re.compile(r'[0-9a-f]{64}\Z')
 QHDR = re.compile(r'items (\d+-\d+): (\d+) lines, sha ([0-9a-f]+) \(expected ([0-9a-f]+)\)\Z')
 DPLL_BUDGET = 20_000_000
 sha = lambda b: hashlib.sha256(b).hexdigest()
@@ -72,7 +78,8 @@ def case_binding():
                              capture_output=True, text=True).stdout.strip().splitlines()
         if not (out and out[0].endswith('PLAN VERIFIED') and out[-1] == 'ALL PLANS VERIFIED'): probs.append('t4 plan not verified')
     q = os.path.join(COMP, 'c929_q', 'items.sha')
-    if os.path.exists(q) and open(q).read().strip() != want: probs.append('c929_q/items.sha differs from c929_cnc/items.sha')
+    if not os.path.exists(q): probs.append('c929_q/items.sha missing')
+    elif open(q).read().strip() != want: probs.append('c929_q/items.sha differs from c929_cnc/items.sha')
     rows = [l.split('\t') for l in txt.decode().split('\n') if l]
     rb = open(os.path.join(HERE, 'reps.txt'), 'rb').read()
     reps = [l.split() for l in rb.decode().split('\n') if l.strip()]
@@ -155,75 +162,83 @@ def main():
     exp, ISHA, RSHA, bad = case_binding()
     N = len(exp); want = set(range(N)) if sub is None else parse_list(sub) & set(range(N))
     Q = defaultdict(list); C = defaultdict(list); digests = defaultdict(set)
-    stat = defaultdict(int); notev = defaultdict(list)
+    stat = defaultdict(int); notev = defaultdict(list); warn = []
+    def damaged(where, msg):                   # shape/integrity failure (truncated or split line): not evidence, not BAD
+        notev['damaged'].append(where); warn.append(f'{where}: damaged, not evidence: {msg}')
     for f in files:
         cnc_scope = None; q_scope = None; pending = defaultdict(list)
-        for no, ln in enumerate(open(f, encoding='utf-8', errors='replace'), 1):
+        for no, ln in enumerate(open(f, encoding='utf-8-sig', errors='replace'), 1):
             ln = TS.sub('', ln.rstrip('\n').rstrip('\r')); where = f'{os.path.basename(f)}:{no}'
-            if ln.startswith('CNCRUN\t'):
-                kv = dict(x.split('=', 1) for x in ln.split('\t')[1:] if '=' in x)
-                ok = kv.get('case') == CASE and kv.get('type') == TYPE and kv.get('flags') == FLAGS and kv.get('items') == ISHA and kv.get('reps') == RSHA
-                cnc_scope = ok; pending.clear(); stat['cnc headers'] += 1
+            fl = ln.split('\t')
+            if re.search(r'MODEL(CHECK)?\t', ln) or ln.startswith('MODEL'): bad.append(f'{where}: {ln[:80]}'); continue
+            if ('ITEM\t' in ln or 'LEAF\t' in ln) and ('s SATISFIABLE' in fl or (ln.startswith('ITEM\t') and 'SAT' in fl)):
+                bad.append(f'{where}: SAT leaf/verdict: {ln[:80]}'); continue
+            if ln.startswith('CNCRUN\t'):                                        # any header closes both scopes
+                kv = [x.split('=', 1) for x in fl[1:] if '=' in x]; d = dict(kv)
+                ok = len(d) == len(kv) and d.get('case') == CASE and d.get('type') == TYPE and d.get('flags') == FLAGS and d.get('items') == ISHA and d.get('reps') == RSHA
+                cnc_scope = ok; q_scope = False; pending.clear(); stat['cnc headers'] += 1
                 if not ok: stat['cnc headers rejected'] += 1; notev['rejected header'].append(where)
                 continue
             m = QHDR.match(ln)
             if m:
-                q_scope = m.groups() == (CASE, str(N), ISHA, ISHA); pending.clear(); stat['q headers'] += 1
+                q_scope = m.groups() == (CASE, str(N), ISHA, ISHA); cnc_scope = False; pending.clear(); stat['q headers'] += 1
                 if not q_scope: notev['rejected header'].append(where)
                 continue
-            if ln.startswith('MODEL'): bad.append(f'{where}: {ln[:80]}'); continue
             if ln.startswith('LEAF\t'):
                 p = ln.split('\t', 2)
-                if len(p) < 3 or not re.fullmatch(r'\d+', p[1]): bad.append(f'{where}: malformed LEAF line'); continue
-                pending[int(p[1])].append(p[2])
-                if len(p[2].split('\t')) > 3 and p[2].split('\t')[3] == 's SATISFIABLE': bad.append(f'{where}: SAT leaf of idx {p[1]}')
-                continue
+                if len(p) < 3 or not IDX.match(p[1]): damaged(where, 'LEAF line'); continue
+                pending[int(p[1])].append(p[2]); continue
             if not ln.startswith('ITEM\t'): continue
-            c = ln.split('\t')
-            if len(c) < 3 or not re.fullmatch(r'\d+', c[1]): bad.append(f'{where}: malformed ITEM line'); continue
+            c = fl
+            if len(c) < 3 or not IDX.match(c[1]): damaged(where, 'ITEM line'); continue
             i = int(c[1])
             if c[2] == 'NOT-STARTED': pending.pop(i, None); stat['not started'] += 1; continue
             if not 0 <= i < N: bad.append(f'{where}: index out of range {i}'); continue
-            if re.fullmatch(r'\d+-\d+', c[2]):                                   # c929_cnc line
+            if re.fullmatch(r'[0-9]+-[0-9]+', c[2]):                             # c929_cnc line
                 rows = pending.pop(i, [])
-                if len(c) != 17: bad.append(f'{where}: CnC ITEM line with {len(c)} fields'); continue
+                if len(c) != 17: damaged(where, f'CnC ITEM line of idx {i} with {len(c)} fields'); continue
                 if c[2] != CASE: bad.append(f'{where}: CnC ITEM line of case {c[2]}'); continue
-                if c[6] == 'SAT': bad.append(f'{where}: CnC verdict SAT for idx {i}'); continue
                 if c[6] == 'OPEN': notev['cnc OPEN'].append(i); continue
-                if c[6] != 'UNSAT-VERIFIED': bad.append(f'{where}: CnC verdict {c[6]!r}'); continue
+                if c[6] != 'UNSAT-VERIFIED': damaged(where, f'CnC verdict {c[6]!r} of idx {i}'); continue
                 if cnc_scope is not True: bad.append(f'{where}: CnC claim for {i} without a valid CNCRUN header'); continue
-                e = exp[i]; why = None
-                if [c[3], c[4], c[5]] != [str(i // 660 + 1), e[6], e[7]]: why = 'rep/l1/Z differ from the index map'
-                elif not rows: why = 'no LEAF rows'
+                # integrity of the claim (rows bound to the ITEM line by the digest); a failure here is damage, not BAD
+                why = None
+                if not rows: why = 'no LEAF rows'
                 elif not (c[7] == c[8] == str(len(rows))): why = f'leaves/verified {c[7]}/{c[8]} != {len(rows)} LEAF rows'
-                elif not re.fullmatch(r'\d+', c[9]): why = 'recubed not an integer'
-                elif not (HEX64.match(c[14]) and HEX64.match(c[15])): why = 'sha_cnf/digest not sha256'
+                elif not IDX.match(c[9]): why = 'recubed not an integer'
+                elif not (HEX64.match(c[14]) and HEX64.match(c[15]) and (HEX64.match(c[16]) or c[16] == '-')): why = 'sha_cnf/digest/cover_sha not sha256'
                 elif sha(''.join(r + '\n' for r in rows).encode()) != c[15]: why = 'digest != sha256 of its LEAF rows'
+                if why: damaged(where, f'CnC idx {i}: {why}'); continue
+                # the rows are exactly the ones the run hashed: from here on every failure is BAD
+                e = exp[i]
+                if [c[3], c[4], c[5]] != [str(i // 660 + 1), e[6], e[7]]: why = 'rep/l1/Z differ from the index map'
+                rr = [r.split('\t') for r in rows]
+                for j, r in enumerate(rr):
+                    if why: break
+                    if len(r) != 8 or r[0] != 'CUBE' or r[1] != str(j): why = f'malformed leaf row {j}'; break
+                    toks = r[2].split()
+                    if r[2] != ' '.join(toks) or not all(LIT.match(t) for t in toks): why = f'bad literal in cube {j}'; break
+                    if len({abs(int(t)) for t in toks}) != len(toks): why = f'variable twice in cube {j}'; break
+                    if r[3] != 's UNSATISFIABLE' or r[4] != 's VERIFIED': why = f'leaf {j} not UNSAT + VERIFIED'; break
+                    if not HEX64.match(r[7]): why = f'leaf hash {j} not sha256'; break
                 if why is None:
-                    rr = [r.split('\t') for r in rows]
-                    for j, r in enumerate(rr):
-                        if len(r) != 8 or r[0] != 'CUBE' or r[1] != str(j): why = f'malformed leaf row {j}'; break
-                        toks = r[2].split()
-                        if r[2] != ' '.join(toks) or not all(LIT.match(t) for t in toks): why = f'bad literal in cube {j}'; break
-                        if len({abs(int(t)) for t in toks}) != len(toks): why = f'variable twice in cube {j}'; break
-                        if r[3] != 's UNSATISFIABLE' or r[4] != 's VERIFIED': why = f'leaf {j} not UNSAT + VERIFIED'; break
-                        if not HEX64.match(r[7]): why = f'leaf hash {j} not sha256'; break
-                    else:
-                        if c[10] == 's_trivial':
-                            if len(rr) != 1 or rr[0][2] != '' or c[16] != '-': why = 's_trivial needs exactly one empty cube'
-                        elif c[10] == 's_VERIFIED':
-                            if not HEX64.match(c[16]): why = 'cover_sha not sha256'
-                        else: why = f'cover {c[10]!r}'
+                    if c[10] == 's_trivial':
+                        if len(rr) != 1 or rr[0][2] != '' or c[16] != '-': why = 's_trivial needs exactly one empty cube'
+                    elif c[10] == 's_VERIFIED':
+                        if not HEX64.match(c[16]): why = 'cover_sha not sha256'
+                    else: why = f'cover {c[10]!r}'
                 if why: bad.append(f'{where}: CnC idx {i}: {why}'); continue
                 digests[c[15]].add(i); C[i].append((c, rr)); stat['cnc claims'] += 1
-            elif len(c) == 15 and re.fullmatch(r'\d+,\d+,\d+', c[2]):            # c929_q line
-                if c[9] == 's SATISFIABLE': bad.append(f'{where}: c929_q SAT for idx {i}'); continue
+            elif re.fullmatch(r'[0-9]+,[0-9]+,[0-9]+', c[2]):                    # c929_q line
+                if len(c) != 15: damaged(where, f'c929_q ITEM line of idx {i} with {len(c)} fields'); continue
+                if c[9] == 's UNSATISFIABLE' and c[10] == 's NOT VERIFIED':     # drat-trim rejected kissat's proof: tool fault
+                    notev['q UNSAT but NOT VERIFIED'].append(i); warn.append(f'{where}: c929_q idx {i}: s UNSATISFIABLE but drat-trim s NOT VERIFIED'); continue
                 if c[9] != 's UNSATISFIABLE' or c[10] != 's VERIFIED': notev['q not UNSAT+VERIFIED'].append(i); continue
                 if q_scope is not True: bad.append(f'{where}: c929_q claim for {i} without a valid items header'); continue
                 if c[1:9] != exp[i]: bad.append(f'{where}: c929_q idx {i}: fields differ from mkcaseq'); continue
-                if not HEX16.match(c[13]): bad.append(f'{where}: c929_q idx {i}: sha_cnf'); continue
+                if not HEX16.match(c[13]): damaged(where, f'c929_q idx {i}: sha_cnf not sha256/16'); continue
                 Q[i].append(c[13]); stat['q claims'] += 1
-            else: bad.append(f'{where}: unrecognised ITEM line')
+            else: damaged(where, 'unrecognised ITEM line')
         stat['orphan LEAF rows'] += sum(len(v) for v in pending.values())
     reused = set()
     for d, ids in digests.items():
@@ -246,6 +261,7 @@ def main():
     print(f'case {CASE}: index map {N} rows (sha {ISHA}), reps {RSHA}; required {len(want)}' + (' (SUBSET, testing only)' if sub is not None else ''))
     print('lines: ' + ', '.join(f'{k} {v}' for k, v in sorted(stat.items())) + '; ' + ', '.join(f'{k} {len(v)}' for k, v in sorted(notev.items())))
     print(f'accepted {len(ok_idx & want)} (c929_q {nq}, c929_cnc {nc_}, both {both}), CNFs rebuilt {0 if norehash else len(rebuilt)}, missing {len(miss)}, bad {len(bad)}')
+    for w in warn[:30]: print('WARN', w)
     for b in bad[:30]: print('BAD', b)
     if miss: print('first missing', miss[:10])
     if todo:

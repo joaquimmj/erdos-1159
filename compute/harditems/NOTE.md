@@ -126,3 +126,10 @@ item CNF, so every model of the item CNF is a model of it: UNSAT of the relaxed 
   are not); ITEM lines now have 17 fields with the case and full sha256 hashes. `accept_cnc.py` reads only the old
   format (14-field ITEM lines + leaf files) and is not evidence for a closure; 9-29 is accepted by
   `../c929_cnc/accept929.py` (both c929_q and c929_cnc logs, full item and leaf rehash, `../c929_cnc/NOTE.md`).
+- Second review (2026-12-09, two reviews of branch cncfix-929: sound, fixes for reproducibility and liveness): the test
+  fixtures are committed (`.gitignore` exception); `accept_cnc.py` never prints ACCEPTED and always exits 1; cnc_item.sh
+  re-cubes only a cube whose kissat run hit CT (timeout exit 124), records any other no-verdict run (crash, missing
+  binary, out of memory) as `s NO VERDICT`, stops the item at the first leaf that is not UNSAT + VERIFIED, and honours
+  DEADLINE (run_cnc.sh: start + HARD); run_cnc.sh checks the tools and keeps item stderr out of the blocks; la prints
+  `a 0` for a CNF with an empty clause. `test_cnc_item.sh` fails at once without TOOLS and runs every item under a
+  300-s timeout.
