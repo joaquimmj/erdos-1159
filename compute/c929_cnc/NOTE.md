@@ -49,7 +49,9 @@ passed, 0 failed (toy CNFs and fake tools: la strict input, empty clause, strict
 whole item not verified then cubed, re-cubing with CT = CSC terminates, crashing / missing kissat ends OPEN without
 re-cubing, first NOT VERIFIED leaf stops the item, DEADLINE passed / cutting a stalling leaf, run_cnc.sh without tools
 aborts, run_cnc.sh SAT block with MODEL + MODELCHECK). The fixtures are the logs of the code before the second review
-(the job log format did not change). Smoke run (PAR 2, machine load
+(the job log format did not change). Smoke run after the second review (same todo, PAR 2, load ≈ 12): idx 1235 s_trivial, idx 593 292 leaves
+(331 s solve + 478 s check), cover s VERIFIED, no stderr lines; `accept929.py --subset 593,1235`: SUBSET OK. A fresh
+worktree of the commit runs `test_accept929.py` (fixtures committed): 63 passed. Smoke run (PAR 2, machine load
 ≈ 8): idx 1235 whole item 80 + 508 ms (s_trivial); idx 593 120 s whole-item attempt, then 292 depth-8 cubes, no
 re-cube, leaves 354 s solve + 504 s check, cover s VERIFIED, sha_cnf cbd1496e6d7c5592... (as in harditems NOTE §4.5).
 `accept929.py --subset 593,1235` on that log: SUBSET OK (2 CNFs rebuilt, 3 s); without --subset: NOT ACCEPTED (4,618 missing).
