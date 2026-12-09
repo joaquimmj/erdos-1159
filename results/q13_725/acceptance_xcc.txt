@@ -1,0 +1,4 @@
+plan: 7-25: 11 spectra t4=33..43; plan 430:[35, 36, 37, 38, 43] 511:[35, 36, 37, 38, 39, 40, 41, 42] -> PLAN VERIFIED
+drop d1: 13312 items dropped by compute/allt4q/dropd1.py (dropd1 sha 92da09561674a3ef); uses Blokhuis-Brouwer 1986 when 2p+1-s >= 2
+case 7-25: verified items 71168/71168, missing 0, bad 0, CNF rebuilt 71168 (sha mismatches 0), skipped 0
+ACCEPTED: all 71,168 items kept by --drop d1 (13,312 of 84,480 dropped) UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt by dcnf.py

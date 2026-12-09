@@ -263,3 +263,15 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   10-33 2,482, 11-34 3,080. Estimated total for all 15 cases with D1: ≈ 48,000 runner-slot hours (≈ 600 h of wall time
   on 20 four-core runners).
 - Closed cases: 6-24, 6-25, 6-27, 7-24, 8-25, 8-26, 9-28, 9-29, 10-31 (9 of 24). Open: the 15 cases above.
+
+## 2026-12-09 (17:15 UTC): 7-25 closed by the xcc route; xccl 1.2; all 15 open cases running
+- **7-25 closed.** Actions run 48297263855 (`compute/x725`, xccl 1.0, 16/16 jobs success): all 71,168 items kept by
+  D1 (`compute/allt4q/dropd1.py 7 25`; 13,312 of 84,480 dropped, Lemma R8g with m = 2, using Blokhuis–Brouwer 1986)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts. `python3 compute/xcc/accept.py
+  7 25 <logs> --drop d1`: verified 71,168/71,168, missing 0, bad 0, every CNF rebuilt by dcnf.py with 0 sha mismatches,
+  plan verified, **ACCEPTED** (`results/q13_725/acceptance_xcc.txt`, logs `results/q13_725/xcc_48297263855/`). Split
+  argument: `compute/allt4q/NOTE.md` (coverage and the D1 paragraph) + `compute/xcc/NOTE.md` §2, §3.
+- xccl 1.2 (7c401a4, `compute/xcc/NOTE.md` §6): about 4.5x faster full checks, adversarially reviewed (GO). Runs not
+  yet started were re-dispatched with it; all 15 open cases are now running or queued (runs 48297275457 for 8-27 with
+  1.0; 48320935150..48321846345 with 1.2).
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 9-28, 9-29, 10-31 (10 of 24).
