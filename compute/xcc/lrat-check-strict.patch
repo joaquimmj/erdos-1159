@@ -1,0 +1,79 @@
+--- lrat-check.c	(drat-trim 2e3b2dc0ecf938addbd779d42877b6ed69d9a985)
++++ lrat-check-strict.c
+@@ -54,14 +54,14 @@
+ 
+ ltype *mask, *intro, now, lastIndex;
+ 
+-int maxBucket;
++int maxBucket; int strict_error = 0;
+ 
+ int *clsList, clsAlloc, clsLast;
+ int *table, tableSize;
+ long long int tableAlloc, maskAlloc;
+ int *litList, litCount, litAlloc;
+ int *inBucket;
+-int *topTable; long long int topAlloc;
++int *topTable;
+ 
+ int  getType   (int* list) { return list[1]; }
+ int  getIndex  (int* list) { return list[0]; }
+@@ -72,7 +72,9 @@
+ int convertLit (int lit)   { return (abs(lit) * 2) + (lit < 0); }
+ int printLit   (int lit)   { return (lit >> 1) * (-2 * (lit&1) + 1); }
+ 
++long long topAlloc;
+ inline int getClause (int index) {
++  if (index < 1 || (long long) (index / BUCKET) >= topAlloc || topTable[index / BUCKET] < 0) return DELETED;
+   int bucket = index / BUCKET;
+   int offset = index % BUCKET;
+   return clsList[topTable[bucket]*BUCKET + offset]; }
+@@ -137,6 +139,7 @@
+   int pivot = convertLit (list[0]);
+ 
+   int RATs = getRATs (hints + 1); // the number of negated hints
++  if (RATs) { printf ("c STRICT: RAT hint rejected\n"); return FAILED; }
+   for (int i = 0; i < size; i++) { // assign all literals in the clause to false
+     int clit = convertLit (list[i]);
+     if (clit >= maskAlloc) { // in case we encountered a new literal
+@@ -152,6 +155,7 @@
+   int res = checkRedundancy (pivot, 0, hints, now + RATs, print);
+ 
+   if (res == CONFLICT) { return SUCCESS; }
++  if (res == SUCCESS) { printf ("c STRICT: hints end without a conflict\n"); return FAILED; }
+   if (res == FAILED  ) { return FAILED;  }
+ 
+   int *first = hints; first++; while (*first > 0) first++;
+@@ -254,7 +258,7 @@
+   while (*list) {
+     int index = *list++;
+     if (getClause(index) == DELETED) {
+-      printf ("c WARNING: clause %i is already deleted\n", index); }
++      printf ("c STRICT: deletion of unknown or deleted clause %i\n", index); strict_error = 1; }
+     else {
+       if (drat) {
+         int* clause = table + getClause(index);
+@@ -429,6 +433,7 @@
+     int size = parseLine (cnf, CNF, index);
+     if (size == 0) break;
+     addClause (index++, litList, size, NULL); }
++  if (index - 1 != nCls || !feof (cnf)) { printf ("c STRICT: CNF has %i clauses, header says %i (or unparsed text)\n", index - 1, nCls); exit (1); }
+   fclose (cnf);
+ 
+   printf ("c parsed a formula with %i variables and %i clauses\n", nVar, nCls);
+@@ -462,6 +467,7 @@
+     if (getType (litList) == (int) 'd') {
+       deleteClauses (litList + 2, drat); }
+     else if (getType (litList) == (int) 'a') {
++      if (getIndex (litList) <= clsLast) { printf ("c STRICT: lemma id %i not above %i\n", getIndex (litList), clsLast); found_error = 1; break; }
+       line  = getIndex  (litList);
+       lastIndex = line;
+       int  length = getLength (litList);
+@@ -485,6 +491,8 @@
+     }
+   }
+ 
++  if (!found_error) { int ch; while ((ch = fgetc (proof)) != EOF) if (ch != ' ' && ch != '\n' && ch != '\t' && ch != '\r') { printf ("c STRICT: unparsed proof text\n"); found_error = 1; break; } }
++  if (strict_error) found_error = 1;
+   int return_code;
+   if (found_empty_clause && !found_error) {
+     printf ("c VERIFIED\n");

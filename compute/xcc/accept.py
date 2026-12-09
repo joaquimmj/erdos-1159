@@ -2,13 +2,17 @@
 """Acceptance of case (k, s) by the xcc route (compute/xcc/NOTE.md).
  (1) Plan cases (compute/typeprune/plan_t4.txt): check_ranges.py must print PLAN VERIFIED (the dropped P0 types), as in
      compute/allt4q/accept.py.
- (2) Every log file with XITEM lines carries the line 'TOOLS lrat-check <DRAT_PIN> src <sha16 of lrat-check.c>' of
-     tools.sh (the pinned checker).
- (3) Every idx of `compute/allt4q/mkcaseq.py k s` has an XITEM line with the row's (type, M;T;B2;B3, t, Z), verdict
-     UNSAT and lrat-check verdict 'c VERIFIED', and its CNF sha equals the sha of the CNF rebuilt here by dcnf.py.
+ (2) Every log file with XITEM lines carries the tools.sh lines of both pinned checkers:
+     'TOOLS lrat-check-strict <DRAT_PIN> src <sha16 of the patched lrat-check.c>' and
+     'TOOLS lrat-trim <CADICAL_PIN> src <sha16 of lrat-trim.c>'.
+ (3) Every idx of `compute/allt4q/mkcaseq.py k s` has an XITEM line (14 fields, run_item.sh) with the row's
+     (type, M;T;B2;B3, t, Z), verdict UNSAT, lrat-check-strict verdict 'c VERIFIED' and lrat-trim verdict 's VERIFIED'
+     (run_item.sh writes UNSAT only when all guards of NOTE.md §3 hold), and its CNF sha equals the sha of the CNF
+     rebuilt here by dcnf.py.
  (4) Rejected outright: any MODEL / RSOL line or RELAXED-SAT / ANOMALY verdict for the case; two verified lines for one idx
-     with different data or CNF sha; malformed XITEM lines.  TIMEOUT / ERROR / NOT-STARTED lines are skipped (re-run them
-     through todo.txt) and counted.
+     with different data or CNF sha; malformed XITEM lines (including the 13-field lines of the unpatched-checker
+     version, which must be re-run).  TIMEOUT / ERROR / CHECK-FAIL / NOT-STARTED lines are skipped (re-run them through
+     todo.txt) and counted.
 usage: python3 compute/xcc/accept.py k s <log files> [--subset a-b,c,...]
   --subset: only the listed indices must be present (for tests); the verdict then reads 'ACCEPTED (SUBSET ...)' and does
   NOT close the case."""
@@ -19,7 +23,9 @@ import dcnf
 from mkcasep import plan
 
 DRAT_PIN = '2e3b2dc0ecf938addbd779d42877b6ed69d9a985'
-LRAT_SRC16 = 'bf07c2ac96b9035d'
+STRICT_SRC16 = 'e22e60b14e4232d0'     # lrat-check.c at DRAT_PIN + lrat-check-strict.patch
+CADICAL_PIN = 'e4d9bd93af444c6575a908a24da2c4130cb2a1c7'
+TRIM_SRC16 = '16236d5af885f24a'       # test/cnf/lrat-trim.c at CADICAL_PIN
 
 
 def main(argv):
@@ -45,24 +51,27 @@ def main(argv):
     for f in files:
         lines = open(f).read().split('\n')
         has_x = any(l.startswith('XITEM\t' + case + '\t') for l in lines)
-        if has_x and not any(l.split()[:6] == ['TOOLS', 'lrat-check', DRAT_PIN, 'src', LRAT_SRC16, 'bin'] for l in lines if l.startswith('TOOLS')):
-            bad.append(f'{f}: no TOOLS line of the pinned lrat-check')
+        tl = [l.split()[:6] for l in lines if l.startswith('TOOLS')]
+        if has_x and ['TOOLS', 'lrat-check-strict', DRAT_PIN, 'src', STRICT_SRC16, 'bin'] not in tl:
+            bad.append(f'{f}: no TOOLS line of the pinned lrat-check-strict')
+        if has_x and ['TOOLS', 'lrat-trim', CADICAL_PIN, 'src', TRIM_SRC16, 'bin'] not in tl:
+            bad.append(f'{f}: no TOOLS line of the pinned lrat-trim')
         for ln in lines:
             c = ln.split('\t')
             if c[0] in ('MODEL', 'RSOL', 'RSOL-VERIFY') and len(c) > 1 and c[1] == case:
                 bad.append('model line: ' + ln); continue
             if c[0] != 'XITEM' or len(c) < 2 or c[1] != case: continue
             if len(c) >= 4 and c[3] == 'NOT-STARTED': skipped['NOT-STARTED'] = skipped.get('NOT-STARTED', 0) + 1; continue
-            if len(c) != 13: bad.append('malformed: ' + ln); continue
+            if len(c) != 14: bad.append('malformed: ' + ln); continue
             try: i = int(c[2])
             except ValueError: bad.append('bad index: ' + ln); continue
             v = c[7]
             if v in ('RELAXED-SAT',) or v.startswith('ANOMALY'): bad.append(ln); continue
-            if v == 'TIMEOUT' or v.startswith('ERROR'): skipped[v] = skipped.get(v, 0) + 1; continue
+            if v == 'TIMEOUT' or v.startswith('ERROR') or v.startswith('CHECK-FAIL'): skipped[v] = skipped.get(v, 0) + 1; continue
             if not 0 <= i < N: bad.append('index out of range: ' + ln); continue
             M, T, B2, B3 = exp[i][1:5]
             row = [exp[i][0], f'{M};{T};{B2};{B3}', exp[i][5], exp[i][6]]
-            if c[3:7] != row or v != 'UNSAT' or c[10] != 'c VERIFIED': bad.append('mismatch: ' + ln); continue
+            if c[3:7] != row or v != 'UNSAT' or c[10] != 'c VERIFIED' or c[11] != 's VERIFIED': bad.append('mismatch: ' + ln); continue
             if i in seen:
                 if seen[i] != c[3:9]: bad.append(f'duplicate with different data or CNF sha: {i}')
                 continue
@@ -83,8 +92,8 @@ def main(argv):
     for b in bad[:10]: print('BAD', b)
     if miss: print('first missing', miss[:10])
     if not ok: print('NOT ACCEPTED')
-    elif subset is not None: print(f'ACCEPTED (SUBSET of {len(want)} indices; not a case closure): all UNSAT, lrat-check c VERIFIED, CNF sha rebuilt')
-    else: print(f'ACCEPTED: all {N:,} items UNSAT, lrat-check c VERIFIED, CNF sha rebuilt by dcnf.py')
+    elif subset is not None: print(f'ACCEPTED (SUBSET of {len(want)} indices; not a case closure): all UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt')
+    else: print(f'ACCEPTED: all {N:,} items UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt by dcnf.py')
     return 0 if ok else 1
 
 

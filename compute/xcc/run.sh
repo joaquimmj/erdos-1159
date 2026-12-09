@@ -2,7 +2,7 @@
 # xcc route for one case (compute/xcc/NOTE.md), for compute.yml.  usage (repo root): bash compute/xcc/run.sh <chunk> <chunks>
 # env: CASE=K-S (or K and S); DIR (default compute/x<K><S>): DIR/items.sha = sha256/16 of `mkcaseq.py K S` (checked
 #      before running), DIR/todo.txt optional (indices or ranges a-b, whitespace separated);
-#      PAR parallel items (4; each item = xccl piped into lrat-check), XC per-item cap in s (3600),
+#      PAR parallel items (4; each item = xccl piped into lrat-check-strict and lrat-trim), XC per-item cap in s (3600),
 #      BUDGET s after the start of the item loop when no further item starts (16800 = 280 min; job limit 355 min).
 # Prints the TOOLS lines (tools.sh), one XITEM line per item of this chunk (run_item.sh; 'XITEM case idx NOT-STARTED budget'
 # for items not started in time), and a summary line.  Item idx = row idx of compute/allt4q/mkcaseq.py K S.
@@ -38,5 +38,5 @@ one() {
 }
 export -f one
 tr '\n' '\0' < $L/items.txt | xargs -0 -P $PAR -I{} bash -c 'one "{}"' | tee $L/res.txt || true
-echo "summary $K-$S chunk $chunk: $(grep -c $'\tUNSAT\t.*\tc VERIFIED\t' $L/res.txt) unsat-verified, $(grep -c $'\tTIMEOUT\t' $L/res.txt) timeout, $(grep -c 'NOT-STARTED' $L/res.txt) not started, $(grep -c $'\tRELAXED-SAT\t' $L/res.txt) relaxed-sat, $(grep -c '^MODEL' $L/res.txt) models, $(grep -cE $'\t(ERROR|ANOMALY)' $L/res.txt) errors, of $(wc -l < $L/items.txt), $(( $(date +%s) - start )) s"
+echo "summary $K-$S chunk $chunk: $(grep -c $'\tUNSAT\t.*\tc VERIFIED\ts VERIFIED\t' $L/res.txt) unsat-verified, $(grep -c $'\tTIMEOUT\t' $L/res.txt) timeout, $(grep -c 'NOT-STARTED' $L/res.txt) not started, $(grep -c $'\tRELAXED-SAT\t' $L/res.txt) relaxed-sat, $(grep -c '^MODEL' $L/res.txt) models, $(grep -cE $'^XITEM\t.*\t(ERROR|ANOMALY|CHECK-FAIL)' $L/res.txt) errors, of $(wc -l < $L/items.txt), $(( $(date +%s) - start )) s"
 rm -rf $L

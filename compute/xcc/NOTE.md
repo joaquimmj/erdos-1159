@@ -2,7 +2,8 @@
 
 Status: **tooling and tests; no case closed by this route yet.** Items are the rows of `../allt4q/mkcaseq.py k s`
 (same index map; 9-29: `../x929/items.sha` = `../c929_q/items.sha`). An item counts as closed only with an XITEM line
-`UNSAT … c VERIFIED` (lrat-check, pinned below) on the CNF whose sha is logged and which acceptance rebuilds.
+`UNSAT … c VERIFIED s VERIFIED` (the proof checked by BOTH pinned checkers of §3, all guards of §3 met) on the CNF whose
+sha is logged and which acceptance rebuilds.
 
 ## 1. The direct CNF of an item
 Item row: P0 type (v1,v2,v3), pencil M;T;B2;B3 (slopes 2..12 of the 4-, 1-, 2-, 3-secants through P0), t, Z.
@@ -44,32 +45,74 @@ not refuted (control). The line block (§1.3) is the same text in every item and
 points, L0 carries P0 only, every other line 1..4 by the clauses. So `RELAXED-SAT` (xccl found a model) is not an
 artefact of the relaxation: `run_item.sh` then runs `src/verify.py` on S = P0 + model and prints a MODEL line; that would
 answer the question positively (it is rejected by acceptance as a closure, of course).
+**Independent review (2026-12-09): sound.** A reviewer with own code (own PG(2,p), own normal-form frame map) rebuilt the
+direct CNF from projective lines for 15 p = 13 rows (9-29 #2417 and rows of 7-25, 8-31, 7-27, 9-31) and 36 p = 7 / 11
+items: equal to xccl's as clause sets; 1,224 normal forms of the known q = 7 and q = 11 sets and 5,776 renormalised q = 7
+models violate 0 clauses of their own item CNF; point drops/additions are always rejected. Caveat taken over: `mkcol2.py`
+(exploration) hard-codes p = 13, ignores the type and has a `noZ` relaxation; it is not used here (dcnf.py checks the row
+against (k, s) and has no such flag).
 
-## 3. Trust base
-- **lrat-check** of the drat-trim distribution, commit `2e3b2dc0ecf938addbd779d42877b6ed69d9a985` (marijnheule/drat-trim
-  master, 2024-11-25; the HEAD that compute.yml clones today), `lrat-check.c` sha256 `bf07c2ac96b9035d…` (full value in
-  `tools.sh`), built with the Makefile flags `gcc -std=c99 -DLONGTYPE -O2`. It numbers the CNF clauses 1..N in file order,
-  checks every added lemma by RUP along the given hints (RAT only with negative hints, which xccl never writes), and prints
-  `c VERIFIED` iff it derived the empty clause and met no failed check. Clause ids are C `int`: xccl aborts (exit 6) past
-  2·10⁹ ids. lrat-check does not compare the `p cnf` clause count with the file (the CNF text is fixed by its sha anyway).
-- **dcnf.py** (the CNF; ~100 lines of Python, §1), **mkcaseq.py** rows (allt4q, reviewed), the argument of §2 and the
-  allt4q coverage argument it rests on (typeprune plan, harditems Lemma 2.3).
-- **Not trusted:** xccl.c. Its proof is checked by lrat-check against the file built by dcnf.py.
-- The integrity of the CI job logs (proofs are streamed, never stored).
+## 3. Trust base, checkers and guards
+**Defect of the unpatched lrat-check (found in review, 2026-12-09).** lrat-check of the drat-trim distribution, commit
+`2e3b2dc0ecf938addbd779d42877b6ed69d9a985` (`lrat-check.c` sha256 `bf07c2ac96b9035d…`), does NOT require a lemma's hints
+to reach a conflict: when the hints run out without a conflict, `checkRedundancy` returns SUCCESS and `checkClause`
+accepts the lemma whenever the negated pivot was never introduced (the strict test on its line 161 is commented out).
+For the empty clause the pivot is 0 and that test always passes, so **any empty-clause line is accepted**:
+`p cnf 1 1 / 1 0` with the proof `2 0 0` gives `c VERIFIED`, exit 0, and so do xccl proofs whose root line lost some or
+all of its hints, or a half proof with `id 0 0` appended. (Non-empty xccl lemmas were in practice checked as RUP, since
+every variable occurs in both polarities; the gap is exactly the root step, i.e. xccl's top-level case split.) An earlier
+version of this note said lrat-check prints `c VERIFIED` iff it derived the empty clause; that was wrong. **Every verdict
+obtained with the unpatched checker (wave-2 9-29 #2417, 202 s; the first version of this directory) is void and has been
+or must be re-run.** (The wave-2 run also had xccl write the CNF while lrat-check read it, a race.)
 
-## 4. Design: which CNF lrat-check reads
-`run_item.sh`: `dcnf.py` writes `c.cnf` from the item row; its sha256/16 is logged; `xccl c.cnf | lrat-check c.cnf`.
+**Checkers now used, both on every item, both required** (`tools.sh`, `run_item.sh`: `xccl c.cnf | tee fifo |
+lrat-check-strict c.cnf`, `lrat-trim --rup -S --no-trim -q c.cnf fifo`):
+- **lrat-check-strict** = the pinned `lrat-check.c` + `lrat-check-strict.patch` (79 lines; patched source sha256
+  `e22e60b14e4232d0…`), built `gcc -std=c99 -DLONGTYPE -O2` (drat-trim Makefile flags). The patch: every lemma must be
+  RUP along its hints (hints ending without a conflict = failure; minimal fix = uncommenting line 161); RAT hints
+  rejected (xccl never writes them); hint and deletion ids bounds-checked (unknown id = error instead of an out-of-bounds
+  read); lemma ids strictly increasing; deleting an unknown or deleted id is an error; the number of CNF clauses read
+  must equal the `p cnf` header and the CNF must be fully parsed; unparsed proof text is an error.
+- **lrat-trim** 0.2.1-rc3 (Armin Biere), `test/cnf/lrat-trim.c` of CaDiCaL commit `e4d9bd93af444c6575a908a24da2c4130cb2a1c7`
+  (sha256 `16236d5af885f24a…`), in streaming forward mode without trimming (`-S --no-trim`, ~28 MB; the default trimming
+  mode keeps the whole proof in memory), `--rup`. Verdict: exit 20 and `s VERIFIED` (it exits 0 with no verdict on an
+  empty or truncated proof). An independent code base, so a single checker bug does not close an item.
+Both pins are checked by source sha in `tools.sh` (it uses `$TOOLS/drat-trim` / `$TOOLS/cadical` if they are at the pins,
+else clones and checks out the pins; compute.yml itself clones HEAD unpinned).
+
+**Guards in run_item.sh (verdict UNSAT only if all hold):** no timeout (exit 124/137); xccl exit 0 and its stderr has
+`CNF matches the canonical CNF` and `refuted (empty clause emitted)`; lrat-check-strict exit 0, exactly one line
+`c VERIFIED` and no line containing NOT VERIFIED / FAILED / ERROR / WARNING / STRICT; lrat-trim exit 20 and
+`s VERIFIED`; and the count check: lrat-check-strict's `Added clauses` minus the CNF clause count equals xccl's node count
+and `Deleted clauses` = nodes − 1 (one lemma per search node; for 9-29 #2417: 12,695,478 − 224,945 = 12,470,533 and
+12,470,532). Otherwise TIMEOUT / RELAXED-SAT / ERROR-xccl<rc> / ANOMALY-xccl<rc> / CHECK-FAIL-<what>, with an XGUARD line
+of the raw exit codes. Tests (c) and (f) of `test_xcc.py` run all review tampers against both checkers and fake xccl
+binaries (root hints removed, only an empty clause, misreported node count, missing messages) through `run_item.sh`,
+also with the unpatched checker plugged in: none gives UNSAT.
+
+**Trust base.** The two checkers above (an item needs both); `dcnf.py` (the CNF; ~100 lines of Python, §1); the
+`mkcaseq.py` rows (allt4q, reviewed); the argument of §2 and the allt4q coverage argument it rests on (typeprune plan,
+harditems Lemma 2.3); the integrity of the CI job logs (proofs are streamed, never stored). **Not trusted:** xccl.c; its
+proof is checked against the file built by dcnf.py. The CNF is bound by its sha: the checkers read numbers with `%i`
+(lrat-check: a leading 0 would mean octal) and xccl with `%d`; only dcnf.py's plain-decimal output, rebuilt at
+acceptance, guarantees they read the same formula. Clause ids are C `int` in lrat-check: xccl aborts (exit 6) past
+2·10⁹ ids.
+
+## 4. Design: which CNF the checkers read
+`run_item.sh`: `dcnf.py` writes `c.cnf` from the item row; its sha256/16 is logged; `xccl c.cnf | tee fifo |
+lrat-check-strict c.cnf` and `lrat-trim … c.cnf fifo`.
 The first line of the file, `c xccl-item p=13 c=… fix=… forb=…`, describes the item for xccl (lrat-check skips comment
-lines before `p cnf`). xccl rebuilds the canonical CNF of that header in memory and compares it clause by clause with
+lines before `p cnf`; so does lrat-trim). xccl rebuilds the canonical CNF of that header in memory and compares it clause by clause with
 the file (exit 5 on any difference, before the search), so its hint ids refer to exactly the clause numbering of the
 file lrat-check reads. The canonical order is documented in the header of `xccl.c` and in `dcnf.py` (units in listed
 order; lines (a, b) lexicographic, ALO then the 5-subsets in colex order; columns μ ascending, AtMost then AtLeast,
 subsets in colex order). Robustness: the CNF is built once, by the independent builder, and the same file is checked;
-a numbering disagreement can only make lrat-check fail, never verify a wrong CNF. Acceptance rebuilds every CNF with
+a numbering disagreement can only make the checkers fail, never verify a wrong CNF. Acceptance rebuilds every CNF with
 dcnf.py from the mkcaseq row and compares the sha. (Rejected alternative: xccl writes its own CNF and a set comparison
 with dcnf's; it puts xccl's writer into the trust base, or needs a second comparison step per item.)
 Test (a) checks dcnf.py against `xccl -w` (from an xcc input written independently in the test, byte-identical) and
-against a third, set-based builder in the test, on 8-26 #0, 9-29 #0, #2417, #4619 and one item each of 7-25, 8-27, 11-34.
+against a third, set-based builder and a fourth one built from the projective plane (lines by incidence, no affine line
+formula), on 8-26 #0, 9-29 #0, #2417, #4619 and one item each of 7-25, 8-27, 11-34.
 
 ## 5. Files
 - `xccl.c` (+ `Makefile`): search and proof; `xccl ITEM.cnf > proof`, `xccl -n ITEM.cnf` (check only),
@@ -78,34 +121,43 @@ against a third, set-based builder in the test, on 8-26 #0, 9-29 #0, #2417, #461
   6 id overflow. Behaviour of the exploration version kept (same branching and proof steps; output buffered; it now
   reads the CNF instead of writing it).
 - `dcnf.py`: the CNF (`dcnf.py K S TYPE M T B2 B3 t Z`, `--idx K S IDX`, `--sha`, `--p 11` for q = 11 tests).
-- `tools.sh`: builds xccl and the pinned lrat-check (from `$TOOLS/drat-trim`'s checkout if it is at the pin, else a
-  clone), prints `TOOLS …` lines (source sha16, binary sha16, commit).
+- `tools.sh`: builds xccl, lrat-check-strict (pinned source + `lrat-check-strict.patch`) and lrat-trim (pinned), plus
+  the unpatched lrat-check for the defect test; prints `TOOLS …` lines (commit, source sha16, binary sha16).
 - `run_item.sh K S IDX TYPE M T B2 B3 t Z`: one line
-  `XITEM case idx type M;T;B2;B3 t Z verdict sha16_cnf nodes lrat_verdict search_s check_s` (tabs); verdict UNSAT only if
-  lrat-check printed `c VERIFIED` and xccl exited 0; RELAXED-SAT adds RSOL, RSOL-VERIFY and (verify OK) MODEL lines.
-  search_s / check_s: wall seconds from the start until xccl / lrat-check exit (they run piped, so they are close).
+  `XITEM case idx type M;T;B2;B3 t Z verdict sha16_cnf nodes lrat_verdict trim_verdict search_s check_s` (14 fields,
+  tabs); verdict UNSAT only under the guards of §3; RELAXED-SAT adds RSOL, RSOL-VERIFY and (verify OK) MODEL lines.
+  search_s / check_s: wall seconds from the start until xccl / the later checker exits (they run piped, so they are close).
 - `run.sh <chunk> <chunks>` (env CASE=K-S, DIR, PAR 4, XC 3600 s per item, BUDGET 16800 s), `mkdir_case.sh K S` →
   `compute/x<K><S>/run.sh` (compute.yml name `x<K><S>`), `../x929/` for 9-29.
-- `accept.py k s <logs> [--subset …]`: plan check, pinned-checker TOOLS line, every idx UNSAT + `c VERIFIED` with the
-  row's data, CNF sha rebuilt by dcnf.py; MODEL/RSOL/RELAXED-SAT/ANOMALY lines and conflicting duplicates rejected.
-- `test_xcc.py [--skip-long]`: tests (0), (a)–(e) of its docstring; ALL TESTS PASSED (2026-12-09, 4 min 42 s here,
-  2 min with --skip-long).
+- `accept.py k s <logs> [--subset …]`: plan check, TOOLS lines of both pinned checkers, every idx UNSAT + `c VERIFIED`
+  + `s VERIFIED` with the row's data, CNF sha rebuilt by dcnf.py; MODEL/RSOL/RELAXED-SAT/ANOMALY lines, conflicting
+  duplicates and 13-field lines (unpatched-checker version) rejected.
+- `test_xcc.py [--skip-long]`: tests (0), (a)–(f) of its docstring; ALL TESTS PASSED (2026-12-09: 74 checks in full,
+  72 with --skip-long).
 
-## 6. Measurements (this container: 4 cores shared, load ≈ 7–9, nice 10)
-| item | nodes | xccl+lrat-check (piped, wall) | previous route |
+## 6. Measurements (this container: 4 cores shared with other jobs, load ≈ 10–13, nice 10)
+Smoke run with both checkers (`run_item.sh`, 2026-12-09; every line UNSAT, `c VERIFIED`, `s VERIFIED`, all guards met;
+`accept.py --subset` ACCEPTED for each case). CPU = user + sys of xccl + lrat-check-strict + lrat-trim together.
+| item | nodes | CPU | wall (loaded) |
 |---|---|---|---|
-| 8-26 #0 (rep 1, t 2, Z 1,2,3) | 1,345,226 | 19.8 s | kissat + drat-trim: drat-trim alone 494 s |
-| 9-29 #2417 (t 3, Z 9,10,12) | 12,470,533 | 178.2 s, 167.1 s (two runs) | kissat + drat-trim ≈ 5,000 s (exploration) |
-| q = 11 (4,21) Klein items | 15,515 | 0.4 s (RELAXED-SAT, model verified) | |
-xccl alone on 9-29 #2417 (exploration build, output to /dev/null): 68 s CPU; lrat-check is the larger share.
-The exploration measured xcc node counts of other cases (`wave2/dual/res_xcc*.txt`): up to 2.6·10⁸ nodes (11-34) for
-the variant with Hall pruning; xccl has no v4/Hall pruning, so node counts of hard items are larger. Calibrate per case
-before a full run (open question 1).
+| 9-29 #0 (t 2, Z 1,2,3) | 14,749,428 | 144.7 s | 278 s |
+| 9-29 #2417 (t 3, Z 9,10,12) | 12,470,533 | 122.6 s | 269 s |
+| 9-29 #2358 (t 3, Z 4,9,10) | 12,707,184 | 137.7 s | 237 s |
+| 9-29 #3070 (t 3, Z 8,9,10) | 12,947,672 | 135.4 s | 196 s |
+| 9-29 #3428 (t 2, Z 3,8,11) | 13,075,324 | 130.3 s | 189 s |
+| 8-26 #0 | 1,345,226 | 12.0 s | 15 s |
+| 7-25 #71104 | 668,922 | 5.9 s | 7 s |
+| 8-27 #24303 | 2,214,301 | 20.7 s | 28 s |
+(9-29 #2358, #3070, #3428 drawn with seed 20261209; 7-25 and 8-27 items likewise; log: `smoke_20261209.txt`.) Previous route for comparison:
+8-26 #0 drat-trim check alone 494 s; 9-29 #2417 kissat + drat-trim ≈ 5,000 s (exploration). The 9-29 items so far are
+uniform (12–15·10⁶ nodes, ≈ 135 CPU s); the exploration's xcc node counts of other cases (`wave2/dual/res_xcc*.txt`) reach
+2.6·10⁸ (11-34, with Hall pruning that xccl lacks), so calibrate per case (`compute/x929cal`: 64 random 9-29 items).
 
 ## 7. Open questions
-1. Cost per case: only two p = 13 items measured end to end. A calibration run (a few hundred items per case, e.g.
-   through todo.txt) should precede full runs; items beyond XC = 3600 s come back TIMEOUT and need another route.
-2. lrat-check is now a second checker in the trust base (drat-trim was the only one so far). Its source is small
-   (509 lines); a review of it, or a second LRAT checker (e.g. cake_lpr) on a sample, would strengthen the claim.
+1. Cost per case: eight p = 13 items measured end to end (§6). A calibration run (`compute/x929cal`, or a todo.txt
+   sample per case) should precede full runs; items beyond XC = 3600 s come back TIMEOUT and need another route.
+2. The route rests on two LRAT checkers that are new to the project (drat-trim was the only checker so far): the
+   patched lrat-check (509 + 79 lines, reviewed; the review found the defect of §3) and lrat-trim (not line-reviewed
+   here; it rejected every tamper of the review). A formally verified checker (cake_lpr) on a sample would add more.
 3. The relaxation is argued in §2 and checked clause by clause by UP for one item (8-26 #0) and on units, columns and a
    sample for 9-29 #2417; a check over more items is cheap (about a minute per item in Python here) if a reviewer wants it.
