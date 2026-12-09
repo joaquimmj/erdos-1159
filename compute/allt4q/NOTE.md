@@ -16,3 +16,9 @@ compute/c<K><S>_q/ (run.sh may set PAR/SC/CC/BUDGET before exec).
 Measured (local, under load, kissat + drat-trim, 6-25 items 100 (t=2) and 30000 (t=3)): base allt4 521+346 s and
 534+356 s; allt4q 210+284 s and 316+397 s. 9-29 (harditems NOTE §4.2): t=4 items 25 s or trivial, t=2 ≈ 270 s,
 t=3 ≈ 1,070 s solve (base 805-1,340 s + 1,417-1,967 s check).
+**Drop rule D1 (optional, `dropd1.py`, 2026-12-09).** A filter of the `mkcaseq.py` rows (kept rows verbatim, same idx;
+`--idx` gives a todo.txt): an item (τ, t, Z) is dropped if for some ordering (q, r) of S ∩ L1 \ P0 that keeps t fewer
+than m = max(1, 2p+1−s) values e ∉ Z satisfy sorted((Z−e)/(r−q)) ≥lex Z (Lemma R8g: re-choosing (Q1, R, M1) inside the
+lex-leader frame; Blokhuis–Brouwer for m = 2 at s = 25, `--m1` avoids it). Statement, proof, counts and tests in the
+docstring of `dropd1.py`; `test_dropd1.py` ALL TESTS PASSED. Kept: 9-29 4,620 → 4,340; 7-25 84,480 → 71,168; all open
+cases + 9-29 + 6-25: 852,720 → 787,536. `--r11d` also drops items already refuted by the empty clause of `--clsvec`.
