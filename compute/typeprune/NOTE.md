@@ -64,3 +64,31 @@ t4=43, U={(4,2,1)} t4=43,44,45; 7-27 U={(2,5,0),(3,3,1)} t4=40,41 (full runs: 1 
 U={(2,5,0),(4,1,2)} t4=40; 8-29 U={(2,4,0),(3,2,1)} t4=56, U={(3,2,1)} t4=56; 8-27, 8-28, 9-30, 9-31: each single
 type has a survivor at the first L1-feasible t4. A t4-dependent split (add a t4 constraint to items of a type) or
 level-3 arguments would be needed to go further.
+
+## 6. t4-dependent plans (`plan_t4.txt`, `check_ranges.py`, `check_ranges.txt`: ALL PLANS VERIFIED)
+For a spectrum t let K'(t4) = {P0 types tau with t4 in R_tau}. Claim: every minimal S of case (k,s) with spectrum t has
+a k-point with type in K'(t4) (none at all if K'(t4) is empty). Same proof as §2, applied per spectrum: the certificate
+for t4 says no S with that spectrum has all k-points of types in U(t4) = T \ K'(t4). Choose P0 as a k-point with type
+in K'(t4); its item (type tau) then has t4(S) in R_tau, so items of type tau may carry the constraint "t4 in R_tau".
+`check_ranges.py` enumerates the spectra itself and verifies one certificate per spectrum with U(t4). All level 1,
+except 7-27 t4 = 42 (U = {(2,5,0),(3,3,1)}, level 2, 100 certificates). Plans: see `plan_t4.txt`.
+Encoding: `gen826allR.py` = compute/allt4/gen826all.py + `--t4set "a-b,c,..."` (Sinz counter g_j <-> #4-secants >= j,
+full equivalence; units g_{lo}, ¬g_{hi+1} and one clause ¬g_v ∨ g_{v+1} per gap value v). `test_t4set.py`: byte-identical
+without the option; on the q=7 test sets and Klein's q=11 set, random normal forms are accepted when the set contains the
+true t4 and rejected otherwise (gap, above, below).
+Level-2 screening of narrower ranges (not evidence): survivors for 7-27 U={(2,5,0),(4,1,2)} t4=40,41; 8-29
+U={(2,4,0),(3,2,1)} t4=56,57,58; 7-25 U={(4,3,0)} and U={(5,1,1)} at t4=35..38. So no range shrinks further.
+
+## 7. Cost of --t4set (`measure_results.tsv`, local kissat 4.0.4 -n, 3-4 jobs in parallel, wall seconds; not evidence)
+| item | none | --t4set |
+|---|---|---|
+| 7-26 (4,2,1) x3 | 151 / 162 / 229 | 172 / 157 / 246 (42-45) |
+| 7-27 (3,3,1) x2 | 1031 / 891 | 1370 / 979 (40-41) |
+| 7-27 (3,3,1) #3, 8-29 (3,2,1) #1 | >1200 / >1200 | not measured (container restarts) |
+No speed-up; the t4 counter costs a little. The t4 plans are therefore mainly useful as a proof-level fact (fewer
+spectra per item), not for solver time.
+
+## 8. Pencils
+The polynomial (Rédei) route on the pencil at P0 with L0 at infinity: every line through a point of L0 \ {P0} meets
+A = S \ {P0} in 1..4 points, so Π_{a∈A}(X − z_a + yμ_a) is divisible by X^p − X for every y, giving e_j(μ-multiset) = 0
+for s−p−1 < j < p−1. This range is empty for s ≥ 25, so the route is vacuous for every open case.
