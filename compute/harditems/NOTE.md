@@ -59,5 +59,60 @@ P ≠ P0) is deleted; every other clause is kept verbatim (same variable numberi
 item CNF, so every model of the item CNF is a model of it: UNSAT of the relaxed CNF implies UNSAT of the item
 (ENCODING.md §6 already drops per-point bounds this way). The pencil, the 4-secant count at P0 and the type of P0 stay.
 
-## 4. Measurements
-(see the tables below; filled in as runs finish)
+## 4. Measurements (this container, 4 cores; most runs shared the machine with 4-6 jobs, so times are "under load")
+**4.1 Proxy 8-26, item rep 1, t = 2, Z = {1,2,10}** (kissat -n, 4 jobs in parallel; 8-26 has the same s = 3k + 2 shape):
+| variant | s | remark |
+|---|---|---|
+| base (c826_all item) | 57 (t=3: 60, t=4: 66) | |
+| `--elz` (R8), Z of orbit rank 0 / 3 / 6 / 9 | 57 / 53 / 68 / 61 | no gain (base 57-71 for the same Z) |
+| kissat `--unsat` / CaDiCaL | 48 / 62 | |
+| `--tan 1` (minimality per point) / `--pcount` | 66 / 379 | redundant constraints hurt |
+| split `--two z0` (12 leaves) | 5.0-6.4 per leaf, ≈ 70 total | no gain |
+| split `--lx 5:Zm` (220 leaves) | 1.2 per leaf, ≈ 264 total | 4.6x worse |
+| coarser item: 6 Z at once (`--l2min 8`) | 680 | vs ≈ 6 x 60: coarser is worse |
+| `--drop pt` / `--drop size` / `--drop pt,size` | 30.6 / 62.6 / 36.2 | per-point block is dead weight |
+| `--clsfr`: t=4 / t=2 | 7.6 / 22.3 | |
+| `--clsvec`: t=4 / t=2 / t=3 | 6.7 / 27.0 / 60.4 | t=3 with Z of class G: no constraint bites |
+| `--clsvec --drop pt`: t=2 / t=3 | 13.7 / 34.8 | |
+| with proof + drat-trim: base / `--clsvec --drop pt` (t=2) | 55 + 67 = 122 / 12 + 16 = 28 | proof 65 MB / 24 MB |
+
+**4.2 9-29** (base: `../probe_929_1032/MEASURE.md`, kissat 805-1,340 s + drat-trim 1,417-1,967 s per item):
+| item | variant | solve | check | remark |
+|---|---|---|---|---|
+| rep 3, t=4, Z={1,2,10} | `--clsvec --drop pt`, mono | 25 | | 4 frames |
+| rep 3, t=2, Z={1,2,10} | same | 272 | | |
+| rep 3, t=3, Z={1,2,10} | same, mono | 1,066 | (lost in a restart; rerun) | |
+| rep 3, t=3, Z={1,2,10} | same, CnC depth 8 (262 leaves, all VERIFIED, cover VERIFIED) | 556 | 757 | wall 1,317 |
+| rep 4, t=3, Z={1,2,10} | `--drop pt`, mono | 912 | | trivial stabiliser |
+| rep 4, t=3, Z={1,2,10} | same, 288 cubes, no proof | 606 (sum) | | max cube 273 |
+| rep 1, t=3, Z={2,5,9} | `--clsvec --drop pt`, mono | 1,070 | | |
+| idx 395 (rep 1, t=3, Z={5,8,9}) | run.sh (CnC): 322 leaves | 483 | 681 | |
+| idx 1235 (rep 2, t=4, Z={3,11,12}) | run.sh: whole item | 0.01 | 0.09 | contradiction by propagation |
+
+**4.3 11-34** (one pencil, 6 frames):
+| item | variant | result |
+|---|---|---|
+| t=3, Z={1,2,3} | base (c929-style item) | no verdict in 3,959 s |
+| t=4, Z={1,2,3} | `--clsvec --drop pt`, mono | UNSAT 123 s |
+| t=4, Z={1,2,3} (idx 440) | run.sh CnC depth 3 (test) | 23 leaves VERIFIED, 232 s + 344 s check |
+| t=2, Z={1,2,3} | `--clsvec --drop pt`, mono | no verdict in 4,094 s |
+| t=2, Z={1,2,3} | same, CnC depth 8, CT 30 | 228 leaves VERIFIED (644 s + 963 s) when the container restarted, 301 queued |
+| t=3, Z={1,2,3} | same, CnC depth 8, CT 30 | 195 leaves VERIFIED (915 s + 1,310 s), 481 queued (heavy re-cubing) |
+
+**4.4 10-32**: base item (rep 1, t=2, Z={1,2,3}): no verdict in 2,617 s.
+
+## 5. Cube-and-conquer (`la.c`, `cnc_item.sh`, `run_cnc.sh`, `accept_cnc.py`)
+- `la.c` (own code, ≈ 120 lines): failed-literal look-ahead on the 183 point variables, score (1+n(v))(1+n(¬v)),
+  depth-d complete decision tree; failed literals are emitted as their own (propagation-refuted) cube, so the leaves are
+  always a complete tree. CaDiCaL's `generate_cubes`/`lookahead` were tried first (`cuber.cpp`): generate_cubes returns
+  internal literals and lookahead ignores assumptions, so not used. march_cu (used in `../w_cnc8`) was not built here.
+- `cnc_item.sh`: whole item first for MONO_T s (easy items: no cubes); else la depth DEPTH; each leaf = item CNF + unit
+  clauses, kissat with proof (limit CT; on timeout the leaf is re-cubed with depth DEPTH2), drat-trim; finally the cover
+  (negated leaves alone, `p cnf nv #leaves`) through kissat + drat-trim. ENCODING.md §13.1 (b) then gives UNSAT.
+- `run_cnc.sh` (via `h929/run.sh`, `h1032/run.sh`, `h1134/run.sh`; MODE=mono runs `run_items.sh`, the c929 pattern):
+  same index map as `../c929_all`, one ITEM line per item with verdict, leaf counts, cover verdict, times, the item CNF
+  sha256/16 and the sha256/16 of the per-leaf log (written to $OUT for the artifact).
+- `accept_cnc.py K S NREP <ITEM files> [--leaves DIR] [--rehash n]`: index map, verdicts, leaf-log digest, every leaf
+  UNSAT + VERIFIED, an independent pure cover check (DPLL on the leaf cubes), CNF rehash of sampled items and leaves.
+  Tested on the real run of 11-34 idx 440 (accepted for that item) and three tamperings (a leaf verdict, a deleted leaf,
+  a deleted leaf with the digest recomputed: rejected by digest, digest, cover).
