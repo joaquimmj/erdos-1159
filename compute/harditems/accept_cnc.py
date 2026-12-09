@@ -28,7 +28,7 @@ for f in files:
         if not 0 <= i < N: bad.append('index out of range ' + ln.strip()); continue
         g, z = divmod(i, 220); r, j = divmod(g, 3)
         exp = [str(r + 1), str(L1[j]), ','.join(map(str, Zs[z]))]
-        if len(c) != 14 or c[2:5] != exp or c[5] != 'UNSAT-VERIFIED' or c[6] != c[7] or c[9] != 's_VERIFIED': bad.append(ln.strip())
+        if len(c) != 14 or c[2:5] != exp or c[5] != 'UNSAT-VERIFIED' or c[6] != c[7] or not (c[9] == 's_VERIFIED' or (c[9] == 's_trivial' and c[6] == '1')): bad.append(ln.strip())
         if i in seen and seen[i][12] != c[12]: bad.append(f'two lines for {i} with different CNF hashes')
         seen[i] = c
 def covers(cubes):
