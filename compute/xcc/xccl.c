@@ -1,6 +1,9 @@
 /* xccl: exact-cover search over the affine column picture of an item, emitting an LRAT refutation of the
-   item's DIRECT CNF (compute/xcc/NOTE.md).  Cleaned copy of the exploration program xccl.c (same branching,
-   same proof steps); xccl is NOT part of the trust base: lrat-check verifies its output against the CNF file.
+   item's DIRECT CNF (compute/xcc/NOTE.md).  Cleaned copy of the exploration program xccl.c.
+   v1.1: branching heuristics in search(): MRV tie-break by kill + cover, children ordered by weighted cover.
+   v1.2: shortened lemmas (only the path literals the derivation uses; backjump when a child's lemma does not contain
+   its branch literal), root-reduced clauses (aux lemmas), line/point tables.
+   xccl is NOT part of the trust base: lrat-check verifies its output against the CNF file.
 
    Affine picture (ENCODING.md §5 normal form): P0 = (0,0,1), L0 = {x = 0} tangent at P0.  The affine point (1,mu,z)
    is variable X(mu,z) = mu*p + z + 1 (mu, z in F_p, p*p variables).  Column mu = the line y = mu x through P0 minus P0.
@@ -27,8 +30,16 @@
            xccl -w OUT.cnf [-n] < item.in   read an item in the xcc input format (p k / c[0..p-1] / nf pairs / ne pairs
                                   [/ v4, ignored]), write its canonical CNF to OUT.cnf, then search (unless -n)
            xccl --version
-   proof: one lemma per search node = negation of its decision path, with RUP hints; the root lemma is the empty
-   clause; a node's children are deleted after the node.  If the search reaches a model of the direct CNF, xccl
+   proof: one lemma per search node = negation of the decision-path literals its RUP derivation uses (a subset of the
+   path), with RUP hints; the root lemma is the empty clause; a node's children are deleted after the node.  If a
+   child's lemma does not contain the child's branch literal it already refutes the node: the remaining siblings are
+   skipped (backjump) and the node is derived from that child and the earlier children its lemma mentions.
+   Before the search: one unit lemma per point dead at the root that is not a CNF unit (root units); during the
+   search, a CNF clause used as a hint that contains literals false at the root (fixed points / root-dead points) is
+   replaced by an aux lemma = the clause without them (hints: their units, then the clause), written at first use.
+   Root units and aux lemmas are deleted after the root lemma.  'nodes N' on stderr counts ALL lemmas (search nodes +
+   aux lemmas + root units; search nodes are reported separately as search-nodes=); every lemma but the root is
+   deleted exactly once, so run_item.sh's count guard (added - CNF = N, deleted = N - 1) holds literally.  If the search reaches a model of the direct CNF, xccl
    prints "c SOL mu,z ..." on stdout and "RELAXED-SAT SOL mu,z ..." on stderr and stops (the proof is then incomplete).
    exit codes: 0 refuted (empty clause emitted), 4 RELAXED-SAT, 1 usage/input error, 2 internal error,
                3 contradictory units (no proof), 5 CNF differs from the canonical CNF, 6 clause id overflow. */
@@ -36,7 +47,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
-#define XCCL_VERSION "xccl 1.0 (compute/xcc, canonical direct CNF v1)"
+#define XCCL_VERSION "xccl 1.2 (compute/xcc, canonical direct CNF v1)"
 #define MP 17
 #define MAXID 2000000000LL /* lrat-check stores clause ids in int */
 int p, c[MP];
@@ -44,27 +55,32 @@ int nf, fx[MP * MP][2], ne, ex[MP * MP][2];
 long long nodes = 0, nextid;
 typedef struct {
   signed char st[MP][MP], cnt[MP][MP], blk[MP][MP], placed[MP], alive[MP][MP], colc[MP], linc[MP][MP], zl[MP];
-  int src[MP][MP]; /* unit clause id for fixed/forbidden points, 0 for decisions */
 } State;
 State S;
 long long lineAL[MP][MP], lineAM[MP][MP], colAM[MP], colAL[MP];
 long long binom[MP + 2][MP + 2];
 static void die(int code, const char *msg) { fprintf(stderr, "xccl: %s\n", msg); exit(code); }
-static inline int lb(int a, int mu, int z) { int v = (z - a * mu) % p; return v < 0 ? v + p : v; }
+int SRC[MP][MP]; /* unit clause id for fixed/forbidden points (set at the root only), 0 otherwise */
+unsigned char LBt[MP][MP][MP], LZt[MP][MP][MP]; /* LBt[mu][z][a] = b of the line of slope a through (mu, z); LZt[a][b][mu] = z */
+static inline int lb(int a, int mu, int z) { return LBt[mu][z][a]; }
+static void init_tables(void) {
+  for (int a = 0; a < p; a++) for (int mu = 0; mu < p; mu++) for (int z = 0; z < p; z++) {
+    int v = (z - a * mu) % p; LBt[mu][z][a] = v < 0 ? v + p : v; LZt[a][z][mu] = (a * mu + z) % p; }
+}
 static inline int X(int mu, int z) { return mu * p + z + 1; }
 static inline void setalive(int mu, int z, int v) {
   if (S.alive[mu][z] == v) return;
   int d = v ? 1 : -1; S.alive[mu][z] = v; S.colc[mu] += d;
   for (int a = 0; a < p; a++) S.linc[a][lb(a, mu, z)] += d;
 }
-static void setex(int mu, int z, int src) { S.st[mu][z] = 2; S.src[mu][z] = src; setalive(mu, z, 0); }
+static void setex(int mu, int z, int src) { S.st[mu][z] = 2; if (src) SRC[mu][z] = src; setalive(mu, z, 0); }
 static void setin(int mu, int z, int src) {
-  S.st[mu][z] = 1; S.src[mu][z] = src; setalive(mu, z, 0); S.placed[mu]++;
+  S.st[mu][z] = 1; if (src) SRC[mu][z] = src; setalive(mu, z, 0); S.placed[mu]++;
   if (S.placed[mu] == c[mu]) for (int w = 0; w < p; w++) setalive(mu, w, 0);
   for (int a = 0; a < p; a++) {
     int b = lb(a, mu, z);
     if (S.cnt[a][b] == 0) S.zl[a]--;
-    if (++S.cnt[a][b] == 4) for (int m2 = 0; m2 < p; m2++) { int z2 = (a * m2 + b) % p; S.blk[m2][z2]++; setalive(m2, z2, 0); }
+    if (++S.cnt[a][b] == 4) for (int m2 = 0; m2 < p; m2++) { int z2 = LZt[a][b][m2]; S.blk[m2][z2]++; setalive(m2, z2, 0); }
   }
 }
 /* colex rank of a sorted subset */
@@ -86,27 +102,70 @@ static void ostr(const char *s) { while (*s) oc(*s++); }
 /* ---------------- proof bookkeeping ---------------- */
 int path[4096], np = 0;
 int stamp[MP * MP + 2], curstamp = 1, val[MP * MP + 2];
+int pmark[MP * MP + 2], used[MP * MP + 2];
+typedef struct { unsigned long long w[(MP * MP + 2 + 63) / 64]; } VS;
+static inline int vs_has(const VS *m, int v) { return (m->w[v >> 6] >> (v & 63)) & 1; }
+static inline void touch(int v) { if (pmark[v] == curstamp) used[v] = curstamp; }
+static void touch_vs(const VS *m, int skip) {
+  for (int k = 0; k < (int)(sizeof m->w / sizeof m->w[0]); k++) { unsigned long long x = m->w[k];
+    while (x) { int v = k * 64 + __builtin_ctzll(x); x &= x - 1; if (v != skip) touch(v); } }
+}
+VS lastmask;
 #define MAXH 8192
 long long hints[MAXH]; int nh;
 static inline void hint(long long id) { if (nh >= MAXH) die(2, "too many hints"); hints[nh++] = id; }
+/* ROOT-REDUCED CLAUSES.  rootf[v] = 1 for a fixed point, -1 for a point dead at the root (forbidden, tangent column,
+   column or line filled by fixed points), with runit[v] the id of a unit clause asserting it (a CNF unit, or a root unit
+   lemma written before the search).  Once aux_on, a CNF clause used as a hint that has literals false at the root is
+   replaced by the aux lemma 'clause minus those literals' (hints: their units, then the clause), written on first use;
+   root facts then need no hints.  Aux lemmas and root unit lemmas are deleted after the root (empty clause). */
+signed char rootf[MP * MP + 2]; long long runit[MP * MP + 2];
+int aux_on = 0; long long *auxid, naux = 0, nrunit = 0, *dlist, ndl = 0;
+static long long newid(void) {
+  long long id = nextid++;
+  if (id > MAXID) { oflush(); die(6, "clause id overflow (lrat-check uses int ids)"); }
+  return id;
+}
+static void hint_cnf(long long id, const int *lits, int n) {
+  if (aux_on) {
+    int red = 0;
+    for (int i = 0; i < n; i++) if (rootf[abs(lits[i])] == (lits[i] > 0 ? -1 : 1)) red = 1;
+    if (red) {
+      if (!auxid[id]) {
+        long long a = newid(); onum(a);
+        for (int i = 0; i < n; i++) if (rootf[abs(lits[i])] != (lits[i] > 0 ? -1 : 1)) { oc(' '); onum(lits[i]); }
+        ostr(" 0");
+        for (int i = 0; i < n; i++) if (rootf[abs(lits[i])] == (lits[i] > 0 ? -1 : 1)) { oc(' '); onum(runit[abs(lits[i])]); }
+        oc(' '); onum(id); ostr(" 0\n");
+        auxid[id] = a; dlist[ndl++] = a; naux++;
+      }
+      hint(auxid[id]); return;
+    }
+  }
+  hint(id);
+}
 static void ensure_true(int mu, int z) {
   int v = X(mu, z);
   if (S.st[mu][z] != 1) die(2, "ensure_true on a point not in S");
-  if (S.src[mu][z] == 0 || stamp[v] == curstamp) return;
-  hint(S.src[mu][z]); stamp[v] = curstamp; val[v] = 1;
+  if (stamp[v] == curstamp) { touch(v); return; }
+  if (aux_on && rootf[v] == 1) { stamp[v] = curstamp; val[v] = 1; return; }
+  if (SRC[mu][z] == 0) die(2, "decision not on the path");
+  hint(SRC[mu][z]); stamp[v] = curstamp; val[v] = 1;
 }
 static void ensure_false(int mu, int z) {
   int v = X(mu, z);
-  if (stamp[v] == curstamp) { if (val[v] != -1) die(2, "conflicting stamp"); return; }
-  if (S.st[mu][z] == 2) { if (S.src[mu][z]) hint(S.src[mu][z]); stamp[v] = curstamp; val[v] = -1; return; }
+  if (stamp[v] == curstamp) { if (val[v] != -1) die(2, "conflicting stamp"); touch(v); return; }
+  if (aux_on && rootf[v] == -1) { stamp[v] = curstamp; val[v] = -1; return; }
+  if (S.st[mu][z] == 2) { if (SRC[mu][z]) hint(SRC[mu][z]); stamp[v] = curstamp; val[v] = -1; return; }
   if (S.st[mu][z] == 1 || S.alive[mu][z]) die(2, "ensure_false on an in/alive point");
   if (S.blk[mu][z]) { /* a full line through it: AMO clause of that line on its 4 points and this one */
     for (int a = 0; a < p; a++) { int b = lb(a, mu, z); if (S.cnt[a][b] == 4) {
       int s[5], n = 0;
-      for (int m2 = 0; m2 < p; m2++) { int z2 = (a * m2 + b) % p; if (S.st[m2][z2] == 1) ensure_true(m2, z2); }
-      for (int m2 = 0; m2 < p; m2++) { int z2 = (a * m2 + b) % p; if (S.st[m2][z2] == 1 || m2 == mu) s[n++] = m2; }
+      for (int m2 = 0; m2 < p; m2++) { int z2 = LZt[a][b][m2]; if (S.st[m2][z2] == 1) ensure_true(m2, z2); }
+      for (int m2 = 0; m2 < p; m2++) { int z2 = LZt[a][b][m2]; if (S.st[m2][z2] == 1 || m2 == mu) s[n++] = m2; }
       if (n != 5) die(2, "bad full line");
-      hint(lineAM[a][b] + rank(s, 5)); stamp[v] = curstamp; val[v] = -1; return; } }
+      int L[5]; for (int i = 0; i < 5; i++) L[i] = -X(s[i], LZt[a][b][s[i]]);
+      hint_cnf(lineAM[a][b] + rank(s, 5), L, 5); stamp[v] = curstamp; val[v] = -1; return; } }
     die(2, "blocked point without a full line");
   }
   if (S.placed[mu] >= c[mu]) { /* full column: AM clause of the column */
@@ -114,19 +173,20 @@ static void ensure_false(int mu, int z) {
     for (int w = 0; w < p; w++) if (S.st[mu][w] == 1) ensure_true(mu, w);
     for (int w = 0; w < p; w++) if (S.st[mu][w] == 1 || w == z) s[n++] = w;
     if (n != c[mu] + 1) die(2, "bad full column");
-    hint(colAM[mu] + rank(s, n)); stamp[v] = curstamp; val[v] = -1; return;
+    int L[MP]; for (int i = 0; i < n; i++) L[i] = -X(mu, s[i]);
+    hint_cnf(colAM[mu] + rank(s, n), L, n); stamp[v] = curstamp; val[v] = -1; return;
   }
   die(2, "no reason for a dead point");
 }
 static void begin_lemma(void) {
   curstamp++; nh = 0;
-  for (int i = 0; i < np; i++) { int l = path[i], v = abs(l); stamp[v] = curstamp; val[v] = l > 0 ? 1 : -1; }
+  for (int i = 0; i < np; i++) { int l = path[i], v = abs(l); stamp[v] = curstamp; pmark[v] = curstamp; val[v] = l > 0 ? 1 : -1; }
 }
 static long long emit_lemma(long long *kids, int nk) {
-  long long id = nextid++;
-  if (id > MAXID) { oflush(); die(6, "clause id overflow (lrat-check uses int ids)"); }
+  long long id = newid();
   onum(id);
-  for (int i = 0; i < np; i++) { oc(' '); onum(-path[i]); }
+  memset(&lastmask, 0, sizeof lastmask);
+  for (int i = 0; i < np; i++) { int v = abs(path[i]); if (used[v] == curstamp) { oc(' '); onum(-path[i]); lastmask.w[v >> 6] |= 1ULL << (v & 63); } }
   ostr(" 0");
   for (int i = 0; i < nh; i++) { oc(' '); onum(hints[i]); }
   ostr(" 0\n");
@@ -138,25 +198,53 @@ static void col_finish(int mu, int pre[][2], int npre) {
   int s[MP], n = 0, need = p + 1 - c[mu];
   int used[MP] = {0};
   for (int i = 0; i < npre && n < need; i++) { used[pre[i][1]] = 1; s[n++] = pre[i][1]; }
+  if (aux_on) for (int w = 0; w < p && n < need; w++) if (!used[w] && rootf[X(mu, w)] == -1) { used[w] = 1; s[n++] = w; }
   for (int w = 0; w < p && n < need; w++) if (!used[w] && S.st[mu][w] != 1 && !S.alive[mu][w]) { ensure_false(mu, w); s[n++] = w; }
   if (n != need) die(2, "column finish: not enough false points");
   for (int i = 1; i < n; i++) for (int j = i; j > 0 && s[j] < s[j - 1]; j--) { int t = s[j]; s[j] = s[j - 1]; s[j - 1] = t; }
-  hint(colAL[mu] + rank(s, n));
+  int L[MP]; for (int i = 0; i < n; i++) L[i] = X(mu, s[i]);
+  hint_cnf(colAL[mu] + rank(s, n), L, n);
 }
 static void line_finish(int a, int b) {
-  for (int mu = 0; mu < p; mu++) { int z = (a * mu + b) % p; if (stamp[X(mu, z)] != curstamp || val[X(mu, z)] != -1) ensure_false(mu, z); }
-  hint(lineAL[a][b]);
+  int L[MP];
+  for (int mu = 0; mu < p; mu++) { int z = LZt[a][b][mu]; ensure_false(mu, z); L[mu] = X(mu, z); }
+  hint_cnf(lineAL[a][b], L, p);
 }
-/* returns the lemma id (> 0) or -1 if a model of the direct CNF was found */
+/* ---------------- branching heuristics (they only choose; the proof steps are unchanged) ----------------
+   Per search node, for an alive point (mu,z): kill = number of alive points that putting it into S kills (the rest of its
+   column if that column becomes full, the rest of every line through it with 3 points of S), cov = number of lines
+   through it not yet met (cnt 0), covw = sum over those lines of 720 / (alive points on the line).  Memoised per node. */
+static const int inv720[MP + 1] = {0, 720, 360, 240, 180, 144, 120, 102, 90, 80, 72, 65, 60, 55, 51, 48, 45, 42};
+long long pstamp[MP][MP]; int ptie[MP][MP], pval[MP][MP];
+static inline void pinfo(int mu, int z) {
+  if (pstamp[mu][z] == nodes) return;
+  pstamp[mu][z] = nodes;
+  int k = 0, cv = 0, cw = 0;
+  if (S.placed[mu] + 1 == c[mu]) k += S.colc[mu] - 1;
+  for (int a = 0; a < p; a++) { int b = lb(a, mu, z), n = S.cnt[a][b];
+    if (n == 0) { cv++; cw += inv720[(int)S.linc[a][b]]; } else if (n == 3) k += S.linc[a][b] - 1; }
+  ptie[mu][z] = k + cv; pval[mu][z] = cw;
+}
+/* tie key of a constraint (column typ 0 / line typ 1): sum of kill + cov over its alive points; larger is preferred */
+static int tiekey(int typ, int x1, int x2) {
+  int s = 0;
+  if (typ == 0) { for (int z = 0; z < p; z++) if (S.alive[x1][z]) { pinfo(x1, z); s += ptie[x1][z]; } }
+  else for (int mu = 0; mu < p; mu++) { int z = LZt[x1][x2][mu]; if (S.alive[mu][z]) { pinfo(mu, z); s += ptie[mu][z]; } }
+  return s;
+}
+/* returns the lemma id (> 0) or -1 if a model of the direct CNF was found.
+   Branching: (1) minimum number of children over all columns that still need points (children = alive - need + 1)
+   and all lines not yet met (children = alive points); (2) among those, the largest tie key, first found (columns mu
+   ascending, then lines (a,b) lexicographic) on equality; (3) children in decreasing covw of their point (stable). */
 static long long search(void) {
   nodes++;
   int typ = -1, x1 = 0, x2 = 0, best = 1 << 30, any = 0, cf = 0, cfa = 0, cfb = 0;
   for (int mu = 0; mu < p && !cf; mu++) { int need = c[mu] - S.placed[mu]; if (need > 0) {
     any = 1; if (S.colc[mu] < need) { cf = 1; cfa = mu; break; }
-    int w = S.colc[mu] - need + 1; if (w < best) { best = w; typ = 0; x1 = mu; } } }
+    int w = S.colc[mu] - need + 1; if (w < best) best = w; } }
   if (!cf) for (int a = 0; a < p && !cf; a++) if (S.zl[a]) for (int b = 0; b < p; b++) if (S.cnt[a][b] == 0) {
     any = 1; int n = S.linc[a][b]; if (n == 0) { cf = 2; cfa = a; cfb = b; break; }
-    if (n < best) { best = n; typ = 1; x1 = a; x2 = b; } }
+    if (n < best) best = n; }
   if (cf) {
     begin_lemma();
     if (cf == 1) col_finish(cfa, NULL, 0); else line_finish(cfa, cfb);
@@ -169,28 +257,49 @@ static long long search(void) {
     oc('\n'); fprintf(stderr, "\n");
     return -1;
   }
+  int bt = -1;
+  for (int mu = 0; mu < p; mu++) { int need = c[mu] - S.placed[mu]; if (need > 0 && S.colc[mu] - need + 1 == best) {
+    int t = tiekey(0, mu, 0); if (t > bt) { bt = t; typ = 0; x1 = mu; } } }
+  for (int a = 0; a < p; a++) if (S.zl[a]) for (int b = 0; b < p; b++) if (S.cnt[a][b] == 0 && S.linc[a][b] == best) {
+    int t = tiekey(1, a, b); if (t > bt) { bt = t; typ = 1; x1 = a; x2 = b; } }
+  if (typ < 0) die(2, "no branching constraint");
   int lst[MP][2], nl = 0;
   if (typ == 0) { for (int z = 0; z < p; z++) if (S.alive[x1][z]) { lst[nl][0] = x1; lst[nl][1] = z; nl++; } }
-  else for (int mu = 0; mu < p; mu++) { int z = (x1 * mu + x2) % p; if (S.alive[mu][z]) { lst[nl][0] = mu; lst[nl][1] = z; nl++; } }
+  else for (int mu = 0; mu < p; mu++) { int z = LZt[x1][x2][mu]; if (S.alive[mu][z]) { lst[nl][0] = mu; lst[nl][1] = z; nl++; } }
   int need = typ == 0 ? c[x1] - S.placed[x1] : 1, lim = nl - need + 1;
+  if (nl > 1) { /* value order: decreasing covw, stable insertion sort */
+    int key[MP];
+    for (int i = 0; i < nl; i++) { pinfo(lst[i][0], lst[i][1]); key[i] = pval[lst[i][0]][lst[i][1]]; }
+    for (int i = 1; i < nl; i++) for (int j = i; j > 0 && key[j] > key[j - 1]; j--) {
+      int t = key[j]; key[j] = key[j - 1]; key[j - 1] = t;
+      int t0 = lst[j][0], t1 = lst[j][1]; lst[j][0] = lst[j - 1][0]; lst[j][1] = lst[j - 1][1]; lst[j - 1][0] = t0; lst[j - 1][1] = t1; }
+  }
   State save = S; int np0 = np;
   long long kids[MP];
   if (np + 2 >= (int)(sizeof path / sizeof path[0])) die(2, "path too deep");
+  VS km[MP]; int nk = lim, kconf = -1;
   for (int i = 0; i < lim; i++) {
     State mid = S;
     path[np++] = X(lst[i][0], lst[i][1]);
     setin(lst[i][0], lst[i][1], 0);
     long long id = search();
     if (id < 0) return -1;
-    kids[i] = id;
+    kids[i] = id; km[i] = lastmask;
     S = mid; np--;
+    if (!vs_has(&km[i], X(lst[i][0], lst[i][1]))) { kconf = i; nk = i + 1; break; } /* backjump */
     setex(lst[i][0], lst[i][1], 0); path[np++] = -X(lst[i][0], lst[i][1]);
   }
   S = save; np = np0;
+  int kneed[MP];
+  for (int i = 0; i < nk; i++) kneed[i] = kconf < 0;
+  if (kconf >= 0) { kneed[kconf] = 1;
+    for (int j = kconf; j >= 0; j--) if (kneed[j]) for (int k = 0; k < j; k++) if (vs_has(&km[j], X(lst[k][0], lst[k][1]))) kneed[k] = 1; }
   begin_lemma();
-  for (int i = 0; i < lim; i++) { hint(kids[i]); int v = X(lst[i][0], lst[i][1]); stamp[v] = curstamp; val[v] = -1; }
-  if (typ == 0) col_finish(x1, lst, lim); else line_finish(x1, x2);
-  return emit_lemma(kids, lim);
+  for (int i = 0; i < nk; i++) if (kneed[i]) {
+    int v = X(lst[i][0], lst[i][1]); touch_vs(&km[i], v); hint(kids[i]);
+    if (i != kconf) { stamp[v] = curstamp; val[v] = -1; } }
+  if (kconf < 0) { if (typ == 0) col_finish(x1, lst, lim); else line_finish(x1, x2); }
+  return emit_lemma(kids, nk);
 }
 
 /* ---------------- canonical CNF: generation and comparison ---------------- */
@@ -331,6 +440,7 @@ int main(int argc, char **argv) {
   }
   if (nosearch) return 0;
   /* initial state: fixed points in, forbidden points out */
+  init_tables();
   memset(&S, 0, sizeof S);
   for (int a = 0; a < p; a++) S.zl[a] = p;
   for (int mu = 0; mu < p; mu++) for (int z = 0; z < p; z++) setalive(mu, z, c[mu] > 0);
@@ -345,9 +455,26 @@ int main(int argc, char **argv) {
     if (S.st[mu][z] == 1) die(3, "a point both fixed and forbidden");
     if (!S.st[mu][z]) setex(mu, z, 1 + nf + i);
   }
+  /* root facts (see ROOT-REDUCED CLAUSES) */
+  auxid = calloc(nextid + 1, sizeof *auxid); dlist = malloc((nextid + p * p + 1) * sizeof *dlist);
+  if (!auxid || !dlist) die(2, "out of memory");
+  for (int mu = 0; mu < p; mu++) for (int z = 0; z < p; z++) {
+    int v = X(mu, z);
+    if (S.st[mu][z] == 1) { rootf[v] = 1; runit[v] = SRC[mu][z]; continue; }
+    if (S.alive[mu][z]) continue;
+    rootf[v] = -1;
+    curstamp++; nh = 0; ensure_false(mu, z);
+    if (nh == 1) runit[v] = hints[0]; /* a unit clause of the CNF */
+    else { long long id = newid(); onum(id); oc(' '); onum(-v); ostr(" 0"); for (int i = 0; i < nh; i++) { oc(' '); onum(hints[i]); }
+      ostr(" 0\n"); runit[v] = id; dlist[ndl++] = id; nrunit++; }
+  }
+  aux_on = 1;
   long long r = search();
+  if (r > 0 && ndl) { onum(r); ostr(" d"); for (long long i = 0; i < ndl; i++) { oc(' '); onum(dlist[i]); } ostr(" 0\n"); }
   oflush(); fflush(stdout);
   double secs = (double)(clock() - t0) / CLOCKS_PER_SEC;
-  fprintf(stderr, "xccl: nodes %lld %s cpu %.1f s\n", nodes, r < 0 ? "RELAXED-SAT (proof incomplete)" : "refuted (empty clause emitted)", secs);
+  /* 'nodes' = number of lemmas in the proof (run_item.sh's count guard: added - CNF = nodes, deleted = nodes - 1) */
+  fprintf(stderr, "xccl: nodes %lld %s cpu %.1f s (search-nodes=%lld aux=%lld root-units=%lld)\n", nodes + naux + nrunit,
+          r < 0 ? "RELAXED-SAT (proof incomplete)" : "refuted (empty clause emitted)", secs, nodes, naux, nrunit);
   return r < 0 ? 4 : 0;
 }

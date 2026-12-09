@@ -159,6 +159,12 @@ Smoke run with both checkers (`run_item.sh`, 2026-12-09; every line UNSAT, `c VE
 uniform (12–15·10⁶ nodes, ≈ 135 CPU s); the exploration's xcc node counts of other cases (`wave2/dual/res_xcc*.txt`) reach
 2.6·10⁸ (11-34, with Hall pruning that xccl lacks), so calibrate per case (`compute/x929cal`: 64 random 9-29 items).
 
+xccl 1.2 (2026-12-09; branching heuristics + shortened lemmas with backjumping): same canonical CNF and `-n`/`-w`
+behaviour, same run_item.sh guards (the `nodes` field now counts emitted lemmas). On 9-29 / 8-27 / 11-34 items, full
+check (xccl + both checkers) 3.8–5x less CPU, proofs 3–4x smaller; every proof `c VERIFIED` and `s VERIFIED`. Adversarial
+check: 4 Klein q=11 controls RELAXED-SAT, 300 instances satisfiable by construction all SAT, 500-item differential fuzz
+against 1.0 with 0 discrepancies. Logs produced by 1.0 stay acceptable (accept.py pins run_item.sh, dcnf.py, the checkers).
+
 ## 7. Open questions
 1. Cost per case: eight p = 13 items measured end to end (§6). A calibration run (`compute/x929cal`, or a todo.txt
    sample per case) should precede full runs; items beyond XC = 3600 s come back TIMEOUT and need another route.
