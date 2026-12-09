@@ -65,6 +65,12 @@ def case_binding():
     txt = subprocess.run([sys.executable, MKCASEQ, str(K), str(S)], capture_output=True, check=True).stdout
     h = sha(txt)[:16]; want = open(os.path.join(HERE, 'items.sha')).read().strip()
     if h != want: probs.append(f'mkcaseq {K} {S} sha {h} != items.sha {want}')
+    sys.path.insert(0, os.path.join(COMP, 'allt4p')); from mkcasep import plan
+    if plan(K, S)[1] == 'plan':                                    # dropped P0 types need PLAN VERIFIED (allt4q/accept.py)
+        tp = os.path.join(COMP, 'typeprune')
+        out = subprocess.run([sys.executable, os.path.join(tp, 'check_ranges.py'), os.path.join(tp, 'plan_t4.txt'), CASE],
+                             capture_output=True, text=True).stdout.strip().splitlines()
+        if not (out and out[0].endswith('PLAN VERIFIED') and out[-1] == 'ALL PLANS VERIFIED'): probs.append('t4 plan not verified')
     q = os.path.join(COMP, 'c929_q', 'items.sha')
     if os.path.exists(q) and open(q).read().strip() != want: probs.append('c929_q/items.sha differs from c929_cnc/items.sha')
     rows = [l.split('\t') for l in txt.decode().split('\n') if l]
@@ -219,15 +225,16 @@ def main():
                 Q[i].append(c[13]); stat['q claims'] += 1
             else: bad.append(f'{where}: unrecognised ITEM line')
         stat['orphan LEAF rows'] += sum(len(v) for v in pending.values())
+    reused = set()
     for d, ids in digests.items():
-        if len(ids) > 1: bad.append(f'digest reused by idx {sorted(ids)}')
+        if len(ids) > 1: bad.append(f'digest reused by idx {sorted(ids)}'); reused |= ids
     for i in set(Q) & set(C):
         for c, _ in C[i]:
             if any(q != c[14][:16] for q in Q[i]): bad.append(f'{i}: c929_q and c929_cnc sha_cnf differ')
     for i in Q:
         if len(set(Q[i])) > 1: bad.append(f'{i}: two c929_q lines with different sha_cnf')
     cand = sorted(i for i in set(Q) | set(C) if i in want)
-    badidx = {int(m) for b in bad for m in re.findall(r'idx (\d+)', b)} | {int(b.split(':')[0]) for b in bad if b.split(':')[0].isdigit()}
+    badidx = reused | {int(m) for b in bad for m in re.findall(r'idx (\d+)', b)} | {int(b.split(':')[0]) for b in bad if b.split(':')[0].isdigit()}
     if norehash: rebuilt = {i: [] for i in cand}
     else:
         with ProcessPoolExecutor(max(1, jobs)) as ex:
