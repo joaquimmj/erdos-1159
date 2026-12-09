@@ -1,0 +1,8 @@
+# 10-31 acceptance, 2026-12-09: python3 compute/q13_10_31_lx/check_base.py results/q13_1031/items_done.txt <first> <last>, three ranges
+items 1980, verified lines 1980, missing 0, extra 0
+checked 660 base CNFs [0,660): 0 mismatches; ACCEPT
+items 1980, verified lines 1980, missing 0, extra 0
+checked 660 base CNFs [660,1320): 0 mismatches; ACCEPT
+items 1980, verified lines 1980, missing 0, extra 0
+checked 660 base CNFs [1320,1980): 0 mismatches; ACCEPT
+ALL 1980 base CNF hashes rebuilt and equal: ACCEPT

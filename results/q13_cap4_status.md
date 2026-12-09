@@ -117,6 +117,11 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   200 Z-items UNSAT-VERIFIED, same hash; total 1,620/1,980. Run 47655600049 (chunks 162-181): 20/20 chunks,
   200 Z-items UNSAT-VERIFIED, same hash; total 1,820/1,980. Remaining: chunks 182-197 (160 Z-items), run 48166230932
   dispatched 2026-12-08.
+  Run 48166230932 (chunks 182-197): 17/17 jobs success, 16 chunk summaries `10 Z-items UNSAT-VERIFIED (all 220 leaves),
+  0 open, 0 SAT leaves`, gen_cube hash df71d9b2c88e2ca0 in all 16; 160 new Z-items, no overlap. Total 1,980/1,980.
+  **10-31 closed (2026-12-09)**: `check_base.py` (byte copy of compute/q13_9_28_lx/check_base.py; item.sh, items.py,
+  gen2.py identical to 9-28's): 1,980 verified lines, missing 0, extra 0, all 1,980 base CNF hashes rebuilt, 0
+  mismatches, ACCEPT (`results/q13_1031/acceptance.txt`). Split argument: ENCODING.md §19 (same as 9-28).
 - 7-24 t4 = 36..39 with the root bound x_(10,1,0,3) <= 3 t2 (T4; `compute/c724_l2box`, reviewer: agent, diff of one
   deduction (B4) against compute/l2T24): locally 39: 120 level-1 vectors, the same 11 survivors; 38: 2,820 vectors,
   1 survivor, verified, which violates BB86 (S-points with v1 = 1, 2), so 38 is excluded given BB86; 37: 30,114
