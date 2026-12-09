@@ -1,0 +1,4 @@
+plan: none (all P0 types kept)
+drop d1: 120 items dropped by compute/allt4q/dropd1.py (dropd1 sha 92da09561674a3ef); uses Blokhuis-Brouwer 1986 when 2p+1-s >= 2
+case 10-32: verified items 1860/1860, missing 0, bad 0, CNF rebuilt 1860 (sha mismatches 0), skipped 0
+ACCEPTED: all 1,860 items kept by --drop d1 (120 of 1,980 dropped) UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt by dcnf.py

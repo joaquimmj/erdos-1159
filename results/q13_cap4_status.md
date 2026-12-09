@@ -288,3 +288,14 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   `results/q13_1134/xcc_48320935150/`).
 - Split argument for both: `compute/allt4q/NOTE.md` (coverage and the D1 paragraph) + `compute/xcc/NOTE.md` §2, §3.
 - Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 11-34 (12 of 24).
+
+## 2026-12-09 (22:30 UTC): 10-32 closed by the xcc route; xccl 1.3 and D1o in use
+- **10-32 closed.** Actions run 48320949313 (`compute/x1032`, xccl 1.2, 65/65 jobs success): all 1,860 items kept by
+  D1 (120 of 1,980 dropped) `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 10 32 <logs> --drop d1`: verified 1,860/1,860, missing 0, bad 0, 0 sha mismatches,
+  **ACCEPTED** (`results/q13_1032/acceptance_xcc.txt`, logs `results/q13_1032/xcc_48320949313/`). Split argument as for 8-27.
+- xccl 1.3 (f927c3c) and drop rule D1o (52523d6, `compute/allt4q/dropd1o.py`, pinned key table `d1o_keys.tsv`) adopted after
+  adversarial review. The 11 remaining cases were re-dispatched at 21:53 UTC on the D1o+R11d-kept items with xccl 1.3
+  (`compute/y<KS>`, runs 48414108194..48414248478; 472,700 items instead of 639,220 under D1); acceptance with
+  `--drop d1or11d`.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 10-32, 11-34 (13 of 24).
