@@ -64,3 +64,22 @@ t4=43, U={(4,2,1)} t4=43,44,45; 7-27 U={(2,5,0),(3,3,1)} t4=40,41 (full runs: 1 
 U={(2,5,0),(4,1,2)} t4=40; 8-29 U={(2,4,0),(3,2,1)} t4=56, U={(3,2,1)} t4=56; 8-27, 8-28, 9-30, 9-31: each single
 type has a survivor at the first L1-feasible t4. A t4-dependent split (add a t4 constraint to items of a type) or
 level-3 arguments would be needed to go further.
+
+## 6. t4-dependent plans (plan_t4.txt, check_ranges.py)
+**Claim.** Plan: for each τ ∈ T(k, s) a set R_τ of t4 values. For a spectrum t let K'(t4) = {τ : t4 ∈ R_τ} and
+U(t4) = T(k, s) \ K'(t4). Suppose that for every spectrum t (as in §2) with U(t4) ≠ ∅ there is a certificate (§2, with
+ktypes = U(t4)) that no minimal S of case (k, s) with spectrum t has all its k-points of a type in U(t4). Then every
+minimal S of case (k, s) has a k-point P0 of a type τ with t4(S) ∈ R_τ; the items of type τ may carry the constraint
+"number of 4-secants ∈ R_τ" (`gen826allR.py --t4set`), and types with R_τ = ∅ need no items.
+
+*Proof.* As §2 with U replaced by U(t4(S)): if U(t4) = ∅, every k-point has a type in K'(t4); otherwise the certificate
+for the spectrum of S gives a k-point with type outside U(t4), i.e. in K'(t4). That k-point is admissible as P0 (§2), and
+t4 is invariant under collineations, so the normal form of S satisfies the t4 constraint of its item. ∎
+
+`check_ranges.py plan_t4.txt` enumerates the spectra itself, requires for each one with U(t4) ≠ ∅ a certificate with
+exactly ktypes = U(t4) and this t, and runs `verify_l2bbK.py` on it (ALL PLANS VERIFIED, check_ranges.txt). All plan
+certificates are level 1 except 7-27, t4 = 42, U = {(2,5,0),(3,3,1)}: 100 integer level-1 vectors, each excluded by a
+level-2 certificate (the level-2 part of the reviewed l2cat verifier). Certificates 7-27 U={(2,5,0),(3,3,1)} t4=42 and
+8-29 U={(2,4,0)} t4=56 come from earlier run.py calls not listed in plan_cmds.sh (files present and verified).
+Files: plan_t4.txt, check_ranges.py, check_ranges.txt, gen826allR.py (allt4/gen826all.py plus --t4set; byte-identical
+without it), test_t4set.py (ALL --t4set TESTS PASSED). Used by compute/allt4p.

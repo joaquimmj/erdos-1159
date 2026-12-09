@@ -12,7 +12,8 @@ Same items as `../allt4` (ENCODING.md §20, several P0 types), with two reductio
 
 Items: `mkcasep.py k s` (`idx type M T B2 B3 t Z R`, the allt4 rows of the kept types in the same order, re-indexed).
 `run_case.sh K S DIR chunk chunks` (DIR/items.sha = sha256/16 of mkcasep output; 16-field ITEM lines with R),
-`accept.py k s <logs>` (also re-runs check_ranges.py for plan cases), `rehash.py k s <items> [jobs]`,
+`accept.py k s <logs>` (also re-runs check_ranges.py for plan cases), `rehash.py k s <items> [jobs]` (a case is
+accepted only with both: accept.py ACCEPTED and rehash.py REHASH OK, which shows each CNF carried `--t4set R`),
 `mkdir_case.sh K S` → compute/c<K><S>_p/. `test_allt4p.py`: ALL TESTS PASSED (row subsets, R sets, byte identity and
 clause-prefix of the t4 option, acceptance on fabricated logs).
 
@@ -34,4 +35,8 @@ clause-prefix of the t4 option, acceptance on fabricated logs).
 | 10-32 | 1,980 → 1,980 | (3,1,0): 66-77 (spectral) |
 | 10-33 | 5,940 → 1,980 | (3,0,1): 73-82 |
 | 11-34 | 660 → 660 | (3,0,0): 81-89 (spectral) |
-| total | 2,182,620 → 848,100 | |
+| total (16 cases) | 2,185,260 → 848,100 | |
+
+Review 2026-12-09 (three agents: logic, encoding, tooling): sound; minor items fixed in docs. The 7-27 plan also uses
+level-2 certificates (t4 = 42, U = {(2,5,0),(3,3,1)}: 100 level-1 vectors, each excluded at level 2 by the reviewed
+l2cat verifier code). Two runs of run_case.sh must not share a machine (fixed /tmp paths, as in allt4).

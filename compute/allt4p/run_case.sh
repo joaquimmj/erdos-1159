@@ -1,6 +1,6 @@
 #!/bin/bash
 # Pruned all-t4 pencil split (compute/allt4p/NOTE.md). Called by compute/c<k><s>_p/run.sh.
-# usage (repo root): bash compute/allt4/run_case.sh K S DIR <chunk> <chunks>
+# usage (repo root): bash compute/allt4p/run_case.sh K S DIR <chunk> <chunks>
 #   DIR/items.sha: sha256/16 of `mkcasep.py K S` (checked before running). DIR/todo.txt optional (indices or ranges a-b).
 #   env PAR (4), SC solve s, CC check s, BUDGET s (no item starts later), SOLVER (kissat)
 # One printed line per item (tab separated):
