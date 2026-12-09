@@ -224,3 +224,8 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   `compute/lemmaT25/l2act`, run 48218734753 (queued behind 9-29). 7-25-37..43 and 7-26 are also being run locally by
   the lemmaT25 sibling session.
 - The c625_q split (54,780 items) is no longer needed.
+- Level 2 with TMAX = 2, further items (local; this session and the lemmaT25 sibling session, branch explore/lemmaT25):
+  **7-26 t4 = 36 excluded** (1 integer level-1 vector, 1 level-2 certificate verified exactly, cert 825b03d006989999;
+  `results/counting/lemmaT25/l2_T2_7-26-36.txt`), so the c726_t36 SAT split is no longer needed. Survivors: 7-25-43
+  1 of 630 (cert 504b38f86422e99a; its S-points have v1 ≥ 2, so BB86 does not exclude it), 7-25-42 1,998, 7-26-37
+  57; 7-25-37 level 1 too large. Open: 7-25 t4 = 37..43, 7-26 t4 = 37..45.
