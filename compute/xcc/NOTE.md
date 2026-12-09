@@ -157,13 +157,26 @@ Smoke run with both checkers (`run_item.sh`, 2026-12-09; every line UNSAT, `c VE
 (9-29 #2358, #3070, #3428 drawn with seed 20261209; 7-25 and 8-27 items likewise; log: `smoke_20261209.txt`.) Previous route for comparison:
 8-26 #0 drat-trim check alone 494 s; 9-29 #2417 kissat + drat-trim ≈ 5,000 s (exploration). The 9-29 items so far are
 uniform (12–15·10⁶ nodes, ≈ 135 CPU s); the exploration's xcc node counts of other cases (`wave2/dual/res_xcc*.txt`) reach
-2.6·10⁸ (11-34, with Hall pruning that xccl lacks), so calibrate per case (`compute/x929cal`: 64 random 9-29 items).
+2.6·10⁸ (11-34, xcc2 with Hall pruning switched off; round-2 measurements found Hall/flow/LP bounds fire only on small subtrees and do not pay off), so calibrate per case (`compute/x929cal`: 64 random 9-29 items).
 
 xccl 1.2 (2026-12-09; branching heuristics + shortened lemmas with backjumping): same canonical CNF and `-n`/`-w`
 behaviour, same run_item.sh guards (the `nodes` field now counts emitted lemmas). On 9-29 / 8-27 / 11-34 items, full
 check (xccl + both checkers) 3.8–5x less CPU, proofs 3–4x smaller; every proof `c VERIFIED` and `s VERIFIED`. Adversarial
 check: 4 Klein q=11 controls RELAXED-SAT, 300 instances satisfiable by construction all SAT, 500-item differential fuzz
 against 1.0 with 0 discrepancies. Logs produced by 1.0 stay acceptable (accept.py pins run_item.sh, dcnf.py, the checkers).
+
+xccl 1.3 (2026-12-09; folded forced chains): one lemma per search FRAME instead of per node. A frame follows forced
+nodes (an unmet line with one alive point, or a column with alive = need) and the last child of every branching node
+without recursion; its lemma replays the frame's derivation from the top state, writing only the facts the final
+conflict needs, so 1.2's shortened lemmas and backjumping are kept. `nodes N` is still the number of lemmas emitted and
+every lemma but the root is deleted once, so the guards Added − CNF = nodes and Deleted = nodes − 1 hold unchanged
+(run_item.sh's comment "one lemma per node" now reads "one lemma per frame"; the file is left unchanged because its sha
+is bound into the logs). Canonical-CNF code and `-n`/`-w` identical to 1.2. About 3.1x fewer lemmas, proofs 48–51%
+smaller, full-check CPU 0.54–0.63 of 1.2 on 25 items from 11 cases, checker memory 2–4x lower on large items.
+Adversarial checks (round 2): test_xcc.py full suite ALL TESTS PASSED; differential fuzz vs 1.0/1.2 (seeds 13, 2026,
+777; 1,300 items) 0 discrepancies; ASan+UBSan fuzz 250 items clean; satisfiable-by-construction instances 800/800
+RELAXED-SAT; Klein q=11 4-21 control (360 items) verdicts identical to 1.2 (356 UNSAT, 4 RELAXED-SAT with checked
+models). Logs from 1.0, 1.2 and 1.3 are all acceptable (accept.py does not depend on the xccl version).
 
 ## 7. Open questions
 1. Cost per case: eight p = 13 items measured end to end (§6). A calibration run (`compute/x929cal`, or a todo.txt
