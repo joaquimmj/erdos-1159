@@ -1,0 +1,1 @@
+ITEM 7-25-37 ERROR rc=-9 '   ... 18332000 nodes, 385447 x, surv 0, comb 0/0\n   ... 18334000 nodes, 385474 x, surv 0, comb 0/0\n   ... 18336000 nodes, 385527 x, surv 0, comb 0/0\n   ... 18338000 nodes, 385598 x, surv 0, comb 0/0\n   ... 18340000 nodes, 385633 x, surv 0, comb 0/0\n   ... 18342000 nodes, 385655 x, surv 0, comb 0/0\n'

@@ -1,0 +1,2 @@
+ITEM 7-26-36 IMPOSSIBLE-VERIFIED lemmas=0 tmax=2 t4box=1 x=1 certified=1 survivors=0 roundfail=0 gen=1s verify=0s cert=825b03d006989999 VERIFIER-OK 1 integer level-1 type vectors, 1 level-2 certificates verified exactly, 0 not certified | unconditional (no lemma filters) | TMAX = 2 on 4-secants, triple type (10, 0, 0, 4); root bound (B4): x_TRIPLE <= TMAX*t_LI//MULT = 18 | CASE IMPOSSIBLE (k,s,t4) = (7, 26, 36)
+SURVHASH 7-26-36 n=0 printed=0 sha256=e3b0c44298fc1c14
