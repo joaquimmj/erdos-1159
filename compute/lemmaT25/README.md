@@ -37,7 +37,7 @@ forces three distinct centres in A. Same as s = 24.
   5-line), but S meets l in at most 4 points. So n >= 5 is impossible at s = 25, 26.
 - Hence **TMAX = 4 holds at s = 25 and s = 26** (no new computation beyond the 9-direction recount).
 
-## 2. T3: n >= 3 is impossible (computed; pending until all items are in)
+## 2. T3: n >= 3 is impossible (computed, DRAT-verified: 1,711/1,711)
 
 Frame of `compute/n4h/enum4.py` with three triple slopes: l = line at infinity, V = a point of S on l (so V is not
 triple), triple slopes {0, 1, m3}, e1 = 0 (translation; e1 has degree <= 1 by Lemma T), the root set at slope 0
@@ -53,8 +53,15 @@ Since only "these 3 slopes are triple" is imposed, UNSAT of all candidates gives
 |S \ l| = 22, at all three sizes at once. `buildr(.., 2, 2)` reproduces byte-for-byte the CNF of `cnf4.build` with
 s = 25 (checked on candidate 500, sha 2ae101611d676a0e).
 
-Run: `runT3r.sh` (`run3r.py`, CaDiCaL default options with DRAT proof, then drat-trim). Output per candidate: ITEM idx
-T R verdict sha16(cnf) sha16(proof) drat-trim solve_s check_s.
+Run: `runT3r.sh` / `resumeT3.sh` (`run3r.py`, CaDiCaL default options with DRAT proof, then drat-trim). Output per
+candidate: ITEM idx T R verdict sha16(cnf) sha16(proof) drat-trim solve_s check_s.
+
+**Result:** all 1,711 candidates `UNSATISFIABLE` with drat-trim `s VERIFIED` (`results/counting/lemmaT25/t3_items.txt`;
+`check3.py canon3.txt t3_items.txt` rebuilds every CNF hash: `t3_acceptance.txt`; 77,853 s solve + 64,197 s check, max
+203 s / 207 s per item). Tests: `test_buildr.py` (Klein q = 11, the PG(2,7) sets), `test_enum3.py cand3.txt 2000 canon3.txt`.
+**Consequence (computed):** on every line l with |S \\ l| = 22 of a cap-4 blocking set of PG(2,13) with |S| in {24,25,26}
+(2-, 3-, 4-secants) there are at most 2 triple points: TMAX = 2 at s = 24, 25, 26. At s = 24 this improves the T4
+bound TMAX = 3. What rests on hand arguments: Lemma T, the frame normalisation (as in T4) and the type table above.
 
 ## 3. Level 2 with the TMAX filter (computed)
 

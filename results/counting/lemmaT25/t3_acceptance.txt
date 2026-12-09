@@ -1,0 +1,1 @@
+OK: 1711/1711 T3 candidates UNSATISFIABLE with drat-trim s VERIFIED; 1711 CNF hashes rebuilt and matched; solve max 203.2s total 77853s, check max 207.2s total 64197s

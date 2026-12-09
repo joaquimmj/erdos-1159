@@ -6,7 +6,7 @@
 |---|---|---|
 | n <= 6 | proved | Lemma T corollary, README section 1 |
 | n <= 4 (TMAX = 4) | proved from existing computations | T6 is s-free tomography; T5's 72 solutions all have empty lines in 9 directions (recount on `results/counting/lemmaT/n6_n5/h5_out.txt`), but |S cap l| <= 4 |
-| n <= 2 (TMAX = 2) | **T3, computation in progress** | `run3r.py` over `canon3.txt` (1,711 candidates; one CNF covers s = 24, 25, 26); progress in `out/t3parts/`, `out/t3r_*` |
+| n <= 2 (TMAX = 2) | **computed: 1,711/1,711 UNSAT with drat-trim s VERIFIED** (T3) | `results/counting/lemmaT25/t3_items.txt`, `check3.py` OK (all CNF hashes rebuilt); one CNF covers s = 24, 25, 26 |
 | n <= 1 | not attempted | a test instance with 2 triple slopes gave no verdict in 900 s |
 
 T4 (n <= 3) at s = 25 alone: 2,427/7,259 candidates UNSAT + VERIFIED before it was stopped (T3 implies it).
@@ -31,6 +31,8 @@ T4 (n <= 3) at s = 25 alone: 2,427/7,259 candidates UNSAT + VERIFIED before it w
 
 Not run: 7-25-38, 7-25-39 (root LP min of x_triple 25, 20 vs box 38, 32: level 1 expected large), 7-26-38..45 (LP min 0).
 
-**Conditional on T3** (once all 1,711 candidates are UNSAT with s VERIFIED): case **6-25 closed** (t4 = 35, 36, 37);
-7-25 reduced to t4 = 37..43; 7-26 reduced to t4 = 37..45. Independent context: `compute/l2box2526` (dev) found
+**With T3 (now computed and DRAT-verified):** case **6-25 is closed** (t4 = 35, 36, 37); **7-25 t4 = 35, 36 and 7-26 t4 = 36
+excluded**; 7-25 reduced to t4 = 37..43, 7-26 to t4 = 37..45. These exclusions rest on Lemma T (by hand), T3 (DRAT) and
+the exact level-2 certificates; certificates are local (not committed, regenerate with `TMAX=2 python3 itemg.py k-s-t4`),
+the item lines with certificate hashes are in `results/counting/lemmaT25/l2_T2_*.txt`. Not yet independently reviewed. Independent context: `compute/l2box2526` (dev) found
 that TMAX = 3 excludes no item at s = 25, 26, consistent with the 6-25-35 TMAX = 3 row above.
