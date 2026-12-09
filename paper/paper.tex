@@ -58,14 +58,14 @@ $\mathbb{F}_q$-line component has $\mathbb{F}_q$-points blocking every line (a q
 $q=11,13,17$).
 (v) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
-(vi) Of the $24$ cases of (i), twelve are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
+(vi) Of the $24$ cases of (i), thirteen are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
 $2$-secants with DRAT-checked tomography computations and level-$2$ certificates), $6$-$27$ (DRAT-checked cubes for
 $t_4=39$, an exhaustive exact search by three programs for $t_4=40$), $8$-$25$ (two independent DRAT-checked
 splits), $9$-$28$ ($1{,}016{,}400$ DRAT-checked leaves), $7$-$24$ (level-$2$ certificates with Lemma~T, with the
 Blokhuis--Brouwer bound for $t_4=38$, and $18{,}480$ DRAT-checked items for $t_4=39$) $8$-$26$ ($6{,}600$
 DRAT-checked items covering every $t_4$), $10$-$31$ ($435{,}600$ DRAT-checked leaves) and $6$-$25$ (at most two
 triple points on a $3$-secant: Lemma~T and $1{,}711$ DRAT-checked frames, then level-$2$ certificates), and $9$-$29$,
-$7$-$25$, $8$-$27$, $11$-$34$ ($4{,}620$, $71{,}168$, $24{,}180$ and $620$ items of an all-$t_4$ split, each refuted
+$7$-$25$, $8$-$27$, $10$-$32$, $11$-$34$ ($4{,}620$, $71{,}168$, $24{,}180$, $1{,}860$ and $620$ items of an all-$t_4$ split, each refuted
 by an exact-cover search whose LRAT proof is accepted by two independent checkers, \S\ref{sec:xcc}). \S\ref{sec:handoff} records the full state of the work.
 Each result states its status (exact certificate, DRAT- or LRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
@@ -640,7 +640,7 @@ truncated). Most runs were made on GitHub Actions (run numbers in the result tab
 of \S\ref{sec:sym}, the unsplit $(6,19)$ run and its $L_1$ split were made locally.
 
 \subsection{The xcc route: exact-cover search with LRAT refutations}\label{sec:xcc}
-Four cases ($9$-$29$, $7$-$25$, $8$-$27$, $11$-$34$) are closed by the following route (\path{compute/xcc/NOTE.md},
+Five cases ($9$-$29$, $7$-$25$, $8$-$27$, $10$-$32$, $11$-$34$) are closed by the following route (\path{compute/xcc/NOTE.md},
 \path{compute/allt4q/NOTE.md}).
 
 \paragraph{Split.} The items of case $(k,s)$ are the rows of \texttt{compute/allt4q/mkcaseq.py k s}: the all-$t_4$
@@ -684,10 +684,30 @@ docstring of \texttt{dropd1.py} and in \texttt{test\_dropd1.py}.
 
 \paragraph{Results.} $9$-$29$: all $4{,}620$ items (no D1), run 48253101405. $7$-$25$: $71{,}168$ items kept by D1
 ($13{,}312$ of $84{,}480$ dropped, $m=2$), run 48297263855. $8$-$27$: $24{,}180$ kept ($1{,}560$ of $25{,}740$
-dropped), run 48297275457. $11$-$34$: $620$ kept ($40$ of $660$ dropped), run 48320935150. In each case every item is
+dropped), run 48297275457. $10$-$32$: $1{,}860$ kept ($120$ of $1{,}980$ dropped), run 48320949313 (xccl~$1.2$). $11$-$34$: $620$ kept ($40$ of $660$ dropped), run 48320935150. In each case every item is
 \texttt{UNSAT} with \texttt{c VERIFIED} and \texttt{s VERIFIED}, no other verdict, and \texttt{accept.py} reports
 ACCEPTED with $0$ hash mismatches (\path{results/q13_<ks>/acceptance_xcc.txt}; log in
 \path{results/q13_cap4_status.md}).
+
+\paragraph{xccl 1.3.} Version $1.3$ of the search writes one lemma per search \emph{frame} instead of one per node: a
+frame follows forced nodes and the last child of every branching node without recursion, and its lemma replays the
+frame's derivation from the top state. The guards on the lemma counts hold unchanged, the canonical-CNF code is that
+of $1.2$, and \texttt{accept.py} does not depend on the xccl version (\path{compute/xcc/NOTE.md}, which also records
+the tests: differential fuzzing against $1.0$ and $1.2$, satisfiable-by-construction instances, and the Klein control
+for $q=11$).
+
+\paragraph{Drop rule D1o.} \emph{D1o} (\texttt{compute/allt4q/dropd1o.py}) is D1 with the lexicographic order on $Z$
+replaced by a pinned total order $K_t$ on the $3$-subsets of $\{1,\dots,12\}$ for each $t$ (the key table
+\path{compute/allt4q/d1o_keys.tsv}, whose sha256 is checked on load): drop an item if for some admissible $(u,v)$ fewer
+than $m$ values $e\notin Z$ satisfy $K_t(\mathrm{sorted}((Z-e)/(v-u)))\ge K_t(Z)$. The proof (docstring of
+\texttt{dropd1o.py}) is that of D1 with $N^*$ chosen $K_t$-minimal instead of lex-minimal: Lemma~\ref{lem:r8g} does
+not use the minimality of $N^*$, so any total order $K_t$ is sound; the drop set must be computed from one pinned key
+alone (never as a union with the drop set of another order, D1 included). D1o combines with the rule R11d of
+\texttt{dropd1.py} (it drops items that the lex-leader clauses already refute by an empty clause). D1o changes no
+CNF and no row. Acceptance: \texttt{accept.py -{}-drop d1o} or \texttt{-{}-drop d1or11d}, which computes the drop set
+from \texttt{dropd1o.py} alone and prints the sha256 of that file and of the key table. The $11$ remaining open cases
+were dispatched with xccl~$1.3$ on the D1o$+$R11d-kept items: $472{,}700$ items instead of $639{,}220$ under D1
+(\path{compute/allt4q/NOTE.md}).
 
 \section{The minimum size of a cap-4 blocking set of PG(2,11)}\label{sec:q11}
 
@@ -785,7 +805,7 @@ VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from o
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
 \texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
 cancelled.
-\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}); $12$ of them are closed (\S\ref{sec:handoff}), four by the route of \S\ref{sec:xcc}. For $s=24$, a Rédei-type lemma on a $2$-secant $\ell$ ($|S\setminus\ell|=22=13+3\cdot3$: the cube polynomial $H$ of
+\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}); $13$ of them are closed (\S\ref{sec:handoff}), five by the route of \S\ref{sec:xcc}. For $s=24$, a Rédei-type lemma on a $2$-secant $\ell$ ($|S\setminus\ell|=22=13+3\cdot3$: the cube polynomial $H$ of
 degree $\le3$ whose roots at an outside point of type $(10,1,0,3)$ on $\ell$ are its three $4$-secants) shows that $\ell$
 carries at most $6$ such points; exhaustive tomography computations (DRAT-checked, two independent searches) lower this
 to $4$, and level-$2$ certificates with this bound exclude $6$-$24$ with $t_4=35$ and $7$-$24$ with $t_4=33$
@@ -896,7 +916,10 @@ $10$-$31$ & $60$--$71$ & \textbf{closed.} Tight ($s=3k+1$); same split and code 
 $1{,}980$ Z-items of $220$ leaves ($435{,}600$ leaves), all \texttt{UNSAT-VERIFIED leaves=220/220} (runs 47508137619 to
 48166230932; \path{results/q13_1031/items_done.txt}); acceptance check \path{check_base.py}: all $1{,}980$ base CNF
 hashes rebuilt and equal (\path{results/q13_1031/acceptance.txt}). \\
-$9$-$32$, $10$-$32$ & $66$--$72$; $66$--$77$ & open. $10$-$32$: $\approx2.8\cdot10^4$ core-h with X$+Z_m$. \\
+$9$-$32$ & $66$--$72$ & open. \\
+$10$-$32$ & $66$--$77$ & \textbf{closed} (9 December, all $t_4$ at once) by the xcc route (xccl~1.2): all $1{,}860$ items
+kept by D1 ($120$ of $1{,}980$ dropped) \texttt{UNSAT}, both checkers \texttt{VERIFIED} (Actions run 48320949313);
+\texttt{accept.py -{}-drop d1} ACCEPTED, $0$ hash mismatches (\path{results/q13_1032/acceptance_xcc.txt}). \\
 $10$-$33$ & $74$--$82$ & open. \\
 $11$-$34$ & $82$--$84$ & \textbf{closed} (9 December) by the xcc route (xccl~1.2): all $620$ items kept by D1 ($40$ of $660$
 dropped) \texttt{UNSAT}, both checkers \texttt{VERIFIED} (Actions run 48320935150); \texttt{accept.py -{}-drop d1}
@@ -957,9 +980,10 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 
 \subsection{Suggested next steps, in order}
 \begin{enumerate}
-\item ($9$-$29$, $7$-$25$, $8$-$27$, $11$-$34$: closed on 9 December by the xcc route, \S\ref{sec:xcc}.) Finish the xcc
-runs of the $12$ open cases ($7$-$26$, $7$-$27$, $7$-$28$, $8$-$28$, $8$-$29$, $8$-$30$, $8$-$31$, $9$-$30$, $9$-$31$,
-$9$-$32$, $10$-$32$, $10$-$33$), all dispatched on 9 December; calibration ($8$ D1-kept items per case, all
+\item ($9$-$29$, $7$-$25$, $8$-$27$, $10$-$32$, $11$-$34$: closed on 9 December by the xcc route, \S\ref{sec:xcc}.) Finish the xcc
+runs of the $11$ open cases ($7$-$26$, $7$-$27$, $7$-$28$, $8$-$28$, $8$-$29$, $8$-$30$, $8$-$31$, $9$-$30$, $9$-$31$,
+$9$-$32$, $10$-$33$), dispatched on 9 December with xccl~$1.3$ on the $472{,}700$ items kept by D1o$+$R11d
+(acceptance with \texttt{-{}-drop d1or11d}); calibration ($8$ D1-kept items per case, all
 \texttt{UNSAT} with both checkers, \path{results/xcc_calibration/}) gives means from $22$\,s ($7$-$26$) to
 $2{,}482$\,s ($10$-$33$) per item.
 \item ($10$-$31$: closed on 9 December, $1{,}980/1{,}980$ Z-items; $6$-$25$: closed on 9 December by Lemma~T with
@@ -972,7 +996,7 @@ Lemmas~\ref{lem:std} and~\ref{lem:pairs}; the case definition and the bounds on 
 proof for case $7$-$22$ (checked by reading); the normalisation (Lemma~\ref{lem:norm}) and the coverage of the
 splits (proved by hand, sampled by \texttt{test\_cube.py}); the correctness of the CNF generators (tested, not
 proved; \texttt{drat-trim} certifies only the CNF it is given); for the route of \S\ref{sec:xcc}, the coverage of the
-all-$t_4$ split, Lemma~\ref{lem:r8g} and the relaxation argument for the direct CNF (proofs by hand, tested on real
+all-$t_4$ split, Lemma~\ref{lem:r8g}, the rule D1o based on it, and the relaxation argument for the direct CNF (proofs by hand, tested on real
 and synthetic sets); for Theorem~\ref{thm:sym}, the class list, the
 soundness of the lex-leader clauses and the coverage of the involution split. No result here depends on Blokhuis'
 theorem~\cite{Blo94} (it is cited for comparison only). The Farkas certificates are checked exactly by \texttt{verify\_certs.py}, which enumerates the
