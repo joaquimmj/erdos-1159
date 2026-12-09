@@ -1,6 +1,6 @@
 # Hard items of the all-t4 pencil split (9-29, 10-32, 11-34): what makes them cheaper (2026-12-08, exploration)
 
-Status: **exploration, nothing dispatched, not evidence.** Branch `explore/harditems`. Measurements: this container,
+Status: **exploration, nothing dispatched, not evidence.** Summary in §6. Branch `explore/harditems`. Measurements: this container,
 4 cores, kissat 4.0.4 / CaDiCaL 3.1.0 / drat-trim (upstream HEAD, built as in `.github/workflows/compute.yml`).
 Base item = the item of `../c929_all` (and its analogues for 10-32, 11-34): `gen826all.py 13 k s --p0type .. --l1 t
 --l2 Z --p0 M --pencil ..`, P0 of the unique type, t ∈ {2,3,4} (R4), Z all 220 3-sets.
@@ -81,8 +81,9 @@ item CNF, so every model of the item CNF is a model of it: UNSAT of the relaxed 
 |---|---|---|---|---|
 | rep 3, t=4, Z={1,2,10} | `--clsvec --drop pt`, mono | 25 | | 4 frames |
 | rep 3, t=2, Z={1,2,10} | same | 272 | | |
-| rep 3, t=3, Z={1,2,10} | same, mono | 1,066 | (lost in a restart; rerun) | |
-| rep 3, t=3, Z={1,2,10} | same, CnC depth 8 (262 leaves, all VERIFIED, cover VERIFIED) | 556 | 757 | wall 1,317 |
+| rep 3, t=3, Z={1,2,10} | same, mono (rerun, 3 other jobs) | 1,242 | 2,388 | proof 1.53 GB: total 3,630 |
+| rep 3, t=3, Z={1,2,10} | same, CnC depth 8 (262 leaves, all VERIFIED, cover VERIFIED) | 556 | 757 | total 1,313 (2.8x) |
+| same | CnC depth 6 (94 leaves, 2 re-cubed, +120 s wasted) / depth 10 (1,278 leaves) | 682 / 909 | 928 / 1,186 | 1,730 / 2,095: depth 8 best |
 | rep 4, t=3, Z={1,2,10} | `--drop pt`, mono | 912 | | trivial stabiliser |
 | rep 4, t=3, Z={1,2,10} | same, 288 cubes, no proof | 606 (sum) | | max cube 273 |
 | rep 1, t=3, Z={2,5,9} | `--clsvec --drop pt`, mono | 1,070 | | |
@@ -116,3 +117,41 @@ item CNF, so every model of the item CNF is a model of it: UNSAT of the relaxed 
   UNSAT + VERIFIED, an independent pure cover check (DPLL on the leaf cubes), CNF rehash of sampled items and leaves.
   Tested on the real run of 11-34 idx 440 (accepted for that item) and three tamperings (a leaf verdict, a deleted leaf,
   a deleted leaf with the digest recomputed: rejected by digest, digest, cover).
+
+**4.5 Campaign through the real pipeline** (`hX/run.sh`, MODE=cnc, MONO_T 120, DEPTH 8, DEPTH2 4, CT 60; items drawn
+with `random.Random(7).sample`; 3-5 jobs on 4 cores; every listed item `UNSAT-VERIFIED`: all leaves drat-trim
+`s VERIFIED` and cover `s VERIFIED`). Times are solve + check in s (leaf sums; + 120 s MONO_T attempt for cubed items).
+| case | idx (rep, t, Z) | leaves | solve | check | total |
+|---|---|---|---|---|---|
+| 9-29 | 395 (1, 3, {5,8,9}) | 322 | 483 | 681 | 1,164 |
+| 9-29 | 593 (1, 4, {4,7,12}) | 292 | 241 | 337 | 578 |
+| 9-29 | 1235 (2, 4, {3,11,12}) | 1 (whole item) | 0.01 | 0.09 | 0.1 |
+| 9-29 | 2652 (5, 2, {1,3,6}) | 285 | 558 | 733 | 1,291 |
+| 9-29 | 3234 (5, 4, {4,8,9}) | 325 | 731 | 947 | 1,678 |
+| 9-29 | 4389 (7, 3, {7,11,12}) | 305 | 600 | 769 | 1,370 |
+| 10-32 | 98 (1, 2, {2,10,12}) | ≥ 576 verified, 96 queued (unfinished) | ≥ 3,426 | ≥ 4,774 | ≥ 8,200 |
+| 10-32 | 1941 (3, 4, {5,9,12}) | ≥ 347 verified, 28 queued (unfinished) | ≥ 1,492 | ≥ 2,061 | ≥ 3,550 |
+| 11-34 | 49 (1, 2, {1,9,10}) | ≥ 1,089 verified, 156 queued (unfinished) | ≥ 3,856 | ≥ 5,416 | ≥ 9,270 |
+(unfinished = still running when this note was written, 2026-12-09 03:35 UTC; the queue regrows through re-cubing.)
+
+## 6. Best design per case, item counts, cost (as measured here)
+Common: items = `../c929_all` index map (rep, t, Z), CNF = `genh.py <gen826all args> --clsvec --drop pt`, each item
+by `cnc_item.sh` (whole item 120 s, else look-ahead cubes depth 8, re-cube at 60 s with depth 4), everything DRAT-checked
+(leaves + cover), acceptance `accept_cnc.py`. Directory layout: `h929/`, `h1032/`, `h1134/` (reps.txt + run.sh;
+`run.sh <chunk> <chunks>` like `../c929_all/run.sh`, ITEM lines + per-item leaf logs in $OUT for the artifact).
+- **9-29: 4,620 items** (7 reps x 3 t x 220 Z, unchanged). 6 random items: mean 1,014 s solve+check (+ ≤ 120 s MONO_T
+  for cubed items), max 1,678; the base design (`../c929_all`) costs ≈ 1,000 + 1,700 s per item (probe; on rep 3 t=3
+  with the reductions alone, mono = 3,630 s). Projection ≈ 4,620 x 1,130 s ≈ 1,450 core-h here (base ≈ 3,500), max
+  item ≈ 0.5 h, proofs per leaf ≤ tens of MB instead of 1-1.5 GB per item, drat-trim memory small.
+- **10-32: 1,980 items** (3 reps x 3 x 220). Base item: no verdict in 2,617 s. With the design: idx 98 (rep 1, t=2) ≥ 8,200 s and idx
+  1941 (rep 3, t=4) ≥ 3,550 s solve + check, both unfinished (§4.5). The case is
+  still expensive (order 10^3 core-h); a finer first-level split is needed before dispatch.
+- **11-34: 660 items** (1 rep x 3 x 220). Base item: no verdict in 3,959 s. With the design t=4 items are cheap
+  (idx 440: 123 s mono; 23 leaves in the pipeline test), t=2/t=3 items cost hours each (idx 49: ≥ 9,270 s, 1,089 leaves verified,
+  unfinished). Projection ≥ 440 items x 2.5 h ≈ 1,100+ core-h: still needs a stronger split (e.g. a lex-leader that also
+  breaks ties of the class vector by Z, or a second-level split on the class of a third 4-secant).
+
+## 7. What did not work (do not retry without a new idea)
+R8 alone, `--two` and Zm leaf splits, coarser items (several Z), redundant counting constraints (`--tan 1`, `--pcount`),
+CaDiCaL instead of kissat, drat-trim `-u` / `-f` (a 22 s leaf: check 31 s default, 46 s `-u`, `-f` > 90 s), cube depth
+6 or 10 instead of 8 (9-29).
