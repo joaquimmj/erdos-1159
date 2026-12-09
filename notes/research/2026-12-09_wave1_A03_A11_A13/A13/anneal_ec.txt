@@ -1,0 +1,12 @@
+p=13 C=4 best_ext=7
+p=13 C=5 best_ext=0
+p=17 C=4 best_ext=21
+p=17 C=5 best_ext=0
+p=19 C=4 best_ext=29
+p=19 C=5 best_ext=0
+p=23 C=4 best_ext=56
+p=23 C=5 best_ext=3
+p=29 C=4 best_ext=111
+p=29 C=5 best_ext=20
+p=31 C=4 best_ext=133
+p=31 C=5 best_ext=30
