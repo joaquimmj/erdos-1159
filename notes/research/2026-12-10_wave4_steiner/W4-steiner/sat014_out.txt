@@ -1,0 +1,4 @@
+p=5 UNSAT 0.0s
+p=7 UNSAT 4.0s (sat014.py), 6.2s (sat014b.py)
+p=11 TIMEOUT (600s sat014, 1500s sat014b) - inconclusive
+p=3 SAT (PG(2,3) itself) sanity; (0,1,3) p=7 SAT Hesse 9 pts sanity; (0,1,3) p=5 UNSAT

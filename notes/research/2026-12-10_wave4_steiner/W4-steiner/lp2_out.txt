@@ -1,0 +1,6 @@
+17 window 27 46 feasible s 30 .. 43 14 min D (31, 30, 13) 3q+9/8= 52.125
+19 window 30 51 feasible s 33 .. 49 16 min D (22, 49, 22) 3q+9/8= 58.125
+23 window 37 60 feasible s 41 .. 57 17 min D (34, 57, 16) 3q+9/8= 70.125
+29 window 48 73 feasible s 51 .. 69 19 min D (43, 51, 16) 3q+9/8= 88.125
+31 window 51 78 feasible s 55 .. 74 20 min D (49, 55, 49) 3q+9/8= 94.125
+37 window 62 91 feasible s 67 .. 88 21 min D (46, 88, 46) 3q+9/8= 112.125
