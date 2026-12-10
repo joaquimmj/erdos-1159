@@ -1,0 +1,6 @@
+CP p=47 K=5 spec=diag:23:1:2 nP=101 nL=101 INFEASIBLE t=13
+CP p=47 K=5 spec=diag:23:1:4 nP=101 nL=101 INFEASIBLE t=10
+CP p=47 K=5 spec=cnd:16 nP=169 nL=169 UNKNOWN t=60
+CP p=47 K=5 spec=cnd:12 nP=217 nL=217 UNKNOWN t=60
+CP p=47 K=5 spec=nsf:8 nP=169 nL=169 UNKNOWN t=60
+CP p=47 K=5 spec=ns:16 nP=145 nL=145 INFEASIBLE t=0

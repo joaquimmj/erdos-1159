@@ -1,0 +1,10 @@
+CP p=83 K=6 spec=csd:41 nP=129 nL=129 UNKNOWN t=40
+CP p=83 K=6 spec=singer:19:1 nP=123 nL=123 INFEASIBLE t=8
+CP p=83 K=6 spec=diag:41:1:2 nP=173 nL=173 UNKNOWN t=40
+CP p=83 K=6 spec=diag:41:1:3 nP=173 nL=173 UNKNOWN t=40
+CP p=83 K=6 spec=diag:41:1:4 nP=173 nL=173 UNKNOWN t=40
+CP p=83 K=6 spec=diag:41:1:5 nP=173 nL=173 UNKNOWN t=40
+CP p=83 K=6 spec=diag:41:1:6 nP=173 nL=173 UNKNOWN t=40
+CP p=83 K=6 spec=diag:41:1:12 nP=173 nL=173 UNKNOWN t=40
+CP p=83 K=6 spec=diag:41:1:13 nP=173 nL=173 UNKNOWN t=40
+CP p=83 K=6 spec=torus:2 nP=323 nL=323 UNKNOWN t=40

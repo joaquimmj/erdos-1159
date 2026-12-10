@@ -1,0 +1,82 @@
+ord=656 SAT p=83 K=6 spec=nsf:328 nP=23 UNSAT(trivial)
+ord=574 SAT p=83 K=6 spec=nsf:287 nP=21 UNSAT(trivial)
+ord=492 SAT p=83 K=6 spec=nsf:246 nP=31 nL=31 vars=529 UNSAT t=0
+ord=367 SAT p=83 K=6 spec=singer:367:0 nP=19 UNSAT(trivial)
+ord=336 SAT p=83 K=6 spec=nsf:168 nP=43 UNSAT(trivial)
+ord=328 SAT p=83 K=6 spec=nsf:164 nP=45 nL=45 vars=543 UNSAT t=0
+ord=328 SAT p=83 K=6 spec=ns:328 nP=43 nL=43 vars=541 UNSAT t=0
+ord=287 SAT p=83 K=6 spec=ns:287 nP=37 UNSAT(trivial)
+ord=246 SAT p=83 K=6 spec=nsf:123 nP=45 nL=45 vars=543 UNSAT t=0
+ord=246 SAT p=83 K=6 spec=ns:246 nP=57 nL=57 vars=555 UNSAT t=0
+ord=216 SAT p=83 K=6 spec=hesse ERROR AssertionError 
+ord=168 SAT p=83 K=6 spec=nsf:84 nP=85 UNSAT(trivial)
+ord=168 SAT p=83 K=6 spec=ns:168 nP=43 UNSAT(trivial)
+ord=168 SAT p=83 K=6 spec=cnd:84 nP=127 UNSAT(trivial)
+ord=168 SAT p=83 K=6 spec=klein ERROR AssertionError 
+ord=164 SAT p=83 K=6 spec=ns:164 nP=85 nL=85 vars=583 UNSAT t=0
+ord=164 SAT p=83 K=6 spec=csd:82 nP=87 nL=87 vars=40893 UNSAT t=19
+ord=123 SAT p=83 K=6 spec=ns:123 nP=85 nL=85 vars=583 UNSAT t=0
+ord=112 SAT p=83 K=6 spec=nsf:56 nP=85 UNSAT(trivial)
+ord=84 SAT p=83 K=6 spec=nsf:42 nP=127 UNSAT(trivial)
+ord=84 SAT p=83 K=6 spec=ns:84 nP=85 UNSAT(trivial)
+ord=84 SAT p=83 K=6 spec=cnd:42 nP=209 UNSAT(trivial)
+ord=82 SAT p=83 K=6 spec=diag:82:0:1 nP=169 nL=169 vars=637 UNSAT t=0
+ord=82 SAT p=83 K=6 spec=diag:82:1:2 nP=89 nL=89 vars=41357 TIMEOUT t=20
+ord=82 SAT p=83 K=6 spec=diag:82:1:3 nP=89 nL=89 vars=41357 UNSAT t=3
+ord=82 SAT p=83 K=6 spec=diag:82:1:4 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:5 nP=89 nL=89 vars=41357 UNSAT t=1
+ord=82 SAT p=83 K=6 spec=diag:82:1:6 nP=89 nL=89 vars=41357 UNSAT t=1
+ord=82 SAT p=83 K=6 spec=diag:82:1:7 nP=89 nL=89 vars=41357 UNSAT t=1
+ord=82 SAT p=83 K=6 spec=diag:82:1:8 nP=89 nL=89 vars=41357 UNSAT t=1
+ord=82 SAT p=83 K=6 spec=diag:82:1:9 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:11 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:12 nP=89 nL=89 vars=41357 UNSAT t=3
+ord=82 SAT p=83 K=6 spec=diag:82:1:13 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:14 nP=89 nL=89 vars=41357 UNSAT t=3
+ord=82 SAT p=83 K=6 spec=diag:82:1:17 nP=89 nL=89 vars=41357 UNSAT t=3
+ord=82 SAT p=83 K=6 spec=diag:82:1:18 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:21 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:22 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:23 nP=89 nL=89 vars=41357 UNSAT t=1
+ord=82 SAT p=83 K=6 spec=diag:82:1:24 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:31 nP=89 nL=89 vars=41357 UNSAT t=1
+ord=82 SAT p=83 K=6 spec=diag:82:1:32 nP=89 nL=89 vars=41357 UNSAT t=2
+ord=82 SAT p=83 K=6 spec=diag:82:1:41 nP=129 nL=129 vars=627 UNSAT t=0
+ord=82 SAT p=83 K=6 spec=csd:41 nP=129 nL=129 vars=61047 TIMEOUT t=20
+ord=60 SAT p=83 K=6 spec=icosa ERROR TypeError unsupported operand type(s) for +: 'int' and 'NoneType'
+ord=57 SAT p=83 K=6 spec=singer:19:1 nP=123 nL=123 vars=61377 TIMEOUT t=20
+ord=56 SAT p=83 K=6 spec=nsf:28 nP=169 UNSAT(trivial)
+ord=56 SAT p=83 K=6 spec=ns:56 nP=127 UNSAT(trivial)
+ord=56 SAT p=83 K=6 spec=cnd:28 nP=295 UNSAT(trivial)
+ord=48 SAT p=83 K=6 spec=nsf:24 nP=169 UNSAT(trivial)
+ord=42 SAT p=83 K=6 spec=nsf:21 nP=209 UNSAT(trivial)
+ord=42 SAT p=83 K=6 spec=ns:42 nP=169 UNSAT(trivial)
+ord=42 SAT p=83 K=6 spec=cnd:21 nP=209 UNSAT(trivial)
+ord=41 SAT p=83 K=6 spec=diag:41:0:1 nP=253 nL=253 vars=721 UNSAT t=0
+ord=41 SAT p=83 K=6 spec=diag:41:1:2 nP=173 nL=173 vars=81665 TIMEOUT t=20
+ord=41 SAT p=83 K=6 spec=diag:41:1:3 nP=173 nL=173 vars=81665 TIMEOUT t=20
+ord=41 SAT p=83 K=6 spec=diag:41:1:4 nP=173 nL=173 vars=81665 TIMEOUT t=20
+ord=41 SAT p=83 K=6 spec=diag:41:1:5 nP=173 nL=173 vars=81665 TIMEOUT t=20
+ord=41 SAT p=83 K=6 spec=diag:41:1:6 nP=173 nL=173 vars=81665 TIMEOUT t=20
+ord=41 SAT p=83 K=6 spec=diag:41:1:12 nP=173 nL=173 vars=81665 TIMEOUT t=20
+ord=41 SAT p=83 K=6 spec=diag:41:1:13 nP=173 nL=173 vars=81665 TIMEOUT t=20
+ord=36 SAT p=83 K=6 spec=hesse_sub ERROR AssertionError 
+ord=28 SAT p=83 K=6 spec=nsf:14 nP=295 UNSAT(trivial)
+ord=28 SAT p=83 K=6 spec=ns:28 nP=253 UNSAT(trivial)
+ord=28 SAT p=83 K=6 spec=cnd:14 nP=541 UNSAT(trivial)
+ord=24 SAT p=83 K=6 spec=nsf:12 nP=337 nL=337 vars=166219 TIMEOUT t=20
+ord=24 SAT p=83 K=6 spec=ns:24 nP=295 UNSAT(trivial)
+ord=24 SAT p=83 K=6 spec=torus:2 nP=323 nL=323 vars=161177 TIMEOUT t=20
+ord=24 SAT p=83 K=6 spec=cnd:12 nP=631 nL=631 vars=314869 TIMEOUT t=21
+ord=24 SAT p=83 K=6 spec=octa nP=323 nL=323 vars=161177 TIMEOUT t=21
+ord=21 SAT p=83 K=6 spec=ns:21 nP=333 UNSAT(trivial)
+ord=19 SAT p=83 K=6 spec=singer:19:0 nP=367 nL=367 vars=183133 TIMEOUT t=20
+ord=16 SAT p=83 K=6 spec=nsf:8 nP=463 nL=463 vars=228019 TIMEOUT t=21
+ord=14 SAT p=83 K=6 spec=nsf:7 nP=541 UNSAT(trivial)
+ord=14 SAT p=83 K=6 spec=ns:14 nP=505 UNSAT(trivial)
+ord=14 SAT p=83 K=6 spec=cnd:7 nP=541 UNSAT(trivial)
+ord=12 SAT p=83 K=6 spec=nsf:6 nP=631 nL=631 vars=314869 TIMEOUT t=21
+ord=12 SAT p=83 K=6 spec=ns:12 nP=589 nL=589 vars=293911 TIMEOUT t=21
+ord=12 SAT p=83 K=6 spec=toruscyc:2 nP=603 nL=603 vars=300897 TIMEOUT t=21
+ord=12 SAT p=83 K=6 spec=cnd:6 nP=1205 nL=1205 vars=600875 TIMEOUT t=21
+ord=12 SAT p=83 K=6 spec=tetra nP=603 nL=603 vars=300897 TIMEOUT t=21
