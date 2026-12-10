@@ -286,3 +286,9 @@ Wording unchanged: "not found in the sources we searched", never "new" or "first
 - erdosproblems.com/1159 read on 2026-12-10: open, no proof claims, one forum comment (pointer to Green's problem 68).
 - Illés–Pisinger (2001 table) and Gács–Szőnyi (DCC 2008) still not read: novelty of the repo's c(PG(2,p)) upper bounds
   for p ≥ 31 is unknown.
+
+## 2026-12-10: Nie 2026 (found by the wave-13 rigidity lead)
+
+- J. Nie, "Block Designs with Large Transversal–Block Intersections", arXiv:2609.07736 (Sept 2026), Theorem 1.2: for a uniformly random half R of the points of PG(2,q), whp every transversal of {ℓ∩R} meets some block in ≥ log n/(100 log log n) points. This settles the Er81 design version of #664 negatively (blocks of size > 0.6√n) and the cap form of Alon's random-deletion conjecture at ρ = 1/2. Method: containers for k-arcs plus Janson.
+- Consequence for the dossier: 01 §1 ("Er81 design version: open"), E01/E02 and the wave-12 memo framing ("needs a rigidity bound") are out of date. #1159 itself (full planes) is not affected.
+- Wave 13 memo (notes/research/2026-12-10_wave13_rigid_kestenband): an any-plane / small-deletion variant (Theorem B) that is a routine corollary of Nie's method; not claimed as new.
