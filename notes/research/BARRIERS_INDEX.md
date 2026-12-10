@@ -22,3 +22,5 @@ Each row points to a committed memo under `notes/research/`. "Barrier" means a p
 | Group-invariant search for cap 5 at p = 47, cap 6 at p = 83 | nothing found (uncertified UNSAT); first-moment model predicts c ≈ 1.05 ln p | 2026-12-10_wave15_growth_squareorder |
 
 Joint conclusion (waves 16–20): a proof of A03 needs a global, arithmetic ingredient that uses the primality of p; counting of bounded configurations, bounded local lemmas, and polynomial reformulations through the Rédei polynomial all stop at the same barrier.
+| Curve-augmented orbifold BMY (rich conics/cubics), non-abelian covers | dead end: exact identity breaks r=4 neutrality only through "rich" low-degree curves, which nothing forces to exist; non-abelian covers reduce to the base orbifold inequality; the q=27 "violation" was a tangency artefact | 2026-12-10_wave21_covers_height |
+| Characteristic set / height N_S of the whole matroid M(S) | dead end: χ = {p} is generic (non-discriminating); height route empty (Brylawski); a 9-point cap-4 set at p=5 is realisable over Z | wave21 |
