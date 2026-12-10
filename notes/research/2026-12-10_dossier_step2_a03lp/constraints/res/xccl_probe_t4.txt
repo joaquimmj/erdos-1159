@@ -1,0 +1,11 @@
+7-26 130524 t4in[36-43] fired t4=0 a=1 b=0 cpu 1.6 search-nodes=454405 
+7-26 30180 t4in[42-45] fired t4=0 a=2 b=0 cpu 3.2 search-nodes=874671 
+7-26 129669 t4in[36-43] fired t4=0 a=1 b=0 cpu 1.6 search-nodes=431390 
+7-27 75428 t4in[40-41] fired t4=0 a=4 b=0 cpu 13.9 search-nodes=3698101 
+7-27 201378 t4in[40-47] fired t4=0 a=1 b=0 cpu 6.9 search-nodes=1836057 
+7-27 201449 t4in[40-47] fired t4=0 a=3 b=0 cpu 7.3 search-nodes=1942819 
+8-28 34209 t4in[45-54] fired t4=0 a=1 b=0 cpu 9.9 search-nodes=2483270 
+8-28 13117 t4in[45-56] fired t4=0 a=1 b=0 cpu 20.5 search-nodes=4801166 
+8-28 45178 t4in[45-54] fired t4=0 a=1 b=0 cpu 11.0 search-nodes=2553434 
+7-25 76325 t4in[35-42] fired t4=0 a=7 b=0 cpu 1.1 search-nodes=259245 
+7-25 4684 t4in[35-43] fired t4=0 a=8 b=0 cpu 1.8 search-nodes=435875 
