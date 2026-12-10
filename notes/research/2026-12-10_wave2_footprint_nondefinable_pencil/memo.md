@@ -258,10 +258,10 @@ Rule used here: a result is **SOLID** only if logic = holds and compute = holds.
 - This is consistent with, but no proof of, the expected answer "no" for primes.
 
 ### Key files
-- /tmp/claude-0/s/421344227245/scratchpad/atk/W2-footprint/code/ (excess.py, foliation.py, lac.c, sa.c, found_p17_C5_s37.json, found_p19_C6_s34_min.json)
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_W2-footprint_1/ (independent recomputation)
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_W2-footprint_2/dl/a.txt (arXiv:1201.3291, Szőnyi curve restatement)
-- /tmp/claude-0/s/421344227245/scratchpad/atk/W2-nondefinable/ (lemma_check.py, growth.py, run_seeds.py, run_rl.py)
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_W2-nondefinable_0/bohr.py (Bohr rank-3 counterexample, p = 101, cap 30)
-- /tmp/claude-0/s/421344227245/scratchpad/atk/W2-pencil/v2/ (ident.py, dpp_check.py, singer.py)
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_W2-pencil_1/ (t.py, t2.py, t5.py)
+- ./W2-footprint/code/ (excess.py, foliation.py, lac.c, sa.c, found_p17_C5_s37.json, found_p19_C6_s34_min.json)
+- ./ref_W2-footprint_1/ (independent recomputation)
+- ./ref_W2-footprint_2/dl/a.txt (arXiv:1201.3291, Szőnyi curve restatement)
+- ./W2-nondefinable/ (lemma_check.py, growth.py, run_seeds.py, run_rl.py)
+- ./ref_W2-nondefinable_0/bohr.py (Bohr rank-3 counterexample, p = 101, cap 30)
+- ./W2-pencil/v2/ (ident.py, dpp_check.py, singer.py)
+- ./ref_W2-pencil_1/ (t.py, t2.py, t5.py)
