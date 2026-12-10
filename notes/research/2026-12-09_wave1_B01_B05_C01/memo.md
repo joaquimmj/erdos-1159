@@ -21,7 +21,7 @@
 
 Une borne O(1) sur les plans premiers devrait donc exploiter l'identité de pinceau Σ_{ℓ∋P}|S∩ℓ| = |S| + q·1_S(P), ou une autre propriété globale du plan absente de la famille d'Alon. Inversement, une preuve de « non » devrait passer par une construction (ou un argument) qui *utilise* les axiomes, car la famille d'Alon montre déjà que les axiomes faibles ne suffisent pas.
 
-Publiable : C01 (note seule), B05 Théorème A (note, après lecture de la note d'Alon remark191). B01 est surtout utile en interne, éventuellement en remarque.
+Publiable : C01 (note seule ; PRÉEMPTÉ, voir PRIOR_ART.md 2026-12-10), B05 Théorème A (note, après lecture de la note d'Alon remark191). B01 est surtout utile en interne, éventuellement en remarque.
 
 ---
 

@@ -274,3 +274,15 @@ already in this file is added below.
 **Named in the brief without bibliographic data (no entry made):** Entin (Chebotarev), Voloch (arcs), Lovett–Meka,
 Srinivasan, Balogh–Samotij, Balogh–Solymosi, Graham–Ringrose (via arXiv 1311.7016), Szőnyi 1997 (1 mod p; Part I §3).
 Wording unchanged: "not found in the sources we searched", never "new" or "first".
+
+## 2026-12-10: pre-emption found by the wave-10 status check
+
+- **Wave 1, lead C01 (AGY Question 5.4, gcd(d,q−1) = 1, m(q,d) = Θ_d(log q)) is known.** Published on 2026-11-26 in
+  the GitHub repository 1337isnot1337/solved-conjectures (results/asgarli-ghioca-yip-blocking-pencil: written proof,
+  independent review, Lean formalisation of the pencil theorem); the same result is in Heinz1729/monomial-blocking-curves
+  (2026-11-25/26). Their REFLEXIVE.md also gives the effective form of AGY Thm 1.3 for unions of curves of bounded
+  degree (characteristic larger than the degrees), which the repo uses in W9-construct L5 and B05 next steps: cite it.
+  C01 is withdrawn as a claim; only its explicit constants might differ and are not claimed.
+- erdosproblems.com/1159 read on 2026-12-10: open, no proof claims, one forum comment (pointer to Green's problem 68).
+- Illés–Pisinger (2001 table) and Gács–Szőnyi (DCC 2008) still not read: novelty of the repo's c(PG(2,p)) upper bounds
+  for p ≥ 31 is unknown.
