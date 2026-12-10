@@ -1,0 +1,22 @@
+q=8 Q=64 m=57 n=73 C=3: infeas (0.1s)
+q=8 Q=64 m=57 n=73 C=4: infeas (3.3s)
+q=8 Q=64 m=57 n=73 C=5: infeas (5.4s)
+q=8 Q=64 m=57 n=73 C=6: infeas (12.1s)
+q=8 Q=64 m=57 n=73 C=7: infeas (27.2s)
+q=8 Q=64 m=57 n=73 C=8: feas (4.6s)
+   K= [23, 54, 65, 70] loadhist [0, 8, 18, 11, 19, 2, 10, 3, 2]
+q=9 Q=81 m=73 n=91 C=3: infeas (0.1s)
+q=9 Q=81 m=73 n=91 C=4: infeas (7.5s)
+q=9 Q=81 m=73 n=91 C=5: infeas (5.5s)
+q=9 Q=81 m=73 n=91 C=6: infeas (20.2s)
+q=9 Q=81 m=73 n=91 C=7: infeas (17.0s)
+q=9 Q=81 m=73 n=91 C=8: feas (5.7s)
+   K= [26, 54, 55, 75] loadhist [0, 10, 25, 11, 17, 7, 16, 4, 1]
+q=11 Q=121 m=111 n=133 C=3: infeas (0.2s)
+q=11 Q=121 m=111 n=133 C=4: infeas (12.9s)
+q=11 Q=121 m=111 n=133 C=5: infeas (7.5s)
+q=11 Q=121 m=111 n=133 C=6: infeas (39.5s)
+q=11 Q=121 m=111 n=133 C=7: infeas (110.6s)
+q=11 Q=121 m=111 n=133 C=8: feas (20.5s)
+   K= [11, 35, 37, 57] loadhist [0, 9, 37, 21, 36, 3, 15, 3, 9]
+q=13 Q=169 m=157 n=183 C=3: infeas (0.3s)

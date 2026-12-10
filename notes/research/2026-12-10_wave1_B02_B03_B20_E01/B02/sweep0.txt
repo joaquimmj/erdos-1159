@@ -1,0 +1,7 @@
+p=31 mode=0 C*=8 succ=10/10 mean t/(p ln p)=111.700  C/lnp=2.330 maxKeff=8.000
+p=61 mode=0 C*=9 succ=10/10 mean t/(p ln p)=257.500  C/lnp=2.189 maxKeff=9.000
+p=101 mode=0 C*=10 succ=10/10 mean t/(p ln p)=470.000  C/lnp=2.167 maxKeff=10.000
+p=151 mode=0 C*=11 succ=10/10 mean t/(p ln p)=767.500  C/lnp=2.192 maxKeff=11.000
+p=211 mode=0 C*=12 succ=10/10 mean t/(p ln p)=1136.700  C/lnp=2.242 maxKeff=12.000
+p=307 mode=0 C*=13 succ=10/10 mean t/(p ln p)=1765.700  C/lnp=2.270 maxKeff=13.000
+p=401 mode=0 C*=13 succ=10/10 mean t/(p ln p)=2414.200  C/lnp=2.169 maxKeff=13.000
