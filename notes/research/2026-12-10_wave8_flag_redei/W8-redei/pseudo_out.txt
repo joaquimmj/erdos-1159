@@ -1,0 +1,9 @@
+5 only bad line is l0 & linf tangent: True sizes 6 14 cap-4 window 7 18 in window: False
+7 only bad line is l0 & linf tangent: True sizes 8 20 cap-4 window 10 23 in window: False
+11 only bad line is l0 & linf tangent: True sizes 17 27 cap-4 window 17 32 in window: True
+13 only bad line is l0 & linf tangent: True sizes 19 33 cap-4 window 20 37 in window: False
+17 only bad line is l0 & linf tangent: True sizes 26 42 cap-4 window 27 46 in window: False
+19 only bad line is l0 & linf tangent: True sizes 29 47 cap-4 window 30 51 in window: False
+23 only bad line is l0 & linf tangent: True sizes 36 56 cap-4 window 37 60 in window: False
+29 only bad line is l0 & linf tangent: True sizes 47 69 cap-4 window 48 73 in window: False
+31 only bad line is l0 & linf tangent: True sizes 50 74 cap-4 window 51 78 in window: False
