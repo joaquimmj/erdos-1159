@@ -1,0 +1,2 @@
+p=11 K=3 status=Time limit reached best=28 bound=0.000 size=16 gap=1.000
+p=13 K=3 status=Time limit reached best=38 bound=0.000 size=20 gap=1.000

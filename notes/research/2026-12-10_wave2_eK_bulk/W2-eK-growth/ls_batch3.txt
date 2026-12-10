@@ -1,0 +1,7 @@
+cubicseed p=31 K=4 best_empty=131 size=60 steps=503524
+cubicseed p=31 K=5 best_empty=32 size=79 steps=503524
+cubicseed p=37 K=4 best_empty=209 size=70 steps=355366
+cubicseed p=37 K=5 best_empty=66 size=91 steps=355366
+cubicseed p=41 K=4 best_empty=269 size=75 steps=290191
+cubicseed p=41 K=5 best_empty=91 size=101 steps=290191
+cubicseed p=43 K=4 best_empty=306 size=79 steps=264131
