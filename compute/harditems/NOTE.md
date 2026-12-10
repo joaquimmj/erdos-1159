@@ -29,7 +29,9 @@ class of the 4 points). It does not depend on the order of A, B, C nor on the co
 (the order of `gen2.t_classes`, R4). In the normal form, cls(L1) = class of t (S ∩ L1 = {P0, (1,0,0), (1,0,1), (1,0,t)})
 and cls(L2) = class of Z.
 
-**2.3 Lemma (lex-leader).** For F ∈ Φ let v(F) = (cls(g_F⁻¹(μ)) : μ = 0, 1, then the slopes of M ascending), the class
+**2.3 Lemma (lex-leader).** (Stated and proved in the paper as Lemma lem:lexleader, with the rule R11d as its corollary
+cor:r11d; that is the reference version, since this note is otherwise exploration. The phrase "steps 3-6 fix every line
+through P0" below is inexact: step 5 does not; the paper's proof does not use it.) For F ∈ Φ let v(F) = (cls(g_F⁻¹(μ)) : μ = 0, 1, then the slopes of M ascending), the class
 vector of the 4-secants as they appear in the normal form of F. Choose F* ∈ Φ with v(F*) lexmin. Then S has a normal
 form (with frame F*, then (Q1, R) by R4, then any tangent M1 at Q1, ENCODING.md §5 steps 3-6) in which the pencil is the
 canonical rep, t ∈ {3, 2, 4}, and **v(id) ≤lex v(F) for every frame F of the normal-form pencil that maps it to itself**.
