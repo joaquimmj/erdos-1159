@@ -1,0 +1,15 @@
+p11_l2_v13 | s UNSATISFIABLE | check: c VERIFIED  | 0s | 3.1M
+p11_l3_v13 | s UNSATISFIABLE | check: c VERIFIED  | 0s | 3.3M
+p11_l2_v16 | s UNSATISFIABLE | check: c VERIFIED  | 0s | 3.1M
+p11_l3_v16 | s UNSATISFIABLE | check: c VERIFIED  | 1s | 3.4M
+p11_l2_v25 | s UNSATISFIABLE | check: c VERIFIED  | 24s | 76M
+p11_l3_v25 | s UNSATISFIABLE | check: c VERIFIED  | 8s | 25M
+p13_l4_v13 | s UNSATISFIABLE | check: c VERIFIED  | 0s | 7.9M
+p13_l3_v13 | s UNSATISFIABLE | check: c VERIFIED  | 1s | 8.2M
+p13_l2_v13 | s UNSATISFIABLE | check: c VERIFIED  | 1s | 8.9M
+p13_l4_v16 | s UNSATISFIABLE | check: c VERIFIED  | 0s | 7.9M
+p13_l3_v16 | s UNSATISFIABLE | check: c VERIFIED  | 1s | 8.2M
+p13_l2_v16 | s UNSATISFIABLE | check: c VERIFIED  | 1s | 8.9M
+s13_l4 | s UNSATISFIABLE | check: c VERIFIED  | 12s | 67M
+s13_l3 | s UNSATISFIABLE | check: c VERIFIED  | 11s | 60M
+s13_l2 | s UNSATISFIABLE | check: c VERIFIED  | 24s | 46M
