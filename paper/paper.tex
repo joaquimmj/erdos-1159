@@ -58,14 +58,14 @@ $\mathbb{F}_q$-line component has $\mathbb{F}_q$-points blocking every line (a q
 $q=11,13,17$).
 (v) Exact certificates: a minimal cap-$4$ blocking set of $\PG(2,17)$ has $30$ to $43$ points, and one of
 $\PG(2,19)$ has $34$ to $47$ points.
-(vi) Of the $24$ cases of (i), nineteen are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
+(vi) Of the $24$ cases of (i), twenty are closed by computation in this version: $6$-$24$ (a Rédei-type lemma on
 $2$-secants with DRAT-checked tomography computations and level-$2$ certificates), $6$-$27$ (DRAT-checked cubes for
 $t_4=39$, an exhaustive exact search by three programs for $t_4=40$), $8$-$25$ (two independent DRAT-checked
 splits), $9$-$28$ ($1{,}016{,}400$ DRAT-checked leaves), $7$-$24$ (level-$2$ certificates with Lemma~T, with the
 Blokhuis--Brouwer bound for $t_4=38$, and $18{,}480$ DRAT-checked items for $t_4=39$) $8$-$26$ ($6{,}600$
 DRAT-checked items covering every $t_4$), $10$-$31$ ($435{,}600$ DRAT-checked leaves) and $6$-$25$ (at most two
 triple points on a $3$-secant: Lemma~T and $1{,}711$ DRAT-checked frames, then level-$2$ certificates), and $9$-$29$,
-$7$-$25$, $7$-$26$, $7$-$28$, $8$-$27$, $8$-$28$, $9$-$30$, $9$-$32$, $10$-$32$, $10$-$33$, $11$-$34$ ($4{,}620$, $71{,}168$, $95{,}440$, $28{,}280$, $24{,}180$, $33{,}920$, $8{,}620$, $5{,}520$, $1{,}860$, $1{,}380$ and $620$ items of an all-$t_4$ split, each refuted
+$7$-$25$, $7$-$26$, $7$-$27$, $7$-$28$, $8$-$27$, $8$-$28$, $9$-$30$, $9$-$32$, $10$-$32$, $10$-$33$, $11$-$34$ ($4{,}620$, $71{,}168$, $95{,}440$, $179{,}960$, $28{,}280$, $24{,}180$, $33{,}920$, $8{,}620$, $5{,}520$, $1{,}860$, $1{,}380$ and $620$ items of an all-$t_4$ split, each refuted
 by an exact-cover search whose LRAT proof is accepted by two independent checkers, \S\ref{sec:xcc}). \S\ref{sec:handoff} records the full state of the work.
 Each result states its status (exact certificate, DRAT- or LRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
@@ -1105,7 +1105,9 @@ $6$-$27$ & $39,40$ & \textbf{closed.} $t_4=39$: $3{,}346$ cubes, all \texttt{s V
 hashes rebuilt and equal (run 47445502240), proof \texttt{ENCODING.md} \S14--18, reviewed. $t_4=40$: D-frame
 tomography, three independent programs and an Actions rerun (47432469250), no set; no DRAT
 (\path{results/q13_627/}). \\
-$7$-$27$ & $40$--$47$ & open. \\
+$7$-$27$ & $40$--$47$ & \textbf{closed} (10 December, all $t_4$ at once) by the xcc route (xccl~1.3): all $179{,}960$ items
+kept by D1o$+$R11d ($78{,}760$ of $258{,}720$ dropped) \texttt{UNSAT}, both checkers \texttt{VERIFIED} (Actions run 48425514246);
+\texttt{accept.py -{}-drop d1or11d} ACCEPTED, $0$ hash mismatches (\path{results/q13_727/acceptance_xcc.txt}). \\
 $8$-$27$ & $39$--$52$ & \textbf{closed} (9 December, all $t_4$ at once) by the xcc route: all $24{,}180$ items kept by D1
 ($1{,}560$ of $25{,}740$ dropped) \texttt{UNSAT}, both checkers \texttt{VERIFIED} (Actions run 48297275457);
 \texttt{accept.py -{}-drop d1} ACCEPTED, $0$ hash mismatches (\path{results/q13_827/acceptance_xcc.txt}). Earlier,
@@ -1203,8 +1205,8 @@ binary wheels). The free tier runs about $20$ jobs at once and $6$\,h per job; a
 
 \subsection{Suggested next steps, in order}
 \begin{enumerate}
-\item ($9$-$29$, $7$-$25$, $8$-$27$, $10$-$32$, $11$-$34$: closed on 9 December, $7$-$26$, $7$-$28$, $8$-$28$, $9$-$30$, $9$-$32$ and $10$-$33$ on 10 December, by the xcc route, \S\ref{sec:xcc}.) Finish the xcc
-runs of the $5$ open cases ($7$-$27$, $8$-$29$, $8$-$30$, $8$-$31$, $9$-$31$), dispatched on 9 December with xccl~$1.3$ on the $472{,}700$ items kept by D1o$+$R11d
+\item ($9$-$29$, $7$-$25$, $8$-$27$, $10$-$32$, $11$-$34$: closed on 9 December, $7$-$26$, $7$-$27$, $7$-$28$, $8$-$28$, $9$-$30$, $9$-$32$ and $10$-$33$ on 10 December, by the xcc route, \S\ref{sec:xcc}.) Finish the xcc
+runs of the $4$ open cases ($8$-$29$, $8$-$30$, $8$-$31$, $9$-$31$), dispatched on 9 December with xccl~$1.3$ on the $472{,}700$ items kept by D1o$+$R11d
 (acceptance with \texttt{-{}-drop d1or11d}); calibration ($8$ D1-kept items per case, all
 \texttt{UNSAT} with both checkers, \path{results/xcc_calibration/}) gives means from $22$\,s ($7$-$26$) to
 $2{,}482$\,s ($10$-$33$) per item.
