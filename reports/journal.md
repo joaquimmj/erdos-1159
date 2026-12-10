@@ -33,3 +33,10 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - `python3 compute/xcc/accept.py 7 26 <logs> --drop d1or11d`: ACCEPTED, 0 sha mismatches (local acceptance 7 min CPU).
 - Certificates: `results/q13_726/xcc_48425434935/` (job logs with per-item proof hashes), `results/q13_726/acceptance_xcc.txt`.
 - 14 of 24 cases closed; 10 open.
+
+## 2026-12-10 04:50 UTC: 9-30 closed
+- Run 48425447829 (y930), xccl 1.3, deterministic (no seed), flags as in `compute/xcc/run_item.sh`.
+- 8,620/8,620 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim.
+- `python3 compute/xcc/accept.py 9 30 <logs> --drop d1or11d`: ACCEPTED, 0 sha mismatches (local acceptance 77 s).
+- Certificates: `results/q13_930/xcc_48425447829/`, `results/q13_930/acceptance_xcc.txt`.
+- 15 of 24 cases closed; 9 open.
