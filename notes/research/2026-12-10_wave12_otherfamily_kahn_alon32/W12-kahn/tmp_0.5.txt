@@ -1,0 +1,1 @@
+p=211 C=6 rho=0.50 solved=0 best=356 final=406 size=1369 time=15.0 it=212992

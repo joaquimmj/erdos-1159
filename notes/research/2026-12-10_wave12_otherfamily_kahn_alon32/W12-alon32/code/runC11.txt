@@ -1,0 +1,4 @@
+{"q": 11, "s": 0, "R": 71, "cap": 4, "proved": null, "t": 150.1}
+{"q": 11, "s": 1, "R": 71, "cap": 4, "proved": null, "t": 150.1}
+{"q": 11, "s": 2, "R": 67, "cap": 5, "proved": true, "t": 14.4}
+{"q": 11, "s": 3, "R": 68, "cap": 4, "proved": true, "t": 2.7}

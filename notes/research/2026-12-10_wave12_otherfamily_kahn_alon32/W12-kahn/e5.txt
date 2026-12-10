@@ -1,0 +1,5 @@
+p=31 C=5 rho=1.00 solved=0 best=20 final=38 size=80 time=20.0 it=2353152
+p=61 C=5 rho=1.00 solved=0 best=52 final=98 size=158 time=20.0 it=773120
+p=101 C=5 rho=1.00 solved=0 best=94 final=219 size=254 time=20.0 it=331776
+p=151 C=5 rho=1.00 solved=0 best=145 final=1793 size=403 time=20.2 it=151552
+p=211 C=5 rho=1.00 solved=0 best=206 final=670 size=486 time=20.2 it=95232

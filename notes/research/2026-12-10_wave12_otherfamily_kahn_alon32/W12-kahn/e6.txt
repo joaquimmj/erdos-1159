@@ -1,0 +1,5 @@
+p=31 C=6 rho=1.00 solved=1 best=0 final=0 size=94 time=0.0 it=133
+p=61 C=6 rho=1.00 solved=0 best=51 final=77 size=190 time=20.0 it=624640
+p=101 C=6 rho=1.00 solved=0 best=337 final=395 size=306 time=20.0 it=310272
+p=151 C=6 rho=1.00 solved=0 best=142 final=193 size=432 time=20.1 it=111616
+p=211 C=6 rho=1.00 solved=0 best=2544 final=2784 size=630 time=20.1 it=71680

@@ -1,0 +1,3 @@
+101 plane: logE[#sets with V=94 bad]=312.3  thinned0.9 annealed V5min= 0
+151 plane: logE[#sets with V=145 bad]=-307.2  thinned0.9 annealed V5min= 187
+211 plane: logE[#sets with V=206 bad]=-1841.9  thinned0.9 annealed V5min= 819
