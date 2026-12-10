@@ -1,5 +1,6 @@
 """Items (k,s,t4) of the 24 open q=13 cases (t4 windows after results/counting level 1, the polynomial certificates
-and the verified level-2 kills 6-24/33, 7-24/31,32, 10-33/73). usage: python3 items.py chunk chunks"""
+and the verified level-2 kills 6-24/33, 7-24/31,32, 10-33/73: lemma-free certificates and verifier outputs in
+results/counting/l2kills/, paper Proposition prop:l2kills). usage: python3 items.py chunk chunks"""
 import sys
 W = {'6-24': '35,36', '7-24': '33,35-40', '6-25': '35-37', '7-25': '35-43', '8-25': '35-44', '7-26': '36-45',
      '8-26': '36,39-48', '6-27': '39-40', '7-27': '40-47', '8-27': '39-52', '7-28': '44-49', '8-28': '45-56', '9-28': '45-56',

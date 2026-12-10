@@ -475,6 +475,23 @@ $19\cdot23\cdot18+50\cdot20+5\cdot42-97\cdot92=152>0$.
 The lemmas say nothing once $s\ge2p-1$ (Lemma~\ref{lem:P}) or $e>p-2$ (Lemma~\ref{lem:Delta}); at $q=13$ they are
 empty for $s\ge29$, and adding them to the second level of \S\ref{sec:count1719} gave no new exclusion at $s=24,25$.
 
+\begin{proposition}[level-$2$ window exclusions, exact certificates, unconditional]\label{prop:l2kills}
+At $q=13$ no minimal cap-$4$ blocking set is in case $6$-$24$ with $t_4=33$, in case $7$-$24$ with $t_4\in\{31,32\}$,
+or in case $10$-$33$ with $t_4=73$.
+\end{proposition}
+\begin{proof}[Evidence]
+For each of the four items the level-$2$ branch and bound \texttt{compute/l2cat/l2bb.py} (with the lemma filters
+switched off) lists all integer solutions of the level-one system ($1$, $4$, $439$ and $6$ type vectors) and a level-$2$
+Farkas certificate for each of them (\S\ref{sec:count1719}). The stdlib verifier \texttt{verify\_l2bb.py} re-derives the
+types and rows, re-checks the branch-and-bound tree in exact arithmetic (so the list is complete) and every
+certificate, and prints \texttt{CASE IMPOSSIBLE} and \texttt{unconditional (no lemma filters)}. Certificates, outputs and
+hashes: \path{results/counting/l2kills/}.
+\end{proof}
+No lemma of \S\ref{sec:poly} is used, so the exclusion of $7$-$24$ with $t_4=31$ (also given by
+Theorem~\ref{thm:poly}) does not depend on Lemma~\ref{lem:Delta}. The $t_4$ windows of the case table in
+\S\ref{sec:handoff} (\path{compute/l2cat/items.py}) are those left by \S\ref{sec:count}, Theorem~\ref{thm:poly} and
+this proposition.
+
 \section{No symmetric cap-4 sets in PG(2,13)}\label{sec:sym}
 
 \begin{theorem}[computer-assisted]\label{thm:sym}
@@ -842,8 +859,10 @@ with exactly verified Farkas certificates; every reduction written out and teste
 $\PG(2,11)$, \path{results/q11_cap4.txt}; the cap-$4$ sets of $\PG(2,7)$ in \path{results/test_sets/}).
 
 \subsection{PG(2,13): the 24 cases, one by one}
-Cases are $k$-$s$ ($k=\max_{P\in S}v_4(P)$, $s=|S|$); the $t_4$ windows are those left by the certificates
-(\path{compute/l2cat/items.py}); for given $(s,t_4)$ the line spectrum is unique.
+Cases are $k$-$s$ ($k=\max_{P\in S}v_4(P)$, $s=|S|$); the $t_4$ windows are those left by the level-one
+certificates (\S\ref{sec:count}), Theorem~\ref{thm:poly} and Proposition~\ref{prop:l2kills}, which removes $t_4=33$ from
+$6$-$24$, $t_4=31,32$ from $7$-$24$ and $t_4=73$ from $10$-$33$ (\path{compute/l2cat/items.py}); for given $(s,t_4)$
+the line spectrum is unique.
 {\small
 \begin{longtable}{l>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{9.6cm}}
 \toprule

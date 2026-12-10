@@ -1,0 +1,8 @@
+$ P=13 python3 compute/l2cat/l2bb.py 7 24 31 cert_l2bb_p13_k7_s24_t31.json   (LEMMAS unset)
+k=7 s=24 t=(122, 0, 30, 31): 40 types, presolve 45 bounds, box [] nodes 11, combined-LP leaves 0/0, 4 integer x  (2s)
+  level 2: 4 certified infeasible, 0 unchecked (FIRSTSURV=1000000000), 0 LP-feasible (survivors), 0 rounding failures  (3s)
+gen_seconds 5
+$ P=13 python3 compute/l2cat/verify_l2bb.py cert_l2bb_p13_k7_s24_t31.json   (LEMMAS unset)
+p=13 k=7 s=24 t=(122, 0, 30, 31): 40 types, [45] presolve bounds, 1 file(s), tree leaves {'f': 0, 'e': 0, 'p': 0, 'x': 4, 'i': 2}; 4 integer level-1 type vectors, 4 level-2 certificates verified exactly, 0 not certified
+unconditional (no lemma filters)
+CASE IMPOSSIBLE (k,s,t4) = (7, 24, 31)
