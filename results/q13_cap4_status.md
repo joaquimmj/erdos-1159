@@ -299,3 +299,74 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   (`compute/y<KS>`, runs 48414108194..48414248478; 472,700 items instead of 639,220 under D1); acceptance with
   `--drop d1or11d`.
 - Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 10-32, 11-34 (13 of 24).
+
+## 2026-12-10: fixes after the adversarial audit (`notes/research/2026-12-10_q13_audit/report.md`)
+- **Window kills archived (audit S1).** 6-24 t4 = 33, 7-24 t4 = 31, 32 and 10-33 t4 = 73: lemma-free level-2
+  certificates (`compute/l2cat/l2bb.py` + `verify_l2bb.py`, LEMMAS unset), 1/1, 4/4, 439/439, 6/6, all `CASE IMPOSSIBLE`,
+  `unconditional`; files and outputs in `results/counting/l2kills/`. Paper: Proposition prop:l2kills next to Theorem
+  poly; the case-table caption and `compute/l2cat/items.py` cite it. 7-24 t4 = 31 no longer depends on Lemma Delta.
+- **Lemma T in the paper (audit S1).** Subsection "Cube directions": Lemma T (T1, T2) with proof, the triple-point lemma
+  (type (10,1,0,3) / (10,0,1,3), exactly one LI-secant, root bound B4), the corollary n <= 6, Proposition prop:tmax
+  (T3: TMAX = 2 at |S| in {24,25,26}; T4-T6: TMAX = 3 at s = 24), and the three-line proof that 6-24 t4 = 36 is
+  impossible (>= 60 triple points against 3 t2 = 45). The TMAX = 3 certificate of 6-24-36 (597/597) is now archived:
+  `results/counting/lemmaT/certs/l2_6_36_T3.json.gz`, `out_6_36_T3.txt`.
+- **xcc route statements (audit S2).** Paper: lex-leader lemma (= harditems Lemma 2.3) with proof; R8g as a map lemma
+  (h(N) in N(F*) with Z' = sorted((Z - e)/(v - u)); uniqueness of the normalising map proved, and not needed);
+  D1 and D1o as one corollary for any pinned key K_t (one key only, never a union of drop sets, never with --elz); R11d
+  as a corollary of the lex-leader lemma (the empty-clause justification of dropd1.py §4 applies only to genh CNFs).
+  "What is not machine-checked" now lists Lemmas P, Delta, BB86 and its three uses, Lemma T and its consequences, the
+  WLOG frames of T3/T4 (enum3/enum4), R11d, D1/D1o and their implementation, the typeprune claim, the 6-27 t4 = 40
+  search programs, and the CI-log trust base. Stale Q1 bullet rewritten.
+- **lrat-check-strict heap overflow (audit S3)**: documented in `compute/xcc/NOTE.md` §3 with the argument why it cannot
+  affect an accepted item (lrat-trim must also verify; honest lemmas have <= 169 literals and cannot reach it). The
+  pinned checker is unchanged.
+
+## Open items from the 2026-12-10 audit
+Not done on 2026-12-10, because they need large new runs, a change of a pinned tool, or a human reader.
+1. **Theorem.** c(PG(2,13)) = 5 needs the 11 open cases (7-26, 7-27, 7-28, 8-28, 8-29, 8-30, 8-31, 9-30, 9-31, 9-32,
+   10-33), accepted with `accept.py --drop d1or11d`.
+2. **Human review.** Lemma Delta (needed for 6-23, 7-23, i.e. s >= 24); Lemma T, the triple-point lemma and B4; the
+   lex-leader lemma, R8g and the D1/D1o/R11d corollaries (paper, sections on cube directions and on the xcc route).
+3. **6-27 t4 = 40 has no DRAT/LRAT certificate** (three exhaustive search programs, 112/112 items). Preferred: run 6-27
+   through the all-t4 xcc route (`mkcaseq.py 6 27`, `dropd1o.py`/`accept.py`), which covers every t4 and gives an LRAT
+   closure; this is a large run, not started. Until then 6-27 is closed under the weaker standard stated in the paper
+   (exact search by at least two independently written programs, said so explicitly), not under the drat-trim rule at
+   the top of this file.
+4. **CNF-rebuild acceptance of the DRAT routes.**
+   - 8-25 primary route (`compute/q13_8_25`, run 47406096813): no script rebuilds all 6,600 CNF hashes; `item.sh` appends
+     an unlogged `$EXTRA` to the gen2 flags. Needed: a full rehash script and its output (about 2 CPU-h). (8-25 is also
+     closed by the cube-and-conquer route, `check_cnc.py`.)
+   - 7-24 t4 = 39 (runs 47541192060, 47559221123): `accept739.py` checks indices and verdicts only; a full rehash of the
+     18,480 item CNFs (about 8 CPU-h) and the tier-B certificate (27 MB, sha 73558a2c...) are not archived.
+   - 9-28 and 10-31: only the base CNF hashes are rebuilt (`check_base.py`); the 220 leaf CNFs per item (base +
+     `units.py`) are bound only by the leaf digest; the shas of `item.sh` and `units.py` are not logged. Needed:
+     `check_base.py` rebuilding a sample of leaf CNFs; log both shas in future runs; ENCODING.md §19 written generically
+     in k so that it covers 10-31. Also `check_base.py` compares `w[4]` with a prefix-stripped value (duplicate test).
+5. **Large level-2 certificates not archived** (30-173 MB each): 7-24 t4 = 35, 36, 37, 38, 40 and 6-25 t4 = 33..37 have
+   ITEM lines with hashes only. Needed: publish them, or put the regeneration commands with the expected hashes in the
+   paper (the audit regenerated 7-24-35, 7-24-38, 7-24-40, 6-25-33..37 with identical hashes); archive the SURV line
+   of the 7-24-38 survivor (now only prose in `compute/c724_l2box/README.md`); add a `v1 >= 2q+1-s` option to the
+   verifier so that 7-24-38 ends in CASE IMPOSSIBLE mechanically.
+6. **TMAX = 2 route for 6-24 and 7-24** (audit S2 opportunity): run `compute/lemmaT25/itemg.py` with TMAX = 2 on 6-24
+   (t4 = 33, 35, 36) and 7-24 (t4 = 31..40), archive, and make it the primary route (it removes BB86, T4-T6 and the
+   18,480-item SAT split of 7-24 t4 = 39 from these closures). Not run on 2026-12-10.
+7. **Pinned tools (S3), deferred so that no pinned file changes:** fix `lrat-check-strict` (grow the table in a loop,
+   reject duplicate literals and lemmas longer than nVar, ASan test in `test_xcc.py`); pin the shas of `dropd1o.py`
+   (e86e8c735c11fb35), `dropd1.py` (92da09561674a3ef) and `mkcaseq.py` (f40d9ff35ae7fa22) in `accept.py` and refuse a
+   mismatch; give `accept.py --subset` a distinct exit code; assert a single `--drop` per case; log the drat-trim commit
+   in the DRAT routes and re-check a sample of DRAT proofs with a second checker; reword the TOCTOU sentence of
+   `compute/xcc/NOTE.md` §3 ("cannot alter the CNF ... without being detected"); record the commands of the plan
+   certificates of 7-27 and 8-29.
+8. **Docstrings of pinned files** (not edited; the paper is the reference version): `dropd1.py` §2 cites the uniqueness
+   of the normalising map from ENCODING.md §12.1, which shows existence only (the paper proves uniqueness and shows it is
+   not needed); `dropd1.py` §4 justifies R11d by the empty clause of the `--clsvec` CNF, which the direct CNF of the xcc
+   route does not contain (paper: corollary of the lex-leader lemma); `dropd1.py` §1, `dropd1o.py` §1 and
+   harditems Lemma 2.3 say "steps 3-6 fix every line through P0" (step 5 does not; not used by the paper's proof).
+9. **Nits (S4).** `verify_certs.py` and `mycheck.py` do not assert z = 0 when k = None (`verify_o.py` does); Lemma Delta
+   (ii): spell out the total-degree argument and pi(b - aY, Y) != 0; Lemma P: add the hypothesis s >= p + 1; 7-22: "no
+   Farkas certificate" holds at level one only (Delta_1 also excludes it); the bound s <= 1 + 3k + 2(q - k) is not sharp;
+   "type forced" in harditems l.18 holds for single-type cases only; xccl 1.3 is described in the paper, the NOTE samples
+   one full UP-implication check; NOTE "minimality dropped": say "beyond the tangents at P0 and Q1";
+   `results/q13_825/README.md` still says "under review"; the 2026-12-05 entry of this file says TMAX 4 for 7-24/33, the
+   certificate uses TMAX = 5; `results/test_sets/q7_cap4_k*_s*.txt` are not minimal; `cnf4.py` cites a README that does
+   not exist.
