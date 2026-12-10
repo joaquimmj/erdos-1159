@@ -1,0 +1,9 @@
+# group p Cmax [extra]   (orbsat.py)  -- groups: octa(S4,24) tetra(A4,12) hesse(216) hesse_sub(36) icosa(A5,60) klein(PSL(2,7),168, p=1 mod 7)
+# annealing (sa3.c): p C s iters seed restarts ; driver: drive.py TAG BUDGET p:C:s0 ...
+octa 41 6
+tetra 41 5
+octa 47 6
+octa 53 6
+icosa 59 7
+hesse 61 8
+klein 71 8
