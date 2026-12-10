@@ -1,0 +1,24 @@
+p=13 m=14 best=13.000 m 14 dist {2: 13, 3: 26} D 13 maxOnCubic 12 rank 10
+p=13 m=14 best=13.000 m 14 dist {2: 13, 3: 26} D 13 maxOnCubic 11 rank 10
+p=13 m=14 best=13.000 m 14 dist {2: 13, 3: 26} D 13 maxOnCubic 14 rank 9
+p=13 m=14 best=13.000 m 14 dist {2: 13, 3: 26} D 13 maxOnCubic 11 rank 10
+p=17 m=18 best=24.000 m 18 dist {2: 24, 3: 43} D 24 maxOnCubic 12 rank 10
+p=17 m=18 best=24.000 m 18 dist {2: 24, 3: 43} D 24 maxOnCubic 12 rank 10
+p=17 m=18 best=24.000 m 18 dist {2: 24, 3: 43} D 24 maxOnCubic 12 rank 10
+p=17 m=18 best=21.000 m 18 dist {2: 21, 3: 44} D 21 maxOnCubic 17 rank 10
+p=19 m=20 best=31.000 m 20 dist {2: 31, 3: 53} D 31 maxOnCubic 12 rank 10
+p=19 m=20 best=34.000 m 20 dist {2: 34, 3: 52} D 34 maxOnCubic 13 rank 10
+p=19 m=20 best=34.000 m 20 dist {2: 34, 3: 52} D 34 maxOnCubic 12 rank 10
+p=19 m=20 best=34.000 m 20 dist {2: 34, 3: 52} D 34 maxOnCubic 12 rank 10
+p=23 m=24 best=54.000 m 24 dist {2: 54, 3: 74} D 54 maxOnCubic 14 rank 10
+p=23 m=24 best=54.000 m 24 dist {2: 54, 3: 74} D 54 maxOnCubic 13 rank 10
+p=23 m=24 best=54.000 m 24 dist {2: 54, 3: 74} D 54 maxOnCubic 13 rank 10
+p=23 m=24 best=54.000 m 24 dist {2: 54, 3: 74} D 54 maxOnCubic 14 rank 10
+p=29 m=30 best=96.000 m 30 dist {2: 96, 3: 113} D 96 maxOnCubic 13 rank 10
+p=29 m=30 best=96.000 m 30 dist {2: 96, 3: 113} D 96 maxOnCubic 14 rank 10
+p=29 m=30 best=96.000 m 30 dist {2: 96, 3: 113} D 96 maxOnCubic 14 rank 10
+p=29 m=30 best=93.000 m 30 dist {2: 93, 3: 114} D 93 maxOnCubic 14 rank 10
+p=31 m=32 best=115.000 m 32 dist {2: 115, 3: 127} D 115 maxOnCubic 15 rank 10
+p=31 m=32 best=115.000 m 32 dist {2: 115, 3: 127} D 115 maxOnCubic 14 rank 10
+p=31 m=32 best=112.000 m 32 dist {2: 106, 3: 128, 4: 1} D 112 maxOnCubic 14 rank 10
+p=31 m=32 best=109.000 m 32 dist {2: 109, 3: 129} D 109 maxOnCubic 14 rank 10

@@ -1,0 +1,25 @@
+7 57 d 19 size 19 maxload 4 dist {3: 19, 4: 19} D 114
+11 133 d 7 size 7 maxload 2 dist {2: 21} D 21
+11 133 d 19 size 19 maxload 3 dist {3: 57} D 0
+23 553 d 7 size 7 maxload 2 dist {2: 21} D 21
+23 553 d 79 size 79 maxload 5 dist {3: 237, 5: 237} D 2370
+29 871 d 13 size 13 maxload 2 dist {2: 78} D 78
+29 871 d 67 size 67 maxload 4 dist {2: 201, 3: 268, 4: 201} D 1407
+37 1407 d 21 size 21 maxload 2 dist {2: 210} D 210
+37 1407 d 67 size 67 maxload 4 dist {2: 402, 3: 67, 4: 268} D 2010
+47 2257 d 37 size 37 maxload 3 dist {2: 222, 3: 148} D 222
+47 2257 d 61 size 61 maxload 4 dist {2: 549, 3: 61, 4: 183} D 1647
+61 3783 d 39 size 39 maxload 3 dist {2: 390, 3: 117} D 390
+61 3783 d 97 size 97 maxload 7 dist {2: 1164, 3: 291, 4: 97, 7: 97} D 3783
+67 4557 d 31 size 31 maxload 4 dist {2: 279, 4: 31} D 465
+67 4557 d 49 size 49 maxload 3 dist {2: 735, 3: 147} D 735
+67 4557 d 93 size 93 maxload 5 dist {2: 837, 3: 837, 5: 93} D 1767
+67 4557 d 147 size 147 maxload 5 dist {2: 2352, 3: 441, 4: 441, 5: 441} D 9408
+67 4557 d 217 size 217 maxload 6 dist {2: 1302, 3: 217, 4: 868, 5: 651, 6: 651} D 22785
+79 6321 d 43 size 43 maxload 3 dist {2: 387, 3: 172} D 387
+79 6321 d 49 size 49 maxload 3 dist {2: 588, 3: 196} D 588
+79 6321 d 129 size 129 maxload 5 dist {2: 2322, 3: 774, 4: 387, 5: 129} D 5934
+79 6321 d 147 size 147 maxload 5 dist {2: 1323, 3: 882, 4: 882, 5: 147} D 8085
+79 6321 d 301 size 301 maxload 6 dist {2: 903, 3: 301, 4: 1204, 5: 903, 6: 1806} D 44247
+107 11557 d 91 size 91 maxload 4 dist {2: 2457, 4: 273} D 4095
+107 11557 d 127 size 127 maxload 4 dist {2: 3048, 3: 889, 4: 381} D 5334
