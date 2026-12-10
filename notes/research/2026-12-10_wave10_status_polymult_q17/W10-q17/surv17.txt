@@ -1,0 +1,10 @@
+ s 30 t3 16 MILP FEAS 42.6
+ check: violated rows 0 neg/nonint 0
+SURV q 17 s 30 witness t3 16
+ s 43 t3 16 LP INFEAS
+ s 43 t3 13 MILP FEAS 18.7
+ check: violated rows 0 neg/nonint 0
+SURV q 17 s 43 witness t3 13
+ s 31 t3 19 MILP FEAS 367.8
+ check: violated rows 0 neg/nonint 0
+SURV q 17 s 31 witness t3 19

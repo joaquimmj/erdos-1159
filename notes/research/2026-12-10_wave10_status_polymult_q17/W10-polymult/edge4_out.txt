@@ -1,0 +1,4 @@
+C=4 q=7 int-feasible s in [10,23] (#14); killed by poly cuts: [23]; Blokhuis lb=12 Ball ub=22
+C=4 q=11 int-feasible s in [17,32] (#16); killed by poly cuts: []; Blokhuis lb=18 Ball ub=34
+C=4 q=13 int-feasible s in [20,37] (#18); killed by poly cuts: [20]; Blokhuis lb=21 Ball ub=40
+C=4 q=17..43 (primes): killed by poly cuts: [] in every case

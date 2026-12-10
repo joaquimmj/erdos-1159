@@ -1,0 +1,17 @@
+ q 17 s 43 t3 1 t {1: 131, 2: 30, 3: 1, 4: 145} size (172, 194) int INFEAS_TRIVIAL 0.4
+ q 17 s 43 t3 4 t {1: 132, 2: 27, 3: 4, 4: 144} size (1263, 636) int FEAS 0.2
+ q 17 s 43 t3 7 t {1: 133, 2: 24, 3: 7, 4: 143} size (4077, 1312) int FEAS 1.4
+ q 17 s 43 t3 10 t {1: 134, 2: 21, 3: 10, 4: 142} size (8382, 1970) int FEAS 7.5
+ q 17 s 43 t3 13 t {1: 135, 2: 18, 3: 13, 4: 141} size (11817, 2163) int FEAS 16.2
+ q 17 s 43 t3 16 t {1: 136, 2: 15, 3: 16, 4: 140} size (11668, 1863) int INFEAS 3.1
+ q 17 s 43 t3 19 t {1: 137, 2: 12, 3: 19, 4: 139} size (8650, 1478) int INFEAS 5.4
+ q 17 s 43 t3 22 t {1: 138, 2: 9, 3: 22, 4: 138} size (5337, 1218) int INFEAS 0.9
+ q 17 s 43 t3 25 t {1: 139, 2: 6, 3: 25, 4: 137} size (2797, 992) int INFEAS 0.1
+ q 17 s 43 t3 28 t {1: 140, 2: 3, 3: 28, 4: 136} size (864, 572) int INFEAS 0.0
+ q 17 s 43 t3 31 t {1: 141, 2: 0, 3: 31, 4: 135} size (48, 104) int INFEAS_TRIVIAL 0.0
+SUMMARY q 17 s 43 int [(1, 'INFEAS_TRIVIAL'), (4, 'FEAS'), (7, 'FEAS'), (10, 'FEAS'), (13, 'FEAS'), (16, 'INFEAS'), (19, 'INFEAS'), (22, 'INFEAS'), (25, 'INFEAS'), (28, 'INFEAS'), (31, 'INFEAS_TRIVIAL')]
+ q 17 s 30 t3 1 t {1: 209, 2: 30, 3: 1, 4: 67} size (568, 579) int INFEAS_TRIVIAL 0.0
+ q 17 s 30 t3 4 t {1: 210, 2: 27, 3: 4, 4: 66} size (5627, 3992) int INFEAS 0.1
+ q 17 s 30 t3 7 t {1: 211, 2: 24, 3: 7, 4: 65} size (19049, 12017) int INFEAS 0.4
+ q 17 s 30 t3 10 t {1: 212, 2: 21, 3: 10, 4: 64} size (38714, 23993) int INFEAS 3.2
+ q 17 s 30 t3 13 t {1: 213, 2: 18, 3: 13, 4: 63} size (56005, 35683) int FEAS 95.8
