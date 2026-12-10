@@ -492,6 +492,112 @@ Theorem~\ref{thm:poly}) does not depend on Lemma~\ref{lem:Delta}. The $t_4$ wind
 \S\ref{sec:handoff} (\path{compute/l2cat/items.py}) are those left by \S\ref{sec:count}, Theorem~\ref{thm:poly} and
 this proposition.
 
+\subsection{Cube directions (Lemma T)}\label{sec:lemmaT}
+Lemma~\ref{lem:T} uses neither minimality nor the cap-$4$ condition. Let $p\ge5$ be prime, $S$ a set of points of
+$\PG(2,p)$, $\ell$ a line, $A=S\setminus\ell$, and assume $|A|=p+3f$ with $f\ge1$ and $3f\le p-2$. Take coordinates with
+$\ell=\{z=0\}$; affine points are $(a,b)$, a fixed point $V\in\ell$ is the vertical direction $(0,1,0)$, and the other
+points of $\ell$ are the directions $R_m=(1,m,0)$, $m\in\F_p$, whose lines other than $\ell$ are $y=mx+c$, $c\in\F_p$.
+Put $n_m(c)=|A\cap\{y=mx+c\}|$. A direction $R_m\notin S$ is a \emph{cube direction} of $\ell$ if $n_m(c)\in\{1,4\}$
+for all $c$; since $\sum_cn_m(c)=p+3f$, exactly $f$ values $c$ have $n_m(c)=4$: the \emph{intercepts} of the $f$
+\emph{F-lines} of $R_m$. (Below $V\in S$, so $V$ is never a cube direction.)
+
+\begin{lemma}[T, cube directions]\label{lem:T}
+(T1) There are $e_j\in\F_p[Y]$ with $\deg e_j\le j$ ($1\le j\le f$) such that
+$H(X,Y)=X^f-e_1(Y)X^{f-1}+\dots+(-1)^fe_f(Y)$, of total degree $\le f$, satisfies $H(X,m)=\prod_d(X-d)$, the product
+over the intercepts $d$ of the F-lines of $R_m$, at every cube direction $R_m$.
+(T2) Let $Q=(x_0,y_0)$ be an affine point. Either $Q$ lies on at most $f$ F-lines (of all cube directions together),
+or $X+x_0Y-y_0$ divides $H$; in the second case ($Q$ is a \emph{centre}) the line $QR_m$ is an F-line at every cube
+direction $R_m$. There are at most $f$ centres.
+\end{lemma}
+\begin{proof}
+(T1) $3$ is invertible as $p\ge5$. For $1\le k\le f$ let $\pi_k(Y)=\frac13\sum_{(a,b)\in A}(b-aY)^k$, of degree $\le
+k$, let $e_0=1$ and $e_j=\frac1j\sum_{i=1}^{j}(-1)^{i-1}e_{j-i}\pi_i$ (Newton's identities; $j\le f<p$); by induction
+$\deg e_j\le j$. The point $(a,b)$ lies on the line $y=mx+c$ with $c=b-ma$, so at a cube direction
+$3\pi_k(m)=\sum_cn_m(c)c^k=\sum_c(n_m(c)-1)c^k=3\sum_dd^k$, using $\sum_{c\in\F_p}c^k=0$ for $1\le k\le p-2$ and
+$n_m(c)-1\in\{0,3\}$. So $\pi_1(m),\dots,\pi_f(m)$ are the power sums of the $f$ intercepts, Newton's identities give
+that $e_j(m)$ are their elementary symmetric functions, and $H(X,m)=\prod_d(X-d)$.
+(T2) The line through $Q$ of slope $m$ has intercept $y_0-mx_0$. Let $\eta_Q(Y)=H(y_0-x_0Y,Y)$, of degree $\le f$ by
+(T1). If $Q$ is on an F-line of a cube direction $R_m$, then $y_0-mx_0$ is a root of $H(X,m)$, so $\eta_Q(m)=0$. Through
+$Q$ there is one line of each slope, so if $\eta_Q\ne0$, $Q$ is on at most $f$ F-lines. If $\eta_Q=0$, then
+$y_0-x_0Y$ is a root of $H$ in $\F_p(Y)[X]$, i.e.\ $X+x_0Y-y_0$ divides $H$, and at each cube direction $y_0-mx_0$ is a
+root of $H(X,m)$, i.e.\ $QR_m$ is an F-line. Distinct centres give distinct monic linear factors of $H$, which has
+degree $f$ in $X$, so there are at most $f$ centres.
+\end{proof}
+
+From now on $p=13$ and $S$ is a cap-$4$ blocking set of $\PG(2,13)$ ($1\le|\ell\cap S|\le4$ for every line $\ell$).
+Call $\ell$ an \emph{LI-secant} if $|S\setminus\ell|=22$, i.e.\ $f=3$; at $|S|=24$ these are the $2$-secants, at
+$|S|=25$ the $3$-secants.
+
+\begin{lemma}[triple points]\label{lem:triple}
+Let $|S|=s\in\{24,25\}$, $w=s-22$, and let $\ell$ be an LI-secant. A point $R\in\ell\setminus S$ is a cube direction of
+$\ell$ if and only if $R$ has type $(v_1,v_2,v_3,v_4)=(10,1,0,3)$ ($s=24$), resp.\ $(10,0,1,3)$ ($s=25$). A point
+$R\notin S$ of this type (a \emph{triple point}) lies on exactly one LI-secant, and is a cube direction of it. Hence, if
+every LI-secant carries at most $T$ triple points, then
+\[x_{\mathrm{tr}}\le T\,t_w,\tag{B4}\]
+where $x_{\mathrm{tr}}$ is the number of triple points.
+\end{lemma}
+\begin{proof}
+For $R\in\ell\setminus S$ the $13$ lines through $R$ other than $\ell$ meet $S$ only in $A$, each in $1$ to $4$
+points, $22$ in total. They have sizes in $\{1,4\}$ if and only if there are $a$ tangents and $b$ four-secants with
+$a+b=13$, $a+4b=22$, i.e.\ $(a,b)=(10,3)$; adding $\ell$ (a $w$-secant) gives the type. Conversely, a point $R\notin S$
+of that type has $v_w(R)=1$: it lies on exactly one $w$-secant $\ell'$, which is its only LI-secant (the LI-secants
+are exactly the $w$-secants), and its other $13$ lines are $10$ tangents and three $4$-secants, so $R$ is a cube
+direction of $\ell'$. (B4) counts the pairs (triple point, LI-secant through it).
+\end{proof}
+
+\begin{corollary}\label{cor:n6}
+If $|S|\in\{24,25\}$, every LI-secant $\ell$ carries at most $6$ triple points.
+\end{corollary}
+\begin{proof}
+Apply Lemma~\ref{lem:T} to $\ell$ with $V\in S\cap\ell$ ($f=3$); by Lemma~\ref{lem:triple} the triple points on
+$\ell$ are its cube directions. Let $n$ be their number; assume $n\ge4$. An F-line meets $\ell$ in a point outside $S$, so its
+four points of $S$ are in $A$ and it is a $4$-secant; the $3n$ F-lines are distinct, so $\sum_{Q\in A}\#F(Q)=12n$,
+where $\#F(Q)$ is the number of F-lines through $Q$. A point $P\notin S$ has $v_4(P)\le3$: $\sum_iv_i=14$ and
+$\sum_iiv_i=s\le25$ give $3v_4\le11$. A centre $Q$ lies on an F-line through each of the $n$ triple points
+(Lemma~\ref{lem:T}, (T2)), and these are $n$ distinct $4$-secants; so a centre outside $S$ would have $v_4\ge n\ge4$,
+and every centre is in $A$. Let $d\le3$ be the number of centres. A non-centre is on at most $3$ F-lines and a centre on
+at most $n$ (one per triple point), so $12n\le3(22-d)+dn$, i.e.\ $n\le(66-3d)/(12-d)\le57/9<7$.
+\end{proof}
+
+\begin{proposition}[computer-assisted]\label{prop:tmax}
+Let $|S|\in\{24,25,26\}$ and let $\ell$ be a line with $|S\setminus\ell|=22$. (a) (T3) $\ell$ has at most $2$ cube
+directions. (b) (T4, T5, T6) If $|S|=24$, $\ell$ has at most $3$ cube directions.
+\end{proposition}
+\begin{proof}[Evidence]
+(a) Suppose $\ell$ has three cube directions. A collineation makes $\ell$ the line at infinity, fixes a point $V\in
+S\cap\ell$ as vertical direction, makes the three slopes $\{0,1,m_3\}$, $e_1=0$, and the intercept set at slope $0$
+minimal under scalars; the $1{,}711$ orbit representatives are listed by \texttt{enum3.py} (\path{compute/lemmaT25},
+README \S2; the orbit reduction is argued by hand and was re-checked by sampling). For each, a CNF encodes: every line
+meets $S$ in $1$ to $4$ points, $|S\setminus\ell|=22$, $V\in S$, the three directions not in $S$ with exact X-rays
+($4$ on the three intercepts, $1$ elsewhere), and between $1$ and $3$ further points of $\ell$ in $S$. All $1{,}711$ are
+UNSAT with \texttt{drat-trim s VERIFIED} (Actions run 48210142728); \texttt{accept\_t3.py} rebuilds every CNF and
+compares the hash (\path{compute/lemmaT25/RESULTS.md}). (b) Lemma~\ref{lem:T} and Corollary~\ref{cor:n6} reduce to
+$n\in\{4,5,6\}$ triple points on a $2$-secant; $n=6$ (T6: $4{,}092$ tomography frames, DRAT-verified, and a second
+exact search), $n\ge5$ (T5: $69{,}375$ candidates, two independent exact searches; the only $72$ solutions of the
+X-ray conditions are images of one set that has no completion) and $n=4$ (T4: $7{,}259$ canonical
+candidates, all \texttt{s VERIFIED}, every CNF hash rebuilt, and an independent C search over $135{,}715$ candidates)
+are excluded (\path{results/counting/lemmaT/}, \path{compute/n6tomo}, \path{compute/n5h}, \path{compute/n4h}).
+\end{proof}
+(b) follows from (a); it is the route by which $6$-$24$ and $7$-$24$ were first closed and serves as an independent
+second derivation of $TMAX\le3$ at $|S|=24$. A level-$2$ certificate checked with the filter ``at most $TMAX$ triple
+points on an LI-secant'' (and, where used, the root bound (B4) with $T=TMAX$) remains valid for every smaller bound.
+So all the certificates of the case table of \S\ref{sec:handoff} that use $TMAX\in\{2,3,4,5\}$ (for $6$-$24$, $7$-$24$,
+$6$-$25$, $7$-$25$) need only Lemmas~\ref{lem:T}, \ref{lem:triple} and Proposition~\ref{prop:tmax}(a).
+
+\begin{corollary}\label{cor:624t36}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $6$-$24$ with $t_4=36$.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{lem:std} gives $t=(117,15,15,36)$. Since $\sum_{P\in S}v_4(P)=4t_4=144=6\cdot24$ and $v_4\le k=6$ on $S$,
+every point of $S$ has $v_4=6$. By (E1) and (E2) of Lemma~\ref{lem:pairs}, $\sum_{P\notin S}v_4(P)=14\cdot36-144=360$ and
+$\sum_{P\notin S}\binom{v_4(P)}{2}=\binom{36}{2}-24\binom62=270$. Points outside $S$ have $v_4\le3$
+(proof of Corollary~\ref{cor:n6}); with $y_j$ of them having $v_4=j$, $y_1+2y_2+3y_3=360$ and $y_2+3y_3=270$, so
+$y_1=3y_3-180\ge0$ and $y_3\ge60$. A point outside $S$ with $v_4=3$ has $v_1+v_2+v_3=11$ and $v_1+2v_2+3v_3=12$, so
+type $(10,1,0,3)$: it is a triple point. By (B4) and Proposition~\ref{prop:tmax}, $y_3\le3t_2=45$, a contradiction.
+\end{proof}
+The level-$2$ certificate with $TMAX=3$ ($597/597$ type vectors) is archived as a cross-check
+(\path{results/counting/lemmaT/certs/l2_6_36_T3.json.gz}, output \texttt{out\_6\_36\_T3.txt}).
+
 \section{No symmetric cap-4 sets in PG(2,13)}\label{sec:sym}
 
 \begin{theorem}[computer-assisted]\label{thm:sym}
@@ -822,14 +928,16 @@ VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from o
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
 \texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
 cancelled.
-\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}); $13$ of them are closed (\S\ref{sec:handoff}), five by the route of \S\ref{sec:xcc}. For $s=24$, a Rédei-type lemma on a $2$-secant $\ell$ ($|S\setminus\ell|=22=13+3\cdot3$: the cube polynomial $H$ of
-degree $\le3$ whose roots at an outside point of type $(10,1,0,3)$ on $\ell$ are its three $4$-secants) shows that $\ell$
-carries at most $6$ such points; exhaustive tomography computations (DRAT-checked, two independent searches) lower this
-to $4$, and level-$2$ certificates with this bound exclude $6$-$24$ with $t_4=35$ and $7$-$24$ with $t_4=33$
-(\path{results/counting/lemmaT/}). Case $8$-$25$ is split, by symmetry reductions on top of Lemma~\ref{lem:norm} (the fourth point of $L_1$ up to the
+\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}); $13$ of them are closed (\S\ref{sec:handoff}), five by the route of \S\ref{sec:xcc}. For $s=24$ and $25$, Lemma~\ref{lem:T} on a line $\ell$ with
+$|S\setminus\ell|=22=13+3\cdot3$ (a $2$-secant at $s=24$, a $3$-secant at $s=25$) shows that $\ell$ carries at most $6$
+triple points (Corollary~\ref{cor:n6}); DRAT-checked computations lower this to $3$ at $s=24$ and to $2$ at
+$s\in\{24,25,26\}$ (Proposition~\ref{prop:tmax}). With these bounds, level-$2$ certificates and the root bound (B4)
+close $6$-$24$ and $6$-$25$, and, together with a SAT split for $t_4=39$ and the Blokhuis--Brouwer bound for one
+survivor at $t_4=38$, $7$-$24$; the values $t_4=33$ of $6$-$24$ and $t_4=31,32$ of $7$-$24$ are excluded without any
+lemma (Proposition~\ref{prop:l2kills}; case table of \S\ref{sec:handoff}). Case $8$-$25$ is split, by symmetry reductions on top of Lemma~\ref{lem:norm} (the fourth point of $L_1$ up to the
 anharmonic group, a canonical set of $4$-secant slopes through $P_0$, a lexicographically minimal $S\cap L_2$, and
 $|S|$ counted on the pencil of $P_0$), into $6{,}600$ items, all UNSAT with \texttt{drat-trim s VERIFIED} (run
-47406096813, \path{results/q13_825/}); the written proofs of these reductions are under review by reviewer agents
+47406096813, \path{results/q13_825/}); the written proofs of these reductions were reviewed by reviewer agents
 (programs; no human referee is involved). Case $6$-$27$ is excluded (the certificates leave $t_4\in\{39,40\}$): $t_4=39$ is split into $3{,}346$ cubes,
 all UNSAT with \texttt{drat-trim s VERIFIED} (run 47400317213, \path{results/q13_627/}, split argument in
 \texttt{ENCODING.md} \S14--17, reviewed by independent reviewer agents, i.e.\ programs, not human referees); for $t_4=40$, with the middle $2$-secant at infinity and a point of type
@@ -837,12 +945,10 @@ $(9,1,0,4)$ on it as vertical direction, the column sizes are rigid and a power-
 exact search (three independently written programs) finds no set; there is no DRAT proof for this part. A lemma-free split of $6$-$24$, $t_4=36$, into
 $1{,}416$ items decided none of $49$ sampled items in $3{,}600$\,s. Lemmas~\ref{lem:P} and~\ref{lem:Delta} add nothing at the second level for
 $s\ge24$: their filters are vacuous for $s\ge26$ (a finite check) and leave survivors at every window edge for $s=24,25$.
-A full level-$2$ catalogue of the $208$ open $(k,s,t_4)$ items is running (\path{compute/l2cat}, run 47380100182). In an initial round all $37$ cases ran $16{,}200$\,s each with CaDiCaL without a
-verdict, and no further $q=13$ run is recorded. We have no measured cost for $q=13$. For comparison, at $q=11$ the case $(4,20)$, split as above, was
-estimated at about $10^4$ CPU-hours from a $40$-item sample (it is excluded by certificates and was not run). We are
-working on (a) further counting exclusions using integrality and the per-line equations (E3), (b) per-case
-restrictions of point types, certified by exact certificates, added as clauses, (c) starting with the cheapest
-cases.
+A full level-$2$ catalogue of the $208$ open $(k,s,t_4)$ items was run (\path{compute/l2cat}, run 47380100182;
+\path{results/counting/l2cat_q13/}): it excludes no further $t_4$, and $129$ items timed out. In an initial round all $37$
+cases ran $16{,}200$\,s each with CaDiCaL without a verdict; the splits and measured costs used since then are in the
+case table of \S\ref{sec:handoff}. The $11$ open cases are being run by the route of \S\ref{sec:xcc}.
 \item $q=17$, $19$: Theorem~\ref{thm:count1719} leaves $30$ and $31$ cases. No quartic curve gives a cap-$4$ blocking set for $q=11,13,17,19$
 (Theorem~\ref{thm:quartic}). The orbit SAT of \S\ref{sec:sym} shows that no cap-$4$ blocking set of $\PG(2,17)$ or $\PG(2,19)$ is
 invariant under a collineation of prime order $\ge5$ (all $7$ such classes UNSAT with \texttt{drat-trim s VERIFIED}, two
@@ -869,13 +975,15 @@ the line spectrum is unique.
 case & $t_4$ window & state \\
 \midrule
 \endhead
-$6$-$24$ & $35,36$ & \textbf{closed.} $t_4=35$: level-$2$ certificates with ``at most $4$ triple points on a $2$-secant''
-($TMAX=4$). $t_4=36$: forces $\ge60$ outside points of type $(10,1,0,3)$ but $t_2=15$ and $TMAX=3$ give $\le45$; also
-level-$2$ certificates with $TMAX=3$ ($597/597$). $TMAX\le3$: Lemma T (by hand) + T6, T5, T4 below. Reviewed. \\
-$7$-$24$ & $33,35$--$40$ & $t_4=33$ excluded ($TMAX=5$ certificates). With $TMAX=3$ (\path{compute/l2T24}, run 47508316774,
+$6$-$24$ & $35,36$ & \textbf{closed.} ($t_4=33$: Proposition~\ref{prop:l2kills}.) $t_4=35$: level-$2$ certificates with
+``at most $4$ triple points on a $2$-secant'' ($TMAX=4$, $201/201$, \path{results/counting/lemmaT/certs/}). $t_4=36$:
+Corollary~\ref{cor:624t36} ($\ge60$ triple points, but (B4) gives $\le3t_2=45$); also level-$2$ certificates with
+$TMAX=3$ ($597/597$, archived). $TMAX$: Lemmas~\ref{lem:T}, \ref{lem:triple} and Proposition~\ref{prop:tmax}. Reviewed. \\
+$7$-$24$ & $33,35$--$40$ & ($t_4=31,32$: Proposition~\ref{prop:l2kills}.) $t_4=33$ excluded ($TMAX=5$ certificates,
+$1{,}566/1{,}566$). With $TMAX=3$ (\path{compute/l2T24}, run 47508316774,
 \path{results/counting/l2T24/}): $t_4=35$ ($11{,}363/11{,}363$ certificates) and $t_4=40$ ($19/19$) \textbf{excluded};
 $t_4=39$: $11$ survivors of $8{,}015$; $t_4=36,37,38$: level~$1$ exceeds $4\cdot10^5$ type vectors (abort). With the
-root bound $x_{(10,1,0,3)}\le TMAX\cdot t_2$ (T4: each such point is on exactly one $2$-secant; \path{compute/c724_l2box},
+root bound (B4) $x_{(10,1,0,3)}\le TMAX\cdot t_2$ (Lemma~\ref{lem:triple}; \path{compute/c724_l2box},
 \path{results/counting/c724_l2box/}): $t_4=36$ \textbf{excluded} ($13{,}800/13{,}800$ certificates verified exactly,
 locally and on Actions run 47537866724, same certificate hash); $t_4=37$ \textbf{excluded} ($30{,}114/30{,}114$,
 locally and on Actions run 47567655728, same certificate hash); $t_4=38$: $1$ survivor of $2{,}820$, which has $S$-points with $v_1\in\{1,2\}$ and is
@@ -884,11 +992,12 @@ excluded by the Blokhuis--Brouwer bound. $t_4=39$ \textbf{excluded}: split of $1
 (Actions runs 47541192060 and 47559221123; \path{results/q13_724_t39/items_done.txt}, checked by \path{accept739.py}).
 \textbf{Closed.}
 $t_4=40$ split \path{compute/c724_t40} no longer needed (calibration 47438316447: $440/440$ \texttt{s VERIFIED}). \\
-$6$-$25$ & $35$--$37$ & \textbf{closed} (9 December). Lemma~T on a $3$-secant $\ell$ ($|S\setminus\ell|=22$): the triple
-points are the outside points of type $(10,0,1,3)$. T3 (\path{compute/lemmaT25}): three triple points on a line with
+$6$-$25$ & $35$--$37$ & \textbf{closed} (9 December). Lemma~\ref{lem:T} on a $3$-secant $\ell$ ($|S\setminus\ell|=22$): the
+triple points are the outside points of type $(10,0,1,3)$ (Lemma~\ref{lem:triple}). T3
+(Proposition~\ref{prop:tmax}(a), \path{compute/lemmaT25}): three triple points on a line with
 $|S\setminus\ell|=22$, $|S|\in\{24,25,26\}$, are impossible, $1{,}711$ canonical frames all \texttt{s UNSATISFIABLE} with
 \texttt{drat-trim s VERIFIED} (Actions run 48210142728; every CNF hash rebuilt, \path{accept_t3.py}), so $TMAX=2$. Then the
-root bound $x_{(10,0,1,3)}\le 2t_3$ leaves no integer level-$1$ vector for $t_4=33,\dots,37$ (exact certificates,
+root bound (B4) $x_{(10,0,1,3)}\le 2t_3$ leaves no integer level-$1$ vector for $t_4=33,\dots,37$ (exact certificates,
 lemma-free; \path{results/counting/lemmaT25/}). Frame and orbit reduction re-checked by reviewer agents (programs). \\
 $7$-$25$ & $35$--$43$ & \textbf{closed} (9 December, all $t_4$ at once) by the xcc route (\S\ref{sec:xcc}): all $71{,}168$
 items kept by D1 ($13{,}312$ of $84{,}480$ dropped; Lemma~\ref{lem:r8g} with $m=2$, i.e.\ with~\cite{BB86})
@@ -954,14 +1063,15 @@ ACCEPTED, $0$ hash mismatches (\path{results/q13_1134/acceptance_xcc.txt}). R11 
 $(k,s,t_4)$ items: \path{results/counting/l2cat_q13/} (no $t_4$ excluded; $129$ items timed out). Lemmas P and $\Delta$
 (\S\ref{sec:poly}) are vacuous for $s\ge26$ and add nothing at level~2 for $s=24,25$. Lemma~$\Gamma$ and
 $\Delta_k$ (\path{results/counting/polynomial/EXTENSIONS.md}): proved, no exclusion.
-\item \emph{Lemma T} (\path{results/counting/lemmaT/}): on a line $\ell$ with $|S\setminus\ell|=p+3f$, $3f\le p-2$, the
-``cube polynomial'' $H$ of total degree $\le f$ has as roots, at every direction whose lines all meet $S\setminus\ell$ in
-$1$ or $4$ points, the intercepts of its $4$-lines. At $s=24$ on $2$-secants ($f=3$): at most $6$ triple points; T6
-(\path{compute/n6tomo}, $4{,}092$ frames DRAT), T5 (\path{compute/n5h}, $69{,}375$ candidates), T4 (\path{compute/n4h},
-$7{,}259$ canonical candidates all \texttt{s VERIFIED}, every CNF hash rebuilt; independent C search over $135{,}715$
-candidates, no set) lower this to $3$. Each of T4, T5, T6 was re-derived and recomputed by independent reviewer agents (programs; no human referee). The
-same lemma applies to $3$-secants at $s=25$ and $4$-secants at $s=26$ (still $f=3$); there T5 transfers ($TMAX=4$) and
-T3 (\path{compute/lemmaT25}, $1{,}711$ frames DRAT, covering $|S|=24,25,26$ at once) gives $TMAX=2$, which closes $6$-$25$.
+\item \emph{Lemma T} (\S\ref{sec:lemmaT}; \path{results/counting/lemmaT/}, proof also in the docstring of
+\texttt{lemmaT.py}): on a line $\ell$ with $|S\setminus\ell|=p+3f$, $3f\le p-2$, the ``cube polynomial'' $H$ of total
+degree $\le f$ has as roots, at every direction whose lines all meet $S\setminus\ell$ in $1$ or $4$ points, the
+intercepts of its $4$-lines (Lemma~\ref{lem:T}). At $q=13$, $|S|\in\{24,25\}$, on LI-secants ($f=3$): at most $6$
+triple points (Corollary~\ref{cor:n6}). At $s=24$, T6 (\path{compute/n6tomo}), T5 (\path{compute/n5h}) and T4
+(\path{compute/n4h}) lower this to $3$; T3 (\path{compute/lemmaT25}, $1{,}711$ frames DRAT, covering $|S|=24,25,26$ at
+once) lowers it to $2$ (Proposition~\ref{prop:tmax}), which closes $6$-$25$. Each of T4, T5, T6 was re-derived and
+recomputed by independent reviewer agents, and the frame reduction of T3 was re-checked by reviewer agents (programs;
+no human referee).
 \item \emph{Tomography} (power sums over parallel classes, \path{compute/e640d}, \path{compute/t827_39}): choose
 $\ell_\infty$ and a vertical direction so that column sizes and per-direction line-size multisets are (nearly) forced;
 the power sums $\sum_c n_m(c)c^k$ are then values of a binary form of degree $k$, so few directions determine the rest
