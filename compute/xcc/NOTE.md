@@ -98,6 +98,33 @@ proof is checked against the file built by dcnf.py. The CNF is bound by its sha:
 acceptance, guarantees they read the same formula. Clause ids are C `int` in lrat-check: xccl aborts (exit 6) past
 2·10⁹ ids.
 
+**Known defect of lrat-check-strict: heap overflow on long lemmas (found by the 2026-12-10 audit,
+`notes/research/2026-12-10_q13_audit/report.md`, S3; documented, not fixed: the checker stays pinned).** In
+`addClause` of the pinned source (patched sha256 `e22e60b14e4232d0…`; the line is not touched by
+`lrat-check-strict.patch`), `if (tableSize + size >= tableAlloc) tableAlloc = (tableAlloc * 3) >> 1;` grows the
+clause table once, by half, and then writes `size + 1` ints (the literals and a terminating 0). If
+`size + 1 > tableAlloc/2` this writes past the end of the heap block. The literal count of a lemma is not bounded:
+duplicate literals and literals of variables above `nVar` are accepted by the parser (the mask arrays grow, the table
+does not grow enough). An adversarial proof with one very long lemma therefore has undefined behaviour (the audit
+reproduced the overflow under AddressSanitizer). Why this cannot affect an accepted result:
+- *Both checkers are required.* An item is UNSAT only if lrat-trim (an independent code base, pinned, streaming
+  forward mode with `--rup`) also exits 20 with `s VERIFIED` on the same proof stream and the same read-only `c.cnf`
+  (run_item.sh guards above; accept.py requires the verdict line of every item). The defect is in lrat-check-strict
+  only. A wrong UNSAT would need lrat-trim to accept an invalid proof as well; so for any proof, honest or not, the
+  soundness of an accepted item rests at worst on lrat-trim alone, which is the property claimed for the two-checker
+  design ("a single checker bug does not close an item").
+- *Honest proofs cannot reach the defect.* The direct CNF has nVar = 169 variables and no auxiliary variables (§1), and
+  a clause with more than 169 distinct literals over 169 variables is impossible; xccl's lemmas are negated partial
+  assignments of the 169 point variables, so `size` ≤ 169 (the audit observed at most 169). The table starts at
+  `tableAlloc = 2·nCls` ints, about 4.4·10⁵ for the direct CNFs (≈ 2.2·10⁵ clauses), and only grows, and before each
+  addition `tableSize ≤ tableAlloc`; so one growth by `tableAlloc/2 ≥ 2.2·10⁵ > 170` ints always suffices and nothing
+  is written out of bounds. A proof that does trigger the overflow is not an xccl proof; it can only come from a
+  defective or tampered xccl, and then lrat-trim still has to accept it.
+- The count guard (lemmas = xccl nodes) and the CNF hash checks are unaffected.
+A fix (grow the table in a loop, reject duplicate literals and lemmas longer than `nVar`, an ASan test in test_xcc.py)
+would change the pinned checker and the source sha checked by tools.sh, so it is left for a future pinned version;
+results already accepted do not need it, by the first point above.
+
 **Input isolation (final review, F1).** run_item.sh hashes c.cnf, makes it read-only, gives xccl a private copy x.cnf, lets
 the two checkers read c.cnf, and re-hashes c.cnf after the run (CHECK-FAIL-cnf-changed otherwise). So xccl is untrusted for its
 proof and cannot alter the CNF the checkers read without being detected. accept.py also requires each log's
