@@ -184,7 +184,7 @@ The four leads converge on one picture:
 The most concrete new target for a **negative** answer is B03's e*(k) = Ω(q) question: find families of about q lines that cannot be blocked with a bounded cap. This should be attacked computationally next.
 
 ### Evidence files
-- **B02:** `/tmp/claude-0/s/421344227245/scratchpad/atk/B02/{proc.c, sweep.sh, sweep0.txt, sweep1.txt}`. Refutation scripts: `/tmp/claude-0/s/421344227245/scratchpad/atk/ref_B02_1/{chk.sh, lem.py, out0.txt}`.
-- **B03:** `/tmp/claude-0/s/421344227245/scratchpad/atk/B03/{estimator.py, finish.py, eK.c, curves.py, results_B03.txt, resK4.txt, resK5.txt}`. Checks: `/tmp/claude-0/s/421344227245/scratchpad/atk/ref_B03_1/`.
-- **B20:** `/tmp/claude-0/s/421344227245/scratchpad/atk/B20/{singer.py, orbits.py, arcorb.py, conic_check2.py, arc_8_13.txt}`. Checks: `/tmp/claude-0/s/421344227245/scratchpad/atk/ref_B20_1/`.
-- **E01:** `/tmp/claude-0/s/421344227245/scratchpad/atk/E01/{verify_thms.py, affcheck.py, sat_cap.py, ag_only.py, geom.py}`. Checks: `/tmp/claude-0/s/421344227245/scratchpad/atk/ref_E01_1/{indep.py, sat2.py}`.
+- **B02:** `scratch/atk/B02/{proc.c, sweep.sh, sweep0.txt, sweep1.txt}`. Refutation scripts: `scratch/atk/ref_B02_1/{chk.sh, lem.py, out0.txt}`.
+- **B03:** `scratch/atk/B03/{estimator.py, finish.py, eK.c, curves.py, results_B03.txt, resK4.txt, resK5.txt}`. Checks: `scratch/atk/ref_B03_1/`.
+- **B20:** `scratch/atk/B20/{singer.py, orbits.py, arcorb.py, conic_check2.py, arc_8_13.txt}`. Checks: `scratch/atk/ref_B20_1/`.
+- **E01:** `scratch/atk/E01/{verify_thms.py, affcheck.py, sat_cap.py, ag_only.py, geom.py}`. Checks: `scratch/atk/ref_E01_1/{indep.py, sat2.py}`.

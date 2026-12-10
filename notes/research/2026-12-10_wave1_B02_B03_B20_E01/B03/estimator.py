@@ -1,7 +1,7 @@
 """Exact implementation of the Theorem-1 finishing procedure (pessimistic estimator, forbidden full lines),
 plus the guaranteed threshold e_max(k,q) from the condition Phi_0 <= floor((q+1)/2)."""
 import sys, math, numpy as np
-sys.path.insert(0,'/tmp/claude-0/s/421344227245/scratchpad/atk/B03')
+sys.path.insert(0,'scratch/atk/B03')
 from finish import plane
 
 def Phi0(q,e,k):

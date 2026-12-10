@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,'/tmp/claude-0/s/421344227245/scratchpad/atk/A15')
+import sys; sys.path.insert(0,'scratch/atk/A15')
 from fol import *
 import sympy as sp, collections
 u,v,w=sp.symbols('u v w')

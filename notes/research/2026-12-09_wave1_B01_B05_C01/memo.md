@@ -51,7 +51,7 @@ Rule applied: a result is **SOLID** only if the logic verdict is `holds` AND the
 - *Publishable?* Not on its own; at most a remark or section in a survey-type note on barriers.
 - *Next step.* (i) Generalise (B) to every bounded-uniformity encoding, i.e. "Poisson concentration on test functions of uniformity ≤ L implies (e^{−λ}−o(1))N empty lines". (ii) The only escape is a structured skeleton (O(1) conics or Singer orbits) that leaves o(q²) lines empty, with the random matching run only on those lines. Part (B) predicts this fails unless the skeleton itself is near-blocking, which per AGY needs about log q conics. Low priority.
 
-Evidence: /tmp/claude-0/s/421344227245/scratchpad/atk/B01/pois.py, /tmp/claude-0/s/421344227245/scratchpad/atk/B01/latin.c, /tmp/claude-0/s/421344227245/scratchpad/atk/B01/dl/p.txt, /tmp/claude-0/s/421344227245/scratchpad/atk/ref_B01_1/chk.py.
+Evidence: scratch/atk/B01/pois.py, scratch/atk/B01/latin.c, scratch/atk/B01/dl/p.txt, scratch/atk/ref_B01_1/chk.py.
 
 ### B05: nibble / conflict-free matching plus repair
 
@@ -89,7 +89,7 @@ Evidence: /tmp/claude-0/s/421344227245/scratchpad/atk/B01/pois.py, /tmp/claude-0
   2. Make the deletion step rigorous for cubic-image unions in PG(2,q). This needs joint large deviations for the intersection numbers of two intersecting lines and would give c(PG(2,q)) ≤ (2.41+o(1)) ln q, the first constant below e for prime planes. Modest, and still Θ(log q).
   3. Strategically, the most useful product of B05 is the *criterion*: an approach to O(1) is only worth pursuing if it provably fails on Alon's family, i.e. if it uses the pencil identity or the plane's global structure.
 
-Evidence: /tmp/claude-0/s/421344227245/scratchpad/atk/B05/kappa.py, /tmp/claude-0/s/421344227245/scratchpad/atk/B05/curves.py, /tmp/claude-0/s/421344227245/scratchpad/atk/B05/arcs.py, /tmp/claude-0/s/421344227245/scratchpad/atk/B05/nodel.py, /tmp/claude-0/s/421344227245/scratchpad/atk/B05/alter.py, /tmp/claude-0/s/421344227245/scratchpad/atk/B05/alter_alon.py, /tmp/claude-0/s/421344227245/scratchpad/atk/ref_B05_1/fm2.py.
+Evidence: scratch/atk/B05/kappa.py, scratch/atk/B05/curves.py, scratch/atk/B05/arcs.py, scratch/atk/B05/nodel.py, scratch/atk/B05/alter.py, scratch/atk/B05/alter_alon.py, scratch/atk/ref_B05_1/fm2.py.
 
 ### C01: AGY Question 5.4 (unions of C_α: y z^{d−1} = x^d − α z^d), case gcd(d, q−1) = 1
 
@@ -128,7 +128,7 @@ Evidence: /tmp/claude-0/s/421344227245/scratchpad/atk/B05/kappa.py, /tmp/claude-
   3. A proper novelty check (Szőnyi, Slavov, Cohen).
   4. A SAT test of the conjecture up to q ≈ 300.
 
-Evidence: /tmp/claude-0/s/421344227245/scratchpad/atk/C01/code/agy_exact.py, /tmp/claude-0/s/421344227245/scratchpad/atk/C01/code/d3.txt, /tmp/claude-0/s/421344227245/scratchpad/atk/C01/code/d5.txt, /tmp/claude-0/s/421344227245/scratchpad/atk/C01/code/check_main.py, /tmp/claude-0/s/421344227245/scratchpad/atk/ref_C01_1/indep.py, /tmp/claude-0/s/421344227245/scratchpad/atk/ref_C01_1/errchk.py, /tmp/claude-0/s/421344227245/scratchpad/atk/ref_C01_0/chk.py.
+Evidence: scratch/atk/C01/code/agy_exact.py, scratch/atk/C01/code/d3.txt, scratch/atk/C01/code/d5.txt, scratch/atk/C01/code/check_main.py, scratch/atk/ref_C01_1/indep.py, scratch/atk/ref_C01_1/errchk.py, scratch/atk/ref_C01_0/chk.py.
 
 ### Bottom line for the "direct breakthrough" goal
 

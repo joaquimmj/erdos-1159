@@ -24,5 +24,5 @@ def check(path,trials=300):
         assert D<=Dmax
         worst=max(worst or 0,a)
     print(path.split('/')[-1],'checked; max |S∩conic| seen',worst)
-for f in ['/tmp/claude-0/s/421344227245/scratchpad/atk/A02/code/hit5.txt','/tmp/claude-0/s/421344227245/scratchpad/atk/A02/code/hit7.txt']:
+for f in ['scratch/atk/A02/code/hit5.txt','scratch/atk/A02/code/hit7.txt']:
     check(f,3000)

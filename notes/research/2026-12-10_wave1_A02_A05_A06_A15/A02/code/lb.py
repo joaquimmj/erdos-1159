@@ -1,5 +1,5 @@
 import sys,numpy as np
-sys.path.insert(0,'/tmp/claude-0/s/421344227245/scratchpad/atk/A02/code')
+sys.path.insert(0,'scratch/atk/A02/code')
 from curveplus import setup, curve_points
 from satcurve import classes
 for p in [int(a) for a in sys.argv[1:]]:

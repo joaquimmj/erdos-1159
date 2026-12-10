@@ -3,7 +3,7 @@ import numpy as np
 from pysat.card import CardEnc, EncType
 from pysat.formula import CNF
 from pysat.solvers import Solver
-sys.path.insert(0,'/tmp/claude-0/s/421344227245/scratchpad/atk/A02/code')
+sys.path.insert(0,'scratch/atk/A02/code')
 from curveplus import setup, curve_points
 
 def classes(p):

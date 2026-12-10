@@ -1,5 +1,5 @@
 import sys, random, json, time
-sys.path.insert(0,'/tmp/claude-0/s/421344227245/scratchpad/atk/A15')
+sys.path.insert(0,'scratch/atk/A15')
 from fol import pts
 from pysat.card import CardEnc, EncType
 from pysat.formula import CNF, IDPool

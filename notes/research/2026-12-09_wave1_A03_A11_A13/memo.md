@@ -200,10 +200,10 @@ Dossier `data/known_values.csv` lists "best" sizes 10 for PG(2,5) and 16 for PG(
 5. **Status: nothing here is a theorem about c(PG(2,p)) beyond what was known.** Novelty of T1, T2, T3, T4, A11-D and A13-Thm 1 is "not found in the sources searched". Béres–Illés 1993 and Boros were not read in full.
 
 ## Files
-- A03 evidence: /tmp/claude-0/s/421344227245/scratchpad/atk/A03/ (lp.py, foliation.py, pcall2.py, pctest*.py, deltamult.py, firstint.py, cap4_p5.json, cap4_p7.json, klein11.json, ip24.json, …)
-- A03 independent check: /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A03_1/ (t1.py, fol.py, runfol.py, tab5.py, degD.py, rnd.py)
-- A11 evidence: /tmp/claude-0/s/421344227245/scratchpad/atk/A11/ (thm1.py, redei.py, analyze.py, cap4_p5.txt, cap4_p7.txt, c4_p7_s13.txt, cap4_p11.txt)
-- A11 independent check: /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A11_1/ (chk.py, bez.py, sat.py, ideal.py)
-- A13 evidence: /tmp/claude-0/s/421344227245/scratchpad/atk/A13/ (ec.c, cubic.py, milp.py, anneal_ec.txt; curves.py missing)
-- A13 counter-data (cap-5 witnesses): /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A13_1/s23_c5.txt, /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A13_1/s29_c5.txt, verify.py, singer.py
+- A03 evidence: scratch/atk/A03/ (lp.py, foliation.py, pcall2.py, pctest*.py, deltamult.py, firstint.py, cap4_p5.json, cap4_p7.json, klein11.json, ip24.json, …)
+- A03 independent check: scratch/atk/ref_A03_1/ (t1.py, fol.py, runfol.py, tab5.py, degD.py, rnd.py)
+- A11 evidence: scratch/atk/A11/ (thm1.py, redei.py, analyze.py, cap4_p5.txt, cap4_p7.txt, c4_p7_s13.txt, cap4_p11.txt)
+- A11 independent check: scratch/atk/ref_A11_1/ (chk.py, bez.py, sat.py, ideal.py)
+- A13 evidence: scratch/atk/A13/ (ec.c, cubic.py, milp.py, anneal_ec.txt; curves.py missing)
+- A13 counter-data (cap-5 witnesses): scratch/atk/ref_A13_1/s23_c5.txt, scratch/atk/ref_A13_1/s29_c5.txt, verify.py, singer.py
 - Dossier references: /home/user/erdos-1159/docs/dossier/erdos1159_dossier_2026-12-09/14_DEEP_DIVES.md (§1.4), data/known_values.csv

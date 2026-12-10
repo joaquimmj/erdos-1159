@@ -69,10 +69,10 @@ Classification rule: SOLID iff the logic verdict = holds AND the compute verdict
   3. Possibly extend to planes coordinatised by definable quasifields.
 
 **Evidence.**
-- /tmp/claude-0/s/421344227245/scratchpad/atk/A01/skew.py
-- /tmp/claude-0/s/421344227245/scratchpad/atk/A01/skew_output.txt
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A01_1/chk.py
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A01_2/dl/agy.txt
+- scratch/atk/A01/skew.py
+- scratch/atk/A01/skew_output.txt
+- scratch/atk/ref_A01_1/chk.py
+- scratch/atk/ref_A01_2/dl/agy.txt
 
 ---
 
@@ -111,13 +111,13 @@ Classification rule: SOLID iff the logic verdict = holds AND the compute verdict
   4. Deprioritise A16 as a route to a negative answer.
 
 **Evidence.**
-- /tmp/claude-0/s/421344227245/scratchpad/atk/A16/singer.py
-- /tmp/claude-0/s/421344227245/scratchpad/atk/A16/scan.py
-- /tmp/claude-0/s/421344227245/scratchpad/atk/A16/scan_5_60.json
-- /tmp/claude-0/s/421344227245/scratchpad/atk/A16/scan2.log
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A16_0/chk.py
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A16_1/ (v.py, checkA.py, milp.py, one.py)
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_A16_2/chk.py
+- scratch/atk/A16/singer.py
+- scratch/atk/A16/scan.py
+- scratch/atk/A16/scan_5_60.json
+- scratch/atk/A16/scan2.log
+- scratch/atk/ref_A16_0/chk.py
+- scratch/atk/ref_A16_1/ (v.py, checkA.py, milp.py, one.py)
+- scratch/atk/ref_A16_2/chk.py
 
 ---
 
@@ -160,11 +160,11 @@ Classification rule: SOLID iff the logic verdict = holds AND the compute verdict
   4. Fetch Alon's remark191 (needs web.math.princeton.edu to be allowed).
 
 **Evidence.**
-- /tmp/claude-0/s/421344227245/scratchpad/atk/E02/code/exp.py
-- /tmp/claude-0/s/421344227245/scratchpad/atk/E02/code/lineunion.py
-- /tmp/claude-0/s/421344227245/scratchpad/atk/E02/code/run_a.txt
-- /tmp/claude-0/s/421344227245/scratchpad/atk/E02/code/run_b.txt
-- /tmp/claude-0/s/421344227245/scratchpad/atk/ref_E02_1/ (r11.txt, lu.txt, chk.py)
+- scratch/atk/E02/code/exp.py
+- scratch/atk/E02/code/lineunion.py
+- scratch/atk/E02/code/run_a.txt
+- scratch/atk/E02/code/run_b.txt
+- scratch/atk/ref_E02_1/ (r11.txt, lu.txt, chk.py)
 - /home/user/erdos-1159/docs/dossier/erdos1159_dossier_2026-12-09/data/alon_random_half_sim.csv
 
 ---
