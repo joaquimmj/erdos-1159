@@ -26,3 +26,10 @@ Open cases, cheapest first. Items are the D1o+R11d-kept items (`compute/y<KS>/to
 Solver for every run: xccl 1.3 (`compute/xcc/xccl.c`, sha16 in each log's TOOLS line), flags as in
 `compute/xcc/run_item.sh`, deterministic (no seed). Every UNSAT carries an LRAT proof checked by lrat-check-strict and
 lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
+
+## 2026-12-10 03:50 UTC: 7-26 closed
+- Run 48425434935 (y726), xccl 1.3, deterministic (no seed), flags as in `compute/xcc/run_item.sh`.
+- 95,440/95,440 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim.
+- `python3 compute/xcc/accept.py 7 26 <logs> --drop d1or11d`: ACCEPTED, 0 sha mismatches (local acceptance 7 min CPU).
+- Certificates: `results/q13_726/xcc_48425434935/` (job logs with per-item proof hashes), `results/q13_726/acceptance_xcc.txt`.
+- 14 of 24 cases closed; 10 open.

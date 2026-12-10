@@ -323,7 +323,7 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
 
 ## Open items from the 2026-12-10 audit
 Not done on 2026-12-10, because they need large new runs, a change of a pinned tool, or a human reader.
-1. **Theorem.** c(PG(2,13)) = 5 needs the 11 open cases (7-26, 7-27, 7-28, 8-28, 8-29, 8-30, 8-31, 9-30, 9-31, 9-32,
+1. **Theorem.** c(PG(2,13)) = 5 needs the 10 open cases (7-27, 7-28, 8-28, 8-29, 8-30, 8-31, 9-30, 9-31, 9-32,
    10-33), accepted with `accept.py --drop d1or11d`.
 2. **Human review.** Lemma Delta (needed for 6-23, 7-23, i.e. s >= 24); Lemma T, the triple-point lemma and B4; the
    lex-leader lemma, R8g and the D1/D1o/R11d corollaries (paper, sections on cube directions and on the xcc route).
@@ -370,3 +370,12 @@ Not done on 2026-12-10, because they need large new runs, a change of a pinned t
    `results/q13_825/README.md` still says "under review"; the 2026-12-05 entry of this file says TMAX 4 for 7-24/33, the
    certificate uses TMAX = 5; `results/test_sets/q7_cap4_k*_s*.txt` are not minimal; `cnf4.py` cites a README that does
    not exist.
+
+## 2026-12-10 (03:50 UTC): 7-26 closed by the xcc route (xccl 1.3, D1o)
+- **7-26 closed.** Actions run 48425434935 (`compute/y726`, xccl 1.3, all jobs success): all 95,440 items kept by
+  D1o+R11d (41,840 of 137,280 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 7 26 <logs> --drop d1or11d`: plan verified, verified 95,440/95,440, missing 0, bad 0,
+  0 sha mismatches, **ACCEPTED** (`results/q13_726/acceptance_xcc.txt`, logs `results/q13_726/xcc_48425434935/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 10-32, 11-34 (14 of 24).
