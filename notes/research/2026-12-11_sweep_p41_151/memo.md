@@ -47,4 +47,19 @@ small-cap blocking sets) before claiming anything.
   {1: 672, 2: 387, 3: 256, 4: 96, 5: 312}.
 - So c(PG(2,41)) <= 5. Novelty is not checked; announce nothing. This does not bear on #1159 either way: the heuristic
   c ~ 1.05 ln p gives about 3.9 at p = 41, and one prime says nothing about growth.
-- Chunks 4 (p = 61) and 15 (p = 109) were still running at 15:18 UTC.
+
+### Chunk 15 (p = 109): solid, one cap-7 blocking set
+- Log line: `RESULT p=109 K=7 spec=singer:21:1 SAT size=399` (t = 16 s).
+- The set is in `witnesses/p109_K7.txt` (399 points, sha256 in `witnesses/SHA256SUMS`). It was re-checked on 11 December 2026
+  by the same three programs (all 11,991 lines); all print OK. Line histogram:
+  {1: 1512, 2: 2541, 3: 2142, 4: 1953, 5: 1071, 6: 1701, 7: 1071}.
+- So c(PG(2,109)) <= 7.
+- No witness for K = 6 or K = 5 at p = 109. Every spec ended in UNSAT or TIMEOUT, which is not evidence.
+
+### Chunk 4 (p = 61, Ks = 5 only): no witness
+- Every spec ended in UNSAT or TIMEOUT at K = 5. This is not evidence: no proofs, and only group-invariant sets were searched.
+
+### Totals for the whole sweep (runs 48454282389 + 48752251757, 23 primes)
+- K = 5: one verified set (p = 41).
+- K = 7: thirteen verified sets (the twelve above plus p = 109).
+- Novelty is not checked; announce nothing.
