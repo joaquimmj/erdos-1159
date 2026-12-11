@@ -89,3 +89,9 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Run 48835383528: `name=y831 chunks=90 only=0..44 tools=no`, ref dev at 2ffbfc9 (compute/xcc, compute/allt4q, compute/y831, .github unchanged since 41376327 except compute/xcc/NOTE.md). Queue had 5 jobs waiting. Chunks 45..89 follow when the queue is short.
 - 8-29: run 48742847970 (chunks 0..41) finished: 26,373 items, all UNSAT, all checked by both checkers. Run 48780365436 (chunks 42..82): 19 done, 18 running, 5 queued.
 - Sweep run 48752251757: chunk 0 (p = 41) gave a cap-5 blocking set of size 99, verified (2ffbfc9). Chunks 4 and 15 still running.
+
+## 2026-12-11 20:40 UTC: 8-29 closed
+- Runs 48742847970 + 48780365436 (y829), xccl 1.3: 52,080/52,080 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim; 0 duplicate item indices.
+- `accept.py 8 29 <logs> --drop d1or11d`: ACCEPTED, 23,160 of 75,240 dropped, 0 sha mismatches. Certificates: `results/q13_829/`.
+- 22 of 24 cases closed; 2 open (8-30, 8-31). 8-31 first half (run 48835383528) running; 8-30 not yet re-dispatched.
+- Sweep run 48752251757 finished: p = 109 gives a verified cap-7 set (2494929); p = 61 no witness.
