@@ -62,3 +62,11 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Run 48425514246 (y727), xccl 1.3: 179,960/179,960 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim.
 - `accept.py 7 27 <logs> --drop d1or11d`: ACCEPTED, 0 sha mismatches. Certificates: `results/q13_727/`.
 - 20 of 24 cases closed; 4 open (8-29, 8-30, 8-31, 9-31).
+
+## 2026-12-11 03:05 UTC: queue timeout, re-dispatch
+- GitHub cancelled every job still queued 24 h after dispatch (02:18 UTC on 11 December): runs 48425540705 (8-29, 83/83
+  chunks), 48425553111 (8-31), 48425567189 (8-30) and 24 of the 87 chunks of 48425527450 (9-31: chunks 55, 64-86).
+  No item result is lost: a cancelled chunk never started.
+- Re-dispatched the 24 cancelled 9-31 chunks: run 48702702722 (`name=y931 chunks=87 only=55,64-86 tools=no`, ref dev;
+  compute/xcc, compute/allt4q and compute/y931 unchanged since the first dispatch).
+- 8-29, 8-31, 8-30 will be re-dispatched one case at a time once the queue is short, so no job waits 24 h.
