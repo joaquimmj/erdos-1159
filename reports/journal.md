@@ -70,3 +70,9 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Re-dispatched the 24 cancelled 9-31 chunks: run 48702702722 (`name=y931 chunks=87 only=55,64-86 tools=no`, ref dev;
   compute/xcc, compute/allt4q and compute/y931 unchanged since the first dispatch).
 - 8-29, 8-31, 8-30 will be re-dispatched one case at a time once the queue is short, so no job waits 24 h.
+
+## 2026-12-11 08:13 UTC: 8-29 re-dispatch, first half
+- Run 48742847970: `name=y829 chunks=83 only=0..41 tools=no`, ref dev (compute/xcc, compute/allt4q, compute/y829
+  unchanged since the first dispatch except compute/xcc/NOTE.md). Chunks 42..82 follow when the queue is short, so no
+  job waits 24 h. 9-31 re-dispatch 48702702722: 12 running, 12 queued at 08:12.
+- Sweep run 48454282389 also lost chunks 0, 4, 15 to the 24 h queue limit; to be re-dispatched.
