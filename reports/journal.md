@@ -95,3 +95,6 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - `accept.py 8 29 <logs> --drop d1or11d`: ACCEPTED, 23,160 of 75,240 dropped, 0 sha mismatches. Certificates: `results/q13_829/`.
 - 22 of 24 cases closed; 2 open (8-30, 8-31). 8-31 first half (run 48835383528) running; 8-30 not yet re-dispatched.
 - Sweep run 48752251757 finished: p = 109 gives a verified cap-7 set (2494929); p = 61 no witness.
+
+## 2026-12-11 21:34 UTC: 8-31 re-dispatch, second half
+- Run 48880495418: `name=y831 chunks=90 only=45..89 tools=no`, ref dev at 45f753e (same code; only compute/xcc/NOTE.md differs from 41376327). With 48835383528 (chunks 0..44: 19 done, 20 running, 7 queued) this covers all 90 chunks of 8-31.
