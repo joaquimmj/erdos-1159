@@ -81,3 +81,6 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Runs 48425527450 + 48702702722 (y931), xccl 1.3: 14,260/14,260 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim.
 - `accept.py 9 31 <logs> --drop d1or11d`: ACCEPTED, 0 sha mismatches. Certificates: `results/q13_931/`.
 - 21 of 24 cases closed; 3 open (8-29, 8-30, 8-31).
+
+## 2026-12-11 12:30 UTC: 8-29 re-dispatch, second half
+- Run 48780365436: `name=y829 chunks=83 only=42..82 tools=no`, ref dev (same code). With 48742847970 (chunks 0..41) this covers all 83 chunks of 8-29.
