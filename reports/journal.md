@@ -84,3 +84,8 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 
 ## 2026-12-11 12:30 UTC: 8-29 re-dispatch, second half
 - Run 48780365436: `name=y829 chunks=83 only=42..82 tools=no`, ref dev (same code). With 48742847970 (chunks 0..41) this covers all 83 chunks of 8-29.
+
+## 2026-12-11 17:22 UTC: 8-31 re-dispatch, first half
+- Run 48835383528: `name=y831 chunks=90 only=0..44 tools=no`, ref dev at 2ffbfc9 (compute/xcc, compute/allt4q, compute/y831, .github unchanged since 41376327 except compute/xcc/NOTE.md). Queue had 5 jobs waiting. Chunks 45..89 follow when the queue is short.
+- 8-29: run 48742847970 (chunks 0..41) finished: 26,373 items, all UNSAT, all checked by both checkers. Run 48780365436 (chunks 42..82): 19 done, 18 running, 5 queued.
+- Sweep run 48752251757: chunk 0 (p = 41) gave a cap-5 blocking set of size 99, verified (2ffbfc9). Chunks 4 and 15 still running.
