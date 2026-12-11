@@ -76,3 +76,8 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   unchanged since the first dispatch except compute/xcc/NOTE.md). Chunks 42..82 follow when the queue is short, so no
   job waits 24 h. 9-31 re-dispatch 48702702722: 12 running, 12 queued at 08:12.
 - Sweep run 48454282389 also lost chunks 0, 4, 15 to the 24 h queue limit; to be re-dispatched.
+
+## 2026-12-11 12:25 UTC: 9-31 closed
+- Runs 48425527450 + 48702702722 (y931), xccl 1.3: 14,260/14,260 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim.
+- `accept.py 9 31 <logs> --drop d1or11d`: ACCEPTED, 0 sha mismatches. Certificates: `results/q13_931/`.
+- 21 of 24 cases closed; 3 open (8-29, 8-30, 8-31).

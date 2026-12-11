@@ -323,7 +323,7 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
 
 ## Open items from the 2026-12-10 audit
 Not done on 2026-12-10, because they need large new runs, a change of a pinned tool, or a human reader.
-1. **Theorem.** c(PG(2,13)) = 5 needs the 4 open cases (8-29, 8-30, 8-31, 9-31), accepted with `accept.py --drop d1or11d`.
+1. **Theorem.** c(PG(2,13)) = 5 needs the 3 open cases (8-29, 8-30, 8-31), accepted with `accept.py --drop d1or11d`.
 2. **Human review.** Lemma Delta (needed for 6-23, 7-23, i.e. s >= 24); Lemma T, the triple-point lemma and B4; the
    lex-leader lemma, R8g and the D1/D1o/R11d corollaries (paper, sections on cube directions and on the xcc route).
 3. **6-27 t4 = 40 has no DRAT/LRAT certificate** (three exhaustive search programs, 112/112 items). Preferred: run 6-27
@@ -428,3 +428,14 @@ Not done on 2026-12-10, because they need large new runs, a change of a pinned t
   missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_727/acceptance_xcc.txt`, logs `results/q13_727/xcc_48425514246/`).
   Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
 - Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-27, 7-28, 8-25, 8-26, 8-27, 8-28, 9-28, 9-29, 9-30, 9-32, 10-31, 10-32, 10-33, 11-34 (20 of 24).
+
+## 2026-12-11 (12:25 UTC): 9-31 closed by the xcc route (xccl 1.3, D1o)
+- **9-31 closed.** Actions runs 48425527450 (63 chunks; 24 chunks cancelled by GitHub's 24 h queue limit, never started)
+  and 48702702722 (those 24 chunks, `only=55,64-86`, same code), `compute/y931`, xccl 1.3: all 14,260 items kept by
+  D1o+R11d (6,200 of 20,460 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 9 31 <logs> --drop d1or11d`: plan verified (spectra t4 = 59..69), verified 14,260/14,260,
+  missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_931/acceptance_xcc.txt`, logs
+  `results/q13_931/xcc_48425527450/`, `results/q13_931/xcc_48702702722/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-27, 7-28, 8-25, 8-26, 8-27, 8-28, 9-28, 9-29, 9-30, 9-31, 9-32, 10-31, 10-32, 10-33, 11-34 (21 of 24).
