@@ -73,7 +73,7 @@ Program tests mentioned in the column ``how checked'' are tests, not parts of pr
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
 \sloppy
-\begin{longtable}{P{3.0cm}P{1.0cm}P{4.9cm}P{3.1cm}P{2.6cm}}
+\begin{longtable}{p{3.0cm}p{1.0cm}p{4.9cm}p{3.1cm}p{2.6cm}}
 \caption{Verification status of the steps of the proof of Theorem~\ref{thm:main}.}\label{tab:ver}\\
 \toprule
 statement & kind & how checked & files & residual trust\\
@@ -101,26 +101,26 @@ Pair equations (E0)--(E3) (Lemma~\ref{lem:pairs}) & P & written proof & --- & --
 \midrule
 \multicolumn{5}{l}{\emph{From $37$ to $24$ cases (Sections~\ref{sec:counting}, \ref{sec:polynomial})}}\\
 Theorem~\ref{thm:count13}, ten cases & C $+$ P & $67$ Farkas certificates; \path{verify_certs.py}
-(\hash{5fc7b10c57fb2a09}): ``67 certificates verified exactly'', ``27 cases remain open of 37 ; 10 excluded by exact
-certificates''; second checker \path{mycheck.py} (\hash{c80de09cc85b67ce}): ``67 of 67 certificates verified'', same
-cases and windows & \path{results/counting/certs_p13.json} (\hash{950152f8ca8f1252}),
+(\texttt{5fc7b10c57fb2a09}): ``67 certificates verified exactly'', ``27 cases remain open of 37 ; 10 excluded by exact
+certificates''; second checker \path{mycheck.py} (\texttt{c80de09cc85b67ce}): ``67 of 67 certificates verified'', same
+cases and windows & \path{results/counting/certs_p13.json} (\texttt{950152f8ca8f1252}),
 \path{verify_out_p13.txt}, \path{results/independent_checks/counting_checker/} & one of the two verifiers; $z=0$ in
 the $45$ general entries (read off the file, not asserted by either verifier)\\
 Case $7$-$22$ & P & proof by hand (Theorem~\ref{thm:count13}); also excluded by Theorem~\ref{thm:poly} & --- & ---\\
 Lemmas~\ref{lem:P} (pencil) and~\ref{lem:Delta} (discriminant), Cor.~\ref{cor:Delta-lin} & P & written proofs; tested
 on Klein's set of $\PG(2,11)$ and on random minimal blocking sets & \path{results/counting/polynomial/} & ---\\
 Theorem~\ref{thm:poly}(b): $6$-$23$, $7$-$23$ & C $+$ P & $8$ certificates; \path{verify_o.py}
-(\hash{9f59614592b48170}) re-derives the admitted types from Lemmas~\ref{lem:P}, \ref{lem:Delta}: ``24 of 37 cases
-remain open'' & \path{certs_o_p13.json} (\hash{6e8c5261bc5dfdf1}), \path{verify_o_p13.txt} & \path{verify_o.py}\\
+(\texttt{9f59614592b48170}) re-derives the admitted types from Lemmas~\ref{lem:P}, \ref{lem:Delta}: ``24 of 37 cases
+remain open'' & \path{certs_o_p13.json} (\texttt{6e8c5261bc5dfdf1}), \path{verify_o_p13.txt} & \path{verify_o.py}\\
 \midrule
 \multicolumn{5}{l}{\emph{Tools for route A (Sections~\ref{sec:counting}, \ref{sec:polynomial})}}\\
 Prop.~\ref{prop:l2kills}: $6$-$24$/$33$, $7$-$24$/$31,32$, $10$-$33$/$73$ & C & level-two certificates $1/1$, $4/4$,
-$439/439$, $6/6$; \path{verify_l2bb.py} (\hash{3a1c95450fe4ba12}): ``CASE IMPOSSIBLE'', ``unconditional'' &
+$439/439$, $6/6$; \path{verify_l2bb.py} (\texttt{3a1c95450fe4ba12}): ``CASE IMPOSSIBLE'', ``unconditional'' &
 \path{results/counting/l2kills/} (four files, outputs) & \path{verify_l2bb.py}\\
 Lemmas~\ref{lem:T}, \ref{lem:triple}, root bound~\eqref{eq:B4}, Cor.~\ref{cor:n6} & P & written proofs & --- & ---\\
 Prop.~\ref{prop:tmax}(a) (T3) & D $+$ E $+$ P & frame reduction Lemma~\ref{lem:t3frame} (proof; orbit list by
 \path{enum3.py}, completeness recomputed by the separately written brute-force program
-\path{paper/pg13/checks/orbit_check.py} over all $3{,}045{,}328$ configurations, output archived); $1{,}711$ CNFs \texttt{s VERIFIED} (run 48210142728); \path{accept_t3.py} (\hash{a099e37e42e8eb47})
+\path{paper/pg13/checks/orbit_check.py} over all $3{,}045{,}328$ configurations, output archived); $1{,}711$ CNFs \texttt{s VERIFIED} (run 48210142728); \path{accept_t3.py} (\texttt{a099e37e42e8eb47})
 rebuilds every CNF: ``candidates 1711, verified 1711, missing 0, bad 0, cnf hash mismatches 0'' &
 \path{compute/lemmaT25/} (\path{canon3.txt}, \path{out/}) & \texttt{drat-trim} (pinned commit, logged); \path{cnfr.py};
 orbit programs\\
@@ -131,7 +131,7 @@ $597/597$ certificates with $T_{\max}=3$ & \path{l2_6_36_T3.json.gz} & as Prop.~
 \midrule
 \multicolumn{5}{l}{\emph{Soundness of the splits (Section~\ref{sec:encodings})}}\\
 Type pruning (Lemma~\ref{lem:typeprune}) & P $+$ C & restricted certificates; \path{check_ranges.py}
-(\hash{cab361241b371552}) with \path{verify_l2bbK.py}: $14$ times ``PLAN VERIFIED'', ``ALL PLANS VERIFIED''; re-run by
+(\texttt{cab361241b371552}) with \path{verify_l2bbK.py}: $14$ times ``PLAN VERIFIED'', ``ALL PLANS VERIFIED''; re-run by
 \path{accept.py} in each plan case & \path{compute/typeprune/} (\path{plan_t4.txt}, \path{check_ranges.txt}) &
 \path{verify_l2bbK.py}\\
 Normal form and reductions (Lemmas~\ref{lem:pencilaction}, \ref{lem:norm}, \ref{lem:nffacts}, \ref{lem:R4},
@@ -165,29 +165,29 @@ Lemma~\ref{lem:P}(P1) (written argument) & \path{compute/c724_l2box/README.md} &
 \midrule
 \multicolumn{5}{l}{\emph{Route B (\S\ref{ssec:routeB})}}\\
 $6$-$27$, $t_4=39$ (Prop.~\ref{prop:B627a}) & D $+$ P & $3{,}346$ cubes \texttt{s VERIFIED} (run 47400317213);
-\path{check627.py} (\hash{550e975f2c32f0ae}) rebuilds all: $3{,}346$ equal, $0$ mismatches (run 47445502240) &
+\path{check627.py} (\texttt{550e975f2c32f0ae}) rebuilds all: $3{,}346$ equal, $0$ mismatches (run 47445502240) &
 \path{results/q13_627/} & \texttt{drat-trim}; \path{cube39.py}\\
 $6$-$27$, $t_4=40$ (Prop.~\ref{prop:B627b}) & E $+$ P & reduction Lemma~\ref{lem:640red}; two programs, $56$ items
 each, all \texttt{sols=0}, locally and in run 47432469250; third program $28$ items, $0$ solutions (log
 \path{paper/pg13/checks/run627.log}) &
 \path{results/q13_627/}, \path{results/independent_checks/e640d_tomv/} & the search programs (no certificate)\\
 $7$-$24$, $t_4=39$ (Prop.~\ref{prop:B739}) & D $+$ C $+$ P & $18{,}480$ items \texttt{s VERIFIED} (runs 47541192060,
-47559221123); \path{accept739.py} (\hash{c9e85852e8d17f01}): indices and verdicts, ``ACCEPTED'' &
+47559221123); \path{accept739.py} (\texttt{c9e85852e8d17f01}): indices and verdicts, ``ACCEPTED'' &
 \path{results/q13_724_t39/} & \texttt{drat-trim}; generator and run script (no rebuild); facts (F1)--(F3)\\
 $8$-$25$ (Prop.~\ref{prop:B825}) & D $+$ P & $6{,}600$ items (run 47406096813), no rebuild; second closure by cube
-and conquer (run 47426266247), \path{check_cnc.py} (\hash{f318127cc5c74a0c}) rebuilds all: ``30/30 items closed
+and conquer (run 47426266247), \path{check_cnc.py} (\texttt{f318127cc5c74a0c}) rebuilds all: ``30/30 items closed
 CASE CLOSED'' & \path{results/q13_825/} & \texttt{drat-trim}; \path{check_cnc.py}\\
 $8$-$26$ (Prop.~\ref{prop:B826}) & D $+$ P & $6{,}600$ items (run 47643074726); \path{accept826all.py}
-(\hash{449fdc0e7e8a9e38}) ``ACCEPTED''; \path{rehash826all.py}: all $6{,}600$ hashes rebuilt and equal &
+(\texttt{449fdc0e7e8a9e38}) ``ACCEPTED''; \path{rehash826all.py}: all $6{,}600$ hashes rebuilt and equal &
 \path{results/q13_826_all/} & \texttt{drat-trim}; \path{gen826all.py}\\
 $9$-$28$, $10$-$31$ (Prop.~\ref{prop:B928}) & D $+$ P & $4{,}620$ resp.\ $1{,}980$ Z-items, each with $220$ leaves
-\texttt{s VERIFIED}; \path{check_base.py} (\hash{eaae56fcb3477934}) rebuilds every base CNF: $0$ mismatches,
+\texttt{s VERIFIED}; \path{check_base.py} (\texttt{eaae56fcb3477934}) rebuilds every base CNF: $0$ mismatches,
 ``ACCEPT''; leaves bound by a digest & \path{results/q13_928/}, \path{results/q13_1031/} & \texttt{drat-trim};
 \path{gen2.py}; \path{units.py} and \path{item.sh} for the leaves\\
 \midrule
 \multicolumn{5}{l}{\emph{Route C (\S\ref{ssec:routeC})}}\\
 $16$ cases (Prop.~\ref{prop:routeC}) & L $+$ C $+$ P & $575{,}148$ kept items, each \texttt{UNSAT}, \texttt{c VERIFIED}
-and \texttt{s VERIFIED}; \path{accept.py} (\hash{843e5663c084cf4b}): plan, pinned tool lines, drop set from one
+and \texttt{s VERIFIED}; \path{accept.py} (\texttt{843e5663c084cf4b}): plan, pinned tool lines, drop set from one
 program, every CNF rebuilt by \path{dcnf.py}, $0$ mismatches, ``ACCEPTED'' in all $16$ cases &
 \path{results/q13_<ks>/acceptance_xcc.txt}, \path{results/q13_<ks>/xcc_<run>/} & one of the two LRAT checkers;
 programs listed in row ``all-$t_4$ split''; the type plans (C) are used only in the eight cases in which a type is
@@ -195,8 +195,8 @@ excluded\\
 \midrule
 \multicolumn{5}{l}{\emph{Upper bound and assembly (Section~\ref{sec:main})}}\\
 Theorem~\ref{thm:upper} ($29$ points, cap $5$) & P & check of the $183$ lines in the text; \path{src/verify.py}
-(\hash{5c109f9dafdca3fc}) gives the same spectrum $(71,54,24,15,19)$ & \path{results/q13_cap5.txt}
-(\hash{5c886ee7d79fe133}) & ---\\
+(\texttt{5c109f9dafdca3fc}) gives the same spectrum $(71,54,24,15,19)$ & \path{results/q13_cap5.txt}
+(\texttt{5c886ee7d79fe133}) & ---\\
 Proof of Theorem~\ref{thm:main} & P & assembly of the rows above (Prop.~\ref{prop:cases24}, Fig.~\ref{fig:deps}) & ---
 & as the rows above\\
 \end{longtable}
@@ -322,7 +322,7 @@ orbit list was recomputed by a second, archived program (\path{paper/pg13/checks
     recorded in a per-leaf line whose file is bound to the item line only by a digest; the per-leaf files are not
     archived, and the hashes of \path{item.sh} and \path{units.py} are not logged. For these two cases the archive
     holds the Z-item verdict lines (\path{items_done.txt}, each \texttt{UNSAT-VERIFIED leaves=220/220}) and the
-    acceptance output; the per-chunk summaries and the logged generator hash (\hash{df71d9b2c88e2ca0}) are recorded
+    acceptance output; the per-chunk summaries and the logged generator hash (\texttt{df71d9b2c88e2ca0}) are recorded
     only in \path{results/q13_cap4_status.md}, and the job logs themselves are not archived. Likewise, for $8$-$25$
     and $7$-$24$ with $t_4=39$ only per-item verdict tables are archived; full job logs are archived for route~C, and
     chunk summaries for $8$-$26$.
@@ -358,8 +358,8 @@ orbit list was recomputed by a second, archived program (\path{paper/pg13/checks
 
 \paragraph{Further points.} The brute-force program that recomputed the orbit completeness of the $1{,}711$ frames of
 Lemma~\ref{lem:t3frame} is archived as \path{paper/pg13/checks/orbit_check.py}, with its output. The acceptance
-program of route~C prints the hashes of the drop program and of the key table (\hash{e86e8c735c11fb35} and
-\hash{17a251b6c22c0e3d} in all eleven D1o acceptances) and of \path{dcnf.py} and \path{run_item.sh}, but does not
+program of route~C prints the hashes of the drop program and of the key table (\texttt{e86e8c735c11fb35} and
+\texttt{17a251b6c22c0e3d} in all eleven D1o acceptances) and of \path{dcnf.py} and \path{run_item.sh}, but does not
 itself refuse a different hash of \path{dropd1o.py} or \path{mkcaseq.py}; the printed values agree with the files
 listed in Appendix~\ref{app:repro}. Several docstrings of pinned programs contain arguments that differ from those of
 this paper (the justification of R11d in \path{dropd1.py}, \S4; see the status paragraph after

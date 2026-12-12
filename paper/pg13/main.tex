@@ -1,26 +1,19 @@
-\documentclass[11pt,a4paper]{amsart}
+\documentclass[11pt,a4paper]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[protrusion=true,expansion=true]{microtype}
 \usepackage{amsmath,amssymb,amsthm}
-\usepackage[margin=2.6cm,headsep=18pt]{geometry}
+\usepackage[margin=2.6cm]{geometry}
 \usepackage{booktabs}
 \usepackage{array}
-\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \usepackage{graphicx}
 \usepackage{longtable}
 \usepackage{enumitem}
-\setlist{itemsep=2pt,topsep=4pt,parsep=0pt}
-\usepackage{url}
 \usepackage[hidelinks]{hyperref}
-\usepackage{needspace}
-\usepackage[font=small,labelfont=sc,labelsep=period,skip=6pt]{caption}
 % unique hyperlink anchors for equations displayed with \tag (they do not advance the equation counter)
 \newcounter{Htag}
 \renewcommand{\theHequation}{\thesection.\arabic{equation}.\arabic{Htag}}
-\usepackage{seqsplit}
-\DeclareRobustCommand{\hash}[1]{\texttt{\seqsplit{#1}}}
+\usepackage{url}
 
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -36,49 +29,52 @@
 \newcommand{\F}{\mathbb{F}}
 \newcommand{\repo}{\url{https://github.com/joaquimmj/erdos-1159}}
 
-\renewcommand{\arraystretch}{1.15}
-\setlength{\emergencystretch}{2.5em}
-\tolerance=1200
-\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
-\setcounter{tocdepth}{2}
+\title{The plane $\PG(2,13)$ has no cap-$4$ blocking set: $c(\PG(2,13))=5$\\[6pt]
+\large (a computer-assisted proof, with exact certificates and DRAT/LRAT-checked case refutations)}
+\author{Joaquim Manji Jung\\ Paris}
+\date{December 2026}
 
 \begin{document}
-
-\title[The plane $\PG(2,13)$ has no cap-4 blocking set]{The plane $\PG(2,13)$ has no cap-4 blocking set}
-\author{Joaquim Manji Jung}
-\address{Paris, France}
-\date{December 2026}
-\subjclass[2020]{Primary 51E21; Secondary 05B25, 68V15, 68R05}
-\keywords{blocking sets, finite projective planes, Erd\H{o}s problems, computer-assisted proof, SAT, DRAT, LRAT}
-
-\begin{abstract}
-Erd\H{o}s problem \#1159 asks whether there is a constant $C$ such that every finite projective plane contains a set
-of points meeting every line in at least $1$ and at most $C$ points. For a plane $\Pi$ let $c(\Pi)$ be the least such
-$C$. The plane $\PG(2,13)$ is the smallest Desarguesian plane whose value was undecided: $c(\PG(2,13))\in\{4,5\}$
-since the work of Ill\'es and Pisinger (1997). We prove that $c(\PG(2,13))=5$, that is, no set of points of
-$\PG(2,13)$ meets every line in $1$, $2$, $3$ or $4$ points. Counting identities, exact Farkas certificates and two
-lemmas from the polynomial method reduce the question to $24$ cases; each case is refuted by machine-checked
-certificates (DRAT proofs checked by \texttt{drat-trim}, and LRAT proofs for $575{,}148$ items, each accepted by two
-independently written checkers). Every statement carries the kind of its proof, and we list exactly what has to be
-trusted. Along the way we show that the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$, that no such
-set of $\PG(2,13)$ admits a nontrivial collineation, and that no plane quartic blocks with cap $4$ for
-$q\in\{11,13,17,19\}$. Problem \#1159 itself remains open.
-\end{abstract}
-
+\sloppy
 \maketitle
 
+\begin{abstract}
+Erdős problem \#1159 asks whether there is a constant $C$ such that every finite projective plane contains a set of
+points meeting every line in at least $1$ and at most $C$ points. For a plane $\Pi$ let $c(\Pi)$ be the least such
+$C$. The second-moment bound gives $c(\Pi)\ge4$ for every plane of order at least $5$; for Desarguesian planes,
+$c(\PG(2,q))=3$ for $q\in\{2,3,4\}$, $c(\PG(2,q))=4$ for $q\in\{5,7,8,9,11,16\}$, and $c(\PG(2,3^r))=4$ for
+$r\ge2$. The plane $\PG(2,13)$ is the smallest Desarguesian plane whose value was undecided, with
+$c(\PG(2,13))\in\{4,5\}$.
+
+We prove $c(\PG(2,13))=5$ (Theorem~\ref{thm:main}; a computer-assisted proof). A minimal cap-$4$ blocking set
+would fall into one of $37$ cases $(k,s)$, where $s$ is its size and $k$ its largest number of $4$-secants
+through one point. Exact Farkas certificates, one argument by hand and two lemmas from the polynomial method reduce
+these to $24$ cases with $24\le s\le34$. The $24$ cases are refuted by (i) counting certificates together with a
+Rédei-type cube-direction lemma and $1{,}711$ DRAT-verified frame refutations ($2$ cases and part of a third), (ii) case-specific splits whose SAT refutations are
+checked by \texttt{drat-trim} ($6$ cases, one sub-case by exhaustive search), and (iii) an exact-cover search that
+emits LRAT proofs, each accepted by two independently written checkers, for $575{,}148$ items covering $16$ cases.
+The upper bound is an explicit $29$-point set, with a line-by-line verification printed in the paper
+(Section~\ref{sec:main}).
+Side results: no cap-$4$ blocking set of $\PG(2,13)$ is invariant under a non-identity collineation; the minimum
+size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$; no plane quartic curve blocks with cap $4$ for
+$q\in\{11,13,17,19\}$; a minimal cap-$4$ blocking set has $30$ to $43$ points in $\PG(2,17)$ and $34$ to $47$ points
+in $\PG(2,19)$. Every statement is labelled by the kind of its proof (proof in the paper, exact certificate,
+DRAT-verified solver run, LRAT-verified search, exhaustive search, solver verdict, estimate, cited), and
+Section~\ref{sec:verification} lists, step by step, what is proved in the paper, what is computed, and what has to be
+trusted. Problem \#1159 itself remains open.
+\end{abstract}
+
 \tableofcontents
-\clearpage
 
 \input{sec_01_intro.tex}
 \input{sec_02_prelim.tex}
 \input{sec_03_counting.tex}
 \input{sec_04_polynomial.tex}
+\input{sec_05_symmetry.tex}
 \input{sec_06_encodings.tex}
 \input{sec_07_cases.tex}
 \input{sec_08_main.tex}
 \input{sec_09_verification.tex}
-\input{sec_05_symmetry.tex}
 \input{sec_10_related.tex}
 \input{sec_11_erdos.tex}
 

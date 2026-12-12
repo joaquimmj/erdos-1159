@@ -152,7 +152,7 @@ and its number $t_4$ of four-secants lies in the window of Table~\ref{tab:window
 \end{theorem}
 
 The certificates are the $67$ entries of \path{results/counting/certs_p13.json} (sha256
-\hash{950152f8ca8f1252eb27205181754959}\allowbreak\hash{660b7a822b31202cac148b581bf198f1}); each entry records $s$, the spectrum
+\texttt{950152f8ca8f1252eb27205181754959}\allowbreak\texttt{660b7a822b31202cac148b581bf198f1}); each entry records $s$, the spectrum
 $t$, the case $k$ (or \texttt{null} for a general certificate), $y$ and $z$ as exact rationals, written as strings \texttt{a/b}. $45$ of them are
 general and $22$ are case-specific. Table~\ref{tab:certs} lists them all.
 
@@ -321,7 +321,7 @@ by Step~2.
 \end{remark}
 
 \paragraph{Checks.} The verifier \path{results/counting/verify_certs.py} (sha256
-\hash{5fc7b10c57fb2a095f7b6e2be681daec2c09821e913493ad181d29cf47a98bbb}) uses only the Python standard library
+\texttt{5fc7b10c57fb2a095f7b6e2be681daec}\allowbreak\texttt{2c09821e913493ad181d29cf47a98bbb}) uses only the Python standard library
 and \texttt{Fraction} arithmetic. It does not import the program that produced the certificates; it enumerates the
 admissible types $T_s$ (and $T_{k,s}$) itself, rebuilds every column $M_\tau$ and the right side $r$, checks that the
 recorded $t$ satisfies Lemma~\ref{lem:std}, $z\ge0$ and the inequalities~\eqref{eq:farkas}, and then, for every case
@@ -330,7 +330,7 @@ values of $t_4$ not certified impossible. Its output \path{results/counting/veri
 ``\texttt{67 certificates verified exactly}'' and ends with ``\texttt{27 cases remain open of 37 ; 10 excluded by
 exact certificates}''; the $27$ open cases are those of Table~\ref{tab:windows}, with the windows given there. A
 second, separately written checker, \path{results/independent_checks/counting_checker/mycheck.py} (sha256
-\hash{c80de09cc85b67cecbc22af25c602907}\allowbreak\hash{f706e98ee598bdd5cc1d8b878e6ccf32}), run as
+\texttt{c80de09cc85b67cecbc22af25c602907}\allowbreak\texttt{f706e98ee598bdd5cc1d8b878e6ccf32}), run as
 \texttt{python3 -I mycheck.py 13 ../../counting/certs\_p13.json}, uses its own loops for types and spectra and
 recomputes the case list from Lemma~\ref{lem:std} and~\eqref{eq:casebounds} instead of calling
 \path{gen_cube.py}. Its archived output \path{mycheck_out_p13.txt} reports ``\texttt{67 of 67 certificates
@@ -435,10 +435,10 @@ hypothesis. (B6) is clear. The last assertion follows by induction over the tree
 \end{proof}
 
 The generator \path{compute/l2cat/l2bb.py} (sha256
-\hash{6f8ae8318bbd8e59205073770973cf13}\allowbreak\hash{7357cdc09211837d0c42ccd22014ebff}) uses floating-point LP solvers to
+\texttt{6f8ae8318bbd8e59205073770973cf13}\allowbreak\texttt{7357cdc09211837d0c42ccd22014ebff}) uses floating-point LP solvers to
 \emph{find} presolve bounds, the tree and the certificates, rationalises them and writes a JSON file; it is not
 trusted. The verifier \path{compute/l2cat/verify_l2bb.py} (sha256
-\hash{3a1c95450fe4ba12575688e242cc8d4f}\allowbreak\hash{a2096fe3708148328590b8127c346992}; standard library, \texttt{Fraction})
+\texttt{3a1c95450fe4ba12575688e242cc8d4f}\allowbreak\texttt{a2096fe3708148328590b8127c346992}; standard library, \texttt{Fraction})
 re-enumerates $T_{k,s}$ and the rows itself and requires the type list of the file to be equal to it; applies the
 presolve bounds in order (B1, B3); walks the tree, recomputing bound propagation (B2) at every node and checking every
 leaf (B5, B6) in exact arithmetic; requires each listed vector to appear exactly once as a leaf; enumerates the
@@ -492,10 +492,10 @@ $10$-$33$, $t_4=73$ & $(80,0,30,73)$ & 39 & 6 & 6/6 & 0/6/7\\
 \toprule
 certificate file (uncompressed JSON) & sha256\\
 \midrule
-\path{cert_l2bb_p13_k6_s24_t33.json} & \hash{c8805e3b3219da970fb14161273f1b0be1bc2f4b231e2c0843f7d9ffa92cbd87}\\
-\path{cert_l2bb_p13_k7_s24_t31.json} & \hash{fb20a4bb1702da664f0ab245d7cb32002b485691740c4d2c019715c3a9009903}\\
-\path{cert_l2bb_p13_k7_s24_t32.json} & \hash{318051b598e23e89ad0a1dc39188736ca07d0d62b4038694f9f9d0ca6227ad8f}\\
-\path{cert_l2bb_p13_k10_s33_t73.json} & \hash{2a61f20495c43ec670c1f04f629f9ceb26cc48c2523c83b4d8d09cec4d323dab}\\
+\path{cert_l2bb_p13_k6_s24_t33.json} & \texttt{c8805e3b3219da970fb14161273f1b0be1bc2f4b231e2c0843f7d9ffa92cbd87}\\
+\path{cert_l2bb_p13_k7_s24_t31.json} & \texttt{fb20a4bb1702da664f0ab245d7cb32002b485691740c4d2c019715c3a9009903}\\
+\path{cert_l2bb_p13_k7_s24_t32.json} & \texttt{318051b598e23e89ad0a1dc39188736ca07d0d62b4038694f9f9d0ca6227ad8f}\\
+\path{cert_l2bb_p13_k10_s33_t73.json} & \texttt{2a61f20495c43ec670c1f04f629f9ceb26cc48c2523c83b4d8d09cec4d323dab}\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -611,12 +611,12 @@ certificates prove. The plan line for $6$-$25$ (types $(2,6,0)$, $(3,4,1)$, $(4,
 $R=\{35,36,37\}$) is certified in the same run; case $6$-$25$ is not treated by the exact-cover route.
 
 \paragraph{Checks.} The restricted verifier \path{compute/typeprune/verify_l2bbK.py} (sha256
-\hash{6f76f453ea711f639b42e6fe953b3d42}\allowbreak\hash{0c30e85c42127995d660c9791a974d06}) is the verifier \path{verify_l2bb.py} of
+\texttt{6f76f453ea711f639b42e6fe953b3d42}\allowbreak\texttt{0c30e85c42127995d660c9791a974d06}) is the verifier \path{verify_l2bb.py} of
 \S\ref{ssec:count-level2} with exactly one change: in the enumeration of $T_{k,s}$ the types with $b=1$ and $v_4=k$ are
 restricted to the list \texttt{ktypes} stored in the file (and all files of one item must agree on it); it prints the
 list. The program \path{compute/typeprune/check_ranges.py} (sha256
-\hash{cab361241b371552d6d71035a3308f51}\allowbreak\hash{457a0c04aff15f7bdb11255e5f46397b}), run on \path{plan_t4.txt} (sha256
-\hash{c9aa3e5d85b35729f96b0354128680d1}\allowbreak\hash{2d0c4197a48649316cf69612bc1506db}), recomputes $\mathcal T(k,s)$ and requires
+\texttt{cab361241b371552d6d71035a3308f51}\allowbreak\texttt{457a0c04aff15f7bdb11255e5f46397b}), run on \path{plan_t4.txt} (sha256
+\texttt{c9aa3e5d85b35729f96b0354128680d1}\allowbreak\texttt{2d0c4197a48649316cf69612bc1506db}), recomputes $\mathcal T(k,s)$ and requires
 the plan to have exactly these types; enumerates all spectra for $s$ with $4t_4\le ks$ itself (from the three
 equations of Lemma~\ref{lem:std}); for every spectrum with $\mathcal U(t_4)\ne\emptyset$ requires a certificate file
 whose $(p,k,s,t)$ are the expected ones, whose \texttt{ktypes} equal $\mathcal U(t_4)$, without lemma filters and
