@@ -1,0 +1,25 @@
+{"group": "baer:T49", "point_orbits": 111, "line_orbits": 111, "status": "INFEASIBLE", "time": 0.38}
+{"group": "baer:T49.C3", "point_orbits": 39, "line_orbits": 39, "status": "INFEASIBLE", "time": 0.0}
+{"group": "baer:T49.S3", "point_orbits": 25, "line_orbits": 25, "status": "INFEASIBLE", "time": 0.0}
+{"group": "baer:T49.S3+frob3", "point_orbits": 18, "line_orbits": 18, "status": "INFEASIBLE", "time": 0.0}
+{"group": "baer:T49.C3+frob1", "point_orbits": 11, "line_orbits": 11, "status": "INFEASIBLE", "time": 0.0}
+{"group": "baer:C7diag.C3", "point_orbits": 201, "line_orbits": 201, "status": "UNKNOWN", "time": 8.0}
+{"group": "baer:C7xC7+frob1", "point_orbits": 29, "line_orbits": 29, "status": "INFEASIBLE", "time": 0.0}
+{"group": "baer:U(3,8)-sylow", "point_orbits": 24, "line_orbits": 24, "status": "INFEASIBLE", "time": 0.0}
+{"group": "baer:elations-axis-GF8", "point_orbits": 129, "line_orbits": 129, "status": "INFEASIBLE", "time": 1.21}
+{"group": "unitary:C63", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.54}
+{"group": "unitary:C63+frob1", "point_orbits": 21, "line_orbits": 21, "status": "INFEASIBLE", "time": 0.0}
+{"group": "unitary:C63xC9", "point_orbits": 77, "line_orbits": 77, "status": "DUPLICATE_PARTITION"}
+{"group": "unitary:C21xC9", "point_orbits": 77, "line_orbits": 77, "status": "DUPLICATE_PARTITION"}
+{"group": "unitary:C7xC9", "point_orbits": 77, "line_orbits": 77, "status": "DUPLICATE_PARTITION"}
+{"group": "unitary:C9xC9", "point_orbits": 521, "line_orbits": 521, "status": "SKIPPED_TOO_MANY_ORBITS"}
+{"group": "unitary:C63xC9+frob1", "point_orbits": 21, "line_orbits": 21, "status": "DUPLICATE_PARTITION"}
+{"group": "unitary:C21xC9+frob1", "point_orbits": 21, "line_orbits": 21, "status": "DUPLICATE_PARTITION"}
+{"group": "unitary:C63+inv", "point_orbits": 43, "line_orbits": 43, "status": "INFEASIBLE", "time": 0.0}
+{"group": "unitary:C21xC9+inv", "point_orbits": 43, "line_orbits": 43, "status": "DUPLICATE_PARTITION"}
+{"group": "unitary:unip3", "point_orbits": 73, "line_orbits": 73, "status": "INFEASIBLE", "time": 0.01}
+{"group": "unitary:unip+C7", "point_orbits": 4, "line_orbits": 4, "status": "INFEASIBLE", "time": 0.0}
+{"group": "unitary:unip+C9", "point_orbits": 10, "line_orbits": 10, "status": "INFEASIBLE", "time": 0.0}
+{"group": "unitary:unip1+C9", "point_orbits": 10, "line_orbits": 10, "status": "DUPLICATE_PARTITION"}
+{"group": "unitary:unip1+C21", "point_orbits": 4, "line_orbits": 4, "status": "DUPLICATE_PARTITION"}
+{"group": "unitary:unip1", "point_orbits": 1057, "line_orbits": 1057, "status": "SKIPPED_TOO_MANY_ORBITS"}

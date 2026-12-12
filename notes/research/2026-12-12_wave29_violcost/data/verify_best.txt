@@ -1,0 +1,20 @@
+q=13 vc size=27 cost=12 claimed=12 OK loads={1: 93, 2: 30, 3: 19, 4: 39, 6: 2}
+q=16 vc size=35 cost=36 claimed=36 OK loads={0: 7, 1: 123, 2: 32, 3: 41, 4: 65, 5: 5}
+q=17 vc size=36 cost=45 claimed=45 OK loads={0: 10, 1: 135, 2: 57, 3: 26, 4: 75, 5: 3, 6: 1}
+q=19 vc size=42 cost=69 claimed=69 OK loads={0: 10, 1: 166, 2: 51, 3: 57, 4: 88, 5: 6, 6: 2, 7: 1}
+q=23 vc size=48 cost=123 claimed=123 OK loads={0: 24, 1: 241, 2: 102, 3: 54, 4: 118, 5: 12, 6: 1, 7: 1}
+q=25 vc size=53 cost=153 claimed=153 OK loads={0: 26, 1: 287, 2: 102, 3: 82, 4: 134, 5: 16, 6: 3, 7: 1}
+q=27 vc size=58 cost=195 claimed=195 OK loads={0: 30, 1: 326, 2: 123, 3: 95, 4: 154, 5: 24, 6: 4, 7: 1}
+q=29 vc size=62 cost=237 claimed=237 OK loads={0: 41, 1: 366, 2: 144, 3: 112, 4: 178, 5: 25, 6: 2, 7: 3}
+q=31 vc size=63 cost=285 claimed=285 OK loads={0: 52, 1: 442, 2: 162, 3: 141, 4: 167, 5: 21, 6: 2, 7: 6}
+q=11 vt size=21 cost=0 claimed=0 OK loads={1: 84, 3: 28, 4: 21}
+q=13 vt size=28 cost=12 claimed=12 OK loads={0: 2, 1: 87, 2: 25, 3: 23, 4: 44, 5: 2}
+q=16 vt size=34 cost=36 claimed=36 OK loads={0: 10, 1: 123, 2: 34, 3: 39, 4: 65, 5: 2}
+q=17 vt size=37 cost=45 claimed=45 OK loads={0: 6, 1: 136, 2: 53, 3: 33, 4: 73, 5: 4, 6: 1, 7: 1}
+q=19 vt size=40 cost=66 claimed=66 OK loads={0: 9, 1: 178, 2: 63, 3: 41, 4: 79, 5: 9, 6: 2}
+q=23 vt size=49 cost=126 claimed=126 OK loads={0: 22, 1: 238, 2: 91, 3: 72, 4: 117, 5: 8, 6: 3, 7: 2}
+q=25 vt size=53 cost=162 claimed=162 OK loads={0: 30, 1: 278, 2: 106, 3: 84, 4: 134, 5: 15, 6: 3, 7: 1}
+q=27 vt size=57 cost=201 claimed=201 OK loads={0: 40, 1: 317, 2: 125, 3: 98, 4: 156, 5: 16, 6: 4, 7: 1}
+q=29 vt size=60 cost=240 claimed=240 OK loads={0: 41, 1: 386, 2: 137, 3: 127, 4: 152, 5: 22, 6: 1, 7: 5}
+q=31 vt size=64 cost=288 claimed=288 OK loads={0: 49, 1: 429, 2: 181, 3: 126, 4: 177, 5: 20, 6: 6, 7: 5}
+q=7 vt size=18 cost=0 claimed=0 OK loads={1: 18, 2: 9, 3: 12, 4: 18}

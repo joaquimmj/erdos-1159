@@ -29,7 +29,7 @@ Entry format:
 
 ID prefixes: `W<n>-` wave n; `DS2-` dossier step 2; `XR-` cross-ratio panel check; `SW-` sweep p = 41..151 before wave 22; `Q13-` PG(2,13) cap-4 pipeline. Notation: c(Π) is the least cap C such that Π has a blocking set with at most C points on every line; "cap-C set" means such a blocking set; t_i is the number of i-secants; s = |S|; A03 is the target "no cap-4 blocking set in PG(2,p) for p large".
 
-Deduplication: the 163 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain), plus 6 wave-28 entries (W28-p1-mod3stab … W28-p6-cap4prime, from the 2026-12-12_wave28_* directories), plus W27-r1-signed-kr. Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
+Deduplication: the 166 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain), plus 6 wave-28 entries (W28-p1-mod3stab … W28-p6-cap4prime, from the 2026-12-12_wave28_* directories), plus W27-r1-signed-kr, plus 3 wave-29 entries (W29-violcost, W29-pg64cap4, W29-conjJ-lit, from the 2026-12-12_wave29_* directories). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
 
 ## Table of contents
 
@@ -188,6 +188,8 @@ Deduplication: the 163 entries come from four extraction passes over waves 1–2
 - W25-structure-stabilisers — Full stabilisers of 600 verified cap-5..8 sets — no hidden symmetry; five orbit types.
 - W26-phys-locked — Locked witnesses, locked first moment — locking is density; predictor goes the wrong way.
 - W28-p4-violfloor — Violation-floor measurement (item 20), hard-cap e_K — soft floor is a one-heavy-line artefact; hard floor algorithmic.
+- W29-violcost — Minimum cap-4 violation cost V(q), q = 13..31 — search floor algorithmic (same growth at q = 16, 27 where V = 0); counting relaxations 0; V(13) ∈ {3,6,9,12}.
+- W29-pg64cap4 — Cap-4 sets in PG(2,64), group-invariant families — none in 110 + 103 symmetric models incl. order-19 Singer translations (no DRAT); c(PG(2,64)) ∈ {4,5}.
 
 ### 4. Literature and novelty
 
@@ -195,6 +197,7 @@ Deduplication: the 163 entries come from four extraction passes over waves 1–2
 - W22D-novelty — Novelty check of sweep bounds — none found in readable sources; Illés–Pisinger unread.
 - W22D-recent-arXiv — Post-2026-11 papers — no plane-specific bound; semifield planes suggested.
 - W25-lit — IP01 access, arXiv 2024–2026 sweep, bounds table — IP01 still unread; nothing new in readable sources.
+- W29-conjJ-lit — Literature check for Conjecture J (Singer subgroups of order ≍ p) — no theorem in the m ≍ q^{1/3} regime; Singer family stays conditional.
 
 ### 5. Tooling
 
@@ -211,7 +214,7 @@ Deduplication: the 163 entries come from four extraction passes over waves 1–2
 - Q13-exact-search — Exhaustive search programs (no DRAT) — 6-27 t4 = 40 closed by three programs.
 - Q13-audit — Adversarial audit of the pipeline — no mathematical error; archiving gaps since fixed.
 - Q13-round3 — Symmetry, Lemma V1, cost hot spots — symmetry and merging NO-GO; V1 sound but not implemented.
-- Q13-xcc-route — xccl exact cover with LRAT — 23 of 24 cases closed; 8-30 running.
+- Q13-xcc-route — xccl exact cover with LRAT — 24 of 24 cases closed (8-30 accepted 12 Dec); c(PG(2,13)) = 5.
 
 ## 1. Constructions and upper bounds (YES direction, and barriers to construction families)
 
@@ -2013,6 +2016,33 @@ Deduplication: the 163 entries come from four extraction passes over waves 1–2
 - **Why it stopped:** finished; no YES signal, and none is obtainable this way. ROUTE TO PROOF: no.
 - **Untried variants:** hard-cap e_K floors seeded from invariant witnesses at the next prime up (perturbative continuation, p → p'); exact e_K for K = 5 at p = 47..61 by ILP to calibrate LS; e_K of unions of two invariant cap-4/cap-5 near-misses.
 
+### W29-violcost — Minimum cap-4 violation cost V(q) = min_S Σ_L g(|S∩L|), q = 13..31 incl. 16, 25, 27
+- **Wave / dir:** wave 29, 2026-12-12_wave29_violcost
+- **Direction:** NO-direction test (data) + lower-bound attempt
+- **Method & exact parameters:**
+  - g(y) = [y≢1 mod 3] + (y−1)(y−4)/2 (W28-p1-mod3stab I1). F1: cost ≡ 0 mod 3 (= W28-p1-mod3stab I1). Immediate corollaries: F2: cost 3 ⇔ cap-4 affine blocking set in AG(2,q) (W17-affine-sat11 at q = 13) or exactly one 5-secant with other loads in 1..4; F3: cost ≤ 3e_4 (essentially W3-supersat4 T1).
+  - Upper bounds: tabu vt.c (exact gains, tenure 7+q/2+rand(q+1), 20000 no-improve, kicks) 60–240 s/q; annealing vc.c (T 2→0.15, 30000 sweeps/restart) 60 s/q; q = 7, 11, 13, 16, 17, 19, 23, 25, 27, 29, 31; one core, nice 19.
+  - Verification: all 20 best sets recomputed from coordinates (verify_best.py; shares gen_plane.gf with the line-file builder) and independently in review (own field arithmetic, pair-line enumeration), 20/20.
+  - Calibration: g evaluated on wave-25 witnesses PG16_c4, PG27_c4, PG25_c5.
+  - Lower bounds: line-type LP (LP window f(s) ≥ 0: s = 20..37 at p = 13); point-profile + line-type ILP (HiGHS, loads 0..4, exact re-check) at p = 13 (s = 20..37) and p = 17 (s = 34..40).
+- **Outcome:**
+  - Best costs: 12, 36, 42, 66, 123, 153, 195, 237, 285 at q = 13, 16, 17, 19, 23, 25, 27, 29, 31 (best/N 0.066 → 0.287; q = 17: 45 in the sweep, 42 in a review rerun with another seed, so round agreement measures a seed's basin, not convergence); V(7) = V(11) = 0 found by tabu (archived; annealing also reaches 0 in review, not archived).
+  - p = 13: 12 is hit in 2133/3083 tabu rounds; at least four cost-12 load types (two 0 + two 5; two 6; three 0 + one 5 (review); the repo's four 0-lines; 0+5+6 pilot only, not archived); nothing below 12.
+  - Calibration (SOLID): witnesses give cost 0 at q = 16 and 27, and 108 at q = 25, while the searches give 36, 195–201 and 153–162, smoothly interpolating the primes. The rising floor is algorithmic, NOT EVIDENCE for growth of V(p).
+  - ILP min cost 0 for every s = 22..35 (p = 13; not new, W6-arith-P / W6-arith-B) and 34..40 (p = 17); LP 0 on the LP window [20,37] (repo window W1-A03-T1 is [21,36]). The positive ILP values 9, 6, 9, 9 at s = 20, 21, 36, 37 are for loads restricted to 0..4 (lower bounds on 3·e_4, not on the cost); with loads 0..6: 6, 6, 6, 9.
+  - V(13) ≥ 3 (from c(PG(2,13)) = 5, pipeline 24/24 accepted, human-review audit items pending); hence V(13) ∈ {3, 6, 9, 12}. The first open positive step is V(13) ≥ 6 = F2(a) (W17-affine-sat11, c_aff(AG(2,13)) ∈ {4,5} undecided) + F2(b).
+  - Reviewed adversarially (review.md): GO after R1–R10 (8-30 status, novelty of F1, ILP labels, q = 17 bound, load types, field polynomials); ROUTE TO PROOF: no confirmed.
+- **Why it stopped:** the upper-bound growth is reproduced where cost-0 sets exist (an extension of the W28-p4-violfloor barrier); counting relaxations are 0 for s = 22..35; any further positive lower bound needs new exhaustive SAT work (F2(a), F2(b)). ROUTE TO PROOF: no.
+- **Untried variants:** group-orbit-restricted minimisation of the cost at primes (Singer subgroups, small diagonal groups) to get structured upper bounds comparable with q = 16, 27; F2(a), i.e. c_aff(AG(2,13)) ≤ 4? (W17-affine-sat11), and F2(b) as SAT problems; cost floors seeded from the q = 16 and 27 witnesses' group types at nearby primes.
+
+### W29-pg64cap4 — Cap-4 blocking sets in PG(2,64): group-invariant exhaustive families
+- **Wave / dir:** wave 29, 2026-12-12_wave29_pg64cap4 (memo.md, scripts/, data/, review.md)
+- **Direction:** data (test of c(PG(2,4^k)) = 4 at k = 3, as a barrier for the W28-p1 Prop 3 mod-3 + counting route)
+- **Method & exact parameters:** window 111 <= |S| <= 150 from the two moments. (1) Singer model of PG(2,64): GF(2^18) with x^18+x^7+1, trace-zero difference set D (planarity and 2D = D asserted); all subgroups <x+m, 2^t x + a> of Z_4161 x| Z_18 (m | 4161, t | 18, a mod gcd(2^t-1, m)): 352 choices, 124 distinct orbit partitions; orbit model with 1 <= load <= 4 and the size window, CP-SAT with 1 worker, 60 s per model; UNKNOWN models re-run with the moment identities as redundant constraints (240 s if <= 300 orbits, else 60 s); every INFEASIBLE model re-solved with pysat CaDiCaL 1.5.3, totalizer encoding, no window. Positive control: the same encoding finds the 39-point order-39-coset cap-4 set of PG(2,16). (2) Coordinate model (GF(64), x^6+x+1), 8-10 s per model with the moment constraints: subgroups of the conic/hyperoval stabiliser (C63, C65, C21, C13, C9, C7, C5, E2..E32 translations on the conic, E64⋊C7 and E64⋊C3 (the generators named E4+C7 / E8+C3 generate the full translation group), PGL(2,8), PGL(2,4), PGL(2,2), dihedral, with Frobenius powers), torus groups diag(z, z^k, 1) (62 distinct partitions; every cyclic order-63 torus subgroup is conjugate to one) plus diag(z^3,1,1) and diag(z^3,z^3,1), Baer PG(2,8) stabiliser subgroups (T49 with C3/S3/Frobenius, C7xC7.<sigma>, GF(8)-elation groups), Hermitian-unital subgroups (C63, C63xC9, unipotent subgroups with C7/C9, Frobenius, swap). Spectra of the order-57 coset (57-arc: 0/1/2 = 2052/513/1596) and the order-73 coset (Baer: 1/9 = 4088/73).
+- **Outcome:** No cap-4 set found. Singer normaliser: 110 excluded (109 CP-SAT + CaDiCaL; order-19 translations by the reviewer's exhaustive DFS + CaDiCaL), 8 UNKNOWN (m = 1387 with mu = 8, 64, 512; mu = 2, 4, 8 on the full cycle), 6 skipped (> 800 orbits: order 3, x -> 64x, x -> 512x, trivial). Order-19 translations (review computation): no union of any number of order-19 Singer cosets is cap-4 blocking. Reviewer: exhaustive C DFS on the Z_219 reduction, 0 solutions in 15083 nodes, with the PG(2,16) order-13 control recovering {0,7,14}; plus an independent CaDiCaL UNSAT in 25.5 s with x_0 = 1 and no window; no DRAT. So every union of Singer-subgroup cosets is excluded for every subgroup order >= 19, with or without Frobenius (orders 219, 1387, 4161 by the window alone, 73 by the 9-point Baer lines); pairs of 57-arcs never block (exhaustive: all 2628 pairs leave >= 912 external lines) and pairs of Baer subplanes never block. Coordinate families: 103 INFEASIBLE (single solver: conic 25, torus 64, Baer 8, unitary 6), 7 UNKNOWN, 8 skipped. Elementary: no union of two hyperovals blocks. c(PG(2,64)) stays in {4,5}. Reviewed adversarially (review.md): GO after R1–R7 (label/typo fixes; order-19 case closed by the reviewer). ROUTE TO PROOF: no.
+- **Why it stopped:** budget (75 CPU-minute cap, 1 core); small groups (order <= 9, >= 237 orbits) time out under CP-SAT.
+- **Untried variants:** a DRAT-producing re-run of the order-19 translation model (closed in review without a certificate); groups of order 2..9 (local search for feasibility, cube-and-conquer for exclusion); the remaining torus groups (order 21, torus x| Frobenius); the PG(2,16) semilinear groups of order 4 lifted to q = 64 ((x,y) -> (a x^s, b y^s)); a DRAT re-run of the 109 + 103 INFEASIBLE models; c(PG(2,256)) by the same Singer method; read Illés–Pisinger for q = 64.
+
 ## 4. Literature and novelty
 
 ### W10-status — Status and novelty audit of #1159 and of the repo's claims
@@ -2046,6 +2076,50 @@ Deduplication: the 163 entries come from four extraction passes over waves 1–2
 - **Outcome:** IP01 still unread. Its instance size (about 360,000 binary variables) suggests q up to about 599 (an inference, not a reading). No 2024–2026 arXiv paper found by these queries gives values of c or bounds for blocking sets with bounded line intersections. GitHub issue teorth/erdosproblems #618 (C >= 3) is weaker than the repo's c >= 4. erdosproblems.com/1159 unchanged (open, last edited 10 April 2026, 1 comment). Not new: p = 5, 7, 11, 13; cap 5 at 23, 29 and cap 6 at 67, 79 (plasma). Every other bound: not found in any readable source, IP01 unread. AL2 never matches our caps for p >= 41.
 - **Why it stopped:** source access blocked; arXiv API rate limit.
 - **Untried variants:** IP01, DIKU TR 97-13 or the Delft report 97-36 through a library or a copy supplied by the user (contacting the authors is external contact and needs the owner's OK). Full-text search of journals, MathSciNet and zbMATH. Re-run the rate-limited arXiv API queries. Add the wave-25 bounds (cap 8 at 461, cap 9 at 401..1229) to the table.
+
+### W29-conjJ-lit — Literature check for Conjecture J (Jacobi/cyclotomic equidistribution, order m ≍ p, F_{p³})
+- **Wave / dir:** wave 29, 2026-12-12_wave29_conjJ_lit
+- **Direction:** NO (family exclusion), literature + small checks
+- **Method & exact parameters:**
+  - About 20 arXiv API queries: Jacobi/Gauss sums equidistribution, cyclotomic numbers, Gaussian periods,
+    multiplicative subgroups / additive energy / Stepanov, collinear triples, Singer orbits / blocking. Several were
+    rate-limited; logs are in data/.
+  - TeX read: Huczynska–Johnson–Paterson 2406.16805 §3–5; Forey–Fresán–Kowalski 2109.11961 (horizontal
+    equidistribution section).
+  - Abstracts: 1305.3405, 1809.04286, 2005.14358, 2207.12439, 1109.6539, 1903.07314, 2112.13886, 2611.28533,
+    1302.3839, 2401.04756, 0705.4573, 2608.02568, 1707.08268, 1910.08572.
+  - Checks: gauss_period_check.py at (67,31), (79,43), (23,553); meansquare_J3.py at (67,31), (79,43), (211,111),
+    (373,147); onesided_lp.py for C = 4..12, slack 0–0.5, 300-point μ grid.
+- **Outcome:**
+  - No theorem proves J_3 or J_4 for m ≍ p.
+  - Weil is vacuous: in the open range m ≥ (p+1)/C, the error √q ≍ p^{3/2} exceeds the main term ≍ p.
+  - Jacobi-sum equidistribution (Katz–Zheng, LZZ, Xi, Lu–Zheng, Rojas-León) needs |X||Y| ≫ q or |X| ≥ q^{1/2+ε};
+    ours is |X| = |Y| ≍ q^{1/3}, and it needs character-twisted sums with saving q^{1/6}.
+  - FFK states that p → ∞ equidistribution is "not yet known" for tori of dimension ≥ 2.
+  - Sum-product/Stepanov give one-sided bounds in other size ranges (Stepanov: p^{4/3} vs true size p).
+  - Uniform cyclotomy is inapplicable (ord_m p = 3 is odd).
+  - Known in substance: C_3 = cyclotomic numbers via Singer lines (HJP 2406.16805).
+  - Not found in the repo, solid: L(γ) = (η_γ + d)/p (Gaussian periods); T has no proper F_p-subtori.
+  - Not found in the repo, solid: the mean-square form Σ_h dev² = (m−1)(m−2)p³/m² is exact (checked to 6
+    decimals). W28's std/√mean (generic patterns, 0.92–0.99) is bounded by, and asymptotically forced by, this
+    identity, so it is not evidence; J_3 fails on at most a fraction O(λ²/(ε²p)) of patterns.
+  - Solver verdict: upper bounds on factorial moments never exclude the whole μ-grid (C = 4..12; the j = 3 upper
+    bound cuts μ < 2, e.g. C = 5: [1.38, 3.63] → [1.99, 3.63]); lower bounds only at j = C+1 (j = 4 for C = 4).
+    Since μ is adversarial, two-sided asymptotics are needed.
+  - Gaussian periods have |η_γ| ≍ p = q^{1/3} (D1), far below √q; only Gauss sums have modulus √q. Stepanov-type
+    bounds are prime-field results and unavailable in F_{p³}.
+  - Reviewed adversarially (review.md): GO after R1–R5 (Gaussian-period modulus, (M3) restricted to generic pairs,
+    W28 statistic wording, one-sided LP cut); ROUTE TO PROOF: no confirmed.
+- **Why it stopped:** finished. The missing statement (M3) is an L^∞, character-twisted, power-saving (q^{1/6})
+  equidistribution of Jacobi sums of F_{p³} over generic pairs of m-torsion characters (χ, η, χη ≠ 1; family size q^{1/3}),
+  plus (M4) for 4-point patterns. It is below every known threshold.
+- **Untried variants:**
+  - Look for exceptional-pattern structure: is the set of patterns with |dev| > εp additively structured, so that an
+    adversarial T could not live in it? This would combine with §4.1.
+  - Exact rational LP certificate for the one-sided table.
+  - Search the Fermat-curve literature (Garcia–Voloch type bounds over F_{p³} for degree m | (q−1)/(p−1)); upper
+    bounds only, so §4.2 predicts no help.
+  - MathSciNet/journal-only sources (not reachable here).
 
 ## 5. Tooling
 
