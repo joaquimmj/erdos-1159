@@ -1,0 +1,1 @@
+{"q": 3, "N": 13, "c_log": [[1, "INFEASIBLE"], [2, "INFEASIBLE"]], "c": 3, "c_size": 6, "pc": 2, "pc_log": [[2, "OPTIMAL"], [3, "INFEASIBLE"]], "pc_cap3": 2, "pc_cap3_log": [[2, "OPTIMAL"], [3, "INFEASIBLE"]], "pc_cap4": 2, "pc_cap4_log": [[2, "OPTIMAL"], [3, "INFEASIBLE"]], "cpart": 3, "cpart_k": 2, "cpart_sizes": [6, 7], "cpart_log": [[3, 2, "OPTIMAL"]]}

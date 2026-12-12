@@ -1,0 +1,14 @@
+{"tag": "q7_cap4.txt", "q": 7, "s": 16, "t4": 12, "harmonic": 7, "equianharmonic": 5, "distinct_j": 2, "top_j": [[5, 7], [0, 5]]}
+{"tag": "q7_cap4_k6_s20.txt", "q": 7, "s": 20, "t4": 27, "harmonic": 21, "equianharmonic": 6, "distinct_j": 2, "top_j": [[5, 21], [0, 6]]}
+{"tag": "q11_cap4.txt", "q": 11, "s": 21, "t4": 21, "harmonic": 21, "equianharmonic": 0, "distinct_j": 1, "top_j": [[4, 21]]}
+{"tag": "sets_q8[0]", "q": 8, "s": 23, "t4": 35, "harmonic": 0, "equianharmonic": 0, "distinct_j": 1, "top_j": [[1, 35]]}
+{"tag": "sets_q8[2]", "q": 8, "s": 18, "t4": 17, "harmonic": 0, "equianharmonic": 0, "distinct_j": 1, "top_j": [[1, 17]]}
+{"tag": "sets_q8[3]", "q": 8, "s": 18, "t4": 18, "harmonic": 0, "equianharmonic": 0, "distinct_j": 1, "top_j": [[1, 18]]}
+{"tag": "sets_q8[7]", "q": 8, "s": 18, "t4": 19, "harmonic": 0, "equianharmonic": 0, "distinct_j": 1, "top_j": [[1, 19]]}
+{"tag": "sets_q9[0]", "q": 9, "s": 18, "t4": 16, "harmonic": 0, "equianharmonic": 0, "distinct_j": 1, "top_j": [[2, 16]]}
+{"tag": "sets_q9[4]", "q": 9, "s": 28, "t4": 63, "harmonic": 9, "equianharmonic": 9, "distinct_j": 2, "top_j": [[2, 54], [0, 9]]}
+{"tag": "sets_q9[6]", "q": 9, "s": 22, "t4": 33, "harmonic": 3, "equianharmonic": 3, "distinct_j": 2, "top_j": [[2, 30], [0, 3]]}
+{"tag": "sets_q9[10]", "q": 9, "s": 19, "t4": 24, "harmonic": 6, "equianharmonic": 6, "distinct_j": 2, "top_j": [[2, 18], [0, 6]]}
+{"tag": "sets_q9[20]", "q": 9, "s": 20, "t4": 27, "harmonic": 3, "equianharmonic": 3, "distinct_j": 2, "top_j": [[2, 24], [0, 3]]}
+{"tag": "sets_q16[0]", "q": 16, "s": 39, "t4": 117, "harmonic": 0, "equianharmonic": 117, "distinct_j": 1, "top_j": [[0, 117]]}
+{"tag": "sets_q27[0]", "q": 27, "s": 54, "t4": 208, "harmonic": 0, "equianharmonic": 0, "distinct_j": 4, "top_j": [[1, 52], [22, 52], [20, 52]]}

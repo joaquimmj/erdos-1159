@@ -1,0 +1,17 @@
+q7_C4_s14_seed0 14 cap 4 | set kmax_crit 3 n_crit>=5 0 kmax24 5 kneser 0 / 1485 | rand 3 0 5 0 / 1621
+q7_C4_s16_seed0 16 cap 4 | set kmax_crit 3 n_crit>=5 0 kmax24 5 kneser 0 / 1778 | rand 3 0 5 0 / 1812
+q13_C5_s26_seed0 26 cap 5 | set kmax_crit 6 n_crit>=5 228 kmax24 11 kneser 0 / 12608 | rand 6 141 11 0 / 16737
+q13_C5_s30_seed0 30 cap 5 | set kmax_crit 6 n_crit>=5 174 kmax24 11 kneser 0 / 15701 | rand 6 144 11 0 / 17077
+q17_C5_s40_seed0 40 cap 5 | set kmax_crit 8 n_crit>=5 156 kmax24 15 kneser 0 / 40459 | rand 8 155 15 0 / 41459
+q19_C6_s44_seed0 44 cap 6 | set kmax_crit 9 n_crit>=5 138 kmax24 17 kneser 0 / 55112 | rand 9 122 17 0 / 61172
+q23_C6_s52_seed2 52 cap 6 | set kmax_crit 10 n_crit>=5 103 kmax24 21 kneser 0 / 100907 | rand 9 109 21 0 / 116544
+q29_C6_s70_seed1 70 cap 6 | set kmax_crit 8 n_crit>=5 79 kmax24 27 kneser 0 / 236501 | rand 10 100 27 0 / 253074
+q27_C7_s72_seed0 72 cap 7 | set kmax_crit 13 n_crit>=5 1259 kmax24 25 kneser 1239 / 194329 | rand 13 1420 25 1319 / 212363
+q27_C7_s80_seed0 80 cap 7 | set kmax_crit 13 n_crit>=5 1556 kmax24 25 kneser 1158 / 208959 | rand 13 1539 25 1163 / 215462
+q31_C7_s80_seed0 80 cap 7 | set kmax_crit 11 n_crit>=5 75 kmax24 29 kneser 0 / 299245 | rand 8 86 29 0 / 323644
+q9_C5_s22_seed0 22 cap 5 | set kmax_crit 4 n_crit>=5 0 kmax24 7 kneser 133 / 4289 | rand 4 0 7 137 / 4441
+q9_baer 13 cap 4 | set kmax_crit 3 n_crit>=5 0 kmax24 6 kneser 104 / 390 | rand 4 0 7 111 / 3609
+q9_hermitian 28 cap 4 | set kmax_crit 3 n_crit>=5 0 kmax24 6 kneser 252 / 1890 | rand 4 0 7 137 / 4413
+q27_twograph 54 cap 4 | set kmax_crit 9 n_crit>=5 390 kmax24 25 kneser 390 / 121082 | rand 13 1069 25 1082 / 188763
+p41_K5_repo 99 cap 5 | set kmax_crit 6 n_crit>=5 10 kmax24 36 kneser 0 / 43473 | rand 6 2 39 0 / 54384
+p59_K7_repo 195 cap 7 | set kmax_crit 5 n_crit>=5 2 kmax24 56 kneser 0 / 89872 | rand 5 2 57 0 / 98852

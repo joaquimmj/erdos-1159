@@ -29,7 +29,7 @@ Entry format:
 
 ID prefixes: `W<n>-` wave n; `DS2-` dossier step 2; `XR-` cross-ratio panel check; `SW-` sweep p = 41..151 before wave 22; `Q13-` PG(2,13) cap-4 pipeline. Notation: c(Π) is the least cap C such that Π has a blocking set with at most C points on every line; "cap-C set" means such a blocking set; t_i is the number of i-secants; s = |S|; A03 is the target "no cap-4 blocking set in PG(2,p) for p large".
 
-Deduplication: the 180 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain), plus 6 wave-28 entries (W28-p1-mod3stab … W28-p6-cap4prime, from the 2026-12-12_wave28_* directories), plus W27-r1-signed-kr, plus 3 wave-29 entries (W29-violcost, W29-pg64cap4, W29-conjJ-lit, from the 2026-12-12_wave29_* directories), plus 7 wave-30 entries (W30-sumproduct, W30-closure, W30-stepanov, W30-lit-typeset, W30-incidence, W30-dichotomy, W30-yes-recursive, from the 2026-12-12_wave30_* directories; W30-sumproduct includes its deepening), plus 7 wave-31 entries (W31-directions, W31-bbm-arcs, W31-ultra-approx, W31-entropy-slicerank, W31-elliptic-pencil, W31-q17-route, W31-modcount, from the 2026-12-12_wave31_* directories). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
+Deduplication: the 186 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain), plus 6 wave-28 entries (W28-p1-mod3stab … W28-p6-cap4prime, from the 2026-12-12_wave28_* directories), plus W27-r1-signed-kr, plus 3 wave-29 entries (W29-violcost, W29-pg64cap4, W29-conjJ-lit, from the 2026-12-12_wave29_* directories), plus 7 wave-30 entries (W30-sumproduct, W30-closure, W30-stepanov, W30-lit-typeset, W30-incidence, W30-dichotomy, W30-yes-recursive, from the 2026-12-12_wave30_* directories; W30-sumproduct includes its deepening), plus 7 wave-31 entries (W31-directions, W31-bbm-arcs, W31-ultra-approx, W31-entropy-slicerank, W31-elliptic-pencil, W31-q17-route, W31-modcount, from the 2026-12-12_wave31_* directories), plus 6 wave-32 entries (W32-mobius-helfgott, W32-vosper-critical, W32-classify-small, W32-polychromatic, W32-program-search, W32-target-cap4, from the 2026-12-12_wave32_* directories; W32-target-cap4 includes its deepening). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
 
 ## Table of contents
 
@@ -94,6 +94,7 @@ Deduplication: the 180 entries come from four extraction passes over waves 1–2
 - W28-p5-torusK — Theorem K beyond K_r: H_{s,t}, conic stabilisers, Singer gap — K* at sketch level; Singer of order ≍ p conditional on Conjecture J.
 - W30-yes-recursive — Constructions with p-growing description at fixed cap (ternary/binary linear sets, θ-powers, √p-degree monomials, digit-swap graphs, polar Schreier sets) — no YES family; Theorem PS: polar sets need cap ≥ (½−o(1)) log₂ q, field-agnostic.
 - W31-elliptic-pencil — Coset unions on a pencil of cubics (Hesse), projected genus-1 quartics — coset family equal to or 1–2 worse than unrestricted search at q = 9..97; group law constrains one member only, with multiplicity; quartic unions cap ~ log p (W1-B05).
+- W32-program-search — Uniform formula (program) search across primes — 16,379 formulas at the random level; bounded grammars (clauses on boundedly many bounded-degree curves) excluded by AGY via containment; formula #6 blocks at q = 3^r (char-3 effect); band/Bohr atoms open (item 22).
 
 ### 2. Lower bounds and structure (NO direction)
 
@@ -175,6 +176,10 @@ Deduplication: the 180 entries come from four extraction passes over waves 1–2
 - W31-ultra-approx — Ultraproducts, approximate stabilisers, Lie models — overlap moments up to order 4 random-like, dim X_δ ≤ 4; only prime-sensitive step is folklore unipotent exclusion (split/mixed/Singer torus allowed; Stab need not be abelian).
 - W31-entropy-slicerank — Entropy (Shearer, F_p EPI, entropic Freiman) and slice/flattening rank — ignore blocking or primality; prime witnesses at random level; entropy form of Barrier F.
 - W31-modcount — Counting (1..C)-sets modulo primes (Sylow/orbit congruences, Chevalley–Warning, transfer matrix) — p³ ∣ N(p,C) for p ≥ 7 (C = 4), p ≥ 11 (C = 5) = W14-tangents-A17p + orbit–stabiliser, characteristic not primality; gap N ∈ {0} ∪ [p³,∞) makes congruences existence-blind.
+- W32-mobius-helfgott — Two-pencil (Möbius) coordinates; growth in SL2/PGL(2,p) — lines ↔ solvable Borel AGL(1,q) (sum-product territory); conics unconstrained beyond third moments; q = 9 obstruction additive, not a subgroup.
+- W32-vosper-critical — Inverse sumset theorems (CD, Vosper, Freiman 2.4, Kneser) — bounded loads give expansion for sumsets realised in S; level sets at the random level; Kneser only on the q = 27 two-graph; restates Barrier F-energy.
+- W32-polychromatic — Polychromatic / cover-decomposition / discrepancy (BPRS arXiv:1009.6144) — parameter-blind existence; lower side = second moment or vacuous LP; Blokhuis pc bound (W30) acts at 1.5p; cpart data q ≤ 9.
+- W32-target-cap4 — General-p transfer of the q = 13 cap-4 proof; Lemma T*; Cor T* as LP cuts at q = 17, 19 (with deepening) — Core(p) = whole T1 window; T* prime-only, violated at q = 9 s = 19 (non-exact set); zero LP gain for s ≡ p+1; slack at the centre heuristic.
 
 ### 3. Computations and data (diagnostics, datasets, heuristic models)
 
@@ -203,6 +208,7 @@ Deduplication: the 180 entries come from four extraction passes over waves 1–2
 - W29-violcost — Minimum cap-4 violation cost V(q), q = 13..31 — search floor algorithmic (same growth at q = 16, 27 where V = 0); counting relaxations 0; V(13) ∈ {3,6,9,12}.
 - W29-pg64cap4 — Cap-4 sets in PG(2,64), group-invariant families — none in 110 + 103 symmetric models incl. order-19 Singer translations (no DRAT); c(PG(2,64)) ∈ {4,5}.
 - W31-q17-route — q = 17 cap 4 by the q = 13 xcc route (refines W10-q17) — 30/44 cases open; 239,882,160 items, 3.2·10⁷ after type pruning; ≥ ~2·10⁵, plausibly ~10⁹ core-hours: not feasible within 10⁴.
+- W32-classify-small — Small-q classification of minimal (1..C)-sets, search for a prime-only law — q = 7 exhaustive (2 classes); Hilbert defect and stabiliser separate q = 9 only at C = 4 (subfield/unital); nothing at C = 5; p = 11 cap-4 classification not obtained.
 
 ### 4. Literature and novelty
 
@@ -931,6 +937,29 @@ Deduplication: the 180 entries come from four extraction passes over waves 1–2
   - the rigorous independence lemma (Weil on the fibre-product over pairs of members) to turn the Poisson
     heuristic into a theorem for coset families of bounded index;
   - the Hesse pencil at p ≡ 2 mod 3 in the SAT/LS sweep.
+
+### W32-program-search — Uniform formula (program) search across primes (YES side)
+- **Wave / dir:** wave 32, `2026-12-12_wave32_program_search/` (memo.md, review.md; adversarially reviewed, required edits applied; scripts/engine.py, search.py, randbase.py, validate.py, analyze.py; data/)
+- **Direction:** YES (construction) by search; barrier for bounded grammars
+- **Method & exact parameters:**
+  - Grammar: S_F(q) = A ∪ I, A a union of ≤ 4 clauses, each a sparse ring atom (`int`: rep(P) ∈ [lo, lo+K), lo ∈ {0, ⌊q/2⌋, ⌊q/3⌋, ⌊q/4⌋}, K ≤ 7; `geo`: discrete-log interval; `sq`: P ∈ {i² : i < K}) AND 0–4 filters (`res`: power residue mod m ∈ {2,3,4,6}; `frac`: rep(P) < (a/b)q; `cmp`: rep(P) < rep(Q)); polynomials of degree ≤ 3, coefficients in [−2, 2]; points at infinity rep(t) < k, optional (0:1:0).
+  - Score: greedy-repaired cap; fitness = sum at p = 31, 53, 79, 101. GA: population 60, 120 generations, elitism 1/4, 3 seeds; 16,379 distinct formulas. Held-out validation at p = 127..499 and q = 9, 27 (review: also q = 81, 243).
+  - Baselines: i.i.d. random sets (K = 2..4, 3–5 seeds) with the same repair; greedy from empty; known witnesses.
+  - About 17 CPU-minutes, one core, nice 19.
+- **Outcome:**
+  - Best screen fitness 33 against 34 for random; order atoms gave the same fitness as order-free formulas.
+  - Held-out repaired caps 10, 11, 13 at p = 127, 211, 499: equal to random plus the same repair (10–12), well above the known 7–8. Nine verified blocking witnesses (cap 10/11/13, independently re-checked), no records.
+  - Pure top formulas #0 and #4 miss a stable 4–7 % of lines up to p = 499 ("= AGY δ" is a heuristic reading); #6 goes 0.018 → 0.047, matching the independence product ≈ 0.33³.
+  - Formula #6 (three curves y²(1+2x) = 1 − c, c ∈ {g², g³, g⁴}, plus two points at infinity) is a pure blocking set with caps 5, 7, 7, 7 at q = 9, 27, 81, 243 (0 missed lines; r ≤ 5) and misses 2–6 % at every prime 29..499: a characteristic-3 effect (the single-curve skew sets are disjoint, not independent), consistent with AGY (char > p0) and Bruen–Fisher-type char-3 families; not a prime-using NO step. Data for the W1-A01-defin untried variant: a uniformly definable cap-7 family in char 3 is observed for r = 2..5, not proved for all r.
+  - SOLID modulo W1-A01-defin: Lemma D (order-free bounded formulas are ring-definable with parameters, so AGY applies for char > p0) and Prop. O (with order filters: every clause lies in its sparse atom set, so S ⊂ T definable of bounded complexity and bounded cap; containment argument from the review, replacing a heuristic Weil/Erdős–Turán sketch). Corollary of AGY / the wave-25 bounded-union-of-curves row.
+  - Scope: covers grammars whose clauses lie in a bounded union of bounded-degree curves; settles open item 22 only for clauses with a sparse ring atom. Band / Bohr order-sparse atoms are not covered.
+  - Novelty: none for the method (formula search is prior art, e.g. FunSearch, Romera-Paredes et al., Nature 2024). ROUTE TO PROOF: no.
+- **Why it stopped:** finished; no formula beats the log p trend, and grammars whose clauses lie on boundedly many bounded-degree curves are covered by AGY (containment).
+- **Untried variants:**
+  - Grammars whose size grows with p (degree or K ≈ log p): the W30-yes-recursive regime.
+  - Order-sparse atoms (bands |rep(y) − rep(f(x))| < K, Bohr sets) and mixed ring+order clauses with no sparse ring atom (open item 22).
+  - Formula sets as seeds for lsinv instead of greedy repair.
+  - Whether formula #6 blocks with bounded cap at all q = 3^r (observed r = 2..5).
 
 ## 2. Lower bounds and structure (NO direction)
 
@@ -2147,6 +2176,67 @@ Deduplication: the 180 entries come from four extraction passes over waves 1–2
   - Weighted counts with weights not polynomial in the loads (e.g. depending on the pair-load
     profile), evaluated through the Sylow congruence. Likely blocked by M1/M2 as well.
 
+### W32-mobius-helfgott — Two-pencil (Möbius) coordinates; growth in SL2(F_p)/PGL(2,p)
+- **Wave / dir:** wave 32, `2026-12-12_wave32_mobius_helfgott/` (memo.md, review.md; adversarially reviewed, required edits applied; scripts/dictionary_test.py, moments.py, growth.py, baer_frame.py; data/*.out)
+- **Direction:** NO (lens: product theorems / Dickson in PGL(2,p))
+- **Method & exact parameters:** Exact dictionary S ↦ M on pencils(A) × pencils(B), lines through neither A nor B ↦ φ_L. Steiner extension to PGL(2,q) via conics through A, B. Factorial moments F₁..F₄ of conic loads N(g). Product-set growth of rich sets {N ≥ t} (|HH⁻¹|, |H³|, ⟨HH⁻¹⟩) against random subsets of PGL(2,q) and random point sets. Baer frame at q = 9. Witnesses: p = 7, 11 (cap 4), 13, 17, 19, 37 (cap 5), 47 (cap 6, 129 points), q = 9 (Baer, an 18-set, a 28-set), q = 27 (54-set, cap 4); 2 random frames each. Under 2 CPU-min.
+- **Outcome:**
+  - SOLID: the φ_L fill exactly one Borel B ≅ AGL(1,q) (solvable, order q(q−1)); the dictionary is AG(2,q) with A, B at infinity. Verified on all lines of all 7 test sets (e.g. 702/702 at q = 27).
+  - SOLID: PGL(2,q) ∖ B ↔ nondegenerate conics through A, B, with N(g) = |S ∩ C_g|. Cap C constrains N only on B.
+  - SOLID: F₁ = m(q−1)², F₂ = (q−2)P₂, F₃ = T₃ − Σ_B n(n−1)(n−2) (sharp 3-transitivity); identities for every S, verified independently in review. Moments ≤ 3 carry only line data, for all q.
+  - SOLID (a, c); (b) solid per coset, tail statement heuristic: growth barrier. Load classes Φ_j are dense in the solvable B: small tripling, and SL₂ product theorems do not apply; growth in B is governed by sum-product-type estimates (Rudnev–Shkredov arXiv:1812.01671, verified). A threshold set whose intersection with a coset gPSL has relative density ≥ p^{−1/3} triples to the full coset by quasirandomness (Gowers / Nikolov–Pyber); that lower-density sets arise only from t(p) → ∞ is heuristic (Poisson model). Dickson excludes only subfield subgroups, and those are not the q = 9 mechanism.
+  - SOLID + DATA: at q = 9, with A, B on a Baer line, M is a permutation matrix of an F₃-additive, non-F₉-affine σ; graph loads are {0, 1, 3}. Subfield structure appears as additive structure, not as PGL(2,3).
+  - DATA: rich sets have |HH⁻¹|/|H| equal to random within 4 % (p = 47: 85.9 vs 86.5 at |H| = 92), ⟨HH⁻¹⟩ = PGL(2,q) always, and conic-load maxima are as for random sets. F₄ z-scores against row/column shuffles lie in [−3, +4.3] with no prime/composite pattern (deviations: the Baer and unital-type sets at q = 9, and also the prime p = 19, frame 0, z = +3.0).
+  - ROUTE TO PROOF: no.
+- **Why it stopped:** no object of intermediate size: the hypothesis lives on a solvable subgroup (dense there, sum-product territory, W30-sumproduct), and its PGL(2,p) extension (conics) is unconstrained beyond third moments.
+- **Untried variants:** F₄ (6-point conics through A, B) as a target statistic with a proof that cap C forces an excess or deficit (needs a 4th-moment input not given by lines); three-centre compositions φ_{CA}φ_{BC}φ_{AB}; row-only approximate stabilisers computed numerically; the multi-valued-σ (centre-window) version of the Baer-frame proposition combined with W31-directions.
+
+### W32-vosper-critical — Inverse sumset theorems in Z_p (CD, Vosper, Freiman 2.4, Kneser) on (1..C)-sets
+- **Wave / dir:** wave 32, `2026-12-12_wave32_vosper_critical/` (memo.md, review.md; adversarially reviewed, required edits applied; scripts/plane.py, sets.py, find_sets.py, find_more.py, levelsets.py, run_levelsets.py, q27_check.py; out/)
+- **Direction:** NO (lower bound) / barrier
+- **Method & exact parameters:** affine tomography of S on parallel classes and pencils, and the search for near-critical pairs. Lemma F: Fourier slice decoupling, so projections are independent over R; the third-class convolution appears for product grids (the converse fails). Lemma R: representation ≤ R ⇒ |A+λB| ≥ |A||B|/R, and near-critical (excess k) ⇒ (|A|−R)(|B|−R) ≤ R(R+k−1). Lemma N: c concurrent lines, c exceptional lines, every q. Prop. K: the q = 27 two-graph {(x, ±x³)} (53 affine points plus one added ideal point; loads {1,2,3,4}). Census of all affine level sets of pencil loads over all (Q, L0): 17 sets over 11 orders (local search at q = 7..31 including 9, 27; Baer, Hermitian, two-graph; repo witnesses p41_K5, p59_K7), each against one random set of equal size; subgroup-coset count at q = 27. 1 core, nice 19, < 6 CPU-min.
+- **Outcome:**
+  - SOLID: Lemmas F, R, N (standard / folklore). Lemma R applies only to sumsets realised point by point in S: near-critical pairs there have min ≤ C + √(C(C+k−1)) ≤ 2C + (k−1)/2 (≈ 2C for bounded k, ≈ 2.4C for Freiman-2.4 excess). That this bounded scale is characteristic-blind is HEURISTIC (W19 Lemma LE proves it only up to 6 literals at cap 4). That level sets of pencil loads cannot be near-critical ("(V) cannot come from the loads") is HEURISTIC.
+  - SOLID: Prop. K, a per-class refinement of W30-sumproduct (which already has H + H = H and the two-graph (1..4)-set): the {load ≥ 3} level sets are the index-3 subgroups H_m = Im(x³ ∓ mx), and {load = 4} = H_m ∖ {0} (|U+U| = 9 < 15). At primes the exact mechanism is impossible (additive maps are linear).
+  - DATA: at primes the all-size AP (Vosper-critical) level-set counts are at the random level (set/random 0.82–1.10 for local-search sets, 0.47 and 0.75 for the repo witnesses); #crit ≥ 5 sits above random for q = 13, 19 and p = 41 (228/141, 138/122, 10/2), with one control per set and no significance claimed. At q = 27 the two-graph has exactly 26 order-9 coset level sets; generic local-search (1..7)-sets at q = 27 and random sets have 0.
+  - The premise "third class = convolution" is refuted as stated; "bounded loads force criticality" is not observed above the random level at finite p and is equivalent to NO asymptotically. ROUTE TO PROOF: no.
+- **Why it stopped:** barrier. Bounded loads imply expansion for sumsets realised in S, and blocking implies covering; neither produces small sumsets except at scale O(C), so Vosper, 2.4, Serra–Zémor, Grynkiewicz and Candela–Serra–Spiegel get no input. The Kneser structure at 3^r belongs to the algebraic construction. This is the additive-combinatorics restatement of W30-sumproduct's barrier (Theorem F / Barrier F-energy).
+- **Untried variants:** criticality of level sets under Möbius-invariant notions (projective APs / cross-ratio orbits on PG(1,p)) rather than affine charts; restricted sumsets along the bipartite graph S with the joint constraint over all p − 1 dilations (a Kakeya/direction-type count, close to W31-directions); the census at q = 243 and on more repo witnesses (p ≥ 101) with several random controls.
+
+### W32-polychromatic — Polychromatic / cover-decomposition numbers and discrepancy of the line hypergraph
+- **Wave / dir:** wave 32, `2026-12-12_wave32_polychromatic/` (memo.md, review.md; adversarially reviewed, required edits applied; scripts/poly.py, singer_part.py, frob_part.py, pc_bounds.py, balanced.py; poly_q*.json, singer_part_*.json, logs)
+- **Direction:** NO (lower bound) via cover-decomposition / discrepancy; literature; data
+- **Method & exact parameters:** read Bollobás–Pritchard–Rothvoss–Scott, "Cover-decomposition and polychromatic numbers", arXiv:1009.6144v3 (SIAM J. Discrete Math. 27, 2013; the arXiv ID in the original brief was wrong), and extracted exact statements; exact reformulations of c (sparse linear discrepancy D((C+1)/2) ≤ (C−1)/2; C-bounded pencil cover; partition into cap-C sets, cpart); Theorem 1: pc(PG(2,p)) ≤ ⌊N/⌈3(p+1)/2⌉⌋ (Blokhuis + Jamison), pc(PG(2,r²)) = r²−r+1 (Baer + Bruen); CP-SAT (1 worker, 30–300 s/call) for c, pc, pc_C, cpart at q = 2, 3, 4, 5, 7, 8; Singer-subgroup-invariant partitions q = 7 (d = 3, 19), q = 9 (d = 13); Frobenius-invariant searches q = 8, 27; random balanced colourings q = 7..41. About 50 CPU-minutes.
+- **Outcome:**
+  - BPRS implies only pc(Π) ≥ (q+1)/(ln q + O(ln ln q)) for all planes (for PG(2,p), pc ≥ (1/3 − o(1))p is already known, BMPS06 via W30-lit-typeset) and cap-O(log q) partitions (= known random bound); its tightness examples are not planes.
+  - Theorem 1 (SOLID): pc is prime-sensitive (≤ ~2p/3 at primes vs q−√q+1 at squares) but only at |S| ≈ 1.5p. The Blokhuis count is already in W30-lit-typeset (3); new here are the line-containing case (Jamison) and pc(PG(2,7)) = 4.
+  - DATA: cpart = 3, 3, 3, 4, 4, (4 or 5), 4 for q = 2, 3, 4, 5, 7, 8, 9 (q = 7: 3 cosets of the order-19 Singer subgroup; q = 9: 7 Baer subplanes; poly_q7.json's "cpart": 5 is stale); c = cpart for q = 2, 3, 4, 5, 7, 9; q = 8: c = 4, no Frobenius-invariant cap-4 partition with 3 or 4 classes, cap-4 partitions UNKNOWN (also in independent review runs). pc = 1, 2, 3, 3, 4, ≥ 5, 7 for q = 2, 3, 4, 5, 7, 8, 9 (proved for q ≤ 7 by Theorem 1 + witness). This computes the W30-lit-typeset untried variant k_C(q) = pc_C for q = 7, 8, 9 (pc_4 = 4 at q = 7 and 7 at q = 9; q = 8 only bounds: pc_4 ≥ 3, pc_5 ≥ 5). Review: at p = 11 the 7 cosets of the order-19 Singer subgroup are not blocking; at p = 13 the 3 cosets of the order-61 subgroup give cpart(13) ≤ 7.
+  - Recaps of earlier repo results: R1 (W26-meta-spencer), Prop. 5 parametric blindness (BARRIERS row 29, W26-meta-spencer), Prop. 6(a) second moment c ≥ 4 (row 29), Prop. 6(c) vacuous LP (row 15). Prop. 6(b) (determinant/volume) heuristic. Prop. 7 scale mismatch: items (1)–(4) solid (prime-only size theorems sit at (t+½)p, objects built from a cap-C set have size ≥ 2tp); the conclusion "a contradiction can come only from such a T" is heuristic. Needed input (I_C) is equivalent to the conclusion for t = 1.
+  - ROUTE TO PROOF: no.
+- **Why it stopped:** barrier (parametric blindness + scale mismatch); same missing step as wave 30 ("bounded loads ⇒ intermediate-scale structure").
+- **Untried variants:** cpart(PG(2,p)) vs c(PG(2,p)) for p = 11, 13 by other means than Singer subgroups; pc(PG(2,27)) ≥ 19 via F₃-linear blocking sets; whether the repo's one-orbit Singer witnesses are single cosets (then cpart ≤ 8 at p = 461); certified (DRAT) versions of the q = 8 cap-4 partition verdicts; k_C(q) at q = 11, 13.
+
+### W32-target-cap4 — "No cap-4 blocking set in PG(2,p), p ≥ 13": general-p skeleton, reach of the paper's lemmas, Lemma T*, Cor T* as LP cuts at q = 17, 19 (with deepening)
+- **Wave / dir:** wave 32, `2026-12-12_wave32_target_cap4/` (memo.md, review.md; deepen.md, review_deepen.md; adversarially reviewed, required edits applied; scripts/skeleton.py, lemma_test.py, lemmaT_test.py, clean_count.py, jspec.py; deepen_scripts/tstar_lp.py, tstar_cert.py, cube_counts.py, clean_lp.py; review_deepen_scripts/)
+- **Direction:** NO (lower bound): reduction analysis + partial lemma + pipeline cut
+- **Method & exact parameters:**
+  - General-q version of the paper's Sec. 2 skeleton (moment window, D = t2+t3 identity, per-point identities 3v4 = s−1−v2−2v3, 3v1 = q+4−δ−2v2−v3, cases (k,s)); recomputes the 37 cases at q = 13; 44/65/107/334 cases at p = 17/37/101/1009. Applicability map of Lemmas P, Δ, T and Ball-on-U for p up to 1009.
+  - Prop 2.1: (Δ) is implied by the blocking + cap-4 conditions when (q+1−w)⌊2e/3⌋ ≤ e(e−1).
+  - Lemma T* = paper Lemma T with 3f ≤ p−2 relaxed to f ≤ p−2 (same proof; algebraic centres η_Q ≡ 0; ℓ ∩ S ≠ ∅); Cor T*: ≤ (p+2f)/3 cube directions per line (trivial for n ≤ f).
+  - Tests of P, Δ, T* on cap-4 sets at p = 7, 11 and q = 8, 9, 16, 27; clean-point count (T* vs mod-3 lower bound) for p ≤ 2003; 4-line j-invariant spectra. Under 5 CPU-minutes.
+  - Deepening: Cor T* as cuts in the level-one type LP of results/counting on every (k,s,t4) open in final_status_p17/p19 (328 + 393 spectra): clean types on tangents/4-lines (s ≡ p+1 mod 3), single-defect types on 2-/3-lines (other residues); ρ = LP max of cut left side / bound; exact Farkas certificates for removals. Cube directions per line vs bound on q = 9 s = 19, p = 7 (4 sets), Klein p = 11, p = 13 near-misses (s = 28, 29), local-search near-misses p = 17 s = 36, p = 19 s = 41. LP min of clean points at s ≡ p+1. About 10 CPU-minutes. Review of the deepening re-ran all s ≡ p+1 spectra with an independent LP.
+- **Outcome:**
+  - SOLID: skeleton (restates repo material); Prop 2.1 (Δ has no content beyond the counting bound inside the W1-A03-T1 window for p ≥ 31; independent scan: empty for 31 ≤ p ≤ 1019; known in substance as the 2/3 barrier, W16-nearcube); Lemma T*, Cor T* (an immediate relaxation of the paper's Lemma T: the hypothesis 3f ≤ p−2 is unused in its proof; in characteristic 3 the proof fails for every f).
+  - DATA (repeat/extension of W19-charfilter-data for P, Δ): P and Δ hold on all char-2/char-3 sets (q = 27 54-set: 287 Δ-lines, max ratio 0.69). Among P, Δ, T* only T* is violated in char 3: at q = 9 by the unital (an exact (1,4)-set, nothing new over W19) and by the s = 19 = 2q+1 set (6 > 5 cube directions on a tangent; spectrum t1 = 40, t2 = 27, t4 = 24, D = 3q, window centre; not an exact (1,4)-set: the first char-3 failure of a repo lemma on such a set). T* holds at p = 7, 11, q = 8, 16 and is not exercised at q = 27 (≤ 1 cube direction per line), so W19's untried variant "q = 27 sets near s ≈ 44" stays open.
+  - Clean-point counting with Cor T* + mod-3 identity excludes only sizes outside the T1 window (weaker than W1-A03-T1): a contradiction needs D < 8p/9 (D < p without centres), but D ≥ p−1, and D ≈ 3p at the centre, where the mod-3 identities do not force any clean point. T* itself is a non-vacuous constraint at the centre.
+  - Core(p) = A03 on the whole T1 window (≈ 4√p sizes; 128 at p = 1009, not the 64 upper sizes printed in skeleton.txt); hand-generalisable part of the q = 13 proof = window ends only.
+  - Deepening, DATA: for s ≡ p+1 the Cor T* cut gives zero gain: 0/91 (p = 17) and 0/122 (p = 19) open spectra removed, ρ ≤ 0.76 and ≤ 0.62, ≈ 0.45 at the centre (confirmed by independent code; redundancy shown for the level-one LP only). Other residues, lower window end, paper's own Lemma T range (f = 4): p = 17 10-31 loses t4 ∈ {60, 61}, p = 19 11-34 loses t4 = 85 (new; 9-31/61 and 11-34/86 were already removed by the paper's Thm poly(c)); EXACT rational certificates checked with two independent row builders; no (k,s) case closed. Net gain 3 of 721 spectra, none at the centre.
+  - Deepening, cube counts: max n/bound 0.80 at primes (Klein, p = 11), ≤ 0.29 near the centre at p = 13 (near-miss sets), 0 on the p = 17/19 local-search sets (uninformative: 18–31 bad lines); q = 9 s = 19 has 1.20 (all 6 clean points aligned on one tangent). The level-one LP allows 0 clean points at the centre (minimum over t4 per (k,s) case) in all open cases but 9-36 at p = 17 (10); single spectra force up to 27, irrelevant to Cor T*.
+  - HEURISTIC (downgraded in review_deepen.md): in the level-one LP (ρ ≈ 0.45) and on all available prime data T* is far from tight at the centre; there is no proof of Θ(p) slack.
+  - ROUTE TO PROOF: no.
+- **Why it stopped:** at the window centre D ≈ 3p, so the mod-3 identities force neither clean off-S points nor low-excess lines (needed by Δ), and every prime-sensitive lemma available acts through such objects. Cor T* is redundant as an LP cut for s ≡ p+1 at q = 17, 19, and T* is far from tight at the centre at primes (heuristic: LP and near-miss data only); T* constrains aligned clean points, which only the char-3 alignment at q = 9 produces. Forcing them would be a "bounded loads ⇒ intermediate-scale structure" theorem (waves 30–31).
+- **Untried variants:** level-2 LP (verify_l2 types) with the T* cut at the lower end s ≈ 2p − 3 (where ρ > 1); T-cut combined with the Thm poly Δ/P rows in one LP at the lower window end; T2 centre-incidence rows with S-types (needs line-local data, not linear at type level); a "forced clean points" structure statement at the centre (a near-(1,4)-set has a line with ≥ (5/9+ε)p clean points), tested on q = 9, 27 data; versions of T* for near-cube directions with a bounded number of defect lines (a weighted T for points with exactly 2 defect lines; no polynomial identity known); q = 27 sets near s ≈ 44 that exercise T* (W19 untried variant).
+
 ## 3. Computations and data (diagnostics, datasets, heuristic models)
 
 ### W1-A03-pclosed — Experimental p-closedness of cap-4 foliations
@@ -2457,6 +2547,30 @@ Deduplication: the 180 entries come from four extraction passes over waves 1–2
   - Run 10-31 (≈ 4·10³ core-hours) as the engineering test (carried over from W10-q17).
   - (sym1719, carried over from W10-q17: not recommended here, since it does not change the cost or advance #1159.)
 
+### W32-classify-small — Data-driven classification of small minimal (1..C)-sets, search for a prime-only law
+- **Wave / dir:** wave 32, `2026-12-12_wave32_classify_small/` (memo.md, review.md; adversarially reviewed, required edits applied; scripts/geo.py, classify.py, sample.py, invariants.py, analyse.py, summarise.py, stabs.py; out/all_invariants.jsonl, out/stabs.txt)
+- **Direction:** data (search for a law true at primes and false at q = 9, aimed at NO)
+- **Method & exact parameters:**
+  - Frame-normalised isomorph rejection with CaDiCaL 1.9.5 (pysat), minimality encoded through tangent indicators; q = 7, C = 4, |S| ≤ 13 run to UNSAT (solver verdict, no DRAT); q = 9, K = 13 and q = 11, C = 4, K = 21 runs killed.
+  - Random-phase SAT sampling with |S| ≥ k_min, plus greedy minimalisation of the W16 local-search cap-5 sets at p = 13 and 17.
+  - Invariants: load spectrum, tangents per point, PΓL stabiliser via frames, Hilbert function d ≤ 6, max points on a non-degenerate conic (q ≤ 13).
+  - About 40 CPU-min. The review recomputed stabilisers, isomorphisms and Hilbert ranks with independent code (about 10 CPU-min).
+- **Outcome:**
+  - Exhaustive (solver verdict, no DRAT): q = 7, C = 4, |S| ≤ 13 has exactly 2 classes, a 12-point Hesse set (stab 216) and a 13-point set (stab 24). The 12-point case is known (Cameron's classification of 12-point blocking sets of PG(2,7); the sporadic set is the dual-Hesse S12 of W3-ratio12 / wave 8); at most the 13-point stab-24 class under the cap-4 filter may be new (not checked against small-p blocking-set censuses).
+  - Sampled: 435 minimal sets (q = 9: C4 37, C5 18; p = 11: C5 30; p = 13: C5 236; p = 17: C5 114) plus Klein (p = 11, stab 168).
+  - The 28 W16 21-point p = 13 sets are one Hesse class (stab 216, 6 tangents per point; all 28 verified in review, the scripts computed 2 representatives).
+  - q = 9 C4 classes: 18 (two, stab 8/16), 19 (stab 36), 20 (16), 22 (two: stab 2, and stab 12 with spectrum (30, 27, 0, 34)), 28 (non-classical unital: stab 216, h(4) = 15, so on no quartic, not the Hermitian unital). Baer only at |S| ≤ 13 (Bruen).
+  - Window-centre stabilisers at primes (computed in review): 18 sets at p = 11, 13, 17 (sizes 26–46), all trivial.
+  - Laws tested: tangent law at |S| = 3(p+1)/2 observed in two classes (expected from Blokhuis-type equality; attribution not checked); Hilbert genericity refuted at p = 13 (3 sets of size ≥ 2p: 28, 28, 30; two more of size 25 lie below the hypothesis), separates q = 9 only for C = 4, and cannot give NO since random sets are generic; mod-p tangent/spectrum residues: no pattern; stabiliser dichotomy separates only at C = 4 (subfield/unital, like Hilbert genericity), not a lever; conic richness: no separation.
+  - Conjecture D (small and symmetric, or generic) recorded; even proved, it reduces to the wave-30 barrier (repeats W30-dichotomy in substance).
+  - Failures: the p = 11 cap-4 classification was not obtained (the frame-forced K = 21 run and the k_min sampler gave no model in about 5 + 6 CPU-min). ROUTE TO PROOF: no.
+- **Why it stopped:** every invariant that separates q = 9 from primes does so only at C = 4 through subfield/unital structure and is satisfied by random sets at primes; at C = 5 nothing separates; Conjecture D restates the "bounded loads ⇒ structure" barrier (W30-dichotomy).
+- **Untried variants:**
+  - p = 11 cap-4 classification by cube-and-conquer on the (s, t₄) cases of ENCODING.md §11 with isomorph blocking.
+  - Exhaustive p = 13 cap-5 for |S| ≤ 24.
+  - q = 27 comparison (GF(27) not implemented here).
+  - Energy and closure depth per class (wave 30 says random-level).
+
 ## 4. Literature and novelty
 
 ### W10-status — Status and novelty audit of #1159 and of the repo's claims
@@ -2548,7 +2662,7 @@ Deduplication: the 180 entries come from four extraction passes over waves 1–2
   (6) Erdős–Lovász/Kahn line, few-intersection-number and semiarc papers: no bearing. Non-Desarguesian planes: no arXiv result on bounded caps.
   (7) Reviewed (adversarial, review.md); required edits E1–E6 applied. The Nie overstatements (BARRIERS_INDEX row "Random-deletion design version", TRIED_LOG W1-E02-alon32) and the PRIOR_ART Nie entry were corrected in the wave-30 bookkeeping.
 - **Why it stopped:** finished; journal hosts (Kahn 1994, Alon remark191/sum280, Green's list, BMPS06, Csima–Füredi, ISW91) not reachable.
-- **Untried variants:** read Kahn 1994 and BMPS06 (cap of their disjoint blocking sets) through a library copy; the partition number with a cap constraint, k_C(q) = max number of disjoint (1..C)-sets, at q = 7, 8, 9, 11, 13 (prime vs square); a multi-pencil (joint) uncertainty statement that uses that g_d come from one 0/1 set; check remark191 Conj. 3.2 wording against PRC-V Conj. 4.7; ask the Budapest group whether a conditional NO is known (external contact, needs the owner's OK).
+- **Untried variants:** read Kahn 1994 and BMPS06 (cap of their disjoint blocking sets) through a library copy; the partition number with a cap constraint, k_C(q) = max number of disjoint (1..C)-sets, at q = 7, 8, 9, 11, 13 (prime vs square) (later: W32-polychromatic computed pc_C for q = 7, 9 and bounds at q = 8; q = 11, 13 open); a multi-pencil (joint) uncertainty statement that uses that g_d come from one 0/1 set; check remark191 Conj. 3.2 wording against PRC-V Conj. 4.7; ask the Budapest group whether a conditional NO is known (external contact, needs the owner's OK).
 
 ## 5. Tooling
 
@@ -2674,7 +2788,7 @@ The most promising untried variants and combinations across entries. Each bullet
 19. **Certify cheap uncertified UNSATs**: PG(2,7) typed sets, signed types at q = 7, the 12 cubic-seeded UNSATs at p = 13, the G48 uniqueness at p = 41, the 444 q = 17/19 DRAT proofs (archive). Refs: W14-tangents-A22sat, W13-signedsat, W1-A02-green68, W22A-p41-stabiliser, W10-q17. Cost: low. Barrier: none.
 20. **Violation-floor measurement**: long cap-5/6 local search (not invariant) at p ≤ 400, tracking whether the minimum number of violated lines stays ≤ αp with α < 1 (amplification signal). Refs: W12-kahn, W2-amplif, W1-B03-absorb. Cost: low–medium. Barrier: local-search floor is algorithmic, not evidence.
 21. **Better counting models**: a second moment, a model quotiented by the normaliser T/K_r, a correlated kr model, calibration at 37 ≤ p ≤ 100; then refit growth with all data up to 397. Refs: W22C-models, W22C-calibration, W24-kcensus-firstmoment, W25-kr3-iid-model, W22B-growth-fit. Cost: low–medium. Barrier: heuristic only, never a proof.
-22. **Mixed ring+order definable sets** ({x² mod p compared with y} and similar), outside both A01 and the o-minimal barrier. Refs: W1-A01-defin, W2-nondef, W3-bohr. Cost: medium. Barrier: likely Bohr/band-type forcing (W3-bohr) if the order part is low-complexity.
+22. **Mixed ring+order definable sets** ({x² mod p compared with y} and similar), outside both A01 and the o-minimal barrier. Refs: W1-A01-defin, W2-nondef, W3-bohr. Cost: medium. Barrier: likely Bohr/band-type forcing (W3-bohr) if the order part is low-complexity. (Later: W32-program-search settles it for clauses that contain a sparse ring atom, by containment + AGY; band / Bohr order-sparse atoms remain open.)
 23. **Rigorous deletion step for cubic-image unions** (c ≤ (2.41+o(1)) ln q in prime planes) and the matching lower bound for unions of iid collineation images. Refs: W1-B05-nibble, W2-pencil, W2-bulk. Cost: medium. Barrier: stays at Θ(log q) by construction (e·ln q barrier); improves constants only.
 24. **Seeded local search from structured objects**: the 195-point curve φ*(D) at p = 41, small-h Singer orbit unions at p = 23–67, the 75-point singer:3:1 set at p = 31, as seeds at nearby primes. Refs: W22A-p41-curves, W1-A16-singer, W15-growth-witnesses. Cost: low. Barrier: fixed-size seeds fail from p ≳ 66 (W22A-transplant); useful only as starting points.
 25. **Read the missing literature** (Illés–Pisinger 2001 / DIKU TR 97-13, Béres–Illés 1993 tables, Gács–Szőnyi 2008, Green's Problem 68 text, Storme–Van Maldeghem 1994): needs PDFs supplied by the user or a library. Refs: W10-status, W22D-novelty, W25-lit, W11-green68, W13-kestenband, W15-sq-witnesses. Cost: low. Barrier: none; decides novelty of every upper bound in the repo.
