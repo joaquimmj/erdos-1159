@@ -1,0 +1,13 @@
+baer9: q=9 s=13 C=4 | line-sum identity True | pencil identity True | max Vinh ratio 0.350 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 0.600 at (m,j,|A|,|A+A|)=(0, 4, 3, 3)
+herm9: q=9 s=28 C=4 | line-sum identity True | pencil identity True | max Vinh ratio 0.462 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 1.286 at (m,j,|A|,|A+A|)=(0, 1, 4, 9)
+tg27: q=27 s=54 C=4 | line-sum identity True | pencil identity True | max Vinh ratio 0.364 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 0.600 at (m,j,|A|,|A+A|)=(1, 4, 8, 9)
+p37singer: q=37 s=84 C=5 | line-sum identity True | pencil identity True | max Vinh ratio 0.481 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 1.000 at (m,j,|A|,|A+A|)=(6, 4, 2, 3)
+p79singer: q=79 s=301 C=6 | line-sum identity True | pencil identity True | max Vinh ratio 0.659 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 1.000 at (m,j,|A|,|A+A|)=(8, 3, 2, 3)
+p23: q=23 s=56 C=5 | line-sum identity True | pencil identity True | max Vinh ratio 0.473 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 1.000 at (m,j,|A|,|A+A|)=(2, 5, 2, 3)
+p29: q=29 s=78 C=5 | line-sum identity True | pencil identity True | max Vinh ratio 0.453 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 1.000 at (m,j,|A|,|A+A|)=(1, 4, 2, 3)
+p41: q=41 s=99 C=5 | line-sum identity True | pencil identity True | max Vinh ratio 0.455 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 1.051 at (m,j,|A|,|A+A|)=(4, 1, 20, 41)
+p43klein: q=43 s=101 C=5 | line-sum identity True | pencil identity True | max Vinh ratio 0.557 (<=1) | Lemma G/CS on half of S True | min doubling |A+A|/(2|A|-1) over affine pencils 1.103 at (m,j,|A|,|A+A|)=(6, 1, 20, 43)
+Lemma G test q=9 (baer+random sets): configurations tested 314, violations 0, max (lower bound / actual) 0.592
+Lemma G test q=27 (twograph+random sets): configurations tested 365, violations 0, max (lower bound / actual) 0.610
+Lemma G test q=31 (rand+random sets): configurations tested 339, violations 0, max (lower bound / actual) 0.618
+Lemma G test q=37 (rand+random sets): configurations tested 340, violations 0, max (lower bound / actual) 0.619

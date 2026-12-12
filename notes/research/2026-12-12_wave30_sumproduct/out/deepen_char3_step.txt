@@ -1,0 +1,3 @@
+H+H=H: True; |H| = 27; max points of H on a line (affine part) = 3; segments through 0 lie on 3-point lines: True; E(H) = 19683 = |H|^3: True
+step (i): |A cap H| = 27 >= |H|/f(1) = 27 and <= C|H|/ell = 3*27/3 = 27 -> ell <= C f is 3 <= 3: no contradiction.
+In char ell > C the same count gives ell <= C f(K), false for f(K) < ell/C: this is the only place ell enters.

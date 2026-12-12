@@ -1,0 +1,8 @@
+q=23 C=5 s=56 outside=497 profiles=41 median class=7 max class=35 q^((C-2)/2)=110 q^(2-(C-2)/2)=4.8
+q=29 C=5 s=78 outside=793 profiles=41 median class=13 max class=78 q^((C-2)/2)=156 q^(2-(C-2)/2)=5.4
+q=41 C=5 s=99 outside=1624 profiles=33 median class=48 max class=144 q^((C-2)/2)=263 q^(2-(C-2)/2)=6.4
+q=53 C=6 s=168 outside=2695 profiles=126 median class=21 max class=42 q^((C-2)/2)=2809 q^(2-(C-2)/2)=1.0
+q=101 C=7 s=327 outside=9976 profiles=191 median class=60 max class=60 q^((C-2)/2)=102519 q^(2-(C-2)/2)=0.1
+q=139 C=7 s=453 outside=19008 profiles=109 median class=216 max class=216 q^((C-2)/2)=227791 q^(2-(C-2)/2)=0.1
+q=27 C=4 s=54 outside=703 profiles=4 median class=39 max class=624 q^((C-2)/2)=27 q^(2-(C-2)/2)=27.0
+q=243 C=4 s=486 outside=58807 profiles=4 median class=363 max class=58080 q^((C-2)/2)=243 q^(2-(C-2)/2)=243.0

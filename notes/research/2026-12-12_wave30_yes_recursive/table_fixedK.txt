@@ -1,0 +1,36 @@
+K=6  mean uncovered fraction (3 fill seeds)
+family                113      211      331      503      701      997   slope d(frac)/d(ln p)
+dgraph:3           0.0782   0.1027   0.1229   0.1422   0.1574   0.1772   +0.0452
+mono:sqrt(p),3     0.0757   0.1030   0.1142   0.1403   0.1574   0.1754   +0.0457
+polar:3            0.1166   0.1213   0.1234   0.1256   0.1248   0.1245   +0.0037
+polar:4            0.0758   0.0970   0.1156   0.1343   0.1493   0.1672   +0.0421
+rand:fill          0.0798   0.1020   0.1223   0.1413   0.1574   0.1757   +0.0442
+tern:r=round(log3(6p))   0.0738   0.1000   0.1233   0.1433   0.1584   0.1809   +0.0488
+terntheta:r=round(log3(6p))   0.0746   0.0987   0.1232   0.1445   0.1594   0.1810   +0.0490
+
+K=8  mean uncovered fraction (3 fill seeds)
+family                113      211      331      503      701      997   slope d(frac)/d(ln p)
+dgraph:3           0.0191   0.0287   0.0365   0.0449   0.0512   0.0590   +0.0184
+mono:sqrt(p),3     0.0170   0.0289   0.0349   0.0421   0.0507   0.0588   +0.0187
+polar:3            0.0385   0.0508   0.0599   0.0680   0.0738   0.0798   +0.0191
+polar:4            0.0526   0.0603   0.0612   0.0623   0.0624   0.0621   +0.0040
+rand:fill          0.0190   0.0294   0.0362   0.0439   0.0509   0.0588   +0.0180
+tern:r=round(log3(6p))   0.0154   0.0256   0.0345   0.0439   0.0503   0.0606   +0.0206
+terntheta:r=round(log3(6p))   0.0162   0.0244   0.0353   0.0444   0.0502   0.0610   +0.0206
+
+log-log slope of the fixed-K uncovered fraction (needed for a bounded-cap family: <= -2)
+  K=6 dgraph:3                       +0.373
+  K=6 mono:sqrt(p),3                 +0.383
+  K=6 polar:3                        +0.031
+  K=6 polar:4                        +0.364
+  K=6 rand:fill                      +0.364
+  K=6 tern:r=round(log3(6p))         +0.407
+  K=6 terntheta:r=round(log3(6p))    +0.408
+  K=8 dgraph:3                       +0.516
+  K=8 mono:sqrt(p),3                 +0.550
+  K=8 polar:3                        +0.333
+  K=8 polar:4                        +0.069
+  K=8 rand:fill                      +0.508
+  K=8 tern:r=round(log3(6p))         +0.620
+  K=8 terntheta:r=round(log3(6p))    +0.612
+repo records (cap 7 @197, 8 @461, 9 @1229):  K ~ 1.26 + 1.09 ln p

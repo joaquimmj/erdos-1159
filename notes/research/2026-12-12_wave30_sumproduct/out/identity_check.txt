@@ -1,0 +1,4 @@
+q=27 line (0, 0, 1) |A|=53  E(A)=43421  identity RHS=43421.000
+q=27 line (1, 2, 1) |A|=50  E(A)=12866  identity RHS=12866.000
+q=13 line (0, 0, 1) |A|=28  E(A)=4584  identity RHS=4584.000
+q=13 line (3, 5, 1) |A|=28  E(A)=4680  identity RHS=4680.000

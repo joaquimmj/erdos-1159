@@ -1,0 +1,72 @@
+rand:fill p=113 K=6 seed=1 size0=1 cap0=1 uncovered0=12769 dels=0 adds=290 size=291 cap=6 uncovered=1022 fracunc=7.933e-02
+rand:fill p=113 K=6 seed=2 size0=1 cap0=1 uncovered0=12769 dels=0 adds=286 size=287 cap=6 uncovered=1038 fracunc=8.057e-02
+rand:fill p=113 K=6 seed=3 size0=1 cap0=1 uncovered0=12769 dels=0 adds=288 size=289 cap=6 uncovered=1026 fracunc=7.964e-02
+rand:fill p=113 K=8 seed=1 size0=1 cap0=1 uncovered0=12769 dels=0 adds=450 size=451 cap=8 uncovered=224 fracunc=1.739e-02
+rand:fill p=113 K=8 seed=2 size0=1 cap0=1 uncovered0=12769 dels=0 adds=439 size=440 cap=8 uncovered=260 fracunc=2.018e-02
+rand:fill p=113 K=8 seed=3 size0=1 cap0=1 uncovered0=12769 dels=0 adds=440 size=441 cap=8 uncovered=251 fracunc=1.948e-02
+rand:fill p=211 K=6 seed=1 size0=1 cap0=1 uncovered0=44521 dels=0 adds=487 size=488 cap=6 uncovered=4525 fracunc=1.012e-01
+rand:fill p=211 K=6 seed=2 size0=1 cap0=1 uncovered0=44521 dels=0 adds=489 size=490 cap=6 uncovered=4558 fracunc=1.019e-01
+rand:fill p=211 K=6 seed=3 size0=1 cap0=1 uncovered0=44521 dels=0 adds=485 size=486 cap=6 uncovered=4606 fracunc=1.030e-01
+rand:fill p=211 K=8 seed=1 size0=1 cap0=1 uncovered0=44521 dels=0 adds=751 size=752 cap=8 uncovered=1327 fracunc=2.966e-02
+rand:fill p=211 K=8 seed=2 size0=1 cap0=1 uncovered0=44521 dels=0 adds=750 size=751 cap=8 uncovered=1318 fracunc=2.946e-02
+rand:fill p=211 K=8 seed=3 size0=1 cap0=1 uncovered0=44521 dels=0 adds=758 size=759 cap=8 uncovered=1307 fracunc=2.922e-02
+rand:fill p=331 K=6 seed=1 size0=1 cap0=1 uncovered0=109561 dels=0 adds=700 size=701 cap=6 uncovered=13384 fracunc=1.218e-01
+rand:fill p=331 K=6 seed=2 size0=1 cap0=1 uncovered0=109561 dels=0 adds=699 size=700 cap=6 uncovered=13419 fracunc=1.221e-01
+rand:fill p=331 K=6 seed=3 size0=1 cap0=1 uncovered0=109561 dels=0 adds=699 size=700 cap=6 uncovered=13504 fracunc=1.229e-01
+rand:fill p=331 K=8 seed=1 size0=1 cap0=1 uncovered0=109561 dels=0 adds=1112 size=1113 cap=8 uncovered=3972 fracunc=3.614e-02
+rand:fill p=331 K=8 seed=2 size0=1 cap0=1 uncovered0=109561 dels=0 adds=1115 size=1116 cap=8 uncovered=3952 fracunc=3.596e-02
+rand:fill p=331 K=8 seed=3 size0=1 cap0=1 uncovered0=109561 dels=0 adds=1106 size=1107 cap=8 uncovered=4005 fracunc=3.644e-02
+rand:fill p=503 K=6 seed=1 size0=1 cap0=1 uncovered0=253009 dels=0 adds=994 size=995 cap=6 uncovered=35737 fracunc=1.410e-01
+rand:fill p=503 K=6 seed=2 size0=1 cap0=1 uncovered0=253009 dels=0 adds=992 size=993 cap=6 uncovered=35806 fracunc=1.412e-01
+rand:fill p=503 K=6 seed=3 size0=1 cap0=1 uncovered0=253009 dels=0 adds=990 size=991 cap=6 uncovered=35924 fracunc=1.417e-01
+rand:fill p=503 K=8 seed=1 size0=1 cap0=1 uncovered0=253009 dels=0 adds=1590 size=1591 cap=8 uncovered=11026 fracunc=4.349e-02
+rand:fill p=503 K=8 seed=2 size0=1 cap0=1 uncovered0=253009 dels=0 adds=1585 size=1586 cap=8 uncovered=11077 fracunc=4.369e-02
+rand:fill p=503 K=8 seed=3 size0=1 cap0=1 uncovered0=253009 dels=0 adds=1580 size=1581 cap=8 uncovered=11269 fracunc=4.445e-02
+rand:fill p=701 K=6 seed=1 size0=1 cap0=1 uncovered0=491401 dels=0 adds=1308 size=1309 cap=6 uncovered=77045 fracunc=1.566e-01
+rand:fill p=701 K=6 seed=2 size0=1 cap0=1 uncovered0=491401 dels=0 adds=1306 size=1307 cap=6 uncovered=77091 fracunc=1.567e-01
+rand:fill p=701 K=6 seed=3 size0=1 cap0=1 uncovered0=491401 dels=0 adds=1297 size=1298 cap=6 uncovered=78211 fracunc=1.589e-01
+rand:fill p=701 K=8 seed=1 size0=1 cap0=1 uncovered0=491401 dels=0 adds=2097 size=2098 cap=8 uncovered=25226 fracunc=5.126e-02
+rand:fill p=701 K=8 seed=2 size0=1 cap0=1 uncovered0=491401 dels=0 adds=2102 size=2103 cap=8 uncovered=24805 fracunc=5.041e-02
+rand:fill p=701 K=8 seed=3 size0=1 cap0=1 uncovered0=491401 dels=0 adds=2095 size=2096 cap=8 uncovered=25097 fracunc=5.100e-02
+rand:fill p=997 K=6 seed=1 size0=1 cap0=1 uncovered0=994009 dels=0 adds=1748 size=1749 cap=6 uncovered=173770 fracunc=1.746e-01
+rand:fill p=997 K=6 seed=2 size0=1 cap0=1 uncovered0=994009 dels=0 adds=1743 size=1744 cap=6 uncovered=174681 fracunc=1.756e-01
+rand:fill p=997 K=6 seed=3 size0=1 cap0=1 uncovered0=994009 dels=0 adds=1732 size=1733 cap=6 uncovered=175993 fracunc=1.769e-01
+rand:fill p=997 K=8 seed=1 size0=1 cap0=1 uncovered0=994009 dels=0 adds=2835 size=2836 cap=8 uncovered=58552 fracunc=5.885e-02
+rand:fill p=997 K=8 seed=2 size0=1 cap0=1 uncovered0=994009 dels=0 adds=2839 size=2840 cap=8 uncovered=58319 fracunc=5.861e-02
+rand:fill p=997 K=8 seed=3 size0=1 cap0=1 uncovered0=994009 dels=0 adds=2835 size=2836 cap=8 uncovered=58569 fracunc=5.886e-02
+tern:6 p=113 size=362 cap=27 uncovered=147 fracunc=1.1410e-02 meanload=3.203 hist=147,1628,3024,3324,2612,986,583,306,102,57,68,9,14,17,2,1,1,0,0,1,0,0,0,0,0,0,0,1
+rand-same-size:6 p=113 size=359 cap=12 uncovered=516 fracunc=4.0053e-02 meanload=3.177 hist=516,1669,2739,2864,2333,1474,777,329,133,38,8,2,1
+terntheta:6 p=113 size=361 cap=19 uncovered=146 fracunc=1.1333e-02 meanload=3.194 hist=146,1576,3092,3372,2641,931,565,266,119,53,67,13,13,20,0,2,4,0,2,1
+rand-same-size:6 p=113 size=357 cap=11 uncovered=528 fracunc=4.0984e-02 meanload=3.159 hist=528,1696,2746,2851,2351,1443,773,319,131,34,8,3
+tern:7 p=113 size=1054 cap=33 uncovered=0 fracunc=0.0000e+00 meanload=9.327 hist=0,13,10,54,229,388,838,1717,2092,2252,1935,1135,737,532,281,212,160,84,67,54,24,16,13,10,11,4,5,1,2,1,3,0,2,1
+rand-same-size:7 p=113 size=1048 cap=22 uncovered=2 fracunc=1.5524e-04 meanload=9.274 hist=2,9,39,127,306,679,1043,1413,1710,1756,1611,1465,999,702,448,282,158,69,41,12,9,2,1
+terntheta:7 p=113 size=1060 cap=37 uncovered=0 fracunc=0.0000e+00 meanload=9.380 hist=0,8,8,26,256,348,829,1652,2059,2281,2023,1136,766,581,276,182,144,79,74,55,17,19,15,12,6,5,10,4,2,5,1,1,1,1,0,0,0,1
+rand-same-size:7 p=113 size=1051 cap=22 uncovered=2 fracunc=1.5524e-04 meanload=9.300 hist=2,8,40,121,305,668,1038,1398,1699,1765,1601,1472,1016,705,465,280,163,72,40,13,9,2,1
+tern:8 p=113 size=2964 cap=64 uncovered=0 fracunc=0.0000e+00 meanload=26.228 hist=0,0,0,0,2,0,0,2,0,1,3,3,5,15,9,30,46,69,129,208,322,477,729,1002,1321,1484,1561,1392,1142,784,588,383,271,196,150,117,85,85,51,50,25,27,18,17,12,14,12,11,6,6,6,5,1,2,3,3,1,1,0,0,0,0,0,0
+rand-same-size:8 p=113 size=3008 cap=45 uncovered=0 fracunc=0.0000e+00 meanload=26.617 hist=0,0,0,0,0,0,0,0,0,0,1,1,3,10,16,29,51,112,176,294,414,520,692,859,1007,1107,1092,1118,1103,967,841,660,561,407,311,185,135,90,52,29,19,10,4,4,1,2
+terntheta:8 p=113 size=2943 cap=72 uncovered=0 fracunc=0.0000e+00 meanload=26.042 hist=0,0,0,0,1,0,0,0,1,2,2,1,6,13,14,31,59,74,123,231,342,530,718,1059,1398,1541,1587,1426,1046,730,498,315,270,178,150,117,78,71,48,41,41,22,22,18,20,10,9,11,7,5,2,3,0,2,2,3,0,1,0,0,0,0,0,0
+rand-same-size:8 p=113 size=2994 cap=45 uncovered=0 fracunc=0.0000e+00 meanload=26.494 hist=0,0,0,0,0,0,0,0,0,0,1,1,5,9,19,29,57,121,177,317,414,558,704,874,1039,1093,1100,1129,1090,941,825,653,541,402,282,184,123,84,47,25,20,8,4,4,1,2
+tern:6 p=331 size=363 cap=19 uncovered=32545 fracunc=2.9615e-01 meanload=1.097 hist=32545,48751,18896,6388,2497,413,247,82,27,17,22,2,0,4,0,0,0,0,1,1
+rand-same-size:6 p=331 size=361 cap=8 uncovered=36760 fracunc=3.3451e-01 meanload=1.091 hist=36760,40491,21968,7937,2170,483,70,13,1
+terntheta:6 p=331 size=364 cap=19 uncovered=32487 fracunc=2.9562e-01 meanload=1.100 hist=32487,48606,19100,6340,2539,396,247,100,42,17,13,0,0,4,1,0,0,0,0,1
+rand-same-size:6 p=331 size=361 cap=8 uncovered=36760 fracunc=3.3451e-01 meanload=1.091 hist=36760,40491,21968,7937,2170,483,70,13,1
+tern:7 p=331 size=1089 cap=30 uncovered=1817 fracunc=1.6534e-02 meanload=3.290 hist=1817,12963,24243,27793,21312,10575,5812,2724,1180,618,456,144,83,98,15,20,15,4,4,10,1,2,2,0,0,1,0,0,0,0,1
+rand-same-size:7 p=331 size=1111 cap=13 uncovered=3847 fracunc=3.5007e-02 meanload=3.356 hist=3847,12565,21574,24493,20242,13609,7677,3613,1489,557,154,54,12,7
+terntheta:7 p=331 size=1091 cap=25 uncovered=1835 fracunc=1.6698e-02 meanload=3.296 hist=1835,12724,24256,27813,21540,10581,5691,2796,1172,662,403,145,78,101,31,23,16,5,4,6,3,1,5,0,1,1
+rand-same-size:7 p=331 size=1112 cap=13 uncovered=3837 fracunc=3.4916e-02 meanload=3.359 hist=3837,12529,21555,24483,20266,13623,7687,3629,1492,563,156,54,12,7
+tern:8 p=331 size=3238 cap=44 uncovered=0 fracunc=0.0000e+00 meanload=9.782 hist=0,55,100,381,1585,3066,6455,11552,15357,17396,16497,12220,8444,6045,3509,2373,1632,980,648,530,277,202,184,96,71,73,37,32,23,13,15,14,6,5,3,5,2,1,3,1,1,2,0,0,2
+rand-same-size:8 p=331 size=3259 cap=26 uncovered=5 fracunc=4.5499e-05 meanload=9.846 hist=5,45,276,859,2100,4395,7172,10367,12920,14194,13949,12425,10249,7743,5287,3398,2097,1175,625,307,176,72,34,16,3,2,2
+terntheta:8 p=331 size=3237 cap=53 uncovered=0 fracunc=0.0000e+00 meanload=9.779 hist=0,47,87,405,1545,3113,6418,11633,15169,17470,16659,12305,8540,5912,3414,2275,1655,944,657,538,295,227,181,104,66,70,33,37,22,18,13,12,5,5,1,1,3,6,0,3,1,0,1,0,0,0,0,1,0,1,0,0,0,1
+rand-same-size:8 p=331 size=3257 cap=26 uncovered=5 fracunc=4.5499e-05 meanload=9.840 hist=5,45,278,861,2108,4422,7178,10381,12934,14209,13943,12412,10236,7739,5265,3392,2090,1164,622,305,175,73,34,15,3,2,2
+tern:6 p=997 size=364 cap=10 uncovered=682516 fracunc=6.8594e-01 meanload=0.365 hist=682516,273321,30383,6444,2088,113,93,31,8,3,7
+rand-same-size:6 p=997 size=373 cap=6 uncovered=684136 fracunc=6.8757e-01 meanload=0.374 hist=684136,256755,47527,5957,590,38,4
+terntheta:6 p=997 size=364 cap=13 uncovered=682411 fracunc=6.8584e-01 meanload=0.365 hist=682411,273569,30214,6464,2090,131,73,36,6,3,9,0,0,1
+rand-same-size:6 p=997 size=373 cap=6 uncovered=684136 fracunc=6.8757e-01 meanload=0.374 hist=684136,256755,47527,5957,590,38,4
+tern:7 p=997 size=1093 cap=19 uncovered=306249 fracunc=3.0779e-01 meanload=1.096 hist=306249,417321,181858,61778,20057,4466,2076,702,257,92,106,15,8,14,4,0,1,0,1,2
+rand-same-size:7 p=997 size=1098 cap=9 uncovered=330207 fracunc=3.3186e-01 meanload=1.101 hist=330207,365033,200716,73369,20331,4351,862,124,13,1
+terntheta:7 p=997 size=1093 cap=19 uncovered=305786 fracunc=3.0732e-01 meanload=1.096 hist=305786,418262,181483,61688,20007,4500,2029,708,292,105,108,11,6,15,1,2,1,1,0,2
+rand-same-size:7 p=997 size=1098 cap=9 uncovered=330207 fracunc=3.3186e-01 meanload=1.101 hist=330207,365033,200716,73369,20331,4351,862,124,13,1
+tern:8 p=997 size=3274 cap=40 uncovered=21758 fracunc=2.1867e-02 meanload=3.284 hist=21758,118599,216598,244312,187961,103145,53591,25623,11381,5445,3292,1351,756,558,227,132,124,39,40,40,9,4,10,3,2,3,1,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+rand-same-size:8 p=997 size=3316 cap=15 uncovered=35769 fracunc=3.5948e-02 meanload=3.326 hist=35769,117883,198288,219888,182469,121481,67071,31879,13149,4942,1566,455,133,27,2,5
+terntheta:8 p=997 size=3273 cap=35 uncovered=21581 fracunc=2.1689e-02 meanload=3.283 hist=21581,118763,217060,244659,187509,102777,53397,25519,11556,5640,3342,1320,732,537,215,139,108,45,32,38,13,4,6,4,2,7,0,0,0,0,0,0,0,1,0,1
+rand-same-size:8 p=997 size=3314 cap=15 uncovered=35845 fracunc=3.6025e-02 meanload=3.324 hist=35845,118057,198419,219921,182440,121357,66936,31816,13114,4925,1556,454,133,27,2,5

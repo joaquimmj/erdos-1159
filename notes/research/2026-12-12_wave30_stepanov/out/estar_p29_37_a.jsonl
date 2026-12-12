@@ -1,0 +1,7 @@
+{"name": "hesse_p37_C5", "q": 37, "C": 5, "s": 93, "estar": 20, "e0": 25, "detail": {"11": [0, 0], "17": [0, 0], "18": [0, 0], "19": [0, 0], "20": [4, 4], "24": [87, 87]}, "estar_random": 24, "random_maxload": 9, "sec": 237.7}
+{"name": "hesse_sub_p31_C6", "q": 31, "C": 6, "s": 63, "estar": 9, "e0": 11, "detail": {"4": [0, 0], "7": [0, 0], "8": [0, 0], "9": [1, 1], "10": [12, 12]}, "estar_random": 10, "random_maxload": 8, "sec": 5.6}
+{"name": "icosa_p29_C6", "q": 29, "C": 6, "s": 51, "estar": 6, "e0": 7, "detail": {"2": [0, 0], "4": [0, 0], "5": [0, 0], "6": [6, 6]}, "estar_random": 7, "random_maxload": 7, "sec": 0.7}
+{"name": "klein_p29_C7", "q": 29, "C": 7, "s": 87, "estar": 9, "e0": 13, "detail": {"5": [0, 0], "8": [0, 0], "9": [1, 1], "10": [3, 3], "12": [13, 13]}, "estar_random": 13, "random_maxload": 9, "sec": 20.2}
+{"name": "octa_p29_C6", "q": 29, "C": 6, "s": 57, "estar": 8, "e0": 9, "detail": {"3": [0, 0], "5": [0, 0], "6": [0, 0], "7": [0, 0], "8": [4, 4]}, "estar_random": 9, "random_maxload": 7, "sec": 2.3}
+{"name": "octa_p31_C5", "q": 31, "C": 5, "s": 77, "estar": 17, "e0": 19, "detail": {"8": [0, 0], "13": [0, 0], "15": [0, 0], "16": [0, 0], "17": [3, 3], "18": [10, 10]}, "estar_random": 19, "random_maxload": 10, "sec": 50.9}
+{"name": "p29_C6_s66", "q": 29, "C": 6, "s": 66, "estar": 11, "e0": 11, "detail": {"10": [0, 0], "11": [6, 0]}, "estar_random": 11, "random_maxload": 7, "sec": 5.4}

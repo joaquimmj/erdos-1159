@@ -1,0 +1,9 @@
+mu=1.5: need odd k >= 5 (window centre has C ~ 2mu = 3), eps < 2.49e-02
+mu=2: need odd k >= 7 (window centre has C ~ 2mu = 4), eps < 9.16e-03
+mu=2.5: need odd k >= 7 (window centre has C ~ 2mu = 5), eps < 3.37e-03
+mu=3: need odd k >= 9 (window centre has C ~ 2mu = 6), eps < 1.24e-03
+mu=3.5: need odd k >= 11 (window centre has C ~ 2mu = 7), eps < 4.56e-04
+mu=4: need odd k >= 13 (window centre has C ~ 2mu = 8), eps < 1.68e-04
+mu=5: need odd k >= 17 (window centre has C ~ 2mu = 10), eps < 2.27e-05
+mu=6: need odd k >= 21 (window centre has C ~ 2mu = 12), eps < 3.07e-06
+mu=7: need odd k >= 23 (window centre has C ~ 2mu = 14), eps < 4.16e-07
