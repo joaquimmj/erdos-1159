@@ -119,3 +119,6 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Runs 48914447463 + 48938198124 + 48960238666 (y830, chunks 0..41, 42..83, 84..125), xccl 1.3: 39,100/39,100 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim; 0 duplicate item indices.
 - `accept.py 8 30 <logs> --drop d1or11d`: ACCEPTED, 17,000 of 56,100 dropped, 0 sha mismatches. Certificates: `results/q13_830/`.
 - 24 of 24 cases closed. Human-review items (Lemma Delta, Lemma T, lex-leader, D1/D1o/R11d corollaries) remain before stating c(PG(2,13)) = 5 as a theorem.
+
+## 2026-12-12 17:14 UTC: lsinv dispatch (wave 24 lead B)
+- Run 49002426202: `name=lsinv chunks=40 tools=no`, ref dev at c5dcf2d (compute/lsinv unchanged since 17966a9). Invariant search for cap-7/cap-8 sets at the 40 primes 199..997 of `compute/lsinv/params.txt`; outputs `VERDICT … VERIFIED/PARTIAL/FAILED/NO_WITNESS` per prime.
