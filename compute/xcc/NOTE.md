@@ -1,6 +1,6 @@
 # The xcc route: exact-cover search with an LRAT refutation of the direct CNF (compute/xcc, 2026-12-09)
 
-Status: **tooling and tests; no case closed by this route yet.** Items are the rows of `../allt4q/mkcaseq.py k s`
+Status: **in use: 9-29, 7-25, 7-26, 7-27, 7-28, 8-27, 8-28, 8-29, 8-30, 8-31, 9-30, 9-31, 9-32, 10-32, 10-33 and 11-34 closed by this route (see `results/q13_cap4_status.md`).** Items are the rows of `../allt4q/mkcaseq.py k s`
 (same index map; 9-29: `../x929/items.sha` = `../c929_q/items.sha`). An item counts as closed only with an XITEM line
 `UNSAT … c VERIFIED s VERIFIED` (the proof checked by BOTH pinned checkers of §3, all guards of §3 met) on the CNF whose
 sha is logged and which acceptance rebuilds.
@@ -98,6 +98,33 @@ proof is checked against the file built by dcnf.py. The CNF is bound by its sha:
 acceptance, guarantees they read the same formula. Clause ids are C `int` in lrat-check: xccl aborts (exit 6) past
 2·10⁹ ids.
 
+**Known defect of lrat-check-strict: heap overflow on long lemmas (found by the 2026-12-10 audit,
+`notes/research/2026-12-10_q13_audit/report.md`, S3; documented, not fixed: the checker stays pinned).** In
+`addClause` of the pinned source (patched sha256 `e22e60b14e4232d0…`; the line is not touched by
+`lrat-check-strict.patch`), `if (tableSize + size >= tableAlloc) tableAlloc = (tableAlloc * 3) >> 1;` grows the
+clause table once, by half, and then writes `size + 1` ints (the literals and a terminating 0). If
+`size + 1 > tableAlloc/2` this writes past the end of the heap block. The literal count of a lemma is not bounded:
+duplicate literals and literals of variables above `nVar` are accepted by the parser (the mask arrays grow, the table
+does not grow enough). An adversarial proof with one very long lemma therefore has undefined behaviour (the audit
+reproduced the overflow under AddressSanitizer). Why this cannot affect an accepted result:
+- *Both checkers are required.* An item is UNSAT only if lrat-trim (an independent code base, pinned, streaming
+  forward mode with `--rup`) also exits 20 with `s VERIFIED` on the same proof stream and the same read-only `c.cnf`
+  (run_item.sh guards above; accept.py requires the verdict line of every item). The defect is in lrat-check-strict
+  only. A wrong UNSAT would need lrat-trim to accept an invalid proof as well; so for any proof, honest or not, the
+  soundness of an accepted item rests at worst on lrat-trim alone, which is the property claimed for the two-checker
+  design ("a single checker bug does not close an item").
+- *Honest proofs cannot reach the defect.* The direct CNF has nVar = 169 variables and no auxiliary variables (§1), and
+  a clause with more than 169 distinct literals over 169 variables is impossible; xccl's lemmas are negated partial
+  assignments of the 169 point variables, so `size` ≤ 169 (the audit observed at most 169). The table starts at
+  `tableAlloc = 2·nCls` ints, about 4.4·10⁵ for the direct CNFs (≈ 2.2·10⁵ clauses), and only grows, and before each
+  addition `tableSize ≤ tableAlloc`; so one growth by `tableAlloc/2 ≥ 2.2·10⁵ > 170` ints always suffices and nothing
+  is written out of bounds. A proof that does trigger the overflow is not an xccl proof; it can only come from a
+  defective or tampered xccl, and then lrat-trim still has to accept it.
+- The count guard (lemmas = xccl nodes) and the CNF hash checks are unaffected.
+A fix (grow the table in a loop, reject duplicate literals and lemmas longer than `nVar`, an ASan test in test_xcc.py)
+would change the pinned checker and the source sha checked by tools.sh, so it is left for a future pinned version;
+results already accepted do not need it, by the first point above.
+
 **Input isolation (final review, F1).** run_item.sh hashes c.cnf, makes it read-only, gives xccl a private copy x.cnf, lets
 the two checkers read c.cnf, and re-hashes c.cnf after the run (CHECK-FAIL-cnf-changed otherwise). So xccl is untrusted for its
 proof and cannot alter the CNF the checkers read without being detected. accept.py also requires each log's
@@ -137,9 +164,11 @@ formula), on 8-26 #0, 9-29 #0, #2417, #4619 and one item each of 7-25, 8-27, 11-
   `compute/x<K><S>/run.sh` (compute.yml name `x<K><S>`), `../x929/` for 9-29.
 - `accept.py k s <logs> [--subset …]`: plan check, TOOLS lines of both pinned checkers, every idx UNSAT + `c VERIFIED`
   + `s VERIFIED` with the row's data, CNF sha rebuilt by dcnf.py; MODEL/RSOL/RELAXED-SAT/ANOMALY lines, conflicting
-  duplicates and 13-field lines (unpatched-checker version) rejected.
+  duplicates and 13-field lines (unpatched-checker version) rejected. `--drop d1|d1m1|d1r11d|d1m1r11d` (rule D1,
+  `../allt4q/dropd1.py`) or `--drop d1o|d1or11d` (rule D1o, `../allt4q/dropd1o.py` alone with its pinned key table, both
+  shas printed; run dirs `../y<KS>/`): the dropped items need no XITEM line.
 - `test_xcc.py [--skip-long]`: tests (0), (a)–(f) of its docstring; ALL TESTS PASSED (2026-12-09: 74 checks in full,
-  72 with --skip-long).
+  72 with --skip-long; with (g), accept.py --drop d1o on the 11-34 logs: 78 with --skip-long).
 
 ## 6. Measurements (this container: 4 cores shared with other jobs, load ≈ 10–13, nice 10)
 Smoke run with both checkers (`run_item.sh`, 2026-12-09; every line UNSAT, `c VERIFIED`, `s VERIFIED`, all guards met;
@@ -157,13 +186,26 @@ Smoke run with both checkers (`run_item.sh`, 2026-12-09; every line UNSAT, `c VE
 (9-29 #2358, #3070, #3428 drawn with seed 20261209; 7-25 and 8-27 items likewise; log: `smoke_20261209.txt`.) Previous route for comparison:
 8-26 #0 drat-trim check alone 494 s; 9-29 #2417 kissat + drat-trim ≈ 5,000 s (exploration). The 9-29 items so far are
 uniform (12–15·10⁶ nodes, ≈ 135 CPU s); the exploration's xcc node counts of other cases (`wave2/dual/res_xcc*.txt`) reach
-2.6·10⁸ (11-34, with Hall pruning that xccl lacks), so calibrate per case (`compute/x929cal`: 64 random 9-29 items).
+2.6·10⁸ (11-34, xcc2 with Hall pruning switched off; round-2 measurements found Hall/flow/LP bounds fire only on small subtrees and do not pay off), so calibrate per case (`compute/x929cal`: 64 random 9-29 items).
 
 xccl 1.2 (2026-12-09; branching heuristics + shortened lemmas with backjumping): same canonical CNF and `-n`/`-w`
 behaviour, same run_item.sh guards (the `nodes` field now counts emitted lemmas). On 9-29 / 8-27 / 11-34 items, full
 check (xccl + both checkers) 3.8–5x less CPU, proofs 3–4x smaller; every proof `c VERIFIED` and `s VERIFIED`. Adversarial
 check: 4 Klein q=11 controls RELAXED-SAT, 300 instances satisfiable by construction all SAT, 500-item differential fuzz
 against 1.0 with 0 discrepancies. Logs produced by 1.0 stay acceptable (accept.py pins run_item.sh, dcnf.py, the checkers).
+
+xccl 1.3 (2026-12-09; folded forced chains): one lemma per search FRAME instead of per node. A frame follows forced
+nodes (an unmet line with one alive point, or a column with alive = need) and the last child of every branching node
+without recursion; its lemma replays the frame's derivation from the top state, writing only the facts the final
+conflict needs, so 1.2's shortened lemmas and backjumping are kept. `nodes N` is still the number of lemmas emitted and
+every lemma but the root is deleted once, so the guards Added − CNF = nodes and Deleted = nodes − 1 hold unchanged
+(run_item.sh's comment "one lemma per node" now reads "one lemma per frame"; the file is left unchanged because its sha
+is bound into the logs). Canonical-CNF code and `-n`/`-w` identical to 1.2. About 3.1x fewer lemmas, proofs 48–51%
+smaller, full-check CPU 0.54–0.63 of 1.2 on 25 items from 11 cases, checker memory 2–4x lower on large items.
+Adversarial checks (round 2): test_xcc.py full suite ALL TESTS PASSED; differential fuzz vs 1.0/1.2 (seeds 13, 2026,
+777; 1,300 items) 0 discrepancies; ASan+UBSan fuzz 250 items clean; satisfiable-by-construction instances 800/800
+RELAXED-SAT; Klein q=11 4-21 control (360 items) verdicts identical to 1.2 (356 UNSAT, 4 RELAXED-SAT with checked
+models). Logs from 1.0, 1.2 and 1.3 are all acceptable (accept.py does not depend on the xccl version).
 
 ## 7. Open questions
 1. Cost per case: eight p = 13 items measured end to end (§6). A calibration run (`compute/x929cal`, or a todo.txt

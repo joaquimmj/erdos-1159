@@ -1,0 +1,629 @@
+% sec_03_counting.tex -- Line-pair equations and exact certificates
+\section{Line-pair equations and exact certificates}\label{sec:counting}
+
+In this section $\Pi$ is a projective plane of order $q$ and, from \S\ref{ssec:count-thm} on, $q=13$ and $N=183$.
+We turn the identities of Lemma~\ref{lem:pairs} into finite linear systems whose unknowns are the numbers of points
+of each type, and we exclude cases $(k,s)$, or single values of $t_4$ inside a case, by exhibiting rational
+certificates of infeasibility. Every certificate used below is stored in the repository~\cite{repo} and is re-checked
+by a verifier written with the Python standard library only, in exact rational arithmetic
+(\texttt{fractions.Fraction}). The soundness of each kind of certificate, i.e.\ the implication ``certificate
+$\Rightarrow$ no set $S$'', is proved in the text (Lemmas~\ref{lem:typevec}, \ref{lem:farkas}, \ref{lem:level2}
+and~\ref{lem:bb}). The section has four parts: the level-one system and its Farkas certificates
+(\S\ref{ssec:count-level1}); the exclusion of eleven of the $37$ cases (Theorem~\ref{thm:count13}), including a proof
+by hand for case $7$-$22$ (\S\ref{ssec:count-thm}); the level-two system and four further exclusions of single values
+of $t_4$ (Proposition~\ref{prop:l2kills}, \S\ref{ssec:count-level2}); and a pruning of the possible types of the
+distinguished point $P_0$ used by the encodings of Section~\ref{sec:encodings} (Lemma~\ref{lem:typeprune},
+\S\ref{ssec:count-typeprune}).
+
+\subsection{The level-one system}\label{ssec:count-level1}
+
+Throughout, $S$ is a minimal cap-$4$ blocking set of $s$ points with spectrum $t=(t_1,t_2,t_3,t_4)$, so that
+$t$ is a nonnegative integer solution of Lemma~\ref{lem:std} with $t_i=0$ for $i\notin\{1,2,3,4\}$; we call such a
+$t$ a \emph{spectrum for $s$}. By Lemma~\ref{lem:tsol}, a spectrum for $s$ is determined by $t_4$, and the spectra
+for $s$ are exactly the vectors given by~\eqref{eq:t2}--\eqref{eq:t1} with $L(s)\le t_4\le U(s)$. Types are written
+$\tau=(b;v_1,v_2,v_3,v_4)$ with $b\in\{0,1\}$, as in \S\ref{ssec:prelim-notation}.
+
+\begin{definition}[Admissible types, level-one system]\label{def:level1}
+Let $q$, $s$ and a spectrum $t$ for $s$ be given.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The set $T_s$ of \emph{admissible types} consists of the tuples $(1;v)$, $v\in\mathbb Z_{\ge0}^4$, with
+  $\sum_iv_i=q+1$, $\sum_i(i-1)v_i=s-1$ and $v_1\ge1$, and of the tuples $(0;v)$, $v\in\mathbb Z_{\ge0}^4$, with
+  $\sum_iv_i=q+1$ and $\sum_i i\,v_i=s$. For $1\le k\le q+1$ let $T_{k,s}\subseteq T_s$ be obtained by deleting the
+  types $(1;v)$ with $v_4>k$.
+\item For $\tau=(b;v)$ let $M_\tau\in\mathbb Z^{20}$ be the column
+  \[
+    M_\tau=\Bigl(b,\ 1-b,\ \bigl(v_i,\ b\,v_i\bigr)_{1\le i\le4},\ \bigl(m_{ij}(v)\bigr)_{1\le i\le j\le4}\Bigr),
+  \]
+  where the last block runs over the $10$ pairs $1\le i\le j\le4$ in lexicographic order of $(i,j)$, with
+  $m_{ii}(v)=\binom{v_i}2$ and $m_{ij}(v)=v_iv_j$ for $i<j$ (so diagonal and off-diagonal entries are interleaved:
+  $(1,1),(1,2),(1,3),(1,4),(2,2),\dots$), and let $r=r(s,t)\in\mathbb Z^{20}$ be
+  \[
+    r=\Bigl(s,\ N-s,\ \bigl((q+1)t_i,\ i\,t_i\bigr)_{1\le i\le4},\ \bigl(m_{ij}(t)\bigr)_{1\le i\le j\le4}\Bigr)
+  \]
+  in the same order. For a finite set $T$ of types, $M$ is the $20\times T$ matrix with columns $M_\tau$.
+\item The \emph{level-one system} for $(s,t)$ is $Mx=r$, $x\in\mathbb R_{\ge0}^{T_s}$; for $(k,s,t)$ it is
+  \[
+    Mx=r,\qquad g\cdot x\ge1,\qquad x\in\mathbb R_{\ge0}^{T_{k,s}},\qquad\text{where } g_\tau=[\,b=1,\ v_4=k\,].
+  \]
+\end{enumerate}
+\end{definition}
+
+Written out, $Mx=r$ consists of the $20$ equations
+\begin{gather*}
+  \textstyle\sum_\tau b\,x_\tau=s,\qquad \sum_\tau(1-b)\,x_\tau=N-s,\\
+  \textstyle\sum_\tau v_i\,x_\tau=(q+1)t_i,\qquad \sum_\tau b\,v_i\,x_\tau=i\,t_i\qquad(1\le i\le4),\\
+  \textstyle\sum_\tau\binom{v_i}{2}x_\tau=\binom{t_i}{2}\quad(1\le i\le4),\qquad
+  \sum_\tau v_iv_j\,x_\tau=t_it_j\quad(1\le i<j\le4).
+\end{gather*}
+
+\begin{lemma}[The type vector of $S$]\label{lem:typevec}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set of $s$ points with spectrum $t$, in case $(k,s)$, and let
+$x(S)_\tau=\#\{P:\ \tau(P)=\tau\}$ be the number of points of the plane of type $\tau$. Then every point has a type
+in $T_{k,s}$, and $x(S)$ is a nonnegative integer solution of the level-one system for $(k,s,t)$, and hence also of
+the level-one system for $(s,t)$.
+\end{lemma}
+
+\begin{proof}
+By (E0) of Lemma~\ref{lem:pairs} the type of every point lies in $T_s$; a point $P\in S$ has $v_4(P)\le k$ by the
+definition of $k$, so its type lies in $T_{k,s}$. Since each point has exactly one type,
+$\sum_\tau x(S)_\tau\,f(\tau)=\sum_P f(\tau(P))$ for every function $f$ on types. Applying this with $f$ equal to each
+coordinate of $M_\tau$: the first two equations count the points in $S$ and outside $S$; the equations
+$\sum_P v_i(P)=(q+1)t_i$ and $\sum_{P\in S}v_i(P)=i\,t_i$ are (E1); the remaining ten are (E2). Finally
+$g\cdot x(S)$ is the number of points $P\in S$ with $v_4(P)=k$, which is at least $1$ by the definition of the case.
+A solution for $(k,s,t)$ is one for $(s,t)$ after extension by zero, since $T_{k,s}\subseteq T_s$.
+\end{proof}
+
+\begin{definition}[Farkas certificate]\label{def:farkas}
+A \emph{level-one certificate} for $(s,t)$, or for $(k,s,t)$, is a pair $(y,z)\in\mathbb Q^{20}\times\mathbb Q$ with
+\begin{equation}\label{eq:farkas}
+  z\ge0,\qquad M_\tau\cdot y+z\,g_\tau\le0\ \ \text{for every }\tau\in T,\qquad r\cdot y+z>0,
+\end{equation}
+where $T=T_{k,s}$ and $g$ is as in Definition~\ref{def:level1} for $(k,s,t)$, and $T=T_s$, $z=0$ for $(s,t)$.
+\end{definition}
+
+\begin{lemma}[Soundness of level-one certificates]\label{lem:farkas}
+\emph{[proof in the paper]}
+If a certificate for $(s,t)$ exists, then no minimal cap-$4$ blocking set of $s$ points has spectrum $t$. If a
+certificate for $(k,s,t)$ exists, then no minimal cap-$4$ blocking set in case $(k,s)$ has spectrum $t$. In both
+statements integrality is not used: the level-one system has no nonnegative \emph{real} solution.
+\end{lemma}
+
+\begin{proof}
+Let $x\ge0$ be a real solution of the level-one system for $(k,s,t)$ and $(y,z)$ a certificate. Then, using
+$x\ge0$ and~\eqref{eq:farkas} termwise, then $Mx=r$, then $z\ge0$ and $g\cdot x\ge1$,
+\[
+  0\ \ge\ \sum_{\tau\in T_{k,s}}x_\tau\bigl(M_\tau\cdot y+z\,g_\tau\bigr)=(Mx)\cdot y+z\,(g\cdot x)
+  =r\cdot y+z\,(g\cdot x)\ \ge\ r\cdot y+z\ >\ 0,
+\]
+a contradiction. For $(s,t)$ the same computation with $z=0$ and $T=T_s$ applies. The statements about $S$ follow
+from Lemma~\ref{lem:typevec}.
+\end{proof}
+
+A certificate for $(s,t)$ (with $z=0$ and all types) is valid in every case $(k,s)$; we call it \emph{general}.
+A certificate for $(k,s,t)$ uses the case either through the deletion of the types with $v_4>k$ on $S$, or through
+the multiplier $z$ of the condition $g\cdot x\ge1$, or both. Lemma~\ref{lem:farkas} is the dual (Farkas) form of
+linear programming infeasibility: by Farkas' lemma a certificate exists \emph{if and only if} the real level-one
+system is infeasible, but only the easy direction proved above is used. The equations (E0)--(E2) are the classical
+standard equations of finite geometry (\cite{Hir}, Ch.~12), applied to points instead of lines and to pairs of
+lines; their use for $(k;n)$-arcs is attributed to Hamed and Hirschfeld~\cite{HH21,Ham} (not read by us).
+
+\begin{remark}[A worked certificate]\label{rem:cert20}
+\emph{[proof in the paper]}
+Let $q=13$, $s=20$, $t_4=30$, so $t=(149,1,3,30)$ by Lemma~\ref{lem:tsol}. The certificate stored for this
+spectrum has $z=0$ and exactly four nonzero multipliers: $-\tfrac{11}3$ on $\sum_\tau v_2x_\tau$, $\tfrac43$ on
+$\sum_\tau b\,v_2x_\tau$, $\tfrac13$ on $\sum_\tau v_1v_2x_\tau$ and $\tfrac13$ on $\sum_\tau\binom{v_2}2x_\tau$. Thus
+\[
+  r\cdot y=\tfrac13\Bigl(-11\cdot14\cdot1+4\cdot2\cdot1+149\cdot1+0\Bigr)=1>0,\qquad
+  M_\tau\cdot y=\tfrac{v_2}{3}\Bigl(v_1+4b+\tfrac{v_2-1}2-11\Bigr).
+\]
+It remains to check $M_\tau\cdot y\le0$ for all $\tau\in T_{20}$, i.e.\ $v_1+4b+(v_2-1)/2\le 11$ whenever $v_2\ge1$.
+For $b=0$ the equations $\sum v_i=14$, $\sum iv_i=20$ give $v_2+2v_3+3v_4=6$ and $v_1=14-v_2-v_3-v_4$, and the
+inequality becomes $v_2+2v_3+2v_4\ge5$, i.e.\ $6-v_4\ge5$; this holds since $v_2\ge1$ forces $3v_4\le5$. For $b=1$
+the equations give $v_2+2v_3+3v_4=19$ and the inequality becomes $v_2+2v_3+2v_4\ge13$, i.e.\ $19-v_4\ge13$; this
+holds since $v_2\ge1$ forces $3v_4\le18$. So $(y,0)$ is a certificate, and no minimal cap-$4$ blocking set of
+$\PG(2,13)$ has $20$ points and $30$ four-secants. In words: the single $2$-secant $m$ contains $2$ points of $S$
+and $12$ outside points, all with $v_2=1$; by the inequality just proved they have $v_1\le7$ and $v_1\le11$
+respectively, so $\sum_{Q\in m}v_1(Q)\le146$, whereas (E3) requires $\sum_{Q\in m}v_1(Q)=t_1=149$. The certificate
+is the sum of the instances of this argument over all points, weighted by $v_2$.
+\end{remark}
+
+\subsection{Eleven cases excluded}\label{ssec:count-thm}
+
+From now on $q=13$. For a case $(k,s)$ the a-priori range of $t_4$ is~\eqref{eq:apriori} (Table~\ref{tab:cases37});
+we say that a value $t_4$ is \emph{certified impossible} in case $(k,s)$ if the spectrum $t$ for $s$ with this $t_4$
+has a general certificate or a certificate for $(k,s,t)$.
+
+\begin{theorem}[Exact certificates and a proof by hand]\label{thm:count13}
+\emph{[exact certificate $+$ proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in one of the eleven cases
+\[
+  6\text{-}20,\ 6\text{-}21,\ 6\text{-}22,\ 7\text{-}22,\ 6\text{-}26,\ 7\text{-}29,\ 9\text{-}33,\
+  10\text{-}34,\ 11\text{-}35,\ 11\text{-}36,\ 12\text{-}37 .
+\]
+Consequently a minimal cap-$4$ blocking set of $\PG(2,13)$ has $23\le s\le34$, it is in one of the $26$ cases
+\begin{multline*}
+6\text{-}23,\ 7\text{-}23,\ 6\text{-}24,\ 7\text{-}24,\ 6\text{-}25,\ 7\text{-}25,\ 8\text{-}25,\ 7\text{-}26,\
+8\text{-}26,\ 6\text{-}27,\ 7\text{-}27,\ 8\text{-}27,\ 7\text{-}28,\\ 8\text{-}28,\ 9\text{-}28,\ 8\text{-}29,\
+9\text{-}29,\ 8\text{-}30,\ 9\text{-}30,\ 8\text{-}31,\ 9\text{-}31,\ 10\text{-}31,\ 9\text{-}32,\ 10\text{-}32,\
+10\text{-}33,\ 11\text{-}34,
+\end{multline*}
+and its number $t_4$ of four-secants lies in the window of Table~\ref{tab:windows}.
+\end{theorem}
+
+The certificates are the $67$ entries of \path{results/counting/certs_p13.json} (sha256
+\texttt{950152f8ca8f1252eb27205181754959}\allowbreak\texttt{660b7a822b31202cac148b581bf198f1}); each entry records $s$, the spectrum
+$t$, the case $k$ (or \texttt{null} for a general certificate), $y$ and $z$ as exact rationals, written as strings \texttt{a/b}. $45$ of them are
+general and $22$ are case-specific. Table~\ref{tab:certs} lists them all.
+
+\begin{table}[ht]
+\centering
+\caption{The $67$ level-one certificates of \texttt{results/counting/certs\_p13.json}, by $s$. Each entry is the value
+of $t_4$ of the certified spectrum (the spectrum is determined by $s$ and $t_4$, Lemma~\ref{lem:tsol}). Case-specific
+entries are written $k\colon t_4$; a star marks $z=1$ (the multiplier of $g\cdot x\ge1$ is used), all other entries
+have $z=0$. No certificate has $s=32$.}
+\label{tab:certs}
+\small
+\begin{tabular}{rlll}
+\toprule
+$s$ & general ($k$ arbitrary) & case-specific & number\\
+\midrule
+20 & 30, 31 & --- & 2\\
+21 & 29--33 & --- & 5\\
+22 & 30--35 & $6\colon29^*$ & 7\\
+23 & 30, 31, 36, 37, 38 & $7\colon32^*$ & 6\\
+24 & 34, 41 & $6\colon31^*$, $6\colon32$ & 4\\
+25 & 33, 34 & --- & 2\\
+26 & --- & $6\colon36$, $6\colon37$, $6\colon38$, $6\colon39$, $8\colon37^*$, $8\colon38^*$ & 6\\
+27 & --- & $7\colon39^*$ & 1\\
+28 & 43 & $8\colon44^*$, $9\colon44^*$ & 3\\
+29 & --- & $7\colon48$, $7\colon49$, $7\colon50$ & 3\\
+30 & --- & $8\colon53^*$ & 1\\
+31 & 59 & --- & 1\\
+33 & 83 & $9\colon73^*$, $9\colon74$ & 3\\
+34 & 81, 85--89 & $10\colon82$, $10\colon83$, $10\colon84$ & 9\\
+35 & 90--96 & --- & 7\\
+36 & 99--103 & --- & 5\\
+37 & 109, 110 & --- & 2\\
+\midrule
+ & $45$ & $22$ & $67$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{The $t_4$ windows left by Theorem~\ref{thm:count13} in the $26$ remaining cases (and in case $7$-$22$, which
+is then excluded by hand). ``A priori'' is the range~\eqref{eq:apriori} of Table~\ref{tab:cases37}; ``left'' are the
+values not certified impossible. Proposition~\ref{prop:l2kills} removes further $t_4=33$ from $6$-$24$, $t_4=31,32$
+from $7$-$24$ and $t_4=73$ from $10$-$33$.}
+\label{tab:windows}
+\small
+\begin{tabular}{lll@{\qquad}lll@{\qquad}lll}
+\toprule
+case & a priori & left & case & a priori & left & case & a priori & left\\
+\midrule
+7-22 & 29--35 & 29 & 7-26 & 36--45 & 36--45 & 8-30 & 53--60 & 54--60\\
+6-23 & 30--34 & 32--34 & 8-26 & 36--48 & 36, 39--48 & 9-30 & 53--66 & 53--66\\
+7-23 & 30--38 & 33--35 & 6-27 & 39--40 & 39--40 & 8-31 & 59--62 & 60--62\\
+6-24 & 31--36 & 33, 35, 36 & 7-27 & 39--47 & 40--47 & 9-31 & 59--69 & 60--69\\
+7-24 & 31--41 & 31--33, 35--40 & 8-27 & 39--52 & 39--52 & 10-31 & 59--71 & 60--71\\
+6-25 & 33--37 & 35--37 & 7-28 & 43--49 & 44--49 & 9-32 & 66--72 & 66--72\\
+7-25 & 33--43 & 35--43 & 8-28 & 43--56 & 45--56 & 10-32 & 66--77 & 66--77\\
+8-25 & 33--44 & 35--44 & 9-28 & 43--56 & 45--56 & 10-33 & 73--82 & 73--82\\
+8-29 & 48--58 & 48--58 & 9-29 & 48--61 & 48--61 & 11-34 & 81--89 & 82--84\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Proof of Theorem~\ref{thm:count13}]
+\emph{Step 1: the ten certified cases.} By Lemma~\ref{lem:farkas} and Lemma~\ref{lem:typevec}, a value of $t_4$
+certified impossible in case $(k,s)$ is not the number of four-secants of a minimal cap-$4$ blocking set in that
+case. Comparing Table~\ref{tab:certs} with the a-priori ranges of Table~\ref{tab:cases37}:
+\begin{itemize}[nosep]
+\item $s=20,21,35,36,37$: the general certificates cover the whole range $[L(s),U(s)]$, namely $\{30,31\}$,
+  $[29,33]$, $[90,96]$, $[99,103]$, $[109,110]$; so no minimal cap-$4$ blocking set of these sizes exists, in any case.
+  This excludes $6$-$20$, $6$-$21$, $11$-$35$, $11$-$36$, $12$-$37$.
+\item $6$-$22$, range $[29,33]$: $29$ by the case-specific certificate, $30$--$33$ by general ones.
+\item $6$-$26$, range $[36,39]$; $7$-$29$, range $[48,50]$; $9$-$33$, range $[73,74]$: all values case-specific.
+\item $10$-$34$, range $[81,85]$: $81$ and $85$ general, $82$, $83$, $84$ case-specific.
+\end{itemize}
+The same comparison, done for every case of Table~\ref{tab:cases37}, gives the column ``left'' of
+Table~\ref{tab:windows}; in particular only $t_4=29$ is left in case $7$-$22$, since $30$--$35$ are covered by
+general certificates. The validity of the $67$ certificates is checked by the programs described in the paragraph
+``Checks'' below; this is the computational ingredient of the theorem.
+
+\emph{Step 2: case $7$-$22$.} Let $S$ be a minimal cap-$4$ blocking set in case $7$-$22$. By Step~1, $t_4=29$, and
+Lemma~\ref{lem:tsol} gives $t_2=3\cdot29-(484-946+549)=0$, $t_3=(484-638+366)/2-87=19$, $t_1=183-19-29=135$:
+\[
+  t=(135,0,19,29).
+\]
+Since $t_2=0$, $v_2(P)=0$ for every point $P$.
+
+\emph{(a) Types.} For $P\in S$, (E0) gives $v_1+v_3+v_4=14$ and $2v_3+3v_4=21$. Hence $v_4$ is odd, $v_4\le7=k$, and
+the four possibilities are
+\[
+  A=(7,0,0,7),\quad B=(6,0,3,5),\quad G=(5,0,6,3),\quad D=(4,0,9,1)
+\]
+(written $(v_1,v_2,v_3,v_4)$; all have $v_1\ge1$). For $P\notin S$, (E0) gives $v_1+v_3+v_4=14$ and
+$v_1+3v_3+4v_4=22$, so $2v_3+3v_4=8$, whence $(v_3,v_4)\in\{(4,0),(1,2)\}$: an outside point has type
+$E_0=(10,0,4,0)$ or $E_2=(11,0,1,2)$, and in particular \emph{lies on $0$ or $2$ four-secants}.
+
+\emph{(b) Counts.} Let $\alpha,\beta,\gamma,\delta$ be the numbers of points of $S$ of types $A,B,G,D$ and $u,w$ the
+numbers of outside points of types $E_0,E_2$. The rows of Lemma~\ref{lem:typevec} give:
+\begin{align*}
+  &\alpha+\beta+\gamma+\delta=22,\qquad u+w=161, &&\text{(points)}\\
+  &7\alpha+5\beta+3\gamma+\delta=4t_4=116,\qquad 116+2w=14t_4=406, &&(\text{E1}, i=4)\\
+  &3\beta+6\gamma+9\delta=3t_3=57, &&(\text{E1}, i=3)\\
+  &3\beta+15\gamma+36\delta+6u=\tbinom{t_3}{2}=171, &&(\text{E2}, \tbinom{v_3}2)\\
+  &21\alpha+10\beta+3\gamma+w=\tbinom{t_4}{2}=406, &&(\text{E2}, \tbinom{v_4}2)\\
+  &15\beta+18\gamma+9\delta+2w=t_3t_4=551. &&(\text{E2}, v_3v_4)
+\end{align*}
+The second line gives $w=145$, hence $u=16$. The third and fourth lines become $\beta+2\gamma+3\delta=19$ and
+$\beta+5\gamma+12\delta=25$; subtracting, $3\gamma+9\delta=6$, so
+\[
+  \gamma=2-3\delta,\qquad \beta=19-2\gamma-3\delta=15+3\delta,\qquad \alpha=22-\beta-\gamma-\delta=5-\delta .
+\]
+Substituting, the three remaining equations hold identically in $\delta$:
+$7\alpha+5\beta+3\gamma+\delta=116$, $21\alpha+10\beta+3\gamma=261$ and $15\beta+18\gamma+9\delta=261$. The
+conditions $\alpha,\beta,\gamma,\delta\ge0$ give $0\le\delta\le\tfrac23$, and since $\delta$ is an integer,
+\[
+  \alpha=5,\qquad\beta=15,\qquad\gamma=2,\qquad\delta=0 .
+\]
+
+\emph{(c) Four-secants.} Let $\ell$ be a $4$-secant. By (E3) with $i=j=4$,
+$\sum_{Q\in\ell}v_4(Q)=t_4+13=42$. Each of the $10$ points of $\ell\setminus S$ lies on the four-secant $\ell$, so by
+(a) it lies on exactly two four-secants and contributes $2$; together $20$. Hence the four points of $\ell\cap S$
+have $v_4$-values summing to $22$, and by (b) (no point of type $D$) these values lie in $\{7,5,3\}$. Writing $a,b,c$
+for the numbers of values $7,5,3$, we have $a+b+c=4$ and $7a+5b+3c=22$, so $2a+b=5$; the solutions with
+$a+b\le4$ are $(a,b,c)=(1,3,0)$ and $(2,1,1)$. Since $A$ is the only type with $v_4=7$ and $G$ the only type with
+$v_4=3$: \emph{every four-secant contains one or two points of type $A$, and if it contains two, it also contains a
+point of type $G$}.
+
+\emph{(d) Contradiction.} A point $P$ of type $A$ lies on $7$ four-secants, which contain $3\cdot7=21=s-1$ points of
+$S\setminus\{P\}$, i.e.\ all of them. Hence for two distinct points $P,P'$ of type $A$ the line $PP'$ is a
+four-secant; by (c) it contains no third point of type $A$ and contains a point of type $G$. Distinct pairs
+$\{P,P'\}$ span distinct lines (a common line would contain at least three points of type $A$). So the
+$\binom{\alpha}{2}=\binom52=10$ pairs of $A$-points span $10$ distinct four-secants, each through one of the
+$\gamma=2$ points of type $G$. But a point of type $G$ lies on $v_4=3$ four-secants, so at most $2\cdot3=6$
+four-secants pass through a point of type $G$. Since $10>6$, $S$ does not exist.
+
+\emph{Step 3: conclusion.} Steps 1 and 2 exclude the eleven cases. The sizes $s=20,21,22,35,36,37$ occur in
+Table~\ref{tab:cases37} only in excluded cases (for $s=22$: $6$-$22$ and $7$-$22$), so $23\le s\le34$; the $26$
+cases listed are the remaining entries of Table~\ref{tab:cases37}.
+\end{proof}
+
+\begin{remark}[On the proof for case $7$-$22$]\label{rem:722}
+(1) Integrality is used only once, to get $\delta=0$ in (b). For $0\le\delta\le\frac23$ the real vector
+$x_A=5-\delta$, $x_B=15+3\delta$, $x_G=2-3\delta$, $x_D=\delta$, $x_{E_0}=16$, $x_{E_2}=145$ satisfies all $20$
+level-one equations, not only those displayed: the $v_1$-rows hold with $\sum_Pv_1=1890$, $\sum_{P\in S}v_1=135$,
+$\sum_P\binom{v_1}2=9045$, $\sum_Pv_1v_3=2565$, $\sum_Pv_1v_4=3915$, and every row involving $v_2$ is $0=0$ (we
+verified each row by substituting the six types; it is a finite computation with the numbers above). Hence the
+real level-one system for $(7,22,(135,0,19,29))$ is feasible and \emph{no level-one certificate exists} for it; the
+contradiction needs (E3) for individual lines, step (c). (Corollary~\ref{cor:Delta-lin}(b) of
+Section~\ref{sec:polynomial} gives a second, one-line exclusion: for $s=22$, $w=1$, $e=8$ one has
+$\beta_1=19+58-7-56=14$, whereas every point of $S$ has $v_1\le7$ by (a); see also Theorem~\ref{thm:poly}.)
+
+(2) The argument does not use the Blokhuis--Brouwer bound, the classification of~\cite{BBW03}, or any coordinates;
+it holds verbatim in every projective plane of order $13$, given Step~1.
+\end{remark}
+
+\begin{remark}[Sizes $21$, $36$, $37$ in the literature]\label{rem:s21}
+\emph{[cited]}
+Proposition~\ref{prop:quad} together with Blokhuis' theorem~\cite{Blo94} gives $21\le s\le37$ for a nontrivial
+minimal blocking set. Blokhuis' survey~\cite{Blo02} reports that the nontrivial blocking sets of size $3(p+1)/2$ in
+$\PG(2,p)$ that are not of Rédei type are, for primes $p<37$, a $12$-point set in $\PG(2,7)$ and the $21$-point set of
+$\PG(2,13)$ of~\cite{BBW03}; a Rédei-type set of size $21$ in $\PG(2,13)$ has a line meeting it in $21-13=8$ points,
+and the sporadic set has a $5$-secant. Hence $s=21$ is also excluded by the literature, as noted in~\cite{gacha},
+which also contains an argument excluding $s=36,37$ that we have not checked. \emph{Theorem~\ref{thm:count13} uses
+none of these results}: the sizes $20,21,22,35,36,37$ are excluded by the certificates of Table~\ref{tab:certs} and
+by Step~2.
+\end{remark}
+
+\paragraph{Checks.} The verifier \path{results/counting/verify_certs.py} (sha256
+\texttt{5fc7b10c57fb2a095f7b6e2be681daec}\allowbreak\texttt{2c09821e913493ad181d29cf47a98bbb}) uses only the Python standard library
+and \texttt{Fraction} arithmetic. It does not import the program that produced the certificates; it enumerates the
+admissible types $T_s$ (and $T_{k,s}$) itself, rebuilds every column $M_\tau$ and the right side $r$, checks that the
+recorded $t$ satisfies Lemma~\ref{lem:std}, $z\ge0$ and the inequalities~\eqref{eq:farkas}, and then, for every case
+of the list printed by \path{src/gen_cube.py 13 --list}, enumerates the spectra with $4t_4\le ks$ and prints the
+values of $t_4$ not certified impossible. Its output \path{results/counting/verify_out_p13.txt} begins with
+``\texttt{67 certificates verified exactly}'' and ends with ``\texttt{27 cases remain open of 37 ; 10 excluded by
+exact certificates}''; the $27$ open cases are those of Table~\ref{tab:windows}, with the windows given there. A
+second, separately written checker, \path{results/independent_checks/counting_checker/mycheck.py} (sha256
+\texttt{c80de09cc85b67cecbc22af25c602907}\allowbreak\texttt{f706e98ee598bdd5cc1d8b878e6ccf32}), run as
+\texttt{python3 -I mycheck.py 13 ../../counting/certs\_p13.json}, uses its own loops for types and spectra and
+recomputes the case list from Lemma~\ref{lem:std} and~\eqref{eq:casebounds} instead of calling
+\path{gen_cube.py}. Its archived output \path{mycheck_out_p13.txt} reports ``\texttt{67 of 67 certificates
+verified}'', the same ten excluded cases and the same windows. As tests of the rows (not as part of the proof), the
+same program checks the identities (E1)--(E2) on $30$ random point sets of $\PG(2,13)$, and \path{sanity.py} checks
+that Klein's cap-$4$ blocking set of $\PG(2,11)$ (spectrum $(84,0,28,21)$, $k=4$; it is minimal, every point lying
+on $4$ tangents) is excluded by none of the $55$ certificates for $q=11$, as it must be. These tests do not exercise
+(E3), which Theorem~\ref{thm:count13} uses only in Step~2 (it is also the condition (C3) of the level-two systems
+of \S\ref{ssec:count-level2}). One point is not asserted by either checker: a general certificate must have
+$z=0$ (for $k$ unspecified the checkers add $z$ to the right side but not to the columns, which would be unsound
+for $z>0$). All $45$ general entries of \path{certs_p13.json} have $z=0$; this is read off the file (the field
+\texttt{z} of each entry with \texttt{k} equal to \texttt{null} is the string \texttt{"0"}), it was confirmed by a
+separately written checker, and it is listed as a trusted item in Section~\ref{sec:verification}. The case-specific
+entries have $z\in\{0,1\}$ as marked in Table~\ref{tab:certs}.
+
+\subsection{Level two}\label{ssec:count-level2}
+
+The level-one system forgets which points lie on a common line. The second level, applied to one integer type vector
+at a time, records the multisets of point types on the lines.
+
+\begin{definition}[Compositions; level-two system]\label{def:level2}
+Fix $(k,s,t)$ and a nonnegative integer vector $x$ on $T_{k,s}$; let $\mathrm{supp}(x)=\{a:\ x_a>0\}$. For
+$1\le i\le4$ with $t_i>0$, a \emph{composition of type $i$} is a multiset $c$ of $q+1$ elements of $\mathrm{supp}(x)$,
+with multiplicities $n_a(c)$, such that
+\begin{enumerate}[label=\textup{(C\arabic*)}]
+\item exactly $i$ elements of $c$ (counted with multiplicity) are types with $b=1$;
+\item $v_i(a)\ge1$ for every $a$ occurring in $c$;
+\item $\sum_a n_a(c)\,v_j(a)=t_j+q\,[i=j]$ for $j=1,2,3,4$.
+\end{enumerate}
+Let $\mathcal C$ be the set of all compositions and $i(c)$ the type of $c$. The \emph{level-two system} for $x$ has
+unknowns $y_c\ge0$, $c\in\mathcal C$, and the equations
+\begin{align*}
+  &\textstyle\sum_{c:\ i(c)=i}y_c=t_i &&(1\le i\le4),\\
+  &\textstyle\sum_{c:\ i(c)=j}n_a(c)\,y_c=v_j(a)\,x_a &&(a\in\mathrm{supp}(x),\ 1\le j\le4),\\
+  &\textstyle\sum_c n_a(c)n_{a'}(c)\,y_c=x_ax_{a'} &&(a\ne a'\in\mathrm{supp}(x)),\\
+  &\textstyle\sum_c\tbinom{n_a(c)}{2}y_c=\tbinom{x_a}{2} &&(a\in\mathrm{supp}(x)).
+\end{align*}
+We write it as $Ay=\mathbf b$. A \emph{level-two certificate} for $x$ is a vector $u$ of rationals (one entry per
+equation) such that, with $w=A^{\mathsf T}u$,
+\begin{equation}\label{eq:l2cert}
+  \sum_{c\in\mathcal C}\max(w_c,0)\,t_{i(c)}\ <\ u\cdot\mathbf b .
+\end{equation}
+\end{definition}
+
+\begin{lemma}[Soundness of level two]\label{lem:level2}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set in case $(k,s)$ with spectrum $t$, and $x=x(S)$. For a line $\ell$ let
+$c(\ell)$ be the multiset of the types of its $q+1$ points. Then $c(\ell)$ is a composition of type
+$|\ell\cap S|$, and $y_c=\#\{\ell:\ c(\ell)=c\}$ is a solution of the level-two system for $x$. Consequently, if a
+level-two certificate for $x$ exists, then $x(S)\ne x$.
+\end{lemma}
+
+\begin{proof}
+Let $\ell$ be an $i$-secant. Every point of $\ell$ has a type in $\mathrm{supp}(x(S))$; exactly $i$ of them lie in $S$
+(C1); each lies on the $i$-secant $\ell$, so $v_i\ge1$ (C2); and (C3) is (E3) of Lemma~\ref{lem:pairs}. The first
+equations count the $i$-secants. The second count the flags $(P,\ell)$ with $\tau(P)=a$ and $\ell$ a $j$-secant: by
+points, $v_j(a)x_a$; by lines, $\sum_\ell n_a(c(\ell))$ over the $j$-secants. The third count the ordered pairs
+(resp.\ the unordered pairs) of distinct points of types $a$ and $a'$ (resp.\ both of type $a$): every such pair lies
+on exactly one line, and a line of composition $c$ contains $n_an_{a'}$ (resp.\ $\binom{n_a}{2}$) of them. Now let
+$u$ satisfy~\eqref{eq:l2cert} and suppose $y\ge0$ solves $Ay=\mathbf b$. The first equations and $y\ge0$ give
+$0\le y_c\le t_{i(c)}$, hence
+\[
+  u\cdot\mathbf b=u\cdot Ay=w\cdot y\le\sum_c\max(w_c,0)\,y_c\le\sum_c\max(w_c,0)\,t_{i(c)}<u\cdot\mathbf b,
+\]
+a contradiction. So the system has no real solution $y\ge0$, and $x(S)\ne x$.
+\end{proof}
+
+A level-two certificate is applied to a single integer vector $x$, so the level-one solutions must first be
+enumerated completely. This is done by a branch and bound whose tree is stored with the certificates.
+
+\begin{lemma}[Complete enumeration of integer level-one solutions]\label{lem:bb}
+\emph{[proof in the paper]}
+Let $B=\prod_\tau[\ell_\tau,h_\tau]$ be a box of integer vectors on $T_{k,s}$. Each of the following rules is sound, in
+the sense that it does not remove any integer solution of the level-one system for $(k,s,t)$ lying in $B$:
+\begin{enumerate}[label=\textup{(B\arabic*)}]
+\item initial box: $0\le x_\tau\le s$ for $b=1$ and $0\le x_\tau\le N-s$ for $b=0$;
+\item bound propagation: since all coefficients of $M$ are nonnegative integers, row $a$ gives
+  $M_{a\tau}x_\tau\le r_a-\sum_{\sigma\ne\tau}M_{a\sigma}\ell_\sigma$ and
+  $M_{a\tau}x_\tau\ge r_a-\sum_{\sigma\ne\tau}M_{a\sigma}h_\sigma$, rounded to integers; and $g\cdot x\ge1$ requires
+  $h_\tau\ge1$ for some $\tau$ with $g_\tau=1$;
+\item presolve bounds: for $y\in\mathbb Q^{20}$, $z\le0$ and $w=e_\tau-M^{\mathsf T}y-zg$, every solution satisfies
+  $x_\tau\le\max_{B}w\cdot x+r\cdot y+z$, and for $z\ge0$ it satisfies $x_\tau\ge\min_{B}w\cdot x+r\cdot y+z$
+  (with $\lfloor\cdot\rfloor$, resp.\ $\lceil\cdot\rceil$, applied);
+\item branching: $B$ is the disjoint union of $B\cap\{x_\tau\le m\}$ and $B\cap\{x_\tau\ge m+1\}$;
+\item Farkas leaf: if $(y,z)$, $z\ge0$, satisfies $\max_B(M^{\mathsf T}y+zg)\cdot x<r\cdot y+z$, then $B$ contains no
+  solution;
+\item point leaf: if $B=\{x^0\}$, then $B$ contains a solution iff $x^0$ satisfies the system, which is checked
+  directly.
+\end{enumerate}
+Consequently, if a tree built from these rules has every leaf of type (B5), of type (B6) with $x^0$ not a solution,
+empty, or of type (B6) with $x^0$ in a given list, then the list contains every integer solution in the root box.
+\end{lemma}
+
+\begin{proof}
+(B1) The first two equations are $\sum_{b=1}x_\tau=s$ and $\sum_{b=0}x_\tau=N-s$, with $x\ge0$. (B2) Isolate $x_\tau$ in
+row $a$ and bound the other terms using $x\in B$ and $M_{a\sigma}\ge0$; the last condition is $g\cdot x\ge1$ for
+$0\le x\le h$. (B3) If $Mx=r$ then $x_\tau=e_\tau\cdot x=w\cdot x+y\cdot Mx+z\,g\cdot x=w\cdot x+r\cdot y+z\,(g\cdot x)$;
+with $g\cdot x\ge1$ we have $z\,(g\cdot x)\le z$ for $z\le0$ and $\ge z$ for $z\ge0$; integrality of $x_\tau$ allows
+the rounding. (B4) is clear for integers. (B5) If $x\in B$ is a solution, then
+$r\cdot y+z\le r\cdot y+z\,(g\cdot x)=(M^{\mathsf T}y+zg)\cdot x\le\max_B(M^{\mathsf T}y+zg)\cdot x$, contrary to the
+hypothesis. (B6) is clear. The last assertion follows by induction over the tree.
+\end{proof}
+
+The generator \path{compute/l2cat/l2bb.py} (sha256
+\texttt{6f8ae8318bbd8e59205073770973cf13}\allowbreak\texttt{7357cdc09211837d0c42ccd22014ebff}) uses floating-point LP solvers to
+\emph{find} presolve bounds, the tree and the certificates, rationalises them and writes a JSON file; it is not
+trusted. The verifier \path{compute/l2cat/verify_l2bb.py} (sha256
+\texttt{3a1c95450fe4ba12575688e242cc8d4f}\allowbreak\texttt{a2096fe3708148328590b8127c346992}; standard library, \texttt{Fraction})
+re-enumerates $T_{k,s}$ and the rows itself and requires the type list of the file to be equal to it; applies the
+presolve bounds in order (B1, B3); walks the tree, recomputing bound propagation (B2) at every node and checking every
+leaf (B5, B6) in exact arithmetic; requires each listed vector to appear exactly once as a leaf; enumerates the
+compositions of Definition~\ref{def:level2} for the support of each listed vector by its own recursion; rebuilds $A$
+and $\mathbf b$; and checks~\eqref{eq:l2cert} for the certificate of each listed vector. It prints
+\texttt{CASE IMPOSSIBLE} only if every listed vector has a valid level-two certificate. By
+Lemmas~\ref{lem:typevec}, \ref{lem:bb} and~\ref{lem:level2}, such an output for $(k,s,t)$ proves that no minimal
+cap-$4$ blocking set in case $(k,s)$ has spectrum $t$. The same verifier accepts optional restrictions (``lemma
+filters'') of the types and compositions, which are sound only together with the lemmas of
+Section~\ref{sec:polynomial}; when they are used it prints \texttt{CONDITIONAL ON LEMMA P AND LEMMA DELTA}, and
+otherwise \texttt{unconditional (no lemma filters)}. Variants with further restrictions that follow from proved
+lemmas are used in Sections~\ref{sec:polynomial} and~\ref{sec:cases}.
+
+\begin{proposition}[Level-two window exclusions]\label{prop:l2kills}
+\emph{[exact certificate]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $6$-$24$ with $t_4=33$, in case $7$-$24$ with
+$t_4\in\{31,32\}$, or in case $10$-$33$ with $t_4=73$. No lemma of Section~\ref{sec:polynomial} is used.
+\end{proposition}
+
+\begin{proof}
+For each of the four items, Table~\ref{tab:l2kills} lists the spectrum, the number of admissible types, the number
+of integer solutions of the level-one system (all of them, Lemma~\ref{lem:bb}) and the number of level-two
+certificates. The verifier \path{verify_l2bb.py}, run without lemma filters on the stored files, prints for each item
+``\texttt{unconditional (no lemma filters)}'' and ``\texttt{CASE IMPOSSIBLE (k,s,t4) = \dots}''; the outputs are
+archived in \path{results/counting/l2kills/out_<k>-<s>-<t4>.txt}. The proposition follows from
+Lemmas~\ref{lem:typevec}, \ref{lem:bb} and~\ref{lem:level2}.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{The four level-two exclusions of Proposition~\ref{prop:l2kills}; files in \texttt{results/counting/l2kills/}.
+``Leaves'' are the leaves of the branch-and-bound tree: Farkas leaves (B5), listed solutions (B6), and boxes emptied
+by bound propagation (B2). The hashes are those of the uncompressed JSON files; the file for $7$-$24$,
+$t_4=32$, is stored gzipped.}
+\label{tab:l2kills}
+\small
+\begin{tabular}{llrrrl}
+\toprule
+item & spectrum $t$ & types & integer level-one vectors & certified & leaves (B5/B6/B2)\\
+\midrule
+$6$-$24$, $t_4=33$ & $(120,6,24,33)$ & 38 & 1 & 1/1 & 0/1/0\\
+$7$-$24$, $t_4=31$ & $(122,0,30,31)$ & 40 & 4 & 4/4 & 0/4/2\\
+$7$-$24$, $t_4=32$ & $(121,3,27,32)$ & 40 & 439 & 439/439 & 2498/439/1021\\
+$10$-$33$, $t_4=73$ & $(80,0,30,73)$ & 39 & 6 & 6/6 & 0/6/7\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\scriptsize
+\begin{tabular}{ll}
+\toprule
+certificate file (uncompressed JSON) & sha256\\
+\midrule
+\path{cert_l2bb_p13_k6_s24_t33.json} & \texttt{c8805e3b3219da970fb14161273f1b0be1bc2f4b231e2c0843f7d9ffa92cbd87}\\
+\path{cert_l2bb_p13_k7_s24_t31.json} & \texttt{fb20a4bb1702da664f0ab245d7cb32002b485691740c4d2c019715c3a9009903}\\
+\path{cert_l2bb_p13_k7_s24_t32.json} & \texttt{318051b598e23e89ad0a1dc39188736ca07d0d62b4038694f9f9d0ca6227ad8f}\\
+\path{cert_l2bb_p13_k10_s33_t73.json} & \texttt{2a61f20495c43ec670c1f04f629f9ceb26cc48c2523c83b4d8d09cec4d323dab}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For example, in case $6$-$24$ with $t_4=33$ the unique integer level-one solution has $12$ points of $S$ of each of
+the types $(5,0,4,5)$ and $(5,1,2,6)$, and $15$, $102$, $42$ outside points of types $(8,2,4,0)$, $(10,0,2,2)$,
+$(10,1,0,3)$; it is excluded by a single level-two certificate. The exclusion of $7$-$24$ with $t_4=31$ is also a
+consequence of Theorem~\ref{thm:poly}, which uses the lemmas of Section~\ref{sec:polynomial}; the certificate here
+makes it independent of them. After Proposition~\ref{prop:l2kills} the windows of Table~\ref{tab:windows} become
+$\{35,36\}$ for $6$-$24$, $\{33,35,\dots,40\}$ for $7$-$24$ and $[74,82]$ for $10$-$33$. The four items are reproduced
+by the commands of \path{results/counting/l2kills/README.md} (generator and verifier with the environment variable
+\texttt{LEMMAS} unset); the generator is deterministic only up to LP tie-breaking, so a re-run may write a different
+file, and any file accepted by the verifier proves the item.
+
+\subsection{The type of the distinguished point}\label{ssec:count-typeprune}
+
+The encodings of Section~\ref{sec:encodings} fix a point $P_0\in S$ with $v_4(P_0)=k$ and split by its type. Call a
+point $P\in S$ with $v_4(P)=k$ a \emph{$k$-point} of $S$; by the definition of the case, $S$ has at least one. By (E0)
+and minimality, the type of a $k$-point is $(1;v_1,v_2,v_3,k)$ with $(v_1,v_2,v_3)$ in
+\[
+  \mathcal T(k,s)=\bigl\{(v_1,v_2,v_3)\in\mathbb Z_{\ge0}^3:\ v_1+v_2+v_3=14-k,\ \ v_2+2v_3=s-1-3k,\ \ v_1\ge1\bigr\}.
+\]
+We write $(v_1,v_2,v_3)$ for the type $(1;v_1,v_2,v_3,k)$ when $k$ is clear. A counting certificate cannot see where a
+point is, but it can show that the $k$-points of $S$ cannot all have types in a given subset of $\mathcal T(k,s)$.
+
+\begin{definition}[Restricted certificates; plans]\label{def:plan}
+Let $\mathcal U\subseteq\mathcal T(k,s)$. The level-one system \emph{restricted to $\mathcal U$} for $(k,s,t)$ is the
+system of Definition~\ref{def:level1} with the types $(1;v_1,v_2,v_3,k)$, $(v_1,v_2,v_3)\notin\mathcal U$, deleted
+from $T_{k,s}$ (types with $v_4<k$ are kept); level two is restricted in the same way. A \emph{plan} for case $(k,s)$
+assigns to every $\tau\in\mathcal T(k,s)$ a set $R_\tau$ of integers. For a spectrum $t$ put
+$\mathcal U(t_4)=\{\tau\in\mathcal T(k,s):\ t_4\notin R_\tau\}$. The plan is \emph{certified} if for every spectrum
+$t$ for $s$ with $4t_4\le ks$ and $\mathcal U(t_4)\ne\emptyset$ there is a level-one certificate, or a complete
+branch-and-bound tree with level-two certificates, for the system restricted to $\mathcal U(t_4)$.
+\end{definition}
+
+\begin{lemma}[Type pruning]\label{lem:typeprune}
+\emph{[proof in the paper $+$ exact certificate]}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let $(k,s)$ be a case with a certified plan $(R_\tau)$. Then every minimal cap-$4$ blocking set $S$ of
+  $\PG(2,13)$ in case $(k,s)$ has a $k$-point $P_0$ whose type $\tau$ satisfies $t_4(S)\in R_\tau$. In particular the
+  type of $P_0$ lies in $\mathcal K=\{\tau\in\mathcal T(k,s):\ R_\tau\ne\emptyset\}$.
+\item The plans of Table~\ref{tab:plans} (file \path{compute/typeprune/plan_t4.txt}) are certified for the
+  cases $7$-$25$, $7$-$26$, $7$-$27$, $7$-$28$, $8$-$27$, $8$-$28$, $8$-$29$, $8$-$30$, $8$-$31$, $9$-$30$, $9$-$31$,
+  $9$-$32$, $10$-$33$ (and $6$-$25$).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Let $S$ be minimal in case $(k,s)$, with spectrum $t$. By Lemma~\ref{lem:std} and~\eqref{eq:4t4}, $t$ is a spectrum
+for $s$ with $4t_4\le ks$. Let $K\ne\emptyset$ be the set of $k$-points of $S$; as noted above, the type of each
+$P\in K$ lies in $\mathcal T(k,s)$. Suppose that no $P\in K$ has a type $\tau$ with $t_4\in R_\tau$. Then every
+$P\in K$ has its type in $\mathcal U(t_4)$; in particular $\mathcal U(t_4)\ne\emptyset$, so there is a certificate
+for the system restricted to $\mathcal U(t_4)$. On the other hand, every point of $S$ with $v_4=k$ has a type in
+$\mathcal U(t_4)$, so all types of points of the plane lie in the restricted type set, and $x(S)$ is an integer
+solution of the restricted level-one system with $g\cdot x(S)=|K|\ge1$ (the proof of Lemma~\ref{lem:typevec} applies
+verbatim); likewise $y(S)$ solves the restricted level-two system of $x(S)$ (Lemma~\ref{lem:level2}). This contradicts
+Lemma~\ref{lem:farkas}, resp.\ Lemmas~\ref{lem:bb} and~\ref{lem:level2}. So some $P_0\in K$ has a type $\tau$ with
+$t_4\in R_\tau$, and then $R_\tau\ne\emptyset$.
+
+(b) For each case and each spectrum $t$ with $4t_4\le ks$ and $\mathcal U(t_4)\ne\emptyset$ ($96$ spectra in the $14$
+plan lines) the file \path{compute/typeprune/certs/<k>-<s>_<U>_t<t4>.json.gz} contains a branch-and-bound tree and
+certificates in the format of \S\ref{ssec:count-level2}, restricted to $\mathcal U(t_4)$. All of them are level-one
+certificates (Farkas leaves and bound propagation), except for case $7$-$27$ with $t_4=42$ and
+$\mathcal U=\{(2,5,0),(3,3,1)\}$, where the tree lists $100$ integer level-one vectors, each excluded by a level-two
+certificate. The checks are described below.
+\end{proof}
+
+When $\mathcal U(t_4)=\mathcal T(k,s)$, no type is deleted and the restricted system is the system of
+Definition~\ref{def:level1} for $(k,s,t)$ (resp.\ its level-two system); such a certificate simply says that no $S$ in case $(k,s)$ has this spectrum (this happens only for values of
+$t_4$ already certified impossible in Theorem~\ref{thm:count13}, e.g.\ $t_4=33,34$ in case $7$-$25$). A plan with
+$R_\tau\in\{\emptyset,\mathbb Z\}$ for every $\tau$ is a \emph{static} pruning: it says that some $k$-point has a type
+in $\mathcal K$, whatever $t_4$ is.
+
+\begin{table}[ht]
+\centering
+\caption{Types of $k$-points for the cases treated by the all-$t_4$ exact-cover route of Section~\ref{sec:cases}.
+For each $\tau=(v_1,v_2,v_3)\in\mathcal T(k,s)$ the plan $R_\tau$ of \texttt{compute/typeprune/plan\_t4.txt} is given;
+$\emptyset$ marks a type excluded by Lemma~\ref{lem:typeprune}. ``Items'' are the numbers of items of the all-$t_4$
+split (Section~\ref{sec:encodings}, Lemma~\ref{lem:allt4}) with all types, and with the types of $\mathcal K$ only.
+In the three cases with $|\mathcal T(k,s)|=1$ no pruning is needed.}
+\label{tab:plans}
+\small
+\begin{tabular}{lll r}
+\toprule
+case & $\mathcal T(k,s)$ & plan $R_\tau$ & items (all $\to\mathcal K$)\\
+\midrule
+9-29 & $(4,1,0)$ & --- & 4,620\\
+10-32 & $(3,1,0)$ & --- & 1,980\\
+11-34 & $(3,0,0)$ & --- & 660\\
+\midrule
+7-25 & $(4,3,0)$, $(5,1,1)$ & $35$--$38$, $43$; \ $35$--$42$ & 84,480\\
+8-27 & $(4,2,0)$, $(5,0,1)$ & $40$--$52$; \ $39$--$49$ & 25,740\\
+8-28 & $(3,3,0)$, $(4,1,1)$ & $45$--$56$; \ $45$--$54$ & 48,840\\
+9-30 & $(3,2,0)$, $(4,0,1)$ & $54$--$66$; \ $53$--$63$ & 12,540\\
+9-31 & $(2,3,0)$, $(3,1,1)$ & $60$--$64$, $68$--$69$; \ $60$--$67$ & 20,460\\
+\midrule
+7-26 & $(3,4,0)$, $(4,2,1)$, $(5,0,2)$ & $\emptyset$; \ $42$--$45$; \ $36$--$43$ & 178,200 $\to$ 137,280\\
+7-27 & $(2,5,0)$, $(3,3,1)$, $(4,1,2)$ & $\emptyset$; \ $40$--$41$; \ $40$--$47$ & 283,800 $\to$ 258,720\\
+7-28 & $(1,6,0)$, $(2,4,1)$, $(3,2,2)$, $(4,0,3)$ & $\emptyset$; \ $\emptyset$; \ $\emptyset$; \ $44$--$49$ & 386,760 $\to$ 40,920\\
+8-29 & $(2,4,0)$, $(3,2,1)$, $(4,0,2)$ & $\emptyset$; \ $56$--$58$; \ $48$--$56$ & 94,380 $\to$ 75,240\\
+8-30 & $(1,5,0)$, $(2,3,1)$, $(3,1,2)$ & $\emptyset$; \ $\emptyset$; \ $54$--$60$ & 118,800 $\to$ 56,100\\
+8-31 & $(1,4,1)$, $(2,2,2)$, $(3,0,3)$ & $\emptyset$; \ $\emptyset$; \ $60$--$62$ & 141,240 $\to$ 20,460\\
+9-32 & $(1,4,0)$, $(2,2,1)$, $(3,0,2)$ & $\emptyset$; \ $\emptyset$; \ $66$--$72$ & 32,340 $\to$ 7,920\\
+10-33 & $(2,2,0)$, $(3,0,1)$ & $\emptyset$; \ $73$--$82$ & 5,940 $\to$ 1,980\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In Section~\ref{sec:encodings} Lemma~\ref{lem:typeprune}(a) is used only in its weak form: the items of the
+all-$t_4$ split are generated for the types in $\mathcal K$, without encoding the condition $t_4\in R_\tau$ (dropping
+that condition only enlarges the set of models). The finer information in $R_\tau$ is recorded because it is what the
+certificates prove. The plan line for $6$-$25$ (types $(2,6,0)$, $(3,4,1)$, $(4,2,2)$ excluded, $(5,0,3)$ with
+$R=\{35,36,37\}$) is certified in the same run; case $6$-$25$ is not treated by the exact-cover route.
+
+\paragraph{Checks.} The restricted verifier \path{compute/typeprune/verify_l2bbK.py} (sha256
+\texttt{6f76f453ea711f639b42e6fe953b3d42}\allowbreak\texttt{0c30e85c42127995d660c9791a974d06}) is the verifier \path{verify_l2bb.py} of
+\S\ref{ssec:count-level2} with exactly one change: in the enumeration of $T_{k,s}$ the types with $b=1$ and $v_4=k$ are
+restricted to the list \texttt{ktypes} stored in the file (and all files of one item must agree on it); it prints the
+list. The program \path{compute/typeprune/check_ranges.py} (sha256
+\texttt{cab361241b371552d6d71035a3308f51}\allowbreak\texttt{457a0c04aff15f7bdb11255e5f46397b}), run on \path{plan_t4.txt} (sha256
+\texttt{c9aa3e5d85b35729f96b0354128680d1}\allowbreak\texttt{2d0c4197a48649316cf69612bc1506db}), recomputes $\mathcal T(k,s)$ and requires
+the plan to have exactly these types; enumerates all spectra for $s$ with $4t_4\le ks$ itself (from the three
+equations of Lemma~\ref{lem:std}); for every spectrum with $\mathcal U(t_4)\ne\emptyset$ requires a certificate file
+whose $(p,k,s,t)$ are the expected ones, whose \texttt{ktypes} equal $\mathcal U(t_4)$, without lemma filters and
+without split files; and runs \path{verify_l2bbK.py} on it, requiring the last output line
+\texttt{CASE IMPOSSIBLE (k,s,t4) = (k, s, t4)}. Its archived output \path{compute/typeprune/check_ranges.txt} reports
+\texttt{PLAN VERIFIED} for each of the $14$ plan lines and ends with \texttt{ALL PLANS VERIFIED}. The static prunings
+(the sets $\mathcal K$ of Table~\ref{tab:plans}, for the nine cases where some type is excluded, $6$-$25$ included)
+were also certified separately, with one certificate per spectrum and \texttt{ktypes} equal to
+$\mathcal T(k,s)\setminus\mathcal K$, by \path{compute/typeprune/check_prune.py} (output \path{check_all.txt}: nine
+times \texttt{PRUNING VERIFIED}); these certificates are not needed once the plans are certified.

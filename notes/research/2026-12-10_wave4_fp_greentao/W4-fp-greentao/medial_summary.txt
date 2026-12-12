@@ -1,0 +1,15 @@
+sweep/r13_14_s1.txt m 14 rank 10 medial 4730/33462 = 0.141
+sweep/r13_14_s2.txt m 14 rank 10 medial 4740/34701 = 0.137
+sweep/r13_14_s3.txt m 14 rank 10 medial 7672/33427 = 0.230
+sweep/r13_15_s1.txt m 15 rank 10 medial 6174/36967 = 0.167
+sweep/r13_15_s2.txt m 15 rank 9 medial 39522/39522 = 1.000
+sweep/r13_15_s3.txt m 15 rank 9 medial 39621/39621 = 1.000
+sweep/r13_17_s1.txt m 17 rank 9 medial 45181/45181 = 1.000
+sweep/r13_17_s2.txt m 17 rank 10 medial 4009/41685 = 0.096
+sweep/r13_17_s3.txt m 17 rank 10 medial 3773/50471 = 0.075
+sweep/r17_16_s1.txt m 16 rank 9 medial 42488/42488 = 1.000
+sweep/r17_16_s2.txt m 16 rank 9 medial 42367/42367 = 1.000
+sweep/r17_16_s3.txt m 16 rank 10 medial 5967/45827 = 0.130
+sweep/r19_20_s1.txt m 20 rank 10 medial 2127/36372 = 0.058
+runs/r31_32_s4.txt m 32 rank 10 medial 1318/32696 = 0.040
+ksttg_p11_19.txt m 19 rank 10 medial 8863/129588 = 0.068

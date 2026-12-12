@@ -1,0 +1,22 @@
+RESULT p=67 K=6 spec=hesse UNSAT nP=33 nL=33 orbit_sizes={9: 1, 12: 1, 36: 1, 72: 10, 108: 5, 216: 15} t=3
+RESULT p=67 K=6 spec=singer:49:1 UNSAT nP=33 nL=33 orbit_sizes={49: 3, 147: 30} t=1
+RESULT p=67 K=6 spec=singer:31:1 SAT size=217 hist={1: 868, 2: 1302, 3: 217, 4: 868, 5: 651, 6: 651} nP=51 nL=51 orbit_sizes={31: 3, 93: 48} t=1
+RESULT p=79 K=6 spec=hesse UNSAT nP=43 nL=43 orbit_sizes={9: 1, 12: 1, 36: 1, 72: 12, 108: 6, 216: 22} t=4
+RESULT p=79 K=6 spec=singer:49:1 UNSAT nP=45 nL=45 orbit_sizes={49: 3, 147: 42} t=1
+RESULT p=79 K=6 spec=singer:43:1 SAT size=301 hist={1: 1204, 2: 903, 3: 301, 4: 1204, 5: 903, 6: 1806} nP=51 nL=51 orbit_sizes={43: 3, 129: 48} t=1
+RESULT p=83 K=6 spec=singer:19:1 UNSAT nP=123 nL=123 orbit_sizes={19: 1, 57: 122} t=56
+RESULT p=83 K=6 spec=octa TIMEOUT nP=323 nL=323 orbit_sizes={3: 1, 4: 1, 6: 1, 12: 60, 24: 260} t=61
+RESULT p=107 K=6 spec=singer:127:1 UNSAT(trivial: a line has no allowed orbit) nP=31
+RESULT p=107 K=6 spec=singer:91:1 UNSAT nP=43 nL=43 orbit_sizes={91: 1, 273: 42} t=0
+RESULT p=107 K=6 spec=singer:13:1 TIMEOUT nP=297 nL=297 orbit_sizes={13: 1, 39: 296} t=61
+RESULT p=107 K=6 spec=octa TIMEOUT nP=523 nL=523 orbit_sizes={3: 1, 4: 1, 6: 1, 12: 78, 24: 442} t=63
+RESULT p=107 K=6 spec=singer:7:1 TIMEOUT nP=551 nL=551 orbit_sizes={7: 1, 21: 550} t=61
+RESULT p=109 K=6 spec=hesse UNSAT nP=75 nL=75 orbit_sizes={9: 1, 12: 1, 36: 1, 54: 1, 72: 18, 108: 8, 216: 45} t=8
+RESULT p=109 K=6 spec=singer:21:1 TIMEOUT nP=191 nL=191 orbit_sizes={21: 1, 63: 190} t=63
+RESULT p=109 K=6 spec=icosa TIMEOUT nP=229 nL=229 orbit_sizes={6: 1, 10: 1, 15: 1, 20: 1, 30: 52, 60: 173} t=62
+RESULT p=109 K=6 spec=hesse_sub TIMEOUT nP=363 nL=363 orbit_sizes={6: 2, 9: 3, 18: 52, 36: 306} t=62
+RESULT p=109 K=6 spec=octa TIMEOUT nP=543 nL=543 orbit_sizes={3: 1, 4: 1, 6: 2, 8: 1, 12: 79, 24: 459} t=62
+RESULT p=109 K=6 spec=singer:7:1 TIMEOUT nP=573 nL=573 orbit_sizes={7: 3, 21: 570} t=63
+RESULT p=113 K=6 spec=klein UNSAT nP=93 nL=93 orbit_sizes={21: 1, 24: 1, 28: 1, 42: 1, 84: 26, 168: 63} t=4
+RESULT p=113 K=6 spec=singer:13:1 TIMEOUT nP=331 nL=331 orbit_sizes={13: 1, 39: 330} t=61
+RESULT p=113 K=6 spec=octa TIMEOUT nP=581 nL=581 orbit_sizes={3: 1, 4: 1, 6: 2, 12: 82, 24: 495} t=62

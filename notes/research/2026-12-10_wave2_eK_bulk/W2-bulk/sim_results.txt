@@ -1,0 +1,28 @@
+31 conic mode 0  block(E=0): medcap,med_n,succ (16.5, 10.5, 12)   bulk(E<sqrt p):  (14.0, 8.0, 12)
+31 conic mode 1  block(E=0): medcap,med_n,succ (13.0, 8.0, 12)   bulk(E<sqrt p):  (12.0, 6.0, 12)
+31 cubic mode 0  block(E=0): medcap,med_n,succ (13.5, 7.0, 12)   bulk(E<sqrt p):  (11.0, 5.0, 12)
+31 cubic mode 1  block(E=0): medcap,med_n,succ (11.0, 5.0, 12)   bulk(E<sqrt p):  (10.0, 4.0, 12)
+31 point mode 0  block(E=0): medcap,med_n,succ (None, None, 0)   bulk(E<sqrt p):  (None, None, 0)
+31 point mode 1  block(E=0): medcap,med_n,succ (None, None, 0)   bulk(E<sqrt p):  (None, None, 0)
+61 conic mode 0  block(E=0): medcap,med_n,succ (22.5, 13.0, 12)   bulk(E<sqrt p):  (18.0, 9.0, 12)
+61 conic mode 1  block(E=0): medcap,med_n,succ (17.0, 9.0, 12)   bulk(E<sqrt p):  (15.0, 8.0, 12)
+61 cubic mode 0  block(E=0): medcap,med_n,succ (18.0, 8.0, 12)   bulk(E<sqrt p):  (15.0, 6.0, 12)
+61 cubic mode 1  block(E=0): medcap,med_n,succ (14.0, 6.5, 12)   bulk(E<sqrt p):  (13.0, 5.0, 12)
+61 point mode 0  block(E=0): medcap,med_n,succ (None, None, 0)   bulk(E<sqrt p):  (None, None, 0)
+61 point mode 1  block(E=0): medcap,med_n,succ (None, None, 0)   bulk(E<sqrt p):  (None, None, 0)
+101 conic mode 0  block(E=0): medcap,med_n,succ (25.0, 14.0, 12)   bulk(E<sqrt p):  (20.0, 10.0, 12)
+101 conic mode 1  block(E=0): medcap,med_n,succ (19.0, 10.0, 12)   bulk(E<sqrt p):  (18.0, 9.0, 12)
+101 cubic mode 0  block(E=0): medcap,med_n,succ (21.0, 9.0, 12)   bulk(E<sqrt p):  (17.0, 7.0, 12)
+101 cubic mode 1  block(E=0): medcap,med_n,succ (17.0, 8.0, 12)   bulk(E<sqrt p):  (15.0, 6.0, 12)
+101 point mode 0  block(E=0): medcap,med_n,succ (None, None, 0)   bulk(E<sqrt p):  (None, None, 0)
+101 point mode 1  block(E=0): medcap,med_n,succ (None, None, 0)   bulk(E<sqrt p):  (None, None, 0)
+151 conic mode 0  block(E=0): medcap,med_n,succ (28.0, 15.0, 12)   bulk(E<sqrt p):  (22.0, 11.0, 12)
+151 conic mode 1  block(E=0): medcap,med_n,succ (22.0, 11.5, 12)   bulk(E<sqrt p):  (20.0, 10.0, 12)
+151 cubic mode 0  block(E=0): medcap,med_n,succ (23.5, 10.5, 12)   bulk(E<sqrt p):  (18.0, 7.0, 12)
+151 cubic mode 1  block(E=0): medcap,med_n,succ (19.0, 9.0, 12)   bulk(E<sqrt p):  (16.0, 7.0, 12)
+151 point mode 0  block(E=0): medcap,med_n,succ (None, None, 0)   bulk(E<sqrt p):  (None, None, 0)
+151 point mode 1  block(E=0): medcap,med_n,succ (None, None, 0)   bulk(E<sqrt p):  (None, None, 0)
+31 conic: 2*ln(N)/ln(1/eta)=18.2  bulk M=sqrt q: 13.7
+61 conic: 2*ln(N)/ln(1/eta)=22.7  bulk M=sqrt q: 17.0
+101 conic: 2*ln(N)/ln(1/eta)=25.9  bulk M=sqrt q: 19.4
+151 conic: 2*ln(N)/ln(1/eta)=28.4  bulk M=sqrt q: 21.3

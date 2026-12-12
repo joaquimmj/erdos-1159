@@ -2,14 +2,15 @@
 
 Erdős problem [#1159](https://www.erdosproblems.com/1159) asks whether some constant C works for every finite
 projective plane: a point set S with 1 ≤ |S ∩ ℓ| ≤ C for every line ℓ. It is open. For one plane Π let
-c(Π) be the least such C. This repository targets the smallest open case, **c(PG(2,13)) ∈ {4, 5}**.
+c(Π) be the least such C. This repository settles the smallest open Desarguesian case: **c(PG(2,13)) = 5** (computer-assisted proof,
+`paper/pg13/main.pdf`).
 
 ## Known small values (see PRIOR_ART.md for sources)
 | q | c(PG(2,q)) | note |
 |---|---|---|
 | 2, 3, 4 | 3 | |
 | 5, 7, 8, 9, 11, 16 | 4 | q=11: Klein's 21-point configuration (Illés–Pisinger 1997); `results/q11_cap4.txt` re-finds it |
-| **13** | **4 or 5** | cap 5 known (Illés–Pisinger 1997, `results/q13_cap5_illes_pisinger24.txt`; Blokhuis–Brouwer–Wilbrink 2003); cap 4 open |
+| **13** | **5** | cap 5 known (Illés–Pisinger 1997, `results/q13_cap5_illes_pisinger24.txt`; Blokhuis–Brouwer–Wilbrink 2003); cap 4 excluded by computer-assisted proof, `paper/pg13/main.pdf` |
 | 17, 19 | 4 or 5 | cap 5: `results/q17_cap5.txt`, `results/q19_cap5.txt` |
 | 23, 29 | ≤ 5 | plasma-ai/erdos |
 
@@ -40,14 +41,22 @@ gcc -O2 -o bs src/bs.c && ./bs 13 4 600 1          # local search (SAT side)
 GitHub Actions: `cubes.yml` (all cases in parallel, kissat or CaDiCaL, drat-trim check), `sat.yml` (single
 instance from `gen_cnf.py`).
 
-## Paper (working draft)
+## Paper: c(PG(2,13)) = 5
+`paper/pg13/main.pdf` (sources in `paper/pg13/`, check scripts in `paper/pg13/checks/`) gives the full proof that no
+cap-4 blocking set of PG(2,13) exists: reductions, certificates, the 24 case refutations (DRAT/LRAT-checked), and in
+Section 9 an exact list of what is proved by hand, what is computed and what has to be trusted. Problem #1159 itself
+remains open.
+
+## Working notes (earlier draft)
 `paper/paper.tex` (compiled: `paper/paper.pdf`) explains the problem, the reductions and every result so far, with the status of each claim. It is updated as computations finish.
 
 ## Current results
 - PG(2,11): **the minimum size of a cap-4 blocking set is 21** (Klein's set is optimal): the last case (5,20) is excluded
   by exact certificates using two polynomial-method lemmas (Rédei / lacunary polynomials), `results/counting/polynomial/`;
   the other cases by counting certificates and DRAT proofs, `results/q11_cap4_min_status.md`.
-- PG(2,13): a minimal cap-4 blocking set has 24 ≤ |S| ≤ 34 (24 of the 37 cases remain): exact Farkas certificates,
+- PG(2,13): **all 24 remaining cases are closed (12 Dec 2026), so c(PG(2,13)) = 5**: `paper/pg13/main.pdf`,
+  `results/q13_cap4_status.md`.
+- PG(2,13): a minimal cap-4 blocking set has 24 ≤ |S| ≤ 34 (24 of the 37 cases remained after this step): exact Farkas certificates,
   `results/counting/` and `results/counting/polynomial/`.
 - PG(2,13): no cap-4 blocking set has a nontrivial collineation stabilizer: `results/q13_symmetric/`.
 - PG(2,13), case 8-25 is excluded by two independent DRAT-checked splits (`results/q13_825/`, reductions in

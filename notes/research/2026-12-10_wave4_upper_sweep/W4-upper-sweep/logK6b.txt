@@ -1,0 +1,20 @@
+RESULT p=137 K=6 spec=singer:259:1 UNSAT(trivial: a line has no allowed orbit) nP=25
+RESULT p=137 K=6 spec=singer:73:1 UNSAT nP=87 nL=87 orbit_sizes={73: 1, 219: 86} t=1
+RESULT p=137 K=6 spec=singer:37:1 TIMEOUT nP=171 nL=171 orbit_sizes={37: 1, 111: 170} t=61
+RESULT p=139 K=6 spec=hesse UNSAT nP=113 nL=113 orbit_sizes={9: 1, 12: 1, 36: 1, 72: 22, 108: 11, 216: 77} t=12
+RESULT p=139 K=6 spec=singer:39:1 UNSAT nP=167 nL=167 orbit_sizes={39: 1, 117: 166} t=51
+RESULT p=139 K=6 spec=icosa TIMEOUT nP=361 nL=361 orbit_sizes={6: 1, 10: 1, 15: 1, 20: 1, 30: 67, 60: 290} t=64
+RESULT p=139 K=6 spec=singer:13:1 TIMEOUT nP=501 nL=501 orbit_sizes={13: 3, 39: 498} t=63
+RESULT p=139 K=6 spec=hesse_sub TIMEOUT nP=577 nL=577 orbit_sizes={6: 2, 9: 1, 18: 68, 36: 506} t=64
+RESULT p=149 K=6 spec=singer:217:1 UNSAT(trivial: a line has no allowed orbit) nP=35
+RESULT p=149 K=6 spec=singer:103:1 UNSAT nP=73 nL=73 orbit_sizes={103: 1, 309: 72} t=1
+RESULT p=149 K=6 spec=singer:31:1 TIMEOUT nP=241 nL=241 orbit_sizes={31: 1, 93: 240} t=61
+RESULT p=149 K=6 spec=icosa TIMEOUT nP=411 nL=411 orbit_sizes={6: 1, 10: 1, 15: 1, 30: 72, 60: 336} t=63
+RESULT p=151 K=6 spec=hesse UNSAT nP=131 nL=131 orbit_sizes={9: 1, 12: 1, 36: 1, 72: 24, 108: 12, 216: 92} t=10
+RESULT p=151 K=6 spec=singer:21:1 TIMEOUT nP=365 nL=365 orbit_sizes={21: 1, 63: 364} t=62
+RESULT p=151 K=6 spec=icosa TIMEOUT nP=423 nL=423 orbit_sizes={6: 1, 10: 1, 12: 1, 15: 1, 20: 1, 30: 73, 60: 345} t=63
+RESULT p=151 K=6 spec=hesse_sub TIMEOUT nP=677 nL=677 orbit_sizes={6: 2, 9: 1, 18: 74, 36: 600} t=63
+RESULT p=127 K=6 spec=hesse UNSAT nP=97 nL=97 orbit_sizes={9: 1, 12: 1, 36: 1, 72: 21, 108: 10, 216: 63} t=7
+RESULT p=127 K=6 spec=klein UNSAT nP=115 nL=115 orbit_sizes={21: 1, 24: 1, 28: 1, 56: 1, 84: 30, 168: 81} t=6
+RESULT p=127 K=6 spec=hesse_sub TIMEOUT nP=485 nL=485 orbit_sizes={6: 2, 9: 1, 18: 62, 36: 420} t=62
+RESULT p=127 K=6 spec=octa TIMEOUT nP=727 nL=727 orbit_sizes={3: 1, 4: 1, 6: 1, 8: 1, 12: 93, 24: 630} t=62

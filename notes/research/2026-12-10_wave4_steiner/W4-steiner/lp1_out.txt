@@ -1,0 +1,15 @@
+5 [0, 1, 4] UNSAT 0.0 s
+7 [0, 1, 4] UNSAT 4.0 s
+
+[exited with code 124]
+7 window 10 23 feasible s 11 .. 22 12 min D (7, 11, 0) 3q+9/8= 22.125
+11 window 17 32 feasible s 18 .. 31 14 min D (13, 18, 4) 3q+9/8= 34.125
+13 window 20 37 feasible s 22 .. 35 14 min D (19, 22, 10) 3q+9/8= 40.125
+17 window 27 46 feasible s 29 .. 45 16 min D (16, 45, 16) 3q+9/8= 52.125
+19 window 30 51 feasible s 32 .. 49 18 min D (22, 32, 0) 3q+9/8= 58.125
+23 window 37 60 feasible s 39 .. 58 20 min D (25, 39, 7) 3q+9/8= 70.125
+29 window 48 73 feasible s 50 .. 70 21 min D (33, 50, 29) 3q+9/8= 88.125
+31 window 51 78 feasible s 53 .. 74 22 min D (28, 53, 0) 3q+9/8= 94.125
+37 window 62 91 feasible s 65 .. 88 24 min D (46, 65, 0) 3q+9/8= 112.125
+
+[exited with code 0]

@@ -1,0 +1,20 @@
+== 2608.02568v3 | Albert Cochrane, Chi Hoi Yip, Semin Yoo
+Additive decompositions of multiplicative subgroups via differential identities
+We develop a local-to-global differential framework for additive decomposition problems involving multiplicative subgroups of prime fields. Starting from Hanson--Petridis-type auxiliary polynomials, we use degree bounds, in the spirit of Stepanov's method, to lift local coefficient relations at their roots to global differential identities. This yields a unified treatment of \[ H=A+B,\qquad H\cup\{0\}=A-A,\qquad H=A\mathbin{\widehat{+}} A,\qquad H\cup\{0\}=A\mathbin{\widehat{+}} A, \] where $H$ is a proper multiplicative subgroup. This circle of problems is motivated by Sárközy's conjecture on the additive irreducibility of nonzero quadratic residues and its generalizations to multiplicative subgroups. Rudnev and Tyrrell recently classified all decompositions $H=A+B$, building on the approach introduced by Hanson--Petridis and further developed by Kalmynin. Our framework gives a new polynomial proof of the Rudnev--Tyrrell classification and substantially streamlines the existing proofs: it gives an independent proof of Kalmynin's equal-size theorem and reduces the classification to direct coefficient comparisons, avoiding the residue-theoretic input and more elaborate arithmetic analysis of earlier proofs. It also yields a streamlined proof of Kalmynin's resolution of a conjecture of Lev and Sonn on $H\cup\{0\}=A-A$. For the two restricted-sumset problems, we obtain complete classifications, substantially improving earlier results of Shkredov and Yip. We also establish some stability refinements.
+
+== 2401.04756v2 | Emmanuel Kowalski
+Exponential sums over small subgroups, revisited
+This is an expository account of the proof of the theorem of Bourgain, Glibichuk and Konyagin which provides non-trivial bounds for exponential sums over very small multiplicative subgroups of prime finite fields.
+
+== 2611.28533v1 | Albert Cochrane, Todd Cochrane, Craig Spencer
+Stepanov's method and uniform sumset estimates in arbitrary finite fields
+Let $A<\mathbb F_q^\times$ be a proper multiplicative subgroup that generates $\mathbb F_q$ over its prime field. We prove that \[ |A+A|\ge \tfrac18|A|^{3/2} \] whenever $|A|<q^{2/3}$, uniformly in the characteristic and extension degree, without quantitative restrictions on intersections with proper subfields. Moreover, in contrast with what is expected in prime fields, we show that no uniform bound with exponent larger than $5/3$ holds in $\mathbb F_q$ even for $|A| \approx q^{1/2}$. The proof's key idea is to run the prime-field Stepanov method in reverse, constructing an auxiliary polynomial whose specialization vanishes identically instead of requiring it to be nonzero.
+
+== 0705.4573v1 | Par Kurlberg
+Bounds on exponential sums over small multiplicative subgroups
+We show that there is significant cancellation in certain exponential sums over small multiplicative subgroups of finite fields, giving an exposition of the arguments by Bourgain and Chang.
+
+== 1302.3839v3 | Ilya D. Shkredov, Elena V. Solodkova, Ilya V. Vyugin
+Intersections of multiplicative subgroups and Heilbronn's exponential sum
+The paper is devoted to some applications of Stepanov method. In the first part of the paper we obtain the estimate of the cardinality of the set, which is obtained as an intersection of additive shifts of some different subgroups of F^*_p. In the second part we prove a new upper bound for Heilbronn's exponential sum and obtain a series of applications of our result to distribution of Fermat quotients. Also we study additive decompositions of multiplicative subgroups.
+

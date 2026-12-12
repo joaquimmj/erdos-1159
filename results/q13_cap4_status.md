@@ -288,3 +288,193 @@ soundness argument is written in ENCODING.md (in preparation for the splits abov
   `results/q13_1134/xcc_48320935150/`).
 - Split argument for both: `compute/allt4q/NOTE.md` (coverage and the D1 paragraph) + `compute/xcc/NOTE.md` §2, §3.
 - Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 11-34 (12 of 24).
+
+## 2026-12-09 (22:30 UTC): 10-32 closed by the xcc route; xccl 1.3 and D1o in use
+- **10-32 closed.** Actions run 48320949313 (`compute/x1032`, xccl 1.2, 65/65 jobs success): all 1,860 items kept by
+  D1 (120 of 1,980 dropped) `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 10 32 <logs> --drop d1`: verified 1,860/1,860, missing 0, bad 0, 0 sha mismatches,
+  **ACCEPTED** (`results/q13_1032/acceptance_xcc.txt`, logs `results/q13_1032/xcc_48320949313/`). Split argument as for 8-27.
+- xccl 1.3 (f927c3c) and drop rule D1o (52523d6, `compute/allt4q/dropd1o.py`, pinned key table `d1o_keys.tsv`) adopted after
+  adversarial review. The 11 remaining cases were re-dispatched at 21:53 UTC on the D1o+R11d-kept items with xccl 1.3
+  (`compute/y<KS>`, runs 48414108194..48414248478; 472,700 items instead of 639,220 under D1); acceptance with
+  `--drop d1or11d`.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 10-32, 11-34 (13 of 24).
+
+## 2026-12-10: fixes after the adversarial audit (`notes/research/2026-12-10_q13_audit/report.md`)
+- **Window kills archived (audit S1).** 6-24 t4 = 33, 7-24 t4 = 31, 32 and 10-33 t4 = 73: lemma-free level-2
+  certificates (`compute/l2cat/l2bb.py` + `verify_l2bb.py`, LEMMAS unset), 1/1, 4/4, 439/439, 6/6, all `CASE IMPOSSIBLE`,
+  `unconditional`; files and outputs in `results/counting/l2kills/`. Paper: Proposition prop:l2kills next to Theorem
+  poly; the case-table caption and `compute/l2cat/items.py` cite it. 7-24 t4 = 31 no longer depends on Lemma Delta.
+- **Lemma T in the paper (audit S1).** Subsection "Cube directions": Lemma T (T1, T2) with proof, the triple-point lemma
+  (type (10,1,0,3) / (10,0,1,3), exactly one LI-secant, root bound B4), the corollary n <= 6, Proposition prop:tmax
+  (T3: TMAX = 2 at |S| in {24,25,26}; T4-T6: TMAX = 3 at s = 24), and the three-line proof that 6-24 t4 = 36 is
+  impossible (>= 60 triple points against 3 t2 = 45). The TMAX = 3 certificate of 6-24-36 (597/597) is now archived:
+  `results/counting/lemmaT/certs/l2_6_36_T3.json.gz`, `out_6_36_T3.txt`.
+- **xcc route statements (audit S2).** Paper: lex-leader lemma (= harditems Lemma 2.3) with proof; R8g as a map lemma
+  (h(N) in N(F*) with Z' = sorted((Z - e)/(v - u)); uniqueness of the normalising map proved, and not needed);
+  D1 and D1o as one corollary for any pinned key K_t (one key only, never a union of drop sets, never with --elz); R11d
+  as a corollary of the lex-leader lemma (the empty-clause justification of dropd1.py §4 applies only to genh CNFs).
+  "What is not machine-checked" now lists Lemmas P, Delta, BB86 and its three uses, Lemma T and its consequences, the
+  WLOG frames of T3/T4 (enum3/enum4), R11d, D1/D1o and their implementation, the typeprune claim, the 6-27 t4 = 40
+  search programs, and the CI-log trust base. Stale Q1 bullet rewritten.
+- **lrat-check-strict heap overflow (audit S3)**: documented in `compute/xcc/NOTE.md` §3 with the argument why it cannot
+  affect an accepted item (lrat-trim must also verify; honest lemmas have <= 169 literals and cannot reach it). The
+  pinned checker is unchanged.
+
+## Open items from the 2026-12-10 audit
+Not done on 2026-12-10, because they need large new runs, a change of a pinned tool, or a human reader.
+1. **Theorem.** All 24 cases are closed by computation (the last, 8-30, accepted on 2026-12-12 with `accept.py --drop d1or11d`).
+   Before c(PG(2,13)) = 5 is stated as a theorem, the human-review items below (Lemma Delta, Lemma T, the lex-leader and
+   D1/D1o/R11d corollaries) remain open.
+2. **Human review.** Lemma Delta (needed for 6-23, 7-23, i.e. s >= 24); Lemma T, the triple-point lemma and B4; the
+   lex-leader lemma, R8g and the D1/D1o/R11d corollaries (paper, sections on cube directions and on the xcc route).
+3. **6-27 t4 = 40 has no DRAT/LRAT certificate** (three exhaustive search programs, 112/112 items). Preferred: run 6-27
+   through the all-t4 xcc route (`mkcaseq.py 6 27`, `dropd1o.py`/`accept.py`), which covers every t4 and gives an LRAT
+   closure; this is a large run, not started. Until then 6-27 is closed under the weaker standard stated in the paper
+   (exact search by at least two independently written programs, said so explicitly), not under the drat-trim rule at
+   the top of this file.
+4. **CNF-rebuild acceptance of the DRAT routes.**
+   - 8-25 primary route (`compute/q13_8_25`, run 47406096813): no script rebuilds all 6,600 CNF hashes; `item.sh` appends
+     an unlogged `$EXTRA` to the gen2 flags. Needed: a full rehash script and its output (about 2 CPU-h). (8-25 is also
+     closed by the cube-and-conquer route, `check_cnc.py`.)
+   - 7-24 t4 = 39 (runs 47541192060, 47559221123): `accept739.py` checks indices and verdicts only; a full rehash of the
+     18,480 item CNFs (about 8 CPU-h) and the tier-B certificate (27 MB, sha 73558a2c...) are not archived.
+   - 9-28 and 10-31: only the base CNF hashes are rebuilt (`check_base.py`); the 220 leaf CNFs per item (base +
+     `units.py`) are bound only by the leaf digest; the shas of `item.sh` and `units.py` are not logged. Needed:
+     `check_base.py` rebuilding a sample of leaf CNFs; log both shas in future runs; ENCODING.md §19 written generically
+     in k so that it covers 10-31. Also `check_base.py` compares `w[4]` with a prefix-stripped value (duplicate test).
+5. **Large level-2 certificates not archived** (30-173 MB each): 7-24 t4 = 35, 36, 37, 38, 40 and 6-25 t4 = 33..37 have
+   ITEM lines with hashes only. Needed: publish them, or put the regeneration commands with the expected hashes in the
+   paper (the audit regenerated 7-24-35, 7-24-38, 7-24-40, 6-25-33..37 with identical hashes); archive the SURV line
+   of the 7-24-38 survivor (now only prose in `compute/c724_l2box/README.md`); add a `v1 >= 2q+1-s` option to the
+   verifier so that 7-24-38 ends in CASE IMPOSSIBLE mechanically.
+6. **TMAX = 2 route for 6-24 and 7-24** (audit S2 opportunity): run `compute/lemmaT25/itemg.py` with TMAX = 2 on 6-24
+   (t4 = 33, 35, 36) and 7-24 (t4 = 31..40), archive, and make it the primary route (it removes BB86, T4-T6 and the
+   18,480-item SAT split of 7-24 t4 = 39 from these closures). Not run on 2026-12-10.
+7. **Pinned tools (S3), deferred so that no pinned file changes:** fix `lrat-check-strict` (grow the table in a loop,
+   reject duplicate literals and lemmas longer than nVar, ASan test in `test_xcc.py`); pin the shas of `dropd1o.py`
+   (e86e8c735c11fb35), `dropd1.py` (92da09561674a3ef) and `mkcaseq.py` (f40d9ff35ae7fa22) in `accept.py` and refuse a
+   mismatch; give `accept.py --subset` a distinct exit code; assert a single `--drop` per case; log the drat-trim commit
+   in the DRAT routes and re-check a sample of DRAT proofs with a second checker; reword the TOCTOU sentence of
+   `compute/xcc/NOTE.md` §3 ("cannot alter the CNF ... without being detected"); record the commands of the plan
+   certificates of 7-27 and 8-29.
+8. **Docstrings of pinned files** (not edited; the paper is the reference version): `dropd1.py` §2 cites the uniqueness
+   of the normalising map from ENCODING.md §12.1, which shows existence only (the paper proves uniqueness and shows it is
+   not needed); `dropd1.py` §4 justifies R11d by the empty clause of the `--clsvec` CNF, which the direct CNF of the xcc
+   route does not contain (paper: corollary of the lex-leader lemma); `dropd1.py` §1, `dropd1o.py` §1 and
+   harditems Lemma 2.3 say "steps 3-6 fix every line through P0" (step 5 does not; not used by the paper's proof).
+9. **Nits (S4).** `verify_certs.py` and `mycheck.py` do not assert z = 0 when k = None (`verify_o.py` does); Lemma Delta
+   (ii): spell out the total-degree argument and pi(b - aY, Y) != 0; Lemma P: add the hypothesis s >= p + 1; 7-22: "no
+   Farkas certificate" holds at level one only (Delta_1 also excludes it); the bound s <= 1 + 3k + 2(q - k) is not sharp;
+   "type forced" in harditems l.18 holds for single-type cases only; xccl 1.3 is described in the paper, the NOTE samples
+   one full UP-implication check; NOTE "minimality dropped": say "beyond the tangents at P0 and Q1";
+   `results/q13_825/README.md` still says "under review"; the 2026-12-05 entry of this file says TMAX 4 for 7-24/33, the
+   certificate uses TMAX = 5; `results/test_sets/q7_cap4_k*_s*.txt` are not minimal; `cnf4.py` cites a README that does
+   not exist.
+
+## 2026-12-10 (03:50 UTC): 7-26 closed by the xcc route (xccl 1.3, D1o)
+- **7-26 closed.** Actions run 48425434935 (`compute/y726`, xccl 1.3, all jobs success): all 95,440 items kept by
+  D1o+R11d (41,840 of 137,280 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 7 26 <logs> --drop d1or11d`: plan verified, verified 95,440/95,440, missing 0, bad 0,
+  0 sha mismatches, **ACCEPTED** (`results/q13_726/acceptance_xcc.txt`, logs `results/q13_726/xcc_48425434935/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 8-25, 8-26, 8-27, 9-28, 9-29, 10-31, 10-32, 11-34 (14 of 24).
+
+## 2026-12-10 (04:50 UTC): 9-30 closed by the xcc route (xccl 1.3, D1o)
+- **9-30 closed.** Actions run 48425447829 (`compute/y930`, xccl 1.3, all jobs success): all 8,620 items kept by
+  D1o+R11d (3,920 of 12,540 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 9 30 <logs> --drop d1or11d`: plan verified (t4 = 53..66), verified 8,620/8,620, missing 0,
+  bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_930/acceptance_xcc.txt`, logs `results/q13_930/xcc_48425447829/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 8-25, 8-26, 8-27, 9-28, 9-29, 9-30, 10-31, 10-32, 11-34 (15 of 24).
+
+## 2026-12-10 (07:00 UTC): 8-28 and 10-33 closed by the xcc route (xccl 1.3, D1o)
+- **8-28 closed.** Actions run 48425459836 (`compute/y828`, xccl 1.3, all jobs success): all 33,920 items kept by
+  D1o+R11d (14,920 of 48,840 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 8 28 <logs> --drop d1or11d`: plan verified (spectra t4 = 43..56), verified 33,920/33,920, missing 0,
+  bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_828/acceptance_xcc.txt`, logs `results/q13_828/xcc_48425459836/`).
+- **10-33 closed.** Actions run 48425474078 (`compute/y1033`, xccl 1.3, all jobs success): all 1,380 items kept by
+  D1o+R11d (600 of 1,980 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 10 33 <logs> --drop d1or11d`: plan verified (spectra t4 = 73..82), verified 1,380/1,380, missing 0,
+  bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_1033/acceptance_xcc.txt`, logs `results/q13_1033/xcc_48425474078/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 8-25, 8-26, 8-27, 8-28, 9-28, 9-29, 9-30, 10-31, 10-32, 10-33, 11-34 (17 of 24).
+
+## 2026-12-10 (09:05 UTC): 7-28 closed by the xcc route (xccl 1.3, D1o)
+- **7-28 closed.** Actions run 48425487538 (`compute/y728`, xccl 1.3, all jobs success): all 28,280 items kept by
+  D1o+R11d (12,640 of 40,920 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 7 28 <logs> --drop d1or11d`: plan verified (spectra t4 = 43..49), verified 28,280/28,280,
+  missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_728/acceptance_xcc.txt`, logs `results/q13_728/xcc_48425487538/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-28, 8-25, 8-26, 8-27, 8-28, 9-28, 9-29, 9-30, 10-31, 10-32, 10-33, 11-34 (18 of 24).
+
+## 2026-12-10 (13:15 UTC): 9-32 closed by the xcc route (xccl 1.3, D1o)
+- **9-32 closed.** Actions run 48425500294 (`compute/y932`, xccl 1.3, all jobs success): all 5,520 items kept by
+  D1o+R11d (2,400 of 7,920 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 9 32 <logs> --drop d1or11d`: plan verified (spectra t4 = 66..72), verified 5,520/5,520,
+  missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_932/acceptance_xcc.txt`, logs `results/q13_932/xcc_48425500294/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-28, 8-25, 8-26, 8-27, 8-28, 9-28, 9-29, 9-30, 9-32, 10-31, 10-32, 10-33, 11-34 (19 of 24).
+
+## 2026-12-10 (23:10 UTC): 7-27 closed by the xcc route (xccl 1.3, D1o)
+- **7-27 closed.** Actions run 48425514246 (`compute/y727`, xccl 1.3, all jobs success): all 179,960 items kept by
+  D1o+R11d (78,760 of 258,720 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 7 27 <logs> --drop d1or11d`: plan verified (spectra t4 = 39..47), verified 179,960/179,960,
+  missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_727/acceptance_xcc.txt`, logs `results/q13_727/xcc_48425514246/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-27, 7-28, 8-25, 8-26, 8-27, 8-28, 9-28, 9-29, 9-30, 9-32, 10-31, 10-32, 10-33, 11-34 (20 of 24).
+
+## 2026-12-11 (12:25 UTC): 9-31 closed by the xcc route (xccl 1.3, D1o)
+- **9-31 closed.** Actions runs 48425527450 (63 chunks; 24 chunks cancelled by GitHub's 24 h queue limit, never started)
+  and 48702702722 (those 24 chunks, `only=55,64-86`, same code), `compute/y931`, xccl 1.3: all 14,260 items kept by
+  D1o+R11d (6,200 of 20,460 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts.
+  `python3 compute/xcc/accept.py 9 31 <logs> --drop d1or11d`: plan verified (spectra t4 = 59..69), verified 14,260/14,260,
+  missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_931/acceptance_xcc.txt`, logs
+  `results/q13_931/xcc_48425527450/`, `results/q13_931/xcc_48702702722/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-27, 7-28, 8-25, 8-26, 8-27, 8-28, 9-28, 9-29, 9-30, 9-31, 9-32, 10-31, 10-32, 10-33, 11-34 (21 of 24).
+
+## 2026-12-11 (20:40 UTC): 8-29 closed by the xcc route (xccl 1.3, D1o)
+- **8-29 closed.** Actions runs 48742847970 (chunks 0..41) and 48780365436 (chunks 42..82), `compute/y829`, xccl 1.3;
+  the first run 48425540705 was cancelled by GitHub's 24 h queue limit before any job started. All 52,080 items kept by
+  D1o+R11d (23,160 of 75,240 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts, 0 duplicate item indices.
+  `python3 compute/xcc/accept.py 8 29 <logs> --drop d1or11d`: plan verified (spectra t4 = 48..58), verified 52,080/52,080,
+  missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_829/acceptance_xcc.txt`, logs
+  `results/q13_829/xcc_48742847970/`, `results/q13_829/xcc_48780365436/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-27, 7-28, 8-25, 8-26, 8-27, 8-28, 8-29, 9-28, 9-29, 9-30, 9-31, 9-32, 10-31, 10-32, 10-33, 11-34 (22 of 24).
+- Open: 8-30 (not yet re-dispatched), 8-31 (run 48835383528, chunks 0..44, running).
+
+## 2026-12-12 (05:00 UTC): 8-31 closed by the xcc route (xccl 1.3, D1o)
+- **8-31 closed.** Actions runs 48835383528 (chunks 0..44) and 48880495418 (chunks 45..89), `compute/y831`, xccl 1.3;
+  the first run 48425553111 was cancelled by GitHub's 24 h queue limit before any job started. All 14,140 items kept by
+  D1o+R11d (6,320 of 20,460 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16 17a251b6c22c0e3d)
+  `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts, 0 duplicate item indices.
+  `python3 compute/xcc/accept.py 8 31 <logs> --drop d1or11d`: plan verified (spectra t4 = 59..62), verified 14,140/14,140,
+  missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_831/acceptance_xcc.txt`, logs
+  `results/q13_831/xcc_48835383528/`, `results/q13_831/xcc_48880495418/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-27, 7-28, 8-25, 8-26, 8-27, 8-28, 8-29, 8-31, 9-28, 9-29, 9-30, 9-31, 9-32, 10-31, 10-32, 10-33, 11-34 (23 of 24).
+- Open: 8-30 (run 48914447463, chunks 0..41 of 126, running; chunks 42..125 to follow).
+
+## 2026-12-12 (17:12 UTC): 8-30 closed by the xcc route (xccl 1.3, D1o)
+- **8-30 closed.** Actions runs 48914447463 (chunks 0..41), 48938198124 (chunks 42..83) and 48960238666 (chunks 84..125),
+  `compute/y830`, xccl 1.3; the first run 48425567189 was cancelled by GitHub's 24 h queue limit before any job started.
+  All 39,100 items kept by D1o+R11d (17,000 of 56,100 dropped by `dropd1o.py`, sha16 e86e8c735c11fb35, key table sha16
+  17a251b6c22c0e3d) `UNSAT`, lrat-check-strict `c VERIFIED` and lrat-trim `s VERIFIED`, 0 other verdicts, 0 duplicate item
+  indices (126 logs).
+  `python3 compute/xcc/accept.py 8 30 <logs> --drop d1or11d`: plan verified (spectra t4 = 53..60), verified 39,100/39,100,
+  missing 0, bad 0, 0 sha mismatches, **ACCEPTED** (`results/q13_830/acceptance_xcc.txt`, logs
+  `results/q13_830/xcc_48914447463/`, `results/q13_830/xcc_48938198124/`, `results/q13_830/xcc_48960238666/`).
+  Split argument: `compute/allt4q/NOTE.md` (coverage, D1o paragraph) + `compute/xcc/NOTE.md` section 2, 3.
+- Closed cases: 6-24, 6-25, 6-27, 7-24, 7-25, 7-26, 7-27, 7-28, 8-25, 8-26, 8-27, 8-28, 8-29, 8-30, 8-31, 9-28, 9-29, 9-30, 9-31, 9-32, 10-31, 10-32, 10-33, 11-34 (24 of 24).
+- Open: none. The human-review items of "Open items from the 2026-12-10 audit" remain.

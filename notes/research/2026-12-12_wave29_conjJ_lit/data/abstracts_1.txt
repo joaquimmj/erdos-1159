@@ -1,0 +1,20 @@
+== 1109.6539v2 | Koichi Betsumiya, Mitsugu Hirasaka, Takao Komatsu, Akihiro Munemasa
+Upper bounds on cyclotomic numbers
+In this article, we give upper bounds for cyclotomic numbers of order e over a finite field with q elements, where e is a divisor of q-1. In particular, we show that under certain assumptions, cyclotomic numbers are at most $\lceil\frac{k}{2}\rceil$, and the cyclotomic number (0,0) is at most $\lceil\frac{k}{2}\rceil-1$, where k=(q-1)/e. These results are obtained by using a known formula for the determinant of a matrix whose entries are binomial coefficients.
+
+== 1910.08572v2 | Javier Fresán
+Équirépartition de sommes exponentielles (travaux de Katz)
+Many exponential sums over finite fields, including Gauss sums and Kloosterman sums, arise as the Fourier transform with respect to a character of the trace function of an $\ell$-adic sheaf on a commutative algebraic group. We study the equidistribution of these sums when the sheaf is fixed but the character varies over larger and larger extensions of the finite field. For the additive group, monodromy governs equidistribution by a theorem of Deligne. A few years ago, Katz solved the multiplicative variant of the question in a work where Tannakian ideas play an essential role.
+
+== 2406.16805v2 | Sophie Huczynska, Laura Johnson, Maura B. Paterson
+Beyond uniform cyclotomy
+Cyclotomy, the study of cyclotomic classes and cyclotomic numbers, is an area of number theory first studied by Gauss. It has natural applications in discrete mathematics and information theory. Despite this long history, there are significant limitations to what is known explicitly about cyclotomic numbers, which limits the use of cyclotomy in applications. The main explicit tool available is that of uniform cyclotomy, introduced by Baumert, Mills and Ward in 1982. In this paper, we present an extension of uniform cyclotomy which gives a direct method for evaluating all cyclotomic numbers over $GF(q^n)$ of order dividing $(q^n-1)/(q-1)$, for any prime power $q$ and $n \geq 2$, which does not use character theory nor direct calculation in the field. This allows the straightforward evaluation of many cyclotomic numbers for which other methods are unknown or impractical. Our methods exploit connections between cyclotomy, Singer difference sets and finite geometry.
+
+== 1903.07314v1 | Tai Do Duc, Ka Hin Leung, Bernhard Schmidt
+Upper Bounds for Cyclotomic Numbers
+Let $q$ be a power of a prime $p$, let $k$ be a nontrivial divisor of $q-1$ and write $e=(q-1)/k$. We study upper bounds for cyclotomic numbers $(a,b)$ of order $e$ over the finite field $\mathbb{F}_q$. A general result of our study is that $(a,b)\leq 3$ for all $a,b \in \mathbb{Z}$ if $p> (\sqrt{14})^{k/ord_k(p)}$. More conclusive results will be obtained through separate investigation of the five types of cyclotomic numbers: $(0,0), (0,a), (a,0), (a,a)$ and $(a,b)$, where $a\neq b$ and $a,b \in \{1,\dots,e-1\}$. The main idea we use is to transform equations over $\mathbb{F}_q$ into equations over the field of complex numbers on which we have more information. A major tool for the improvements we obtain over known results is new upper bounds on the norm of cyclotomic integers.
+
+== 2109.11961v6 | Arthur Forey, Javier Fresán, Emmanuel Kowalski
+Arithmetic Fourier transforms over finite fields: generic vanishing, convolution, and equidistribution
+We study the arithmetic Fourier transforms of trace functions on general connected commutative algebraic groups. To do so, we first prove a generic vanishing theorem for twists of perverse sheaves by characters, and using this tool, we construct a tannakian category with convolution as tensor operation. Using Deligne's Riemann Hypothesis, we show how this leads to a general equidistribution theorem for the discrete Fourier transforms of trace functions of perverse sheaves, generalizing the work of Katz in the case of the multiplicative group. We then give some concrete examples of applications of these results and raise a number of questions.
+

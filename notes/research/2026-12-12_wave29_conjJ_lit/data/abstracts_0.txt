@@ -1,0 +1,24 @@
+(Abstracts retrieved from the arXiv API on 2026-12-12 with scripts/arxiv_abs.py; first retrieval, copied here because a
+later re-run hit the API rate limit.)
+
+== 1305.3405v3 | Qing Lu, Weizhe Zheng, Zhiyong Zheng
+On the distribution of Jacobi sums
+Let F_q be a finite field of q elements. For multiplicative characters chi_1,...,chi_m of F_q^x, we let J(chi_1,...,chi_m) denote the Jacobi sum. Nicholas Katz and Zhiyong Zheng showed that for m=2, the normalized Jacobi sum q^{-1/2}J(chi_1,chi_2) (chi_1chi_2 nontrivial) is asymptotically equidistributed on the unit circle as q -> infinity, when chi_1 and chi_2 run through all nontrivial multiplicative characters of F_q^x. In this paper, we show a similar property for m >= 2. More generally, we show that the normalized Jacobi sum q^{-(m-1)/2}J(chi_1,...,chi_m) (chi_1...chi_m nontrivial) is asymptotically equidistributed on the unit circle, when chi_1,...,chi_m run through arbitrary sets of nontrivial multiplicative characters of F_q^x with two of the sets being sufficiently large. The case m=2 answers a question of Shparlinski.
+
+== 1809.04286v1 | Ping Xi
+Equidistributions of Jacobi sums
+Let F_q be a finite field of q elements. We show that the normalized Jacobi sum J(chi,eta)/sqrt(q), for each fixed non-trivial multiplicative character eta, becomes equidistributed in the unit circle as q -> +infinity, when chi runs over all non-trivial multiplicative characters different from eta^{-1}. Previously, the similar equidistribution was obtained by Katz and Zheng by varying both of chi and eta. On the other hand, we also obtain the equidistribution of J(chi,eta) as (chi,eta) runs over X x Y in (F^*^)^2, as long as |X| > q^{1/2+eps} and |Y| > q^eps for any eps > 0. This updates a recent work of Lu, Zheng and Zheng, who require |X||Y| > q log^2 q. The main ingredient is the estimate for hypergeometric sums due to Katz.
+
+== 2005.14358v3 | Qing Lu, Weizhe Zheng
+On the distribution of multivariate Jacobi sums
+Let F_q be a finite field of q elements. We show that the normalized Jacobi sum q^{-(m-1)/2}J(chi_1,...,chi_m) (chi_1...chi_m nontrivial) is asymptotically equidistributed on the unit circle, when chi_1 in A_1,...,chi_m in A_m run through arbitrary sets of nontrivial multiplicative characters of F_q^x, if #A_1 >= q^{1/2+eps}, #A_2 >= (log q)^{1/delta - 1} for eps > delta > 0 fixed and q -> infinity or if #A_1 #A_2 / q -> infinity. This extends previous results of Xi, Z. Zheng, and the authors.
+
+== 2207.12439v3 | Antonio Rojas-Leon
+Equidistribution and independence of Gauss sums
+We prove a general independent equidistribution result for Gauss sums associated to n monomials in r variable multiplicative characters over a finite field, which generalizes several previous equidistribution results for Gauss and Jacobi sums. As an application, we show that any relation satisfied by these Gauss sums must be a combination of the conjugation relation G(chi)G(chibar) = +-q, Galois conjugation invariance and the Hasse-Davenport product formula.
+
+== 2406.16805v2 | Sophie Huczynska, Laura Johnson, Maura B. Paterson
+Beyond uniform cyclotomy
+(abstract: see arxiv_hits_1.txt; TeX source read, sections 3-5: cyclotomic numbers of order e | (q^n-1)/(q-1) evaluated
+through the lines S_k of the Singer difference set; for n = 3, Delta(C_k^e, C_0^e) = union of C_j^e over j in S_k \ {0,k},
+and order eps | e is obtained by summing the order-e numbers over residues mod eps.)

@@ -1,0 +1,7 @@
+61 5 13 1: empty=130 size=156 UNSAT for empty<=117 => invariant optimum=130
+61 5 39 1: empty=351 size=117 UNSAT for empty<=312 => invariant optimum=351
+47 5 61 1: empty=549 size=61 UNSAT for empty<=488 => invariant optimum=549
+53 5 7 0: empty=231 size=126 TIMEOUT at empty<=224; best=231
+61 6 13 1: empty=0 size=195 
+53 6 7 1: empty=0 size=168 
+31 5 3 1: empty=9 size=72 

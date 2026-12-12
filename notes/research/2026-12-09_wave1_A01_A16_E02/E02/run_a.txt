@@ -1,0 +1,4 @@
+q=17 dens=0.5 s=0 |R|=163 greedy=35 linespatch=35(k=2) MIP=32.99999999999996 dual=22.0 LP=21.5 maxline=9 top=['9/14', '9/13', '9/13', '8/11', '6/11'] t=90 | greedy/q=2.06 best/(q ln q)=0.685
+q=17 dens=0.5 s=1 |R|=165 greedy=35 linespatch=37(k=1) MIP=32.99999999999999 dual=22.0 LP=21.1 maxline=16 top=['16/16', '8/12', '6/10', '5/14', '5/13'] t=90 | greedy/q=2.06 best/(q ln q)=0.685
+q=17 dens=0.5 s=2 |R|=155 greedy=36 linespatch=37(k=2) MIP=33.0 dual=24.0 LP=23.0 maxline=9 top=['9/13', '7/12', '7/11', '7/12', '7/11'] t=90 | greedy/q=2.12 best/(q ln q)=0.685
+q=19 dens=0.5 s=0 |R|=200 greedy=40 linespatch=43(k=1) MIP=37.99999999999976 dual=25.0 LP=24.2 maxline=8 top=['8/12', '8/14', '7/12', '7/16', '6/12'] t=90 | greedy/q=2.11 best/(q ln q)=0.679

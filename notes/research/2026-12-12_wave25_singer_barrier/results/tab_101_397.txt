@@ -1,0 +1,201 @@
+p=101 r=2 C=7 total=0 
+p=103 r=2 C=7 total=0 
+p=107 r=2 C=7 total=0 
+p=109 r=2 C=7 total=0 
+p=113 r=2 C=7 total=0 
+p=127 r=2 C=7 total=0 
+p=131 r=2 C=7 total=0 
+p=137 r=2 C=7 total=0 
+p=139 r=2 C=7 total=0 
+p=149 r=2 C=7 total=0 
+p=151 r=2 C=7 total=0 
+p=157 r=2 C=7 total=0 
+p=163 r=2 C=7 total=0 
+p=167 r=2 C=7 total=0 
+p=173 r=2 C=7 total=0 
+p=179 r=2 C=7 total=0 
+p=181 r=2 C=7 total=0 
+p=191 r=2 C=7 total=0 
+p=193 r=2 C=7 total=0 
+p=197 r=2 C=7 total=0 
+p=199 r=2 C=7 total=0 
+p=211 r=2 C=7 total=0 
+p=223 r=2 C=7 total=0 
+p=227 r=2 C=7 total=0 
+p=229 r=2 C=7 total=0 
+p=233 r=2 C=7 total=0 
+p=239 r=2 C=7 total=0 
+p=241 r=2 C=7 total=0 
+p=251 r=2 C=7 total=0 
+p=257 r=2 C=7 total=0 
+p=263 r=2 C=7 total=0 
+p=269 r=2 C=7 total=0 
+p=271 r=2 C=7 total=0 
+p=277 r=2 C=7 total=0 
+p=281 r=2 C=7 total=0 
+p=283 r=2 C=7 total=0 
+p=293 r=2 C=7 total=0 
+p=307 r=2 C=7 total=0 
+p=311 r=2 C=7 total=0 
+p=313 r=2 C=7 total=0 
+p=317 r=2 C=7 total=0 
+p=331 r=2 C=7 total=0 
+p=337 r=2 C=7 total=0 
+p=347 r=2 C=7 total=0 
+p=349 r=2 C=7 total=0 
+p=353 r=2 C=7 total=0 
+p=359 r=2 C=7 total=0 
+p=367 r=2 C=7 total=0 
+p=373 r=2 C=7 total=0 
+p=379 r=2 C=7 total=0 
+p=383 r=2 C=7 total=0 
+p=389 r=2 C=7 total=0 
+p=397 r=2 C=7 total=0 
+p=101 r=2 C=8 total=0 
+p=103 r=2 C=8 total=20  k4:20
+p=107 r=2 C=8 total=0 
+p=109 r=2 C=8 total=0 
+p=113 r=2 C=8 total=0 
+p=127 r=2 C=8 total=0 
+p=131 r=2 C=8 total=0 
+p=137 r=2 C=8 total=0 
+p=139 r=2 C=8 total=0 
+p=149 r=2 C=8 total=0 
+p=151 r=2 C=8 total=0 
+p=157 r=2 C=8 total=0 
+p=163 r=2 C=8 total=0 
+p=167 r=2 C=8 total=0 
+p=173 r=2 C=8 total=0 
+p=179 r=2 C=8 total=0 
+p=181 r=2 C=8 total=0 
+p=191 r=2 C=8 total=0 
+p=193 r=2 C=8 total=0 
+p=197 r=2 C=8 total=0 
+p=199 r=2 C=8 total=0 
+p=211 r=2 C=8 total=0 
+p=223 r=2 C=8 total=0 
+p=227 r=2 C=8 total=0 
+p=229 r=2 C=8 total=0 
+p=233 r=2 C=8 total=0 
+p=239 r=2 C=8 total=0 
+p=241 r=2 C=8 total=0 
+p=251 r=2 C=8 total=0 
+p=257 r=2 C=8 total=0 
+p=263 r=2 C=8 total=0 
+p=269 r=2 C=8 total=0 
+p=271 r=2 C=8 total=0 
+p=277 r=2 C=8 total=0 
+p=281 r=2 C=8 total=0 
+p=283 r=2 C=8 total=0 
+p=293 r=2 C=8 total=0 
+p=307 r=2 C=8 total=0 
+p=311 r=2 C=8 total=0 
+p=313 r=2 C=8 total=0 
+p=317 r=2 C=8 total=0 
+p=331 r=2 C=8 total=0 
+p=101 r=3 C=7 total=6  k3:6
+p=103 r=3 C=7 total=7  k3:7
+p=107 r=3 C=7 total=3  k3:3
+p=109 r=3 C=7 total=15  k3:15
+p=113 r=3 C=7 total=3  k3:3
+p=127 r=3 C=7 total=3  k3:3
+p=131 r=3 C=7 total=0 
+p=137 r=3 C=7 total=0 
+p=139 r=3 C=7 total=6  k3:6
+p=149 r=3 C=7 total=1  k4:1
+p=151 r=3 C=7 total=0 
+p=157 r=3 C=7 total=0 
+p=163 r=3 C=7 total=0 
+p=167 r=3 C=7 total=0 
+p=173 r=3 C=7 total=0 
+p=179 r=3 C=7 total=0 
+p=181 r=3 C=7 total=0 
+p=191 r=3 C=7 total=0 
+p=193 r=3 C=7 total=0 
+p=197 r=3 C=7 total=0 
+p=199 r=3 C=7 total=0 
+p=211 r=3 C=7 total=0 
+p=223 r=3 C=7 total=0 
+p=227 r=3 C=7 total=0 
+p=229 r=3 C=7 total=0 
+p=233 r=3 C=7 total=0 
+p=239 r=3 C=7 total=0 
+p=241 r=3 C=7 total=0 
+p=251 r=3 C=7 total=0 
+p=257 r=3 C=7 total=0 
+p=263 r=3 C=7 total=0 
+p=269 r=3 C=7 total=0 
+p=271 r=3 C=7 total=0 
+p=277 r=3 C=7 total=0 
+p=281 r=3 C=7 total=0 
+p=283 r=3 C=7 total=0 
+p=293 r=3 C=7 total=0 
+p=307 r=3 C=7 total=0 
+p=311 r=3 C=7 total=0 
+p=313 r=3 C=7 total=0 
+p=317 r=3 C=7 total=0 
+p=331 r=3 C=7 total=0 
+p=337 r=3 C=7 total=0 
+p=347 r=3 C=7 total=0 
+p=349 r=3 C=7 total=0 
+p=353 r=3 C=7 total=0 
+p=359 r=3 C=7 total=0 
+p=367 r=3 C=7 total=0 
+p=373 r=3 C=7 total=0 
+p=379 r=3 C=7 total=0 
+p=383 r=3 C=7 total=0 
+p=389 r=3 C=7 total=0 
+p=397 r=3 C=7 total=0 
+p=101 r=3 C=8 total=2872  k3:6 k4:2866
+p=103 r=3 C=8 total=2189  k3:7 k4:2182
+p=107 r=3 C=8 total=2431  k3:3 k4:2428
+p=109 r=3 C=8 total=1934  k3:18 k4:1916
+p=113 r=3 C=8 total=2228  k3:6 k4:2222
+p=127 r=3 C=8 total=1368  k3:6 k4:1362
+p=131 r=3 C=8 total=1462  k4:1462
+p=137 r=3 C=8 total=1374  k4:1374
+p=139 r=3 C=8 total=1130  k3:6 k4:1124
+p=149 r=3 C=8 total=945  k4:945
+p=151 r=3 C=8 total=942  k4:942
+p=157 r=3 C=8 total=706  k4:706
+p=163 r=3 C=8 total=598  k4:598
+p=167 r=3 C=8 total=678  k4:678
+p=173 r=3 C=8 total=536  k4:536
+p=179 r=3 C=8 total=348  k4:348
+p=181 r=3 C=8 total=304  k4:304
+p=191 r=3 C=8 total=298  k4:298
+p=193 r=3 C=8 total=308  k4:308
+p=197 r=3 C=8 total=290  k4:290
+p=199 r=3 C=8 total=154  k4:154
+p=211 r=3 C=8 total=160  k4:160
+p=223 r=3 C=8 total=96  k4:96
+p=227 r=3 C=8 total=88  k4:88
+p=229 r=3 C=8 total=84  k4:84
+p=233 r=3 C=8 total=84  k4:84
+p=239 r=3 C=8 total=64  k4:64
+p=241 r=3 C=8 total=52  k4:52
+p=251 r=3 C=8 total=58  k4:58
+p=257 r=3 C=8 total=48  k4:48
+p=263 r=3 C=8 total=24  k4:24
+p=269 r=3 C=8 total=40  k4:40
+p=271 r=3 C=8 total=4  k4:4
+p=277 r=3 C=8 total=16  k4:16
+p=281 r=3 C=8 total=4  k4:4
+p=283 r=3 C=8 total=4  k4:4
+p=293 r=3 C=8 total=12  k4:12
+p=307 r=3 C=8 total=4  k4:4
+p=311 r=3 C=8 total=12  k4:12
+p=313 r=3 C=8 total=0 
+p=317 r=3 C=8 total=8  k4:8
+p=331 r=3 C=8 total=4  k4:4
+p=337 r=3 C=8 total=8  k4:8
+p=347 r=3 C=8 total=4  k4:4
+p=349 r=3 C=8 total=0 
+p=353 r=3 C=8 total=4  k4:4
+p=359 r=3 C=8 total=0 
+p=367 r=3 C=8 total=0 
+p=373 r=3 C=8 total=0 
+p=379 r=3 C=8 total=0 
+p=383 r=3 C=8 total=0 
+p=389 r=3 C=8 total=0 
+p=397 r=3 C=8 total=4  k4:4

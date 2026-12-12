@@ -1,0 +1,4 @@
+plan: 7-28: 7 spectra t4=43..49; plan 160:[] 241:[] 322:[] 403:[44, 45, 46, 47, 48, 49] -> PLAN VERIFIED
+drop d1or11d: 12640 items dropped by compute/allt4q/dropd1o.py alone (dropd1o sha e86e8c735c11fb35, key table d1o_keys.tsv sha 17a251b6c22c0e3d, m = 1)
+case 7-28: verified items 28280/28280, missing 0, bad 0, CNF rebuilt 28280 (sha mismatches 0), skipped 0
+ACCEPTED: all 28,280 items kept by --drop d1or11d (12,640 of 40,920 dropped) UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt by dcnf.py

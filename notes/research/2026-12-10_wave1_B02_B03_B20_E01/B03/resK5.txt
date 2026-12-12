@@ -1,0 +1,5 @@
+p=17 K=5 best_empty=0 size=46
+p=19 K=5 best_empty=0 size=51
+p=23 K=5 best_empty=2 size=58
+p=29 K=5 best_empty=16 size=74
+p=31 K=5 best_empty=23 size=78

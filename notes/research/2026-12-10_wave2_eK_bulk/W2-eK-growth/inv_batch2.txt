@@ -1,0 +1,17 @@
+43 4 3 1: empty=279 size=81 
+61 4 3 1: empty=678 size=108 
+53 4 7 1: empty=448 size=105 
+47 4 37 1: empty=333 size=111 UNSAT for empty<=296 => invariant optimum=333
+proved_invariant_opt
+61 4 13 1: empty=585 size=117 UNSAT for empty<=572 => invariant optimum=585
+proved_invariant_opt
+41 4 1 1: empty=295 size=75 
+59 4 1 1: empty=735 size=96 
+43 5 3 1: empty=111 size=108 
+61 5 3 1: empty=324 size=144 
+53 5 7 1: empty=147 size=147 
+47 5 37 1: empty=111 size=111 UNSAT for empty<=74 => invariant optimum=111
+proved_invariant_opt
+41 5 1 1: empty=124 size=103 
+37 5 3 1: empty=54 size=90 
+37 5 7 1: empty=0 size=77 proved_invariant_opt

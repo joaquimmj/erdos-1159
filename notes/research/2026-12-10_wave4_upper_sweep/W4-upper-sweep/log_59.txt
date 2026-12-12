@@ -1,0 +1,12 @@
+RESULT p=59 K=5 spec=ns:174 UNSAT nP=41 nL=41 orbit_sizes={1: 1, 3: 20, 174: 20} t=0
+RESULT p=59 K=5 spec=nsf:87 UNSAT(trivial: a line has no allowed orbit) nP=33
+RESULT p=59 K=5 spec=ns:145 UNSAT nP=37 nL=37 orbit_sizes={1: 1, 5: 12, 145: 24} t=0
+RESULT p=59 K=5 spec=ns:120 UNSAT(trivial: a line has no allowed orbit) nP=31
+RESULT p=59 K=5 spec=nsf:60 UNSAT(trivial: a line has no allowed orbit) nP=61
+RESULT p=59 K=5 spec=ns:116 UNSAT nP=61 nL=61 orbit_sizes={1: 1, 2: 30, 116: 30} t=0
+RESULT p=59 K=5 spec=nsf:58 UNSAT nP=63 nL=63 orbit_sizes={1: 3, 2: 29, 58: 2, 116: 29} t=0
+RESULT p=59 K=5 spec=ns:87 UNSAT nP=61 nL=61 orbit_sizes={1: 1, 3: 20, 87: 40} t=0
+RESULT p=59 K=5 spec=nsf:40 UNSAT(trivial: a line has no allowed orbit) nP=61
+RESULT p=59 K=5 spec=icosa UNSAT nP=75 nL=75 orbit_sizes={6: 1, 10: 1, 15: 1, 30: 27, 60: 45} t=1
+RESULT p=59 K=5 spec=ns:60 UNSAT(trivial: a line has no allowed orbit) nP=61
+RESULT p=59 K=5 spec=nsf:30 UNSAT(trivial: a line has no allowed orbit) nP=91

@@ -1,0 +1,102 @@
+p=31 C=14 rho=1.00 solved=1 best=0 final=0 size=231 time=0.0 it=1
+p=31 C=13 rho=1.00 solved=1 best=0 final=0 size=216 time=0.0 it=4
+p=31 C=12 rho=1.00 solved=1 best=0 final=0 size=199 time=0.0 it=6
+p=31 C=11 rho=1.00 solved=1 best=0 final=0 size=179 time=0.0 it=12
+p=31 C=10 rho=1.00 solved=1 best=0 final=0 size=163 time=0.0 it=16
+p=31 C=9 rho=1.00 solved=1 best=0 final=0 size=148 time=0.0 it=15
+p=31 C=8 rho=1.00 solved=1 best=0 final=0 size=128 time=0.0 it=29
+p=31 C=7 rho=1.00 solved=1 best=0 final=0 size=109 time=0.0 it=52
+p=31 C=6 rho=1.00 solved=1 best=0 final=0 size=94 time=0.0 it=86
+p=31 C=5 rho=1.00 solved=0 best=21 final=39 size=84 time=15.0 it=2254848
+RESULT rho=1.0 p=31 Calg=6
+p=61 C=14 rho=1.00 solved=1 best=0 final=0 size=460 time=0.0 it=23
+p=61 C=13 rho=1.00 solved=1 best=0 final=0 size=425 time=0.0 it=31
+p=61 C=12 rho=1.00 solved=1 best=0 final=0 size=382 time=0.0 it=39
+p=61 C=11 rho=1.00 solved=1 best=0 final=0 size=349 time=0.0 it=42
+p=61 C=10 rho=1.00 solved=1 best=0 final=0 size=310 time=0.0 it=53
+p=61 C=9 rho=1.00 solved=1 best=0 final=0 size=284 time=0.0 it=67
+p=61 C=8 rho=1.00 solved=1 best=0 final=0 size=251 time=0.0 it=102
+p=61 C=7 rho=1.00 solved=1 best=0 final=0 size=217 time=0.0 it=686
+p=61 C=6 rho=1.00 solved=0 best=48 final=77 size=190 time=15.0 it=1397760
+RESULT rho=1.0 p=61 Calg=7
+p=101 C=14 rho=1.00 solved=1 best=0 final=0 size=742 time=0.0 it=61
+p=101 C=13 rho=1.00 solved=1 best=0 final=0 size=692 time=0.0 it=75
+p=101 C=12 rho=1.00 solved=1 best=0 final=0 size=626 time=0.0 it=91
+p=101 C=11 rho=1.00 solved=1 best=0 final=0 size=569 time=0.0 it=110
+p=101 C=10 rho=1.00 solved=1 best=0 final=0 size=514 time=0.0 it=154
+p=101 C=9 rho=1.00 solved=1 best=0 final=0 size=458 time=0.0 it=197
+p=101 C=8 rho=1.00 solved=1 best=0 final=0 size=398 time=0.0 it=397
+p=101 C=7 rho=1.00 solved=0 best=59 final=88 size=359 time=15.0 it=287744
+RESULT rho=1.0 p=101 Calg=8
+p=151 C=14 rho=1.00 solved=1 best=0 final=0 size=1058 time=0.0 it=107
+p=151 C=13 rho=1.00 solved=1 best=0 final=0 size=968 time=0.0 it=129
+p=151 C=12 rho=1.00 solved=1 best=0 final=0 size=888 time=0.0 it=155
+p=151 C=11 rho=1.00 solved=1 best=0 final=0 size=814 time=0.1 it=208
+p=151 C=10 rho=1.00 solved=1 best=0 final=0 size=741 time=0.1 it=274
+p=151 C=9 rho=1.00 solved=1 best=0 final=0 size=668 time=0.1 it=462
+p=151 C=8 rho=1.00 solved=0 best=48 final=69 size=594 time=15.0 it=115712
+RESULT rho=1.0 p=151 Calg=9
+p=211 C=14 rho=1.00 solved=1 best=0 final=0 size=1439 time=0.1 it=168
+p=211 C=13 rho=1.00 solved=1 best=0 final=0 size=1327 time=0.1 it=200
+p=211 C=12 rho=1.00 solved=1 best=0 final=0 size=1197 time=0.1 it=254
+p=211 C=11 rho=1.00 solved=1 best=0 final=0 size=1103 time=0.1 it=326
+p=211 C=10 rho=1.00 solved=1 best=0 final=0 size=1014 time=0.2 it=551
+p=211 C=9 rho=1.00 solved=0 best=13 final=50 size=931 time=15.3 it=45056
+RESULT rho=1.0 p=211 Calg=10
+p=31 C=14 rho=0.50 solved=1 best=0 final=0 size=483 time=0.0 it=3
+p=31 C=13 rho=0.50 solved=1 best=0 final=0 size=449 time=0.0 it=5
+p=31 C=12 rho=0.50 solved=1 best=0 final=0 size=411 time=0.0 it=9
+p=31 C=11 rho=0.50 solved=1 best=0 final=0 size=382 time=0.0 it=11
+p=31 C=10 rho=0.50 solved=1 best=0 final=0 size=340 time=0.0 it=16
+p=31 C=9 rho=0.50 solved=1 best=0 final=0 size=308 time=0.0 it=21
+p=31 C=8 rho=0.50 solved=1 best=0 final=0 size=274 time=0.0 it=23
+p=31 C=7 rho=0.50 solved=1 best=0 final=0 size=240 time=0.0 it=27
+p=31 C=6 rho=0.50 solved=1 best=0 final=0 size=203 time=0.0 it=45
+p=31 C=5 rho=0.50 solved=1 best=0 final=0 size=170 time=0.0 it=68
+p=31 C=4 rho=0.50 solved=1 best=0 final=0 size=142 time=0.0 it=173
+p=31 C=3 rho=0.50 solved=1 best=0 final=0 size=129 time=0.2 it=59126
+RESULT rho=0.5 p=31 Calg=3
+p=61 C=14 rho=0.50 solved=1 best=0 final=0 size=894 time=0.0 it=17
+p=61 C=13 rho=0.50 solved=1 best=0 final=0 size=830 time=0.0 it=24
+p=61 C=12 rho=0.50 solved=1 best=0 final=0 size=759 time=0.0 it=33
+p=61 C=11 rho=0.50 solved=1 best=0 final=0 size=689 time=0.0 it=40
+p=61 C=10 rho=0.50 solved=1 best=0 final=0 size=628 time=0.0 it=54
+p=61 C=9 rho=0.50 solved=1 best=0 final=0 size=557 time=0.0 it=65
+p=61 C=8 rho=0.50 solved=1 best=0 final=0 size=499 time=0.0 it=83
+p=61 C=7 rho=0.50 solved=1 best=0 final=0 size=441 time=0.0 it=119
+p=61 C=6 rho=0.50 solved=1 best=0 final=0 size=387 time=0.0 it=180
+p=61 C=5 rho=0.50 solved=1 best=0 final=0 size=344 time=0.0 it=419
+p=61 C=4 rho=0.50 solved=0 best=2 final=13 size=296 time=15.0 it=1881088
+RESULT rho=0.5 p=61 Calg=5
+p=101 C=14 rho=0.50 solved=1 best=0 final=0 size=1488 time=0.0 it=69
+p=101 C=13 rho=0.50 solved=1 best=0 final=0 size=1378 time=0.0 it=90
+p=101 C=12 rho=0.50 solved=1 best=0 final=0 size=1259 time=0.0 it=103
+p=101 C=11 rho=0.50 solved=1 best=0 final=0 size=1144 time=0.0 it=118
+p=101 C=10 rho=0.50 solved=1 best=0 final=0 size=1020 time=0.0 it=161
+p=101 C=9 rho=0.50 solved=1 best=0 final=0 size=919 time=0.0 it=195
+p=101 C=8 rho=0.50 solved=1 best=0 final=0 size=822 time=0.0 it=243
+p=101 C=7 rho=0.50 solved=1 best=0 final=0 size=739 time=0.0 it=378
+p=101 C=6 rho=0.50 solved=1 best=0 final=0 size=656 time=0.0 it=702
+p=101 C=5 rho=0.50 solved=0 best=3 final=8 size=580 time=15.0 it=1058816
+RESULT rho=0.5 p=101 Calg=6
+p=151 C=14 rho=0.50 solved=1 best=0 final=0 size=2163 time=0.0 it=162
+p=151 C=13 rho=0.50 solved=1 best=0 final=0 size=1999 time=0.0 it=187
+p=151 C=12 rho=0.50 solved=1 best=0 final=0 size=1819 time=0.0 it=221
+p=151 C=11 rho=0.50 solved=1 best=0 final=0 size=1664 time=0.0 it=255
+p=151 C=10 rho=0.50 solved=1 best=0 final=0 size=1488 time=0.0 it=308
+p=151 C=9 rho=0.50 solved=1 best=0 final=0 size=1350 time=0.0 it=381
+p=151 C=8 rho=0.50 solved=1 best=0 final=0 size=1208 time=0.0 it=519
+p=151 C=7 rho=0.50 solved=1 best=0 final=0 size=1089 time=0.0 it=941
+p=151 C=6 rho=0.50 solved=1 best=0 final=0 size=985 time=5.3 it=186298
+p=151 C=5 rho=0.50 solved=0 best=320 final=363 size=852 time=15.0 it=651264
+RESULT rho=0.5 p=151 Calg=6
+p=211 C=14 rho=0.50 solved=1 best=0 final=0 size=2995 time=0.0 it=245
+p=211 C=13 rho=0.50 solved=1 best=0 final=0 size=2758 time=0.0 it=299
+p=211 C=12 rho=0.50 solved=1 best=0 final=0 size=2521 time=0.0 it=352
+p=211 C=11 rho=0.50 solved=1 best=0 final=0 size=2306 time=0.0 it=436
+p=211 C=10 rho=0.50 solved=1 best=0 final=0 size=2089 time=0.0 it=551
+p=211 C=9 rho=0.50 solved=1 best=0 final=0 size=1893 time=0.1 it=722
+p=211 C=8 rho=0.50 solved=1 best=0 final=0 size=1705 time=0.1 it=1069
+p=211 C=7 rho=0.50 solved=1 best=0 final=0 size=1549 time=0.6 it=7833
+p=211 C=6 rho=0.50 solved=0 best=356 final=406 size=1369 time=15.0 it=212992
+RESULT rho=0.5 p=211 Calg=7

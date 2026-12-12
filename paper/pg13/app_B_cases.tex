@@ -1,0 +1,482 @@
+% app_B_cases.tex -- Appendix B: the full case table
+% The three \providecommand lines are harmless if main.tex already defines these macros.
+\providecommand{\PG}{\mathrm{PG}}
+\providecommand{\PGL}{\mathrm{PGL}}
+\providecommand{\F}{\mathbb{F}}
+
+\section{The full case table}\label{app:cases}
+
+This appendix collects, in one place, the fate of every case $(k,s)$ of Proposition~\ref{prop:cases37} and the
+identifiers of the computations behind each exclusion. It adds no mathematics: every exclusion is proved in the
+section indicated, and the appendix only records which statement, which computation and which archived file belong
+to which case. We use the notation of Section~\ref{sec:cases}: a case $(k,s)$ is written $k$-$s$; $t_4$ is the number
+of four-secants; the \emph{a-priori range} is the range~\eqref{eq:apriori} of Table~\ref{tab:cases37}; the
+\emph{window} of a case is the set of values of $t_4$ not certified impossible by Theorem~\ref{thm:count13} (column
+``left'' of Table~\ref{tab:windows}), and the \emph{certified window} is the window with the values removed by
+Proposition~\ref{prop:l2kills} (and, for the three cases $7$-$22$, $6$-$23$, $7$-$23$ and for $7$-$24$ with $t_4=31$, by
+Theorem~\ref{thm:poly}).
+The kinds of proof are abbreviated as in Table~\ref{tab:cases-routes}: EC exact certificate, PP proof in the paper,
+DRAT DRAT-verified solver run, LRAT LRAT-verified search, ES exhaustive search (Section~\ref{sec:intro-kinds}).
+
+\emph{Run identifiers.} A run identifier is the number of a continuous-integration run of the repository~\cite{repo};
+the verdict lines of the runs that enter the proof are archived in the directories named in the last line of each
+row of Table~\ref{tab:appB-24} (full job logs for route~C and the chunk summaries for $8$-$26$; per-item verdict tables
+for the other route-B splits; see item~(4) of \S\ref{ssec:ver-limits}). A run identifier is a pointer to a log, not part of an argument: what is used is the verdict
+lines in the archived logs together with the acceptance program of the case (Section~\ref{sec:cases}, paragraph
+``Conventions for the computations''; Section~\ref{ssec:enc-checking}).
+
+%======================================================================================================================
+\subsection{The 37 cases}\label{app:cases-37}
+
+Table~\ref{tab:appB-37} lists the $37$ cases of Proposition~\ref{prop:cases37} in the order of
+\path{results/cases_q13_cap4.txt} (the output of \path{src/gen_cube.py 13 --list}, lines $1$--$37$), with the
+a-priori range of $t_4$, the window left by Theorem~\ref{thm:count13}, and the fate of the case. Their fates are:
+\begin{itemize}[nosep]
+\item \emph{ten cases} are excluded by level-one certificates (Theorem~\ref{thm:count13}, Step~1):
+  $6$-$20$, $6$-$21$, $6$-$22$, $6$-$26$, $7$-$29$, $9$-$33$, $10$-$34$, $11$-$35$, $11$-$36$, $12$-$37$;
+\item \emph{one case}, $7$-$22$, is excluded by the proof by hand of Theorem~\ref{thm:count13}, Step~2 (its window is
+  $\{29\}$; Theorem~\ref{thm:poly} gives a second exclusion);
+\item \emph{two cases}, $6$-$23$ (window $32$--$34$) and $7$-$23$ (window $33$--$35$), are excluded by
+  Theorem~\ref{thm:poly}(b), i.e.\ by exact certificates using Lemmas~\ref{lem:P} and~\ref{lem:Delta};
+\item the remaining \emph{$24$ cases} are excluded in Section~\ref{sec:cases} (Theorem~\ref{thm:cases24}); they are
+  listed with their routes in Section~\ref{app:cases-24}.
+\end{itemize}
+In the column ``fate'', ``L1'' refers to the level-one certificates of Table~\ref{tab:certs}: ``gen.'' are general
+certificates (valid for every $k$), ``spec.'' case-specific ones, and an entry such as ``$29^{*}$'' recalls that the
+certificate for $t_4=29$ uses the multiplier $z$ of $g\cdot x\ge1$ (Table~\ref{tab:certs}).
+
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}rllp{7.6cm}@{}}
+\caption{The $37$ cases $(k,s)$ of $\PG(2,13)$ and their fates. ``A priori'': range~\eqref{eq:apriori}, copied from
+\texttt{results/cases\_q13\_cap4.txt}. ``Window'': values of $t_4$ left by Theorem~\ref{thm:count13} (Table~\ref{tab:windows});
+``---'' means that every value of the a-priori range is certified impossible. For the $24$ cases of
+Section~\ref{sec:cases} the route is given (A, B, C as in Section~\ref{sec:cases}); details are in
+Table~\ref{tab:appB-24}.}\label{tab:appB-37}\\
+\toprule
+case & a priori & window & fate\\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l}{\emph{Table~\ref{tab:appB-37}, continued}}\\
+\toprule
+case & a priori & window & fate\\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r@{}}{\emph{continued on the next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+6-20 & 30--30 & --- & L1: gen.\ $30$ (Thm.~\ref{thm:count13})\\
+6-21 & 29--31 & --- & L1: gen.\ $29$--$31$ (Thm.~\ref{thm:count13})\\
+6-22 & 29--33 & --- & L1: spec.\ $29^{*}$, gen.\ $30$--$33$ (Thm.~\ref{thm:count13})\\
+7-22 & 29--35 & 29 & L1: gen.\ $30$--$35$; $t_4=29$ by the proof by hand, Thm.~\ref{thm:count13}, Step~2 (also Thm.~\ref{thm:poly})\\
+6-23 & 30--34 & 32--34 & L1: gen.\ $30$, $31$; $32$--$34$ by Thm.~\ref{thm:poly}(b) (Lemmas~\ref{lem:P}, \ref{lem:Delta})\\
+7-23 & 30--38 & 33--35 & L1: gen.\ $30$, $31$, $36$--$38$, spec.\ $32^{*}$; $33$--$35$ by Thm.~\ref{thm:poly}(b)\\
+6-24 & 31--36 & 33, 35, 36 & route A (Prop.~\ref{prop:A624}); $t_4=33$ by Prop.~\ref{prop:l2kills}\\
+7-24 & 31--41 & 31--33, 35--40 & routes A and B (Props.~\ref{prop:A724}, \ref{prop:B739}); $31$, $32$ by Prop.~\ref{prop:l2kills}\\
+6-25 & 33--37 & 35--37 & route A (Prop.~\ref{prop:A625})\\
+7-25 & 33--43 & 35--43 & route C (Prop.~\ref{prop:routeC})\\
+8-25 & 33--44 & 35--44 & route B (Prop.~\ref{prop:B825})\\
+6-26 & 36--39 & --- & L1: spec.\ $36$, $37$, $38$, $39$ (Thm.~\ref{thm:count13})\\
+7-26 & 36--45 & 36--45 & route C (Prop.~\ref{prop:routeC})\\
+8-26 & 36--48 & 36, 39--48 & route B (Prop.~\ref{prop:B826})\\
+6-27 & 39--40 & 39, 40 & route B (Props.~\ref{prop:B627a}, \ref{prop:B627b})\\
+7-27 & 39--47 & 40--47 & route C (Prop.~\ref{prop:routeC})\\
+8-27 & 39--52 & 39--52 & route C (Prop.~\ref{prop:routeC})\\
+7-28 & 43--49 & 44--49 & route C (Prop.~\ref{prop:routeC})\\
+8-28 & 43--56 & 45--56 & route C (Prop.~\ref{prop:routeC})\\
+9-28 & 43--56 & 45--56 & route B (Prop.~\ref{prop:B928})\\
+7-29 & 48--50 & --- & L1: spec.\ $48$, $49$, $50$ (Thm.~\ref{thm:count13})\\
+8-29 & 48--58 & 48--58 & route C (Prop.~\ref{prop:routeC})\\
+9-29 & 48--61 & 48--61 & route C (Prop.~\ref{prop:routeC})\\
+8-30 & 53--60 & 54--60 & route C (Prop.~\ref{prop:routeC})\\
+9-30 & 53--66 & 53--66 & route C (Prop.~\ref{prop:routeC})\\
+8-31 & 59--62 & 60--62 & route C (Prop.~\ref{prop:routeC})\\
+9-31 & 59--69 & 60--69 & route C (Prop.~\ref{prop:routeC})\\
+10-31 & 59--71 & 60--71 & route B (Prop.~\ref{prop:B928})\\
+9-32 & 66--72 & 66--72 & route C (Prop.~\ref{prop:routeC})\\
+10-32 & 66--77 & 66--77 & route C (Prop.~\ref{prop:routeC})\\
+9-33 & 73--74 & --- & L1: spec.\ $73^{*}$, $74$ (Thm.~\ref{thm:count13})\\
+10-33 & 73--82 & 73--82 & route C (Prop.~\ref{prop:routeC}); $t_4=73$ also by Prop.~\ref{prop:l2kills}\\
+10-34 & 81--85 & --- & L1: gen.\ $81$, $85$, spec.\ $82$, $83$, $84$ (Thm.~\ref{thm:count13})\\
+11-34 & 81--89 & 82--84 & route C (Prop.~\ref{prop:routeC})\\
+11-35 & 90--96 & --- & L1: gen.\ $90$--$96$ (Thm.~\ref{thm:count13})\\
+11-36 & 99--99 & --- & L1: gen.\ $99$ (Thm.~\ref{thm:count13})\\
+12-37 & 109--110 & --- & L1: gen.\ $109$, $110$ (Thm.~\ref{thm:count13})\\
+\end{longtable}
+\endgroup
+
+\begin{proposition}[The case table is complete]\label{prop:appB-complete}
+\emph{[proof in the paper, given the statements cited]}
+Every minimal cap-$4$ blocking set of $\PG(2,13)$ lies in exactly one row of Table~\ref{tab:appB-37}, and for every
+row the statements named in the column ``fate'' exclude the case for every value of $t_4$ in its a-priori range.
+\end{proposition}
+
+\begin{proof}
+By Definition~\ref{def:case} a minimal cap-$4$ blocking set lies in exactly one case $(k,s)$, and by
+Proposition~\ref{prop:cases37} this case is one of the $37$ pairs of Table~\ref{tab:cases37}; Table~\ref{tab:appB-37}
+has the same $37$ pairs with the same a-priori ranges (both are copied from the same list; the ranges were compared
+row by row with \path{results/cases_q13_cap4.txt}). It remains to check each row.
+
+\emph{The ten rows marked ``L1'' only.} For these rows the column ``fate'' lists, for every value of the a-priori
+range, a certificate of Table~\ref{tab:certs} with the same $s$ and $t_4$ (and the same $k$, if case-specific): for
+example $6$-$22$ has range $\{29,\dots,33\}$, Table~\ref{tab:certs} has the case-specific certificate $6\colon29^*$ and
+the general certificates $30$--$35$ at $s=22$; $10$-$34$ has range $\{81,\dots,85\}$, and the certificates at $s=34$ are
+the general ones $81$, $85$--$89$ and the case-specific ones $10\colon82$, $10\colon83$, $10\colon84$. By
+Theorem~\ref{thm:count13} (Step~1) these ten cases are empty.
+
+\emph{Row $7$-$22$.} The general certificates at $s=22$ cover $30$--$35$, so the window is $\{29\}$; Step~2 of the proof
+of Theorem~\ref{thm:count13} excludes $t_4=29$.
+
+\emph{Rows $6$-$23$ and $7$-$23$.} At $s=23$ the general certificates are $30$, $31$, $36$, $37$, $38$ and the only
+case-specific one is $7\colon32^*$; this leaves $32$--$34$ in $6$-$23$ (range $30$--$34$) and $33$--$35$ in $7$-$23$
+(range $30$--$38$). The six spectra $(6,23,t_4)$, $t_4\in\{32,33,34\}$, and $(7,23,t_4)$, $t_4\in\{33,34,35\}$, are
+those of Table~\ref{tab:poly13}, excluded by Theorem~\ref{thm:poly}(b).
+
+\emph{The $24$ remaining rows.} They are exactly the $24$ cases of Theorem~\ref{thm:cases24}, which excludes each of
+them for every value of $t_4$ in its window; the values of the a-priori range outside the window are certified
+impossible by Theorem~\ref{thm:count13}. Counting: $10+1+2+24=37$.
+\end{proof}
+
+%======================================================================================================================
+\subsection{The 24 cases of Section~\ref{sec:cases}}\label{app:cases-24}
+
+Table~\ref{tab:appB-24} gives one entry per case, in the order of Theorem~\ref{thm:poly}(b). The first line of an
+entry gives the certified window, the route, the split and the number of items or certificates, the drop rule with
+the numbers of dropped and kept items (route C only), and the kinds of proof. The second line names the runs whose
+logs contain the verdicts used, and the acceptance output (or, for certificates, the archived files). Explanations of
+the entries:
+\begin{itemize}[nosep]
+\item Route A rests in addition on the $1{,}711$ frames of the computation T3 of Proposition~\ref{prop:tmax}(a), all
+  DRAT-refuted in run 48210142728 and accepted by \path{compute/lemmaT25/accept_t3.py} (output
+  \path{compute/lemmaT25/out/t3_acceptance.txt}: \texttt{T3: candidates 1711, verified 1711, missing 0, bad 0, cnf hash
+  mismatches 0}). This applies to $6$-$24$, $6$-$25$ and the route-A part of $7$-$24$.
+\item ``TMAX'' is the filter $T$ of Lemma~\ref{lem:l2T}(b), ``root'' the root bound of Lemma~\ref{lem:l2T}(a). A count
+  $a/a$ means $a$ integer level-one vectors in the branch-and-bound tree and $a$ verified level-two certificates.
+\item For route B, ``Z-item'' and ``leaf'' are as in Lemma~\ref{lem:tmz}; ``pencil'' is a canonical pencil of the
+  all-$t_4$ split (Lemma~\ref{lem:allt4}).
+\item For route C, ``items'' are the rows of \path{compute/allt4q/mkcaseq.py k s}; the drop rule is D1
+  (\path{dropd1.py}, Corollary~\ref{cor:d1}) or D1o$+$R11d (\path{dropd1o.py} with \texttt{-{}-r11d}, key table
+  \path{d1o_keys.tsv}; Corollaries~\ref{cor:d1} and~\ref{cor:r11d}); $m=\max(1,2p+1-s)$ is the number of tangents used
+  by the rule; the version of the (untrusted) search program \texttt{xccl} is given in brackets. The acceptance
+  file of every route-C case is \path{results/q13_<ks>/acceptance_xcc.txt}; it reads
+  \texttt{verified items $n$/$n$, missing 0, bad 0,} \texttt{CNF rebuilt $n$ (sha mismatches 0)} with $n$ the number
+  of kept items and ends with \texttt{ACCEPTED}; the logs are in \path{results/q13_<ks>/xcc_<run>/}.
+\end{itemize}
+The run lists are complete for the computations that enter the proof. Three dispatches and $24$ chunks of a fourth
+run produced no log at all, because the continuous-integration queue cancelled them (after its $24$-hour queue limit) before any job had started: the
+first dispatches 48425540705 (case $8$-$29$), 48425553111 ($8$-$31$) and 48425567189 ($8$-$30$), and $24$ of the
+chunks of run 48425527450 ($9$-$31$), which were then run as run 48702702722 with the same code.\footnote{These
+cancelled dispatches started no job and wrote no verdict; they are mentioned only so that every run identifier
+appearing in the logs of the repository can be placed. In particular run 48425527450 contributes the verdicts of its
+$63$ chunks that did run, and run 48702702722 those of the other $24$ chunks; the acceptance program of $9$-$31$ reads the
+logs of both runs and finds every kept item exactly once.} Runs that are not listed are not part of the proof. They
+include calibration runs, earlier whole-case runs that were superseded, and cross-checks by other methods (for example
+the exhaustive searches for $8$-$26$ with $t_4=36$, run 47522162043, and $8$-$27$ with $t_4=39$, run 47518061211; the
+DRAT-verified split of $8$-$26$ with $t_4=48$, run 47610916472; and an interrupted kissat run on $9$-$29$, run
+48210343286); none of the exclusions above depends on them.
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}p{0.85cm}p{1.55cm}p{0.8cm}p{4.1cm}p{3.05cm}p{2.0cm}@{}}
+\caption{The $24$ cases. Each entry has two lines: data of the exclusion, then runs and acceptance files.}
+\label{tab:appB-24}\\
+\toprule
+case & certified window & route & split / items & drop rule: dropped / kept & kind of proof\\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\emph{Table~\ref{tab:appB-24}, continued}}\\
+\toprule
+case & certified window & route & split / items & drop rule: dropped / kept & kind of proof\\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r@{}}{\emph{continued on the next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+%
+6-24 & 35, 36 ($33$ by Prop.~\ref{prop:l2kills}) & A &
+$t_4=33$: $1/1$ (Prop.~\ref{prop:l2kills}, no lemma); $t_4=35$: $201/201$, TMAX $=4$; $t_4=36$:
+Cor.~\ref{cor:624t36} (cross-check $597/597$, TMAX $=3$) & --- & EC $+$ PP $+$ DRAT\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 48210142728 (T3 frames, Prop.~\ref{prop:tmax}(a)). Files:
+\path{results/counting/l2kills/cert_l2bb_p13_k6_s24_t33.json},
+\path{results/counting/lemmaT/certs/l2_6_35_T4.json.gz}, \path{l2_6_36_T3.json.gz}; T3 acceptance
+\path{compute/lemmaT25/out/t3_acceptance.txt}.}\\[2pt]
+%
+7-24 & 33, 35--40 ($31$, $32$ by Prop.~\ref{prop:l2kills}) & A, B &
+$t_4=31$: $4/4$, $32$: $439/439$ (no lemma); $33$: $1{,}566/1{,}566$, TMAX $=5$; $35$: $11{,}363/11{,}363$, $40$:
+$19/19$, TMAX $=3$; $36$: $13{,}800/13{,}800$, $37$: $30{,}114/30{,}114$, TMAX $=3$ $+$ root; $38$: $2{,}819/2{,}820$, the
+survivor excluded by (P1); $39$: route B, $18{,}480$ DRAT-refuted items (Prop.~\ref{prop:B739}) & --- &
+EC $+$ PP $+$ DRAT\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 47508316774 ($t_4=35$, $40$); 47537866724 ($36$, $38$); 47567655728 ($37$);
+47541192060, 47559221123 ($t_4=39$: $440$ and $18{,}040$ items); 48210142728 (T3). Files:
+\path{results/counting/l2kills/}, \path{results/counting/lemmaT/certs/l2_7_33_T5.json.gz},
+\path{results/counting/l2T24/run_47508316774_tmax3.txt}, \path{results/counting/c724_l2box/};
+\path{results/q13_724_t39/items_done.txt} (\path{accept739.py}: \texttt{items 18480/18480, missing 0, bad 0},
+\texttt{ACCEPTED}).}\\[2pt]
+%
+6-25 & 35--37 & A &
+TMAX $=2$ with root bound $x_{(10,0,1,3)}\le2t_3$: no integer level-one vector for $t_4=33,\dots,37$ & --- &
+EC $+$ PP $+$ DRAT\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 48210142728 (T3); 48218734753 (certificates regenerated, same five hashes).
+Files: \path{results/counting/lemmaT25/l2_T2_6-25-<t4>.txt}, \path{results/counting/lemmaT25/actions_48218734753.txt}.}\\[2pt]
+%
+7-25 & 35--43 & C &
+$84{,}480$ items ($128$ pencils $\times660$) & D1, $m=2$ (uses (P1)): $13{,}312$ / $71{,}168$ [\texttt{xccl} 1.0] &
+LRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48297263855. Acceptance: \path{results/q13_725/acceptance_xcc.txt}.}\\[2pt]
+%
+8-25 & 35--44 & B &
+$(t,M)\times Z$: $3\cdot10\cdot220=6{,}600$ Z-items; second closure by cube and conquer on the $30$ formulas $F(t,M)$ &
+--- & DRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 47406096813 (Z-items); 47426266247 (cube and conquer). Files:
+\path{results/q13_825/8-25.tsv} ($6{,}600$ lines \texttt{UNSAT-VERIFIED}); \path{results/q13_825/cnc/check_cnc_8_25.txt}
+(\texttt{8-25: 30/30 items closed  CASE CLOSED}).}\\[2pt]
+%
+7-26 & 36--45 & C &
+$137{,}280$ items ($208$ pencils) & D1o$+$R11d, $m=1$: $41{,}840$ / $95{,}440$ [1.3] & LRAT $+$ EC $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48425434935. Acceptance: \path{results/q13_726/acceptance_xcc.txt}.}\\[2pt]
+%
+8-26 & 36, 39--48 & B &
+all $t_4$ at once; $P_0$ of type $(5,1,0,8)$; $10$ pencils $\times3\times220=6{,}600$ items & --- & DRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 47643074726. Acceptance: \path{results/q13_826_all/acceptance.txt}
+(\texttt{items 6600/6600, missing 0, bad 0}, \texttt{ACCEPTED}); \path{results/q13_826_all/rehash.txt}
+(\texttt{REHASH OK: all 6,600 CNF hashes rebuilt and equal}).}\\[2pt]
+%
+6-27 & 39, 40 & B &
+$t_4=39$: $3{,}346$ cubes ($85$ orbits); $t_4=40$: $7$ frames; $56$ search items for each of $2$ programs, third program $28$
+items (log \path{paper/pg13/checks/run627.log}) & --- & DRAT $+$ PP ($39$); ES $+$ PP ($40$)\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 47400317213 ($t_4=39$, cubes); 47445502240 ($t_4=39$, rebuild of the $3{,}346$ cube
+formulas); 47432469250 ($t_4=40$). Files: \path{results/q13_627/6-27-t39.tsv},
+\path{results/q13_627/check627_actions_47445502240.txt} ($3{,}346$ checked, $3{,}346$ equal, $0$ mismatches),
+\path{results/q13_627/6-27-t40-actions_47432469250.txt}, \path{results/q13_627/6-27-t40-local.txt}.}\\[2pt]
+%
+7-27 & 40--47 & C &
+$258{,}720$ items ($392$ pencils) & D1o$+$R11d, $m=1$: $78{,}760$ / $179{,}960$ [1.3] & LRAT $+$ EC $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48425514246. Acceptance: \path{results/q13_727/acceptance_xcc.txt}.}\\[2pt]
+%
+8-27 & 39--52 & C &
+$25{,}740$ items ($39$ pencils) & D1, $m=1$: $1{,}560$ / $24{,}180$ [1.0] & LRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48297275457. Acceptance: \path{results/q13_827/acceptance_xcc.txt}.}\\[2pt]
+%
+7-28 & 44--49 & C &
+$40{,}920$ items ($62$ pencils) & D1o$+$R11d, $m=1$: $12{,}640$ / $28{,}280$ [1.3] & LRAT $+$ EC $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48425487538. Acceptance: \path{results/q13_728/acceptance_xcc.txt}.}\\[2pt]
+%
+8-28 & 45--56 & C &
+$48{,}840$ items ($74$ pencils) & D1o$+$R11d, $m=1$: $14{,}920$ / $33{,}920$ [1.3] & LRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48425459836. Acceptance: \path{results/q13_828/acceptance_xcc.txt}.}\\[2pt]
+%
+9-28 & 45--56 & B &
+$(t,M)\times Z\times Z_m$: $21$ pairs $(t,M)$, $4{,}620$ Z-items $\times220$ leaves $=1{,}016{,}400$ leaves & --- &
+DRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 47406114028 (chunks $0$, $1$), 47441490578 (chunks $2$--$79$). Acceptance:
+\path{results/q13_928/acceptance.txt} (\texttt{items 4620, verified lines 4620, missing 0, extra 0}; $4{,}620$ base
+formulas rebuilt, $0$ mismatches, \texttt{ACCEPT}).}\\[2pt]
+%
+8-29 & 48--58 & C &
+$75{,}240$ items ($114$ pencils) & D1o$+$R11d, $m=1$: $23{,}160$ / $52{,}080$ [1.3] & LRAT $+$ EC $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 48742847970 (chunks $0$--$41$), 48780365436 (chunks $42$--$82$). Acceptance:
+\path{results/q13_829/acceptance_xcc.txt}.}\\[2pt]
+%
+9-29 & 48--61 & C &
+$4{,}620$ items ($7$ pencils); $P_0$ of type $(4,1,0,9)$, no type pruning & none: $0$ / $4{,}620$ [1.0] & LRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48253101405. Acceptance: \path{results/q13_929/acceptance_xcc.txt}.}\\[2pt]
+%
+8-30 & 54--60 & C &
+$56{,}100$ items ($85$ pencils) & D1o$+$R11d, $m=1$: $17{,}000$ / $39{,}100$ [1.3] & LRAT $+$ EC $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 48914447463 (chunks $0$--$41$), 48938198124 (chunks $42$--$83$), 48960238666
+(chunks $84$--$125$). Acceptance: \path{results/q13_830/acceptance_xcc.txt}.}\\[2pt]
+%
+9-30 & 53--66 & C &
+$12{,}540$ items ($19$ pencils) & D1o$+$R11d, $m=1$: $3{,}920$ / $8{,}620$ [1.3] & LRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48425447829. Acceptance: \path{results/q13_930/acceptance_xcc.txt}.}\\[2pt]
+%
+8-31 & 60--62 & C &
+$20{,}460$ items ($31$ pencils) & D1o$+$R11d, $m=1$: $6{,}320$ / $14{,}140$ [1.3] & LRAT $+$ EC $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 48835383528 (chunks $0$--$44$), 48880495418 (chunks $45$--$89$). Acceptance:
+\path{results/q13_831/acceptance_xcc.txt}.}\\[2pt]
+%
+9-31 & 60--69 & C &
+$20{,}460$ items ($31$ pencils) & D1o$+$R11d, $m=1$: $6{,}200$ / $14{,}260$ [1.3] & LRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs: 48425527450 ($63$ chunks), 48702702722 (the other $24$ chunks). Acceptance:
+\path{results/q13_931/acceptance_xcc.txt}.}\\[2pt]
+%
+10-31 & 60--71 & B &
+$(t,M)\times Z\times Z_m$: $9$ pairs $(t,M)$, $1{,}980$ Z-items $\times220$ leaves $=435{,}600$ leaves & --- &
+DRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Runs (eleven): 47508137619 (chunks $0$, $1$), 47522173324 ($2$--$21$), 47537921423
+($22$--$41$), 47560745779 ($42$--$61$), 47574224098 ($62$--$81$), 47589320556 ($82$--$101$), 47601292695
+($102$--$121$), 47613693738 ($122$--$141$), 47626723125 ($142$--$161$), 47655600049 ($162$--$181$), 48166230932
+($182$--$197$). Acceptance: \path{results/q13_1031/acceptance.txt} (\texttt{ALL 1980 base CNF hashes rebuilt and equal:
+ACCEPT}); verdict lines in \path{results/q13_1031/items_done.txt}.}\\[2pt]
+%
+9-32 & 66--72 & C &
+$7{,}920$ items ($12$ pencils) & D1o$+$R11d, $m=1$: $2{,}400$ / $5{,}520$ [1.3] & LRAT $+$ EC $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48425500294. Acceptance: \path{results/q13_932/acceptance_xcc.txt}.}\\[2pt]
+%
+10-32 & 66--77 & C &
+$1{,}980$ items ($3$ pencils); $P_0$ of type $(3,1,0,10)$ & D1, $m=1$: $120$ / $1{,}860$ [1.2] & LRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48320949313. Acceptance: \path{results/q13_1032/acceptance_xcc.txt}.}\\[2pt]
+%
+10-33 & 74--82 ($73$ by Prop.~\ref{prop:l2kills}) & C &
+$1{,}980$ items ($3$ pencils) & D1o$+$R11d, $m=1$: $600$ / $1{,}380$ [1.3] & LRAT $+$ EC $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48425474078. Acceptance: \path{results/q13_1033/acceptance_xcc.txt}.}\\[2pt]
+%
+11-34 & 82--84 & C &
+$660$ items ($1$ pencil); $P_0$ of type $(3,0,0,11)$ & D1, $m=1$: $40$ / $620$ [1.2] & LRAT $+$ PP\\*
+& \multicolumn{5}{p{11.8cm}@{}}{Run: 48320935150. Acceptance: \path{results/q13_1134/acceptance_xcc.txt}.}\\
+\end{longtable}
+\endgroup
+
+\paragraph{Totals.} Route C: $797{,}940$ items, $222{,}792$ dropped, $575{,}148$ kept, every kept item LRAT-refuted
+(Table~\ref{tab:routeC}). Route B: $3{,}346$ ($6$-$27$, $t_4=39$) $+$ $18{,}480$ ($7$-$24$, $t_4=39$) $+$ $6{,}600$
+($8$-$25$) $+$ $6{,}600$ ($8$-$26$) DRAT-refuted formulas, $1{,}016{,}400$ ($9$-$28$) $+$ $435{,}600$ ($10$-$31$)
+DRAT-refuted leaf formulas, and an exhaustive search of $7$ frames ($6$-$27$, $t_4=40$: $56$ items for each of two programs, $28$ for the third). Route A: the level-two
+certificates listed above and the $1{,}711$ DRAT-refuted frames of T3. The numbers of pencils in the column
+``split / items'' of route C are the numbers of rows of \path{mkcaseq.py k s} divided by $660=3\cdot220$ (three values of
+$t$ and $220$ sets $Z$ per canonical pencil, Lemma~\ref{lem:allt4}); they are broken down by type in
+Table~\ref{tab:appB-types}.
+
+\paragraph{Window versus range of a route.} Routes B (for $8$-$25$, $8$-$26$, $9$-$28$, $10$-$31$) and C do not encode
+$t_4$, so they exclude their cases for every value of $t_4$; the certified window is listed for information. In
+route C the window enters only through the type plans (Lemma~\ref{lem:typeprune}), and the acceptance program
+re-verifies the plan for every spectrum with $4t_4\le ks$, which may be wider than the window (for example $8$-$30$: plan
+spectra $53$--$60$, window $54$--$60$). Routes A and the two sub-cases of route B with a fixed $t_4$ ($6$-$27$ with
+$t_4\in\{39,40\}$, $7$-$24$ with $t_4=39$) cover exactly the values of the certified window; the values outside it are
+excluded by Theorem~\ref{thm:count13} and Proposition~\ref{prop:l2kills}.
+
+%======================================================================================================================
+\subsection{Kept types of the distinguished point in route C}\label{app:cases-types}
+
+For a route-C case $(k,s)$ the type of the distinguished point $P_0$ (a $k$-point, Section~\ref{ssec:count-typeprune})
+is $(1;v_1,v_2,v_3,k)$ with $(v_1,v_2,v_3)\in\mathcal T(k,s)$, i.e.\ $v_1+v_2+v_3=14-k$, $v_2+2v_3=s-1-3k$, $v_1\ge1$.
+Table~\ref{tab:appB-types} lists, for each of the $16$ route-C cases and each type $\theta\in\mathcal T(k,s)$ (as in
+Section~\ref{sec:encodings}, $\theta$ denotes the type of $P_0$ and $\tau$ a labelled pencil): the number of
+canonical pencils of type $\theta$ (Lemma~\ref{lem:allt4}); the plan set $R_\theta$ of Lemma~\ref{lem:typeprune} as
+printed in the first line (\texttt{plan:}) of \path{results/q13_<ks>/acceptance_xcc.txt}; whether $\tau$ is kept
+($\theta\in\mathcal K$, i.e.\ $R_\theta\ne\emptyset$); and the number of items of type $\theta$ ($660$ per pencil). In the
+acceptance files a type $(v_1,v_2,v_3)$ is written as the string $v_1v_2v_3$ (for example \texttt{312} for
+$(3,1,2)$; all entries are single digits since $v_1+v_2+v_3=14-k\le7$), followed by the list $R_\theta$; an empty
+list \texttt{[]} means that the type is excluded. For the three cases with $|\mathcal T(k,s)|=1$ the acceptance file
+prints \texttt{plan: none (all P0 types kept)}.
+
+The pencil counts were obtained by counting, for each type, the rows of \path{compute/allt4/mkcase.py k s} (all types)
+and of \path{compute/allt4q/mkcaseq.py k s} (kept types) and dividing by $660$; every count is an integer, and the sums
+agree with the item numbers of Tables~\ref{tab:plans} and~\ref{tab:routeC}.
+
+\begingroup
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{@{}llrp{5.2cm}cr@{}}
+\caption{Types of $P_0$ in the route-C cases. ``Pencils'': canonical pencils of the type. $R_\theta$: plan of
+Lemma~\ref{lem:typeprune} as printed in the acceptance file; ``---'': no plan (unique type). ``Items'': $660\times$
+pencils for kept types; excluded types contribute no item. The last line of each case gives the items of
+\texttt{mkcase.py} (all types) and of \texttt{mkcaseq.py} (kept types).}\label{tab:appB-types}\\
+\toprule
+case & $\theta=(v_1,v_2,v_3)$ & pencils & $R_\theta$ (values of $t_4$) & kept & items\\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\emph{Table~\ref{tab:appB-types}, continued}}\\
+\toprule
+case & $\theta=(v_1,v_2,v_3)$ & pencils & $R_\theta$ (values of $t_4$) & kept & items\\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r@{}}{\emph{continued on the next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+9-29  & $(4,1,0)$ & 7  & --- & yes & 4{,}620\\
+10-32 & $(3,1,0)$ & 3  & --- & yes & 1{,}980\\
+11-34 & $(3,0,0)$ & 1  & --- & yes & 660\\
+\midrule
+7-25  & $(4,3,0)$ & 62 & 35, 36, 37, 38, 43 & yes & 40{,}920\\*
+      & $(5,1,1)$ & 66 & 35--42 & yes & 43{,}560\\*
+      & \multicolumn{5}{l}{all types $84{,}480$ $\to$ kept $84{,}480$}\\
+\midrule
+8-27  & $(4,2,0)$ & 29 & 40--52 & yes & 19{,}140\\*
+      & $(5,0,1)$ & 10 & 39--49 & yes & 6{,}600\\*
+      & \multicolumn{5}{l}{all types $25{,}740$ $\to$ kept $25{,}740$}\\
+\midrule
+8-28  & $(3,3,0)$ & 31 & 45--56 & yes & 20{,}460\\*
+      & $(4,1,1)$ & 43 & 45--54 & yes & 28{,}380\\*
+      & \multicolumn{5}{l}{all types $48{,}840$ $\to$ kept $48{,}840$}\\
+\midrule
+9-30  & $(3,2,0)$ & 12 & 54--66 & yes & 7{,}920\\*
+      & $(4,0,1)$ & 7  & 53--63 & yes & 4{,}620\\*
+      & \multicolumn{5}{l}{all types $12{,}540$ $\to$ kept $12{,}540$}\\
+\midrule
+9-31  & $(2,3,0)$ & 12 & 60, 61, 62, 63, 64, 68, 69 & yes & 7{,}920\\*
+      & $(3,1,1)$ & 19 & 60--67 & yes & 12{,}540\\*
+      & \multicolumn{5}{l}{all types $20{,}460$ $\to$ kept $20{,}460$}\\
+\midrule
+7-26  & $(3,4,0)$ & 62  & $\emptyset$ & no & ---\\*
+      & $(4,2,1)$ & 170 & 42--45 & yes & 112{,}200\\*
+      & $(5,0,2)$ & 38  & 36--43 & yes & 25{,}080\\*
+      & \multicolumn{5}{l}{all types $178{,}200$ $\to$ kept $137{,}280$}\\
+\midrule
+7-27  & $(2,5,0)$ & 38  & $\emptyset$ & no & ---\\*
+      & $(3,3,1)$ & 222 & 40, 41 & yes & 146{,}520\\*
+      & $(4,1,2)$ & 170 & 40--47 & yes & 112{,}200\\*
+      & \multicolumn{5}{l}{all types $283{,}800$ $\to$ kept $258{,}720$}\\
+\midrule
+7-28  & $(1,6,0)$ & 14  & $\emptyset$ & no & ---\\*
+      & $(2,4,1)$ & 170 & $\emptyset$ & no & ---\\*
+      & $(3,2,2)$ & 340 & $\emptyset$ & no & ---\\*
+      & $(4,0,3)$ & 62  & 44--49 & yes & 40{,}920\\*
+      & \multicolumn{5}{l}{all types $386{,}760$ $\to$ kept $40{,}920$}\\
+\midrule
+8-29  & $(2,4,0)$ & 29 & $\emptyset$ & no & ---\\*
+      & $(3,2,1)$ & 85 & 56, 57, 58 & yes & 56{,}100\\*
+      & $(4,0,2)$ & 29 & 48--56 & yes & 19{,}140\\*
+      & \multicolumn{5}{l}{all types $94{,}380$ $\to$ kept $75{,}240$}\\
+\midrule
+8-30  & $(1,5,0)$ & 10 & $\emptyset$ & no & ---\\*
+      & $(2,3,1)$ & 85 & $\emptyset$ & no & ---\\*
+      & $(3,1,2)$ & 85 & 54--60 & yes & 56{,}100\\*
+      & \multicolumn{5}{l}{all types $118{,}800$ $\to$ kept $56{,}100$}\\
+\midrule
+8-31  & $(1,4,1)$ & 43  & $\emptyset$ & no & ---\\*
+      & $(2,2,2)$ & 140 & $\emptyset$ & no & ---\\*
+      & $(3,0,3)$ & 31  & 60, 61, 62 & yes & 20{,}460\\*
+      & \multicolumn{5}{l}{all types $141{,}240$ $\to$ kept $20{,}460$}\\
+\midrule
+9-32  & $(1,4,0)$ & 7  & $\emptyset$ & no & ---\\*
+      & $(2,2,1)$ & 30 & $\emptyset$ & no & ---\\*
+      & $(3,0,2)$ & 12 & 66--72 & yes & 7{,}920\\*
+      & \multicolumn{5}{l}{all types $32{,}340$ $\to$ kept $7{,}920$}\\
+\midrule
+10-33 & $(2,2,0)$ & 6 & $\emptyset$ & no & ---\\*
+      & $(3,0,1)$ & 3 & 73--82 & yes & 1{,}980\\*
+      & \multicolumn{5}{l}{all types $5{,}940$ $\to$ kept $1{,}980$}\\
+\end{longtable}
+\endgroup
+
+\paragraph{Remarks on Table~\ref{tab:appB-types}.}
+(1) The lists $R_\theta$ are copied from the plan lines of the acceptance files; for instance
+\path{results/q13_830/acceptance_xcc.txt} begins with
+\begin{quote}\footnotesize
+\texttt{plan: 8-30: 8 spectra t4=53..60; plan 150:[] 231:[]}\\
+\texttt{312:[54, 55, 56, 57, 58, 59, 60] -> PLAN VERIFIED}
+\end{quote} They coincide with the plans of Table~\ref{tab:plans} and of \path{compute/typeprune/plan_t4.txt}.
+(2) Each set $\mathcal T(k,s)$ can be recomputed by hand from its two defining equations: for example in $7$-$28$,
+$v_1+v_2+v_3=7$ and $v_2+2v_3=6$ give $v_3\in\{0,1,2,3\}$ and the four types $(1,6,0)$, $(2,4,1)$, $(3,2,2)$,
+$(4,0,3)$; in $11$-$34$, $v_2+2v_3=0$ forces $(3,0,0)$. The smallest value of $v_1$ is $15+2k-s$ (at $v_3=0$); it is
+$\ge1$ in every case of the table except $8$-$31$, where the condition $v_1\ge1$ (minimality) removes the solution
+$(0,6,0)$.
+(3) Route C uses Lemma~\ref{lem:typeprune}(a) only in its weak form: an item of a kept type carries no constraint on
+$t_4$. The finer data $R_\theta$ are what the certificates prove and what \texttt{accept.py} re-verifies through
+\path{check_ranges.py}.
+(4) Only the kept types of the plan cases depend on certificates (kind EC in Table~\ref{tab:appB-24}). The five cases
+$7$-$25$, $8$-$27$, $8$-$28$, $9$-$30$, $9$-$31$ keep every type, but their plans are still certified and re-verified;
+since no type is excluded there, the coverage of these cases does not depend on the certificates (the weak form of
+Lemma~\ref{lem:typeprune}(a) with $\mathcal K=\mathcal T(k,s)$ is the trivial statement that $P_0$ has some type in
+$\mathcal T(k,s)$). We therefore omit the entry ``EC'' for them, although their acceptance includes the plan check.
+(5) The plan of case $6$-$25$ (types $(2,6,0)$, $(3,4,1)$, $(4,2,2)$ excluded; $(5,0,3)$, $83$ pencils, with
+$R=\{35,36,37\}$) is certified in the same computation; $6$-$25$ is excluded by route A and does not use it.

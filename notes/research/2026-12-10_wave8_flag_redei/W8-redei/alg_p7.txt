@@ -1,0 +1,8 @@
+p=7 s=16 w=3 e=6 totdegG=6 Gspec_ok=True D_nonzero=True degD=30 e(e-1)=30 sum_ord_lower=13 combLHS=13
+p=7 s=16 w=3 e=6 totdegG=6 Gspec_ok=True D_nonzero=True degD=30 e(e-1)=30 sum_ord_lower=14 combLHS=14
+p=7 s=15 w=1 e=7 totdegG=7 Gspec_ok=True D_nonzero=True degD=42 e(e-1)=42 sum_ord_lower=23 combLHS=23
+p=7 s=15 w=1 e=7 totdegG=7 Gspec_ok=True D_nonzero=True degD=42 e(e-1)=42 sum_ord_lower=22 combLHS=22
+p=7 s=17 w=1 e=9 totdegG=9 Gspec_ok=True D_nonzero=True degD=72 e(e-1)=72 sum_ord_lower=33 combLHS=33
+p=7 s=16 w=3 e=6 totdegG=6 Gspec_ok=True D_nonzero=True degD=30 e(e-1)=30 sum_ord_lower=14 combLHS=14
+p=7 s=15 w=1 e=7 totdegG=7 Gspec_ok=True D_nonzero=True degD=42 e(e-1)=42 sum_ord_lower=23 combLHS=23
+p=7 s=15 w=1 e=7 totdegG=7 Gspec_ok=True D_nonzero=True degD=41 e(e-1)=42 sum_ord_lower=22 combLHS=22

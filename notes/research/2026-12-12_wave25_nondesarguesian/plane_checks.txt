@@ -1,0 +1,23 @@
+{'name': 'PG9', 'order': 9, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 0, 'translation_lines': 91, 'translation_points': 91, 'lines_tested_for_translation': 91}
+{'name': 'HALL9', 'order': 9, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2272, 'translation_lines': 1, 'translation_points': 0, 'lines_tested_for_translation': 91}
+{'name': 'DHALL9', 'order': 9, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2281, 'translation_lines': 0, 'translation_points': 1, 'lines_tested_for_translation': 91}
+{'name': 'HUGHES9', 'order': 9, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2359, 'translation_lines': 0, 'translation_points': 0, 'lines_tested_for_translation': 91}
+{'name': 'PG16', 'order': 16, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 0, 'translation_lines': 273, 'translation_points': 273, 'lines_tested_for_translation': 273}
+{'name': 'HALL16', 'order': 16, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2571, 'translation_lines': 1, 'translation_points': 0, 'lines_tested_for_translation': 273}
+{'name': 'DHALL16', 'order': 16, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2611, 'translation_lines': 0, 'translation_points': 1, 'lines_tested_for_translation': 273}
+{'name': 'SF16', 'order': 16, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2593, 'translation_lines': 1, 'translation_points': 1, 'lines_tested_for_translation': 273}
+{'name': 'SFB16', 'order': 16, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2759, 'translation_lines': 1, 'translation_points': 1, 'lines_tested_for_translation': 273}
+{'name': 'PG25', 'order': 25, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 0, 'translation_lines': 42, 'translation_points': 42, 'lines_tested_for_translation': 42}
+{'name': 'HALL25', 'order': 25, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2598, 'translation_lines': 1, 'translation_points': 0, 'lines_tested_for_translation': 42}
+{'name': 'DHALL25', 'order': 25, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2561, 'translation_lines': 0, 'translation_points': 1, 'lines_tested_for_translation': 42}
+{'name': 'PG27', 'order': 27, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 0, 'translation_lines': 44, 'translation_points': 44, 'lines_tested_for_translation': 44}
+{'name': 'GTF27', 'order': 27, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2851, 'translation_lines': 2, 'translation_points': 2, 'lines_tested_for_translation': 44}
+{'name': 'PG32', 'order': 32, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 0, 'translation_lines': 42, 'translation_points': 42, 'lines_tested_for_translation': 42}
+{'name': 'KNUTH32', 'order': 32, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2898, 'translation_lines': 1, 'translation_points': 1, 'lines_tested_for_translation': 42}
+{'name': 'PG64', 'order': 64, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 0, 'translation_lines': 42, 'translation_points': 42, 'lines_tested_for_translation': 42}
+{'name': 'GTF64', 'order': 64, 'axioms': True, 'desargues_tested': 3000, 'desargues_fail': 2947, 'translation_lines': 2, 'translation_points': 2, 'lines_tested_for_translation': 42}
+{'name': 'PG81', 'order': 81, 'N': 6643, 'spread_check': True, 'line_sizes_ok': True, 'affine_desargues_tested': 300, 'affine_desargues_fail': 0}
+{'name': 'GTF81', 'order': 81, 'N': 6643, 'spread_check': True, 'line_sizes_ok': True, 'affine_desargues_tested': 300, 'affine_desargues_fail': 293}
+{'name': 'PG243', 'order': 243, 'N': 59293, 'spread_check': True, 'line_sizes_ok': True, 'affine_desargues_tested': 300, 'affine_desargues_fail': 0}
+{'name': 'GTF243', 'order': 243, 'N': 59293, 'spread_check': True, 'line_sizes_ok': True, 'affine_desargues_tested': 300, 'affine_desargues_fail': 293}
+# NOTE (review.md §1): the GTF27 and GTF64 translation_lines/translation_points values 2 / 2 above come from the sampled elation test and are false positives; the exact count (Hall's quasifield criterion) is 1 / 1.

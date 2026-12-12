@@ -1,0 +1,1 @@
+p=61 C=6 rho=1.00 solved=0 best=45 final=83 size=185 time=120.0 it=5835776

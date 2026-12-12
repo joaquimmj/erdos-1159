@@ -1,0 +1,110 @@
+{"group": "conic:C63", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.03}
+{"group": "conic:C63+frob1", "point_orbits": 19, "line_orbits": 19, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:C63+frob2", "point_orbits": 29, "line_orbits": 29, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:C63+frob3", "point_orbits": 41, "line_orbits": 41, "status": "INFEASIBLE", "time": 0.01}
+{"group": "conic:C21", "point_orbits": 201, "line_orbits": 201, "status": "UNKNOWN", "time": 10.0}
+{"group": "conic:C21+frob1", "point_orbits": 45, "line_orbits": 45, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:C21+frob2", "point_orbits": 81, "line_orbits": 81, "status": "INFEASIBLE", "time": 0.02}
+{"group": "conic:C21+frob3", "point_orbits": 107, "line_orbits": 107, "status": "INFEASIBLE", "time": 0.37}
+{"group": "conic:C9", "point_orbits": 465, "line_orbits": 465, "status": "SKIPPED_TOO_MANY_ORBITS"}
+{"group": "conic:C9+frob1", "point_orbits": 95, "line_orbits": 95, "status": "INFEASIBLE", "time": 0.03}
+{"group": "conic:C9+frob2", "point_orbits": 161, "line_orbits": 161, "status": "UNKNOWN", "time": 10.0}
+{"group": "conic:C9+frob3", "point_orbits": 269, "line_orbits": 269, "status": "UNKNOWN", "time": 10.0}
+{"group": "conic:C7", "point_orbits": 597, "line_orbits": 597, "status": "SKIPPED_TOO_MANY_ORBITS"}
+{"group": "conic:C7+frob1", "point_orbits": 111, "line_orbits": 111, "status": "INFEASIBLE", "time": 0.03}
+{"group": "conic:C7+frob2", "point_orbits": 213, "line_orbits": 213, "status": "UNKNOWN", "time": 10.0}
+{"group": "conic:C7+frob3", "point_orbits": 305, "line_orbits": 305, "status": "UNKNOWN", "time": 10.0}
+{"group": "conic:C65", "point_orbits": 65, "line_orbits": 65, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:C65+inv", "point_orbits": 3, "line_orbits": 3, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:C13", "point_orbits": 321, "line_orbits": 321, "status": "INFEASIBLE", "time": 0.01}
+{"group": "conic:C13+inv", "point_orbits": 3, "line_orbits": 3, "status": "DUPLICATE_PARTITION"}
+{"group": "conic:C5", "point_orbits": 833, "line_orbits": 833, "status": "SKIPPED_TOO_MANY_ORBITS"}
+{"group": "conic:C5+inv", "point_orbits": 3, "line_orbits": 3, "status": "DUPLICATE_PARTITION"}
+{"group": "conic:E4", "point_orbits": 1089, "line_orbits": 1089, "status": "SKIPPED_TOO_MANY_ORBITS"}
+{"group": "conic:E4+C7", "point_orbits": 21, "line_orbits": 21, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:E4+C3", "point_orbits": 365, "line_orbits": 365, "status": "UNKNOWN", "time": 10.0}
+{"group": "conic:E8", "point_orbits": 577, "line_orbits": 577, "status": "SKIPPED_TOO_MANY_ORBITS"}
+{"group": "conic:E8+C7", "point_orbits": 85, "line_orbits": 85, "status": "INFEASIBLE", "time": 0.02}
+{"group": "conic:E8+C3", "point_orbits": 45, "line_orbits": 45, "status": "INFEASIBLE", "time": 0.01}
+{"group": "conic:E2a", "point_orbits": 2113, "line_orbits": 2113, "status": "SKIPPED_TOO_MANY_ORBITS"}
+{"group": "conic:E2a+C7", "point_orbits": 85, "line_orbits": 85, "status": "DUPLICATE_PARTITION"}
+{"group": "conic:E2a+C3", "point_orbits": 365, "line_orbits": 365, "status": "DUPLICATE_PARTITION"}
+{"group": "conic:E16", "point_orbits": 321, "line_orbits": 321, "status": "INFEASIBLE", "time": 5.3}
+{"group": "conic:E16+C7", "point_orbits": 21, "line_orbits": 21, "status": "DUPLICATE_PARTITION"}
+{"group": "conic:E16+C3", "point_orbits": 45, "line_orbits": 45, "status": "DUPLICATE_PARTITION"}
+{"group": "conic:E32", "point_orbits": 193, "line_orbits": 193, "status": "INFEASIBLE", "time": 2.06}
+{"group": "conic:E32+C7", "point_orbits": 21, "line_orbits": 21, "status": "DUPLICATE_PARTITION"}
+{"group": "conic:E32+C3", "point_orbits": 45, "line_orbits": 45, "status": "DUPLICATE_PARTITION"}
+{"group": "conic:PGL(2,8)", "point_orbits": 19, "line_orbits": 19, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:PGL(2,4)", "point_orbits": 87, "line_orbits": 87, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:PGL(2,4)+frob1", "point_orbits": 22, "line_orbits": 22, "status": "INFEASIBLE", "time": 0.0}
+{"group": "conic:PGL(2,2)+frob1", "point_orbits": 136, "line_orbits": 136, "status": "INFEASIBLE", "time": 0.19}
+{"group": "conic:D126", "point_orbits": 67, "line_orbits": 67, "status": "INFEASIBLE", "time": 0.03}
+{"group": "conic:D42", "point_orbits": 133, "line_orbits": 133, "status": "INFEASIBLE", "time": 0.08}
+{"group": "conic:D18", "point_orbits": 265, "line_orbits": 265, "status": "INFEASIBLE", "time": 0.33}
+{"group": "conic:D14+frob3", "point_orbits": 187, "line_orbits": 187, "status": "INFEASIBLE", "time": 0.18}
+{"group": "torus:diag(z^1,z^0,1)", "point_orbits": 131, "line_orbits": 131, "status": "INFEASIBLE", "time": 0.0}
+{"group": "torus:diag(z^1,z^1,1)", "point_orbits": 131, "line_orbits": 131, "status": "INFEASIBLE", "time": 0.0}
+{"group": "torus:diag(z^1,z^2,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.04}
+{"group": "torus:diag(z^1,z^3,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^4,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.03}
+{"group": "torus:diag(z^1,z^5,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^6,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^7,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^8,1)", "point_orbits": 75, "line_orbits": 75, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^9,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^10,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^11,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^12,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^13,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^14,1)", "point_orbits": 75, "line_orbits": 75, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^15,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^16,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.03}
+{"group": "torus:diag(z^1,z^17,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^18,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^19,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^20,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^21,1)", "point_orbits": 89, "line_orbits": 89, "status": "INFEASIBLE", "time": 0.0}
+{"group": "torus:diag(z^1,z^22,1)", "point_orbits": 89, "line_orbits": 89, "status": "INFEASIBLE", "time": 0.0}
+{"group": "torus:diag(z^1,z^23,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^24,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^25,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^26,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^27,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^28,1)", "point_orbits": 83, "line_orbits": 83, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^29,1)", "point_orbits": 75, "line_orbits": 75, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^30,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^31,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^32,1)", "point_orbits": 69, "line_orbits": 69, "status": "DUPLICATE_PARTITION"}
+{"group": "torus:diag(z^1,z^33,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^34,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^35,1)", "point_orbits": 75, "line_orbits": 75, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^36,1)", "point_orbits": 83, "line_orbits": 83, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^37,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^38,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^39,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^40,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^41,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^42,1)", "point_orbits": 89, "line_orbits": 89, "status": "INFEASIBLE", "time": 0.0}
+{"group": "torus:diag(z^1,z^43,1)", "point_orbits": 89, "line_orbits": 89, "status": "INFEASIBLE", "time": 0.0}
+{"group": "torus:diag(z^1,z^44,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.03}
+{"group": "torus:diag(z^1,z^45,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^46,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^47,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^48,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.84}
+{"group": "torus:diag(z^1,z^49,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^50,1)", "point_orbits": 75, "line_orbits": 75, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^51,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^52,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^53,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.03}
+{"group": "torus:diag(z^1,z^54,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^55,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^56,1)", "point_orbits": 75, "line_orbits": 75, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^57,1)", "point_orbits": 77, "line_orbits": 77, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^58,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^59,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.01}
+{"group": "torus:diag(z^1,z^60,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 1.0}
+{"group": "torus:diag(z^1,z^61,1)", "point_orbits": 71, "line_orbits": 71, "status": "INFEASIBLE", "time": 0.02}
+{"group": "torus:diag(z^1,z^62,1)", "point_orbits": 69, "line_orbits": 69, "status": "INFEASIBLE", "time": 0.04}
+{"group": "torus:diag(z^3,z^0,1)", "point_orbits": 261, "line_orbits": 261, "status": "INFEASIBLE", "time": 0.0}
+{"group": "torus:diag(z^3,z^3,1)", "point_orbits": 261, "line_orbits": 261, "status": "INFEASIBLE", "time": 0.0}

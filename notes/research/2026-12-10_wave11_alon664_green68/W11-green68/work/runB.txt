@@ -1,0 +1,10 @@
+p=29 C=3 best=37 ratio=1.276 maxload=3 iters=23524654
+p=29 C=4 best=58 ratio=2.000 maxload=4 iters=22527312
+p=37 C=3 best=43 ratio=1.162 maxload=3 iters=20978261
+p=37 C=4 best=69 ratio=1.865 maxload=4 iters=20074223
+p=43 C=3 best=47 ratio=1.093 maxload=3 iters=19166052
+p=43 C=4 best=77 ratio=1.791 maxload=4 iters=19810203
+p=47 C=3 best=50 ratio=1.064 maxload=3 iters=19127314
+p=47 C=4 best=81 ratio=1.723 maxload=4 iters=19422708
+p=59 C=3 best=57 ratio=0.966 maxload=3 iters=17378492
+p=59 C=4 best=95 ratio=1.610 maxload=4 iters=17782334

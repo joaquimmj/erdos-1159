@@ -1,0 +1,40 @@
+p=23 r=3 C=6 01:nsol=28 signed: n0(wpos<=5,b<=1):nsol=28 n1(wpos<=5,b<=0):nsol=0
+p=29 r=3 C=6 01:nsol=13 signed: n0(wpos<=5,b<=1):nsol=13 n1(wpos<=5,b<=0):nsol=0
+p=31 r=3 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=37 r=3 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=41 r=3 C=6 01:nsol=3 signed: n0(wpos<=4,b<=1):nsol=3 n1(wpos<=5,b<=0):nsol=0
+p=43 r=3 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=47 r=3 C=6 01:nsol=3 signed: n0(wpos<=4,b<=1):nsol=3 n1(wpos<=5,b<=0):nsol=0
+p=53 r=3 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=59 r=3 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=61 r=3 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=23 r=3 C=7 01:nsol=414 signed: n0(wpos<=6,b<=2):nsol=414 n1(wpos<=6,b<=1):nsol=9 n2(wpos<=7,b<=0):nsol=0
+p=29 r=3 C=7 01:nsol=388 signed: n0(wpos<=6,b<=2):nsol=388 n1(wpos<=6,b<=1):nsol=1 n2(wpos<=6,b<=0):nsol=0
+p=31 r=3 C=7 01:nsol=358 signed: n0(wpos<=6,b<=2):nsol=358 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=37 r=3 C=7 01:nsol=292 signed: n0(wpos<=6,b<=2):nsol=292 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=41 r=3 C=7 01:nsol=240 signed: n0(wpos<=6,b<=2):nsol=240 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=43 r=3 C=7 01:nsol=219 signed: n0(wpos<=5,b<=2):nsol=219 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=47 r=3 C=7 01:nsol=188 signed: n0(wpos<=6,b<=2):nsol=188 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=53 r=3 C=7 01:nsol=113 signed: n0(wpos<=5,b<=2):nsol=113 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=59 r=3 C=7 01:nsol=65 signed: n0(wpos<=5,b<=2):nsol=65 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=61 r=3 C=7 01:nsol=69 signed: n0(wpos<=5,b<=2):nsol=69 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=23 r=2 C=6 01:nsol=12 signed: n0(wpos<=5,b<=1):nsol=12 n1(wpos<=5,b<=0):nsol=0
+p=29 r=2 C=6 01:nsol=0 signed: n0(wpos<=5,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=31 r=2 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=37 r=2 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=41 r=2 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=43 r=2 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=47 r=2 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=53 r=2 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=59 r=2 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=61 r=2 C=6 01:nsol=0 signed: n0(wpos<=4,b<=1):nsol=0 n1(wpos<=5,b<=0):nsol=0
+p=23 r=2 C=7 01:nsol=38 signed: n0(wpos<=6,b<=2):nsol=38 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=7,b<=0):nsol=0
+p=29 r=2 C=7 01:nsol=0 signed: n0(wpos<=6,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=31 r=2 C=7 01:nsol=0 signed: n0(wpos<=6,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=37 r=2 C=7 01:nsol=0 signed: n0(wpos<=6,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=41 r=2 C=7 01:nsol=0 signed: n0(wpos<=6,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=43 r=2 C=7 01:nsol=0 signed: n0(wpos<=5,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=47 r=2 C=7 01:nsol=0 signed: n0(wpos<=6,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=53 r=2 C=7 01:nsol=0 signed: n0(wpos<=5,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=59 r=2 C=7 01:nsol=0 signed: n0(wpos<=5,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0
+p=61 r=2 C=7 01:nsol=0 signed: n0(wpos<=5,b<=2):nsol=0 n1(wpos<=6,b<=1):nsol=0 n2(wpos<=6,b<=0):nsol=0

@@ -1,0 +1,11 @@
+7-26 130524 rc=0 cpu=1.0 wall=2.2 nodes 133117 refuted
+7-26 30180 rc=0 cpu=2.0 wall=3.3 nodes 266020 refuted
+7-26 129669 rc=0 cpu=0.9 wall=1.7 nodes 126676 refuted
+7-27 75428 rc=0 cpu=8.7 wall=14.8 nodes 1151355 refuted
+7-27 201378 rc=0 cpu=3.9 wall=6.4 nodes 553416 refuted
+7-27 201449 rc=0 cpu=4.2 wall=7.7 nodes 588976 refuted
+8-28 34209 rc=0 cpu=5.5 wall=10.7 nodes 737953 refuted
+8-28 13117 rc=0 cpu=11.0 wall=20.7 nodes 1475151 refuted
+8-28 45178 rc=0 cpu=5.7 wall=10.2 nodes 760114 refuted
+7-25 76325 rc=0 cpu=0.6 wall=1.2 nodes 77501 refuted
+7-25 4684 rc=0 cpu=1.1 wall=1.9 nodes 134320 refuted

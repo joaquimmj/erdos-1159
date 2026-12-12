@@ -1,0 +1,18 @@
+SUMMARY q 7 ('P',) lp surviving s: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22] minD 7 time 0.7
+SUMMARY q 7 ('P',) int surviving s: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22] minD 7 time 0.9
+SUMMARY q 7 ('P', 'L', 'm', 'B') int surviving s: [12, 13, 14, 15, 16, 17, 18, 19] minD 12 time 1.1
+SUMMARY q 11 ('P',) lp surviving s: [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30] minD 19 time 0.7
+SUMMARY q 11 ('P',) int surviving s: [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30] minD 19 time 2.2
+SUMMARY q 11 ('P', 'L', 'm', 'B') int surviving s: [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30] minD 19 time 4.7
+SUMMARY q 13 ('P',) lp surviving s: [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34] minD 19 time 0.9
+SUMMARY q 13 ('P',) int surviving s: [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34] minD 19 time 3.0
+SUMMARY q 13 ('P', 'L', 'm', 'B') int surviving s: [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34] minD 19 time 9.5
+SUMMARY q 17 ('P',) lp surviving s: [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43] minD 31 time 1.1
+SUMMARY q 17 ('P',) int surviving s: [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43] minD 31 time 8.9
+SUMMARY q 17 ('P', 'L', 'm', 'B') int surviving s: [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43] minD 31 time 35.7
+SUMMARY q 19 ('P',) lp surviving s: [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49] minD 22 time 1.4
+SUMMARY q 19 ('P',) int surviving s: [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49] minD 22 time 13.7
+SUMMARY q 19 ('P', 'L', 'm', 'B') int surviving s: [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49] minD 22 time 72.8
+SUMMARY q 23 ('P',) lp surviving s: [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] minD 34 time 2.0
+SUMMARY q 23 ('P',) int surviving s: [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] minD 34 time 31.5
+SUMMARY q 23 ('P', 'L', 'm', 'B') int surviving s: [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] minD 34 time 148.5

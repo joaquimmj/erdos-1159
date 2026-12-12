@@ -1,0 +1,2 @@
+{'q': 19, 's': 29.718070673576086, 'lin': True, 'eq': True, 'nonneg': True, 'psd': [('M2', True, True, 16, 28), ('pair(0, 0)', True, True, 30, 45), ('pair(0, 1)', True, True, 30, 45), ('pair(1, 0)', True, True, 30, 45), ('pair(1, 1)', True, True, 25, 45)]}
+{'q': 19, 's': 51.28192932642391, 'lin': True, 'eq': True, 'nonneg': True, 'psd': [('M2', True, True, 16, 28), ('pair(0, 0)', True, True, 30, 45), ('pair(0, 1)', True, True, 30, 45), ('pair(1, 0)', True, True, 30, 45), ('pair(1, 1)', True, True, 25, 45)]}

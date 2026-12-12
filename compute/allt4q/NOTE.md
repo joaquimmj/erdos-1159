@@ -22,3 +22,15 @@ than m = max(1, 2p+1−s) values e ∉ Z satisfy sorted((Z−e)/(r−q)) ≥lex 
 lex-leader frame; Blokhuis–Brouwer for m = 2 at s = 25, `--m1` avoids it). Statement, proof, counts and tests in the
 docstring of `dropd1.py`; `test_dropd1.py` ALL TESTS PASSED. Kept: 9-29 4,620 → 4,340; 7-25 84,480 → 71,168; all open
 cases + 9-29 + 6-25: 852,720 → 787,536. `--r11d` also drops items already refuted by the empty clause of `--clsvec`.
+**Drop rule D1o (optional, `dropd1o.py`, 2026-12-09).** D1 with the lex order on Z replaced by a pinned total order
+K_t per t (`d1o_keys.tsv`, sha256/16 17a251b6c22c0e3d, checked on load; rebuilt byte-identically by `build_key`): drop
+(τ, t, Z) if for some admissible (q, r) fewer than m values e ∉ Z give K_t(sorted((Z−e)/(r−q))) ≥ K_t(Z). Proof
+(docstring §3): dropd1.py §§1-4 verbatim with "lexmin Z" replaced by "K_t-min Z" over N(F*) (Lemma R8g never uses
+lex-minimality; any permutation K_t is sound). Same rows/idx/CNF; combines with R11d. Never union its drop set with that
+of another key (D1 included; for m = 1 D1 ⊆ D1o per t anyway) and never use it with `--elz`. Per pencil: t = 3 drops 0,
+t = 2 80, t = 4 120 of 220 Z. `test_dropd1o.py` ALL TESTS PASSED (2 independent refuters: sound). Acceptance:
+`compute/xcc/accept.py k s <logs> --drop d1or11d` (drop set from dropd1o.py alone; prints its sha and the key-table sha).
+Kept (D1 → D1o + R11d), run dirs `compute/y<KS>` (todo.txt = `dropd1o.py k s --r11d --idx`): 7-26 128,960 → 95,440;
+7-27 243,040 → 179,960; 7-28 38,440 → 28,280; 8-28 45,880 → 33,920; 8-29 70,680 → 52,080; 8-30 52,700 → 39,100;
+8-31 19,220 → 14,140; 9-30 11,780 → 8,620; 9-31 19,220 → 14,260; 9-32 7,440 → 5,520; 10-33 1,860 → 1,380
+(these 11 cases: 639,220 → 472,700, −26 %). 10-32 stays on D1 (`compute/x1032`, `--drop d1`).

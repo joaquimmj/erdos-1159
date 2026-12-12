@@ -1,0 +1,77 @@
+ord=616 SAT p=43 K=5 spec=nsf:308 nP=9 UNSAT(trivial)
+ord=528 SAT p=43 K=5 spec=nsf:264 nP=9 UNSAT(trivial)
+ord=462 SAT p=43 K=5 spec=nsf:231 nP=9 UNSAT(trivial)
+ord=336 SAT p=43 K=5 spec=nsf:168 nP=13 UNSAT(trivial)
+ord=308 SAT p=43 K=5 spec=nsf:154 nP=13 UNSAT(trivial)
+ord=308 SAT p=43 K=5 spec=ns:308 nP=9 UNSAT(trivial)
+ord=294 SAT p=43 K=5 spec=torus:7 nP=15 UNSAT(trivial)
+ord=264 SAT p=43 K=5 spec=nsf:132 nP=17 UNSAT(trivial)
+ord=264 SAT p=43 K=5 spec=ns:264 nP=9 UNSAT(trivial)
+ord=231 SAT p=43 K=5 spec=ns:231 nP=13 UNSAT(trivial)
+ord=216 SAT p=43 K=5 spec=torus:6 nP=17 UNSAT(trivial)
+ord=216 SAT p=43 K=5 spec=hesse nP=17 UNSAT(trivial)
+ord=176 SAT p=43 K=5 spec=nsf:88 nP=23 UNSAT(trivial)
+ord=168 SAT p=43 K=5 spec=nsf:84 nP=25 nL=25 vars=240 UNSAT t=0
+ord=168 SAT p=43 K=5 spec=ns:168 nP=23 nL=23 vars=238 UNSAT t=0
+ord=168 SAT p=43 K=5 spec=klein nP=19 nL=19 vars=499 SAT t=1 WITNESS scratch/atk/W15-growth/wit/p43_K5_klein.txt size=101
+ord=154 SAT p=43 K=5 spec=nsf:77 nP=19 UNSAT(trivial)
+ord=154 SAT p=43 K=5 spec=ns:154 nP=17 UNSAT(trivial)
+ord=147 SAT p=43 K=5 spec=toruscyc:7 nP=21 UNSAT(trivial)
+ord=132 SAT p=43 K=5 spec=nsf:66 nP=25 UNSAT(trivial)
+ord=132 SAT p=43 K=5 spec=ns:132 nP=17 UNSAT(trivial)
+ord=112 SAT p=43 K=5 spec=nsf:56 nP=25 UNSAT(trivial)
+ord=108 SAT p=43 K=5 spec=toruscyc:6 nP=25 UNSAT(trivial)
+ord=88 SAT p=43 K=5 spec=nsf:44 nP=45 UNSAT(trivial)
+ord=88 SAT p=43 K=5 spec=ns:88 nP=23 UNSAT(trivial)
+ord=88 SAT p=43 K=5 spec=cnd:44 nP=67 UNSAT(trivial)
+ord=84 SAT p=43 K=5 spec=ns:84 nP=45 nL=45 vars=260 UNSAT t=0
+ord=84 SAT p=43 K=5 spec=csd:42 nP=47 nL=47 vars=9057 UNSAT t=0
+ord=77 SAT p=43 K=5 spec=ns:77 nP=29 UNSAT(trivial)
+ord=66 SAT p=43 K=5 spec=nsf:33 nP=39 UNSAT(trivial)
+ord=66 SAT p=43 K=5 spec=ns:66 nP=33 UNSAT(trivial)
+ord=60 SAT p=43 K=5 spec=icosa ERROR TypeError unsupported operand type(s) for +: 'int' and 'NoneType'
+ord=56 SAT p=43 K=5 spec=nsf:28 nP=49 nL=49 vars=264 UNSAT t=0
+ord=56 SAT p=43 K=5 spec=ns:56 nP=45 nL=45 vars=260 UNSAT t=0
+ord=54 SAT p=43 K=5 spec=torus:3 nP=49 nL=49 vars=4294 UNSAT t=0
+ord=48 SAT p=43 K=5 spec=nsf:24 nP=49 UNSAT(trivial)
+ord=44 SAT p=43 K=5 spec=nsf:22 nP=67 UNSAT(trivial)
+ord=44 SAT p=43 K=5 spec=ns:44 nP=45 UNSAT(trivial)
+ord=44 SAT p=43 K=5 spec=cnd:22 nP=109 UNSAT(trivial)
+ord=42 SAT p=43 K=5 spec=diag:42:0:1 nP=89 nL=89 vars=284 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:2 nP=49 nL=49 vars=9249 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:3 nP=51 nL=51 vars=9691 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:4 nP=51 nL=51 vars=9691 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:5 nP=49 nL=49 vars=9249 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:6 nP=53 UNSAT(trivial)
+ord=42 SAT p=43 K=5 spec=diag:42:1:7 nP=59 UNSAT(trivial)
+ord=42 SAT p=43 K=5 spec=diag:42:1:8 nP=55 UNSAT(trivial)
+ord=42 SAT p=43 K=5 spec=diag:42:1:9 nP=51 nL=51 vars=9691 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:10 nP=51 nL=51 vars=9691 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:11 nP=49 nL=49 vars=9249 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:12 nP=53 UNSAT(trivial)
+ord=42 SAT p=43 K=5 spec=diag:42:1:13 nP=53 UNSAT(trivial)
+ord=42 SAT p=43 K=5 spec=diag:42:1:14 nP=61 nL=61 vars=276 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:15 nP=63 nL=63 vars=278 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:16 nP=51 nL=51 vars=9691 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:1:21 nP=69 nL=69 vars=284 UNSAT t=0
+ord=42 SAT p=43 K=5 spec=diag:42:2:9 nP=57 UNSAT(trivial)
+ord=42 SAT p=43 K=5 spec=csd:21 nP=69 nL=69 vars=13449 UNSAT t=0
+ord=36 SAT p=43 K=5 spec=hesse_sub nP=65 nL=65 vars=10740 UNSAT t=0
+ord=33 SAT p=43 K=5 spec=ns:33 nP=61 UNSAT(trivial)
+ord=28 SAT p=43 K=5 spec=ns:28 nP=89 nL=89 vars=304 UNSAT t=0
+ord=28 SAT p=43 K=5 spec=csd:14 nP=93 nL=93 vars=18303 UNSAT t=1
+ord=27 SAT p=43 K=5 spec=toruscyc:3 nP=81 nL=81 vars=14246 UNSAT t=0
+ord=24 SAT p=43 K=5 spec=ns:24 nP=89 nL=89 vars=304 UNSAT t=0
+ord=24 SAT p=43 K=5 spec=torus:2 nP=97 nL=97 vars=19292 SAT t=2 WITNESS scratch/atk/W15-growth/wit/p43_K5_torus_2.txt size=101
+ord=24 SAT p=43 K=5 spec=octa nP=97 nL=97 vars=19292 SAT t=2 WITNESS scratch/atk/W15-growth/wit/p43_K5_octa.txt size=101
+ord=22 SAT p=43 K=5 spec=ns:22 nP=89 UNSAT(trivial)
+ord=22 SAT p=43 K=5 spec=cnd:11 nP=109 UNSAT(trivial)
+ord=21 SAT p=43 K=5 spec=diag:21:0:1 nP=133 nL=133 vars=328 UNSAT t=0
+ord=21 SAT p=43 K=5 spec=diag:21:1:2 nP=93 nL=93 vars=18033 TIMEOUT t=10
+ord=21 SAT p=43 K=5 spec=diag:21:1:3 nP=97 nL=97 vars=18917 UNSAT t=3
+ord=21 SAT p=43 K=5 spec=diag:21:1:4 nP=97 nL=97 vars=18917 UNSAT t=4
+ord=21 SAT p=43 K=5 spec=diag:21:1:5 nP=93 nL=93 vars=18033 TIMEOUT t=10
+ord=21 SAT p=43 K=5 spec=diag:21:1:7 nP=109 nL=109 vars=324 UNSAT t=0
+ord=21 SAT p=43 K=5 spec=diag:21:1:8 nP=105 nL=105 vars=320 UNSAT t=0
+ord=21 SAT p=43 K=5 spec=diag:21:1:9 nP=97 nL=97 vars=18917 UNSAT t=3
+ord=4 SAT p=43 K=5 spec=diag:2:1:0+diag:2:0:1 nP=507 nL=507 vars=100692 TIMEOUT t=10

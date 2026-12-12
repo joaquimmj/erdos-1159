@@ -1,0 +1,13 @@
+C=5 q=7 int-feasible s in [9,32] (#24); killed by poly cuts: [9, 32]; Blokhuis lb=12 Ball ub=29
+C=5 q=11 int-feasible s in [15,46] (#32); killed by poly cuts: []; Blokhuis lb=18 Ball ub=45
+C=5 q=13 int-feasible s in [17,54] (#38); killed by poly cuts: [17, 54]; Blokhuis lb=21 Ball ub=53
+C=5 q=17 int-feasible s in [23,68] (#46); killed by poly cuts: []; Blokhuis lb=27 Ball ub=69
+C=5 q=19 int-feasible s in [26,75] (#50); killed by poly cuts: []; Blokhuis lb=30 Ball ub=77
+C=5 q=23 int-feasible s in [31,90] (#60); killed by poly cuts: []; Blokhuis lb=36 Ball ub=93
+C=5 q=29 int-feasible s in [39,112] (#74); killed by poly cuts: []; Blokhuis lb=45 Ball ub=117
+C=5 q=31 int-feasible s in [42,119] (#78); killed by poly cuts: []; Blokhuis lb=48 Ball ub=125
+C=6 q=11 int-feasible s in [14,59] (#46); killed by poly cuts: [14]; Blokhuis lb=18 Ball ub=56
+C=6 q=13 int-feasible s in [17,69] (#53); killed by poly cuts: [69]; Blokhuis lb=21 Ball ub=66
+C=6 q=17 int-feasible s in [22,88] (#67); killed by poly cuts: [88]; Blokhuis lb=27 Ball ub=86
+C=6 q=19 int-feasible s in [24,97] (#74); killed by poly cuts: [24]; Blokhuis lb=30 Ball ub=96
+C=6 q=23 int-feasible s in [29,116] (#88); killed by poly cuts: []; Blokhuis lb=36 Ball ub=116

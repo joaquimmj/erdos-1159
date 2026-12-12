@@ -1,0 +1,407 @@
+{
+ "5": {
+  "STD": {
+   "holds": 200
+  },
+  "M3": {
+   "holds": 200
+  },
+  "O14:t2+t3>=1": {
+   "holds": 200
+  },
+  "W16-Lemma0": {
+   "holds": 200
+  },
+  "Blokhuis s>=3(q+1)/2": {
+   "n/a": 189,
+   "holds": 11
+  },
+  "Szonyi 1 mod p": {
+   "n/a": 200
+  },
+  "P1(BB86)": {
+   "n/a": 189,
+   "holds": 11
+  },
+  "P2 lit(q\u2224e)": {
+   "n/a": 189,
+   "holds": 11
+  },
+  "P2 char(p\u2224e)": {
+   "n/a": 189,
+   "holds": 11
+  },
+  "P3 lit(q\u2224e(e-1))": {
+   "n/a": 189,
+   "holds": 11
+  },
+  "P3 char(p\u2224e(e-1))": {
+   "n/a": 189,
+   "holds": 11
+  },
+  "Delta lit(e<=q-2)": {
+   "n/a": 190,
+   "holds": 10
+  },
+  "Delta char(e<=p-2)": {
+   "n/a": 190,
+   "holds": 10
+  },
+  "LemmaT(T2) lit": {
+   "n/a": 150,
+   "holds": 50
+  },
+  "W16-CorB": {
+   "n/a": 181,
+   "holds": 19
+  },
+  "W7-L1": {
+   "n/a": 200
+  },
+  "is (1,4)-set": {
+   "no": 200
+  }
+ },
+ "7": {
+  "STD": {
+   "holds": 305
+  },
+  "M3": {
+   "holds": 305
+  },
+  "O14:t2+t3>=1": {
+   "holds": 305
+  },
+  "W16-Lemma0": {
+   "holds": 305
+  },
+  "Blokhuis s>=3(q+1)/2": {
+   "holds": 92,
+   "n/a": 213
+  },
+  "Szonyi 1 mod p": {
+   "n/a": 305
+  },
+  "P1(BB86)": {
+   "holds": 92,
+   "n/a": 213
+  },
+  "P2 lit(q\u2224e)": {
+   "holds": 92,
+   "n/a": 213
+  },
+  "P2 char(p\u2224e)": {
+   "holds": 92,
+   "n/a": 213
+  },
+  "P3 lit(q\u2224e(e-1))": {
+   "holds": 92,
+   "n/a": 213
+  },
+  "P3 char(p\u2224e(e-1))": {
+   "holds": 92,
+   "n/a": 213
+  },
+  "Delta lit(e<=q-2)": {
+   "n/a": 285,
+   "holds": 20
+  },
+  "Delta char(e<=p-2)": {
+   "n/a": 285,
+   "holds": 20
+  },
+  "LemmaT(T2) lit": {
+   "n/a": 303,
+   "holds": 2
+  },
+  "W16-CorB": {
+   "n/a": 303,
+   "holds": 2
+  },
+  "W7-L1": {
+   "n/a": 305
+  },
+  "is (1,4)-set": {
+   "no": 305
+  }
+ },
+ "8": {
+  "STD": {
+   "holds": 27
+  },
+  "M3": {
+   "holds": 27
+  },
+  "O14:t2+t3>=1": {
+   "holds": 27
+  },
+  "W16-Lemma0": {
+   "holds": 27
+  },
+  "Blokhuis s>=3(q+1)/2": {
+   "holds": 27
+  },
+  "Szonyi 1 mod p": {
+   "n/a": 27
+  },
+  "P1(BB86)": {
+   "holds": 27
+  },
+  "P2 lit(q\u2224e)": {
+   "holds": 27
+  },
+  "P2 char(p\u2224e)": {
+   "holds": 27
+  },
+  "P3 lit(q\u2224e(e-1))": {
+   "holds": 27
+  },
+  "P3 char(p\u2224e(e-1))": {
+   "holds": 27
+  },
+  "Delta lit(e<=q-2)": {
+   "n/a": 9,
+   "holds": 18
+  },
+  "Delta char(e<=p-2)": {
+   "n/a": 27
+  },
+  "LemmaT(T2) lit": {
+   "n/a": 27
+  },
+  "W16-CorB": {
+   "n/a": 27
+  },
+  "W7-L1": {
+   "n/a": 27
+  },
+  "is (1,4)-set": {
+   "no": 27
+  }
+ },
+ "9": {
+  "STD": {
+   "holds": 26
+  },
+  "M3": {
+   "holds": 26
+  },
+  "O14:t2+t3>=1": {
+   "holds": 19,
+   "FAILS": 7
+  },
+  "W16-Lemma0": {
+   "holds": 19,
+   "FAILS": 7
+  },
+  "Blokhuis s>=3(q+1)/2": {
+   "holds": 25,
+   "FAILS": 1
+  },
+  "Szonyi 1 mod p": {
+   "n/a": 25,
+   "holds": 1
+  },
+  "P1(BB86)": {
+   "holds": 26
+  },
+  "P2 lit(q\u2224e)": {
+   "holds": 25,
+   "FAILS": 1
+  },
+  "P2 char(p\u2224e)": {
+   "holds": 26
+  },
+  "P3 lit(q\u2224e(e-1))": {
+   "holds": 25,
+   "FAILS": 1
+  },
+  "P3 char(p\u2224e(e-1))": {
+   "holds": 26
+  },
+  "Delta lit(e<=q-2)": {
+   "n/a": 11,
+   "holds": 14,
+   "FAILS": 1
+  },
+  "Delta char(e<=p-2)": {
+   "n/a": 25,
+   "holds": 1
+  },
+  "LemmaT(T2) lit": {
+   "n/a": 25,
+   "FAILS": 1
+  },
+  "W16-CorB": {
+   "n/a": 13,
+   "holds": 12,
+   "FAILS": 1
+  },
+  "W7-L1": {
+   "n/a": 26
+  },
+  "is (1,4)-set": {
+   "no": 19,
+   "yes": 7
+  }
+ },
+ "11": {
+  "STD": {
+   "holds": 2
+  },
+  "M3": {
+   "holds": 2
+  },
+  "O14:t2+t3>=1": {
+   "holds": 2
+  },
+  "W16-Lemma0": {
+   "holds": 2
+  },
+  "Blokhuis s>=3(q+1)/2": {
+   "holds": 2
+  },
+  "Szonyi 1 mod p": {
+   "n/a": 2
+  },
+  "P1(BB86)": {
+   "holds": 2
+  },
+  "P2 lit(q\u2224e)": {
+   "holds": 2
+  },
+  "P2 char(p\u2224e)": {
+   "holds": 2
+  },
+  "P3 lit(q\u2224e(e-1))": {
+   "holds": 2
+  },
+  "P3 char(p\u2224e(e-1))": {
+   "holds": 2
+  },
+  "Delta lit(e<=q-2)": {
+   "holds": 2
+  },
+  "Delta char(e<=p-2)": {
+   "holds": 2
+  },
+  "LemmaT(T2) lit": {
+   "holds": 2
+  },
+  "W16-CorB": {
+   "holds": 2
+  },
+  "W7-L1": {
+   "n/a": 2
+  },
+  "is (1,4)-set": {
+   "no": 2
+  }
+ },
+ "16": {
+  "STD": {
+   "holds": 3
+  },
+  "M3": {
+   "holds": 3
+  },
+  "O14:t2+t3>=1": {
+   "holds": 3
+  },
+  "W16-Lemma0": {
+   "holds": 3
+  },
+  "Blokhuis s>=3(q+1)/2": {
+   "holds": 3
+  },
+  "Szonyi 1 mod p": {
+   "n/a": 3
+  },
+  "P1(BB86)": {
+   "holds": 3
+  },
+  "P2 lit(q\u2224e)": {
+   "holds": 3
+  },
+  "P2 char(p\u2224e)": {
+   "holds": 3
+  },
+  "P3 lit(q\u2224e(e-1))": {
+   "holds": 3
+  },
+  "P3 char(p\u2224e(e-1))": {
+   "holds": 3
+  },
+  "Delta lit(e<=q-2)": {
+   "n/a": 3
+  },
+  "Delta char(e<=p-2)": {
+   "n/a": 3
+  },
+  "LemmaT(T2) lit": {
+   "n/a": 3
+  },
+  "W16-CorB": {
+   "n/a": 3
+  },
+  "W7-L1": {
+   "n/a": 3
+  },
+  "is (1,4)-set": {
+   "no": 3
+  }
+ },
+ "27": {
+  "STD": {
+   "holds": 1
+  },
+  "M3": {
+   "holds": 1
+  },
+  "O14:t2+t3>=1": {
+   "holds": 1
+  },
+  "W16-Lemma0": {
+   "holds": 1
+  },
+  "Blokhuis s>=3(q+1)/2": {
+   "holds": 1
+  },
+  "Szonyi 1 mod p": {
+   "n/a": 1
+  },
+  "P1(BB86)": {
+   "holds": 1
+  },
+  "P2 lit(q\u2224e)": {
+   "holds": 1
+  },
+  "P2 char(p\u2224e)": {
+   "holds": 1
+  },
+  "P3 lit(q\u2224e(e-1))": {
+   "holds": 1
+  },
+  "P3 char(p\u2224e(e-1))": {
+   "holds": 1
+  },
+  "Delta lit(e<=q-2)": {
+   "holds": 1
+  },
+  "Delta char(e<=p-2)": {
+   "n/a": 1
+  },
+  "LemmaT(T2) lit": {
+   "n/a": 1
+  },
+  "W16-CorB": {
+   "holds": 1
+  },
+  "W7-L1": {
+   "n/a": 1
+  },
+  "is (1,4)-set": {
+   "no": 1
+  }
+ }
+}

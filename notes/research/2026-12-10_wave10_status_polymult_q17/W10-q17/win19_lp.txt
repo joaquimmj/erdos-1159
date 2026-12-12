@@ -1,0 +1,52 @@
+ q 19 s 33 t3 0 t {1: 268, 2: 30, 3: 0, 4: 83} size (112, 151) lp INFEAS 0.3
+ q 19 s 33 t3 3 t {1: 269, 2: 27, 3: 3, 4: 82} size (1294, 827) lp INFEAS_TRIVIAL 0.0
+ q 19 s 33 t3 6 t {1: 270, 2: 24, 3: 6, 4: 81} size (3874, 1783) lp INFEAS 0.2
+ q 19 s 33 t3 9 t {1: 271, 2: 21, 3: 9, 4: 80} size (6565, 2617) lp INFEAS 0.4
+ q 19 s 33 t3 12 t {1: 272, 2: 18, 3: 12, 4: 79} size (8197, 3197) lp INFEAS 0.7
+ q 19 s 33 t3 15 t {1: 273, 2: 15, 3: 15, 4: 78} size (8410, 3531) lp INFEAS 1.0
+ q 19 s 33 t3 18 t {1: 274, 2: 12, 3: 18, 4: 77} size (7399, 3503) lp INFEAS 0.9
+ q 19 s 33 t3 21 t {1: 275, 2: 9, 3: 21, 4: 76} size (5196, 2918) lp INFEAS 0.5
+ q 19 s 33 t3 24 t {1: 276, 2: 6, 3: 24, 4: 75} size (2668, 1909) lp INFEAS_TRIVIAL 0.2
+ q 19 s 33 t3 27 t {1: 277, 2: 3, 3: 27, 4: 74} size (779, 829) lp INFEAS_TRIVIAL 0.0
+ q 19 s 33 t3 30 t {1: 278, 2: 0, 3: 30, 4: 73} size (41, 116) lp INFEAS_TRIVIAL 0.0
+SUMMARY q 19 s 33 lp [(0, 'INFEAS'), (3, 'INFEAS_TRIVIAL'), (6, 'INFEAS'), (9, 'INFEAS'), (12, 'INFEAS'), (15, 'INFEAS'), (18, 'INFEAS'), (21, 'INFEAS'), (24, 'INFEAS_TRIVIAL'), (27, 'INFEAS_TRIVIAL'), (30, 'INFEAS_TRIVIAL')]
+ q 19 s 34 t3 1 t {1: 257, 2: 36, 3: 1, 4: 87} size (368, 353) lp INFEAS 0.0
+ q 19 s 34 t3 4 t {1: 258, 2: 33, 3: 4, 4: 86} size (3768, 1867) lp INFEAS 0.1
+ q 19 s 34 t3 7 t {1: 259, 2: 30, 3: 7, 4: 85} size (13690, 5273) lp INFEAS 0.4
+ q 19 s 34 t3 10 t {1: 260, 2: 27, 3: 10, 4: 84} size (31310, 10892) lp INFEAS 1.9
+ q 19 s 34 t3 13 t {1: 261, 2: 24, 3: 13, 4: 83} size (54482, 18545) lp INFEAS 2.4
+ q 19 s 34 t3 16 t {1: 262, 2: 21, 3: 16, 4: 82} size (77747, 27312) lp INFEAS 3.7
+ q 19 s 34 t3 19 t {1: 263, 2: 18, 3: 19, 4: 81} size (92599, 34788) lp INFEAS 3.6
+ q 19 s 34 t3 22 t {1: 264, 2: 15, 3: 22, 4: 80} size (90591, 37528) lp FEAS 6.5
+ q 19 s 34 t3 25 t {1: 265, 2: 12, 3: 25, 4: 79} size (71209, 33425) lp FEAS 5.1
+ q 19 s 34 t3 28 t {1: 266, 2: 9, 3: 28, 4: 78} size (43060, 23428) lp FEAS 3.4
+ q 19 s 34 t3 31 t {1: 267, 2: 6, 3: 31, 4: 77} size (18530, 12122) lp FEAS 1.0
+ q 19 s 34 t3 34 t {1: 268, 2: 3, 3: 34, 4: 76} size (4548, 3855) lp FEAS 0.3
+ q 19 s 34 t3 37 t {1: 269, 2: 0, 3: 37, 4: 75} size (263, 375) lp INFEAS 0.0
+SUMMARY q 19 s 34 lp [(1, 'INFEAS'), (4, 'INFEAS'), (7, 'INFEAS'), (10, 'INFEAS'), (13, 'INFEAS'), (16, 'INFEAS'), (19, 'INFEAS'), (22, 'FEAS'), (25, 'FEAS'), (28, 'FEAS'), (31, 'FEAS'), (34, 'FEAS'), (37, 'INFEAS')]
+ q 19 s 47 t3 0 t {1: 170, 2: 37, 3: 0, 4: 174} size (63, 104) lp INFEAS 0.0
+ q 19 s 47 t3 3 t {1: 171, 2: 34, 3: 3, 4: 173} size (1117, 597) lp INFEAS 0.0
+ q 19 s 47 t3 6 t {1: 172, 2: 31, 3: 6, 4: 172} size (5543, 1726) lp INFEAS 0.4
+ q 19 s 47 t3 9 t {1: 173, 2: 28, 3: 9, 4: 171} size (16264, 3694) lp INFEAS 0.9
+ q 19 s 47 t3 12 t {1: 174, 2: 25, 3: 12, 4: 170} size (34183, 6314) lp FEAS 3.3
+ q 19 s 47 t3 15 t {1: 175, 2: 22, 3: 15, 4: 169} size (55622, 9117) lp FEAS 6.2
+ q 19 s 47 t3 18 t {1: 176, 2: 19, 3: 18, 4: 168} size (71987, 11517) lp FEAS 7.5
+ q 19 s 47 t3 21 t {1: 177, 2: 16, 3: 21, 4: 167} size (76511, 13245) lp FEAS 3.5
+ q 19 s 47 t3 24 t {1: 178, 2: 13, 3: 24, 4: 166} size (67693, 13966) lp FEAS 5.7
+ q 19 s 47 t3 27 t {1: 179, 2: 10, 3: 27, 4: 165} size (48443, 12739) lp FEAS 17.9
+ q 19 s 47 t3 30 t {1: 180, 2: 7, 3: 30, 4: 164} size (25189, 8829) lp INFEAS 1.2
+ q 19 s 47 t3 33 t {1: 181, 2: 4, 3: 33, 4: 163} size (7723, 3778) lp INFEAS 0.2
+ q 19 s 47 t3 36 t {1: 182, 2: 1, 3: 36, 4: 162} size (804, 650) lp INFEAS 0.0
+SUMMARY q 19 s 47 lp [(0, 'INFEAS'), (3, 'INFEAS'), (6, 'INFEAS'), (9, 'INFEAS'), (12, 'FEAS'), (15, 'FEAS'), (18, 'FEAS'), (21, 'FEAS'), (24, 'FEAS'), (27, 'FEAS'), (30, 'INFEAS'), (33, 'INFEAS'), (36, 'INFEAS')]
+ q 19 s 48 t3 0 t {1: 168, 2: 30, 3: 0, 4: 183} size (62, 104) lp INFEAS 0.0
+ q 19 s 48 t3 3 t {1: 169, 2: 27, 3: 3, 4: 182} size (680, 435) lp INFEAS_TRIVIAL 0.0
+ q 19 s 48 t3 6 t {1: 170, 2: 24, 3: 6, 4: 181} size (2380, 908) lp INFEAS 0.1
+ q 19 s 48 t3 9 t {1: 171, 2: 21, 3: 9, 4: 180} size (4390, 1205) lp INFEAS 0.2
+ q 19 s 48 t3 12 t {1: 172, 2: 18, 3: 12, 4: 179} size (5539, 1204) lp INFEAS 2.0
+ q 19 s 48 t3 15 t {1: 173, 2: 15, 3: 15, 4: 178} size (5085, 1027) lp INFEAS 0.9
+ q 19 s 48 t3 18 t {1: 174, 2: 12, 3: 18, 4: 177} size (4322, 945) lp INFEAS 0.1
+ q 19 s 48 t3 21 t {1: 175, 2: 9, 3: 21, 4: 176} size (3500, 931) lp INFEAS 0.1
+ q 19 s 48 t3 24 t {1: 176, 2: 6, 3: 24, 4: 175} size (2369, 882) lp INFEAS_TRIVIAL 0.0
+ q 19 s 48 t3 27 t {1: 177, 2: 3, 3: 27, 4: 174} size (871, 561) lp INFEAS_TRIVIAL 0.0
+ q 19 s 48 t3 30 t {1: 178, 2: 0, 3: 30, 4: 173} size (69, 119) lp INFEAS_TRIVIAL 0.0
+SUMMARY q 19 s 48 lp [(0, 'INFEAS'), (3, 'INFEAS_TRIVIAL'), (6, 'INFEAS'), (9, 'INFEAS'), (12, 'INFEAS'), (15, 'INFEAS'), (18, 'INFEAS'), (21, 'INFEAS'), (24, 'INFEAS_TRIVIAL'), (27, 'INFEAS_TRIVIAL'), (30, 'INFEAS_TRIVIAL')]

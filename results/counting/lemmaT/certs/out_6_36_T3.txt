@@ -1,0 +1,14 @@
+$ TMAX=3 P=13 python3 l2bbT.py 6 24 36 l2_6_36_T3.json   (LEMMAS unset; 2026-12-10, local, Python 3.13.18, numpy 2.5.3, scipy 1.18.1, highspy 1.16.1)
+   ... 2000 nodes, 187 x, surv 0, comb 0/0
+   ... 4000 nodes, 378 x, surv 0, comb 0/0
+   ... 6000 nodes, 554 x, surv 0, comb 0/0
+k=6 s=24 t=(117, 15, 15, 36): 38 types, presolve 43 bounds, box [] nodes 6297, combined-LP leaves 0/0, 597 integer x  (7s)
+  level 2: 597 certified infeasible, 0 unchecked (FIRSTSURV=1000000000), 0 LP-feasible (survivors), 0 rounding failures  (28s)
+gen_seconds 29
+$ TMAX=3 P=13 python3 verify_l2bbT.py l2_6_36_T3.json   (LEMMAS unset)
+p=13 k=6 s=24 t=(117, 15, 15, 36): 38 types, [43] presolve bounds, 1 file(s), tree leaves {'f': 1333, 'e': 0, 'p': 0, 'x': 597, 'i': 1219}; 597 integer level-1 type vectors, 597 level-2 certificates verified exactly, 0 not certified
+unconditional (no lemma filters)
+CASE IMPOSSIBLE (k,s,t4) = (6, 24, 36)
+verify_seconds 77
+sha256 l2_6_36_T3.json (uncompressed) a335ae558db8101c4f2285c4ba079333d9fffc087d76b2758f6f324a4bcc01ba
+sha256 l2bbT.py 095d91b4d29806834dd7d03d0fd26f2cd19f39969e469d0673c64590b471fd52, verify_l2bbT.py 2fe1076de785abf8e87863d7614c561f0dcbf78868a27b8a4ee321b882a9b2f3

@@ -1,0 +1,13 @@
+it=1 best=961
+it=2 best=930
+it=3 best=899
+it=4 best=868
+it=5325 best=143
+it=6582 best=140
+it=6584 best=139
+it=8131 best=138
+it=14821 best=137
+it=21020 best=135
+it=21022 best=134
+it=22836 best=131
+it=267944 best=127

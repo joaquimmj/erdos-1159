@@ -1,0 +1,3 @@
+configs 1711 orbit-size-sum 3045328 overlaps 0
+expected 3045328
+sha256(canon3.txt) 11c4e44a88150d5283fdf1d5060973d4a2d328c6e4f59bd3b7e1e8eabc8237c7

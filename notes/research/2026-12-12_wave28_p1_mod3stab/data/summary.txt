@@ -1,0 +1,7 @@
+rows 553 unique 480 non-blocking 5 identity failures 0
+C=4 n=7 p=5..11 s/p=1.80..2.86 QC/p2=0.46..1.20 phi3=0.21..0.61 rho=0.36..1.00 rand_rho=0.32..0.61 | at p=11: min_r,c ex/p2=0.17, pair ex/p2=0.00, off/p2=0.23
+C=5 n=385 p=11..43 s/p=1.62..3.46 QC/p2=0.80..2.14 phi3=0.25..0.62 rho=0.28..1.00 rand_rho=0.27..0.93 | at p=43: min_r,c ex/p2=0.30, pair ex/p2=0.14, off/p2=0.43
+C=6 n=15 p=13..79 s/p=2.74..3.91 QC/p2=2.60..4.07 phi3=0.33..0.53 rho=0.24..0.35 rand_rho=0.24..0.35 | at p=79: min_r,c ex/p2=0.39, pair ex/p2=0.24, off/p2=0.53
+C=7 n=20 p=59..197 s/p=2.44..3.99 QC/p2=4.26..5.54 phi3=0.29..0.53 rho=0.24..0.38 rand_rho=0.23..0.40 | at p=197: min_r,c ex/p2=0.32, pair ex/p2=0.18, off/p2=0.76
+C=8 n=40 p=151..461 s/p=3.37..4.17 QC/p2=7.68..8.18 phi3=0.25..0.40 rho=0.23..0.27 rand_rho=0.23..0.24 | at p=461: min_r,c ex/p2=0.40, pair ex/p2=0.28, off/p2=0.84
+C=9 n=8 p=401..1229 s/p=3.93..4.38 QC/p2=10.99..11.29 phi3=0.28..0.41 rho=0.21..0.24 rand_rho=- | at p=1229: min_r,c ex/p2=0.47, pair ex/p2=0.32, off/p2=0.87

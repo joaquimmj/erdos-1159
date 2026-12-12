@@ -22,7 +22,10 @@
       empty clause; node count misreported; stderr messages missing) never give UNSAT, also with the unpatched lrat-check
       as LRAT (lrat-trim and the count guard catch them)
   (d) end to end: run_item.sh on 8-26 #0 and 9-29 #2417 (--skip-long: 8-26 #0 only), run.sh with a todo.txt and with
-      BUDGET < 0, accept.py --subset ACCEPTED on that output; tampered logs NOT ACCEPTED"""
+      BUDGET < 0, accept.py --subset ACCEPTED on that output; tampered logs NOT ACCEPTED
+  (g) accept.py --drop d1o / d1or11d on the 11-34 logs (results/q13_1134): ACCEPTED with all 460 D1o-kept items, the
+      dropd1o.py and key-table shas printed; one D1o-kept item missing: NOT ACCEPTED; one D1o-dropped (D1-kept) item
+      missing: ACCEPTED with d1o, NOT ACCEPTED with d1"""
 import hashlib, itertools, os, random, re, subprocess, sys, tempfile
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); os.chdir(R)
 sys.path.insert(0, 'compute/xcc'); import dcnf
@@ -365,6 +368,34 @@ check(r.stdout.count('NOT-STARTED') == 2 and '2 not started' in r.stdout, '(d) r
 open(os.path.join(d, 'items.sha'), 'w').write('0123456789abcdef\n')
 r = sh(f'CASE=8-26 DIR={d} bash compute/xcc/run.sh 0 1', env=dict(env, XB=os.path.join(W, 'bin2')))
 check('ITEM-LIST MISMATCH' in r.stdout and 'XITEM' not in r.stdout, '(d) run.sh aborts on a wrong items.sha')
+
+# ---------------- (g) accept.py --drop d1o / d1or11d (rule D1o, compute/allt4q/dropd1o.py) on the 11-34 logs ----------------
+import glob, shutil
+sys.path.insert(0, 'compute/allt4q'); import dropd1, dropd1o
+L1134 = sorted(glob.glob('results/q13_1134/xcc_48320935150/*.txt'))
+rows = [[str(i)] + [str(x) for x in r[1:]] for i, r in enumerate(dcnf.rows(11, 34))]
+o_drop = {int(r[0]) for r, a, b in dropd1o.keep_rows(rows, 34) if a or b}
+l_drop = {int(r[0]) for r, a, b in dropd1.keep_rows(rows, 34) if a or b}
+check(l_drop <= o_drop and len(o_drop) == 200, f'(g) 11-34: D1 drops {len(l_drop)} ⊆ D1o drops {len(o_drop)} (= 200)')
+def without(idx, tag):
+    d = os.path.join(W, 'g_' + tag); os.makedirs(d); out = []
+    for f in L1134:
+        g = os.path.join(d, os.path.basename(f)); out.append(g)
+        open(g, 'w').write(''.join(l for l in open(f).read().splitlines(True) if not l.startswith(f'XITEM\t11-34\t{idx}\t')))
+    return out
+r = sh(f'python3 compute/xcc/accept.py 11 34 {" ".join(L1134)} --drop d1o').stdout
+check(r.strip().splitlines()[-1].startswith('ACCEPTED: all 460 items kept by --drop d1o (200 of 660 dropped)')
+      and f'dropd1o sha {dropd1o.sha16("compute/allt4q/dropd1o.py")}, key table d1o_keys.tsv sha {dropd1o.KEYS_SHA16}' in r,
+      '(g) accept.py 11 34 --drop d1o: ACCEPTED (460 kept items present), dropd1o and key-table shas printed')
+check(acc(11, 34, L1134, '--drop d1or11d').startswith('ACCEPTED: all 460 items kept by --drop d1or11d'), '(g) --drop d1or11d: ACCEPTED')
+kept_i = min(set(range(660)) - o_drop); drop_i = min(o_drop - l_drop)
+fs = without(kept_i, 'kept')
+check(acc(11, 34, fs, '--drop d1o') == 'NOT ACCEPTED' and acc(11, 34, fs, '--drop d1or11d') == 'NOT ACCEPTED',
+      f'(g) D1o-kept item #{kept_i} missing: NOT ACCEPTED (d1o, d1or11d)')
+fs = without(drop_i, 'dropped')
+check(acc(11, 34, fs, '--drop d1o').startswith('ACCEPTED') and acc(11, 34, fs, '--drop d1') == 'NOT ACCEPTED',
+      f'(g) D1o-dropped (D1-kept) item #{drop_i} missing: ACCEPTED with --drop d1o, NOT ACCEPTED with --drop d1')
+check(sh(f'python3 compute/xcc/accept.py 11 34 {L1134[0]} --drop d1om1').stdout.strip() == 'bad --drop', '(g) unknown --drop value rejected')
 
 print(f'work dir {W}')
 print('ALL TESTS PASSED' if not fails else f'{len(fails)} TEST(S) FAILED')
