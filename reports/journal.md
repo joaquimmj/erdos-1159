@@ -108,3 +108,6 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - `accept.py 8 31 <logs> --drop d1or11d`: ACCEPTED, 6,320 of 20,460 dropped, 0 sha mismatches. Certificates: `results/q13_831/`.
 - 23 of 24 cases closed; 1 open (8-30, run 48914447463 chunks 0..41 running; 42..125 to follow).
 - Wave 23 committed (17966a9); wave 24 lead A (K_r census) running locally.
+
+## 2026-12-12 05:48 UTC: 8-30 re-dispatch, second third
+- Run 48938198124: `name=y830 chunks=126 only=42..83 tools=no`, ref dev at 2fde5b1 (compute/xcc, compute/allt4q, compute/y830, .github unchanged since 41376327 except compute/xcc/NOTE.md). Run 48914447463 (chunks 0..41): 15 done, 20 running, 7 queued. Chunks 84..125 follow when the queue is short.
