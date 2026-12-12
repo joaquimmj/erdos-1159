@@ -1,6 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[margin=2.6cm]{geometry}
 \usepackage{booktabs}
@@ -8,7 +9,7 @@
 \usepackage{graphicx}
 \usepackage{longtable}
 \usepackage{enumitem}
-\usepackage{hyperref}
+\usepackage[hidelinks]{hyperref}
 % unique hyperlink anchors for equations displayed with \tag (they do not advance the equation counter)
 \newcounter{Htag}
 \renewcommand{\theHequation}{\thesection.\arabic{equation}.\arabic{Htag}}
@@ -33,6 +34,15 @@
 \author{Joaquim Manji Jung\\ Paris}
 \date{December 2026}
 
+
+% more room between tables and the surrounding text
+\setlength{\textfloatsep}{22pt plus 4pt minus 4pt}
+\setlength{\floatsep}{18pt plus 4pt minus 2pt}
+\setlength{\intextsep}{20pt plus 4pt minus 2pt}
+\setlength{\abovecaptionskip}{8pt}
+\setlength{\belowcaptionskip}{8pt}
+\setlength{\LTpre}{16pt}
+\setlength{\LTpost}{16pt}
 \begin{document}
 \sloppy
 \maketitle
