@@ -1,0 +1,24 @@
+q=7: C_UB=7 (E#bad lines=0.445);  C_UB/ln q=3.60
+q=11: C_UB=9 (E#bad lines=0.652);  C_UB/ln q=3.75
+q=13: C_UB=10 (E#bad lines=0.618);  C_UB/ln q=3.90
+q=27: C_UB=14 (E#bad lines=0.831);  C_UB/ln q=4.25
+q=31: C_UB=15 (E#bad lines=0.773);  C_UB/ln q=4.37
+q=61: C_UB=19 (E#bad lines=0.915);  C_UB/ln q=4.62
+q=101: C_UB=22 (E#bad lines=0.996);  C_UB/ln q=4.77
+q=211: C_UB=27 (E#bad lines=0.825);  C_UB/ln q=5.04
+q=461: C_UB=32 (E#bad lines=0.723);  C_UB/ln q=5.22
+q=1009: C_UB=36 (E#bad lines=0.880);  C_UB/ln q=5.20
+q=1229: C_UB=37 (E#bad lines=0.919);  C_UB/ln q=5.20
+q=4099: C_UB=44 (E#bad lines=0.819);  C_UB/ln q=5.29
+q=10007: C_UB=49 (E#bad lines=0.785);  C_UB/ln q=5.32
+out/n_q2_C3.txt: deg 4 (after lambda^3); root closest in angle to R_+: -1.984+2.042j (|arg|=2.342); min|root|=0.318 max|root|=2.847; #roots with Re>0: 0
+out/n_q3_C3.txt: deg 1 (after lambda^6); root closest in angle to R_+: -1.000 (|arg|=3.142); min|root|=1.000 max|root|=1.000; #roots with Re>0: 0
+out/n_q3_C4.txt: deg 9 (after lambda^4); root closest in angle to R_+: -0.747+2.159j (|arg|=1.904); min|root|=0.164 max|root|=2.885; #roots with Re>0: 0
+out/n_q4_C3.txt: deg 2 (after lambda^7); root closest in angle to R_+: -0.000+1.134j (|arg|=1.571); min|root|=1.134 max|root|=1.134; #roots with Re>0: 0
+out/n_q4_C4.txt: deg 7 (after lambda^7); root closest in angle to R_+: -0.619+0.785j (|arg|=2.239); min|root|=0.027 max|root|=37.735; #roots with Re>0: 0
+out/n_q4_C5.txt: deg 16 (after lambda^5); root closest in angle to R_+: -0.001+0.118j (|arg|=1.580); min|root|=0.090 max|root|=2.876; #roots with Re>0: 0
+out/n_q5_C4.txt: deg 7 (after lambda^9); root closest in angle to R_+: -0.541+0.100j (|arg|=2.958); min|root|=0.105 max|root|=138.706; #roots with Re>0: 0
+out/n_q5_C5.txt: deg 13 (after lambda^9); root closest in angle to R_+: -0.077+0.997j (|arg|=1.647); min|root|=0.023 max|root|=43.275; #roots with Re>0: 0
+out/n_q5_C6.txt: deg 25 (after lambda^6); root closest in angle to R_+: 0.037+0.087j (|arg|=1.170); min|root|=0.070 max|root|=2.784; #roots with Re>0: 4
+q=2 C=2 lam=0.7: brute Z=0  expansion Z=0  a_j=[0, 1, -1, 0]
+q=2 C=3 lam=0.7: brute Z=13.5591673  expansion Z=13.5591673  a_j=[0, 1, -1, 1]

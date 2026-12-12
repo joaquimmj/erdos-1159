@@ -1,0 +1,4 @@
+q=7 C=3 D=10: U-orbit reps by size {0: 1, 1: 1, 2: 1, 3: 2, 4: 2, 5: 4, 6: 17, 7: 54} 5.2s
+  rows 888 cols 1696  canon calls 52915  306.0s
+  D=10 mod 1000003: dual EXISTS (no refutation) rank 854
+[{"q": 7, "C": 3, "D": 10, "mod": 1000003, "dual": true, "rows": 888, "cols": 1696, "rank": 854}]

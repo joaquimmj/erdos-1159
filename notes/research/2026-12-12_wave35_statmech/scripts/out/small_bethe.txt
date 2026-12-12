@@ -1,0 +1,101 @@
+q=2 C=3 total=64 log=4.16
+   s=  3 log n_s=   1.946  Bethe=   2.531  annealed=   2.706
+   s=  4 log n_s=   3.332  Bethe=   4.061  annealed=   3.352
+   s=  5 log n_s=   3.045  Bethe=   4.005  annealed=   3.045
+   s=  6 log n_s=   1.946  Bethe=   2.850  annealed=   1.946
+   s=  7 log n_s=   0.000  Bethe=   0.000  annealed=   0.000
+q=3 C=3 total=468 log=6.15
+   s=  6 log n_s=   5.455  Bethe=   7.120  annealed=   6.505
+   s=  7 log n_s=   5.455  Bethe=   7.120  annealed=   6.505
+q=3 C=4 total=4330 log=8.37
+   s=  4 log n_s=   2.565  Bethe=   2.520  annealed=   4.052
+   s=  5 log n_s=   4.762  Bethe=   5.917  annealed=   5.821
+   s=  6 log n_s=   6.554  Bethe=   7.572  annealed=   6.795
+   s=  7 log n_s=   7.129  Bethe=   8.284  annealed=   7.172
+   s=  8 log n_s=   7.065  Bethe=   8.350  annealed=   7.069
+   s=  9 log n_s=   6.554  Bethe=   7.902  annealed=   6.554
+   s= 10 log n_s=   5.656  Bethe=   6.985  annealed=   5.656
+   s= 11 log n_s=   4.357  Bethe=   5.574  annealed=   4.357
+   s= 12 log n_s=   2.565  Bethe=   3.525  annealed=   2.565
+   s= 13 log n_s=   0.000  Bethe=   0.000  annealed=   0.000
+q=4 C=3 total=640 log=6.46
+   s=  7 log n_s=   5.886  Bethe=   8.936  annealed=   8.896
+   s=  9 log n_s=   5.635  Bethe=  10.171  annealed=   9.921
+q=4 C=4 total=370880 log=12.82
+   s=  7 log n_s=   5.886  Bethe=   9.457  annealed=   9.465
+   s=  8 log n_s=   9.624  Bethe=  11.414  annealed=  10.790
+   s=  9 log n_s=  11.015  Bethe=  12.583  annealed=  11.622
+   s= 10 log n_s=  11.601  Bethe=  13.134  annealed=  12.023
+   s= 11 log n_s=  11.601  Bethe=  13.134  annealed=  12.023
+   s= 12 log n_s=  11.015  Bethe=  12.583  annealed=  11.622
+   s= 13 log n_s=   9.624  Bethe=  11.414  annealed=  10.790
+   s= 14 log n_s=   5.886  Bethe=   9.457  annealed=   9.465
+q=4 C=5 total=1234016 log=14.03
+   s=  5 log n_s=   3.045  Bethe=   1.093  annealed=   4.847
+   s=  6 log n_s=   5.817  Bethe=   6.346  annealed=   7.549
+   s=  7 log n_s=   7.966  Bethe=   9.489  annealed=   9.489
+   s=  8 log n_s=  10.199  Bethe=  11.511  annealed=  10.851
+   s=  9 log n_s=  11.501  Bethe=  12.811  annealed=  11.757
+   s= 10 log n_s=  12.198  Bethe=  13.592  annealed=  12.291
+   s= 11 log n_s=  12.482  Bethe=  13.970  annealed=  12.512
+   s= 12 log n_s=  12.453  Bethe=  14.019  annealed=  12.461
+   s= 13 log n_s=  12.164  Bethe=  13.780  annealed=  12.166
+   s= 14 log n_s=  11.642  Bethe=  13.278  annealed=  11.642
+   s= 15 log n_s=  10.895  Bethe=  12.523  annealed=  10.895
+   s= 16 log n_s=   9.920  Bethe=  11.510  annealed=   9.920
+   s= 17 log n_s=   8.697  Bethe=  10.220  annealed=   8.697
+   s= 18 log n_s=   7.193  Bethe=   8.611  annealed=   7.193
+   s= 19 log n_s=   5.347  Bethe=   6.604  annealed=   5.347
+   s= 20 log n_s=   3.045  Bethe=   4.020  annealed=   3.045
+   s= 21 log n_s=   0.000  Bethe=   0.000  annealed=   0.000
+q=5 C=4 total=14611075 log=16.50
+   s=  9 log n_s=   9.649  Bethe=  13.113  annealed=  13.373
+   s= 10 log n_s=  12.539  Bethe=  15.365  annealed=  14.983
+   s= 11 log n_s=  14.314  Bethe=  16.893  annealed=  16.144
+   s= 12 log n_s=  15.266  Bethe=  17.811  annealed=  16.895
+   s= 13 log n_s=  15.466  Bethe=  18.171  annealed=  17.259
+   s= 14 log n_s=  14.825  Bethe=  17.978  annealed=  17.242
+   s= 15 log n_s=  13.016  Bethe=  17.193  annealed=  16.837
+   s= 16 log n_s=   8.039  Bethe=  15.726  annealed=  16.025
+q=5 C=5 total=708297300 log=20.38
+   s=  9 log n_s=   9.649  Bethe=  13.233  annealed=  13.503
+   s= 10 log n_s=  13.604  Bethe=  15.634  annealed=  15.225
+   s= 11 log n_s=  15.695  Bethe=  17.407  annealed=  16.557
+   s= 12 log n_s=  17.069  Bethe=  18.702  annealed=  17.561
+   s= 13 log n_s=  17.975  Bethe=  19.610  annealed=  18.279
+   s= 14 log n_s=  18.530  Bethe=  20.188  annealed=  18.742
+   s= 15 log n_s=  18.794  Bethe=  20.469  annealed=  18.968
+   s= 16 log n_s=  18.794  Bethe=  20.469  annealed=  18.968
+   s= 17 log n_s=  18.530  Bethe=  20.188  annealed=  18.742
+   s= 18 log n_s=  17.975  Bethe=  19.610  annealed=  18.279
+   s= 19 log n_s=  17.069  Bethe=  18.702  annealed=  17.561
+   s= 20 log n_s=  15.695  Bethe=  17.407  annealed=  16.557
+   s= 21 log n_s=  13.604  Bethe=  15.634  annealed=  15.225
+   s= 22 log n_s=   9.649  Bethe=  13.233  annealed=  13.503
+q=5 C=6 total=1427890474 log=21.08
+   s=  6 log n_s=   3.434  Bethe=  -1.885  annealed=   4.980
+   s=  7 log n_s=   6.653  Bethe=   5.304  annealed=   8.524
+   s=  8 log n_s=   9.138  Bethe=   9.953  annealed=  11.310
+   s=  9 log n_s=  11.371  Bethe=  13.239  annealed=  13.507
+   s= 10 log n_s=  13.999  Bethe=  15.650  annealed=  15.234
+   s= 11 log n_s=  15.919  Bethe=  17.444  annealed=  16.578
+   s= 12 log n_s=  17.261  Bethe=  18.777  annealed=  17.601
+   s= 13 log n_s=  18.183  Bethe=  19.746  annealed=  18.353
+   s= 14 log n_s=  18.789  Bethe=  20.419  annealed=  18.870
+   s= 15 log n_s=  19.145  Bethe=  20.844  annealed=  19.182
+   s= 16 log n_s=  19.294  Bethe=  21.053  annealed=  19.310
+   s= 17 log n_s=  19.263  Bethe=  21.069  annealed=  19.269
+   s= 18 log n_s=  19.070  Bethe=  20.910  annealed=  19.072
+   s= 19 log n_s=  18.726  Bethe=  20.584  annealed=  18.726
+   s= 20 log n_s=  18.235  Bethe=  20.099  annealed=  18.235
+   s= 21 log n_s=  17.599  Bethe=  19.458  annealed=  17.599
+   s= 22 log n_s=  16.816  Bethe=  18.657  annealed=  16.816
+   s= 23 log n_s=  15.880  Bethe=  17.693  annealed=  15.880
+   s= 24 log n_s=  14.782  Bethe=  16.555  annealed=  14.782
+   s= 25 log n_s=  13.509  Bethe=  15.230  annealed=  13.509
+   s= 26 log n_s=  12.043  Bethe=  13.695  annealed=  12.043
+   s= 27 log n_s=  10.357  Bethe=  11.921  annealed=  10.357
+   s= 28 log n_s=   8.411  Bethe=   9.856  annealed=   8.411
+   s= 29 log n_s=   6.142  Bethe=   7.416  annealed=   6.142
+   s= 30 log n_s=   3.434  Bethe=   4.418  annealed=   3.434
+   s= 31 log n_s=   0.000  Bethe=   0.000  annealed=   0.000

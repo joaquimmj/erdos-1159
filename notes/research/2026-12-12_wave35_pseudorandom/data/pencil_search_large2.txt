@@ -1,0 +1,7 @@
+q 199 C 9 not found in 20 s
+q 199 first C found 10 actual cap 10 K 6 A' [16, 52, 67, 77, 82, 142] time 23.9
+q 307 first C found 10 actual cap 10 K 6 A' [80, 150, 198, 249, 280, 287] time 19.1
+q 401 first C found 10 actual cap 10 K 5 A' [234, 258, 288, 318, 342] time 6.7
+q 499 C 10 not found in 20 s
+q 499 C 11 not found in 20 s
+q 499 first C found 12 actual cap 12 K 7 A' [141, 207, 237, 238, 388, 422, 447] time 47.2

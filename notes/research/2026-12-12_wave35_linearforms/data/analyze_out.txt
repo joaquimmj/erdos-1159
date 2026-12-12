@@ -1,0 +1,81 @@
+== q9 Baer PG(2,3): q=9 C=4 |S|=13 (affine 9) blocking&cap ok=True spectrum={1: 78, 4: 13}
+   kappa=1.4286  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.8400 3:1.1760 4:0.8232 5:0.0000
+   Fourier max|f^|=9.00  /sqrt(s lnN)=1.431  random mean 5.61 (sd 0.61)  ratio=1.603
+   vanishing coeffs (xi!=0): 72  random mean 10.0;  constant-load affine classes: 6/10
+   U2: E(S)N/s^4=9.0000  random 2.5000 (sd 0.1282);  1+2/kap_aff^2 approx 3.0000
+== q9 Hermitian unital: q=9 C=4 |S|=28 (affine 24) blocking&cap ok=True spectrum={1: 28, 4: 63}
+   kappa=3.0769  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.8775 3:0.5704 4:0.1854 5:0.0000
+   Fourier max|f^|=6.00  /sqrt(s lnN)=0.584  random mean 8.74 (sd 0.92)  ratio=0.686
+   vanishing coeffs (xi!=0): 0  random mean 3.2;  constant-load affine classes: 0/10
+   U2: E(S)N/s^4=1.1074  random 1.1427 (sd 0.0161);  1+2/kap_aff^2 approx 1.2812
+== q27 two-graph (x,+-x^3)+1: q=27 C=4 |S|=54 (affine 53) blocking&cap ok=True spectrum={1: 470, 2: 27, 3: 52, 4: 208}
+   kappa=1.9974  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.9477 3:0.8793 4:0.4143 5:0.0000
+   Fourier max|f^|=26.00  /sqrt(s lnN)=1.391  random mean 17.55 (sd 1.91)  ratio=1.482
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/28
+   U2: E(S)N/s^4=4.0117  random 1.4387 (sd 0.0185);  1+2/kap_aff^2 approx 1.5190
+   padded majorant lam=8: alpha=0.2454 alpha^(C+1)=8.89e-04; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-4.02e-02|-4.02e-02  k=3:-1.18e-01|-1.20e-01  k=4:-2.27e-01|-2.33e-01  k=5:-3.56e-01|-3.70e-01
+== p11 q11_cap4.txt: q=11 C=4 |S|=21 (affine 20) blocking&cap ok=True spectrum={1: 84, 3: 28, 4: 21}
+   kappa=1.8947  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.8796 3:0.7428 4:0.2940 5:0.0000
+   Fourier max|f^|=8.05  /sqrt(s lnN)=0.822  random mean 8.80 (sd 0.79)  ratio=0.915
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/12
+   U2: E(S)N/s^4=1.3189  random 1.4047 (sd 0.0277);  1+2/kap_aff^2 approx 1.6050
+== p23 PG2_23_cap5_s55_1.txt: q=23 C=5 |S|=55 (affine 50) blocking&cap ok=True spectrum={1: 219, 2: 120, 3: 61, 4: 87, 5: 66}
+   kappa=2.3870  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.9426 3:0.8528 4:0.5575 5:0.1848 6:0.0000
+   Fourier max|f^|=14.72  /sqrt(s lnN)=0.832  random mean 17.01 (sd 1.75)  ratio=0.866
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/24
+   U2: E(S)N/s^4=1.3273  random 1.3483 (sd 0.0263);  1+2/kap_aff^2 approx 1.4232
+   padded majorant lam=10: alpha=0.2174 alpha^(C+1)=1.06e-04; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-4.58e-02|-4.58e-02  k=3:-1.32e-01|-1.33e-01  k=4:-2.46e-01|-2.50e-01  k=5:-3.76e-01|-3.85e-01  k=6:-5.06e-01|-5.24e-01
+== p29 PG2_29_cap5_s78_1.txt: q=29 C=5 |S|=78 (affine 76) blocking&cap ok=True spectrum={1: 273, 2: 208, 3: 91, 4: 117, 5: 182}
+   kappa=2.6866  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.9554 3:0.8452 4:0.5432 5:0.1792 6:0.0000
+   Fourier max|f^|=19.86  /sqrt(s lnN)=0.878  random mean 22.09 (sd 2.11)  ratio=0.899
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/30
+   U2: E(S)N/s^4=1.2332  random 1.2421 (sd 0.0116);  1+2/kap_aff^2 approx 1.2912
+   padded majorant lam=10: alpha=0.2621 alpha^(C+1)=3.24e-04; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-3.67e-02|-3.67e-02  k=3:-1.09e-01|-1.09e-01  k=4:-2.11e-01|-2.13e-01  k=5:-3.33e-01|-3.39e-01  k=6:-4.65e-01|-4.76e-01
+== p31 p31_K5_octa.txt: q=31 C=5 |S|=77 (affine 73) blocking&cap ok=True spectrum={1: 384, 2: 168, 3: 192, 4: 77, 5: 172}
+   kappa=2.4814  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.9571 3:0.8780 4:0.5974 5:0.2210 6:0.0000
+   Fourier max|f^|=21.54  /sqrt(s lnN)=0.962  random mean 21.06 (sd 1.07)  ratio=1.023
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/32
+   U2: E(S)N/s^4=1.4238  random 1.3048 (sd 0.0121);  1+2/kap_aff^2 approx 1.3607
+   padded majorant lam=10: alpha=0.2355 alpha^(C+1)=1.71e-04; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-3.44e-02|-3.44e-02  k=3:-1.02e-01|-9.89e-02  k=4:-1.99e-01|-1.86e-01  k=5:-3.17e-01|-2.86e-01  k=6:-4.45e-01|-3.91e-01
+== p41 p41_K5.txt: q=41 C=5 |S|=99 (affine 97) blocking&cap ok=True spectrum={1: 672, 2: 387, 3: 256, 4: 96, 5: 312}
+   kappa=2.4132  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.9669 3:0.9317 4:0.6801 5:0.2655 6:0.0000
+   Fourier max|f^|=30.35  /sqrt(s lnN)=1.131  random mean 24.33 (sd 0.78)  ratio=1.248
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/42
+   U2: E(S)N/s^4=1.4455  random 1.3091 (sd 0.0102);  1+2/kap_aff^2 approx 1.3573
+   padded majorant lam=10: alpha=0.2366 alpha^(C+1)=1.75e-04; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-2.62e-02|-2.62e-02  k=3:-7.77e-02|-7.58e-02  k=4:-1.51e-01|-1.45e-01  k=5:-2.40e-01|-2.28e-01  k=6:-3.40e-01|-3.20e-01
+   padded majorant lam=20: alpha=0.1183 alpha^(C+1)=2.74e-06; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-2.50e-02|-2.50e-02  k=3:-7.40e-02|-7.34e-02  k=4:-1.44e-01|-1.42e-01  k=5:-2.30e-01|-2.26e-01  k=6:-3.27e-01|-3.19e-01
+== p59 p59_K7.txt: q=59 C=7 |S|=195 (affine 189) blocking&cap ok=True spectrum={1: 720, 2: 540, 3: 700, 4: 750, 5: 426, 6: 165, 7: 240}
+   kappa=3.3042  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.9786 3:0.9235 4:0.7822 5:0.5555 6:0.2883 7:0.0795 8:0.0000
+   Fourier max|f^|=50.28  /sqrt(s lnN)=1.281  random mean 37.13 (sd 2.33)  ratio=1.354
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/60
+   U2: E(S)N/s^4=1.2486  random 1.1772 (sd 0.0020);  1+2/kap_aff^2 approx 1.1949
+   padded majorant lam=14: alpha=0.2288 alpha^(C+1)=7.51e-06; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-1.79e-02|-1.79e-02  k=3:-5.25e-02|-5.39e-02  k=4:-1.02e-01|-1.07e-01  k=5:-1.62e-01|-1.75e-01  k=6:-2.32e-01|-2.55e-01  k=7:-3.07e-01|-3.43e-01  k=8:-3.85e-01|-4.35e-01
+   padded majorant lam=28: alpha=0.1144 alpha^(C+1)=2.94e-08; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-1.73e-02|-1.73e-02  k=3:-5.12e-02|-5.11e-02  k=4:-1.01e-01|-1.00e-01  k=5:-1.63e-01|-1.62e-01  k=6:-2.36e-01|-2.34e-01  k=7:-3.16e-01|-3.13e-01  k=8:-4.01e-01|-3.96e-01
+== p101 p101_K7.txt: q=101 C=7 |S|=327 (affine 321) blocking&cap ok=True spectrum={1: 1722, 2: 2430, 3: 2380, 4: 1350, 5: 1080, 6: 555, 7: 786}
+   kappa=3.2373  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.9873 3:0.9816 4:0.9032 5:0.6851 6:0.3677 7:0.1032 8:0.0000
+   Fourier max|f^|=65.40  /sqrt(s lnN)=1.201  random mean 53.92 (sd 3.00)  ratio=1.213
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/102
+   U2: E(S)N/s^4=1.2932  random 1.1865 (sd 0.0026);  1+2/kap_aff^2 approx 1.1980
+   padded majorant lam=14: alpha=0.2270 alpha^(C+1)=7.05e-06; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-1.05e-02|-1.05e-02  k=3:-3.11e-02|-3.06e-02  k=4:-6.14e-02|-5.90e-02  k=5:-1.01e-01|-9.44e-02  k=6:-1.49e-01|-1.35e-01  k=7:-2.05e-01|-1.80e-01  k=8:-2.68e-01|-2.28e-01
+   padded majorant lam=28: alpha=0.1135 alpha^(C+1)=2.76e-08; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-1.02e-02|-1.02e-02  k=3:-3.01e-02|-3.04e-02  k=4:-5.91e-02|-6.02e-02  k=5:-9.62e-02|-9.90e-02  k=6:-1.40e-01|-1.46e-01  k=7:-1.90e-01|-1.99e-01  k=8:-2.45e-01|-2.59e-01
+== p151 p151_K8_kr_3.txt: q=151 C=8 |S|=602 (affine 600) blocking&cap ok=True spectrum={1: 2702, 2: 3301, 3: 3600, 4: 4900, 5: 3000, 6: 2400, 7: 2000, 8: 1050}
+   kappa=3.9866  factorial-moment ratios m_j=E(X)_j/kappa^j: 1:1.0000 2:0.9918 3:0.9489 4:0.8255 5:0.6137 6:0.3579 7:0.1427 8:0.0289 9:0.0000
+   Fourier max|f^|=59.00  /sqrt(s lnN)=0.760  random mean 76.36 (sd 4.06)  ratio=0.773
+   vanishing coeffs (xi!=0): 0  random mean 0.0;  constant-load affine classes: 0/152
+   U2: E(S)N/s^4=1.1508  random 1.1201 (sd 0.0012);  1+2/kap_aff^2 approx 1.1267
+   padded majorant lam=16: alpha=0.2483 alpha^(C+1)=3.59e-06; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-6.99e-03|-6.99e-03  k=3:-2.10e-02|-2.14e-02  k=4:-4.20e-02|-4.35e-02  k=5:-6.94e-02|-7.35e-02  k=6:-1.03e-01|-1.11e-01  k=7:-1.40e-01|-1.57e-01  k=8:-1.82e-01|-2.11e-01  k=9:-2.27e-01|-2.71e-01
+   padded majorant lam=32: alpha=0.1242 alpha^(C+1)=7.02e-09; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-6.78e-03|-6.78e-03  k=3:-2.03e-02|-2.02e-02  k=4:-4.05e-02|-4.00e-02  k=5:-6.70e-02|-6.57e-02  k=6:-9.93e-02|-9.67e-02  k=7:-1.37e-01|-1.32e-01  k=8:-1.79e-01|-1.72e-01  k=9:-2.25e-01|-2.14e-01
+   padded majorant lam=64: alpha=0.0621 alpha^(C+1)=1.37e-11; LFC error m_k-1 (S+rand | rand):
+      k=1:+0.00e+00|+0.00e+00  k=2:-6.68e-03|-6.68e-03  k=3:-2.00e-02|-2.00e-02  k=4:-3.97e-02|-3.97e-02  k=5:-6.54e-02|-6.56e-02  k=6:-9.68e-02|-9.71e-02  k=7:-1.33e-01|-1.34e-01  k=8:-1.74e-01|-1.75e-01  k=9:-2.19e-01|-2.19e-01

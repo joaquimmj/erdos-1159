@@ -1,0 +1,92 @@
+set_q7_C5_s1.json: q=7 N=23 cap=5 Naff=22 linf=1
+  fmax=1.375 [rand 1.450+-0.146]  ap3=202 [rand 198.8+-9.1]  E=5062 [rand 5065.2+-39.2]  dbl=2.227 [rand 2.227+-0.000]
+  u2r=0.434 [rand 0.442+-0.011] (bound sqrt(C/q)=0.845)  bohr1=2.408 [rand 2.542+-0.086]
+  incH d1:1.59[1.85]
+set_q9_C5_s1.json: q=9 N=25 cap=5 Naff=24 linf=1
+  fmax=1.414 [rand 1.733+-0.142]  ap3=144 [rand 149.4+-17.5]  E=4560 [rand 4646.4+-67.8]  dbl=3.375 [rand 3.365+-0.018]
+  u2r=0.400 [rand 0.392+-0.009] (bound sqrt(C/q)=0.745)  
+  incH d3:1.50[1.52] d2:2.62[2.55] d1:3.38[3.38]
+baer_q9: q=9 N=13 cap=4 Naff=12 linf=1
+  fmax=1.732 [rand 1.856+-0.172]  ap3=24 [rand 17.1+-9.0]  E=396 [rand 459.0+-25.6]  dbl=4.750 [rand 4.562+-0.238]
+  u2r=0.370 [rand 0.429+-0.028] (bound sqrt(C/q)=0.667)  
+  incH d3:1.50[2.00] d2:3.00[3.60] d1:6.75[6.75]
+set_q11_C5_s1.json: q=11 N=34 cap=5 Naff=33 linf=1
+  fmax=2.109 [rand 1.753+-0.188]  ap3=268 [rand 268.3+-15.3]  E=11017 [rand 10893.6+-121.6]  dbl=3.667 [rand 3.662+-0.011]
+  u2r=0.369 [rand 0.361+-0.013] (bound sqrt(C/q)=0.674)  bohr1=3.195 [rand 2.986+-0.094]
+  incH d1:1.67[2.33]
+set_q13_C5_s1.json: q=13 N=37 cap=5 Naff=36 linf=1
+  fmax=2.384 [rand 2.030+-0.181]  ap3=270 [rand 252.3+-17.1]  E=11808 [rand 11555.4+-146.8]  dbl=4.611 [rand 4.656+-0.025]
+  u2r=0.333 [rand 0.334+-0.012] (bound sqrt(C/q)=0.620)  bohr1=3.457 [rand 3.150+-0.073]
+  incH d1:1.81[2.53]
+set_q13_C6_s1.json: q=13 N=45 cap=6 Naff=44 linf=1
+  fmax=2.412 [rand 1.924+-0.171]  ap3=466 [rand 476.0+-18.3]  E=24672 [rand 24340.8+-224.4]  dbl=3.841 [rand 3.841+-0.000]
+  u2r=0.330 [rand 0.332+-0.008] (bound sqrt(C/q)=0.679)  bohr1=3.418 [rand 3.068+-0.094]
+  incH d1:1.77[2.25]
+set_q17_C5_s2.json: q=17 N=47 cap=5 Naff=46 linf=1
+  fmax=1.805 [rand 2.216+-0.236]  ap3=298 [rand 317.4+-16.2]  E=18190 [rand 18556.0+-306.4]  dbl=6.217 [rand 6.211+-0.038]
+  u2r=0.282 [rand 0.293+-0.008] (bound sqrt(C/q)=0.542)  bohr1=3.583 [rand 3.393+-0.111]
+  incH d1:1.85[2.73]
+set_q17_C6_s1.json: q=17 N=56 cap=6 Naff=55 linf=1
+  fmax=2.165 [rand 2.030+-0.184]  ap3=534 [rand 557.2+-23.7]  E=35839 [rand 35560.2+-248.4]  dbl=5.236 [rand 5.251+-0.007]
+  u2r=0.299 [rand 0.293+-0.007] (bound sqrt(C/q)=0.594)  bohr1=3.365 [rand 3.430+-0.068]
+  incH d1:1.85[2.47]
+set_q19_C6_s1.json: q=19 N=61 cap=6 Naff=60 linf=1
+  fmax=1.915 [rand 2.182+-0.196]  ap3=556 [rand 582.5+-30.4]  E=40444 [rand 40978.2+-354.0]  dbl=6.017 [rand 6.001+-0.015]
+  u2r=0.283 [rand 0.278+-0.006] (bound sqrt(C/q)=0.562)  bohr1=3.285 [rand 3.516+-0.146]
+  incH d1:1.90[2.72]
+set_q23_C6_s1.json: q=23 N=74 cap=6 Naff=73 linf=1
+  fmax=2.111 [rand 2.292+-0.236]  ap3=634 [rand 712.5+-27.2]  E=60645 [rand 61512.0+-444.9]  dbl=7.233 [rand 7.230+-0.015]
+  u2r=0.249 [rand 0.253+-0.004] (bound sqrt(C/q)=0.511)  bohr1=3.355 [rand 3.818+-0.184]
+  incH d1:1.89[2.71]
+set_q27_C6_s1.json: q=27 N=82 cap=6 Naff=81 linf=1
+  fmax=2.365 [rand 2.355+-0.219]  ap3=774 [rand 686.4+-55.2]  E=69389 [rand 69310.2+-542.7]  dbl=8.926 [rand 8.943+-0.019]
+  u2r=0.238 [rand 0.235+-0.005] (bound sqrt(C/q)=0.471)  
+  incH d5:1.52[1.45] d4:2.44[2.40] d3:4.00[4.13] d2:7.00[7.20] d1:9.00[9.00]
+twograph_q27: q=27 N=54 cap=4 Naff=53 linf=1
+  fmax=3.571 [rand 2.396+-0.235]  ap3=1404 [rand 189.9+-29.0]  E=43421 [rand 15568.0+-220.4]  dbl=13.755 [rand 12.146+-0.118]
+  u2r=0.216 [rand 0.237+-0.005] (bound sqrt(C/q)=0.385)  
+  incH d5:1.98[1.58] d4:4.92[2.72] d3:13.75[4.89] d2:13.75[9.17] d1:13.75[13.75]
+set_q29_C6_s2.json: q=29 N=92 cap=6 Naff=91 linf=1
+  fmax=2.519 [rand 2.409+-0.266]  ap3=856 [rand 870.3+-40.8]  E=94543 [rand 94668.8+-721.9]  dbl=9.231 [rand 9.204+-0.019]
+  u2r=0.229 [rand 0.227+-0.003] (bound sqrt(C/q)=0.455)  bohr1=3.961 [rand 4.038+-0.184]
+  incH d1:1.91[3.19]
+set_q29_C7_s1.json: q=29 N=105 cap=7 Naff=104 linf=1
+  fmax=2.464 [rand 2.407+-0.191]  ap3=1272 [rand 1295.0+-44.9]  E=156016 [rand 155681.6+-874.9]  dbl=8.087 [rand 8.081+-0.006]
+  u2r=0.227 [rand 0.229+-0.003] (bound sqrt(C/q)=0.491)  bohr1=3.993 [rand 3.888+-0.048]
+  incH d1:1.95[2.62]
+set_q31_C6_s2.json: q=31 N=97 cap=6 Naff=96 linf=1
+  fmax=2.510 [rand 2.407+-0.172]  ap3=880 [rand 894.0+-38.1]  E=102720 [rand 103252.4+-606.0]  dbl=9.990 [rand 9.971+-0.025]
+  u2r=0.223 [rand 0.218+-0.003] (bound sqrt(C/q)=0.440)  bohr1=4.011 [rand 4.147+-0.183]
+  incH d1:1.94[2.97]
+set_q31_C7_s1.json: q=31 N=115 cap=7 Naff=114 linf=1
+  fmax=2.340 [rand 2.419+-0.141]  ap3=1516 [rand 1511.2+-40.7]  E=195422 [rand 196198.8+-641.8]  dbl=8.430 [rand 8.426+-0.005]
+  u2r=0.217 [rand 0.221+-0.002] (bound sqrt(C/q)=0.475)  bohr1=3.983 [rand 4.013+-0.033]
+  incH d1:1.90[2.83]
+set_q37_C6_s2.json: q=37 N=114 cap=6 Naff=113 linf=1
+  fmax=2.356 [rand 2.569+-0.259]  ap3=1072 [rand 1037.7+-43.1]  E=140505 [rand 140506.0+-704.5]  dbl=12.044 [rand 12.043+-0.021]
+  u2r=0.201 [rand 0.200+-0.002] (bound sqrt(C/q)=0.403)  bohr1=4.116 [rand 4.187+-0.178]
+  incH d1:1.96[3.27]
+set_q37_C7_s1.json: q=37 N=135 cap=7 Naff=134 linf=1
+  fmax=2.789 [rand 2.514+-0.224]  ap3=1678 [rand 1738.2+-36.2]  E=265846 [rand 264581.2+-1125.8]  dbl=10.216 [rand 10.212+-0.005]
+  u2r=0.201 [rand 0.197+-0.002] (bound sqrt(C/q)=0.435)  bohr1=4.108 [rand 4.192+-0.191]
+  incH d1:1.93[2.87]
+set_q41_C7_s1.json: q=41 N=147 cap=7 Naff=146 linf=1
+  fmax=2.683 [rand 2.527+-0.186]  ap3=1810 [rand 1810.4+-64.4]  E=305258 [rand 305477.2+-1346.5]  dbl=11.514 [rand 11.505+-0.009]
+  u2r=0.192 [rand 0.190+-0.001] (bound sqrt(C/q)=0.413)  bohr1=4.529 [rand 4.329+-0.172]
+  incH d1:1.97[3.15]
+set_q43_C7_s2.json: q=43 N=155 cap=7 Naff=154 linf=1
+  fmax=2.440 [rand 2.609+-0.177]  ap3=2028 [rand 1914.7+-48.3]  E=342966 [rand 343453.4+-1378.4]  dbl=12.000 [rand 11.999+-0.006]
+  u2r=0.184 [rand 0.185+-0.003] (bound sqrt(C/q)=0.403)  bohr1=4.410 [rand 4.371+-0.196]
+  incH d1:1.95[3.02]
+set_q43_C8_s1.json: q=43 N=172 cap=8 Naff=171 linf=1
+  fmax=2.477 [rand 2.535+-0.140]  ap3=2568 [rand 2680.0+-59.6]  E=512367 [rand 510201.0+-1510.8]  dbl=10.813 [rand 10.812+-0.003]
+  u2r=0.185 [rand 0.185+-0.001] (bound sqrt(C/q)=0.431)  bohr1=4.399 [rand 4.447+-0.216]
+  incH d1:2.01[2.82]
+set_q53_C7_s2.json: q=53 N=191 cap=7 Naff=190 linf=1
+  fmax=2.495 [rand 2.687+-0.234]  ap3=2236 [rand 2390.3+-47.1]  E=527594 [rand 526451.4+-1396.4]  dbl=14.768 [rand 14.769+-0.008]
+  u2r=0.171 [rand 0.167+-0.001] (bound sqrt(C/q)=0.363)  
+  incH d1:1.95[3.35]
+set_q61_C7_s2.json: q=61 N=216 cap=7 Naff=215 linf=1
+  fmax=2.982 [rand 2.672+-0.166]  ap3=2542 [rand 2632.2+-66.0]  E=659487 [rand 656760.6+-1950.1]  dbl=17.284 [rand 17.286+-0.012]
+  u2r=0.155 [rand 0.157+-0.002] (bound sqrt(C/q)=0.339)  
+  incH d1:1.99[3.18]

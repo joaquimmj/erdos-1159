@@ -29,7 +29,7 @@ Entry format:
 
 ID prefixes: `W<n>-` wave n; `DS2-` dossier step 2; `XR-` cross-ratio panel check; `SW-` sweep p = 41..151 before wave 22; `Q13-` PG(2,13) cap-4 pipeline. Notation: c(Π) is the least cap C such that Π has a blocking set with at most C points on every line; "cap-C set" means such a blocking set; t_i is the number of i-secants; s = |S|; A03 is the target "no cap-4 blocking set in PG(2,p) for p large".
 
-Deduplication: the 190 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain), plus 6 wave-28 entries (W28-p1-mod3stab … W28-p6-cap4prime, from the 2026-12-12_wave28_* directories), plus W27-r1-signed-kr, plus 3 wave-29 entries (W29-violcost, W29-pg64cap4, W29-conjJ-lit, from the 2026-12-12_wave29_* directories), plus 7 wave-30 entries (W30-sumproduct, W30-closure, W30-stepanov, W30-lit-typeset, W30-incidence, W30-dichotomy, W30-yes-recursive, from the 2026-12-12_wave30_* directories; W30-sumproduct includes its deepening), plus 7 wave-31 entries (W31-directions, W31-bbm-arcs, W31-ultra-approx, W31-entropy-slicerank, W31-elliptic-pencil, W31-q17-route, W31-modcount, from the 2026-12-12_wave31_* directories), plus 6 wave-32 entries (W32-mobius-helfgott, W32-vosper-critical, W32-classify-small, W32-polychromatic, W32-program-search, W32-target-cap4, from the 2026-12-12_wave32_* directories; W32-target-cap4 includes its deepening), plus 4 wave-33 entries (W33-sdp-prime-axioms, W33-type1n-primepowers, W33-nie-adapt, W33-synthesis, from the 2026-12-12_wave33_* directories; W33-type1n-primepowers includes its deepening). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
+Deduplication: the 195 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain), plus 6 wave-28 entries (W28-p1-mod3stab … W28-p6-cap4prime, from the 2026-12-12_wave28_* directories), plus W27-r1-signed-kr, plus 3 wave-29 entries (W29-violcost, W29-pg64cap4, W29-conjJ-lit, from the 2026-12-12_wave29_* directories), plus 7 wave-30 entries (W30-sumproduct, W30-closure, W30-stepanov, W30-lit-typeset, W30-incidence, W30-dichotomy, W30-yes-recursive, from the 2026-12-12_wave30_* directories; W30-sumproduct includes its deepening), plus 7 wave-31 entries (W31-directions, W31-bbm-arcs, W31-ultra-approx, W31-entropy-slicerank, W31-elliptic-pencil, W31-q17-route, W31-modcount, from the 2026-12-12_wave31_* directories), plus 6 wave-32 entries (W32-mobius-helfgott, W32-vosper-critical, W32-classify-small, W32-polychromatic, W32-program-search, W32-target-cap4, from the 2026-12-12_wave32_* directories; W32-target-cap4 includes its deepening), plus 4 wave-33 entries (W33-sdp-prime-axioms, W33-type1n-primepowers, W33-nie-adapt, W33-synthesis, from the 2026-12-12_wave33_* directories; W33-type1n-primepowers includes its deepening), plus 5 wave-35 entries (W35-statmech, W35-pseudorandom, W35-proofcomplexity, W35-pfr-km, W35-linearforms, from the 2026-12-12_wave35_* directories). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
 
 ## Table of contents
 
@@ -96,6 +96,7 @@ Deduplication: the 190 entries come from four extraction passes over waves 1–2
 - W31-elliptic-pencil — Coset unions on a pencil of cubics (Hesse), projected genus-1 quartics — coset family equal to or 1–2 worse than unrestricted search at q = 9..97; group law constrains one member only, with multiplicity; quartic unions cap ~ log p (W1-B05).
 - W32-program-search — Uniform formula (program) search across primes — 16,379 formulas at the random level; bounded grammars (clauses on boundedly many bounded-degree curves) excluded by AGY via containment; formula #6 blocks at q = 3^r (char-3 effect); band/Bohr atoms open (item 22).
 - W33-type1n-primepowers — Characteristic picture: type (1,n) sets, two-graph constructions, char-2 cap-5 deepening — c(PG(2,p^r)) ≤ p+1, c(PG(2,4^s)) ≤ 5, c(PG(2,2^r)) ≤ 6, c*(3) = 4 (probably classical: Boros, Bruen–Fisher, ISW); invisible for C < p; no type (1,4) set for q = 3^r, r ≥ 3; "no cap-5 in PG(2,2^r), r ≥ 3" refuted; only c*(2) ≥ 5 open; S_B-subset certificates at q = 16, 32, 64.
+- W35-pseudorandom — TCS lens (evasive sets, subspace designs, RS list recovery, linear hashing, Paley e.c. parabola pencils) — pencil barrier = known Paley domination (W9-C1 L5, W31 Prop 4) plus factor 2 (cap ≥ 2n_q); not "worse than random"; Bruen–Fisher {±x³} repeats W30/W32; zero-error list recovery = NO (Rédei with multiplicities, row 75).
 
 ### 2. Lower bounds and structure (NO direction)
 
@@ -184,6 +185,10 @@ Deduplication: the 190 entries come from four extraction passes over waves 1–2
 - W33-sdp-prime-axioms — Moment LP/SDP plus prime-only axioms (Blokhuis, Ball t-fold, Rédei, CD, SdZ) — S_{3^r} satisfies every counting-level axiom, so W19 Tarski persists (corollary of W19 Thm 1); applicable centre slack 0.10p² (C = 5), 0.07p² (C = 7); Thm 2 only asymptotic; zero gain at C = 4 over W1-A05.
 - W33-nie-adapt — Nie containers + Janson in deterministic PG(2,p) — any leaf certificate ⇔ NO_C; injected randomness: P < 1 ⇔ NO_C; zero supersaturation only on the lower half of the C = 4 window (to 2p+2); upper half needs m_4(p) ≥ 2p+2.5+2.45√p (open).
 - W33-synthesis — Cross-wave synthesis: NO-proof forms, inverse step S\*, Closure Lemma, YES requirements, ranked attacks — S\*(C) ⇔ NO_C at large p (reformulation); Closure Lemma = W1-A01-defin + E; "no extremal principle forces S\*" refuted for thinned subsets at p = 307.
+- W35-statmech — Cluster expansion / lopsided LLL / Bethe / loop series — YES = ESS union bound (lopsided graph K_{N,N}); Bethe two-sided refuted (q_B(7) = 339, q_B(8) = 603); moment-Bethe beaten at 41, 43, 191, 197, 461, 797, 1229 (no p = 47 witness); loop series not absolutely convergent.
+- W35-proofcomplexity — Nullstellensatz degrees, order-0 dual, Frobenius residue-class certificates — NS_Q degree 6–7 (C = 2), 10 at q = 5 and ≥ 11 at q = 7 (C = 3); F_p-NS ≥ 2C; C = 4 open classes {6, 10} mod 11, {0, 6, 10, 12} mod 13 (p = 13 not a test); class 5 mod 7 at C = 3 gives degree 10.
+- W35-pfr-km — PFR/Marton, Kelley–Meka, Croot–Sisask, Bogolyubov–Ruzsa, regularity — KM-radius / torsion barrier (Barrier F-energy restated); h Fourier-uniform (projection–slice, known); Marton vacuous at torsion p; search-found prime witnesses random in all charts.
+- W35-linearforms — Higher-order Fourier / linear forms / transference / dense models on F_p² — refinement of W30-dichotomy / W12-radon: fixed-t systems below the Conlon–Gowers/Schacht threshold; dense models line-flat (fractional model is YES); constructed witnesses p ≥ 31 not Fourier-random (energy z +9.5..+44).
 
 ### 3. Computations and data (diagnostics, datasets, heuristic models)
 
@@ -1000,6 +1005,31 @@ Deduplication: the 190 entries come from four extraction passes over waves 1–2
   - Is c*(5) ≤ 5 (cap-5 family in PG(2,5^r) via F_5-linear sets plus deletions)?
   - Two-graph shape at p = 11 (C = 4) and p = 17..23 (C = 5) with longer runs and DRAT.
   - Read Boros 1988 and Illés–Szőnyi–Wettl 1991 (odd-r construction) to compare the constructions.
+
+### W35-pseudorandom — Pseudorandomness / TCS lens: evasive sets, subspace designs, extractors, RS list recovery, linear hashing, Paley e.c. (parabola pencils)
+- **Wave / dir:** wave 35, `2026-12-12_wave35_pseudorandom/` (memo.md, review.md; adversarially reviewed, required edits 1–9 applied; scripts/gf.py, pencil.py, exact_pencil.py, subspace_pencil.py, bf_list.py; data/)
+- **Direction:** both (YES families from explicit pseudorandom objects; NO via TCS lower-bound tools)
+- **Method & exact parameters:**
+  - Dictionary: (1..C)-set = hitting + C-evasive = zero-error covering list recovery of RS_q[q,2] with input lists ≤ C = perfect balancing by every linear hash y − mx = hitting weak (2,C) subspace design; C-resolutions as line dispersers.
+  - Parabola pencils S(A) = ∪_{a∈A}{y = x² + a} ∪ S∞: exact 1-D reduction L(β) = Σ_{a∈4A}(1 + χ(β − a)) (brute-force checked q = 9, 13, 27, 31); Paley e.c. (Weil) barrier.
+  - Exhaustive family optimum q = 9, 13 (K ≤ 6) and 27, 31 (K ≤ 7); min-conflicts search p = 61..499 (20–25 s per C).
+  - Bruen–Fisher read as the subspace-polynomial received word {±x³}; same lists at p = 31..499.
+  - arXiv reading: 1110.5696, 2207.13077, 2611.14909, 2604.13431, 2611.07607, 2610.15815, 2609.05870, 2609.08005, 2610.08610, 2511.05176, 2105.14754, 2211.14497.
+  - About 14 CPU-min, nice 19.
+- **Outcome:**
+  - KNOWN + factor-2 sharpening: Thm 2.3, parabola-pencil cap ≥ 2n_q, n_q = max{n : n2ⁿ ≤ √q} ~ (1/2)log₂q, so cap ≥ log₂q − 2log₂log₂q − O(1) for every A (bands and intervals included). The K-part (K ≥ n_q + 1) is W9-construct-C1 L5 (Szőnyi 1992, Ughi 1988, AGY) = W31-ultra-approx Prop. 4 (Paley domination) = W26-ergodic-bands (quadratic bands); new is only ε ≡ +1, giving cap ≥ 2n_q instead of n_q + 1, and the explicit bounded-degree half of Cor. 2.2. Item 22 for quadratic f was already settled by those entries (Thm 2.3 sharpens the constant).
+  - "Asymptotically worse than random" REMOVED in review: 1.44 ln q exceeds only the fitted first-moment slope 1.05 ln p, not its local slopes (up to 1.6), and lies below the caps random/greedy constructions reach (1.75–2.3 ln p, W1-B02-greedy).
+  - Data: exact family optimum 4 / 6 / 8 / 8 at q = 9 / 13 / 27 / 31 (q = 9 optimum is an F₃-line, cap 4 = c(PG(2,9))); search upper bounds 8 / 10 / 10 / 10 / 10 / 12 / 12 at p = 61 / 101 / 199 / 307 / 401 / 461 / 499: equal to the repo witness at p = 61 (8 = 8), above it at p ≥ 101. S∞ = {(∞)} is optimal within the family (review).
+  - REPEAT (W30-sumproduct, W30-incidence review, W32-vosper-critical Prop. K): Prop. 3.1, Bruen–Fisher {±x³} at q = 3^r, r odd, x³ − mx F₃-linear; agreements in {1, 2, 3, 4}, never 0 (proof corrected: b = 0 gives 3, m = 0 gives 2 or 1); only the coding-theory name is new; the low-vs-prime characteristic dichotomy matches BKR and arXiv 2610.15815 (binary, BCH/quadratic forms), 2611.07607. At primes the same lists give P(agreement 0) = 0.100–0.146 ≈ 1/9 (p = 31..499).
+  - SOLID: Prop. 4.1 regime barrier: ≥ s(s−1)/(C(C−1)) > q²/C² lines of load ≥ 2 (≥ 4q²/C² only when s ≥ 2q, known at C = 4), so list-decoding bounds (Johnson, BCPZZ capacity, agreement ≥ √q or γq, error q^{−ε}) are vacuous at the window centre. Heuristic 4.2: Weil/sum-product certified constructions need |S| ≳ q^{3/2}.
+  - Interval bands match the Abbott–Liu bound 2h(p)+3 (identification heuristic, AL unread); the Graham–Ringrose remark holds for p ≡ 3 mod 4.
+  - ROUTE TO PROOF: no.
+- **Why it stopped:** finished. No TCS tool acts at agreement O(1) with zero error; the primality-sensitive ones (BCPZZ, Bourgain, Burgess) control only scales ≥ √q or relative errors, and the field-agnostic ones hold at 3^r. Zero-error two-sided list recovery for RS_p[p,2] is NO itself, and a hidden-derivative / multiplicity attack at agreement O(1) is the Rédei-with-multiplicities machinery (Lemma Δ, BARRIERS row 75).
+- **Untried variants:**
+  - Double-line conic pencils ⟨Q, ℓ²⟩ (sketch in memo §2.2) and general conic pencils.
+  - Higher-degree bands with a product-monodromy proof for K ≍ log q shifts.
+  - Exact Paley bounded-degree domination numbers for q ≤ 100.
+  - (Not recommended: zero-error list recovery via hidden derivatives at O(1) agreement; compare first with Lemma Δ and BARRIERS row 75, likely a repeat.)
 
 ## 2. Lower bounds and structure (NO direction)
 
@@ -2350,6 +2380,109 @@ Deduplication: the 190 entries come from four extraction passes over waves 1–2
   - (4) Gibbs / subset-thinning test (near-repeat of the W30-dichotomy untried variant): ê_K/N against m_K with 10× the W28-p4 budget at p = 307..503, including thinned unions of k bounded-degree curves as seeds.
   - (5) Explicit p₁(k,D,C) by coefficient optimisation for unions of general cubics and conics.
   - Robust (proportional) Theorem K for S\*⁺.
+
+### W35-statmech — Lattice-gas / cluster-expansion / Bethe / loop-series lens
+- **Wave / dir:** wave 35, `2026-12-12_wave35_statmech/` (memo.md, review.md; adversarially reviewed, required edits 1–7 applied; scripts/count.c, plane.py, bethe.py, bethe2.py, large.py, misc.py, loops.py, subplane_loop.py; outputs in scripts/out/)
+- **Direction:** YES (expansions) and NO (Bethe-type upper bounds, loop terms that see characteristic)
+- **Method & exact parameters:**
+  - Z = Σ_S λ^{|S|} Π_L 1[1 ≤ |S∩L| ≤ C].
+  - Shearer / Kotecký–Preiss on the line events (dependency graph K_N) and lopsided LLL (lopsidependency graph K_{N,N}, empty vs overfull).
+  - Exact DFS counts n_s(q,C) for q = 2..5, all C, and Lee–Yang zeros.
+  - Uniform BP fixed point: canonical Bethe entropy S_B = N[H_C(x) − q h(x)], and a moment-augmented S_B2 with both incidence identities. Thresholds scanned to q ≈ 1000 (grid step 7 above q = 200); values at witness sizes for q = 9, 11, 13, 16, 27, 81, 243, 729 and the primes 41..1229.
+  - Chertkov–Chernyak loop series at the uniform fixed point: pair correlation ρ, 6-cycle layer, weight of the Inc(PG(2,3)) subplane loop (review: Hesse loop Inc(AG(2,3))).
+  - Möbius line expansion checked at q = 2. Under 2 CPU-minutes.
+- **Outcome:**
+  - SOLID, REPEAT: the line-dependency graph is K_N, so Shearer = KP = union bound: C ≥ C_UB(q) = 9, 10, 14, 22, 32, 37, 49 at q = 11, 13, 27, 101, 461, 1229, 10007 (C_UB/ln q from 3.6 to 5.3, → 2e: Erdős–Silverman–Stein; AGY has 2/ln 2 in Galois planes; parameter-blindness of LLL is W32 Prop 5 / BARRIERS row 29).
+  - CORRECTED (review R1): the lopsided LLL graph is K_{N,N}, not K_N: same-type events are lopsided-independent (Harris). Condition (1−p_e)^N + (1−p_o)^N > 1, threshold one below C_UB at q = 13, 211, 461, 1229, 4099, 10007 (equal at 7, 11, 27, 61, 101); still Θ(log q). "Expansion proves existence iff E#bad < 1" holds only for Shearer/KP.
+  - SOLID, REPEAT of W31-modcount for the totals: exact Z at q ≤ 5: 64; 468/4330; 640 = 360 Baer + 280 unitals, 370880, 1234016; 14 611 075 (C = 4), 708 297 300 (C = 5), 1 427 890 474 (blocking) at q = 5. New: Lee–Yang zeros, none with Re λ > 0 except q = 5, C = 6 (nearest 0.037 ± 0.087i); the uncapped q = 2, 3, 4 cases are zero-free too.
+  - SOLID, NEW: the uniform Bethe fixed point is plane-independent; exact thresholds q_B(C) = 22, 48, 97, 185, 339, 603 for C = 3..8 (not 340, 606: grid bounds; 1054 for C = 9 is a grid bound). Two-sided refutation: not a lower bound (p = 13, C = 4: e^{+54.6}, Z = 0), not an upper bound (q = 81, C = 4: e^{−457}; q = 243: e^{−8771}; p = 1229, C = 9: e^{−5055}; witnesses exist).
+  - SOLID, REFORMULATION of W15-growth-firstmoment and the wave-24 moment row: moment-Bethe gives −∞ at C = 3 (moment proof of c ≥ 4), C = 4 threshold between 11 and 13; violated at q = 16, 27, 81 (C = 4) and at the primes 41, 43 (C = 5), 191, 197 (7), 461 (8), 797, 1229 (9). No p = 47 witness (c(47) ≤ 6; +217.6 at C = 6), so 47 is not a violation.
+  - SOLID: loop identity puts all plane dependence in subgraph counts. Subplane loops Inc(PG(2,ℓ)) are absent in PG(2,p) (classical), weight e^{−38..−54} at q = 9..243 against a needed ≥ e^{457} at q = 81. The Hesse loop Inc(AG(2,3)) (absent for p ≡ 2 mod 3, present at 3^r) weighs ≈ e^{−22.5} at q = 81. The 6-cycle layer ≈ −(q|ρ|)³q³/6, q|ρ| ≈ 0.5, is super-extensive: the series is not absolutely convergent, so these terms give no inequality.
+  - HEURISTIC: "the p versus 3^r separation is non-perturbative". REFUTED: "Z ≤ Bethe(+moments)" as a NO tool, and the dilute-loop truncation NO heuristic.
+  - ROUTE TO PROOF: no.
+- **Why it stopped:** YES reduces to the union bound (Θ(log q), ESS), because any two lines meet; the lopsided version gains at most 1 in C. NO: every Bethe-type functional is beaten by condensed (orbit) witnesses at primes as well as at 3^r, and the loop series is not absolutely convergent.
+- **Untried variants:**
+  - Pirogov–Sinai around structured ground states (needs the classification of orbit witnesses).
+  - 1RSB / cavity computation with frozen variables (does the cap-C satisfiability threshold lie below the Bethe threshold at primes? p = 13, C = 4 says it can).
+  - Exact Z at q = 7, 8, 9 for C = 4 by orbit/transfer counting, to see whether the Bethe error separates q = 8, 9 from q = 7.
+  - Barvinok interpolation of a soft model with w(0) = ε.
+
+### W35-proofcomplexity — Nullstellensatz degrees, the order-0 dual, residue-class (Frobenius) certificates
+- **Wave / dir:** wave 35, `2026-12-12_wave35_proofcomplexity/` (memo.md, review.md; adversarially reviewed, required edits 1–5 applied; scripts/plane.py, ns_sym.py, ns_singer.py, sos_c3.py, order0_dual.py, frob_c2.py; out_q7_C3_D10.log; review_scripts/ns_indep.py)
+- **Direction:** NO (proof-system lower bounds / shape of a proof), data
+- **Method & exact parameters:**
+  - Encoding: A-axioms x_T = 0 (C+1 collinear) and B_L = Σ_{|J|≤C}(−1)^{|J|}x_J. NS degree decided via the dual: PGL-symmetric over Q (rank mod 1000003 and 998244353) and F_r (only dual existence conclusive when r divides |PGL|), Singer-symmetric (exact for r ∤ N). Independent Singer-model recheck in review.
+  - Explicit SoS identity of degree ≤ 4 for C = 3 (δ_q = (3q²−12q−4)/4).
+  - Order-0 dual for q ≡ 0 mod r. Frobenius k^r = k certificates for C = 2. Transfer statements T5 for uniform certificates over R/Q, F_p and a fixed F_r.
+  - About 12 CPU-minutes (q = 7, C = 3, D = 10 run: 306 s).
+- **Outcome:**
+  - SOLID, KNOWN (README / ENCODING.md §2, W12-radon P4, BARRIERS moment-identity row): C = 3 has a uniform SoS refutation of degree ≤ 4 for q ≥ 5 (fails at q = 4); C = 2 has degree 2.
+  - SOLID, NEW data: NS_Q degree for C = 2 is 6, 7, 6, 7, 7, 7 at q = 3, 4, 5, 7, 8, 9; at q = 5, C = 2: F_3 4, F_5 5, F_2 6 (review adds q = 3: F_2 4, F_3 5). For C = 3: 10 at q = 5 (also exactly 10 over F_7), ≥ 11 at q = 7; at q = 5, F_2 and F_3 ≥ 10, F_5 ≥ 7.
+  - SOLID, NEW: order-0 dual (T3): any F_p-refutation for PG(2,p) and any F_3-refutation for PG(2,3^h) has degree ≥ 2C; the plane's own field sits in the class q ≡ 0 shared with 3^h, so it cannot separate p from 3^h at low degree.
+  - SOLID: Frobenius certificates for C = 2 are residue-class objects (q mod r); T5(a,b): uniform polynomial-type certificates over R/Q or over F_p (p-integral coefficients) transfer to 3^h.
+  - CORRECTED (review) T5(c): over a fixed F_r validity depends only on q mod r; with q = 2, 4, 8 counted as C = 4-sat orders, the open classes are {6, 10} mod 11 and {0, 6, 10, 12} mod 13 (r = 3, 5, 7: none). p = 13 ≡ 2 (mod 11) is closed, so p = 13 is not a test case; the first open-class prime mod 11 is p = 17 ≡ 6 (c(17) ∈ {4,5} unknown); class 0 mod 13 is the order-0 regime.
+  - CORRECTED hypothesis test: the original premise "C = 3 sat only at q = 3, 4" is false (c(PG(2,2)) = 3), so every class mod 2 and mod 3 is closed and F_3-NS ≥ 10 at q = 5 is only a data point. Corrected first test (judge): class 5 mod 7 is genuinely free of C = 3 examples (sat only for q ≤ 4); at q = 5, F_7-NS degree is 10, the same as over Q: no cheap residue-class certificate there.
+  - HEURISTIC: NS degree for C = 3 grows with q (two data points); "positivity is essential" (NS only; polynomial calculus and cutting planes not measured).
+  - ROUTE TO PROOF: no.
+- **Why it stopped:** NS needs degree growing with q even where SoS degree ≤ 4 suffices. Positivity with uniform bounded types is W19. The plane's field F_p is the "q ≡ 0" class shared with 3^h (order-0 dual). The only niche left (hybrid positivity + Frobenius mod r on open classes) has no testable prime of known status, and no certificate for C = 4 was produced.
+- **Untried variants:**
+  - Hybrid SoS + Frobenius-mod-r certificates on the open classes (r = 11: {6, 10}; r = 13: {0, 6, 10, 12}); first prime test p = 17 ≡ 6 (mod 11), conditional on c(17) = 5 (unknown).
+  - Polynomial calculus degree (R-operator) and resolution width versus the repo's q = 13 DRAT proofs; cutting planes / Chvátal–Gomory rank (proposed as W36-cuttingplanes).
+  - NS degree for C = 3 at q = 8, 11 to settle growth; C = 4 at q = 13 (degree ≥ 8 over F_13 by T3).
+  - Orbit-level SoS at the 9-arc scale (quasipolynomial arc counts).
+
+### W35-pfr-km — PFR/Marton, Kelley–Meka/Bloom–Sisask, Croot–Sisask, Bogolyubov–Ruzsa, arithmetic regularity
+- **Wave / dir:** wave 35, `2026-12-12_wave35_pfr_km/` (memo.md, review.md; adversarially reviewed, required edits R1–R9 applied; scripts/ff.py, search.py, tests.py, moments.py, cube.py; data/; review_scripts/indep.py, t1_verify.py, t2_charts.py, t3.py, t3lib.py, t4.py, t5.py)
+- **Direction:** NO (structure from deficits), with a small YES probe (cube images)
+- **Method & exact parameters:**
+  - Subgroup census (F_p²: lines only; F_{3^r}²: 56 630 F_3-subspaces at r = 3).
+  - Dual load function h(m,b) and its Fourier identity ĥ(u,v) = q·(transform of the vertical fibre at x = u/v).
+  - Fixed-pattern first moment; rank-1 Bohr budget; conic as the density-|G|^{−1/2} example for KM/BS.
+  - Torsion dichotomy for GGMT bounded-torsion PFR; collapse lemma for GAPs; conditional PFR ⇒ energy bound.
+  - Data: 21 sets (min-conflicts search p = 7..61, caps 5–8; q = 9 cap 5 and Baer; q = 27 cap 6 and two-graph) against 20 random sets each (5 for U², subgroup, Bohr). Statistics: Fourier max, 3-APs, energy, doubling, U² of h, subgroup increments (all F_3-subspaces), rank-1 Bohr z-scores (p ≤ 43). Review: all p²+p+1 charts for the 12 witnesses with p ≤ 31; Bohr with 60 samples and a Poisson normaliser; level sets of h and h² at p = 31, 43, 61.
+  - Cube-image hill-climb at p = 13, 31, 61 (30 s each).
+  - arXiv abstracts read: 2302.05537, 2302.07211, 2309.02353, 2311.05762, 2404.02244, 2306.13403, 1011.0107. About 7 CPU-minutes (+4 in review).
+- **Outcome:**
+  - SOLID, KNOWN (projection–slice / Radon identity: W12-radon, W12-flat T1, W35-linearforms §3): Prop 1.2, the dual h is Fourier-uniform (max|ĥ|/q² ≤ C/q) for any A with bounded fibres; holds for random sets too. Level sets {h = k} and h² are uniform only empirically (review: |z| ≤ 1.8).
+  - SOLID, elementary: Prop 2.2, every fixed finite family of collinear (C+1)-patterns has expected count c^{C+1}p^{3−C} → 0 in random sets (a hypothetical KM-type sifting could not see the cap; KM itself is a 3-AP theorem).
+  - CORRECTED: Prop 2.3, rank-1 Bohr increments are ≤ Cp/|A| ≈ C/c at every radius (increments up to C/c do occur); larger ones need rank ≥ 2; there is no long GAP in torsion 3 (proper progressions have length ≤ 3, Bohr sets in F_3^n are subspaces).
+  - CORRECTED: Prop 2.1, KM/BS vacuous at α = c/p; the conic bound needs a completion / incomplete-sum bound (excess O(√p log²p) per box), sharp up to logs (parabola box).
+  - SOLID modulo citations, largely KNOWN (W30-sumproduct: H = graph of x³, two-graph e = 0.292; W32-vosper-critical): Prop 3.1, GGMT torsion dichotomy, polynomial in char 3, (2K)^{O(p³)} in F_p²; the subgroup form of Marton is false in F_p² for unbounded p.
+  - SOLID: Prop 1.1 (56 630 subgroups at q = 27), Prop 3.2 collapse lemma (the W30 Theorem F step). Cor 3.3 (conditional PFR ⇒ E(A) ≤ |A|³exp(−c√log|A|)) is correct but useless: satisfied side of Barrier F-energy (W30 Prop Q: the truth is N^{3−δ}).
+  - Data: the search-found prime witnesses are at the random level on every fixed-complexity statistic (3-AP 0.89–1.07×, deficits to −3.3σ explained by load truncation; energy 0.98–1.02×; doubling within 1%, not 0.3%; Fourier max within 2.3σ except +2.9σ at q = 13), also in all p²+p+1 charts (chart-max energy z ≤ +0.8, chart-max 3-AP z ≤ +1.0) and on level sets of h and h². The rank-1 Bohr z ≈ +2.5 at p = 11, 13 (60 samples) is a normaliser artefact (Poisson-normalised +0.2..+1.8). Only additive char-3 sets deviate (two-graph: 3-AP 7.4×, E 2.8×, d = 3 subgroup increment 13.75 vs 4.89; Baer in the Baer-line chart: increment 9 = 1/α). Caveat: random-start search is biased toward random-like sets; no structured prime witness was available.
+  - Cube images non-competitive (weak evidence: ~1000 iterations at p = 61, duplicate generator, no points at infinity): 17 empty lines at p = 31 with C = 9; 44 at p = 61 with C = 10.
+  - ROUTE TO PROOF: no.
+- **Why it stopped:** barrier "KM-radius / torsion", a restatement of Barrier F-energy and of the missing step "bounded loads ⇒ intermediate-scale structure". Increment tools give positive-radius Bohr structure, which F_p² has at all scales; coset structure comes with torsion-dependent bounds, vacuous exactly in F_p². The radius-0 / subgroup case where primality acts is the hypothesis itself.
+- **Untried variants:**
+  - Relative (sparse) Kelley–Meka with the incidence measure on flags as majorant (needs a pseudorandom majorant of density 1/p containing A; none known).
+  - U³ of h and correlation of the level sets {h = k} with quadratic phases (O(q⁶); the U² test was done in review).
+  - PFR in coset-progression form for F_p² (open), which would make Cor 3.3 unconditional (but useless).
+  - Cube images with structured (non-digit) subspaces and points at infinity.
+
+### W35-linearforms — Higher-order Fourier / linear forms / sparse transference / dense models over F_p²
+- **Wave / dir:** wave 35, `2026-12-12_wave35_linearforms/` (memo.md, review.md; adversarially reviewed, required edits 1–8 applied; scripts/gf.py, analyze.py, moments_u3.py; data/analyze_out.txt, moments_u3_out.txt)
+- **Direction:** NO (method obstruction), plus a YES-side check of the Fourier dichotomy. A refinement of W30-dichotomy / W12-radon, not a new barrier family.
+- **Method & exact parameters:**
+  - Fixed-t system of C+1 forms in 2 variables: true complexity C−1 for p > C (standard, the (C+1)-AP case).
+  - Sparse threshold: κ^{C+1}p^{3−C} non-degenerate copies per system (Conlon–Gowers 1011.4310 / Schacht 1603.00894 first moment).
+  - U^k degeneracy at density N^{−1/2}: ‖1_S/δ‖_{U³}⁸ ≥ p²/κ⁴.
+  - Radon-L² identity: dense models are line-flat, Var ≤ 1/(4(p+1)), against ≈ 1/κ for S.
+  - Falling-factorial deficit identity for padded majorants (m_j = r_j, the uniform s-subset baseline).
+  - Census: Fourier max, vanishing coefficients, energy, U³ and r_j on 11 sets (q = 9 Baer and unital, q = 27 two-graph with one ideal point, p = 11, 23, 29, 31, 41, 59, 101, 151) against 8 random sets (3 for U³); review: 30 random sets (12 for U³), independent fields for q = 9, 27. 1 core, nice 19, < 5 CPU-min.
+- **Outcome:**
+  - Props solid: 1.2 standard; 1.4 known (Conlon–Gowers, Schacht; diagonal x₀ = x₁ excluded; E < 1 once p^{C−3} > κ^{C+1}); 2.1 trivial (U³ ≥ p²/κ⁴ for every set, so absolute U^k carries no information; transference uses ν-relative norms); 3.1/3.2 classical (W3x Lemma F, W30-dichotomy Lemma 5). New: the explicit "every transference loses line data / the fractional model g ≡ κ/p is a YES" phrasing (substance in W26-arith-momentLP), the padded-majorant deficit identity, the U³ numbers.
+  - Deficit identity: m₂ ≠ 1 with the raw normalisation E(X)_j/κ^j (0.84–0.97); with m_j = r_j, r₁ = r₂ = 1 (a tautology of the two counting identities), |r₃−1| = 0.0025 to 0.10, r_{C+1} = 0. Error ≥ signal α^{C+1}. The measured padded-majorant offsets (10⁻²–10⁻¹) are mostly a shared finite-size (Poisson vs binomial) offset, single-sample and noise-level: they neither confirm nor refute the identity.
+  - CORRECTED (review): witnesses are NOT all Fourier-random. Constructed witnesses at p ≥ 31 have additive energy 3–10 % above random at z = +9.5, +11.4, +14.6, +43.6, +25.8 (p = 31, 41, 59, 101, 151), Fourier-max z = +2.6, +4.1, +3.8, −3.4 (p = 41, 59, 101, 151) and U³ z ≈ +29 at p = 41; the search witnesses at p ≤ 29 are at or below random (energy z = −2.5, −1.0, −0.9). Refines W30-sumproduct (p ≤ 19 only). Still no Fourier coefficient of density-increment size (max|f̂| ≤ 1.35× random), 0 vanishing coefficients at primes.
+  - YES sets at 3^r on both sides of the dichotomy (repeat of W30-dichotomy / W31-entropy): Baer energy 3.6× with 72 zeros; two-graph 2.8×; unital 0.97×.
+  - Refuted (a hypothetical lemma, never claimed in the repo): "cap ⇒ large Fourier coefficient" at primes, C ≥ 4, p ≤ 151.
+  - ROUTE TO PROOF: no.
+- **Why it stopped:** Barrier LF (refinement of W30-dichotomy / W12-radon). Single linear systems are below the known sparse threshold; the union pattern x + t·v is the line factorial moment, controlled only by line data; every dense model or transference preserves only bounded tests and is line-flat (the fractional model is a YES); majorant error ≥ signal; what remains is Boolean consistency of integer Radon slices (known tomography). Primality enters only via cyclotomic non-vanishing (W31 Lemma R), which is wrong-sided.
+- **Untried variants:**
+  - Polynomial-pattern (Bergelson–Leibman / Peluse-type) degree-lowering for x + t·v with t ranging over F_p, applied to the sparse measure (expected to hit line-flatness).
+  - Sparse regularity with unbounded line tests (L^p-regularity, arXiv 1510.07139).
+  - Exact E_R computation of the padded-majorant deficit (cheap via the identity).
+  - Exact characterisation of the load distributions on [1,C] with r_j = 1 for j ≤ C−1.
+  - Explain the energy excess of the constructed witnesses (octa, kr) by their symmetry groups.
 
 ## 3. Computations and data (diagnostics, datasets, heuristic models)
 

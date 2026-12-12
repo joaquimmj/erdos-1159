@@ -1,0 +1,25 @@
+q 9 first C found 4 K 3 A' [0, 4, 8] time 0.0
+q 27 C 4 not found in 25 s
+q 27 C 5 not found in 25 s
+q 27 C 6 not found in 25 s
+q 27 C 7 not found in 25 s
+q 27 first C found 8 K 5 A' [5, 8, 17, 22, 26] time 103.3
+q 31 C 5 not found in 25 s
+q 31 C 6 not found in 25 s
+q 31 C 7 not found in 25 s
+q 31 first C found 8 K 4 A' [3, 5, 18, 19] time 87.7
+q 61 C 6 not found in 25 s
+q 61 C 7 not found in 25 s
+q 61 first C found 8 K 4 A' [15, 26, 36, 47] time 51.8
+q 101 C 7 not found in 25 s
+q 101 C 8 not found in 25 s
+q 101 C 9 not found in 25 s
+q 101 first C found 10 actual cap 10 K 7 A' [3, 14, 43, 69, 80, 92, 97] time 77.3
+q 199 C 9 not found in 25 s
+q 199 first C found 10 actual cap 10 K 5 A' [58, 67, 141, 168, 184] time 35.0
+q 307 first C found 10 actual cap 10 K 5 A' [14, 139, 149, 165, 272] time 7.6
+q 401 first C found 11 actual cap 10 K 5 A' [17, 114, 160, 275, 321] time 8.6
+q 461 C 11 not found in 25 s
+q 461 first C found 12 actual cap 12 K 7 A' [56, 81, 215, 226, 268, 383, 407] time 27.0
+q 499 C 11 not found in 25 s
+q 499 first C found 12 actual cap 12 K 6 A' [127, 160, 168, 219, 338, 380] time 29.4

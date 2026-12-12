@@ -1,0 +1,8 @@
+q 61 C 7 not found in 20 s
+q 61 first C found 8 K 5 A' [3, 10, 18, 29, 48] time 20.0
+q 101 C 9 not found in 20 s
+q 101 first C found 10 K 5 A' [4, 7, 14, 21, 100] time 21.4
+q 199 first C found 11 K 6 A' [34, 56, 69, 131, 173, 180] time 3.3
+q 307 first C found 12 K 5 A' [17, 79, 116, 154, 243] time 0.3
+q 401 first C found 13 K 5 A' [9, 146, 268, 283, 336] time 0.0
+q 499 first C found 13 K 7 A' [13, 34, 167, 171, 399, 484, 497] time 3.2
