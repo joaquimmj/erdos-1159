@@ -1738,7 +1738,7 @@ Deduplication: the 155 entries come from four extraction passes over waves 1–2
   - Dual set U = {lines of load ≥ 2} is a ⌈(s−p−1)/3⌉-fold blocking set, line-free if S is minimal and s ≤ 2p+1.
   - Identity 3|U| = T(p+1) + p + 2t2 + t3 (algebraic consequence of the moment equations).
   - Ball's t-fold prime bound (J. London Math. Soc. (2) 54 (1996) 581–593; primary unread, statement confirmed by arXiv 2512.24689 §1; needs p > 3, t < p/2) gives, for s ≤ 2p+1 only, 2t2 + t3 ≥ (p+3)/2, (3p+5)/2, (5p+7)/2 for T ≡ 0, 2, 1 (mod 3).
-  - Prior repo use of Ball's bound was on the complement of S (dossier O10, A21 / v3 L07, `results/counting/NOTE.md`, PRIOR_ART), which fails since t ≥ p/2; U has t ≈ p/3 < p/2. (`results/counting/NOTE.md` cited the paper wrongly as JCTA; corrected on 2026-12-12 from the reference list kept in 2026-12-10_wave3_sporadic_bohr.)
+  - Prior repo use of Ball's bound was on the complement of S (dossier O10, A21 / v3 L07, `results/counting/NOTE.md`, PRIOR_ART), which fails since t ≥ p/2; U has t ≈ p/3 < p/2. (`results/counting/NOTE.md` cited the paper wrongly as JCTA; corrected on 2026-12-12 from the reference list of Blokhuis's ICM 2002 survey, arXiv:math/0304463.)
   - All load-defined dual sets W ⊆ {2,3,4} screened (only D and U have positive fold in the window; D covers every point only in case A).
   - Tests on SAT/annealing/repo sets at p = 5, 7, 11, q = 9 and repo sets at q = 8, 16, 27.
   - CP-SAT minimal line-free t-fold sets at p = 5, 7, 9, 13; U-only relaxation at p = 13.

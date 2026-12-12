@@ -22,8 +22,8 @@ resolve from this session, so the full texts of Hamed's thesis and Ball's notes 
 - Héger, Nagy, *Avoiding secants of given size in finite projective planes*, arXiv:2409.14213 (2024). Sizes of sets
   with no k-secant. It does not treat sets with intersections in [1,C] or Erdős #1159. Context only.
 - Ball, *Multiple blocking sets and arcs in finite planes*, J. London Math. Soc. 54 (1996) 581–593 (citation corrected
-  2026-12-12 from the reference list of Ball's ICM 2002 survey, arXiv:math/0304463, kept in
-  notes/research/2026-12-10_wave3_sporadic_bohr/ref_W3-sporadic_2/b.txt; earlier text said "Desarguesian planes", JCTA)
+  2026-12-12 from the reference list of Blokhuis's ICM 2002 survey, arXiv:math/0304463; earlier text said
+  "Desarguesian planes", JCTA)
   (statement from search snippets of
   web.mat.upc.edu/simeon.michael.ball/blocking.pdf): a t-fold blocking set with no line has ≥ tq+√(tq)+1 points. For
   the complement of S (t = 10, q = 13) this gives s ≤ 40, weaker than the count bound s ≤ 37 (ENCODING.md §2). The
