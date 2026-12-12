@@ -98,3 +98,7 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 
 ## 2026-12-11 21:34 UTC: 8-31 re-dispatch, second half
 - Run 48880495418: `name=y831 chunks=90 only=45..89 tools=no`, ref dev at 45f753e (same code; only compute/xcc/NOTE.md differs from 41376327). With 48835383528 (chunks 0..44: 19 done, 20 running, 7 queued) this covers all 90 chunks of 8-31.
+
+## 2026-12-12 01:41 UTC: 8-30 re-dispatch, first third
+- Run 48914447463: `name=y830 chunks=126 only=0..41 tools=no`, ref dev at c76e646 (compute/xcc, compute/allt4q, compute/y830, .github unchanged since 41376327 except compute/xcc/NOTE.md). The first 8-30 run (48425567189) was cancelled by the 24 h queue limit before any job started. Chunks 42..83 and 84..125 follow when the queue is short.
+- 8-31: run 48835383528 (chunks 0..44) finished: 7,075 items, all UNSAT, all checked by both checkers. Run 48880495418 (chunks 45..89): 17 done, 20 running, 9 queued.
