@@ -1,0 +1,2 @@
+p=337 r=2 C=8 total=0 
+# note: this run ended with an error (broken pipe in vcheck.py; traceback removed); the kr:2, K = 8 gap (p = 337 and 347..397) was closed as "none" by the review's independent solver.
