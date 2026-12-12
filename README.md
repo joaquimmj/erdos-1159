@@ -1,4 +1,4 @@
-# erdos1159: is there a blocking set of PG(2,13) meeting every line in at most 4 points?
+# erdos1159: c(PG(2,13)) = 5, no blocking set of PG(2,13) meets every line in at most 4 points
 
 Erdős problem [#1159](https://www.erdosproblems.com/1159) asks whether some constant C works for every finite
 projective plane: a point set S with 1 ≤ |S ∩ ℓ| ≤ C for every line ℓ. It is open. For one plane Π let
@@ -16,8 +16,8 @@ c(Π) be the least such C. This repository settles the smallest open Desarguesia
 
 No plane of order q ≥ 5 has cap 3 (ENCODING.md §2).
 
-Second open question tackled here: the **minimum size of a cap-4 blocking set of PG(2,11)** is 19, 20 or 21
-(Klein's set has 21). Seven small cases decide it: (k,s) = (5,18), (4,19), (5,19), (6,19), (4,20), (5,20), (6,20).
+Second question settled here: the **minimum size of a cap-4 blocking set of PG(2,11) is 21**, so Klein's set is
+optimal (the seven small cases (k,s) = (5,18), (4,19), (5,19), (6,19), (4,20), (5,20), (6,20) are all excluded).
 
 Everything public on the problem is summarised in PRIOR_ART.md; local snapshots of the other repositories are in
 `prior_work/` (gitignored, reference only).
@@ -27,7 +27,8 @@ Earlier work (pw/erdosproblemaday-verification) split q=13, cap 4 into six cubes
 verdict. Here the count identities give **t4 ≥ 29 four-secants** in any cap-4 blocking set of PG(2,13), so some
 point of S lies on k ≥ 6 of them. Normalising at a point with the most 4-secants leaves **37 cases (k, s)**,
 each with strong extra constraints (every point on ≤ k and ≥ s−27 four-secants, |S| = s, a t4 window).
-The whole question is UNSAT iff all 37 are UNSAT.
+The whole question is UNSAT iff all 37 are UNSAT; 13 fall to exact certificates and lemmas, and the remaining 24 are
+refuted in `paper/pg13/` (Section 7).
 
 ## Reproduce
 ```sh
