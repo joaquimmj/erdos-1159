@@ -1,0 +1,3 @@
+orbits of nonzero f (mod shear): 231
+orbit reps with all weights <= 2: 200
+exit 124

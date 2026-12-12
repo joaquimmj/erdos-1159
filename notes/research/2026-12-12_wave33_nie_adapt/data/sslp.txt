@@ -1,0 +1,21 @@
+q=7 C=3 arc-bound=17 LPmin@bound=0 closed-form-ok=True | 18:0.450/0.450,4.50/4.50 19:0.950/0.950,9.50/9.50 20:1.500/1.500,15.00/15.00 | blocking zero-window: None
+q=7 C=4 arc-bound=25 LPmin@bound=0 closed-form-ok=True | 26:0.813/0.812,5.20/5.20 27:1.688/1.688,10.80/10.80 28:2.625/2.625,16.80/16.80 | blocking zero-window: (10, 23)
+q=7 C=5 arc-bound=33 LPmin@bound=0 closed-form-ok=True | 34:1.417/1.417,5.67/5.67 35:2.917/2.917,11.67/11.67 36:4.500/4.500,18.00/18.00 | blocking zero-window: (9, 32)
+q=9 C=3 arc-bound=21 LPmin@bound=0 closed-form-ok=True | 22:0.314/0.314,5.50/5.50 23:0.657/0.657,11.50/11.50 24:1.029/1.029,18.00/18.00 | blocking zero-window: None
+q=9 C=4 arc-bound=31 LPmin@bound=0 closed-form-ok=True | 32:0.533/0.533,6.40/6.40 33:1.100/1.100,13.20/13.20 34:1.700/1.700,20.40/20.40 | blocking zero-window: (13, 28)
+q=9 C=5 arc-bound=41 LPmin@bound=0 closed-form-ok=True | 42:0.840/0.840,7.00/7.00 43:1.720/1.720,14.33/14.33 44:2.640/2.640,22.00/22.00 | blocking zero-window: (12, 39)
+q=11 C=3 arc-bound=25 LPmin@bound=0 closed-form-ok=True | 26:0.241/0.241,6.50/6.50 27:0.500/0.500,13.50/13.50 28:0.778/0.778,21.00/21.00 | blocking zero-window: None
+q=11 C=4 arc-bound=37 LPmin@bound=0 closed-form-ok=True | 38:0.396/0.396,7.60/7.60 39:0.812/0.812,15.60/15.60 40:1.250/1.250,24.00/24.00 | blocking zero-window: (17, 32)
+q=11 C=5 arc-bound=49 LPmin@bound=0 closed-form-ok=True | 50:0.595/0.595,8.33/8.33 51:1.214/1.214,17.00/17.00 52:1.857/1.857,26.00/26.00 | blocking zero-window: (15, 46)
+q=13 C=3 arc-bound=29 LPmin@bound=0 closed-form-ok=True | 30:0.195/0.195,7.50/7.50 31:0.403/0.403,15.50/15.50 32:0.623/0.623,24.00/24.00 | blocking zero-window: None
+q=13 C=4 arc-bound=43 LPmin@bound=0 closed-form-ok=True | 44:0.314/0.314,8.80/8.80 45:0.643/0.643,18.00/18.00 46:0.986/0.986,27.60/27.60 | blocking zero-window: (20, 37)
+q=13 C=5 arc-bound=57 LPmin@bound=0 closed-form-ok=True | 58:0.460/0.460,9.67/9.67 59:0.937/0.937,19.67/19.67 60:1.429/1.429,30.00/30.00 | blocking zero-window: (17, 54)
+q=17 C=3 arc-bound=37 LPmin@bound=0 closed-form-ok=True | 38:0.141/0.141,9.50/9.50 39:0.289/0.289,19.50/19.50 40:0.444/0.444,30.00/30.00 | blocking zero-window: None
+q=17 C=4 arc-bound=55 LPmin@bound=0 closed-form-ok=True | 56:0.222/0.222,11.20/11.20 57:0.452/0.452,22.80/22.80 58:0.690/0.690,34.80/34.80 | blocking zero-window: (27, 46)
+q=17 C=5 arc-bound=73 LPmin@bound=0 closed-form-ok=True | 74:0.316/0.316,12.33/12.33 75:0.641/0.641,25.00/25.00 76:0.974/0.974,38.00/38.00 | blocking zero-window: (23, 68)
+q=27 C=3 arc-bound=57 LPmin@bound=0 closed-form-ok=True | 58:0.083/0.083,14.50/14.50 59:0.169/0.169,29.50/29.50 60:0.257/0.257,45.00/45.00 | blocking zero-window: None
+q=27 C=4 arc-bound=85 LPmin@bound=0 closed-form-ok=True | 86:0.128/0.128,17.20/17.20 87:0.259/0.259,34.80/34.80 88:0.393/0.393,52.80/52.80 | blocking zero-window: (44, 69)
+q=27 C=5 arc-bound=113 LPmin@bound=0 closed-form-ok=True | 114:0.177/0.177,19.00/19.00 115:0.357/0.357,38.33/38.33 116:0.540/0.540,58.00/58.00 | blocking zero-window: (37, 104)
+q=101 C=3 arc-bound=205 LPmin@bound=0 closed-form-ok=True | 206:0.020/0.020,51.50/51.50 207:0.041/0.041,103.50/103.50 208:0.062/0.062,156.00/156.00 | blocking zero-window: None
+q=101 C=4 arc-bound=307 LPmin@bound=0 closed-form-ok=True | 308:0.031/0.031,61.60/61.60 309:0.062/0.062,123.60/123.60 310:0.093/0.093,186.00/186.00 | blocking zero-window: (180, 229)
+q=101 C=5 arc-bound=409 LPmin@bound=0 closed-form-ok=True | 410:0.041/0.041,68.33/68.33 411:0.083/0.083,137.00/137.00 412:0.125/0.125,206.00/206.00 | blocking zero-window: (139, 372)
