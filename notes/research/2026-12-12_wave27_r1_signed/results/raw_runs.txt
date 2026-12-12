@@ -1,0 +1,764 @@
+z01 kr_branch 101 3 7 0 1 0 : SUMMARY p=101 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=6 nodes=1713 0.0s
+z01 kr_branch 107 3 7 0 1 0 : SUMMARY p=107 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=3 nodes=1814 0.0s
+z01 kr_branch 103 3 7 0 1 0 : SUMMARY p=103 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=7 nodes=1882 0.0s
+z01 kr_branch 109 3 7 0 1 0 : SUMMARY p=109 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=15 nodes=2007 0.0s
+z01 kr_branch 127 3 7 0 1 0 : SUMMARY p=127 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=3 nodes=2458 0.0s
+z01 kr_branch 113 3 7 0 1 0 : SUMMARY p=113 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=3 nodes=2020 0.0s
+z01 kr_branch 131 3 7 0 1 0 : SUMMARY p=131 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2441 0.0s
+z01 kr_branch 137 3 7 0 1 0 : SUMMARY p=137 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2554 0.0s
+z01 kr_branch 139 3 7 0 1 0 : SUMMARY p=139 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=6 nodes=2801 0.0s
+z01 kr_branch 151 3 7 0 1 0 : SUMMARY p=151 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3042 0.0s
+z01 kr_branch 149 3 7 0 1 0 : SUMMARY p=149 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=1 nodes=2924 0.0s
+z01 kr_branch 157 3 7 0 1 0 : SUMMARY p=157 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3209 0.0s
+z01 kr_branch 163 3 7 0 1 0 : SUMMARY p=163 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3289 0.0s
+z01 kr_branch 167 3 7 0 1 0 : SUMMARY p=167 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3288 0.0s
+z01 kr_branch 173 3 7 0 1 0 : SUMMARY p=173 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3362 0.0s
+z01 kr_branch 179 3 7 0 1 0 : SUMMARY p=179 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3448 0.0s
+z01 kr_branch 181 3 7 0 1 0 : SUMMARY p=181 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3789 0.0s
+z01 kr_branch 193 3 7 0 1 0 : SUMMARY p=193 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3961 0.1s
+z01 kr_branch 191 3 7 0 1 0 : SUMMARY p=191 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3717 0.1s
+z01 kr_branch 197 3 7 0 1 0 : SUMMARY p=197 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3859 0.1s
+z01 kr_branch 199 3 7 0 1 0 : SUMMARY p=199 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4077 0.1s
+z01 kr_branch 211 3 7 0 1 0 : SUMMARY p=211 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4266 0.1s
+z01 kr_branch 223 3 7 0 1 0 : SUMMARY p=223 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4482 0.1s
+z01 kr_branch 227 3 7 0 1 0 : SUMMARY p=227 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4328 0.1s
+z01 kr_branch 229 3 7 0 1 0 : SUMMARY p=229 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4563 0.1s
+z01 kr_branch 233 3 7 0 1 0 : SUMMARY p=233 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4363 0.1s
+z01 kr_branch 241 3 7 0 1 0 : SUMMARY p=241 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4742 0.1s
+z01 kr_branch 239 3 7 0 1 0 : SUMMARY p=239 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4574 0.1s
+z01 kr_branch 251 3 7 0 1 0 : SUMMARY p=251 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4629 0.1s
+z01 kr_branch 263 3 7 0 1 0 : SUMMARY p=263 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4711 0.1s
+z01 kr_branch 257 3 7 0 1 0 : SUMMARY p=257 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4679 0.1s
+z01 kr_branch 269 3 7 0 1 0 : SUMMARY p=269 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4855 0.1s
+z01 kr_branch 271 3 7 0 1 0 : SUMMARY p=271 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5117 0.1s
+z01 kr_branch 277 3 7 0 1 0 : SUMMARY p=277 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5098 0.1s
+z01 kr_branch 281 3 7 0 1 0 : SUMMARY p=281 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4957 0.1s
+z01 kr_branch 283 3 7 0 1 0 : SUMMARY p=283 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5093 0.1s
+z01 kr_branch 293 3 7 0 1 0 : SUMMARY p=293 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5080 0.1s
+z01 kr_branch 307 3 7 0 1 0 : SUMMARY p=307 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5306 0.1s
+z01 kr_branch 311 3 7 0 1 0 : SUMMARY p=311 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5097 0.1s
+z01 kr_branch 313 3 7 0 1 0 : SUMMARY p=313 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5374 0.1s
+z01 kr_branch 317 3 7 0 1 0 : SUMMARY p=317 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5185 0.1s
+z01 kr_branch 331 3 7 0 1 0 : SUMMARY p=331 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5417 0.1s
+z01 kr_branch 337 3 7 0 1 0 : SUMMARY p=337 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5571 0.2s
+z01 kr_branch 347 3 7 0 1 0 : SUMMARY p=347 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5307 0.1s
+z01 kr_branch 349 3 7 0 1 0 : SUMMARY p=349 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5383 0.1s
+z01 kr_branch 353 3 7 0 1 0 : SUMMARY p=353 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5425 0.1s
+z01 kr_branch 359 3 7 0 1 0 : SUMMARY p=359 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5394 0.2s
+z01 kr_branch 367 3 7 0 1 0 : SUMMARY p=367 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5360 0.2s
+z01 kr_branch 373 3 7 0 1 0 : SUMMARY p=373 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5536 0.2s
+z01 kr_branch 379 3 7 0 1 0 : SUMMARY p=379 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5515 0.1s
+z01 kr_branch 383 3 7 0 1 0 : SUMMARY p=383 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5440 0.2s
+z01 kr_branch 389 3 7 0 1 0 : SUMMARY p=389 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5429 0.2s
+z01 kr_branch 101 3 8 0 1 0 : SUMMARY p=101 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=2872 nodes=17352 0.1s
+z01 kr_branch 397 3 7 0 1 0 : SUMMARY p=397 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5487 0.2s
+z01 kr_branch 103 3 8 0 1 0 : SUMMARY p=103 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=2189 nodes=20874 0.1s
+z01 kr_branch 107 3 8 0 1 0 : SUMMARY p=107 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=2431 nodes=16981 0.1s
+z01 kr_branch 109 3 8 0 1 0 : SUMMARY p=109 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=1934 nodes=20889 0.1s
+z01 kr_branch 113 3 8 0 1 0 : SUMMARY p=113 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=2228 nodes=17406 0.1s
+z01 kr_branch 127 3 8 0 1 0 : SUMMARY p=127 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=1368 nodes=20087 0.1s
+z01 kr_branch 131 3 8 0 1 0 : SUMMARY p=131 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=1462 nodes=16939 0.1s
+z01 kr_branch 137 3 8 0 1 0 : SUMMARY p=137 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=1374 nodes=16596 0.1s
+z01 kr_branch 139 3 8 0 1 0 : SUMMARY p=139 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=1130 nodes=20885 0.1s
+z01 kr_branch 149 3 8 0 1 0 : SUMMARY p=149 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=945 nodes=17101 0.1s
+z01 kr_branch 151 3 8 0 1 0 : SUMMARY p=151 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=942 nodes=20035 0.1s
+z01 kr_branch 157 3 8 0 1 0 : SUMMARY p=157 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=706 nodes=18195 0.1s
+z01 kr_branch 163 3 8 0 1 0 : SUMMARY p=163 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=598 nodes=17896 0.1s
+z01 kr_branch 167 3 8 0 1 0 : SUMMARY p=167 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=678 nodes=16499 0.1s
+z01 kr_branch 173 3 8 0 1 0 : SUMMARY p=173 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=536 nodes=15135 0.1s
+z01 kr_branch 179 3 8 0 1 0 : SUMMARY p=179 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=348 nodes=14397 0.1s
+z01 kr_branch 181 3 8 0 1 0 : SUMMARY p=181 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=304 nodes=17467 0.1s
+z01 kr_branch 191 3 8 0 1 0 : SUMMARY p=191 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=298 nodes=14279 0.1s
+z01 kr_branch 193 3 8 0 1 0 : SUMMARY p=193 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=308 nodes=16387 0.1s
+z01 kr_branch 197 3 8 0 1 0 : SUMMARY p=197 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=290 nodes=14110 0.1s
+z01 kr_branch 199 3 8 0 1 0 : SUMMARY p=199 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=154 nodes=15639 0.1s
+z01 kr_branch 211 3 8 0 1 0 : SUMMARY p=211 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=160 nodes=14948 0.2s
+z01 kr_branch 227 3 8 0 1 0 : SUMMARY p=227 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=88 nodes=11553 0.1s
+z01 kr_branch 223 3 8 0 1 0 : SUMMARY p=223 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=96 nodes=13059 0.2s
+z01 kr_branch 229 3 8 0 1 0 : SUMMARY p=229 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=84 nodes=12888 0.2s
+z01 kr_branch 233 3 8 0 1 0 : SUMMARY p=233 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=84 nodes=11454 0.1s
+z01 kr_branch 239 3 8 0 1 0 : SUMMARY p=239 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=64 nodes=11502 0.2s
+z01 kr_branch 241 3 8 0 1 0 : SUMMARY p=241 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=52 nodes=12663 0.2s
+z01 kr_branch 251 3 8 0 1 0 : SUMMARY p=251 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=58 nodes=10148 0.2s
+z01 kr_branch 257 3 8 0 1 0 : SUMMARY p=257 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=48 nodes=10163 0.2s
+z01 kr_branch 263 3 8 0 1 0 : SUMMARY p=263 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=24 nodes=9367 0.2s
+z01 kr_branch 269 3 8 0 1 0 : SUMMARY p=269 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=40 nodes=9881 0.2s
+z01 kr_branch 271 3 8 0 1 0 : SUMMARY p=271 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=4 nodes=10346 0.2s
+z01 kr_branch 277 3 8 0 1 0 : SUMMARY p=277 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=16 nodes=10660 0.2s
+z01 kr_branch 281 3 8 0 1 0 : SUMMARY p=281 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=4 nodes=8909 0.2s
+z01 kr_branch 283 3 8 0 1 0 : SUMMARY p=283 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=4 nodes=9785 0.2s
+z01 kr_branch 293 3 8 0 1 0 : SUMMARY p=293 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=12 nodes=8870 0.2s
+z01 kr_branch 307 3 8 0 1 0 : SUMMARY p=307 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=4 nodes=9167 0.2s
+z01 kr_branch 311 3 8 0 1 0 : SUMMARY p=311 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=12 nodes=8092 0.2s
+z01 kr_branch 313 3 8 0 1 0 : SUMMARY p=313 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=8681 0.2s
+z01 kr_branch 317 3 8 0 1 0 : SUMMARY p=317 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=8 nodes=7977 0.2s
+z01 kr_branch 331 3 8 0 1 0 : SUMMARY p=331 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=4 nodes=8117 0.2s
+z01 kr_branch 337 3 8 0 1 0 : SUMMARY p=337 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=8 nodes=8092 0.2s
+z01 kr_branch 347 3 8 0 1 0 : SUMMARY p=347 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=4 nodes=7399 0.2s
+z01 kr_branch 349 3 8 0 1 0 : SUMMARY p=349 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=7551 0.2s
+z01 kr_branch 353 3 8 0 1 0 : SUMMARY p=353 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=4 nodes=7332 0.2s
+z01 kr_branch 359 3 8 0 1 0 : SUMMARY p=359 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=7169 0.3s
+z01 kr_branch 367 3 8 0 1 0 : SUMMARY p=367 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=7154 0.3s
+z01 kr_branch 373 3 8 0 1 0 : SUMMARY p=373 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=7229 0.3s
+z01 kr_branch 379 3 8 0 1 0 : SUMMARY p=379 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6988 0.2s
+z01 kr_branch 383 3 8 0 1 0 : SUMMARY p=383 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6797 0.2s
+z01 kr_branch 101 2 7 0 1 0 : SUMMARY p=101 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1806 0.0s
+z01 kr_branch 103 2 7 0 1 0 : SUMMARY p=103 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1869 0.0s
+z01 kr_branch 107 2 7 0 1 0 : SUMMARY p=107 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2023 0.0s
+z01 kr_branch 109 2 7 0 1 0 : SUMMARY p=109 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2105 0.0s
+z01 kr_branch 389 3 8 0 1 0 : SUMMARY p=389 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6900 0.3s
+z01 kr_branch 113 2 7 0 1 0 : SUMMARY p=113 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2247 0.0s
+z01 kr_branch 127 2 7 0 1 0 : SUMMARY p=127 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2853 0.0s
+z01 kr_branch 131 2 7 0 1 0 : SUMMARY p=131 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3028 0.0s
+z01 kr_branch 137 2 7 0 1 0 : SUMMARY p=137 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3335 0.0s
+z01 kr_branch 139 2 7 0 1 0 : SUMMARY p=139 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3415 0.0s
+z01 kr_branch 149 2 7 0 1 0 : SUMMARY p=149 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3939 0.0s
+z01 kr_branch 151 2 7 0 1 0 : SUMMARY p=151 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4054 0.0s
+z01 kr_branch 157 2 7 0 1 0 : SUMMARY p=157 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4398 0.0s
+z01 kr_branch 163 2 7 0 1 0 : SUMMARY p=163 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4728 0.1s
+z01 kr_branch 397 3 8 0 1 0 : SUMMARY p=397 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=4 nodes=6728 0.3s
+z01 kr_branch 167 2 7 0 1 0 : SUMMARY p=167 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4942 0.1s
+z01 kr_branch 173 2 7 0 1 0 : SUMMARY p=173 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5324 0.1s
+z01 kr_branch 179 2 7 0 1 0 : SUMMARY p=179 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5680 0.1s
+z01 kr_branch 181 2 7 0 1 0 : SUMMARY p=181 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5834 0.1s
+z01 kr_branch 191 2 7 0 1 0 : SUMMARY p=191 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=6484 0.1s
+z01 kr_branch 193 2 7 0 1 0 : SUMMARY p=193 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=6600 0.1s
+z01 kr_branch 197 2 7 0 1 0 : SUMMARY p=197 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=6914 0.1s
+z01 kr_branch 199 2 7 0 1 0 : SUMMARY p=199 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=7047 0.1s
+z01 kr_branch 211 2 7 0 1 0 : SUMMARY p=211 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=7949 0.1s
+z01 kr_branch 223 2 7 0 1 0 : SUMMARY p=223 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=8866 0.2s
+z01 kr_branch 227 2 7 0 1 0 : SUMMARY p=227 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=9187 0.2s
+z01 kr_branch 229 2 7 0 1 0 : SUMMARY p=229 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=9328 0.2s
+z01 kr_branch 233 2 7 0 1 0 : SUMMARY p=233 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=9680 0.2s
+z01 kr_branch 239 2 7 0 1 0 : SUMMARY p=239 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=10161 0.2s
+z01 kr_branch 241 2 7 0 1 0 : SUMMARY p=241 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=10373 0.2s
+z01 kr_branch 251 2 7 0 1 0 : SUMMARY p=251 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=11253 0.2s
+z01 kr_branch 257 2 7 0 1 0 : SUMMARY p=257 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=11784 0.2s
+z01 kr_branch 263 2 7 0 1 0 : SUMMARY p=263 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=12351 0.3s
+z01 kr_branch 269 2 7 0 1 0 : SUMMARY p=269 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=12951 0.3s
+z01 kr_branch 271 2 7 0 1 0 : SUMMARY p=271 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=13120 0.3s
+z01 kr_branch 277 2 7 0 1 0 : SUMMARY p=277 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=13673 0.3s
+z01 kr_branch 281 2 7 0 1 0 : SUMMARY p=281 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=14137 0.3s
+z01 kr_branch 283 2 7 0 1 0 : SUMMARY p=283 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=14376 0.4s
+z01 kr_branch 293 2 7 0 1 0 : SUMMARY p=293 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=15335 0.4s
+z01 kr_branch 307 2 7 0 1 0 : SUMMARY p=307 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=16919 0.5s
+z01 kr_branch 311 2 7 0 1 0 : SUMMARY p=311 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=17313 0.5s
+z01 kr_branch 313 2 7 0 1 0 : SUMMARY p=313 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=17569 0.5s
+z01 kr_branch 317 2 7 0 1 0 : SUMMARY p=317 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=17974 0.5s
+z01 kr_branch 331 2 7 0 1 0 : SUMMARY p=331 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=19567 0.6s
+z01 kr_branch 337 2 7 0 1 0 : SUMMARY p=337 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=20410 0.6s
+z01 kr_branch 347 2 7 0 1 0 : SUMMARY p=347 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=21663 0.7s
+z01 kr_branch 349 2 7 0 1 0 : SUMMARY p=349 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=21784 0.8s
+z01 kr_branch 353 2 7 0 1 0 : SUMMARY p=353 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=22421 0.7s
+z01 kr_branch 359 2 7 0 1 0 : SUMMARY p=359 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=23145 0.8s
+z01 kr_branch 367 2 7 0 1 0 : SUMMARY p=367 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=24153 0.8s
+z01 kr_branch 373 2 7 0 1 0 : SUMMARY p=373 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=24940 0.9s
+z01 kr_branch 379 2 7 0 1 0 : SUMMARY p=379 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=25748 1.0s
+z01 kr_branch 383 2 7 0 1 0 : SUMMARY p=383 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=26408 1.0s
+z01 kr_branch 101 2 8 0 1 0 : SUMMARY p=101 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=65481 0.2s
+z01 kr_branch 389 2 7 0 1 0 : SUMMARY p=389 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=27079 1.1s
+z01 kr_branch 103 2 8 0 1 0 : SUMMARY p=103 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=20 nodes=68222 0.2s
+z01 kr_branch 107 2 8 0 1 0 : SUMMARY p=107 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=74574 0.3s
+z01 kr_branch 109 2 8 0 1 0 : SUMMARY p=109 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=77607 0.2s
+z01 kr_branch 397 2 7 0 1 0 : SUMMARY p=397 r=2 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=28295 1.2s
+z01 kr_branch 113 2 8 0 1 0 : SUMMARY p=113 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=83974 0.3s
+z01 kr_branch 127 2 8 0 1 0 : SUMMARY p=127 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=111136 0.5s
+z01 kr_branch 131 2 8 0 1 0 : SUMMARY p=131 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=119618 0.5s
+z01 kr_branch 137 2 8 0 1 0 : SUMMARY p=137 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=135122 0.7s
+z01 kr_branch 139 2 8 0 1 0 : SUMMARY p=139 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=140390 0.7s
+z01 kr_branch 149 2 8 0 1 0 : SUMMARY p=149 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=169707 1.0s
+z01 kr_branch 151 2 8 0 1 0 : SUMMARY p=151 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=176379 1.0s
+z01 kr_branch 157 2 8 0 1 0 : SUMMARY p=157 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=196218 1.1s
+z01 kr_branch 163 2 8 0 1 0 : SUMMARY p=163 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=218308 1.4s
+z01 kr_branch 167 2 8 0 1 0 : SUMMARY p=167 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=232259 1.5s
+z01 kr_branch 173 2 8 0 1 0 : SUMMARY p=173 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=257715 1.8s
+z01 kr_branch 179 2 8 0 1 0 : SUMMARY p=179 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=283711 2.1s
+z01 kr_branch 181 2 8 0 1 0 : SUMMARY p=181 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=294691 2.2s
+z01 kr_branch 191 2 8 0 1 0 : SUMMARY p=191 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=343730 3.0s
+z01 kr_branch 193 2 8 0 1 0 : SUMMARY p=193 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=353737 2.9s
+z01 kr_branch 197 2 8 0 1 0 : SUMMARY p=197 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=378297 3.4s
+z01 kr_branch 199 2 8 0 1 0 : SUMMARY p=199 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=389692 3.9s
+z01 kr_branch 211 2 8 0 1 0 : SUMMARY p=211 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=464522 5.1s
+z01 kr_branch 223 2 8 0 1 0 : SUMMARY p=223 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=547307 6.0s
+z01 kr_branch 227 2 8 0 1 0 : SUMMARY p=227 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=576985 6.4s
+z01 kr_branch 229 2 8 0 1 0 : SUMMARY p=229 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=591136 6.4s
+z01 kr_branch 233 2 8 0 1 0 : SUMMARY p=233 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=624513 7.2s
+z01 kr_branch 239 2 8 0 1 0 : SUMMARY p=239 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=671445 7.9s
+z01 kr_branch 241 2 8 0 1 0 : SUMMARY p=241 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=691964 8.2s
+z01 kr_branch 251 2 8 0 1 0 : SUMMARY p=251 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=782512 9.5s
+z01 kr_branch 257 2 8 0 1 0 : SUMMARY p=257 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=837169 11.9s
+z01 kr_branch 263 2 8 0 1 0 : SUMMARY p=263 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=899983 12.2s
+z01 kr_branch 269 2 8 0 1 0 : SUMMARY p=269 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=964658 14.0s
+z01 kr_branch 271 2 8 0 1 0 : SUMMARY p=271 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=985010 14.3s
+z01 kr_branch 277 2 8 0 1 0 : SUMMARY p=277 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1049804 15.4s
+z01 kr_branch 281 2 8 0 1 0 : SUMMARY p=281 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1100811 16.1s
+z01 kr_branch 283 2 8 0 1 0 : SUMMARY p=283 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1127411 16.7s
+z01 kr_branch 293 2 8 0 1 0 : SUMMARY p=293 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1244140 19.4s
+z01 kr_branch 307 2 8 0 1 0 : SUMMARY p=307 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1439875 24.7s
+z01 kr_branch 311 2 8 0 1 0 : SUMMARY p=311 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1491863 25.8s
+z01 kr_branch 313 2 8 0 1 0 : SUMMARY p=313 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1522965 26.5s
+z01 kr_branch 317 2 8 0 1 0 : SUMMARY p=317 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1577284 28.1s
+z01 kr_branch 331 2 8 0 1 0 : SUMMARY p=331 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1798312 34.3s
+z01 kr_branch 337 2 8 0 1 0 : SUMMARY p=337 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1909596 37.6s
+z01 kr_branch 347 2 8 0 1 0 : SUMMARY p=347 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2086873 42.7s
+z01 kr_branch 349 2 8 0 1 0 : SUMMARY p=349 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2112416 44.0s
+z01 kr_branch 353 2 8 0 1 0 : SUMMARY p=353 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2197670 46.8s
+z01 kr_branch 359 2 8 0 1 0 : SUMMARY p=359 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2307348 50.3s
+z01 kr_branch 367 2 8 0 1 0 : SUMMARY p=367 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2459110 55.3s
+z01 kr_branch 373 2 8 0 1 0 : SUMMARY p=373 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2588986 61.0s
+z01 kr_branch 379 2 8 0 1 0 : SUMMARY p=379 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2713674 64.1s
+z01 kr_branch 383 2 8 0 1 0 : SUMMARY p=383 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2811567 69.8s
+z01 kr_branch 401 3 7 0 1 0 : SUMMARY p=401 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5304 0.2s
+z01 kr_branch 409 3 7 0 1 0 : SUMMARY p=409 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5583 0.2s
+z01 kr_branch 419 3 7 0 1 0 : SUMMARY p=419 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5178 0.2s
+z01 kr_branch 421 3 7 0 1 0 : SUMMARY p=421 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5399 0.2s
+z01 kr_branch 431 3 7 0 1 0 : SUMMARY p=431 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5137 0.2s
+z01 kr_branch 433 3 7 0 1 0 : SUMMARY p=433 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5455 0.2s
+z01 kr_branch 439 3 7 0 1 0 : SUMMARY p=439 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5422 0.2s
+z01 kr_branch 443 3 7 0 1 0 : SUMMARY p=443 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5138 0.2s
+z01 kr_branch 449 3 7 0 1 0 : SUMMARY p=449 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5057 0.2s
+z01 kr_branch 457 3 7 0 1 0 : SUMMARY p=457 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5247 0.2s
+z01 kr_branch 461 3 7 0 1 0 : SUMMARY p=461 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5028 0.2s
+z01 kr_branch 463 3 7 0 1 0 : SUMMARY p=463 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5221 0.2s
+z01 kr_branch 467 3 7 0 1 0 : SUMMARY p=467 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4941 0.2s
+z01 kr_branch 479 3 7 0 1 0 : SUMMARY p=479 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4937 0.2s
+z01 kr_branch 487 3 7 0 1 0 : SUMMARY p=487 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5126 0.2s
+z01 kr_branch 491 3 7 0 1 0 : SUMMARY p=491 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4901 0.2s
+z01 kr_branch 499 3 7 0 1 0 : SUMMARY p=499 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=5029 0.3s
+z01 kr_branch 503 3 7 0 1 0 : SUMMARY p=503 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4789 0.2s
+z01 kr_branch 509 3 7 0 1 0 : SUMMARY p=509 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4782 0.2s
+z01 kr_branch 521 3 7 0 1 0 : SUMMARY p=521 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4763 0.3s
+z01 kr_branch 523 3 7 0 1 0 : SUMMARY p=523 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4889 0.2s
+z01 kr_branch 541 3 7 0 1 0 : SUMMARY p=541 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4686 0.3s
+z01 kr_branch 547 3 7 0 1 0 : SUMMARY p=547 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4762 0.3s
+z01 kr_branch 557 3 7 0 1 0 : SUMMARY p=557 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4379 0.3s
+z01 kr_branch 563 3 7 0 1 0 : SUMMARY p=563 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4374 0.3s
+z01 kr_branch 569 3 7 0 1 0 : SUMMARY p=569 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4257 0.3s
+z01 kr_branch 571 3 7 0 1 0 : SUMMARY p=571 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4399 0.3s
+z01 kr_branch 577 3 7 0 1 0 : SUMMARY p=577 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4501 0.3s
+z01 kr_branch 587 3 7 0 1 0 : SUMMARY p=587 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4273 0.3s
+z01 kr_branch 593 3 7 0 1 0 : SUMMARY p=593 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4233 0.3s
+z01 kr_branch 599 3 7 0 1 0 : SUMMARY p=599 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4183 0.3s
+z01 kr_branch 601 3 7 0 1 0 : SUMMARY p=601 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4099 0.3s
+z01 kr_branch 607 3 7 0 1 0 : SUMMARY p=607 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4205 0.3s
+z01 kr_branch 613 3 7 0 1 0 : SUMMARY p=613 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4198 0.3s
+z01 kr_branch 617 3 7 0 1 0 : SUMMARY p=617 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4171 0.3s
+z01 kr_branch 619 3 7 0 1 0 : SUMMARY p=619 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=4045 0.3s
+z01 kr_branch 631 3 7 0 1 0 : SUMMARY p=631 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3908 0.3s
+z01 kr_branch 641 3 7 0 1 0 : SUMMARY p=641 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3851 0.3s
+z01 kr_branch 643 3 7 0 1 0 : SUMMARY p=643 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3897 0.3s
+z01 kr_branch 647 3 7 0 1 0 : SUMMARY p=647 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3685 0.3s
+z01 kr_branch 653 3 7 0 1 0 : SUMMARY p=653 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3705 0.3s
+z01 kr_branch 659 3 7 0 1 0 : SUMMARY p=659 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3720 0.3s
+z01 kr_branch 661 3 7 0 1 0 : SUMMARY p=661 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3796 0.3s
+z01 kr_branch 673 3 7 0 1 0 : SUMMARY p=673 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3640 0.3s
+z01 kr_branch 677 3 7 0 1 0 : SUMMARY p=677 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3473 0.3s
+z01 kr_branch 683 3 7 0 1 0 : SUMMARY p=683 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3565 0.3s
+z01 kr_branch 691 3 7 0 1 0 : SUMMARY p=691 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3467 0.4s
+z01 kr_branch 701 3 7 0 1 0 : SUMMARY p=701 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3210 0.3s
+z01 kr_branch 709 3 7 0 1 0 : SUMMARY p=709 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3415 0.3s
+z01 kr_branch 719 3 7 0 1 0 : SUMMARY p=719 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3338 0.4s
+z01 kr_branch 727 3 7 0 1 0 : SUMMARY p=727 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3354 0.3s
+z01 kr_branch 733 3 7 0 1 0 : SUMMARY p=733 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3114 0.3s
+z01 kr_branch 739 3 7 0 1 0 : SUMMARY p=739 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3262 0.4s
+z01 kr_branch 743 3 7 0 1 0 : SUMMARY p=743 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2992 0.4s
+z01 kr_branch 751 3 7 0 1 0 : SUMMARY p=751 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3141 0.3s
+z01 kr_branch 757 3 7 0 1 0 : SUMMARY p=757 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2969 0.3s
+z01 kr_branch 761 3 7 0 1 0 : SUMMARY p=761 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=3089 0.4s
+z01 kr_branch 769 3 7 0 1 0 : SUMMARY p=769 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2927 0.4s
+z01 kr_branch 773 3 7 0 1 0 : SUMMARY p=773 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2724 0.4s
+z01 kr_branch 787 3 7 0 1 0 : SUMMARY p=787 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2929 0.4s
+z01 kr_branch 797 3 7 0 1 0 : SUMMARY p=797 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2713 0.4s
+z01 kr_branch 809 3 7 0 1 0 : SUMMARY p=809 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2482 0.4s
+z01 kr_branch 811 3 7 0 1 0 : SUMMARY p=811 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2816 0.4s
+z01 kr_branch 821 3 7 0 1 0 : SUMMARY p=821 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2536 0.4s
+z01 kr_branch 823 3 7 0 1 0 : SUMMARY p=823 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2660 0.4s
+z01 kr_branch 827 3 7 0 1 0 : SUMMARY p=827 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2526 0.4s
+z01 kr_branch 829 3 7 0 1 0 : SUMMARY p=829 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2607 0.4s
+z01 kr_branch 839 3 7 0 1 0 : SUMMARY p=839 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2428 0.4s
+z01 kr_branch 853 3 7 0 1 0 : SUMMARY p=853 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2425 0.4s
+z01 kr_branch 857 3 7 0 1 0 : SUMMARY p=857 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2491 0.4s
+z01 kr_branch 859 3 7 0 1 0 : SUMMARY p=859 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2447 0.4s
+z01 kr_branch 863 3 7 0 1 0 : SUMMARY p=863 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2365 0.4s
+z01 kr_branch 877 3 7 0 1 0 : SUMMARY p=877 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2333 0.4s
+z01 kr_branch 881 3 7 0 1 0 : SUMMARY p=881 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2198 0.4s
+z01 kr_branch 883 3 7 0 1 0 : SUMMARY p=883 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2261 0.4s
+z01 kr_branch 887 3 7 0 1 0 : SUMMARY p=887 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2195 0.4s
+z01 kr_branch 907 3 7 0 1 0 : SUMMARY p=907 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2168 0.4s
+z01 kr_branch 911 3 7 0 1 0 : SUMMARY p=911 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2197 0.4s
+z01 kr_branch 389 2 8 0 1 0 : SUMMARY p=389 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2930024 74.9s
+z01 kr_branch 919 3 7 0 1 0 : SUMMARY p=919 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2232 0.4s
+z01 kr_branch 929 3 7 0 1 0 : SUMMARY p=929 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2013 0.4s
+z01 kr_branch 937 3 7 0 1 0 : SUMMARY p=937 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=2090 0.4s
+z01 kr_branch 941 3 7 0 1 0 : SUMMARY p=941 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1962 0.4s
+z01 kr_branch 947 3 7 0 1 0 : SUMMARY p=947 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1998 0.4s
+z01 kr_branch 953 3 7 0 1 0 : SUMMARY p=953 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1950 0.4s
+z01 kr_branch 971 3 7 0 1 0 : SUMMARY p=971 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1841 0.4s
+z01 kr_branch 967 3 7 0 1 0 : SUMMARY p=967 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1973 0.5s
+z01 kr_branch 977 3 7 0 1 0 : SUMMARY p=977 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1833 0.4s
+z01 kr_branch 983 3 7 0 1 0 : SUMMARY p=983 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1730 0.5s
+z01 kr_branch 991 3 7 0 1 0 : SUMMARY p=991 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1827 0.4s
+z01 kr_branch 997 3 7 0 1 0 : SUMMARY p=997 r=3 C=7 nneg=0 wmax=1 wpos=7 bmax=1000 nsol=0 nodes=1846 0.4s
+z01 kr_branch 401 3 8 0 1 0 : SUMMARY p=401 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6427 0.3s
+z01 kr_branch 409 3 8 0 1 0 : SUMMARY p=409 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6887 0.3s
+z01 kr_branch 419 3 8 0 1 0 : SUMMARY p=419 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6186 0.3s
+z01 kr_branch 421 3 8 0 1 0 : SUMMARY p=421 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6476 0.3s
+z01 kr_branch 431 3 8 0 1 0 : SUMMARY p=431 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6048 0.3s
+z01 kr_branch 433 3 8 0 1 0 : SUMMARY p=433 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6339 0.3s
+z01 kr_branch 439 3 8 0 1 0 : SUMMARY p=439 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6432 0.3s
+z01 kr_branch 443 3 8 0 1 0 : SUMMARY p=443 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5986 0.3s
+z01 kr_branch 449 3 8 0 1 0 : SUMMARY p=449 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5824 0.3s
+z01 kr_branch 457 3 8 0 1 0 : SUMMARY p=457 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6091 0.3s
+z01 kr_branch 461 3 8 0 1 0 : SUMMARY p=461 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5776 0.3s
+z01 kr_branch 463 3 8 0 1 0 : SUMMARY p=463 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=6127 0.3s
+z01 kr_branch 467 3 8 0 1 0 : SUMMARY p=467 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5697 0.3s
+z01 kr_branch 479 3 8 0 1 0 : SUMMARY p=479 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5670 0.3s
+z01 kr_branch 487 3 8 0 1 0 : SUMMARY p=487 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5812 0.3s
+z01 kr_branch 491 3 8 0 1 0 : SUMMARY p=491 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5659 0.3s
+z01 kr_branch 499 3 8 0 1 0 : SUMMARY p=499 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5763 0.4s
+z01 kr_branch 503 3 8 0 1 0 : SUMMARY p=503 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5404 0.3s
+z01 kr_branch 509 3 8 0 1 0 : SUMMARY p=509 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5322 0.3s
+z01 kr_branch 521 3 8 0 1 0 : SUMMARY p=521 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5428 0.4s
+z01 kr_branch 523 3 8 0 1 0 : SUMMARY p=523 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5551 0.3s
+z01 kr_branch 541 3 8 0 1 0 : SUMMARY p=541 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5203 0.3s
+z01 kr_branch 547 3 8 0 1 0 : SUMMARY p=547 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5276 0.4s
+z01 kr_branch 557 3 8 0 1 0 : SUMMARY p=557 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4903 0.4s
+z01 kr_branch 563 3 8 0 1 0 : SUMMARY p=563 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4875 0.3s
+z01 kr_branch 569 3 8 0 1 0 : SUMMARY p=569 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4668 0.3s
+z01 kr_branch 571 3 8 0 1 0 : SUMMARY p=571 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4938 0.4s
+z01 kr_branch 577 3 8 0 1 0 : SUMMARY p=577 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=5013 0.4s
+z01 kr_branch 587 3 8 0 1 0 : SUMMARY p=587 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4727 0.4s
+z01 kr_branch 593 3 8 0 1 0 : SUMMARY p=593 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4656 0.4s
+z01 kr_branch 599 3 8 0 1 0 : SUMMARY p=599 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4654 0.4s
+z01 kr_branch 601 3 8 0 1 0 : SUMMARY p=601 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4564 0.4s
+z01 kr_branch 607 3 8 0 1 0 : SUMMARY p=607 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4623 0.4s
+z01 kr_branch 613 3 8 0 1 0 : SUMMARY p=613 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4623 0.4s
+z01 kr_branch 617 3 8 0 1 0 : SUMMARY p=617 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4697 0.4s
+z01 kr_branch 619 3 8 0 1 0 : SUMMARY p=619 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4413 0.4s
+z01 kr_branch 631 3 8 0 1 0 : SUMMARY p=631 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4301 0.4s
+z01 kr_branch 641 3 8 0 1 0 : SUMMARY p=641 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4268 0.4s
+z01 kr_branch 643 3 8 0 1 0 : SUMMARY p=643 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4356 0.5s
+z01 kr_branch 647 3 8 0 1 0 : SUMMARY p=647 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4076 0.4s
+z01 kr_branch 653 3 8 0 1 0 : SUMMARY p=653 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4142 0.4s
+z01 kr_branch 659 3 8 0 1 0 : SUMMARY p=659 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4121 0.4s
+z01 kr_branch 673 3 8 0 1 0 : SUMMARY p=673 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3968 0.4s
+z01 kr_branch 661 3 8 0 1 0 : SUMMARY p=661 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=4153 0.4s
+z01 kr_branch 677 3 8 0 1 0 : SUMMARY p=677 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3851 0.4s
+z01 kr_branch 683 3 8 0 1 0 : SUMMARY p=683 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3934 0.4s
+z01 kr_branch 691 3 8 0 1 0 : SUMMARY p=691 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3790 0.4s
+z01 kr_branch 701 3 8 0 1 0 : SUMMARY p=701 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3540 0.4s
+z01 kr_branch 709 3 8 0 1 0 : SUMMARY p=709 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3695 0.4s
+z01 kr_branch 719 3 8 0 1 0 : SUMMARY p=719 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3725 0.5s
+z01 kr_branch 727 3 8 0 1 0 : SUMMARY p=727 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3656 0.4s
+z01 kr_branch 733 3 8 0 1 0 : SUMMARY p=733 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3441 0.4s
+z01 kr_branch 739 3 8 0 1 0 : SUMMARY p=739 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3579 0.5s
+z01 kr_branch 743 3 8 0 1 0 : SUMMARY p=743 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3228 0.4s
+z01 kr_branch 751 3 8 0 1 0 : SUMMARY p=751 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3386 0.5s
+z01 kr_branch 757 3 8 0 1 0 : SUMMARY p=757 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3295 0.5s
+z01 kr_branch 761 3 8 0 1 0 : SUMMARY p=761 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3408 0.5s
+z01 kr_branch 769 3 8 0 1 0 : SUMMARY p=769 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3221 0.5s
+z01 kr_branch 773 3 8 0 1 0 : SUMMARY p=773 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2977 0.4s
+z01 kr_branch 787 3 8 0 1 0 : SUMMARY p=787 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3207 0.5s
+z01 kr_branch 797 3 8 0 1 0 : SUMMARY p=797 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2972 0.4s
+z01 kr_branch 809 3 8 0 1 0 : SUMMARY p=809 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2711 0.4s
+z01 kr_branch 811 3 8 0 1 0 : SUMMARY p=811 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3034 0.6s
+z01 kr_branch 821 3 8 0 1 0 : SUMMARY p=821 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2753 0.5s
+z01 kr_branch 823 3 8 0 1 0 : SUMMARY p=823 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2897 0.5s
+z01 kr_branch 827 3 8 0 1 0 : SUMMARY p=827 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2758 0.5s
+z01 kr_branch 829 3 8 0 1 0 : SUMMARY p=829 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2887 0.5s
+z01 kr_branch 839 3 8 0 1 0 : SUMMARY p=839 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2641 0.5s
+z01 kr_branch 853 3 8 0 1 0 : SUMMARY p=853 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2647 0.5s
+z01 kr_branch 857 3 8 0 1 0 : SUMMARY p=857 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2779 0.5s
+z01 kr_branch 859 3 8 0 1 0 : SUMMARY p=859 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2654 0.4s
+z01 kr_branch 863 3 8 0 1 0 : SUMMARY p=863 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2541 0.5s
+z01 kr_branch 877 3 8 0 1 0 : SUMMARY p=877 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2523 0.5s
+z01 kr_branch 881 3 8 0 1 0 : SUMMARY p=881 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2396 0.5s
+z01 kr_branch 883 3 8 0 1 0 : SUMMARY p=883 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2485 0.5s
+z01 kr_branch 887 3 8 0 1 0 : SUMMARY p=887 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2352 0.4s
+z01 kr_branch 907 3 8 0 1 0 : SUMMARY p=907 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2352 0.5s
+z01 kr_branch 911 3 8 0 1 0 : SUMMARY p=911 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2354 0.5s
+z01 kr_branch 919 3 8 0 1 0 : SUMMARY p=919 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2385 0.5s
+z01 kr_branch 929 3 8 0 1 0 : SUMMARY p=929 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2146 0.5s
+z01 kr_branch 937 3 8 0 1 0 : SUMMARY p=937 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2223 0.5s
+z01 kr_branch 941 3 8 0 1 0 : SUMMARY p=941 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2102 0.5s
+z01 kr_branch 947 3 8 0 1 0 : SUMMARY p=947 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2152 0.5s
+z01 kr_branch 953 3 8 0 1 0 : SUMMARY p=953 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2124 0.5s
+z01 kr_branch 967 3 8 0 1 0 : SUMMARY p=967 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2152 0.5s
+z01 kr_branch 971 3 8 0 1 0 : SUMMARY p=971 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2016 0.5s
+z01 kr_branch 983 3 8 0 1 0 : SUMMARY p=983 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1893 0.5s
+z01 kr_branch 977 3 8 0 1 0 : SUMMARY p=977 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1993 0.6s
+z01 kr_branch 991 3 8 0 1 0 : SUMMARY p=991 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=1943 0.5s
+n0w2 kr_branch 151 3 7 0 2 0 5 2 : SUMMARY p=151 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3043 0.0s
+z01 kr_branch 997 3 8 0 1 0 : SUMMARY p=997 r=3 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=2021 0.5s
+n0w2 kr_branch 163 3 7 0 2 0 5 2 : SUMMARY p=163 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3290 0.1s
+n0w2 kr_branch 157 3 7 0 2 0 5 2 : SUMMARY p=157 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3210 0.1s
+n0w2 kr_branch 173 3 7 0 2 0 5 2 : SUMMARY p=173 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3363 0.0s
+n0w2 kr_branch 167 3 7 0 2 0 5 2 : SUMMARY p=167 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3289 0.0s
+n0w2 kr_branch 179 3 7 0 2 0 5 2 : SUMMARY p=179 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3449 0.0s
+n0w2 kr_branch 181 3 7 0 2 0 5 2 : SUMMARY p=181 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3790 0.0s
+n0w2 kr_branch 191 3 7 0 2 0 5 2 : SUMMARY p=191 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3718 0.1s
+n0w2 kr_branch 193 3 7 0 2 0 5 2 : SUMMARY p=193 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3962 0.0s
+n0w2 kr_branch 197 3 7 0 2 0 5 2 : SUMMARY p=197 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3860 0.1s
+n0w2 kr_branch 199 3 7 0 2 0 5 2 : SUMMARY p=199 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4078 0.1s
+n0w2 kr_branch 211 3 7 0 2 0 5 2 : SUMMARY p=211 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4267 0.1s
+n0w2 kr_branch 223 3 7 0 2 0 5 2 : SUMMARY p=223 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4483 0.1s
+n0w2 kr_branch 227 3 7 0 2 0 5 2 : SUMMARY p=227 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4329 0.1s
+n0w2 kr_branch 229 3 7 0 2 0 5 2 : SUMMARY p=229 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4564 0.1s
+n0w2 kr_branch 233 3 7 0 2 0 5 2 : SUMMARY p=233 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4364 0.1s
+n0w2 kr_branch 239 3 7 0 2 0 5 2 : SUMMARY p=239 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4575 0.1s
+n0w2 kr_branch 241 3 7 0 2 0 5 2 : SUMMARY p=241 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4743 0.1s
+n0w2 kr_branch 251 3 7 0 2 0 5 2 : SUMMARY p=251 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4630 0.1s
+n0w2 kr_branch 257 3 7 0 2 0 5 2 : SUMMARY p=257 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4680 0.1s
+n0w2 kr_branch 263 3 7 0 2 0 5 2 : SUMMARY p=263 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4712 0.1s
+n0w2 kr_branch 269 3 7 0 2 0 5 2 : SUMMARY p=269 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4856 0.1s
+n0w2 kr_branch 271 3 7 0 2 0 5 2 : SUMMARY p=271 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5118 0.1s
+n0w2 kr_branch 277 3 7 0 2 0 5 2 : SUMMARY p=277 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5099 0.1s
+n0w2 kr_branch 281 3 7 0 2 0 5 2 : SUMMARY p=281 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4958 0.1s
+n0w2 kr_branch 283 3 7 0 2 0 5 2 : SUMMARY p=283 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5094 0.1s
+n0w2 kr_branch 293 3 7 0 2 0 5 2 : SUMMARY p=293 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5081 0.1s
+n0w2 kr_branch 307 3 7 0 2 0 5 2 : SUMMARY p=307 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5307 0.1s
+n0w2 kr_branch 311 3 7 0 2 0 5 2 : SUMMARY p=311 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5098 0.1s
+n0w2 kr_branch 313 3 7 0 2 0 5 2 : SUMMARY p=313 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5375 0.1s
+n0w2 kr_branch 317 3 7 0 2 0 5 2 : SUMMARY p=317 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5186 0.1s
+n0w2 kr_branch 331 3 7 0 2 0 5 2 : SUMMARY p=331 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5418 0.1s
+n0w2 kr_branch 337 3 7 0 2 0 5 2 : SUMMARY p=337 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5572 0.1s
+n0w2 kr_branch 347 3 7 0 2 0 5 2 : SUMMARY p=347 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5308 0.1s
+n0w2 kr_branch 349 3 7 0 2 0 5 2 : SUMMARY p=349 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5384 0.2s
+n0w2 kr_branch 353 3 7 0 2 0 5 2 : SUMMARY p=353 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5426 0.2s
+n0w2 kr_branch 359 3 7 0 2 0 5 2 : SUMMARY p=359 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5395 0.1s
+n0w2 kr_branch 367 3 7 0 2 0 5 2 : SUMMARY p=367 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5361 0.2s
+n0w2 kr_branch 373 3 7 0 2 0 5 2 : SUMMARY p=373 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5537 0.2s
+n0w2 kr_branch 379 3 7 0 2 0 5 2 : SUMMARY p=379 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5516 0.2s
+n0w2 kr_branch 383 3 7 0 2 0 5 2 : SUMMARY p=383 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5441 0.2s
+n0w2 kr_branch 389 3 7 0 2 0 5 2 : SUMMARY p=389 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5430 0.2s
+n0w2 kr_branch 397 3 7 0 2 0 5 2 : SUMMARY p=397 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5488 0.2s
+n0w2 kr_branch 313 3 8 0 2 0 6 2 : SUMMARY p=313 r=3 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=8682 0.2s
+n0w2 kr_branch 349 3 8 0 2 0 6 2 : SUMMARY p=349 r=3 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=7552 0.3s
+n0w2 kr_branch 359 3 8 0 2 0 6 2 : SUMMARY p=359 r=3 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=7170 0.3s
+n0w2 kr_branch 373 3 8 0 2 0 6 2 : SUMMARY p=373 r=3 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=7230 0.3s
+n0w2 kr_branch 367 3 8 0 2 0 6 2 : SUMMARY p=367 r=3 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=7155 0.4s
+n0w2 kr_branch 379 3 8 0 2 0 6 2 : SUMMARY p=379 r=3 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=6989 0.3s
+n0w2 kr_branch 383 3 8 0 2 0 6 2 : SUMMARY p=383 r=3 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=6798 0.3s
+n0w2 kr_branch 101 2 7 0 2 0 5 2 : SUMMARY p=101 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=1907 0.0s
+n0w2 kr_branch 103 2 7 0 2 0 5 2 : SUMMARY p=103 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=1972 0.0s
+n0w2 kr_branch 107 2 7 0 2 0 5 2 : SUMMARY p=107 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=2130 0.0s
+n0w2 kr_branch 109 2 7 0 2 0 5 2 : SUMMARY p=109 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=2214 0.0s
+n0w2 kr_branch 113 2 7 0 2 0 5 2 : SUMMARY p=113 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=2360 0.0s
+n0w2 kr_branch 389 3 8 0 2 0 6 2 : SUMMARY p=389 r=3 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=6901 0.3s
+n0w2 kr_branch 127 2 7 0 2 0 5 2 : SUMMARY p=127 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=2980 0.0s
+n0w2 kr_branch 131 2 7 0 2 0 5 2 : SUMMARY p=131 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3159 0.0s
+n0w2 kr_branch 137 2 7 0 2 0 5 2 : SUMMARY p=137 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3472 0.1s
+n0w2 kr_branch 139 2 7 0 2 0 5 2 : SUMMARY p=139 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=3554 0.1s
+n0w2 kr_branch 149 2 7 0 2 0 5 2 : SUMMARY p=149 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4088 0.1s
+n0w2 kr_branch 151 2 7 0 2 0 5 2 : SUMMARY p=151 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4205 0.1s
+n0w2 kr_branch 157 2 7 0 2 0 5 2 : SUMMARY p=157 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4555 0.1s
+n0w2 kr_branch 163 2 7 0 2 0 5 2 : SUMMARY p=163 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=4891 0.1s
+n0w2 kr_branch 167 2 7 0 2 0 5 2 : SUMMARY p=167 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5109 0.1s
+n0w2 kr_branch 173 2 7 0 2 0 5 2 : SUMMARY p=173 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5497 0.1s
+n0w2 kr_branch 179 2 7 0 2 0 5 2 : SUMMARY p=179 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=5859 0.1s
+n0w2 kr_branch 181 2 7 0 2 0 5 2 : SUMMARY p=181 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=6015 0.1s
+n0w2 kr_branch 191 2 7 0 2 0 5 2 : SUMMARY p=191 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=6675 0.1s
+n0w2 kr_branch 193 2 7 0 2 0 5 2 : SUMMARY p=193 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=6793 0.1s
+n0w2 kr_branch 197 2 7 0 2 0 5 2 : SUMMARY p=197 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=7111 0.1s
+n0w2 kr_branch 199 2 7 0 2 0 5 2 : SUMMARY p=199 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=7246 0.1s
+n0w2 kr_branch 211 2 7 0 2 0 5 2 : SUMMARY p=211 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=8160 0.1s
+n0w2 kr_branch 223 2 7 0 2 0 5 2 : SUMMARY p=223 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=9089 0.2s
+n0w2 kr_branch 227 2 7 0 2 0 5 2 : SUMMARY p=227 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=9414 0.2s
+n0w2 kr_branch 229 2 7 0 2 0 5 2 : SUMMARY p=229 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=9557 0.2s
+n0w2 kr_branch 233 2 7 0 2 0 5 2 : SUMMARY p=233 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=9913 0.2s
+n0w2 kr_branch 239 2 7 0 2 0 5 2 : SUMMARY p=239 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=10400 0.2s
+n0w2 kr_branch 241 2 7 0 2 0 5 2 : SUMMARY p=241 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=10614 0.2s
+n0w2 kr_branch 251 2 7 0 2 0 5 2 : SUMMARY p=251 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=11504 0.2s
+n0w2 kr_branch 257 2 7 0 2 0 5 2 : SUMMARY p=257 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=12041 0.3s
+n0w2 kr_branch 263 2 7 0 2 0 5 2 : SUMMARY p=263 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=12614 0.3s
+n0w2 kr_branch 269 2 7 0 2 0 5 2 : SUMMARY p=269 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=13220 0.3s
+n0w2 kr_branch 271 2 7 0 2 0 5 2 : SUMMARY p=271 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=13391 0.3s
+n0w2 kr_branch 277 2 7 0 2 0 5 2 : SUMMARY p=277 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=13950 0.3s
+n0w2 kr_branch 281 2 7 0 2 0 5 2 : SUMMARY p=281 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=14418 0.4s
+n0w2 kr_branch 283 2 7 0 2 0 5 2 : SUMMARY p=283 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=14659 0.3s
+n0w2 kr_branch 293 2 7 0 2 0 5 2 : SUMMARY p=293 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=15628 0.4s
+n0w2 kr_branch 307 2 7 0 2 0 5 2 : SUMMARY p=307 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=17226 0.4s
+n0w2 kr_branch 311 2 7 0 2 0 5 2 : SUMMARY p=311 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=17624 0.5s
+n0w2 kr_branch 313 2 7 0 2 0 5 2 : SUMMARY p=313 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=17882 0.5s
+n0w2 kr_branch 317 2 7 0 2 0 5 2 : SUMMARY p=317 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=18291 0.5s
+n0w2 kr_branch 331 2 7 0 2 0 5 2 : SUMMARY p=331 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=19898 0.5s
+n0w2 kr_branch 337 2 7 0 2 0 5 2 : SUMMARY p=337 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=20747 0.7s
+n0w2 kr_branch 347 2 7 0 2 0 5 2 : SUMMARY p=347 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=22010 0.7s
+n0w2 kr_branch 349 2 7 0 2 0 5 2 : SUMMARY p=349 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=22133 0.7s
+n0w2 kr_branch 353 2 7 0 2 0 5 2 : SUMMARY p=353 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=22774 0.8s
+n0w2 kr_branch 359 2 7 0 2 0 5 2 : SUMMARY p=359 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=23504 0.8s
+n0w2 kr_branch 367 2 7 0 2 0 5 2 : SUMMARY p=367 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=24520 0.9s
+n0w2 kr_branch 373 2 7 0 2 0 5 2 : SUMMARY p=373 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=25313 0.9s
+z01 kr_branch 397 2 8 0 1 0 : SUMMARY p=397 r=2 C=8 nneg=0 wmax=1 wpos=8 bmax=1000 nsol=0 nodes=3129936 81.9s
+n0w2 kr_branch 379 2 7 0 2 0 5 2 : SUMMARY p=379 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=26127 1.0s
+n0w2 kr_branch 383 2 7 0 2 0 5 2 : SUMMARY p=383 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=26791 1.1s
+n0w2 kr_branch 389 2 7 0 2 0 5 2 : SUMMARY p=389 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=27468 1.1s
+n0w2 kr_branch 101 2 8 0 2 0 6 2 : SUMMARY p=101 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=70897 0.3s
+n0w2 kr_branch 397 2 7 0 2 0 5 2 : SUMMARY p=397 r=2 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=28692 1.2s
+n0w2 kr_branch 107 2 8 0 2 0 6 2 : SUMMARY p=107 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=80641 0.3s
+n0w2 kr_branch 109 2 8 0 2 0 6 2 : SUMMARY p=109 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=83920 0.3s
+n0w2 kr_branch 113 2 8 0 2 0 6 2 : SUMMARY p=113 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=90713 0.3s
+n0w2 kr_branch 127 2 8 0 2 0 6 2 : SUMMARY p=127 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=119693 0.5s
+n0w2 kr_branch 131 2 8 0 2 0 6 2 : SUMMARY p=131 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=128700 0.6s
+n0w2 kr_branch 137 2 8 0 2 0 6 2 : SUMMARY p=137 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=145125 0.8s
+n0w2 kr_branch 139 2 8 0 2 0 6 2 : SUMMARY p=139 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=150633 0.9s
+n0w2 kr_branch 149 2 8 0 2 0 6 2 : SUMMARY p=149 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=181522 1.2s
+n0w2 kr_branch 151 2 8 0 2 0 6 2 : SUMMARY p=151 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=188539 1.3s
+n0w2 kr_branch 157 2 8 0 2 0 6 2 : SUMMARY p=157 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=209410 1.5s
+n0w2 kr_branch 163 2 8 0 2 0 6 2 : SUMMARY p=163 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=232490 1.6s
+n0w2 kr_branch 167 2 8 0 2 0 6 2 : SUMMARY p=167 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=247083 1.8s
+n0w2 kr_branch 173 2 8 0 2 0 6 2 : SUMMARY p=173 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=273685 2.0s
+n0w2 kr_branch 179 2 8 0 2 0 6 2 : SUMMARY p=179 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=300749 2.4s
+n0w2 kr_branch 181 2 8 0 2 0 6 2 : SUMMARY p=181 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=312191 2.5s
+n0w2 kr_branch 191 2 8 0 2 0 6 2 : SUMMARY p=191 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=363180 3.3s
+n0w2 kr_branch 193 2 8 0 2 0 6 2 : SUMMARY p=193 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=373535 3.4s
+n0w2 kr_branch 197 2 8 0 2 0 6 2 : SUMMARY p=197 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=399037 3.7s
+n0w2 kr_branch 199 2 8 0 2 0 6 2 : SUMMARY p=199 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=410831 3.6s
+n0w2 kr_branch 211 2 8 0 2 0 6 2 : SUMMARY p=211 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=488367 5.0s
+n0w2 kr_branch 223 2 8 0 2 0 6 2 : SUMMARY p=223 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=573903 6.1s
+n0w2 kr_branch 227 2 8 0 2 0 6 2 : SUMMARY p=227 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=604544 6.7s
+n0w2 kr_branch 229 2 8 0 2 0 6 2 : SUMMARY p=229 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=619118 6.9s
+n0w2 kr_branch 233 2 8 0 2 0 6 2 : SUMMARY p=233 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=653551 7.8s
+n0w2 kr_branch 239 2 8 0 2 0 6 2 : SUMMARY p=239 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=701926 8.2s
+n0w2 kr_branch 241 2 8 0 2 0 6 2 : SUMMARY p=241 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=723081 9.0s
+n0w2 kr_branch 251 2 8 0 2 0 6 2 : SUMMARY p=251 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=816269 10.9s
+n0w2 kr_branch 257 2 8 0 2 0 6 2 : SUMMARY p=257 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=872519 13.0s
+n0w2 kr_branch 263 2 8 0 2 0 6 2 : SUMMARY p=263 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=937034 13.0s
+n0w2 kr_branch 269 2 8 0 2 0 6 2 : SUMMARY p=269 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1003509 14.6s
+n0w2 kr_branch 271 2 8 0 2 0 6 2 : SUMMARY p=271 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1024368 15.6s
+n0w2 kr_branch 277 2 8 0 2 0 6 2 : SUMMARY p=277 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1090821 17.0s
+n0w2 kr_branch 281 2 8 0 2 0 6 2 : SUMMARY p=281 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1143220 17.9s
+n0w2 kr_branch 283 2 8 0 2 0 6 2 : SUMMARY p=283 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1170537 18.3s
+n0w2 kr_branch 293 2 8 0 2 0 6 2 : SUMMARY p=293 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1290143 20.9s
+n0w2 kr_branch 307 2 8 0 2 0 6 2 : SUMMARY p=307 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1490630 25.6s
+n0w2 kr_branch 311 2 8 0 2 0 6 2 : SUMMARY p=311 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1543800 27.4s
+n0w2 kr_branch 313 2 8 0 2 0 6 2 : SUMMARY p=313 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1575670 28.0s
+n0w2 kr_branch 317 2 8 0 2 0 6 2 : SUMMARY p=317 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1631204 29.9s
+n0w2 kr_branch 331 2 8 0 2 0 6 2 : SUMMARY p=331 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1857011 36.7s
+n0w2 kr_branch 337 2 8 0 2 0 6 2 : SUMMARY p=337 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=1970824 41.0s
+n0w2 kr_branch 347 2 8 0 2 0 6 2 : SUMMARY p=347 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=2151860 45.9s
+n0w2 kr_branch 349 2 8 0 2 0 6 2 : SUMMARY p=349 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=2177766 46.6s
+n0w2 kr_branch 353 2 8 0 2 0 6 2 : SUMMARY p=353 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=2264931 50.0s
+n0w2 kr_branch 359 2 8 0 2 0 6 2 : SUMMARY p=359 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=2376781 54.4s
+n0w2 kr_branch 367 2 8 0 2 0 6 2 : SUMMARY p=367 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=2531567 61.4s
+n0w2 kr_branch 373 2 8 0 2 0 6 2 : SUMMARY p=373 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=2663804 65.2s
+n0w2 kr_branch 379 2 8 0 2 0 6 2 : SUMMARY p=379 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=2790916 69.6s
+n0w2 kr_branch 383 2 8 0 2 0 6 2 : SUMMARY p=383 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=2890789 75.0s
+n1 kr_branch 151 3 7 1 2 0 6 1 : SUMMARY p=151 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=200715 1.2s
+n1 kr_branch 157 3 7 1 2 0 6 1 : SUMMARY p=157 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=212696 1.4s
+n1 kr_branch 163 3 7 1 2 0 6 1 : SUMMARY p=163 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=229650 1.5s
+n1 kr_branch 167 3 7 1 2 0 6 1 : SUMMARY p=167 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=227908 1.5s
+n1 kr_branch 173 3 7 1 2 0 6 1 : SUMMARY p=173 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=241769 1.7s
+n1 kr_branch 179 3 7 1 2 0 6 1 : SUMMARY p=179 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=257980 1.9s
+n1 kr_branch 181 3 7 1 2 0 6 1 : SUMMARY p=181 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=278098 1.9s
+n1 kr_branch 191 3 7 1 2 0 6 1 : SUMMARY p=191 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=294633 2.6s
+n1 kr_branch 193 3 7 1 2 0 6 1 : SUMMARY p=193 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=312201 2.5s
+n1 kr_branch 197 3 7 1 2 0 6 1 : SUMMARY p=197 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=311661 2.5s
+n1 kr_branch 199 3 7 1 2 0 6 1 : SUMMARY p=199 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=332401 2.9s
+n0w2 kr_branch 389 2 8 0 2 0 6 2 : SUMMARY p=389 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=3011259 79.6s
+n1 kr_branch 211 3 7 1 2 0 6 1 : SUMMARY p=211 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=372524 3.7s
+n1 kr_branch 223 3 7 1 2 0 6 1 : SUMMARY p=223 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=409580 4.5s
+n1 kr_branch 227 3 7 1 2 0 6 1 : SUMMARY p=227 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=409881 3.8s
+n1 kr_branch 229 3 7 1 2 0 6 1 : SUMMARY p=229 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=429485 4.4s
+n1 kr_branch 233 3 7 1 2 0 6 1 : SUMMARY p=233 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=426061 4.3s
+n1 kr_branch 241 3 7 1 2 0 6 1 : SUMMARY p=241 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=475602 4.6s
+n1 kr_branch 239 3 7 1 2 0 6 1 : SUMMARY p=239 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=450711 5.2s
+n1 kr_branch 251 3 7 1 2 0 6 1 : SUMMARY p=251 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=494274 5.6s
+n1 kr_branch 257 3 7 1 2 0 6 1 : SUMMARY p=257 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=513758 6.1s
+n1 kr_branch 263 3 7 1 2 0 6 1 : SUMMARY p=263 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=538732 6.1s
+n1 kr_branch 269 3 7 1 2 0 6 1 : SUMMARY p=269 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=563063 6.2s
+n0w2 kr_branch 397 2 8 0 2 0 6 2 : SUMMARY p=397 r=2 C=8 nneg=0 wmax=2 wpos=6 bmax=2 nsol=0 nodes=3214819 84.4s
+n1 kr_branch 271 3 7 1 2 0 6 1 : SUMMARY p=271 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=584802 7.4s
+n1 kr_branch 277 3 7 1 2 0 6 1 : SUMMARY p=277 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=612694 7.2s
+n1 kr_branch 283 3 7 1 2 0 6 1 : SUMMARY p=283 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=626420 8.4s
+n1 kr_branch 293 3 7 1 2 0 6 1 : SUMMARY p=293 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=655000 8.1s
+n1 kr_branch 281 3 7 1 2 0 6 1 : SUMMARY p=281 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=607326 9.0s
+n1 kr_branch 311 3 7 1 2 0 6 1 : SUMMARY p=311 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=709626 10.0s
+n1 kr_branch 307 3 7 1 2 0 6 1 : SUMMARY p=307 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=725163 10.7s
+n1 kr_branch 313 3 7 1 2 0 6 1 : SUMMARY p=313 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=747188 10.5s
+n1 kr_branch 331 3 7 1 2 0 6 1 : SUMMARY p=331 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=821518 11.9s
+n1 kr_branch 317 3 7 1 2 0 6 1 : SUMMARY p=317 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=742728 12.5s
+n1 kr_branch 337 3 7 1 2 0 6 1 : SUMMARY p=337 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=839545 13.1s
+n1 kr_branch 347 3 7 1 2 0 6 1 : SUMMARY p=347 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=847471 12.9s
+n1 kr_branch 349 3 7 1 2 0 6 1 : SUMMARY p=349 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=878174 13.6s
+n1 kr_branch 353 3 7 1 2 0 6 1 : SUMMARY p=353 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=875014 14.8s
+n1 kr_branch 359 3 7 1 2 0 6 1 : SUMMARY p=359 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=891526 15.7s
+n1 kr_branch 367 3 7 1 2 0 6 1 : SUMMARY p=367 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=951384 18.9s
+n1 kr_branch 373 3 7 1 2 0 6 1 : SUMMARY p=373 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=972960 17.2s
+n1 kr_branch 379 3 7 1 2 0 6 1 : SUMMARY p=379 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=986756 17.4s
+n1 kr_branch 383 3 7 1 2 0 6 1 : SUMMARY p=383 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=984565 17.2s
+n1 kr_branch 389 3 7 1 2 0 6 1 : SUMMARY p=389 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=1002664 19.9s
+n1 kr_branch 397 3 7 1 2 0 6 1 : SUMMARY p=397 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=1057381 20.6s
+n1 kr_branch 313 3 8 1 2 0 7 2 : SUMMARY p=313 r=3 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5414341 73.6s
+n1 kr_branch 349 3 8 1 2 0 7 2 : SUMMARY p=349 r=3 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5779527 92.1s
+n1 kr_branch 359 3 8 1 2 0 7 2 : SUMMARY p=359 r=3 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5481494 97.2s
+n1 kr_branch 367 3 8 1 2 0 7 2 : SUMMARY p=367 r=3 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5919813 136.9s
+n1 kr_branch 373 3 8 1 2 0 7 2 : SUMMARY p=373 r=3 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5971826 130.6s
+n1 kr_branch 379 3 8 1 2 0 7 2 : SUMMARY p=379 r=3 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5973313 137.8s
+n1 kr_branch 101 2 7 1 2 0 6 1 : SUMMARY p=101 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=65386 0.3s
+n1 kr_branch 103 2 7 1 2 0 6 1 : SUMMARY p=103 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=69113 0.3s
+n1 kr_branch 107 2 7 1 2 0 6 1 : SUMMARY p=107 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=74544 0.3s
+n1 kr_branch 109 2 7 1 2 0 6 1 : SUMMARY p=109 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=78331 0.3s
+n1 kr_branch 113 2 7 1 2 0 6 1 : SUMMARY p=113 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=84572 0.4s
+n1 kr_branch 127 2 7 1 2 0 6 1 : SUMMARY p=127 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=112745 0.6s
+n1 kr_branch 131 2 7 1 2 0 6 1 : SUMMARY p=131 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=121039 0.7s
+n1 kr_branch 137 2 7 1 2 0 6 1 : SUMMARY p=137 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=136253 0.8s
+n1 kr_branch 139 2 7 1 2 0 6 1 : SUMMARY p=139 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=142618 0.8s
+n1 kr_branch 149 2 7 1 2 0 6 1 : SUMMARY p=149 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=172376 1.1s
+n1 kr_branch 151 2 7 1 2 0 6 1 : SUMMARY p=151 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=177788 1.2s
+n1 kr_branch 157 2 7 1 2 0 6 1 : SUMMARY p=157 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=198560 1.3s
+n1 kr_branch 163 2 7 1 2 0 6 1 : SUMMARY p=163 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=221362 1.6s
+n1 kr_branch 167 2 7 1 2 0 6 1 : SUMMARY p=167 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=234423 1.7s
+n1 kr_branch 173 2 7 1 2 0 6 1 : SUMMARY p=173 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=261639 2.0s
+n1 kr_branch 179 2 7 1 2 0 6 1 : SUMMARY p=179 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=289122 2.1s
+n1 kr_branch 181 2 7 1 2 0 6 1 : SUMMARY p=181 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=298856 2.4s
+n1 kr_branch 191 2 7 1 2 0 6 1 : SUMMARY p=191 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=349003 3.0s
+n1 kr_branch 193 2 7 1 2 0 6 1 : SUMMARY p=193 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=359977 3.0s
+n1 kr_branch 197 2 7 1 2 0 6 1 : SUMMARY p=197 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=382665 3.3s
+n1 kr_branch 199 2 7 1 2 0 6 1 : SUMMARY p=199 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=394542 3.4s
+n1 kr_branch 211 2 7 1 2 0 6 1 : SUMMARY p=211 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=467365 4.7s
+n1 kr_branch 223 2 7 1 2 0 6 1 : SUMMARY p=223 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=552954 6.2s
+n1 kr_branch 227 2 7 1 2 0 6 1 : SUMMARY p=227 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=584583 6.7s
+n1 kr_branch 229 2 7 1 2 0 6 1 : SUMMARY p=229 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=601079 7.0s
+n1 kr_branch 233 2 7 1 2 0 6 1 : SUMMARY p=233 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=635643 8.1s
+n1 kr_branch 239 2 7 1 2 0 6 1 : SUMMARY p=239 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=681670 10.2s
+n1 kr_branch 241 2 7 1 2 0 6 1 : SUMMARY p=241 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=699796 9.4s
+n1 kr_branch 251 2 7 1 2 0 6 1 : SUMMARY p=251 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=792639 10.9s
+n1 kr_branch 383 3 8 1 2 0 7 2 : SUMMARY p=383 r=3 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5686387 136.7s
+n1 kr_branch 389 3 8 1 2 0 7 2 : SUMMARY p=389 r=3 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5827118 133.8s
+n1 kr_branch 257 2 7 1 2 0 6 1 : SUMMARY p=257 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=848786 14.4s
+n1 kr_branch 263 2 7 1 2 0 6 1 : SUMMARY p=263 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=910701 13.5s
+n1 kr_branch 269 2 7 1 2 0 6 1 : SUMMARY p=269 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=973943 14.7s
+n1 kr_branch 271 2 7 1 2 0 6 1 : SUMMARY p=271 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=993761 15.3s
+n1 kr_branch 277 2 7 1 2 0 6 1 : SUMMARY p=277 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=1054685 17.3s
+n1 kr_branch 281 2 7 1 2 0 6 1 : SUMMARY p=281 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=1113700 17.9s
+n1 kr_branch 283 2 7 1 2 0 6 1 : SUMMARY p=283 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=1139499 18.3s
+n1 kr_branch 293 2 7 1 2 0 6 1 : SUMMARY p=293 r=2 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=1255818 25.1s
+n1 kr_branch 307 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 311 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 313 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 317 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 331 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 337 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 347 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 349 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 353 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 359 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 367 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 373 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 379 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 383 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 389 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 397 2 7 1 2 0 6 1 : TIMEOUT 30.0s
+n1 kr_branch 101 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 107 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 109 2 8 1 2 0 7 2 : SUMMARY p=109 r=2 C=8 nneg=1 wmax=2 wpos=7 bmax=2 nsol=0 nodes=5075894 30.0s
+n1 kr_branch 113 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 127 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 131 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 137 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 139 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 149 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 151 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 157 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 163 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 167 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 173 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 179 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 181 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 191 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 193 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 197 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 199 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 211 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 223 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 227 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 229 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 233 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 239 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 241 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 251 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 257 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 263 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 269 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 271 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 277 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 281 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 283 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 293 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 307 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 311 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 313 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 317 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 331 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 337 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 347 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 349 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 353 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 359 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 367 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 373 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 379 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 383 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+sa kr_sa 151 3 7 -1 1 6000000 : SUMMARY NONE p=151 r=3 C=7 best=1 13.6s
+n1 kr_branch 389 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+n1 kr_branch 397 2 8 1 2 0 7 2 : TIMEOUT 30.0s
+sa kr_sa 157 3 7 -1 1 6000000 : SUMMARY NONE p=157 r=3 C=7 best=1 13.6s
+sa kr_sa 163 3 7 -1 1 6000000 : SUMMARY NONE p=163 r=3 C=7 best=1 15.3s
+sa kr_sa 167 3 7 -1 1 6000000 : SUMMARY NONE p=167 r=3 C=7 best=1 15.2s
+sa kr_sa 173 3 7 -1 1 6000000 : SUMMARY NONE p=173 r=3 C=7 best=2 13.1s
+sa kr_sa 179 3 7 -1 1 6000000 : SUMMARY NONE p=179 r=3 C=7 best=1 12.8s
+sa kr_sa 181 3 7 -1 1 6000000 : SUMMARY NONE p=181 r=3 C=7 best=2 12.8s
+sa kr_sa 191 3 7 -1 1 6000000 : SUMMARY NONE p=191 r=3 C=7 best=1 16.1s
+sa kr_sa 193 3 7 -1 1 6000000 : SUMMARY NONE p=193 r=3 C=7 best=2 18.2s
+sa kr_sa 197 3 7 -1 1 6000000 : SUMMARY NONE p=197 r=3 C=7 best=2 19.5s
+sa kr_sa 199 3 7 -1 1 6000000 : SUMMARY NONE p=199 r=3 C=7 best=2 17.8s
+sa kr_sa 211 3 7 -1 1 6000000 : SUMMARY NONE p=211 r=3 C=7 best=2 19.6s
+sa kr_sa 223 3 7 -1 1 6000000 : SUMMARY NONE p=223 r=3 C=7 best=3 22.0s
+sa kr_sa 227 3 7 -1 1 6000000 : SUMMARY NONE p=227 r=3 C=7 best=3 21.7s
+sa kr_sa 229 3 7 -1 1 6000000 : SUMMARY NONE p=229 r=3 C=7 best=3 23.2s
+sa kr_sa 233 3 7 -1 1 6000000 : SUMMARY NONE p=233 r=3 C=7 best=2 21.7s
+sa kr_sa 239 3 7 -1 1 6000000 : SUMMARY NONE p=239 r=3 C=7 best=3 22.1s
+sa kr_sa 241 3 7 -1 1 6000000 : SUMMARY NONE p=241 r=3 C=7 best=3 20.6s
+sa kr_sa 251 3 7 -1 1 6000000 : SUMMARY NONE p=251 r=3 C=7 best=3 21.4s
+sa kr_sa 257 3 7 -1 1 6000000 : SUMMARY NONE p=257 r=3 C=7 best=10 22.0s
+sa kr_sa 263 3 7 -1 1 6000000 : SUMMARY NONE p=263 r=3 C=7 best=5 27.2s
+sa kr_sa 269 3 7 -1 1 6000000 : SUMMARY NONE p=269 r=3 C=7 best=5 26.4s
+sa kr_sa 271 3 7 -1 1 6000000 : SUMMARY NONE p=271 r=3 C=7 best=5 28.2s
+sa kr_sa 277 3 7 -1 1 6000000 : SUMMARY NONE p=277 r=3 C=7 best=4 27.6s
+sa kr_sa 281 3 7 -1 1 6000000 : SUMMARY NONE p=281 r=3 C=7 best=5 28.2s
+sa kr_sa 283 3 7 -1 1 6000000 : SUMMARY NONE p=283 r=3 C=7 best=5 30.5s
+sa kr_sa 293 3 7 -1 1 6000000 : SUMMARY NONE p=293 r=3 C=7 best=5 30.1s
+sa kr_sa 307 3 7 -1 1 6000000 : SUMMARY NONE p=307 r=3 C=7 best=7 32.9s
+sa kr_sa 311 3 7 -1 1 6000000 : SUMMARY NONE p=311 r=3 C=7 best=6 31.9s
+sa kr_sa 313 3 7 -1 1 6000000 : SUMMARY NONE p=313 r=3 C=7 best=6 31.6s
+sa kr_sa 317 3 7 -1 1 6000000 : SUMMARY NONE p=317 r=3 C=7 best=6 30.8s
+sa kr_sa 331 3 7 -1 1 6000000 : SUMMARY NONE p=331 r=3 C=7 best=7 31.4s
+sa kr_sa 337 3 7 -1 1 6000000 : SUMMARY NONE p=337 r=3 C=7 best=7 32.4s
+sa kr_sa 347 3 7 -1 1 6000000 : SUMMARY NONE p=347 r=3 C=7 best=7 32.4s
+sa kr_sa 349 3 7 -1 1 6000000 : SUMMARY NONE p=349 r=3 C=7 best=8 34.0s
+sa kr_sa 353 3 7 -1 1 6000000 : SUMMARY NONE p=353 r=3 C=7 best=8 35.5s
+sa kr_sa 359 3 7 -1 1 6000000 : SUMMARY NONE p=359 r=3 C=7 best=8 34.7s
+sa kr_sa 367 3 7 -1 1 6000000 : SUMMARY NONE p=367 r=3 C=7 best=9 39.8s
+sa kr_sa 373 3 7 -1 1 6000000 : SUMMARY NONE p=373 r=3 C=7 best=9 38.3s
+sa kr_sa 379 3 7 -1 1 6000000 : SUMMARY NONE p=379 r=3 C=7 best=9 41.8s
+sa kr_sa 383 3 7 -1 1 6000000 : SUMMARY NONE p=383 r=3 C=7 best=9 41.1s
+sa kr_sa 389 3 7 -1 1 6000000 : SUMMARY NONE p=389 r=3 C=7 best=10 46.6s
+sa kr_sa 397 3 7 -1 1 6000000 : SUMMARY NONE p=397 r=3 C=7 best=9 45.8s
+sa kr_sa 313 3 8 -1 1 6000000 : SUMMARY NONE p=313 r=3 C=8 best=1 39.1s
+sa kr_sa 349 3 8 -1 1 6000000 : SUMMARY NONE p=349 r=3 C=8 best=2 52.8s
+sa kr_sa 359 3 8 -1 1 6000000 : SUMMARY NONE p=359 r=3 C=8 best=2 52.3s
+sa kr_sa 367 3 8 -1 1 6000000 : SUMMARY NONE p=367 r=3 C=8 best=1 49.6s
+sa kr_sa 373 3 8 -1 1 6000000 : SUMMARY NONE p=373 r=3 C=8 best=3 35.5s
+sa kr_sa 379 3 8 -1 1 6000000 : SUMMARY NONE p=379 r=3 C=8 best=2 34.2s
+sa kr_sa 383 3 8 -1 1 6000000 : SUMMARY NONE p=383 r=3 C=8 best=4 34.0s
+sa kr_sa 101 2 7 -1 1 6000000 : SUMMARY NONE p=101 r=2 C=7 best=9 8.1s
+sa kr_sa 103 2 7 -1 1 6000000 : SUMMARY NONE p=103 r=2 C=7 best=9 6.2s
+sa kr_sa 107 2 7 -1 1 6000000 : SUMMARY NONE p=107 r=2 C=7 best=9 6.3s
+sa kr_sa 109 2 7 -1 1 6000000 : TIMEOUT 5.1s
+sa kr_sa 389 3 8 -1 1 6000000 : TIMEOUT 24.3s
+sa kr_sa 113 2 7 -1 1 6000000 : TIMEOUT 3.9s
+n0w2 kr_branch 131 3 7 0 2 0 5 2 : SUMMARY p=131 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=2442 0.0s
+n1 kr_branch 131 3 7 1 2 0 6 1 : SUMMARY p=131 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=146846 1.1s
+n0w2 kr_branch 137 3 7 0 2 0 5 2 : SUMMARY p=137 r=3 C=7 nneg=0 wmax=2 wpos=5 bmax=2 nsol=0 nodes=2555 0.0s
+n1 kr_branch 137 3 7 1 2 0 6 1 : SUMMARY p=137 r=3 C=7 nneg=1 wmax=2 wpos=6 bmax=1 nsol=0 nodes=156307 0.8s

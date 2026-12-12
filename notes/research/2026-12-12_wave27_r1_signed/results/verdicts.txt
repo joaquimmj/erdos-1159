@@ -1,0 +1,397 @@
+# p r C | 0/1 classes (T containing 1) | n0w2 | n1 | sa | signed verdict
+# n0w2: weights in {0,1,2} (<= 2 orbits of weight 2), exhaustive; n1: exactly one orbit of weight -1,
+#   weights in {-1,0,1,2}, exhaustive; sa: local search, weights in {-1,0,1,2}, unrestricted support.
+# signed verdict: SOL if any solution; EXH(n<=1) if n0w2 = n1 = 0 (exhaustive for at most one
+#   negative orbit); '-' when the signed runs were not needed (0/1 already SOL).
+101 2 7 | 0 | 0 | 0 | none(best=9) | EXH(n<=1)
+103 2 7 | 0 | 0 | 0 | none(best=9) | EXH(n<=1)
+107 2 7 | 0 | 0 | 0 | none(best=9) | EXH(n<=1)
+109 2 7 | 0 | 0 | 0 | TIMEOUT | EXH(n<=1)
+113 2 7 | 0 | 0 | 0 | TIMEOUT | EXH(n<=1)
+127 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+131 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+137 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+139 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+149 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+151 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+157 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+163 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+167 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+173 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+179 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+181 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+191 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+193 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+197 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+199 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+211 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+223 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+227 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+229 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+233 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+239 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+241 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+251 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+257 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+263 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+269 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+271 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+277 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+281 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+283 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+293 2 7 | 0 | 0 | 0 | - | EXH(n<=1)
+307 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+311 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+313 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+317 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+331 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+337 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+347 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+349 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+353 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+359 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+367 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+373 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+379 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+383 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+389 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+397 2 7 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+101 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+103 2 8 | 20 | - | - | - | SOL(0/1)
+107 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+109 2 8 | 0 | 0 | 0 | - | EXH(n<=1)
+113 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+127 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+131 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+137 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+139 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+149 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+151 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+157 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+163 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+167 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+173 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+179 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+181 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+191 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+193 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+197 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+199 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+211 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+223 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+227 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+229 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+233 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+239 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+241 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+251 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+257 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+263 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+269 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+271 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+277 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+281 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+283 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+293 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+307 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+311 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+313 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+317 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+331 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+337 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+347 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+349 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+353 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+359 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+367 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+373 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+379 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+383 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+389 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+397 2 8 | 0 | 0 | TIMEOUT | - | EXH(n=0); n=1 TIMEOUT
+101 3 7 | 6 | - | - | - | SOL(0/1)
+103 3 7 | 7 | - | - | - | SOL(0/1)
+107 3 7 | 3 | - | - | - | SOL(0/1)
+109 3 7 | 15 | - | - | - | SOL(0/1)
+113 3 7 | 3 | - | - | - | SOL(0/1)
+127 3 7 | 3 | - | - | - | SOL(0/1)
+131 3 7 | 0 | 0 | 0 | - | EXH(n<=1)
+137 3 7 | 0 | 0 | 0 | - | EXH(n<=1)
+139 3 7 | 6 | - | - | - | SOL(0/1)
+149 3 7 | 1 | - | - | - | SOL(0/1)
+151 3 7 | 0 | 0 | 0 | none(best=1) | EXH(n<=1)
+157 3 7 | 0 | 0 | 0 | none(best=1) | EXH(n<=1)
+163 3 7 | 0 | 0 | 0 | none(best=1) | EXH(n<=1)
+167 3 7 | 0 | 0 | 0 | none(best=1) | EXH(n<=1)
+173 3 7 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+179 3 7 | 0 | 0 | 0 | none(best=1) | EXH(n<=1)
+181 3 7 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+191 3 7 | 0 | 0 | 0 | none(best=1) | EXH(n<=1)
+193 3 7 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+197 3 7 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+199 3 7 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+211 3 7 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+223 3 7 | 0 | 0 | 0 | none(best=3) | EXH(n<=1)
+227 3 7 | 0 | 0 | 0 | none(best=3) | EXH(n<=1)
+229 3 7 | 0 | 0 | 0 | none(best=3) | EXH(n<=1)
+233 3 7 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+239 3 7 | 0 | 0 | 0 | none(best=3) | EXH(n<=1)
+241 3 7 | 0 | 0 | 0 | none(best=3) | EXH(n<=1)
+251 3 7 | 0 | 0 | 0 | none(best=3) | EXH(n<=1)
+257 3 7 | 0 | 0 | 0 | none(best=10) | EXH(n<=1)
+263 3 7 | 0 | 0 | 0 | none(best=5) | EXH(n<=1)
+269 3 7 | 0 | 0 | 0 | none(best=5) | EXH(n<=1)
+271 3 7 | 0 | 0 | 0 | none(best=5) | EXH(n<=1)
+277 3 7 | 0 | 0 | 0 | none(best=4) | EXH(n<=1)
+281 3 7 | 0 | 0 | 0 | none(best=5) | EXH(n<=1)
+283 3 7 | 0 | 0 | 0 | none(best=5) | EXH(n<=1)
+293 3 7 | 0 | 0 | 0 | none(best=5) | EXH(n<=1)
+307 3 7 | 0 | 0 | 0 | none(best=7) | EXH(n<=1)
+311 3 7 | 0 | 0 | 0 | none(best=6) | EXH(n<=1)
+313 3 7 | 0 | 0 | 0 | none(best=6) | EXH(n<=1)
+317 3 7 | 0 | 0 | 0 | none(best=6) | EXH(n<=1)
+331 3 7 | 0 | 0 | 0 | none(best=7) | EXH(n<=1)
+337 3 7 | 0 | 0 | 0 | none(best=7) | EXH(n<=1)
+347 3 7 | 0 | 0 | 0 | none(best=7) | EXH(n<=1)
+349 3 7 | 0 | 0 | 0 | none(best=8) | EXH(n<=1)
+353 3 7 | 0 | 0 | 0 | none(best=8) | EXH(n<=1)
+359 3 7 | 0 | 0 | 0 | none(best=8) | EXH(n<=1)
+367 3 7 | 0 | 0 | 0 | none(best=9) | EXH(n<=1)
+373 3 7 | 0 | 0 | 0 | none(best=9) | EXH(n<=1)
+379 3 7 | 0 | 0 | 0 | none(best=9) | EXH(n<=1)
+383 3 7 | 0 | 0 | 0 | none(best=9) | EXH(n<=1)
+389 3 7 | 0 | 0 | 0 | none(best=10) | EXH(n<=1)
+397 3 7 | 0 | 0 | 0 | none(best=9) | EXH(n<=1)
+401 3 7 | 0 | - | - | - | not run
+409 3 7 | 0 | - | - | - | not run
+419 3 7 | 0 | - | - | - | not run
+421 3 7 | 0 | - | - | - | not run
+431 3 7 | 0 | - | - | - | not run
+433 3 7 | 0 | - | - | - | not run
+439 3 7 | 0 | - | - | - | not run
+443 3 7 | 0 | - | - | - | not run
+449 3 7 | 0 | - | - | - | not run
+457 3 7 | 0 | - | - | - | not run
+461 3 7 | 0 | - | - | - | not run
+463 3 7 | 0 | - | - | - | not run
+467 3 7 | 0 | - | - | - | not run
+479 3 7 | 0 | - | - | - | not run
+487 3 7 | 0 | - | - | - | not run
+491 3 7 | 0 | - | - | - | not run
+499 3 7 | 0 | - | - | - | not run
+503 3 7 | 0 | - | - | - | not run
+509 3 7 | 0 | - | - | - | not run
+521 3 7 | 0 | - | - | - | not run
+523 3 7 | 0 | - | - | - | not run
+541 3 7 | 0 | - | - | - | not run
+547 3 7 | 0 | - | - | - | not run
+557 3 7 | 0 | - | - | - | not run
+563 3 7 | 0 | - | - | - | not run
+569 3 7 | 0 | - | - | - | not run
+571 3 7 | 0 | - | - | - | not run
+577 3 7 | 0 | - | - | - | not run
+587 3 7 | 0 | - | - | - | not run
+593 3 7 | 0 | - | - | - | not run
+599 3 7 | 0 | - | - | - | not run
+601 3 7 | 0 | - | - | - | not run
+607 3 7 | 0 | - | - | - | not run
+613 3 7 | 0 | - | - | - | not run
+617 3 7 | 0 | - | - | - | not run
+619 3 7 | 0 | - | - | - | not run
+631 3 7 | 0 | - | - | - | not run
+641 3 7 | 0 | - | - | - | not run
+643 3 7 | 0 | - | - | - | not run
+647 3 7 | 0 | - | - | - | not run
+653 3 7 | 0 | - | - | - | not run
+659 3 7 | 0 | - | - | - | not run
+661 3 7 | 0 | - | - | - | not run
+673 3 7 | 0 | - | - | - | not run
+677 3 7 | 0 | - | - | - | not run
+683 3 7 | 0 | - | - | - | not run
+691 3 7 | 0 | - | - | - | not run
+701 3 7 | 0 | - | - | - | not run
+709 3 7 | 0 | - | - | - | not run
+719 3 7 | 0 | - | - | - | not run
+727 3 7 | 0 | - | - | - | not run
+733 3 7 | 0 | - | - | - | not run
+739 3 7 | 0 | - | - | - | not run
+743 3 7 | 0 | - | - | - | not run
+751 3 7 | 0 | - | - | - | not run
+757 3 7 | 0 | - | - | - | not run
+761 3 7 | 0 | - | - | - | not run
+769 3 7 | 0 | - | - | - | not run
+773 3 7 | 0 | - | - | - | not run
+787 3 7 | 0 | - | - | - | not run
+797 3 7 | 0 | - | - | - | not run
+809 3 7 | 0 | - | - | - | not run
+811 3 7 | 0 | - | - | - | not run
+821 3 7 | 0 | - | - | - | not run
+823 3 7 | 0 | - | - | - | not run
+827 3 7 | 0 | - | - | - | not run
+829 3 7 | 0 | - | - | - | not run
+839 3 7 | 0 | - | - | - | not run
+853 3 7 | 0 | - | - | - | not run
+857 3 7 | 0 | - | - | - | not run
+859 3 7 | 0 | - | - | - | not run
+863 3 7 | 0 | - | - | - | not run
+877 3 7 | 0 | - | - | - | not run
+881 3 7 | 0 | - | - | - | not run
+883 3 7 | 0 | - | - | - | not run
+887 3 7 | 0 | - | - | - | not run
+907 3 7 | 0 | - | - | - | not run
+911 3 7 | 0 | - | - | - | not run
+919 3 7 | 0 | - | - | - | not run
+929 3 7 | 0 | - | - | - | not run
+937 3 7 | 0 | - | - | - | not run
+941 3 7 | 0 | - | - | - | not run
+947 3 7 | 0 | - | - | - | not run
+953 3 7 | 0 | - | - | - | not run
+967 3 7 | 0 | - | - | - | not run
+971 3 7 | 0 | - | - | - | not run
+977 3 7 | 0 | - | - | - | not run
+983 3 7 | 0 | - | - | - | not run
+991 3 7 | 0 | - | - | - | not run
+997 3 7 | 0 | - | - | - | not run
+101 3 8 | 2872 | - | - | - | SOL(0/1)
+103 3 8 | 2189 | - | - | - | SOL(0/1)
+107 3 8 | 2431 | - | - | - | SOL(0/1)
+109 3 8 | 1934 | - | - | - | SOL(0/1)
+113 3 8 | 2228 | - | - | - | SOL(0/1)
+127 3 8 | 1368 | - | - | - | SOL(0/1)
+131 3 8 | 1462 | - | - | - | SOL(0/1)
+137 3 8 | 1374 | - | - | - | SOL(0/1)
+139 3 8 | 1130 | - | - | - | SOL(0/1)
+149 3 8 | 945 | - | - | - | SOL(0/1)
+151 3 8 | 942 | - | - | - | SOL(0/1)
+157 3 8 | 706 | - | - | - | SOL(0/1)
+163 3 8 | 598 | - | - | - | SOL(0/1)
+167 3 8 | 678 | - | - | - | SOL(0/1)
+173 3 8 | 536 | - | - | - | SOL(0/1)
+179 3 8 | 348 | - | - | - | SOL(0/1)
+181 3 8 | 304 | - | - | - | SOL(0/1)
+191 3 8 | 298 | - | - | - | SOL(0/1)
+193 3 8 | 308 | - | - | - | SOL(0/1)
+197 3 8 | 290 | - | - | - | SOL(0/1)
+199 3 8 | 154 | - | - | - | SOL(0/1)
+211 3 8 | 160 | - | - | - | SOL(0/1)
+223 3 8 | 96 | - | - | - | SOL(0/1)
+227 3 8 | 88 | - | - | - | SOL(0/1)
+229 3 8 | 84 | - | - | - | SOL(0/1)
+233 3 8 | 84 | - | - | - | SOL(0/1)
+239 3 8 | 64 | - | - | - | SOL(0/1)
+241 3 8 | 52 | - | - | - | SOL(0/1)
+251 3 8 | 58 | - | - | - | SOL(0/1)
+257 3 8 | 48 | - | - | - | SOL(0/1)
+263 3 8 | 24 | - | - | - | SOL(0/1)
+269 3 8 | 40 | - | - | - | SOL(0/1)
+271 3 8 | 4 | - | - | - | SOL(0/1)
+277 3 8 | 16 | - | - | - | SOL(0/1)
+281 3 8 | 4 | - | - | - | SOL(0/1)
+283 3 8 | 4 | - | - | - | SOL(0/1)
+293 3 8 | 12 | - | - | - | SOL(0/1)
+307 3 8 | 4 | - | - | - | SOL(0/1)
+311 3 8 | 12 | - | - | - | SOL(0/1)
+313 3 8 | 0 | 0 | 0 | none(best=1) | EXH(n<=1)
+317 3 8 | 8 | - | - | - | SOL(0/1)
+331 3 8 | 4 | - | - | - | SOL(0/1)
+337 3 8 | 8 | - | - | - | SOL(0/1)
+347 3 8 | 4 | - | - | - | SOL(0/1)
+349 3 8 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+353 3 8 | 4 | - | - | - | SOL(0/1)
+359 3 8 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+367 3 8 | 0 | 0 | 0 | none(best=1) | EXH(n<=1)
+373 3 8 | 0 | 0 | 0 | none(best=3) | EXH(n<=1)
+379 3 8 | 0 | 0 | 0 | none(best=2) | EXH(n<=1)
+383 3 8 | 0 | 0 | 0 | none(best=4) | EXH(n<=1)
+389 3 8 | 0 | 0 | 0 | TIMEOUT | EXH(n<=1)
+397 3 8 | 4 | - | - | - | SOL(0/1)
+401 3 8 | 0 | - | - | - | not run
+409 3 8 | 0 | - | - | - | not run
+419 3 8 | 0 | - | - | - | not run
+421 3 8 | 0 | - | - | - | not run
+431 3 8 | 0 | - | - | - | not run
+433 3 8 | 0 | - | - | - | not run
+439 3 8 | 0 | - | - | - | not run
+443 3 8 | 0 | - | - | - | not run
+449 3 8 | 0 | - | - | - | not run
+457 3 8 | 0 | - | - | - | not run
+461 3 8 | 0 | - | - | - | not run
+463 3 8 | 0 | - | - | - | not run
+467 3 8 | 0 | - | - | - | not run
+479 3 8 | 0 | - | - | - | not run
+487 3 8 | 0 | - | - | - | not run
+491 3 8 | 0 | - | - | - | not run
+499 3 8 | 0 | - | - | - | not run
+503 3 8 | 0 | - | - | - | not run
+509 3 8 | 0 | - | - | - | not run
+521 3 8 | 0 | - | - | - | not run
+523 3 8 | 0 | - | - | - | not run
+541 3 8 | 0 | - | - | - | not run
+547 3 8 | 0 | - | - | - | not run
+557 3 8 | 0 | - | - | - | not run
+563 3 8 | 0 | - | - | - | not run
+569 3 8 | 0 | - | - | - | not run
+571 3 8 | 0 | - | - | - | not run
+577 3 8 | 0 | - | - | - | not run
+587 3 8 | 0 | - | - | - | not run
+593 3 8 | 0 | - | - | - | not run
+599 3 8 | 0 | - | - | - | not run
+601 3 8 | 0 | - | - | - | not run
+607 3 8 | 0 | - | - | - | not run
+613 3 8 | 0 | - | - | - | not run
+617 3 8 | 0 | - | - | - | not run
+619 3 8 | 0 | - | - | - | not run
+631 3 8 | 0 | - | - | - | not run
+641 3 8 | 0 | - | - | - | not run
+643 3 8 | 0 | - | - | - | not run
+647 3 8 | 0 | - | - | - | not run
+653 3 8 | 0 | - | - | - | not run
+659 3 8 | 0 | - | - | - | not run
+661 3 8 | 0 | - | - | - | not run
+673 3 8 | 0 | - | - | - | not run
+677 3 8 | 0 | - | - | - | not run
+683 3 8 | 0 | - | - | - | not run
+691 3 8 | 0 | - | - | - | not run
+701 3 8 | 0 | - | - | - | not run
+709 3 8 | 0 | - | - | - | not run
+719 3 8 | 0 | - | - | - | not run
+727 3 8 | 0 | - | - | - | not run
+733 3 8 | 0 | - | - | - | not run
+739 3 8 | 0 | - | - | - | not run
+743 3 8 | 0 | - | - | - | not run
+751 3 8 | 0 | - | - | - | not run
+757 3 8 | 0 | - | - | - | not run
+761 3 8 | 0 | - | - | - | not run
+769 3 8 | 0 | - | - | - | not run
+773 3 8 | 0 | - | - | - | not run
+787 3 8 | 0 | - | - | - | not run
+797 3 8 | 0 | - | - | - | not run
+809 3 8 | 0 | - | - | - | not run
+811 3 8 | 0 | - | - | - | not run
+821 3 8 | 0 | - | - | - | not run
+823 3 8 | 0 | - | - | - | not run
+827 3 8 | 0 | - | - | - | not run
+829 3 8 | 0 | - | - | - | not run
+839 3 8 | 0 | - | - | - | not run
+853 3 8 | 0 | - | - | - | not run
+857 3 8 | 0 | - | - | - | not run
+859 3 8 | 0 | - | - | - | not run
+863 3 8 | 0 | - | - | - | not run
+877 3 8 | 0 | - | - | - | not run
+881 3 8 | 0 | - | - | - | not run
+883 3 8 | 0 | - | - | - | not run
+887 3 8 | 0 | - | - | - | not run
+907 3 8 | 0 | - | - | - | not run
+911 3 8 | 0 | - | - | - | not run
+919 3 8 | 0 | - | - | - | not run
+929 3 8 | 0 | - | - | - | not run
+937 3 8 | 0 | - | - | - | not run
+941 3 8 | 0 | - | - | - | not run
+947 3 8 | 0 | - | - | - | not run
+953 3 8 | 0 | - | - | - | not run
+967 3 8 | 0 | - | - | - | not run
+971 3 8 | 0 | - | - | - | not run
+977 3 8 | 0 | - | - | - | not run
+983 3 8 | 0 | - | - | - | not run
+991 3 8 | 0 | - | - | - | not run
+997 3 8 | 0 | - | - | - | not run

@@ -1,0 +1,12 @@
+p=101 r=3 C=7 nmax=2 | n=0: wpos<=5, b<=2; n=1: wpos<=6, b<=1; n=2: wpos<=6, b<=0
+p=397 r=3 C=7 nmax=2 | n=0: wpos<=5, b<=2; n=1: wpos<=6, b<=1; n=2: wpos<=6, b<=0
+p=997 r=3 C=7 nmax=2 | n=0: wpos<=5, b<=2; n=1: wpos<=6, b<=1; n=2: wpos<=6, b<=0
+p=101 r=3 C=8 nmax=3 | n=0: wpos<=6, b<=2; n=1: wpos<=7, b<=2; n=2: wpos<=8, b<=1; n=3: wpos<=8, b<=0
+p=397 r=3 C=8 nmax=4 | n=0: wpos<=6, b<=2; n=1: wpos<=7, b<=2; n=2: wpos<=8, b<=2; n=3: wpos<=8, b<=1; n=4: wpos<=8, b<=0
+p=997 r=3 C=8 nmax=4 | n=0: wpos<=6, b<=2; n=1: wpos<=7, b<=2; n=2: wpos<=8, b<=2; n=3: wpos<=8, b<=1; n=4: wpos<=8, b<=0
+p=101 r=2 C=7 nmax=2 | n=0: wpos<=5, b<=2; n=1: wpos<=6, b<=1; n=2: wpos<=6, b<=0
+p=397 r=2 C=7 nmax=2 | n=0: wpos<=5, b<=2; n=1: wpos<=6, b<=1; n=2: wpos<=6, b<=0
+p=997 r=2 C=7 nmax=2 | n=0: wpos<=5, b<=2; n=1: wpos<=6, b<=1; n=2: wpos<=6, b<=0
+p=101 r=2 C=8 nmax=3 | n=0: wpos<=6, b<=2; n=1: wpos<=7, b<=2; n=2: wpos<=8, b<=1; n=3: wpos<=8, b<=0
+p=397 r=2 C=8 nmax=3 | n=0: wpos<=6, b<=2; n=1: wpos<=7, b<=2; n=2: wpos<=8, b<=1; n=3: wpos<=8, b<=0
+p=997 r=2 C=8 nmax=3 | n=0: wpos<=6, b<=2; n=1: wpos<=7, b<=2; n=2: wpos<=8, b<=1; n=3: wpos<=8, b<=0
