@@ -1,6 +1,6 @@
 # The xcc route: exact-cover search with an LRAT refutation of the direct CNF (compute/xcc, 2026-12-09)
 
-Status: **in use: 9-29, 7-25, 7-26, 7-27, 7-28, 8-27, 8-28, 8-29, 9-30, 9-31, 9-32, 10-32, 10-33 and 11-34 closed by this route (see `results/q13_cap4_status.md`).** Items are the rows of `../allt4q/mkcaseq.py k s`
+Status: **in use: 9-29, 7-25, 7-26, 7-27, 7-28, 8-27, 8-28, 8-29, 8-31, 9-30, 9-31, 9-32, 10-32, 10-33 and 11-34 closed by this route (see `results/q13_cap4_status.md`).** Items are the rows of `../allt4q/mkcaseq.py k s`
 (same index map; 9-29: `../x929/items.sha` = `../c929_q/items.sha`). An item counts as closed only with an XITEM line
 `UNSAT … c VERIFIED s VERIFIED` (the proof checked by BOTH pinned checkers of §3, all guards of §3 met) on the CNF whose
 sha is logged and which acceptance rebuilds.

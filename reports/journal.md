@@ -102,3 +102,9 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 ## 2026-12-12 01:41 UTC: 8-30 re-dispatch, first third
 - Run 48914447463: `name=y830 chunks=126 only=0..41 tools=no`, ref dev at c76e646 (compute/xcc, compute/allt4q, compute/y830, .github unchanged since 41376327 except compute/xcc/NOTE.md). The first 8-30 run (48425567189) was cancelled by the 24 h queue limit before any job started. Chunks 42..83 and 84..125 follow when the queue is short.
 - 8-31: run 48835383528 (chunks 0..44) finished: 7,075 items, all UNSAT, all checked by both checkers. Run 48880495418 (chunks 45..89): 17 done, 20 running, 9 queued.
+
+## 2026-12-12 05:00 UTC: 8-31 closed
+- Runs 48835383528 + 48880495418 (y831), xccl 1.3: 14,140/14,140 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim; 0 duplicate item indices.
+- `accept.py 8 31 <logs> --drop d1or11d`: ACCEPTED, 6,320 of 20,460 dropped, 0 sha mismatches. Certificates: `results/q13_831/`.
+- 23 of 24 cases closed; 1 open (8-30, run 48914447463 chunks 0..41 running; 42..125 to follow).
+- Wave 23 committed (17966a9); wave 24 lead A (K_r census) running locally.
