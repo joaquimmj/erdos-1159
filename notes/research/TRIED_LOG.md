@@ -29,7 +29,7 @@ Entry format:
 
 ID prefixes: `W<n>-` wave n; `DS2-` dossier step 2; `XR-` cross-ratio panel check; `SW-` sweep p = 41..151 before wave 22; `Q13-` PG(2,13) cap-4 pipeline. Notation: c(Π) is the least cap C such that Π has a blocking set with at most C points on every line; "cap-C set" means such a blocking set; t_i is the number of i-secants; s = |S|; A03 is the target "no cap-4 blocking set in PG(2,p) for p large".
 
-Deduplication: the 155 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
+Deduplication: the 155 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain), plus 6 wave-28 entries (W28-p1-mod3stab … W28-p6-cap4prime, from the 2026-12-12_wave28_* directories). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
 
 ## Table of contents
 
@@ -91,6 +91,7 @@ Deduplication: the 155 entries come from four extraction passes over waves 1–2
 - W26-construct-segments — Singer segments × cosets — dominated by singer:d; cap 9 at p = 199.
 - W26-meta-progressions — Additive-complement reformulation, Singer progressions — log growth, no better than random.
 - W26-meta-spencer — Biased Spencer / constructive rounding — log factor tight for random bipartite graphs.
+- W28-p5-torusK — Theorem K beyond K_r: H_{s,t}, conic stabilisers, Singer gap — K* at sketch level; Singer of order ≍ p conditional on Conjecture J.
 
 ### 2. Lower bounds and structure (NO direction)
 
@@ -157,6 +158,10 @@ Deduplication: the 155 entries come from four extraction passes over waves 1–2
 - W26-ergodic-loeb — Loeb / ergodic limits — S = a line defeats them; folklore.
 - W26-arith-momentLP — Factorial-moment LP to order C — feasible for C = 5..12; tautological.
 - W26-alg-deltairr — δ_irr irreducible blocking curves — reduction loses the cap; D/√p ≈ 2.0–2.5 data.
+- W28-p1-mod3stab — Mod-r load stability (P1), Szőnyi–Weiner interface — circular for C = 4; robust form false at p = 13; false for C ≥ 5 on witnesses.
+- W28-p2-pplus1 — Mod-r invariants with r | p+1, Alon permanent — blind beyond Λ; capped at q = 3^k; B_5(19) true.
+- W28-p3-char0 — Char-0 question Q and char-0 → char-p transfer — lifts blind to primality; real-lift cap < 1 only for q ≥ 32.
+- W28-p6-cap4prime — Ball t-fold bound on the dual set U — only s ≤ 2p+1; removes 9 sizes for p ≤ 200; centre needs 3.3–4.7× Ball.
 
 ### 3. Computations and data (diagnostics, datasets, heuristic models)
 
@@ -181,6 +186,7 @@ Deduplication: the 155 entries come from four extraction passes over waves 1–2
 - W25-kr3-iid-model — Independence model for kr:3 classes — predicts cap-8 cutoff ≈ 550 vs 397 exact.
 - W25-structure-stabilisers — Full stabilisers of 600 verified cap-5..8 sets — no hidden symmetry; five orbit types.
 - W26-phys-locked — Locked witnesses, locked first moment — locking is density; predictor goes the wrong way.
+- W28-p4-violfloor — Violation-floor measurement (item 20), hard-cap e_K — soft floor is a one-heavy-line artefact; hard floor algorithmic.
 
 ### 4. Literature and novelty
 
@@ -847,6 +853,14 @@ Deduplication: the 155 entries come from four extraction passes over waves 1–2
 - **Outcome:** Heuristic: a "parametric" biased Spencer (only n, degrees, sizes) is false. Screen: KILLED; this is the known tightness of the log factor (Spencer, Banaszczyk, Lovett–Meka partial colouring); the stated consequence "must use λ = 1 non-spectrally" is muddled since λ = 1 is AAᵀ = qI+J; the proposed experiment cannot separate PG(2,p) from random.
 - **Why it stopped:** known log-factor tightness; same Θ(log q) wall as random/nibble/LLL.
 - **Untried variants:** none useful (see W12-flat).
+
+### W28-p5-torusK — Theorem K beyond K_r: diagonal groups H_{s,t}, conic stabilisers, and the exact Singer gap
+- **Wave / dir:** wave 28 (program P5), 2026-12-12_wave28_p5_torusK
+- **Direction:** NO (family-only lower bounds) + data
+- **Method & exact parameters:** (1) Subgroups of T in Goursat form {(g^{ea}, g^{ja+(n/f)b})}; Lemma P bounds the three homology parts by C, so torus:m/toruscyc:m need m ≤ C (bounded order, no orbit-count barrier possible). The original power-map form H(e,f,r) is false as stated (counterexample at p = 17); it holds up to a coordinate permutation numerically only (n = 16, 36, 48, 72), no proof. (2) Theorem K* for H_{s,t} = {diag(a^s,a^t,1)}, gcd(s,t) = 1: sides (K*0), orbit count k ≤ C from |S| ≤ C(p+1) (K*1), 1-D reduction with c = y^s x^{−t}, γ = β^{t−s}α^{−t} (K*2), monodromy S_t via indecomposability of Z^t + Z^{t−s} and Goursat (K*3), W25 sieve (K*4). Corollary K*e for index-e subgroups by saturation (side condition C < (p−1)/(et)). (3) Conic stabilisers (cs:m/cn:m = cyclic parts of csd:m/cnd:m): split = K_2-type (K*e, cap ≥ min(m/2, κ_2(p)/e)); non-split ⊂ mixed torus ⇒ m ≤ 2C by W15 Theorem T. (4) Singer: C_3 identified with cyclotomic numbers of order m of F_{p³}; Proposition S (Bonferroni) conditional on J-point correlation bounds; moment LP for how many moments suffice. Computations: kstar_check.py (9.93·10⁶ reduction tests; N(w) vs S_t, t ≤ 7, p ≤ 4001), width.py, hst1d_search.c census of H_{2,5} (p = 151..541, 8 primes), H_{2,7} (71..421, 4), H_{3,7} (43..463, 7) at C = 7, 8; singer_corr.py on 24 (p,m), p ≤ 373; cyclo_check.py at (67,31), (79,43); moment_lp.py for C = 4..12.
+- **Outcome:** Proved: K* (sketch level; reviewed in this wave's adversarial review: no gap found in K*0–K*4 at sketch level): cap ≥ min((p−1)/t, κ_t(p)), κ_t ~ ln p/(2 ln(3·2^t)), so the W9 "both gcds > 1" diagonal groups are dead at bounded width. Known in substance: K*0 + K*1 + AGY Thm 3.1 give K* for bounded t (ineffective); the content not found in the repo is the explicit κ_t, uniformity for t = o(log p), and coverage of the non-K_r groups. K*e: cap ≥ κ_t(p)/e when C < (p−1)/(et). cn:m needs m ≤ 2C. Mixed torus |H| ≤ C² (W15 Theorem T) settles the W26-alg-mixedtorus cases with d > C² only; the W26 runs with p/4 ≤ d ≤ C² remain uncertified solver verdicts. C_3 = cyclotomic numbers (checked, 0 mismatches; independently re-checked in review). Conditional: Singer subgroups of order ≍ p excluded at cap C if J_j holds for j ≤ J0(C). Numerical (grid scan, not a certificate): exact Poisson moments up to j0 = 4 (C ≤ 7), 6 (C ≤ 11) suffice; the C = 11, j0 = 6 entry has relative margin only ≈ 3·10⁻⁵ and needs an exact certificate. Singer J = 3, 4 fluctuations equal random-phase size (std/√mean 0.92–0.99), with max deviations up to 2× random-phase. Data (sets not found in the repo): non-K_r families have cap-8 sets only at 43, 71, 127, 151, 181 (e.g. p = 127, 380 points, 3 orbits of H_{3,7}); none at 211..541; no cap 7. The 1-D census is not exhaustive at p = 43 (H_{3,7}: the x = 0 side orbit has 6 ≤ C points; p = 43 is outside the K* regime C < (p−1)/t); independent orbit-level recount including side orbits: still no cap 7 at 43; cap 8 has 7,624 additional solutions containing a 6-point side orbit. Effective constants useless (κ_t ≥ 9 only from p ≈ 3·10^19, 1.8·10^24, 10^34, 10^44 for t = 2, 3, 5, 7). ROUTE TO PROOF: no (family-only).
+- **Why it stopped:** finished. Remaining gap: equidistribution of joint Gauss/Jacobi phases (cyclotomic numbers of order m ≍ p in F_{p³}, beyond the Weil range m ≲ p^{3/4}); the same obstruction applies to split-torus groups of width ≫ log p.
+- **Untried variants:** a proof (or refutation) that every H ≤ T is H(e,f,r) up to a coordinate permutation. Rigorous LP certificates (exact rational) for the j0 table, first for C = 11, j0 = 6. A literature search for cyclotomic numbers of large order m | p²+p+1 in F_{p³}, or sum-product bounds for subgroups containing F_p^*. J = 3 statistics for p up to 2000 and for high-width split-torus profiles (Jacobi-sum phases J(χ^{−t}, χ^s) with t ~ √p). The census of H_{s,t} with t = 8..11 and cap 8 at p ≤ 1000, including side orbits whenever some side orbit has ≤ C points. Non-cyclic part of the §5 classification (Jordan's theorem step, unverified). Singer subgroups with λ → 0.
 
 ## 2. Lower bounds and structure (NO direction)
 
@@ -1669,6 +1683,75 @@ Deduplication: the 155 entries come from four extraction passes over waves 1–2
 - **Why it stopped:** reduction loses the cap; off-topic data.
 - **Untried variants:** min D/√p over all witnesses 41..461 (curve geometry only, not #1159).
 
+### W28-p1-mod3stab — Mod-r load stability for cap-C sets (P1), Szőnyi–Weiner interface, 2/3 barrier on witnesses
+- **Wave / dir:** wave 28, 2026-12-12_wave28_p1_mod3stab
+- **Direction:** NO (lower bound): obstruction + data
+- **Method & exact parameters:**
+  - Prop 1: mod-r layer for any prime r ∤ q (q·1_S = Aᵀy − s): loads mod r ⇔ S mod r (given s mod r when r | q+1); A invertible mod r iff r ∤ q+1, else the extra congruence Σe ≡ −c is implied by Σy = s(q+1). Generalises W1-A05 Lemma 0; a consequence of the SNF of A (W12-radon P3, W26 lattice Λ, W13-galois Th. 1; Black–List).
+  - I1: E(S) := #{y ≢ 1 mod 3} = f(s) + Σ_L g(y_L), g = [y≢1] + (y−1)(y−4)/2 ≥ 0, zero exactly on {1..4}, g ≡ 0 (mod 3). f(s) is the W1-A03-T1 count; moment-penalty form as in W3-supersat4 T1/T4.
+  - Cor 1: relative-slack P1 (E ≤ f(s) + K) with constant K ≥ 12 false at p = 13 (results/q13_nearmiss, excess 12 and 15). Absolute form E ≤ c·p (untried #11, W16-nearcube) not refuted at p = 13 (E = 52, 55 > 40; review annealing min E = 51) but stronger than A03 and false at q = 7, 8, 11, 16.
+  - Prop 2: f(2p+δ) = 3p − 2 + (5δ−δ²)/2, about 2× the Blokhuis/Szőnyi–Weiner threshold 3(p+1)/2 mid-window, p − 1 at the window ends. Restatement of W1-A05 (no structure theory for dual blocking sets of size 1.5p–3p).
+  - Prop 3: field-agnostic within q mod 3 (cap 4 at q = 5, 7, 8, 11, 16). Restatement of W3-supersat4 O1 and W1-A03 memo §2.
+  - I2: the first-order Rédei discriminant count (assuming Disc_T G ≢ 0) ⇔ t1′(P0) ≤ d(d−1) + p(p−d); per-P0 restatement of W17-abc P5 and the W16 identity (2/3 barrier).
+  - Data: 553 witness files pinned in data/inputs.txt (475 invariant-distinct; caps 4..9; p = 5..1229): residue-class exceptions mod r = 2..5, φ_r, ρ vs random baseline seeded per file. Compute: about 1 CPU-minute per run, one core, nice 19.
+- **Outcome:**
+  - Prop 1, I1, I2 SOLID (elementary; I1 and I2 checked on 14 sets, Prop 1 identity on all 553); none of them new to the repo (see citations above).
+  - For C = 4, mod-3 stability is automatic and P1 with slack K ⇔ violation cost ≥ K+1 (a quantitative A03, not an intermediate step); K ∈ {1, 2} ⇔ K = 0.
+  - For C ≥ 5: Θ(p²) exceptions to every residue pattern (0.30–0.47 p² for one class, 0.14–0.32 p² for the best pair), ρ = 0.21–0.38 for s ≥ 2.4p (empirically equal to random sets); ρ = 1 only for s ≤ 1.7p, p ≤ 13.
+  - Reviewed (adversarial, review.md): mathematics confirmed; novelty claims for Prop 1 and I2 withdrawn; Prop 2 window-end size corrected; Cor 1 restricted to the relative form. SURVIVES AS ROUTE TO PROOF: no.
+- **Why it stopped:** P1 is circular for C = 4; its relative-slack form with constant K ≥ 12 is refuted at p = 13 and its absolute form (≤ c·p exceptional lines) is strictly stronger than A03 and false at q = 7, 8, 11, 16; it is false for C ≥ 5 on witnesses; and the SW step needs defect sets of half the forced size (as in W1-A05). ROUTE TO PROOF: no.
+- **Untried variants:** lower bound on min violation cost Σg growing with p (already logged: W2-eK, W3-supersat4 T5, W28-p4-violfloor); window-end (1,C)-stability for prime p (stability version of the (1,n)-set classification); c(PG(2,4^k)), k ≥ 3, as a test of mod-3 + counting (follows from W3-supersat4 O1); mod-r layer for r | p−1 combined with multiplicative characters (not tried).
+
+### W28-p2-pplus1 — Nonlinear / mod-r invariants with r | p+1 (Rédei in F_{p²}, μ_{p+1} products, mod-r blocking B_r)
+- **Wave / dir:** wave 28, 2026-12-12_wave28_p2_pplus1 (program P2; untried item 12 combined with W26-coding-schur/R1)
+- **Direction:** NO (lower bound) / barrier
+- **Method & exact parameters:**
+  - Formula F: R(u)^{p−1} = ∏_{L∋P} ζ_t(L)^{y_L} for imaginary u through P ∉ S, with ζ_t a bijection PG(1,p) → μ_{p+1}. Checked by `redei_fp2.py` (p = 5, 7, 11, 13; 205 random cases).
+  - Prop A: every homomorphic (weight-linear) invariant, any group, is a function of y on Λ and holds on R1.
+  - Prop B (r | p+1): AᵀA ≡ J − I, ker = ⟨1⟩, image {Σ ≡ 0}; T ↦ loads mod r injective for r ≥ 3 except that ∅ and the full plane share the zero load vector; B_r closed under complement. Checked by `check_modr.py` (p ≤ 19, all r | p+1).
+  - Lemma M3′: p ≡ 2 mod 3 ⇒ some load ≡ 0 mod 3.
+  - Barrier (a): q = 3^k cap-4 sets satisfy B_r for a prime r ≥ 5 dividing 3^k+1 (`unital9.py`).
+  - Barrier (b): Alon permanent lemma (r prime), B_r false ⇒ per(A) ≡ 0 mod r. Ryser `permmod.c` at q = 2, 3, 5 (per = 24, 3852, 4598378639550).
+  - SA `sa_modr.c` for B_r and cap-c, p = 7..199, 20–60 s each.
+- **Outcome:**
+  - Solid: Formula F; Prop A; Prop B (partly known: W3-supersat4 O3, W12-radon P3, W13-galois, W26-coding-schur); M3′ (B_3(p) false for p ≡ 2 mod 3, c ≥ 3 only); per(A_{PG(2,p)}) ≡ 0 mod 3 for p ≡ 2 mod 3 (checked q = 2, 5; necessary but not sufficient: per ≡ 0 mod 3 at q = 3 although 209 sets have no load ≡ 0 mod 3); Fermat congruences mod prime r > C tautological on boxes (the "no contradiction beyond two moments" part is heuristic; same as W26-arith-momentLP).
+  - Barrier (a) = W24 field-agnostic barrier (W1-A06 T3, W3-supersat4 O1) specialised to mod r. Barrier (c) is heuristic (no method known).
+  - Verified witnesses: B_4(7), B_4(11), **B_5(19)**, so no mod-5 argument proves c(19) ≥ 5; B_5(19) refutes only the uniform version (B_5(p) false for all p ≡ 4 mod 5), not (T).
+  - SA failures at p ≥ 23 are not evidence (weak SA); an independent tabu search also fails on B_4(23) (best 14) and B_5(29) (best 13). The r ≥ 5 evidence is p = 19 only. B_5(29) is open; if false, c(29) = 5.
+  - Novelty: Formula F, Prop A for μ_{p+1}, the mod-3 permanent corollary, the B_5(19) witness and the explicit mod-r injectivity/complement statements are not found in the repo; the rest of Prop B is in the repo (above); the permanent lemma is Alon 1999; M3′ is folklore level.
+  - Reviewed (adversarial, review.md); all required edits applied. ROUTE TO PROOF: no.
+- **Why it stopped:** barrier (judgement backed by three obstructions, not a refutation of (T)). Weight-linear μ_{p+1} invariants are blind beyond Λ. Mod-r data are complete, but identities stop at r = 3. Field-agnostic forms are capped at q = 3^k (existing barrier). B_5 is true at p = 19, killing the uniform r = 5 version.
+- **Untried variants:** mod-r with several forbidden residues per line combined with C_p (no method known); per(A_{PG(2,p)}) mod r for r | p+1 at p = 7 (57×57, out of reach by Ryser; can only kill, never support); B_5(29) with a stronger search (if false, c(29) = 5); B_r SA restricted to density ≤ 4/p (blocking regime) at p = 23..59, to see whether B_r is weaker than cap-(r−1) also in that regime. Probability of reaching #1159 via this line: ≤ 1 %.
+
+### W28-p3-char0 — Char-0 question Q (≤ 4 per line, t2+t3 = O(n)) and the char-0 → char-p transfer
+- **Wave / dir:** wave 28, 2026-12-12_wave28_p3_char0 (memo.md; scripts/common.py, identity_check.py, nearblock_identity.py, lifts.py)
+- **Direction:** NO (lower bound): reduction analysis plus partial theorem
+- **Method & exact parameters:** Identity 2(t2+t3) − 4t0 = 5s − 4q − 4 − (s−2q)² for any cap-4 set (known in repo: W3-supersat4 T1; also W4-steiner), re-checked on 62 stored cap-4 blocking sets (q = 5, 7, 8, 9, 11, 16, 27) and 80 random greedy cap-4 sets (q = 7, 11, 13, 16). Theorem 5: sets on a degree-≤d curve with ≤ 4 per line have t4 = O_d(n^{11/6}); known (Raz–Sharir–de Zeeuw arXiv:1504.05012 Cor 6.3, via Thm 6.1, statement checked), recorded because the repo did not have it. Prop 6: any real s-set with ≤ 4 per line (so any real lift of a cap-4 blocking set) keeps ≤ (6/7)(C(s,2)−3)/(C(s,2)−3(t2+t3)) of its 4-lines (Melchior; quantitative form of W21-height Lemma 2); this is < 1 for all cap-4 blocking sizes only for q ≥ 32 (tends to 6/7) and is vacuous on all stored profiles except the q = 9 unital (q = 27: 1.025). Real lifts exist for q = 8, 9, 16, 27 via totally real number fields (general q plausible, not proved). Exact lift tests: Teichmüller lift (cyclotomic remainder) and real centred lift (Z[x]/(f), best of 30 projectivities) on the 17 distinct profiles. Lefschetz transfer analysed. Literature: Elkies math/0612749 (Erdős Conj. 12 open even over R; only the abstract re-verified); one web search for complex 4-orchard bounds, nothing found.
+- **Outcome:** Q for C = 4 not settled; solid: real case (Melchior), bounded-degree-curve case (Thm 5 = RSdZ Cor 6.3, known), Prop 6 (asymptotic). Kept fraction of 4-lines: Teichmüller 1.00 (q=5) down to 0.11 (q=27), real 1.00 down to 0.08; Klein set (liftable) keeps only 6/21 under Teichmüller. Transfer verdict: route "Q* over C + lift" fails at the lift: Teichmüller/Witt/Hensel are uniform in q (cannot use primality), real lifts are capped below 1 for q ≥ 32 (asymptotically 6/7; no cap for small q), Lefschetz separates p from 3^r but needs p0(n) ≤ (1/2−ε)n, which implies A03 and is at least as strong (no converse). Klein reduces to cap-4 blocking sets in both PG(2,9) and PG(2,11) (W21-height): char-0 realisation does not see primality. No new barrier beyond the W20/W21 rows; the only addition is the asymptotic quantitative cap on real lifts. Reviewed (adversarial, review.md); all required edits applied. ROUTE TO PROOF: no.
+- **Why it stopped:** Barrier at the transfer step; Q itself is an open Erdős-orchard-type question over C.
+- **Untried variants:** Special-orbit unions of Hessian / Klein / Valentiner groups as complex Q-candidates with n > 21 (distinct from the W21-height Klein/Wiman/Valentiner reductions); robust Thm 5 (most points on a bounded-degree curve); best (non-canonical) partial lifts of cap-4 sets at p = 7..17; a complex 4-orchard bound t4 ≤ (1/12 − δ)n² (would settle Q-NO but not A03).
+
+### W28-p6-cap4prime — Prime-plane blocking bounds on derived dual objects (lines of load ≥ 2) of cap-4 sets
+- **Wave / dir:** wave 28, 2026-12-12_wave28_p6_cap4prime
+- **Direction:** NO (lower bound): partial theorem (lower half of the window only) + barrier
+- **Method & exact parameters:**
+  - Dual set U = {lines of load ≥ 2} is a ⌈(s−p−1)/3⌉-fold blocking set, line-free if S is minimal and s ≤ 2p+1.
+  - Identity 3|U| = T(p+1) + p + 2t2 + t3 (algebraic consequence of the moment equations).
+  - Ball's t-fold prime bound (J. London Math. Soc. (2) 54 (1996) 581–593; primary unread, statement confirmed by arXiv 2512.24689 §1; needs p > 3, t < p/2) gives, for s ≤ 2p+1 only, 2t2 + t3 ≥ (p+3)/2, (3p+5)/2, (5p+7)/2 for T ≡ 0, 2, 1 (mod 3).
+  - Prior repo use of Ball's bound was on the complement of S (dossier O10, A21 / v3 L07, `results/counting/NOTE.md`, PRIOR_ART), which fails since t ≥ p/2; U has t ≈ p/3 < p/2. (`results/counting/NOTE.md` cited the paper wrongly as JCTA; corrected on 2026-12-12 from the reference list kept in 2026-12-10_wave3_sporadic_bohr.)
+  - All load-defined dual sets W ⊆ {2,3,4} screened (only D and U have positive fold in the window; D covers every point only in case A).
+  - Tests on SAT/annealing/repo sets at p = 5, 7, 11, q = 9 and repo sets at q = 8, 16, 27.
+  - CP-SAT minimal line-free t-fold sets at p = 5, 7, 9, 13; U-only relaxation at p = 13.
+- **Outcome:**
+  - SOLID modulo the primary citation: Prop. 3 (s ≤ 2p+1 only) and the case-B gain f ≥ (5p+7)/4 for p ≡ 2 (mod 3). Checked against W1-A05 Thm 1(A), (B), (C) and Thm 2 (Thm 1(B) re-checked here), this removes one size at 9 primes ≤ 200 (p = 53, 59, 83, 107, 113, 149, 179, 191, 197) and nothing else. Not found in the repo: the identity, Prop. 3, the case-B gain.
+  - Prop. 3 cannot touch s ≥ 2p+2 (window centre and upper half): Lemma 2 fails there (U contains a dual line at q = 9, s = 22).
+  - Prime inequalities hold on all p = 5, 7, 11 sets. They fail at q = 9 exactly on the Baer subplane and the unital (f = 0).
+  - The U-only relaxation is satisfiable at p = 13 for s = 23..27, the lower-middle of the window (verified sets, excess 13 vs E_U 15..29); s = 20..22 not reached.
+  - The q = 27 54-set has E_U = 35 ≈ 1.3q.
+  - Reviewed (adversarial, review.md); all required edits applied. ROUTE TO PROOF: no.
+- **Why it stopped:** barrier. Prop. 3 is structurally restricted to s ≤ 2p+1, so it cannot reach the centre at all. Below the centre, derived load sets plus Blokhuis/Ball act as stability near (1,4)-type (f = 0); the moments put the middle of the window at f ≈ 3p, and closing it would need an excess bound about 3.3 to 4.7 times Ball's (depending on T mod 3), which is false for general t-fold sets at p = 13 (s = 23..27).
+- **Untried variants:** Read Ball 1996 to confirm the exact hypotheses, and whether it covers sets containing a line (that would extend Prop. 3 to s ≥ 2p+2). A weighted (multiset) version of Ball's bound for Σ(x_L−1)L; its excess is p, so it needs a bound of type T(p+1) + c·p with c > 1, for T ≈ p. Combine Prop. 3 with the q = 13 / 17 exact pipelines as a t3-upper-bound side constraint (lower end only, bites only for a ≲ 5/2 − √p).
+
 ## 3. Computations and data (diagnostics, datasets, heuristic models)
 
 ### W1-A03-pclosed — Experimental p-closedness of cap-4 foliations
@@ -1901,6 +1984,25 @@ Deduplication: the 155 entries come from four extraction passes over waves 1–2
 - **Outcome:** p = 41, 113, 139, 191, 199: 0 removable, 0 addable, 0 swaps, every outside point on a full line, ≥ 2 tangents per point (2 to 7). p = 59: 150 addable; p = 89: 40; p = 233: 1 addable, 2 swaps. Excess of full lines (p = 191: 3276 lines with 7 points vs 2275 with 6). Screen: KILLED. Locking is explained by density (expected addable points ≈ 10⁻³ at p = 191; heuristic). A locked restriction can only lower E, while the wave-24 discrepancy is an underestimate (700 vs E_fixr = 3.3 at (101, 7, kr:3); 196 vs 0.004 at (197, 7, kr:19)), so calibration within a factor of 10 is impossible. Side routes: MacWilliams mod p vacuous; Chevalley–Warning fails its degree condition by ≈ pC; elation-group congruence gives |Sol| ≡ 0 mod p (empty); Bethe = annealed count (blind to primality); locking constraints add O(1/p) to the moment LP.
 - **Why it stopped:** predictor goes the wrong way; side routes vacuous or blind to primality.
 - **Untried variants:** test whether a typical non-symmetric cap-C solution is locked (all witnesses come from symmetric searches).
+
+### W28-p4-violfloor — Violation-floor measurement (untried item 20): soft-penalty artefact and hard-cap e_K floor, K = 5..7, p = 53..401
+- **Wave / dir:** wave 28, 2026-12-12_wave28_p4_violfloor
+- **Direction:** YES-signal test (data) + correction
+- **Method & exact parameters:**
+  - Prop 0: S = a line gives 1 bad line and soft penalty p+1−K.
+  - hk.c: hard-cap (max load ≤ K) weighted tabu search, compound add/remove moves, random-greedy start, 60 s/run, seed 1, noise 0.3.
+  - p ∈ {53, 101, 151, 199, 251, 307, 353, 401}, K ∈ {5, 6, 7}; one 300-s run (151, 6).
+  - vf.c: soft search + greedy hard repair, K = 6, 30 s, p = 101, 199, 307, 401.
+  - Checks: sets re-verified in C and by numpy (4 sets); all 25 sets re-checked in review by an independent pure-Python checker.
+- **Outcome:**
+  - SOLID: Prop 0 (S = a line: 1 bad line, soft penalty p+1−K). The count of uncovered-or-overloaded lines is ≤ 1 for all p, so it is not a usable floor.
+  - DATA: W12 plateau states are one-heavy-line states (W12 cap-5 plateau 20, 52, 94, 145, 206 vs line bound 27, 57, 97, 147, 207, ratios 0.74–0.995; re-run ls2 best states have a load-22 line at p = 31 and a load-99 line at p = 101). The item-20 signal is refuted as evidence. This confirms the barrier already recorded for item 20 ("local-search floor is algorithmic, not evidence") and the W12 review caveat; it adds the mechanism and hard-cap numbers, not a new conclusion.
+  - DATA: hard-cap floors ê_5/N = 0.069 → 0.217, ê_6/N = 0.008 → 0.121, ê_7/N = 0 → 0.057 over p = 53 → 401; slopes p^{2.36}, p^{2.58}, p^{2.88} on p ≥ 199. ê ≤ αp (α < 1) only at (53, 6), (101, 7) and trivially (53, 7). Two methods agree within 5%. Budget-insensitive for K = 5, 6 at p ≥ 199 and K = 7 at p ≥ 251 (151/6: 1520 at 1 s, 1500 at 300 s; (199, 7) improves 1222 → 1213 at about 26 s). LS amplification bound c ≤ 7 at p = 53 (repo already has c(53) ≤ 6), c ≤ 14 at 101, c ≤ 28..40 from 199.
+  - The LS floor is algorithmic: ê_6(53) = 24 and ê_7(101) = 65, where known witnesses give e = 0 (c(53) ≤ 6, W2-eK-sandwich-witnesses; cap-7 set at 101); review runs ê_8(199) = 250 and ê_8(251) = 736, where W23 cap-8 sets give e_8 = 0.
+  - HEURISTIC: amplification from LS sets gives about 5–6.5 ln p, worse than the plain first-moment threshold e·ln q (W22C, P3) and C_alg ≈ 2.07 ln p.
+  - Reviewed adversarially (review.md): data re-verified independently; witness list and examples corrected; ROUTE TO PROOF: no confirmed.
+- **Why it stopped:** finished; no YES signal, and none is obtainable this way. ROUTE TO PROOF: no.
+- **Untried variants:** hard-cap e_K floors seeded from invariant witnesses at the next prime up (perturbative continuation, p → p'); exact e_K for K = 5 at p = 47..61 by ILP to calibrate LS; e_K of unions of two invariant cap-4/cap-5 near-misses.
 
 ## 4. Literature and novelty
 
