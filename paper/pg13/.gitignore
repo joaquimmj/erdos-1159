@@ -1,0 +1,8 @@
+*.aux
+*.log
+*.out
+*.toc
+OUTLINE.md
+review_*.md
+FIXLOG.md
+!checks/run627.log

@@ -1,0 +1,409 @@
+% sec_02_prelim.tex -- Preliminaries
+\section{Preliminaries}\label{sec:prelim}
+
+Every statement of this section carries the label \emph{[proof in the paper]}, except the two results of
+Blokhuis and Blokhuis--Brouwer in \S\ref{ssec:prelim-minimal}, which are \emph{[cited]}. Up to and including
+\S\ref{ssec:prelim-pairs} the arguments are purely combinatorial and hold in every projective plane of the given
+order; coordinates are used only from \S\ref{ssec:prelim-coord} on.
+
+\subsection{Notation}\label{ssec:prelim-notation}
+
+Throughout, $\Pi$ is a projective plane of order $q\ge 2$: every line has $q+1$ points, every point lies on $q+1$
+lines, two distinct points lie on exactly one common line and two distinct lines meet in exactly one point. We
+write
+\[
+  N=q^2+q+1
+\]
+for the number of points, which is also the number of lines. For a statement $A$ we write $[A]$ for its truth
+value ($[A]=1$ if $A$ holds, $[A]=0$ otherwise).
+
+Let $S$ be a set of points of $\Pi$ and $s=|S|$. A line $\ell$ is an \emph{$i$-secant} of $S$ if
+$|\ell\cap S|=i$; a $1$-secant is a \emph{tangent}. For $i\ge 0$ let
+\[
+  t_i=t_i(S)=\#\{\ell:\ |\ell\cap S|=i\}
+\]
+be the number of $i$-secants, and for a point $P$ (in $S$ or not) let
+\[
+  v_i(P)=\#\{\ell\ni P:\ |\ell\cap S|=i\}
+\]
+be the number of $i$-secants through $P$. The set $S$ is a \emph{blocking set} if $t_0=0$, and a \emph{cap-$C$
+blocking set} if $1\le|\ell\cap S|\le C$ for every line $\ell$, i.e.\ if $t_i=0$ for all $i\notin\{1,\dots,C\}$. The
+invariant $c(\Pi)$ of Definition~\ref{def:capC} is the least $C$ for which $\Pi$ has a cap-$C$ blocking set
+(Theorem~\ref{thm:main} asserts $c(\PG(2,13))=5$). A blocking set is \emph{minimal} if no proper subset of it is a
+blocking set, and \emph{trivial} if it contains a line.
+
+For a cap-$4$ blocking set $S$ and a point $P$, the lines through $P$ are $i$-secants with $1\le i\le 4$, and we
+call
+\[
+  \tau(P)=\bigl([P\in S],\,v_1(P),\,v_2(P),\,v_3(P),\,v_4(P)\bigr)
+\]
+the \emph{type} of $P$. Types are the unknowns of the linear systems of Section~\ref{sec:counting}.
+
+\subsection{The standard equations and the moment bound}\label{ssec:prelim-std}
+
+\begin{lemma}[Standard equations]\label{lem:std}
+\emph{[proof in the paper]}
+For every set $S$ of $s$ points of a projective plane of order $q$,
+\[
+  \sum_{i\ge0} t_i=N,\qquad \sum_{i\ge0} i\,t_i=(q+1)s,\qquad \sum_{i\ge0} i(i-1)\,t_i=s(s-1).
+\]
+\end{lemma}
+
+\begin{proof}
+The first identity says that every line is an $i$-secant for exactly one $i$. For the second, count the incident
+pairs $(P,\ell)$ with $P\in S$ and $P\in\ell$. Grouping by $\ell$, an $i$-secant contributes $i$ pairs, so the number
+is $\sum_i i\,t_i$; grouping by $P$, each of the $s$ points of $S$ lies on $q+1$ lines, so the number is $(q+1)s$.
+For the third, count the triples $(P,Q,\ell)$ with $P,Q\in S$, $P\ne Q$ and $P,Q\in\ell$. Grouping by $\ell$, an
+$i$-secant contains $i(i-1)$ ordered pairs of distinct points of $S$, so the number is $\sum_i i(i-1)t_i$. Grouping
+by the ordered pair $(P,Q)$, of which there are $s(s-1)$, there is exactly one line through $P$ and $Q$, so the
+number is $s(s-1)$.
+\end{proof}
+
+These are the classical standard equations of finite geometry (see e.g.~\cite{Hir}, Ch.~12, where they are
+used for arcs); we include the proof for completeness. Adding the second and third identities gives the equivalent
+form $\sum_i i^2t_i=s(q+s)$.
+
+\begin{proposition}[Moment bound]\label{prop:quad}
+\emph{[proof in the paper]}
+Let $C\ge1$. If $S$ is a cap-$C$ blocking set of $s$ points in a projective plane of order $q$, then
+\begin{equation}\label{eq:quad}
+  s^2-\bigl(C(q+1)+1\bigr)s+CN\ \le\ 0 .
+\end{equation}
+In particular:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item no projective plane of order $q\ge5$ has a cap-$3$ blocking set, so $c(\Pi)\ge4$ for every projective plane
+  $\Pi$ of order $q\ge 5$;
+\item a cap-$4$ blocking set of a projective plane of order $13$ has $20\le s\le37$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Since $S$ is a cap-$C$ blocking set, $t_i=0$ unless $1\le i\le C$, and for $1\le i\le C$ both factors of
+$(i-1)(C-i)$ are nonnegative. Hence $\sum_i (i-1)(C-i)\,t_i\ge 0$. Now
+$(i-1)(C-i)=-i^2+(C+1)i-C=-i(i-1)+C\,i-C$, so by Lemma~\ref{lem:std}
+\[
+\begin{split}
+  0\le \sum_i (i-1)(C-i)\,t_i&=-s(s-1)+C(q+1)s-CN\\
+  &=-\Bigl(s^2-\bigl(C(q+1)+1\bigr)s+CN\Bigr),
+\end{split}
+\]
+which is~\eqref{eq:quad}.
+
+(a) For $C=3$ the left side of~\eqref{eq:quad} is the monic quadratic $s^2-(3q+4)s+3N$ in $s$, with discriminant
+\[
+  (3q+4)^2-12(q^2+q+1)=-3q^2+12q+4 .
+\]
+At $q=5$ this is $-11$, and $q\mapsto-3q^2+12q+4$ is decreasing for $q\ge2$; so the discriminant is negative for
+every $q\ge5$, the quadratic is positive for every real $s$, and~\eqref{eq:quad} fails. Hence there is no cap-$3$
+blocking set, and a fortiori no cap-$C$ blocking set with $C\le 2$ (such a set would be a cap-$3$ blocking set).
+
+(b) For $C=4$ and $q=13$ we have $N=183$, and~\eqref{eq:quad} reads $s^2-57s+732\le0$. The discriminant is
+$57^2-4\cdot732=3249-2928=321$, so $s$ lies between the roots $(57\pm\sqrt{321})/2$. Since $17<\sqrt{321}<18$, the
+roots lie in $(19.5,20)$ and $(37,37.5)$, and the integer $s$ satisfies $20\le s\le 37$.
+\end{proof}
+
+The size window~(b) is Állítás~2.2 of Béres and Illés~\cite{BI93}, who credit it to a 1992 communication of
+E.~Boros; their Állítás~2.1 is statement~(a), which is also Bruen and Fisher~\cite{BF74}, Thm.~6(iv). The bound is
+also recorded in~\cite{plasma}. For $C=4$ and general $q$ the discriminant of~\eqref{eq:quad} is
+$(4q+5)^2-16N=24q+9>0$, so~\eqref{eq:quad} alone never excludes cap-$4$ blocking sets.
+
+\begin{remark}[The moment identities are the only linear information]\label{rem:moments}
+\emph{[proof in the paper]}
+Let $A$ be the $N\times N$ line--point incidence matrix of $\Pi$ and $x=A\mathbf 1_S$, so that $x_\ell=|\ell\cap S|$.
+Since every point lies on $q+1$ lines and two distinct points lie on exactly one line, $A^{\mathsf T}A=qI+J$
+($J$ the all-ones matrix). Hence $\sum_\ell x_\ell=\mathbf 1^{\mathsf T}A\mathbf 1_S=(q+1)s$ and
+$\sum_\ell x_\ell^2=\mathbf 1_S^{\mathsf T}(qI+J)\mathbf 1_S=qs+s^2$, for \emph{every} set $S$ of $s$ points: the first
+two moments of the intersection numbers depend on $s$ only, and they are exactly the content of
+Lemma~\ref{lem:std}. Any argument that uses the intersection distribution $(t_i)$ only through these identities
+cannot go beyond Proposition~\ref{prop:quad}. At $q=13$, $C=4$ it does not decide the question: for every
+$s\in\{20,\dots,37\}$ the standard equations have nonnegative integer solutions with $t_i=0$ for $i\notin\{1,2,3,4\}$
+(Lemma~\ref{lem:tsol} and Table~\ref{tab:cases37}). Excluding cap-$4$ blocking sets of $\PG(2,13)$ therefore requires
+the finer information used in the rest of the paper: point types and line pairs (Lemma~\ref{lem:pairs}), the
+polynomial method (Section~\ref{sec:polynomial}), and the coordinates of $\PG(2,13)$.
+\end{remark}
+
+\begin{lemma}[Solutions of the standard equations]\label{lem:tsol}
+\emph{[proof in the paper]}
+Let $S$ be a cap-$4$ blocking set of $s$ points in a projective plane of order $q$. Then $t_1,t_2,t_3$ are determined
+by $s$ and $t_4$:
+\begin{align}
+  t_2&=3t_4-\bigl(s^2-(3q+4)s+3N\bigr),\label{eq:t2}\\
+  t_3&=\tfrac12\bigl(s^2-(2q+3)s+2N\bigr)-3t_4,\label{eq:t3}\\
+  t_1&=\tfrac12\bigl(s^2-(4q+5)s+6N\bigr)-t_4.\label{eq:t1}
+\end{align}
+For $q=13$ (so $3q+4=43$, $2q+3=29$, $4q+5=57$, $N=183$), the conditions $t_1,t_2,t_3\ge 0$ are equivalent to
+\begin{equation}\label{eq:t4window}
+  L(s)\ \le\ t_4\ \le\ U(s)\qquad(20\le s\le 37),
+\end{equation}
+where
+\[
+  L(s):=\Bigl\lceil \frac{s^2-43s+549}{3}\Bigr\rceil,\qquad U(s):=\Bigl\lfloor\frac{s^2-29s+366}{6}\Bigr\rfloor,
+\]
+and every integer $t_4$ in this range gives integers $t_1,t_2,t_3\ge0$. Moreover $L(s)\ge 29$ for all $s$, $L(20)=30$ and
+$L(37)=109$.
+\end{lemma}
+
+\begin{proof}
+With $t_i=0$ for $i\notin\{1,2,3,4\}$, Lemma~\ref{lem:std} is the linear system
+\[
+  t_1+t_2+t_3+t_4=N,\quad\ t_1+2t_2+3t_3+4t_4=(q+1)s,\quad\ 2t_2+6t_3+12t_4=s(s-1).
+\]
+Subtracting the first equation from the second gives $t_2+2t_3+3t_4=(q+1)s-N$, and halving the third gives
+$t_2+3t_3+6t_4=s(s-1)/2$. The difference of these two is $t_3+3t_4=s(s-1)/2-(q+1)s+N$, which is~\eqref{eq:t3}.
+Substituting back,
+\[
+  t_2=(q+1)s-N-3t_4-2t_3=(q+1)s-N-3t_4-s(s-1)+2(q+1)s-2N+6t_4,
+\]
+which simplifies to~\eqref{eq:t2}. Finally $t_1=N-t_2-t_3-t_4$; inserting~\eqref{eq:t2} and~\eqref{eq:t3},
+\[
+\begin{split}
+  t_1&=N+\bigl(s^2-(3q+4)s+3N\bigr)-\tfrac12\bigl(s^2-(2q+3)s+2N\bigr)-t_4\\
+     &=\tfrac12\bigl(s^2-(4q+5)s+6N\bigr)-t_4 .
+\end{split}
+\]
+Now let $q=13$. Then~\eqref{eq:t2} is $t_2=3t_4-(s^2-43s+549)$, so $t_2\ge0$ iff $t_4\ge(s^2-43s+549)/3$, i.e.\
+$t_4\ge L(s)$ for integer $t_4$. Equation~\eqref{eq:t3} is $t_3=(s^2-29s+366)/2-3t_4$, so $t_3\ge 0$ iff
+$t_4\le U(s)$. Equation~\eqref{eq:t1} is $t_1=(s^2-57s+1098)/2-t_4$. The quadratic $s^2-57s+1098$ takes its minimum
+over the integers at $s\in\{28,29\}$, where it equals $286$; hence $(s^2-57s+1098)/2\ge143$ for all integers $s$.
+On the other hand $U(s)\le U(37)=110$ for $20\le s\le37$ (the quadratic $s^2-29s+366$ is increasing for $s\ge15$),
+so $t_1\ge143-110>0$ whenever $t_4\le U(s)$: the condition $t_1\ge0$ is implied by the other two. Integrality: $s$
+and $s-29$, as well as $s$ and $s-57$, have opposite parities, so $s(s-29)$ and $s(s-57)$ are even, and with
+$366$ and $1098$ even the right sides of~\eqref{eq:t3} and~\eqref{eq:t1} are integers when $t_4$ is.
+
+The real quadratic $s^2-43s+549$ is minimal at $s=21.5$; at the integers $21$ and $22$ it equals $87$, so
+$L(s)\ge\lceil 87/3\rceil=29$ for every integer $s$. At $s=20$ it equals $89$, so $L(20)=30$, and at $s=37$ it
+equals $327$, so $L(37)=109$.
+\end{proof}
+
+\subsection{Minimal sets}\label{ssec:prelim-minimal}
+
+\begin{lemma}[Reduction to minimal sets]\label{lem:minimal}
+\emph{[proof in the paper]}
+Let $S$ be a cap-$C$ blocking set of a projective plane of order $q$, with $C\le q$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $S$ contains a minimal blocking set $S'$, and every such $S'$ is a cap-$C$ blocking set.
+\item Every point of a minimal blocking set lies on at least one tangent of it.
+\item $S$ contains no line; in particular every blocking subset of $S$ is nontrivial.
+\end{enumerate}
+Consequently $\Pi$ has a cap-$C$ blocking set if and only if it has a minimal one, and in that case every point
+$P$ of the minimal set satisfies $v_1(P)\ge1$.
+\end{lemma}
+
+\begin{proof}
+(a) The family of blocking sets contained in $S$ is finite and contains $S$, so it has a member $S'$ of least
+cardinality, and such an $S'$ is minimal. If $S'\subseteq S$ is any blocking set, then
+$1\le|\ell\cap S'|\le|\ell\cap S|\le C$ for every line $\ell$.
+(b) Let $B$ be a minimal blocking set and $P\in B$. The set $B\setminus\{P\}$ is not a blocking set, so some line
+$\ell$ misses $B\setminus\{P\}$. Since $B$ blocks $\ell$, $\ell\cap B=\{P\}$, i.e.\ $\ell$ is a tangent through $P$.
+(c) A line has $q+1>C$ points, so it is not contained in a set meeting every line in at most $C$ points.
+The final assertion combines (a), (b) and the fact that a cap-$C$ blocking set is in particular a blocking set.
+\end{proof}
+
+From now on, $S$ will usually be a \emph{minimal} cap-$4$ blocking set. Two classical lower bounds for nontrivial
+minimal blocking sets will be mentioned; only the first one is used, and it is reproved in this paper.
+
+\begin{theorem}[Blokhuis and Brouwer~\cite{BB86}]\label{thm:BB}
+\emph{[cited]}
+Every point of a minimal blocking set $B$ of $\PG(2,q)$ lies on at least $2q+1-|B|$ tangents of $B$.
+\end{theorem}
+
+We use Theorem~\ref{thm:BB} only for $q=13$, where it is reproved as part~(P1) of Lemma~\ref{lem:P} (for prime
+order $p$ and $|B|\ge p+1$), so the proof of Theorem~\ref{thm:main} does not depend on the citation. For a minimal
+cap-$4$ blocking set of $\PG(2,13)$ with $s$ points, together with Lemma~\ref{lem:minimal}(b) it gives
+\[
+  v_1(P)\ \ge\ \max(1,\,27-s)\qquad\text{for every }P\in S,
+\]
+which is stronger than minimality alone exactly when $s\le 25$.
+
+Blokhuis~\cite{Blo94} proved that a nontrivial blocking set of $\PG(2,p)$, $p$ an odd prime, has at least
+$3(p+1)/2$ points; for $p=13$ this gives $s\ge 21$. This theorem is \emph{not used} in this paper: the range
+$s\ge 23$ (and later $s\ge 24$) needed below is established independently in Theorems~\ref{thm:count13}
+and~\ref{thm:poly}.
+
+\subsection{The cases \texorpdfstring{$(k,s)$}{(k,s)}}\label{ssec:prelim-cases}
+
+Let $S$ be a minimal cap-$4$ blocking set. Every $4$-secant contains exactly $4$ points of $S$, so counting incident
+pairs (point of $S$, $4$-secant) in two ways gives
+\begin{equation}\label{eq:4t4}
+  4t_4=\sum_{P\in S}v_4(P).
+\end{equation}
+
+\begin{definition}[Cases]\label{def:case}
+A minimal cap-$4$ blocking set $S$ is \emph{in case $(k,s)$} if $|S|=s$ and $k=\max_{P\in S}v_4(P)$. We write the case
+$(k,s)$ also as $k$-$s$; for instance $7$-$22$ is the case $k=7$, $s=22$.
+\end{definition}
+
+Every minimal cap-$4$ blocking set is in exactly one case.
+
+\begin{proposition}[The $37$ cases of $\PG(2,13)$]\label{prop:cases37}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set of a projective plane of order $q$, in case $(k,s)$. Then
+\begin{equation}\label{eq:casebounds}
+  4t_4\le ks\qquad\text{and}\qquad 1+3k\ \le\ s\ \le\ 1+3k+2(q-k).
+\end{equation}
+For $q=13$ this leaves exactly the $37$ pairs $(k,s)$ of Table~\ref{tab:cases37}; in each of them
+\begin{equation}\label{eq:apriori}
+  L(s)\ \le\ t_4\ \le\ \min\bigl(\lfloor ks/4\rfloor,\ U(s)\bigr),
+\end{equation}
+with $L,U$ as in Lemma~\ref{lem:tsol}. In particular $20\le s\le 37$, $6\le k\le 12$ and $t_4\ge 29$.
+\end{proposition}
+
+\begin{proof}
+By~\eqref{eq:4t4} and $v_4(P)\le k$ for $P\in S$, $4t_4\le ks$. Choose $P\in S$ with $v_4(P)=k$. The $k$ four-secants
+through $P$ pairwise meet only in $P$, so they carry $3k$ distinct points of $S\setminus\{P\}$; thus $1+3k\le s$. The
+$q+1$ lines through $P$ partition $S\setminus\{P\}$. Among the $q+1-k$ lines through $P$ that are not $4$-secants,
+at least one is a tangent (Lemma~\ref{lem:minimal}(b)) and contributes no point of $S\setminus\{P\}$; each of the
+other $q-k$ lines is an $i$-secant with $i\le 3$ and contributes at most $2$ points. Hence
+$s\le 1+3k+2(q-k)$.
+
+Now let $q=13$. By Proposition~\ref{prop:quad}(b), $20\le s\le 37$. By Lemma~\ref{lem:tsol},
+$L(s)\le t_4\le U(s)$, and with $4t_4\le ks$ we obtain~\eqref{eq:apriori}. So $(k,s)$ is one of the pairs with
+$20\le s\le37$, $0\le k\le 14$ (in fact $1\le k\le 12$ by the two bounds below), satisfying the second part of~\eqref{eq:casebounds} and with nonempty
+range~\eqref{eq:apriori}. These pairs are found by evaluating the closed formulas; the result is Table~\ref{tab:cases37}.
+We spell out the two bounds on $k$. Lower bound: $k\ge 4t_4/s\ge 4L(s)/s$, which gives $k\ge 6$ for every $s$ in
+the range (the smallest value of $4L(s)/s$ is $4\cdot 31/24=5.16\ldots$, at $s=24$); for $s\ge 28$ it gives more,
+namely $k\ge 7$ ($s=28,29$), $k\ge8$ ($s=30,31$), $k\ge 9$ ($s=32,33$), $k\ge 10$ ($s=34$), $k\ge 11$ ($s=35,36$),
+$k\ge12$ ($s=37$). (The uniform bound $t_4\ge 29$ alone would not suffice for $k\ge 6$, since $4\cdot29/s<5$ for
+$s\ge 24$.) Upper bound: $1+3k\le s\le 37$ gives $k\le 12$.
+\end{proof}
+
+Neither inequality in~\eqref{eq:casebounds} is claimed to be sharp; for instance the upper bound on $s$ uses only one
+tangent through $P$, whereas Theorem~\ref{thm:BB} provides $\max(1,27-s)$ of them. The list of $37$ cases is a
+superset of the cases that could occur; the bound $s\le 1+3k+2(q-k)$, i.e.\ $k\ge s-27$ for $q=13$, is in fact never
+binding in Table~\ref{tab:cases37}, since there $k\ge 4L(s)/s$ is always stronger. The same list is printed by
+\path{src/gen_cube.py 13 --list}, which enumerates the nonnegative integer solutions of Lemma~\ref{lem:std} directly
+(without the closed formulas); its output is stored in \path{results/cases_q13_cap4.txt} (lines 1--37) and
+coincides with Table~\ref{tab:cases37}.
+
+\begin{table}[ht]
+\centering
+\caption{The $37$ cases $(k,s)$ for $\PG(2,13)$, with the a-priori range~\eqref{eq:apriori} of $t_4$. The columns
+$L(s)$ and $U(s)$ are the bounds of Lemma~\ref{lem:tsol}; an entry $k\colon[a,b]$ means that case $k$-$s$ has
+$a\le t_4\le b$. The fate of each case is in Appendix~\ref{app:cases}.}
+\label{tab:cases37}
+\begin{tabular}{rrrl}
+\toprule
+$s$ & $L(s)$ & $U(s)$ & cases $k\colon[\,t_4\text{ range}\,]$\\
+\midrule
+20 & 30 & 31 & $6\colon[30,30]$\\
+21 & 29 & 33 & $6\colon[29,31]$\\
+22 & 29 & 35 & $6\colon[29,33]$,\quad $7\colon[29,35]$\\
+23 & 30 & 38 & $6\colon[30,34]$,\quad $7\colon[30,38]$\\
+24 & 31 & 41 & $6\colon[31,36]$,\quad $7\colon[31,41]$\\
+25 & 33 & 44 & $6\colon[33,37]$,\quad $7\colon[33,43]$,\quad $8\colon[33,44]$\\
+26 & 36 & 48 & $6\colon[36,39]$,\quad $7\colon[36,45]$,\quad $8\colon[36,48]$\\
+27 & 39 & 52 & $6\colon[39,40]$,\quad $7\colon[39,47]$,\quad $8\colon[39,52]$\\
+28 & 43 & 56 & $7\colon[43,49]$,\quad $8\colon[43,56]$,\quad $9\colon[43,56]$\\
+29 & 48 & 61 & $7\colon[48,50]$,\quad $8\colon[48,58]$,\quad $9\colon[48,61]$\\
+30 & 53 & 66 & $8\colon[53,60]$,\quad $9\colon[53,66]$\\
+31 & 59 & 71 & $8\colon[59,62]$,\quad $9\colon[59,69]$,\quad $10\colon[59,71]$\\
+32 & 66 & 77 & $9\colon[66,72]$,\quad $10\colon[66,77]$\\
+33 & 73 & 83 & $9\colon[73,74]$,\quad $10\colon[73,82]$\\
+34 & 81 & 89 & $10\colon[81,85]$,\quad $11\colon[81,89]$\\
+35 & 90 & 96 & $11\colon[90,96]$\\
+36 & 99 & 103 & $11\colon[99,99]$\\
+37 & 109 & 110 & $12\colon[109,110]$\\
+\midrule
+\multicolumn{4}{l}{total: $37$ cases}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For example, in case $6$-$20$ the range is $[30,30]$ because $L(20)=30$ and $\lfloor 6\cdot20/4\rfloor=30$; in case
+$12$-$37$ it is $[109,110]$ because $U(37)=\lfloor 662/6\rfloor=110<\lfloor 12\cdot 37/4\rfloor=111$; and in case
+$11$-$36$ the single value $99=\lfloor 11\cdot36/4\rfloor=L(36)$ remains. The ranges of Table~\ref{tab:cases37} are
+narrowed in Section~\ref{sec:counting} (Theorem~\ref{thm:count13} and Proposition~\ref{prop:l2kills}).
+
+\subsection{Point types and line pairs}\label{ssec:prelim-pairs}
+
+\begin{lemma}[Pair equations]\label{lem:pairs}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set of $s$ points in a projective plane of order $q$, with $t_i$ and $v_i(P)$
+as in \S\ref{ssec:prelim-notation}; all indices $i,j$ range over $\{1,2,3,4\}$ and all sums over $P$ range over the
+$N$ points of the plane unless stated otherwise.
+\begin{enumerate}
+\item[\textup{(E0)}] For $P\in S$: $\sum_i v_i(P)=q+1$, $\sum_i (i-1)\,v_i(P)=s-1$ and $v_1(P)\ge1$.
+  For $P\notin S$: $\sum_i v_i(P)=q+1$ and $\sum_i i\,v_i(P)=s$.
+\item[\textup{(E1)}] $\sum_P v_i(P)=(q+1)\,t_i$ and $\sum_{P\in S}v_i(P)=i\,t_i$.
+\item[\textup{(E2)}] $\sum_P v_i(P)\,v_j(P)=t_it_j$ for $i\ne j$, and $\sum_P \binom{v_i(P)}{2}=\binom{t_i}{2}$.
+\item[\textup{(E3)}] For every line $\ell$ with $|\ell\cap S|=i$ and every $j$:
+  $\sum_{Q\in\ell}v_j(Q)=t_j+q\,[i=j]$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(E0) Every line through $P$ is an $i$-secant for exactly one $i\in\{1,2,3,4\}$, because $S$ is a cap-$4$ blocking
+set; this gives $\sum_iv_i(P)=q+1$. If $P\in S$, the $q+1$ lines through $P$ partition $S\setminus\{P\}$ (each point
+$Q\ne P$ of $S$ lies on exactly one line through $P$), and an $i$-secant through $P$ contains $i-1$ points of
+$S\setminus\{P\}$; hence $\sum_i(i-1)v_i(P)=s-1$. Moreover $v_1(P)\ge1$ by Lemma~\ref{lem:minimal}(b). If
+$P\notin S$, the lines through $P$ partition $S$ and an $i$-secant contains $i$ points of $S$, so
+$\sum_i i\,v_i(P)=s$.
+
+(E1) Count the incident pairs $(P,\ell)$ with $\ell$ an $i$-secant. Each of the $t_i$ such lines has $q+1$ points,
+so $\sum_P v_i(P)=(q+1)t_i$. Restricting to $P\in S$, each $i$-secant contributes $i$ pairs, so
+$\sum_{P\in S}v_i(P)=i\,t_i$.
+
+(E2) Let $i\ne j$. The left side $\sum_Pv_i(P)v_j(P)$ counts the triples $(P,\ell,m)$ with $\ell$ an $i$-secant, $m$ a
+$j$-secant and $P\in\ell\cap m$. Since $i\ne j$, the lines $\ell$ and $m$ are distinct, so they meet in exactly one
+point, and each of the $t_it_j$ pairs $(\ell,m)$ gives exactly one triple. Similarly $\sum_P\binom{v_i(P)}2$ counts
+pairs $(P,\{\ell,m\})$ with $\{\ell,m\}$ an unordered pair of distinct $i$-secants through $P$; each of the
+$\binom{t_i}{2}$ unordered pairs of distinct $i$-secants meets in exactly one point.
+
+(E3) Fix $\ell$ with $|\ell\cap S|=i$, and $j$. The sum $\sum_{Q\in\ell}v_j(Q)$ counts the pairs $(Q,m)$ with $Q\in\ell$,
+$m$ a $j$-secant and $Q\in m$. A $j$-secant $m\ne\ell$ meets $\ell$ in exactly one point and contributes $1$; there
+are $t_j-[i=j]$ of them. If $i=j$, the line $m=\ell$ contributes $q+1$ (one for each of its points). The total is
+$t_j-[i=j]+(q+1)[i=j]=t_j+q\,[i=j]$.
+\end{proof}
+
+Summing (E3) over the $t_i$ lines $\ell$ of type $i$ gives $\sum_Pv_i(P)v_j(P)=t_i\,(t_j+q[i=j])$; for $i\ne j$ this
+is the first part of (E2), and for $i=j$, combined with (E1), it is the second part, since
+$\sum_P v_i(P)^2-\sum_Pv_i(P)=t_i^2+qt_i-(q+1)t_i=t_i(t_i-1)$. So (E2) is the sum of (E3) over the lines of a
+given type; (E3) itself is used for individual lines (for instance in the proof by hand for case $7$-$22$ in
+Section~\ref{sec:counting}). In a fixed case $(k,s)$ we have, in addition, $v_4(P)\le k$ for every $P\in S$, with
+equality for at least one $P$.
+
+The relations (E0)--(E2) are linear in the numbers $x_\tau$ of points of each type $\tau$: the left sides are sums
+over points of functions of $\tau(P)$. This is the observation behind the linear systems and Farkas certificates of
+Section~\ref{sec:counting}. The identities are classical: they are the standard equations of~\cite{Hir}, Ch.~12,
+applied dually and to pairs of lines; what we use from them is their combination with the case structure of
+Definition~\ref{def:case}.
+
+\subsection{Coordinates and collineations}\label{ssec:prelim-coord}
+
+From now on $\Pi=\PG(2,q)$ with $q=p$ prime (we need $p=13$, and $p=11,17,19$ for side results). Points are the
+one-dimensional subspaces of $\F_p^3$, written $(x,y,z)$ in homogeneous coordinates (a nonzero vector up to a nonzero
+scalar), and lines are the two-dimensional subspaces, written $\{ax+by+cz=0\}$ with $(a,b,c)\ne 0$ up to a scalar.
+The group $\mathrm{GL}(3,p)$ acts on points by $v\mapsto gv$, and the induced group $\PGL(3,p)=\mathrm{GL}(3,p)/\F_p^{*}$
+acts on $\PG(2,p)$ by collineations. By the fundamental theorem of projective geometry, the full collineation group of
+$\PG(2,q)$ is $\mathrm{P\Gamma L}(3,q)=\PGL(3,q)\rtimes\mathrm{Aut}(\F_q)$. For $q=p$ prime the field $\F_p$ has no
+nontrivial automorphism, so
+\[
+  \mathrm{P\Gamma L}(3,p)=\PGL(3,p),\qquad |\PGL(3,p)|=p^3(p^3-1)(p^2-1);
+\]
+for $p=13$ this order is $810{,}534{,}816$. A collineation maps cap-$4$ blocking sets to cap-$4$ blocking sets,
+preserves minimality and maps $i$-secants to $i$-secants, so it preserves the case $(k,s)$, the vector $t$ and the
+type of each point (types are transported along with the points).
+
+\begin{lemma}[Flag-transitivity]\label{lem:flag}
+\emph{[proof in the paper]}
+$\PGL(3,p)$ acts transitively on the flags (incident point--line pairs) of $\PG(2,p)$. In particular, for every
+flag $(P,\ell)$ there is $g\in\PGL(3,p)$ with $g(P)=(0,0,1)$ and $g(\ell)=\{x=0\}$. The stabiliser of a flag has
+order $p^3(p-1)^2$ (for $p=13$: $316{,}368$).
+\end{lemma}
+
+\begin{proof}
+Let $(P,\ell)$ be a flag. Choose a vector $e_3'$ spanning $P$, a vector $e_2'$ such that $\langle e_2',e_3'\rangle$ is
+the two-dimensional subspace $\ell$, and a vector $e_1'\notin\ell$. Then $(e_1',e_2',e_3')$ is a basis of $\F_p^3$, and
+the matrix $h$ with columns $e_1',e_2',e_3'$ is invertible and maps $(0,0,1)$ to $P$ and the subspace
+$\langle(0,1,0),(0,0,1)\rangle=\{x=0\}$ to $\ell$. Then $g=h^{-1}$ is as required, and composing such maps shows
+that any flag can be mapped to any other. The number of flags is $N(p+1)$, so by the orbit--stabiliser theorem the
+stabiliser of a flag has order $|\PGL(3,p)|/(N(p+1))=p^3(p^3-1)(p^2-1)/\bigl((p^2+p+1)(p+1)\bigr)=p^3(p-1)^2$. For
+$p=13$: $810{,}534{,}816/2{,}562=316{,}368=13^3\cdot 12^2$.
+\end{proof}
+
+Lemma~\ref{lem:flag} is the first step of the normalisation used by all encodings: for a minimal cap-$4$ blocking set
+in case $(k,s)$ we may choose a point $P_0\in S$ with $v_4(P_0)=k$ and a tangent $L_0$ through $P_0$
+(Lemma~\ref{lem:minimal}(b)), and assume $P_0=(0,0,1)$ and $L_0=\{x=0\}$. The lines through $P_0$ other than $L_0$
+are then the $p$ lines $\{y=\mu x\}$, $\mu\in\F_p$, and $\mu$ is called the \emph{pencil coordinate} of such a line.
+The further normalisation steps, which use the stabiliser of the flag $(P_0,L_0)$, are given with the encodings
+in Section~\ref{sec:encodings}.

@@ -1,0 +1,482 @@
+% sec_05_symmetry.tex -- No cap-4 blocking set of PG(2,13) has a nontrivial collineation
+\section{No cap-4 blocking set of \texorpdfstring{$\PG(2,13)$}{PG(2,13)} has a nontrivial collineation}\label{sec:symmetry}
+
+In this section $q=13$, $\Pi=\PG(2,13)$ with its $183$ points and $183$ lines, and $G=\PGL(3,13)=\mathrm{P\Gamma L}(3,13)$
+(Section~\ref{ssec:prelim-coord}). For $g\in G$ and a point set $S$ we say that $S$ is \emph{$g$-invariant} if
+$g(S)=S$. The stabiliser of $S$ is $G_S=\{g\in G: g(S)=S\}$.
+
+\begin{theorem}[No symmetric cap-$4$ blocking set]\label{thm:sym}
+\emph{[DRAT-verified solver run $+$ proof in the paper]}
+If $S$ is a cap-$4$ blocking set of $\PG(2,13)$, then its stabiliser in $\PGL(3,13)=\mathrm{P\Gamma L}(3,13)$ is
+trivial.
+\end{theorem}
+
+The theorem concerns all cap-$4$ blocking sets, minimal or not. Theorem~\ref{thm:main} shows that there are none, so
+Theorem~\ref{thm:sym} is vacuous once Theorem~\ref{thm:main} is known. Its proof, however, is independent of the case
+analysis of Sections~\ref{sec:counting}--\ref{sec:cases}, and conversely \emph{none of the case refutations of
+Section~\ref{sec:cases}, and no step of the proof of Theorem~\ref{thm:main}, uses Theorem~\ref{thm:sym}}. We include
+it as a structural statement with a short, separately checkable proof: it says that a cap-$4$ blocking set of
+$\PG(2,13)$, if one existed, could not be found by any orbit construction.
+
+The proof has five written ingredients and one computational ingredient: the reduction to subgroups of prime order
+(Lemma~\ref{lem:sym-reduce}), the list of these subgroups up to conjugacy (Lemma~\ref{lem:sym-classes}), the exactness
+of the orbit formulas (Lemma~\ref{lem:sym-orbitcnf}), the soundness of the symmetry-breaking clauses
+(Lemma~\ref{lem:sym-lex}), and the coverage of the case split for the involutions
+(Lemma~\ref{lem:sym-invsplit}); and the unsatisfiability of $7+18=25$ CNF formulas, each with a DRAT proof accepted by
+\texttt{drat-trim}. The files are in \path{results/q13_symmetric/} of~\cite{repo}.
+
+\subsection{Reduction to subgroups of prime order}
+
+\begin{lemma}[Reduction]\label{lem:sym-reduce}
+\emph{[proof in the paper]}
+Let $\mathcal{R}$ be a set of subgroups of $G$ of prime order that contains a conjugate of every subgroup of $G$ of
+prime order. If for every $R\in\mathcal{R}$ no $R$-invariant cap-$4$ blocking set exists, then every cap-$4$ blocking
+set of $\Pi$ has trivial stabiliser.
+\end{lemma}
+
+\begin{proof}
+Let $S$ be a cap-$4$ blocking set with $G_S\ne1$. By Cauchy's theorem the finite group $G_S$ has an element $g$ of
+prime order $r$, and $S$ is invariant under $\langle g\rangle$. Choose $R\in\mathcal{R}$ and $h\in G$ with
+$h\langle g\rangle h^{-1}=R$. A collineation maps cap-$4$ blocking sets to cap-$4$ blocking sets, since it maps lines
+to lines and preserves the sizes of intersections; so $h(S)$ is a cap-$4$ blocking set, and for $x=hg^jh^{-1}\in R$
+we have $x(h(S))=h(g^j(S))=h(S)$. Thus $h(S)$ is $R$-invariant, a contradiction.
+\end{proof}
+
+\subsection{The subgroups of prime order of \texorpdfstring{$\PGL(3,13)$}{PGL(3,13)}}
+
+We have $|\PGL(3,13)|=13^3(13^3-1)(13^2-1)=2197\cdot2196\cdot168=810{,}534{,}816=2^5\cdot3^3\cdot7\cdot13^3\cdot61$,
+so by Lagrange's theorem an element of prime order $r$ has $r\in\{2,3,7,13,61\}$. For $A\in\mathrm{GL}(3,13)$ we write
+$[A]$ for its image in $G$; $[A]=[A']$ if and only if $A'=\mu A$ with $\mu\in\F_{13}^{*}$, and $[A]$ is conjugate
+to $[A']$ in $G$ if and only if $A'$ is similar to $\mu A$ for some $\mu\in\F_{13}^*$. We write $\omega=3$, a
+primitive cube root of unity in $\F_{13}$ ($3^3=27\equiv1$), and $\mathrm{comp}(f)$ for the companion matrix of a
+monic polynomial $f$. The cubes of $\F_{13}^*$ are $\{1,5,8,12\}$.
+
+\begin{lemma}[Eight classes]\label{lem:sym-classes}
+\emph{[proof in the paper]}
+Up to conjugacy, $\PGL(3,13)$ has exactly eight subgroups of prime order. Representatives $\langle[A_n]\rangle$,
+$n=0,\dots,7$, are given in Table~\ref{tab:sym-classes}:
+\begin{enumerate}[label=\textup{(\arabic*)},start=0,leftmargin=2.2em]
+\item order $2$: the homologies (centre $c$, axis $a$, eigenvalue ratio $-1$);
+\item order $3$: $[\mathrm{diag}(1,\omega,\omega^2)]$, which fixes the three vertices of a triangle;
+\item order $3$: the subgroup of order $3$ of a Singer cycle, $[\mathrm{comp}(x^3-\lambda)]$ with $\lambda$ a
+  non-cube; it has no fixed point;
+\item order $3$: the homologies $[\mathrm{diag}(1,1,\omega)]$;
+\item order $7$: $[B]$ with eigenvalues $1,\zeta,\zeta^{-1}$, $\zeta\in\F_{169}$ a primitive $7$th root of unity;
+\item order $13$: the elations;
+\item order $13$: the regular unipotent elements (one Jordan block of size $3$);
+\item order $61$: the subgroup of order $61$ of a Singer cycle.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $g=[A]$ have prime order $r$, so $A$ is not scalar and $A^r=\lambda I$ for some $\lambda\in\F_{13}^*$. We use that
+a $3\times3$ matrix over a field is determined up to similarity by its characteristic and minimal polynomials, and
+that a matrix whose minimal polynomial has distinct roots in an extension field is determined up to similarity by its
+characteristic polynomial.
+
+\emph{$r=13$.} Since $x\mapsto x^{13}$ is the identity on $\F_{13}$, $(\lambda^{-1}A)^{13}=\lambda^{-13}\lambda
+I=I$. Replacing $A$ by $B=\lambda^{-1}A$ we get $B^{13}=I$, hence $(B-I)^{13}=B^{13}-I=0$ in characteristic $13$:
+$B\ne I$ is unipotent. Its Jordan form is $J_2\oplus J_1$ or $J_3$, and for $13\nmid j$ the power $B^j$ is unipotent
+with the same Jordan form ($\ker(B^j-I)=\ker(B-I)$, because $B^j-I=(B-I)(I+B+\dots+B^{j-1})$ and the second
+factor is $jI$ plus a nilpotent matrix, hence invertible). So every subgroup of order $13$ is generated by a unipotent
+matrix, and two such subgroups are conjugate if and only if their generators have the same Jordan form: two classes.
+For $J_2\oplus J_1$ the fixed points form the line $\mathbb{P}(\ker(B-I))$ (the axis) and $[B]$ is an elation (class
+$5$); for $J_3$ the only fixed point is $\mathbb{P}(\ker(B-I))$ (class $6$).
+
+\emph{$r\ne13$.} Then $x^r-\lambda$ has distinct roots in $\overline{\F}_{13}$, so $A$ is diagonalisable over
+$\overline{\F}_{13}$.
+
+\emph{$r=2$.} If $\lambda$ is not a square, $x^2-\lambda$ is irreducible over $\F_{13}$; the minimal polynomial of $A$
+divides it and is not linear, so it equals $x^2-\lambda$, and the characteristic polynomial, of degree $3$, would be a
+power of $x^2-\lambda$: impossible. So $\lambda=\mu^2$, and $B=\mu^{-1}A$ satisfies $B^2=I$, $B\ne\pm I$; its
+eigenvalues are $\pm1$, and up to the sign $B\sim\mathrm{diag}(-1,1,1)$. Hence all elements of order $2$ are
+conjugate (class $0$): homologies with centre the $(-1)$-eigenvector and axis the $(+1)$-eigenplane.
+
+\emph{$r=3$.} Since $3\mid12$, $\F_{13}$ contains the cube roots of unity $1,\omega,\omega^2$. If $\lambda$ is a cube,
+$\lambda=\mu^3$, then $B=\mu^{-1}A$ satisfies $B^3=I$ and is diagonalisable over $\F_{13}$ with eigenvalues
+$\omega^{a_1},\omega^{a_2},\omega^{a_3}$, not all equal. Multiplying $B$ by a cube root of unity shifts all $a_i$ by
+the same amount, and conjugation permutes them. Up to these operations, the exponent multiset is $\{0,0,1\}$,
+$\{0,0,2\}$ or $\{0,1,2\}$. The first two are the elements $[\mathrm{diag}(1,1,\omega)]$ and
+$[\mathrm{diag}(1,1,\omega^2)]=[\mathrm{diag}(1,1,\omega)]^2$, which generate the same subgroups, so the homologies of
+order $3$ form one class of subgroups (class $3$); the third is $[\mathrm{diag}(1,\omega,\omega^2)]$ (class $1$). If
+$\lambda$ is not a cube, then $x^3-\lambda$ has no root in $\F_{13}$, so (being of degree $3$) it is irreducible; it is
+the minimal and characteristic polynomial of $A$, so $A\sim\mathrm{comp}(x^3-\lambda)$. Scaling $A$ by $\mu$
+multiplies $\lambda$ by the cube $\mu^3$, so in $G$ there are exactly two such elements up to conjugacy, one for each
+of the two non-trivial cosets of the cubes; $A^2$ has $A^6=\lambda^2I$ with $\lambda^2$ in the other coset. So both
+lie in one subgroup up to conjugacy: one class (class $2$). Such an element has no eigenvector over $\F_{13}$, hence
+no fixed point. It lies in a Singer cycle, since $\F_{13}[A]\cong\F_{13^3}$.
+
+\emph{$r=7$ and $r=61$.} Since $\gcd(r,12)=1$, every $\lambda\in\F_{13}^*$ is an $r$-th power, $\lambda=\mu^r$ with
+$\mu$ unique, and $B=\mu^{-1}A$ is the unique scalar multiple of $A$ with $B^r=I$; $B\ne I$. The eigenvalues of $B$
+are $r$-th roots of unity, and their multiset is stable under the Frobenius $\eta\mapsto\eta^{13}$, because the
+characteristic polynomial has coefficients in $\F_{13}$.
+For $r=7$: $13\equiv-1\pmod 7$, so the primitive $7$th roots of unity lie in $\F_{169}\setminus\F_{13}$ and
+Frobenius maps $\zeta\mapsto\zeta^{-1}$; the only $7$th root of unity in $\F_{13}$ is $1$. A Frobenius-stable multiset
+of size $3$ that is not $\{1,1,1\}$ is therefore $\{1,\zeta,\zeta^{-1}\}$, with three possible pairs
+$\{\zeta^{\pm1}\},\{\zeta^{\pm2}\},\{\zeta^{\pm3}\}$ for a fixed primitive $\zeta$. The eigenvalues are distinct, so
+the characteristic polynomial determines the similarity class; $B^2$ and $B^3$ realise the other two pairs. Hence all
+subgroups of order $7$ are conjugate (class $4$); the only fixed point is the eigenvector for $1$.
+For $r=61$: $61\nmid12$ and $61\nmid168=13^2-1$, so no nontrivial $61$st root of unity lies in $\F_{169}$, while
+$13^3-1=2196=36\cdot61$. An eigenvalue $\eta\ne1$ therefore has Frobenius orbit $\{\eta,\eta^{13},\eta^{169}\}$ of
+size $3$, which is the whole spectrum; the characteristic polynomial is irreducible and determines the class. If
+$B'$ is another such matrix with eigenvalue $\eta'$, then $\eta'=\eta^j$ for some $j$ (both are primitive $61$st roots
+of unity in the cyclic group $\F_{13^3}^*$), so $B'\sim B^j$ and $\langle[B']\rangle$ is conjugate to
+$\langle[B]\rangle$: one class (class $7$), without fixed points.
+
+Altogether there are $1+3+1+2+1=8$ classes of subgroups of prime order.
+\end{proof}
+
+The fixed points of each class are read off from the proof: $15$ for classes $0$ and $3$ (centre and the $14$ points of
+the axis), $3$ for class $1$, none for classes $2$ and $7$, one for classes $4$ and $6$, $14$ for class $5$ (the axis).
+Every other point lies in an orbit of size $r$, which gives the orbit counts of Table~\ref{tab:sym-classes}.
+
+\paragraph{Program check of the classification.} The program \path{results/q13_symmetric/classes.py} enumerates all
+rational canonical forms of $\mathrm{GL}(3,q)$ (companion matrices of cubics with nonzero constant term,
+$\mathrm{diag}(a)\oplus\mathrm{comp}((x-a)(x-b))$, and scalars), computes each centraliser order by brute force, and
+checks the class equation $\sum_A|\mathrm{GL}(3,q)|/|C_{\mathrm{GL}}(A)|=|\mathrm{GL}(3,q)|$; for $q=13$ the sum is
+$9{,}726{,}417{,}792=|\mathrm{GL}(3,13)|$ (\path{classes_q13.json}, \texttt{class\_sum\_ok}), and the same holds for
+$q=5,7,11,17$. It keeps one representative per class of cyclic subgroups of prime order and obtains the eight classes
+of Table~\ref{tab:sym-classes}. For $q=5$ the numbers of elements of each prime order in $\PGL(3,5)$, counted over
+all $5^9$ matrices, agree with the class-equation counts (\path{classes_q5.json}, \texttt{bruteforce\_agrees}). For
+$q=13$ the program gives $30{,}927$ elements of order $2$, $4{,}890{,}860$ of order $3$, $14{,}473{,}836$ of order $7$,
+$4{,}826{,}808$ of order $13$ and $88{,}583{,}040$ of order $61$. These numbers also follow from the proof above: the
+involutions are determined by centre and axis, $183\cdot169=30{,}927$; of order $3$ there are $2\cdot30{,}927$
+homologies, $|G|/432$ elements of type $\mathrm{diag}(1,\omega,\omega^2)$ (two per triangle, $938{,}119$ triangles),
+and $2|G|/549$ of Singer type (the centraliser in $G$ of such an element has order $3\cdot183$, because $A\sim\omega A$),
+in total $61{,}854+1{,}876{,}238+2{,}952{,}768=4{,}890{,}860$; of order $7$ there are three classes of size
+$|G|/168$; of order $13$ there are $13^6-1$ elements (Steinberg's count of unipotent matrices, minus the identity);
+of order $61$ there are $20$ classes of size $|G|/183$, i.e.\ $88{,}583{,}040$. The check is a test; the proof of
+Lemma~\ref{lem:sym-classes} is the written one.
+
+\begin{table}[ht]
+\centering
+\caption{The eight classes of subgroups of prime order of $\PGL(3,13)$ and the orbit formulas
+(\texttt{results/q13\_symmetric/run\_q13\_c4\_lex.jsonl} and \texttt{split\_q13\_g00.jsonl}). ``Orbits'' gives the number of
+$\langle g\rangle$-orbits on points, with sizes and multiplicities; the number of orbits on lines is the same in every
+row, as it must be by Brauer's permutation lemma. $|N|$ is the order of the normaliser $N_G(\langle g\rangle)$. ``Clauses'' counts the formula of
+Section~\ref{ssec:sym-orbit}, including the lex-leader clauses. All formulas were solved by CaDiCaL~3.1.0 and the DRAT
+proofs accepted by \texttt{drat-trim} (\texttt{s VERIFIED}).}
+\label{tab:sym-classes}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}rrllrrrl@{}}
+\toprule
+$n$ & $r$ & $A_n$ (rational canonical form) & kind & orbits & $|N|$ & clauses & CNF sha256 (prefix)\\
+\midrule
+$0$ & $2$  & $\mathrm{diag}(1)\oplus\mathrm{comp}(x^2-1)$     & homology            & $99$ ($1^{15}2^{84}$) & $26{,}208$  & \multicolumn{2}{l}{$18$ cases, Table~\ref{tab:sym-inv}}\\
+$1$ & $3$  & $\mathrm{comp}(x^3+1)$                          & $\mathrm{diag}(1,\omega,\omega^2)$ & $63$ ($1^{3}3^{60}$) & $864$ & $127{,}115$ & \texttt{e203af7c5c189490}\\
+$2$ & $3$  & $\mathrm{comp}(x^3+2)$                          & Singer, order $3$   & $61$ ($3^{61}$)       & $549$       & $116{,}200$ & \texttt{67bd018885ecd787}\\
+$3$ & $3$  & $\mathrm{diag}(1)\oplus\mathrm{comp}((x-1)(x-3))$ & homology          & $71$ ($1^{15}3^{56}$) & $26{,}208$  & $175{,}897$ & \texttt{00a73b250b2e12f7}\\
+$4$ & $7$  & $\mathrm{comp}(x^3+3x^2+x+1)$                   & $7\mid q+1$         & $27$ ($1^{1}7^{26}$)  & $336$       & $31{,}896$  & \texttt{febcb9d8ed30cacb}\\
+$5$ & $13$ & $\mathrm{diag}(1)\oplus\mathrm{comp}((x-1)^2)$  & elation             & $27$ ($1^{14}13^{13}$)& $316{,}368$ & $49{,}986$  & \texttt{576a34e5057f9cec}\\
+$6$ & $13$ & $\mathrm{comp}((x-10)^3)$                       & regular unipotent   & $15$ ($1^{1}13^{14}$) & $2{,}028$   & $13{,}782$  & \texttt{6d44e42707b05a91}\\
+$7$ & $61$ & $\mathrm{comp}(x^3+4x^2+1)$                     & Singer, order $61$  & $3$ ($61^{3}$)        & $549$       & $1{,}919$   & \texttt{45d6d6ea1dfc8a1a}\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+The representatives of Table~\ref{tab:sym-classes} are those of \path{classes_q13.json}; they are scalar multiples of
+the normal forms used in the proof. For instance $A_1=\mathrm{comp}(x^3+1)$ has the eigenvalues $-1,-3,-9$, i.e.\
+$-\mathrm{diag}(1,\omega,\omega^2)$ up to conjugacy; $A_2=\mathrm{comp}(x^3-11)$ with $11$ a non-cube; $A_4$ has the
+eigenvalue $4$ in $\F_{13}$, and $4^{-1}A_4$ has order $7$; $A_6=\mathrm{comp}((x-10)^3)$ is $10$ times a regular
+unipotent matrix. The normaliser orders agree with the structure: $|\mathrm{GL}(2,13)|=26{,}208$ for the homologies
+(their normaliser is the stabiliser of centre and axis), $13^3\cdot12^2=316{,}368$ for the elation (stabiliser of the
+flag formed by centre and axis), $3\cdot183=549$ for the Singer subgroups, and $2\cdot168=336$ for class $4$.
+
+\subsection{Orbit formulas}\label{ssec:sym-orbit}
+
+Fix a subgroup $R=\langle g\rangle$ of prime order. Let $O_1,\dots,O_m$ be the $R$-orbits on points, in the order in
+which the generator lists them, and choose one line $L_1,\dots,L_{m'}$ in each $R$-orbit of lines. For a line $L$ put
+$w_i(L)=|O_i\cap L|$.
+
+\begin{definition}[Orbit formula]\label{def:sym-orbitcnf}
+The \emph{orbit formula} $\Phi_R$ has the variables $x_1,\dots,x_m$ and, for each $j\le m'$, the clauses
+\begin{itemize}
+\item $\bigvee_{i:\,w_i(L_j)>0}x_i$ \quad(``at least one point on $L_j$''), and
+\item $\bigvee_{i\in T}\neg x_i$ for every inclusion-minimal set $T\subseteq\{1,\dots,m\}$ with
+  $\sum_{i\in T}w_i(L_j)\ge5$ \quad(``at most four points on $L_j$'').
+\end{itemize}
+An assignment $x\in\{0,1\}^m$ corresponds to the $R$-invariant set $S_x=\bigcup_{x_i=1}O_i$.
+\end{definition}
+
+\begin{lemma}[Exactness of the orbit formula]\label{lem:sym-orbitcnf}
+\emph{[proof in the paper]}
+The map $x\mapsto S_x$ is a bijection from the models of $\Phi_R$ onto the $R$-invariant cap-$4$ blocking sets of
+$\Pi$.
+\end{lemma}
+
+\begin{proof}
+Every $R$-invariant set is a union of $R$-orbits, so $x\mapsto S_x$ is a bijection from $\{0,1\}^m$ onto the
+$R$-invariant sets. For any line $L$, $|S_x\cap L|=\sum_i w_i(L)x_i$. The first clause of $L_j$ holds if and only if
+this sum is at least $1$. Since the weights are positive, the true variables have total weight at least $5$ on $L_j$
+if and only if they contain an inclusion-minimal set $T$ of weight at least $5$; so the second family holds if and
+only if the sum is at most $4$. Finally, if $S$ is $R$-invariant and $L'=g^j(L)$, then
+$|S\cap L'|=|g^j(S)\cap g^j(L)|=|S\cap L|$; so $1\le|S\cap L|\le4$ for all lines if and only if it holds for
+$L_1,\dots,L_{m'}$.
+\end{proof}
+
+Hence, by Lemmas~\ref{lem:sym-reduce} and~\ref{lem:sym-classes}, Theorem~\ref{thm:sym} is equivalent to the
+unsatisfiability of the eight formulas $\Phi_{R_n}$, $R_n=\langle[A_n]\rangle$. The orbit formulas have no auxiliary
+variables. They are written by \path{results/q13_symmetric/orbsat.py}.
+
+\subsection{Symmetry breaking by lex-leader clauses}
+
+For $x\in\{0,1\}^m$ and a permutation $\sigma$ of $\{1,\dots,m\}$ write $x\circ\sigma$ for the assignment
+$i\mapsto x_{\sigma(i)}$. We order $\{0,1\}^m$ lexicographically: $x<_{\mathrm{lex}}y$ if at the first index where they
+differ $x$ has $0$ and $y$ has $1$.
+
+\begin{lemma}[Lex-leader clauses]\label{lem:sym-lex}
+\emph{[proof in the paper]}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let $\mathcal{M}\subseteq\{0,1\}^m$ and let $H$ be a group of permutations of $\{1,\dots,m\}$ such that
+  $x\circ\sigma\in\mathcal{M}$ for all $x\in\mathcal{M}$, $\sigma\in H$. Let $\Sigma\subseteq H$ be any subset. If
+  $\mathcal{M}\ne\emptyset$, then some $x\in\mathcal{M}$ satisfies $x\le_{\mathrm{lex}}x\circ\sigma$ for all
+  $\sigma\in\Sigma$.
+\item For a permutation $\sigma$ let $i_1<\dots<i_k$ be the indices with $\sigma(i)\ne i$, and let
+  $e_0,\dots,e_k$ be new variables. The clauses
+  \[
+    e_0,\qquad
+    \neg e_{t-1}\vee\neg x_{i_t}\vee x_{\sigma(i_t)},\qquad
+    \neg e_{t-1}\vee\neg x_{i_t}\vee e_t,\qquad
+    \neg e_{t-1}\vee x_{\sigma(i_t)}\vee e_t\qquad(1\le t\le k)
+  \]
+  are satisfiable by some values of $e_0,\dots,e_k$ if and only if $x\le_{\mathrm{lex}}x\circ\sigma$.
+\item Let $R=\langle g\rangle$, $N=N_G(R)$, and for $h\in N$ let $\sigma_h$ be the permutation with
+  $h(O_i)=O_{\sigma_h(i)}$. Then $H=\{\sigma_h:h\in N\}$ is a group, and the set of models of $\Phi_R$ is closed under
+  $x\mapsto x\circ\sigma$ for $\sigma\in H$. Consequently, for every subset $\Sigma\subseteq H$, the formula $\Phi_R$
+  together with the clauses of (b) for all $\sigma\in\Sigma$ (with fresh auxiliary variables for each $\sigma$) is
+  satisfiable if and only if $\Phi_R$ is.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Take $y\in\mathcal{M}$ and let $x$ be the lexicographically least element of $\{y\circ\tau:\tau\in H\}$, a subset
+of $\mathcal{M}$. For $\sigma\in\Sigma$ write $x=y\circ\tau$; then $x\circ\sigma=y\circ(\tau\circ\sigma)$ with
+$\tau\circ\sigma\in H$, so $x\le_{\mathrm{lex}}x\circ\sigma$ by the choice of $x$.
+
+(b) Put $y=x\circ\sigma$; at indices $i$ with $\sigma(i)=i$ we have $x_i=y_i$, so $x\le_{\mathrm{lex}}y$ depends only on
+the indices $i_1,\dots,i_k$ in this order. If $x\le_{\mathrm{lex}}y$, set $e_t$ true if and only if $x_{i_s}=y_{i_s}$
+for all $s\le t$ ($e_0$ true). When $e_{t-1}$ is false the three clauses for $t$ hold. When $e_{t-1}$ is true, the
+first difference (if any) is at an index $\ge i_t$, so $x_{i_t}\le y_{i_t}$ and the first clause holds; if $x_{i_t}=1$
+then $y_{i_t}=1$, so $e_t$ is true and the second holds; if $y_{i_t}=0$ then $x_{i_t}=0$, so $e_t$ is true and the
+third holds. Conversely, suppose the clauses hold. By induction on $t$, as long as $x$ and $y$ agree at
+$i_1,\dots,i_{t-1}$, $e_{t-1}$ is true ($e_0$ is a unit; if $x_{i_t}=y_{i_t}=1$ the second clause forces $e_t$, and if
+$x_{i_t}=y_{i_t}=0$ the third does). At the first index $i_t$ where they differ, $e_{t-1}$ is true and the first
+clause gives $x_{i_t}=0$, $y_{i_t}=1$. So $x\le_{\mathrm{lex}}y$.
+
+(c) Since $h\in N$ maps $R$-orbits to $R$-orbits ($h(R\cdot P)=hRh^{-1}\cdot h(P)=R\cdot h(P)$), $\sigma_h$ is a
+well-defined permutation, and $\sigma_{hh'}=\sigma_h\circ\sigma_{h'}$, so $H$ is the image of a homomorphism, hence a
+group. If $x$ is a model, then $x\circ\sigma_h$ corresponds to
+$\bigcup\{O_i:h(O_i)\subseteq S_x\}=h^{-1}(S_x)$. This set is a cap-$4$ blocking set, and it is $R$-invariant because
+$h^{-1}gh\in R$ generates $R$ and $(h^{-1}gh)(h^{-1}(S_x))=h^{-1}(S_x)$. By Lemma~\ref{lem:sym-orbitcnf},
+$x\circ\sigma_h$ is a model. Now apply (a) with $\mathcal{M}$ the set of models, and (b).
+\end{proof}
+
+For classes $1$--$7$ the formulas of Table~\ref{tab:sym-classes} consist of $\Phi_{R_n}$ and the clauses of (b) for the
+permutations $\sigma_h$ of a sample of $\min(300,|N|)$ elements $h\in N$, drawn by a seeded pseudo-random generator
+(\path{orbsat.py}, option \texttt{--lex 300}). The program computes $N$ exactly, by solving the linear systems
+$XA=\mu A^kX$ for all $\mu\in\F_{13}^*$, $1\le k<r$, and asserts for each sampled $h$ that it permutes the orbits. By
+Lemma~\ref{lem:sym-lex}(c) the choice of the sample is irrelevant for soundness.
+
+\subsection{The involutions: a case split by the fixed points}
+
+For class $0$ the formula has $99$ orbit variables, and the unsplit formula with lex-leader clauses was not solved in
+the time we allowed (about $11$ minutes) [estimate]. We split it by the intersection of $S$ with the fixed points.
+Let $g=[A_0]$, $A_0=\mathrm{diag}(1)\oplus\mathrm{comp}(x^2-1)$, the map $(x,y,z)\mapsto(x,z,y)$. Its centre is
+$c=(0,1,-1)$ and its axis is the line $a=\{y=z\}$, whose points we parametrise by $(0,1,1)\leftrightarrow\infty$ and
+$(1,t,t)\leftrightarrow t\in\F_{13}$. The fixed points are $F=\{c\}\cup a$, $|F|=15$; let $N=N_G(\langle g\rangle)$.
+
+\begin{lemma}[Coverage of the involution split]\label{lem:sym-invsplit}
+\emph{[proof in the paper]}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item With respect to a basis whose first vector spans $c$ and whose other two vectors span the plane of $a$, the
+  group $N$ consists of the classes $[\mathrm{diag}(\alpha,B)]$ with $\alpha\in\F_{13}^*$ and
+  $B\in\mathrm{GL}(2,13)$. It has order $26{,}208$, fixes $c$, and induces on $a$ the full group $\PGL(2,13)$.
+\item If $S$ is a $g$-invariant cap-$4$ blocking set and $U'=S\cap F$, then $1\le|U'\cap a|\le4$; in particular
+  $|U'|\le5$.
+\item The $N$-orbits on the subsets $U'\subseteq F$ with $1\le|U'\cap a|\le4$ are the twelve orbits of the sets
+  $U=U_a$ and $U=\{c\}\cup U_a$, where $U_a$ is one of
+  $\{\infty\}$, $\{\infty,0\}$, $\{\infty,0,1\}$, $\{\infty,0,1,2\}$, $\{\infty,0,1,3\}$, $\{\infty,0,1,4\}$; the six
+  orbits of the $U_a$ on subsets of $a$ have sizes $14$, $91$, $364$, $273$, $546$, $182$.
+\item For each such $U$, the set of models $x$ of $\Phi_{\langle g\rangle}$ with $S_x\cap F=U$ is closed under
+  $x\mapsto x\circ\sigma_h$ for $h$ in the stabiliser $N_U$ of $U$ in $N$.
+\end{enumerate}
+Consequently, if for each of the twelve sets $U$ the formula
+\[
+  \Phi_{\langle g\rangle}\ \wedge\ \bigwedge_{P\in U}x_P\ \wedge\ \bigwedge_{P\in F\setminus U}\neg x_P\ \wedge\
+  (\text{clauses of Lemma~\ref{lem:sym-lex}(b) for }\sigma_h,\ h\in\Sigma_U),
+\]
+with any $\Sigma_U\subseteq N_U$, is unsatisfiable, then no cap-$4$ blocking set is invariant under an involution.
+\end{lemma}
+
+\begin{proof}
+(a) An element $h=[H]$ of $N$ satisfies $hgh^{-1}=g$, since $g$ is the only nontrivial element of $\langle g\rangle$.
+So $HA_0H^{-1}=\mu A_0$; comparing eigenvalues, $\mu\{1,1,-1\}=\{1,1,-1\}$ forces $\mu=1$. Thus $H$ commutes with
+$A_0$ and preserves its eigenspaces, the plane over $a$ and the line spanned by $c$; in a basis adapted to them
+$H=\mathrm{diag}(\alpha,B)$ with $B\in\mathrm{GL}(2,13)$, and conversely every such $H$ commutes with $A_0$. Normalising
+$\alpha=1$ identifies $N$ with $\mathrm{GL}(2,13)$, of order $(13^2-1)(13^2-13)=26{,}208$. It fixes $c$ and acts on $a$
+through $B$, i.e.\ as $\PGL(2,13)$.
+
+(b) Every point of $a$ is fixed, so $S\cap a=U'\cap a$; since $a$ is a line and $S$ is a cap-$4$ blocking set,
+$1\le|U'\cap a|\le4$, and $|U'|\le|U'\cap a|+1\le5$.
+
+(c) By (a), $U'$ and $U''$ are in the same $N$-orbit if and only if they agree on $c$ and $U'\cap a$, $U''\cap a$ are in
+the same $\PGL(2,13)$-orbit on the projective line $a$. $\PGL(2,13)$ is sharply $3$-transitive on the $14$ points of
+$a$, so for $k\le3$ the $k$-subsets form one orbit, of size $\binom{14}{k}$: $14$, $91$, $364$. For $k=4$, ordered
+$4$-tuples of distinct points up to $\PGL(2,13)$ correspond bijectively to their cross-ratio
+$\mathrm{cr}(p_1,p_2;p_3,p_4)\in\F_{13}\setminus\{0,1\}$ (sharp $3$-transitivity), with
+$\mathrm{cr}(\infty,0;1,\lambda)=\lambda$; reordering a $4$-tuple acts on the cross-ratio through the anharmonic group
+$\lambda\mapsto\lambda,1-\lambda,1/\lambda,1/(1-\lambda),\lambda/(\lambda-1),(\lambda-1)/\lambda$. Its orbits on
+$\F_{13}\setminus\{0,1\}$ are $\{2,7,12\}$ (harmonic), $\{4,10\}$ (the roots of $\lambda^2-\lambda+1$) and
+$\{3,5,6,8,9,11\}$. So there are three orbits of $4$-subsets, containing $\{\infty,0,1,2\}$, $\{\infty,0,1,4\}$ and
+$\{\infty,0,1,3\}$ respectively, and the orbit of the class $\mathcal{O}$ contains $|\PGL(2,13)|\cdot|\mathcal{O}|/4!
+=2184\,|\mathcal{O}|/24=91\,|\mathcal{O}|$ sets: $273$, $182$ and $546$; indeed $273+546+182=1001=\binom{14}{4}$.
+
+(d) Every $h\in N$ maps $F$ onto $F$: if $g(P)=P$ then $g(h(P))=h(h^{-1}gh)(P)=h(g(P))=h(P)$. For $h\in N_U$ and a
+model $x$ with $S_x\cap F=U$, the model $x\circ\sigma_h$ corresponds to $h^{-1}(S_x)$ (Lemma~\ref{lem:sym-lex}(c)), and
+$h^{-1}(S_x)\cap F=h^{-1}(S_x\cap F)=h^{-1}(U)=U$.
+
+For the consequence: by Lemma~\ref{lem:sym-classes} every involution is conjugate to $g$, so by
+Lemma~\ref{lem:sym-reduce} it suffices to treat $g$. If $S$ is a $g$-invariant cap-$4$ blocking set, then by (b) and
+(c) there are $h\in N$ and one of the twelve sets $U$ with $h(S\cap F)=U$. The set $h(S)$ is $g$-invariant (as
+$hgh^{-1}=g$), is a cap-$4$ blocking set, and $h(S)\cap F=h(S\cap F)=U$ since $h(F)=F$. Its assignment is a model of
+$\Phi_{\langle g\rangle}$ with the prescribed values on $F$; by (d) and Lemma~\ref{lem:sym-lex}(a),(b), applied with
+$\mathcal{M}$ the models with $S_x\cap F=U$ and $H=\{\sigma_h:h\in N_U\}$, the formula of case $U$ is satisfiable.
+\end{proof}
+
+The program \path{results/q13_symmetric/split.py} runs a superset of these twelve cases: it takes one representative
+of each $N$-orbit on the subsets $U\subseteq F$ with $|U|\le5$, chosen by scanning the subsets in a fixed order and
+skipping those already in an orbit found, and adds the case ``at least $6$ points of $F$'' (clauses: every
+$10$-subset of $F$ contains a point of $S$). This gives $17+1=18$ cases (Table~\ref{tab:sym-inv}); the program asserts
+that the orbit sizes add up to $\sum_{j\le5}\binom{15}{j}=1+15+105+455+1365+3003=4{,}944$. The twelve cases of
+Lemma~\ref{lem:sym-invsplit}(c) are cases $1,3,4,5,6,7,8,9,10,11,12,13$; the program's representatives, in the
+coordinates above, are exactly the sets listed in (c), and the recorded orbit sizes agree with the proof. The other six
+cases ($U=\emptyset$, $U=\{c\}$, three sets of $5$ points of $a$, and $|U|\ge6$) are empty by
+Lemma~\ref{lem:sym-invsplit}(b); they were solved anyway. In each case the lex-leader clauses are taken for a sample of
+at most $300$ elements of $N_U$ (column ``$|N_U|$'' counts the distinct permutations $\sigma_h$, $h\in N_U$; the
+element $g$ itself acts trivially on the orbits, so $N$ induces $13{,}104$ permutations).
+
+\begin{table}[ht]
+\centering
+\caption{The $18$ cases of the involution class (\texttt{results/q13\_symmetric/\allowbreak split\_q13\_g00.jsonl}). The centre is
+$c=(0,1,-1)$; points of the axis $y=z$ are written $\infty=(0,1,1)$ and $t=(1,t,t)$. ``Needed'': case of
+Lemma~\ref{lem:sym-invsplit}(c); ``empty'': excluded by Lemma~\ref{lem:sym-invsplit}(b). Every case: CaDiCaL~3.1.0
+reports unsatisfiable and \texttt{drat-trim} prints \texttt{s VERIFIED}.}
+\label{tab:sym-inv}
+\small
+\begin{tabular}{@{}rlrrll@{}}
+\toprule
+case & $U=S\cap F$ & orbit size & $|N_U|$ & role & CNF sha256 (prefix)\\
+\midrule
+$0$  & $\emptyset$                    & $1$     & $13{,}104$ & empty  & \texttt{ec3272e0c64c1690}\\
+$1$  & $\{\infty\}$                   & $14$    & $936$      & needed & \texttt{0e13efc7bf250a4e}\\
+$2$  & $\{c\}$                        & $1$     & $13{,}104$ & empty  & \texttt{6be4fdb808d6b565}\\
+$3$  & $\{c,\infty\}$                 & $14$    & $936$      & needed & \texttt{66dbb95cce097447}\\
+$4$  & $\{\infty,0\}$                 & $91$    & $144$      & needed & \texttt{eeceb2c69fc6ef3f}\\
+$5$  & $\{c,\infty,0\}$               & $91$    & $144$      & needed & \texttt{e78e68e854a217db}\\
+$6$  & $\{\infty,0,1\}$               & $364$   & $36$       & needed & \texttt{996b54fde382173a}\\
+$7$  & $\{c,\infty,0,1\}$             & $364$   & $36$       & needed & \texttt{d7c833a8455a529d}\\
+$8$  & $\{\infty,0,1,2\}$             & $273$   & $48$       & needed & \texttt{391d5ed3c2ee0007}\\
+$9$  & $\{\infty,0,1,3\}$             & $546$   & $24$       & needed & \texttt{eb05bace87a888e2}\\
+$10$ & $\{\infty,0,1,4\}$             & $182$   & $72$       & needed & \texttt{5320d4d9724d21d3}\\
+$11$ & $\{c,\infty,0,1,2\}$           & $273$   & $48$       & needed & \texttt{b18d77ed6dbf9682}\\
+$12$ & $\{c,\infty,0,1,3\}$           & $546$   & $24$       & needed & \texttt{6ac1d6358f94bb6d}\\
+$13$ & $\{c,\infty,0,1,4\}$           & $182$   & $72$       & needed & \texttt{35b5941ddeb59477}\\
+$14$ & $\{\infty,0,1,2,3\}$           & $1{,}092$ & $12$     & empty  & \texttt{972714e67914aa01}\\
+$15$ & $\{\infty,0,1,2,6\}$           & $546$   & $24$       & empty  & \texttt{69593a4a73129273}\\
+$16$ & $\{\infty,0,1,3,4\}$           & $364$   & $36$       & empty  & \texttt{685f7f3f8a4bd779}\\
+$17$ & $|S\cap F|\ge6$                & ---     & ---        & empty  & \texttt{c26f07c96c3d20b5}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Proof of Theorem~\ref{thm:sym}}
+
+By Lemmas~\ref{lem:sym-reduce} and~\ref{lem:sym-classes} it suffices to show that for each $n=0,\dots,7$ no
+$R_n$-invariant cap-$4$ blocking set exists. For $n=1,\dots,7$ the formula $\Phi_{R_n}$ with lex-leader clauses for
+sampled normaliser elements is unsatisfiable: CaDiCaL~3.1.0 reported unsatisfiability, wrote a DRAT proof, and
+\texttt{drat-trim} printed \texttt{s VERIFIED} (\path{run_q13_c4_lex.jsonl}, which records for each class the matrix,
+the orbit sizes, $|N|$, the clause count, and the sha256 of the CNF and of the proof). By Lemma~\ref{lem:sym-lex}(c),
+$\Phi_{R_n}$ is unsatisfiable, and by Lemma~\ref{lem:sym-orbitcnf} there is no $R_n$-invariant cap-$4$ blocking set.
+For $n=0$ all $18$ formulas of Table~\ref{tab:sym-inv} are unsatisfiable with \texttt{s VERIFIED}
+(\path{split_q13_g00.jsonl}), in particular the twelve needed cases, and Lemma~\ref{lem:sym-invsplit} applies.
+\qed
+
+\paragraph{Binding of the formulas.} The CNF files and the DRAT proofs are not stored; their sha256 values are logged
+in the two \texttt{jsonl} files. The generators are deterministic (the samples of normaliser elements come from a
+generator with fixed seed $1159$), and regenerating the $7+18$ formulas from \path{orbsat.py} and \path{split.py},
+without running the solver, reproduces all $25$ logged CNF hashes. The commands are
+\texttt{python3 classes.py 13}, \texttt{python3 orbsat.py 13 4 1200 --lex 300 1 2 3 4 5 6 7} and
+\texttt{python3 split.py 13 4 0 1800 5 300} in \path{results/q13_symmetric/} (the solver and \texttt{drat-trim} are
+taken from the directory named by the environment variable \texttt{TOOLS}).
+
+\subsection{A second encoding}\label{ssec:sym-second}
+
+The directory \path{results/independent_checks/} of~\cite{repo} holds a second, separately written encoding.
+
+\emph{Odd classes, without symmetry breaking} (\path{sym_odd_classes_nolex/}). For the seven classes $n=1,\dots,7$ the
+formulas use, for \emph{every} one of the $183$ lines, the clause ``at least one point of the line'' and, for every
+$5$-subset of the $14$ points of the line, the clause ``not all five''; invariance is imposed by equivalences
+$x_P\leftrightarrow x_{g(P)}$ between point variables (\path{mycnf.py}, classes $1,4,5,6,7$, solved by kissat) or by one
+variable per orbit (\path{enc.py}, classes $2,3$, solved by CaDiCaL). These formulas are equivalent to ``$S$ is a
+$g$-invariant cap-$4$ blocking set'' by the argument of Lemma~\ref{lem:sym-orbitcnf}, applied to all lines and to
+$5$-subsets of points instead of minimal weighted sets; they contain no lex-leader clauses, so they rely neither on
+Lemma~\ref{lem:sym-lex} nor on the normaliser computation. All seven are unsatisfiable with \texttt{s VERIFIED}; the
+sha256 of each CNF is in \path{VERDICTS.txt}, the final lines of the \texttt{drat-trim} outputs are archived in
+\path{drat_trim_tails/} (classes $1,4,5,6,7$) and \path{res23.txt} (classes $2,3$). The run log \path{results.txt} of
+\path{run.sh} has empty verdict fields, because its pattern did not match the verdict line of \texttt{drat-trim}, and it
+stops before class $3$; the verdicts are those of the archived tails.
+
+\emph{Involutions} (\path{sym_involution/}). The class-$0$ argument was re-implemented in \path{mine.py} with
+$g=\mathrm{diag}(-1,1,1)$, $N=\{[\mathrm{diag}(1,B)]:B\in\mathrm{GL}(2,13)\}$ enumerated directly ($26{,}208$ matrices),
+its own enumeration of the $N$-orbits on subsets of $F$ (again asserting the total $4{,}944$), the clauses ``not all of
+any five points of a line'' on orbit variables, and its own lex-leader clauses for a sample of at most $300$ elements of
+each stabiliser $N_U$. All $18$ cases are unsatisfiable with \texttt{s VERIFIED} (\path{results.txt}).
+
+So, with the second encoding, only the involution class depends on Lemma~\ref{lem:sym-lex}, and that lemma is proved
+above.
+
+\subsection{Positive control at \texorpdfstring{$q=11$}{q=11}}
+
+The same programs at $q=11$, where a cap-$4$ blocking set exists, behave as expected. $\PGL(3,11)$ has eight classes of
+subgroups of prime order ($r=2,3,5,5,7,11,11,19$; \path{classes_q11.json}). \texttt{orbsat.py 11 4} finds a
+satisfying assignment exactly for the classes of order $2$, $3$ and $7$, and the other five formulas are unsatisfiable
+with \texttt{s VERIFIED} (\path{run_q11_c4.jsonl}). In each of the three satisfiable cases the model is a set of $21$
+points which \path{src/verify.py} accepts as a cap-$4$ blocking set of $\PG(2,11)$ with line spectrum
+$\{1{:}84,\,3{:}28,\,4{:}21\}$, the spectrum of Klein's configuration~\cite{Klein1879,pw}
+(\path{g00_r2.model.txt}, \path{g01_r3.model.txt}, \path{g04_r7.model.txt}). This is what one expects if the sets are
+copies of Klein's set, whose stabiliser $\mathrm{PSL}(2,7)$ has order $168=2^3\cdot3\cdot7$, so that exactly the primes
+$2$, $3$, $7$ occur. The involution split at $q=11$ (\texttt{split.py 11 4 0}, $14+1$ cases) finds the set in exactly
+one case, with the centre and four axis points in $S$; all other cases are unsatisfiable with \texttt{s VERIFIED}
+(\path{split_q11_g00.jsonl}). We did not check that the sets found are projectively equivalent to Klein's set. These
+runs test the generators and the lex-leader clauses on an instance with solutions; they are not part of the proof.
+
+\subsection{Relation to earlier work}
+
+\begin{remark}\label{rem:sym-earlier}
+The orbit-union computations of~\cite{pw} (CP-SAT, without proofs) report infeasibility at $q=13$ for subgroups that
+match our classes $1$, $4$, $6$ and $7$, and for further groups such as the Hessian group; they report no verdict
+within their time limit for the Singer subgroup of order $3$ and for an involution (our classes $2$ and $0$), and our
+classes $3$ and $5$ do not occur there. Class $2$ is the subject of the Lean-checked theorem of~\cite{dvgyl}: a
+blocking set of $\PG(2,13)$ invariant under the fixed-point-free Singer subgroup of order $3$ meets some line in at least
+five points; our result for class $2$ agrees with it. The note~\cite{plasmalead} reports an exhaustive search, with no
+cap-$4$ set found, over the unions of residue classes modulo $61$ of a Singer cycle of $\PG(2,13)$; since $183=3\cdot61$
+these are the unions of orbits of the Singer subgroup of order $3$, again our class $2$. Infeasibility for a group does
+not imply infeasibility for its subgroups (fewer symmetries allow more sets), so results for larger groups do not settle
+the classes of prime order; classes $0$, $3$ and $5$ needed their own computations. We did not find, in the literature
+we could read, a treatment of all prime-order classes of $\PGL(3,13)$ with a completeness argument and checked proofs.
+The method, one cyclic subgroup of prime order per conjugacy class, prescribed automorphisms and exhaustive solving, is
+the one used by Braun~\cite{Braun21} to show that putative $(n,r)$-arcs of maximal size in $\PG(2,11)$ and $\PG(2,13)$
+have trivial automorphism group; those arcs are not blocking sets, so his results do not cover ours. For $q=17$ and
+$q=19$ the same method decides the classes of prime order at least $5$ but not those of order $2$ and $3$
+(Section~\ref{sec:related}).
+\end{remark}
+
+\paragraph{Status.} The proof of Theorem~\ref{thm:sym} rests on: the written Lemmas~\ref{lem:sym-reduce},
+\ref{lem:sym-classes}, \ref{lem:sym-orbitcnf}, \ref{lem:sym-lex} and~\ref{lem:sym-invsplit}; the correctness of the
+generators \path{orbsat.py} and \path{split.py} in producing the formulas these lemmas describe, which is tested, not
+proved (by the positive control at $q=11$ and, for the odd classes and the involutions, by the separately written
+second encoding); and \texttt{drat-trim}, which certifies only the formula it reads, bound to the generators by the
+regenerated sha256 values. The classification of the prime-order subgroups and the coverage of the involution split
+are proved in the text; the class-equation test of \path{classes.py} and the orbit-size assertion of \path{split.py}
+are consistent with these proofs but are not used by them. The DRAT proofs were not stored; their sha256 values are
+logged.

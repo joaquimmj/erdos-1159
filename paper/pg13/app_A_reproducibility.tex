@@ -1,0 +1,476 @@
+%=====================================================================================================================
+% Appendix A: Reproducibility
+%=====================================================================================================================
+\section{Reproducibility}\label{app:repro}
+\begingroup\sloppy\emergencystretch=3em
+
+This appendix lists what is needed to repeat every computational step of the proof of Theorem~\ref{thm:main}: the
+state of the repository~\cite{repo}, the pinned external tools, the sha256 values of the programs and data files on
+which the steps depend, the command for each check together with the line it prints on success, the location of the
+archived job logs, and the cost of a re-check. What an accepted computation proves, and under which assumptions, is
+the subject of Lemma~\ref{lem:ver-accept} and of Section~\ref{ssec:ver-conditional}; nothing in this appendix adds to
+the trust base described there. All commands are run from the root of the repository unless a directory is named.
+Times marked \emph{[estimate]} are either wall-clock times of single runs on one machine or sums of the times logged by
+the runs; they depend on the hardware and are given only to size a re-check.
+
+%---------------------------------------------------------------------------------------------------------------------
+\subsection{Repository and version}\label{app:repro-repo}
+
+The repository is \url{https://github.com/joaquimmj/erdos-1159}, branch \texttt{dev}. The hashes and outputs of this
+appendix were taken at commit
+\begin{center}
+\texttt{8872c6720dae583d679dd7b8da7863f58a821695}.
+\end{center}
+The last commit that changed a result used in the proof is
+\begin{center}
+\texttt{c5dcf2d5891dc50ec367652ffeaf50abff3d77a5}
+\end{center}
+(``Close 8-30 by the xcc route: 39{,}100/39{,}100 D1o-kept items
+LRAT-verified''). Between these two commits no file under \path{compute/}, \path{src/} or \path{results/} was changed
+except the text file \path{results/counting/NOTE.md}, which no program reads; in particular every program, table,
+certificate and log listed below is the same at both commits.
+
+%---------------------------------------------------------------------------------------------------------------------
+\subsection{External tools}\label{app:repro-tools}
+
+Table~\ref{tab:repro-tools} lists the external tools. Only the proof checkers and the exact verifiers enter the trust
+base (assumptions~\ref{A:verif}--\ref{A:lrat} of Section~\ref{ssec:ver-conditional}); the solvers and the search
+program \texttt{xccl} produce the proofs that are checked, and their versions matter only for running time.
+
+\begin{table}[ht]
+\centering
+\caption{External tools. ``Pinned'' means that the build script checks out the given commit and refuses a source file
+with a different sha256 value. $D=$ \texttt{2e3b2dc0ecf938addbd779d42877b6ed69d9a985} (\texttt{drat-trim}),
+$C=$ \texttt{e4d9bd93af444c6575a908a24da2c4130cb2a1c7} (CaDiCaL). The full sha256 values of the sources are in
+Table~\ref{tab:repro-hashes}.}
+\label{tab:repro-tools}
+\footnotesize
+\begin{tabular}{p{0.22\linewidth}p{0.42\linewidth}p{0.28\linewidth}}
+\toprule
+tool & version / source & used in \\
+\midrule
+\texttt{lrat-check-strict} & \texttt{lrat-check.c} of \texttt{drat-trim}~\cite{drattrim}, commit
+  $D$ (pinned), with \path{compute/xcc/lrat-check-strict.patch};
+  built with \texttt{gcc -std=c99 -DLONGTYPE -O2} & route~C (first checker)\\
+\texttt{lrat-trim} & \texttt{test/cnf/lrat-trim.c} of CaDiCaL, commit
+  $C$ (pinned), version \texttt{0.2.1-rc3}~\cite{lrattrim};
+  built with \texttt{gcc -O2}; run as \texttt{lrat-trim -{}-rup -S -{}-no-trim} & route~C (second checker)\\
+\texttt{xccl} & \path{compute/xcc/xccl.c}, versions $1.0$, $1.2$, $1.3$ (Table~\ref{tab:repro-xccl}); built with
+  \texttt{gcc -O2 -std=gnu99} & route~C (search, emits LRAT)\\
+\texttt{drat-trim} & public repository, built at run time with \texttt{gcc -std=gnu99 -O2}; the commit
+  $D$ is logged for the frames of Proposition~\ref{prop:tmax}(a) &
+  route~B, Proposition~\ref{prop:tmax}\\
+CaDiCaL & public repository, built at run time on the runners; version $3.1.0$ for local runs &
+  $6$-$27$, $8$-$25$, $9$-$28$, $10$-$31$, frames of Proposition~\ref{prop:tmax}(a), Theorem~\ref{thm:sym}\\
+kissat & public repository, built at run time on the runners; version $4.0.4$ for local runs &
+  $8$-$26$, $7$-$24$ with $t_4=39$\\
+\texttt{gcc} & $15.2.0$ on the runners of route~C (logged); $13.3.0$ for the local reproduction of
+  \S\ref{app:repro-item} & all C programs\\
+Python & $3$ with the standard library only for every verifier and acceptance program; the certificate
+  generators of the counting steps also use \texttt{numpy}, \texttt{scipy}, \texttt{highspy} (local runs: Python
+  $3.13.18$) & all steps\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The script \path{compute/xcc/tools.sh} (``\texttt{source compute/xcc/tools.sh}'') builds \texttt{xccl},
+\texttt{lrat-check-strict} and \texttt{lrat-trim} into the directory named by the environment variable \texttt{\$XB} (a temporary directory by default). For each of the two
+checkers it uses a checkout at the pinned commit (cloning the public repository if necessary), compares the sha256 of
+the source file with the pinned value, applies the patch to \texttt{lrat-check.c}, compares the sha256 of the patched
+source with the pinned value, compiles, and prints four \texttt{TOOLS} lines; any mismatch prints a line
+\texttt{TOOLS-ERROR} and stops. The binaries themselves are not pinned: their hashes depend on the compiler (the logs
+of route~C show \texttt{bin ba58c5b10dc3b406} for \texttt{lrat-check-strict} and \texttt{bin 22a93a1c72af10a1} for
+\texttt{lrat-trim} with \texttt{gcc} $15.2.0$; a local build with \texttt{gcc} $13.3.0$ gives other binary hashes and the
+same source hashes). The acceptance program \path{compute/xcc/accept.py} checks the commits and the source hashes in
+the \texttt{TOOLS} lines, not the binary hashes.
+
+For the DRAT routes other than the frames of Proposition~\ref{prop:tmax}(a), the continuous-integration files
+\path{.github/workflows/compute.yml}, \path{cubes.yml}, \path{p0batch.yml} and \path{sat.yml} cloned the default
+branch of the solver and of \texttt{drat-trim} at run time without logging the commit; this is item~(4) of
+Section~\ref{ssec:ver-limits}. The solver version does not affect the validity of a DRAT-verified run, which rests on
+the checker only.
+
+\begin{table}[ht]
+\centering
+\caption{The three versions of \texttt{xccl} that produced the accepted route-C logs. The source of each version is
+obtained with \texttt{git show <commit>:compute/xcc/xccl.c}; ``src'' and ``bin'' are the first $16$ hexadecimal
+digits printed in the \texttt{TOOLS xccl} line of every job log of the case.}
+\label{tab:repro-xccl}
+\footnotesize
+\begin{tabular}{llllp{0.36\linewidth}}
+\toprule
+version & commit & src & bin (gcc $15.2.0$) & cases\\
+\midrule
+$1.0$ & \texttt{669cae1} & \texttt{8c4bd199850c183b} & \texttt{7ea4bb6480387e8a} & $7$-$25$, $8$-$27$, $9$-$29$\\
+$1.2$ & \texttt{7c401a4} & \texttt{602327762e38faba} & \texttt{9fa0e7319f607390} & $10$-$32$, $11$-$34$\\
+$1.3$ & \texttt{f927c3c} & \texttt{ba9e135db141dc0c} & \texttt{542d0d87d38233d2} & the eleven D1o$+$R11d cases\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%---------------------------------------------------------------------------------------------------------------------
+\subsection{Hashes of programs and data}\label{app:repro-hashes}
+
+Table~\ref{tab:repro-hashes} gives the full sha256 values, recomputed with \texttt{sha256sum} at the commit of
+\S\ref{app:repro-repo}. The tables of Sections~\ref{sec:encodings}, \ref{sec:cases} and~\ref{sec:verification}, and the
+\texttt{TOOLS} lines of the logs, quote the first $16$ hexadecimal digits of the same values. For a compressed
+certificate the value is that of the uncompressed file (\texttt{gunzip -c F | sha256sum}).
+
+\begingroup\scriptsize
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{p{0.32\linewidth}p{0.62\linewidth}}
+\caption{sha256 of the programs, tables and certificates used in the proof.}\label{tab:repro-hashes}\\
+\toprule
+file & sha256\\
+\midrule
+\endfirsthead
+\toprule
+file & sha256\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{2}{l}{\emph{Pinned checker sources (route C)}}\\
+\texttt{lrat-check.c} at \texttt{2e3b2dc} & \texttt{bf07c2ac96b9035da1ebcc578cb95e956a2b795629d613154cdb307f8a8f4a95}\\
+\path{compute/xcc/lrat-check-strict.patch} & \texttt{5c6efee98ebc355ae5accadb3492934385c699ae40e99edbb18ea4257c1eb759}\\
+patched \texttt{lrat-check-strict.c} & \texttt{e22e60b14e4232d080619285c6ef1d95e9c1a9e51a84a74b823ee1e2d9c3a5ff}\\
+\texttt{test/cnf/lrat-trim.c} at \texttt{e4d9bd9} & \texttt{16236d5af885f24a5c2c2838bda3233213fade3f6f6cd5b405a1e91c51a0ccc1}\\
+\midrule
+\multicolumn{2}{l}{\emph{Route C: search, generators, drop rules, acceptance}}\\
+\path{compute/xcc/xccl.c} (v.\ $1.3$) & \texttt{ba9e135db141dc0c3b920d2a7b865054c660ae6f31dace4b4b046649d3b51e7c}\\
+\path{compute/xcc/tools.sh} & \texttt{68c189d04e4d82dd6e0e21985de59b7ef00673430f87a41fbf31a67d2a7807d7}\\
+\path{compute/xcc/run_item.sh} & \texttt{e599c5d0f7087d20f0e5a8340ddfc203db56190118888b5ccf8bb2de38dacc85}\\
+\path{compute/xcc/dcnf.py} & \texttt{7ec2a0e7e872ec104fb113c8daa682e00a73da8c7739a0191ebd6d1f0ddb3896}\\
+\path{compute/xcc/accept.py} & \texttt{843e5663c084cf4be58a3e06d9d502dae25f3bf8770a9d823d31c87a244073f3}\\
+\path{compute/allt4q/mkcaseq.py} & \texttt{f40d9ff35ae7fa2216276934401e7d7bd92af8d9b1170e335b6bc708ea9eda45}\\
+\path{compute/allt4/mkcase.py} & \texttt{9436b19058ed59efb905e0b56a88268c276faae9fbf2d05c367ecb3c90869348}\\
+\path{compute/allt4p/mkcasep.py} & \texttt{72aa64a4897e4dcb2d8df7aa95093156ef17e2b610f4172641805592fc555f6b}\\
+\path{compute/allt4/pencilreps826.py} & \texttt{033f5d2c2e5b165d8d3258067d545be5c8ec5ede7f4700b6d09c8dcf9d3539b0}\\
+\path{compute/allt4q/dropd1.py} & \texttt{92da09561674a3efbc3d147492a4e689c2b4ed79cd90e376daff537cfbe9dd40}\\
+\path{compute/allt4q/dropd1o.py} & \texttt{e86e8c735c11fb35b17e5cc72990d4794ac3e5961b6bd6e01a4081afc844df8d}\\
+\path{compute/allt4q/d1o_keys.tsv} & \texttt{17a251b6c22c0e3d49fbc566cc8a84b36ee36748c5e0f45660809cf8029b447f}\\
+\path{compute/typeprune/plan_t4.txt} & \texttt{c9aa3e5d85b35729f96b0354128680d12d0c4197a48649316cf69612bc1506db}\\
+\path{compute/typeprune/check_ranges.py} & \texttt{cab361241b371552d6d71035a3308f51457a0c04aff15f7bdb11255e5f46397b}\\
+\path{compute/typeprune/verify_l2bbK.py} & \texttt{6f76f453ea711f639b42e6fe953b3d420c30e85c42127995d660c9791a974d06}\\
+\path{compute/typeprune/check_prune.py} & \texttt{567f8d7fef105ef040d689d0b2c84ad21f8b85b43ce314d3a8a59fbe33a83bfc}\\
+\midrule
+\multicolumn{2}{l}{\emph{Counting, polynomial method, level-two exclusions}}\\
+\path{src/gen_cube.py} & \texttt{df71d9b2c88e2ca0242406fbe67753628e9a18a0e984b66fe6c3ec6225e13ccc}\\
+\path{results/cases_q13_cap4.txt} & \texttt{43c938fefecf0e21dffc195a5f68474ef4157932770043d7e0224f98d8adcfa0}\\
+\path{results/counting/verify_certs.py} & \texttt{5fc7b10c57fb2a095f7b6e2be681daec2c09821e913493ad181d29cf47a98bbb}\\
+\path{results/counting/certs_p13.json} & \texttt{950152f8ca8f1252eb27205181754959660b7a822b31202cac148b581bf198f1}\\
+\path{results/independent_checks/counting_checker/mycheck.py} & \texttt{c80de09cc85b67cecbc22af25c602907f706e98ee598bdd5cc1d8b878e6ccf32}\\
+\path{results/counting/polynomial/verify_o.py} & \texttt{9f59614592b48170075e091842f22b4eedf20003469b9354940514ca8a38c6ad}\\
+\path{results/counting/polynomial/certs_o_p13.json} & \texttt{6e8c5261bc5dfdf1d0d1db4837f6951a3bde1155d928c07299903cf24ae315b7}\\
+\path{compute/l2cat/l2bb.py} & \texttt{6f8ae8318bbd8e59205073770973cf137357cdc09211837d0c42ccd22014ebff}\\
+\path{compute/l2cat/verify_l2bb.py} & \texttt{3a1c95450fe4ba12575688e242cc8d4fa2096fe3708148328590b8127c346992}\\
+\path{cert_l2bb_p13_k6_s24_t33.json} & \texttt{c8805e3b3219da970fb14161273f1b0be1bc2f4b231e2c0843f7d9ffa92cbd87}\\
+\path{cert_l2bb_p13_k7_s24_t31.json} & \texttt{fb20a4bb1702da664f0ab245d7cb32002b485691740c4d2c019715c3a9009903}\\
+\path{cert_l2bb_p13_k7_s24_t32.json} & \texttt{318051b598e23e89ad0a1dc39188736ca07d0d62b4038694f9f9d0ca6227ad8f}\\
+\path{cert_l2bb_p13_k10_s33_t73.json} & \texttt{2a61f20495c43ec670c1f04f629f9ceb26cc48c2523c83b4d8d09cec4d323dab}\\
+\multicolumn{2}{l}{\quad(the four files above are in \path{results/counting/l2kills/})}\\
+\midrule
+\multicolumn{2}{l}{\emph{Route A: cube directions, TMAX filters, frames of Proposition~\ref{prop:tmax}(a)}}\\
+\path{results/counting/lemmaT/verify_l2bbT.py} & \texttt{2fe1076de785abf8e87863d7614c561f0dcbf78868a27b8a4ee321b882a9b2f3}\\
+\path{results/counting/lemmaT/l2bbT.py} & \texttt{095d91b4d29806834dd7d03d0fd26f2cd19f39969e469d0673c64590b471fd52}\\
+\path{lemmaT/certs/l2_6_35_T4.json} & \texttt{639807f4b98fb151abc1321aaa2fd94befd19a9898d8001a945d88f5c95a46c1}\\
+\path{lemmaT/certs/l2_6_36_T3.json} & \texttt{a335ae558db8101c4f2285c4ba079333d9fffc087d76b2758f6f324a4bcc01ba}\\
+\path{lemmaT/certs/l2_7_33_T5.json} & \texttt{42ebc063a79fc443e821401b79613876f021d0570457bdd4d8e837db0a225985}\\
+\path{compute/l2T24/item.py} & \texttt{b7d147edb22215c86b66134048df6f0378459c4fbecf96ed89ba5ee75631a283}\\
+\path{compute/c724_l2box/item.py} & \texttt{38d87c9ec679e90865348d86c6f8106b0d0e5a1ae43766dce023b96699bddede}\\
+\path{compute/c724_l2box/l2bbT4.py} & \texttt{c5c7f7a92ac8b8fee11612b49e4ce3361f72dbf2940321adbb8619504b89b5ed}\\
+\path{compute/c724_l2box/verify_l2bbT4.py} & \texttt{62d0cc23a60f2e011414d1c28d897b3829babd424818b763575c177496a1068e}\\
+\path{compute/lemmaT25/itemg.py} & \texttt{6676beede84ffb004dc5ff1ae6e6a4bd9a2afcc06eb6014d54d6055c4074b9bf}\\
+\path{compute/lemmaT25/l2bbTg.py} & \texttt{8c77c3ba8ce88ef7f0b588a11a71f6ebbef676d14b76bec671bf41dd5aa85263}\\
+\path{compute/lemmaT25/verify_l2bbTg.py} & \texttt{792b7ac0fdba958bf27b7dd06bbf3935f9a39e7770691558632ef6975a02f35b}\\
+\path{compute/lemmaT25/run3r.py} & \texttt{bcd436ea8234f1f5907b55f2dfdd7689ff1036cbd9e432d576961c207a2a0775}\\
+\path{compute/lemmaT25/cnfr.py} & \texttt{71f6515e250b1cb4e0ab1df2fe732e7e49d57eead72909ec6c0384907d04c2b7}\\
+\path{compute/lemmaT25/canon3.txt} & \texttt{11c4e44a88150d5283fdf1d5060973d4a2d328c6e4f59bd3b7e1e8eabc8237c7}\\
+\path{compute/lemmaT25/accept_t3.py} & \texttt{a099e37e42e8eb471e95ee2231f392568838d004105883d81e8a55783e6da19f}\\
+\midrule
+\multicolumn{2}{l}{\emph{Route B: generators and acceptance programs}}\\
+\path{compute/q13_8_25/gen2.py} $=$ \path{compute/q13_9_28_lx/gen2.py} $=$ \path{compute/q13_10_31_lx/gen2.py} $=$ \path{compute/w_cnc8/gen2.py} &
+  \texttt{810d49911b5e37f38222966044a123e6cce8273bcb708329a8d1addb9f1f2fd6}\\
+\path{compute/q13_9_28_lx/check_base.py} $=$ \path{compute/q13_10_31_lx/check_base.py} &
+  \texttt{eaae56fcb347793441317bf0ad3e75ba2b8483f7ad2e0ff7e39d09b057c993d4}\\
+\path{compute/q13_9_28_lx/items.py} $=$ \path{compute/q13_10_31_lx/items.py} &
+  \texttt{a2b51fe85ba0ee4bd27e6c1a63b3c66a2ac73d6b0455561a1af834a9a1575e05}\\
+\path{compute/q13_9_28_lx/cases.txt} & \texttt{e77bc12605533fce362f244c34d6081af3a94b8ab434423b4858418b52b74473}\\
+\path{compute/q13_10_31_lx/cases.txt} & \texttt{dc1a41eff7220162327195b85ce6da71d6e572ee36bbf8ca28ff969c098d367a}\\
+\path{item.sh} (both directories) & \texttt{9c654584d30e3db2afde357f9fab8f327a388c96d1813cd23c285296df3eb241}\\
+\path{units.py} (both directories) & \texttt{54276bf78e5c300ce66c1e2f8bbc0fe714418b366e7770db60e2abb7cd50feec}\\
+\path{compute/c826_all/gen826all.py} & \texttt{19be81d37137d95434c2749e9ade6b37b1014abf818675cd6fdf8beb5f66632d}\\
+\path{compute/c826_all/accept826all.py} & \texttt{449fdc0e7e8a9e388ae739c21d2ed89c9e1a8a675c79a7e3f27a1b158a867590}\\
+\path{compute/c826_all/rehash826all.py} & \texttt{5ec3ab5b5cfbd47fa879e659ca820b7c52dccd159261215a036af248f2e9e6aa}\\
+\path{compute/c724_t39/gen724.py} & \texttt{c2cfa8e3d951ce3c706a9231dac86a9c05c767b12e28afdba5aa25e4c4c6e68a}\\
+\path{compute/c724_t39/accept739.py} & \texttt{c9e85852e8d17f01b335e83ee7e75e4687fe21237d695163922cf2ecb9d638f7}\\
+\path{compute/e627t39/cube39.py} & \texttt{d6b1a645087b243312c10301b17c7ce02cd96ca0a992f547665d1275d7925e49}\\
+\path{compute/e627t39/check627.py} & \texttt{550e975f2c32f0aeea4d4fb3d6f96b11609560a42be983e46be3fae79a14752d}\\
+\path{compute/w_cnc8/check_cnc.py} & \texttt{f318127cc5c74a0ce07c7792910f30567d872eae3ed3c4ac265a562cae673785}\\
+\path{compute/w_cnc8/knuth.py} & \texttt{84d6389cf17e79d035fba396bd12d8e1381cf76d7ef2f3666908b6f0fe2c12ac}\\
+\path{compute/w_cnc8/cnc_case.py} & \texttt{665f95b0a1fddaeb53736acf3c87193d0c78ce1249e763a0c137be5e7270a2a4}\\
+\path{compute/e640d/tomod.c} & \texttt{5a3dadabeaa03b229c48284ed61539b86d84a832d36462e2b70a9f8f76754e65}\\
+\path{compute/e640d/tomo2d.c} & \texttt{bdf7231249516d66790c992e452532e4e6f1fd41b252907e01695373a4f9c044}\\
+\path{compute/e640d/in_d.py} & \texttt{134eec48cf8b10d318e2cc24fb8b5c6da18681c192c22957a51e3a5d1cb62812}\\
+\path{results/independent_checks/e640d_tomv/tomv.c} & \texttt{7d1e10e5c768604d0251b8c96902dffea99dfa48483708f1c3387314073389ed}\\
+\midrule
+\multicolumn{2}{l}{\emph{Upper bound}}\\
+\path{src/verify.py} & \texttt{5c109f9dafdca3fcbcd1d901ef6e04c6a433b1470fbb2f0b5c9af61ce189f4e2}\\
+\path{results/q13_cap5.txt} & \texttt{5c886ee7d79fe1334152f833a6b3d30322ba630e3e09205f13af4488d0baba92}\\
+\end{longtable}
+\endgroup
+
+Two of these values differ from values printed in older logs, for reasons unrelated to the content checked:
+\path{compute/e640d/tomod.c} was logged in run~47432469250 as \texttt{67327e6eae688ea2}; the archived file differs
+from that source by one header comment line (item~(3) of Section~\ref{ssec:ver-limits}). The compressed file
+\path{cert_l2bb_p13_k7_s24_t32.json.gz} has sha256 \texttt{6c125a0934162b36\dots}; the value in the table is that of its
+content.
+
+%---------------------------------------------------------------------------------------------------------------------
+\subsection{Commands, by step of the proof}\label{app:repro-commands}
+
+For each step we give the command and the final line it prints when the check succeeds; the archived output (when there
+is one) is named in brackets. The times are single runs on a four-core machine \emph{[estimate]}. Commands that need the
+proof tools assume \texttt{source compute/xcc/tools.sh} (route~C) or a directory \texttt{\$TOOLS} with builds of
+CaDiCaL, kissat and \texttt{drat-trim} as in \path{.github/workflows/compute.yml} (route~B).
+
+\paragraph{The $37$ cases (Proposition~\ref{prop:cases37}).}
+\texttt{python3 src/gen\_cube.py 13 -{}-list} prints one line \texttt{k=$k$ s=$s$ t4 in [$a$,$b$]} per case and the
+final line \texttt{37 cases}; the list is \path{results/cases_q13_cap4.txt}. Under one second.
+
+\paragraph{Level-one certificates (Theorem~\ref{thm:count13}).}
+\texttt{python3 results/counting/verify\_certs.py 13} prints first
+\texttt{67 certificates verified exactly} and last \texttt{27 cases remain open of 37 ; 10 excluded by exact certificates}
+[\path{results/counting/verify_out_p13.txt}; a re-run at the commit of \S\ref{app:repro-repo} reproduced this file
+line for line]. About $1$~s. The second program: in \path{results/independent_checks/counting_checker/},
+\texttt{python3 -I mycheck.py 13 ../../counting/certs\_p13.json} ends with \texttt{37 cases, 27 open, 10 excluded}.
+About $25$~s.
+
+\paragraph{Polynomial method (Theorem~\ref{thm:poly}).}
+In \path{results/counting/polynomial/}, \texttt{python3 verify\_o.py 13} ends with
+\texttt{24 of 37 cases remain open (cases not listed are unchanged)}. About $1$~s.
+
+\paragraph{Level-two exclusions (Proposition~\ref{prop:l2kills}).}
+In \path{results/counting/l2kills/}, after \texttt{gunzip -k cert\_l2bb\_p13\_k7\_s24\_t32.json.gz}:
+\begin{quote}\footnotesize
+\texttt{for f in cert\_l2bb\_p13\_*.json; do env -u LEMMAS P=13 python3 ../../../compute/l2cat/verify\_l2bb.py \$f; done}
+\end{quote}
+Each run ends with \texttt{CASE IMPOSSIBLE (k,s,t4) = ($k$, $s$, $t_4$)} for $(6,24,33)$, $(7,24,31)$, $(7,24,32)$,
+$(10,33,73)$ [\path{out_<k>-<s>-<t4>.txt}]. About $30$~s for the four. Regeneration of the certificates:
+\texttt{env -u LEMMAS P=13 python3 compute/l2cat/l2bb.py $k$ $s$ $t_4$ c.json} (needs \texttt{numpy}, \texttt{scipy},
+\texttt{highspy}); the generator is deterministic only up to tie-breaking of the linear programs, so a regenerated file
+may have another hash, and every file accepted by the verifier proves the item.
+
+\paragraph{Type plans (Lemma~\ref{lem:typeprune}).}
+In \path{compute/typeprune/}, \texttt{python3 check\_ranges.py plan\_t4.txt} prints one line
+\texttt{$k$-$s$: $n$ spectra \dots\ -> PLAN VERIFIED} per plan case and the final line \texttt{ALL PLANS VERIFIED}
+[\path{check_ranges.txt}; a re-run reproduced it line for line]. About $21$~s. With a case as second argument only that
+case is checked; \path{compute/xcc/accept.py} calls it in this form. The static prunings: \path{check_all.txt}, final
+line \texttt{PRUNING VERIFIED}.
+
+\paragraph{Route A (Section~\ref{ssec:routeA}).}
+Archived TMAX certificates, in \path{results/counting/lemmaT/}:
+\begin{quote}\footnotesize
+\texttt{gunzip -c certs/l2\_6\_35\_T4.json.gz > c.json; TMAX=4 python3 verify\_l2bbT.py c.json}\\
+\texttt{gunzip -c certs/l2\_6\_36\_T3.json.gz > c.json; TMAX=3 python3 verify\_l2bbT.py c.json}\\
+\texttt{gunzip -c certs/l2\_7\_33\_T5.json.gz > c.json; TMAX=5 python3 verify\_l2bbT.py c.json}
+\end{quote}
+end with \texttt{CASE IMPOSSIBLE (k,s,t4) = (6, 24, 35)}, \texttt{(6, 24, 36)} and \texttt{(7, 24, 33)}; about $8$,
+$48$ and $94$~s. The certificates archived by hash only (item~(4) of Section~\ref{ssec:ver-limits}) are regenerated and
+verified by the item scripts, each of which prints one line \texttt{ITEM $k$-$s$-$t_4$ IMPOSSIBLE-VERIFIED \dots\
+cert=$h$ \dots\ CASE IMPOSSIBLE \dots} (or \texttt{SURVIVORS} for $7$-$24$ with $t_4=38$, with one survivor), where $h$
+is the first $16$ digits of the certificate hash quoted in Section~\ref{ssec:routeA}:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item $7$-$24$, $t_4\in\{35,40\}$: \texttt{TMAX=3 python3 compute/l2T24/item.py 7-24-$t_4$}
+  [\path{results/counting/l2T24/run_47508316774_tmax3.txt}];
+\item $7$-$24$, $t_4\in\{36,37,38\}$: \texttt{TMAX=3 python3 compute/c724\_l2box/item.py 7-24-$t_4$} (root bound
+  \texttt{T4BOX=1} is set by the script; set \texttt{GL=5000 VL=17200} as in \path{compute/c724_l2box/run.sh})
+  [\path{results/counting/c724_l2box/run_47537866724.txt}, \path{run_47567655728.txt}];
+\item $6$-$25$, $t_4\in\{33,\dots,37\}$: \texttt{TMAX=2 GL=10000 VL=11000 MAXX=3000000 python3
+  compute/lemmaT25/itemg.py 6-25-$t_4$} [\path{results/counting/lemmaT25/l2_T2_6-25-<t4>.txt},
+  \path{actions_48218734753.txt}].
+\end{itemize}
+These need \texttt{numpy}, \texttt{scipy} and \texttt{highspy} for the generator; the verifier inside each script uses
+the standard library only. The longest is $7$-$24$ with $t_4=37$ (verification $10{,}393$~s on one machine).
+
+\paragraph{Frames of Proposition~\ref{prop:tmax}(a) (T3).}
+\texttt{python3 compute/lemmaT25/accept\_t3.py compute/lemmaT25/out/t3\_actions\_48210142728.txt -{}-jobs 4} rebuilds
+the CNF of each of the $1{,}711$ frames with \path{cnfr.py} and ends with
+\texttt{T3 ACCEPTED: all candidates UNSAT, DRAT-verified, CNF hashes rebuilt}
+[\path{compute/lemmaT25/out/t3_acceptance.txt}]. Re-running the solver and \texttt{drat-trim} on all frames:
+\texttt{bash compute/lemmaT25/run.sh <chunk> <chunks>}.
+
+\paragraph{Route B (Section~\ref{ssec:routeB}).}
+Acceptance programs (standard library only). \path{rehash826all.py}, \path{check627.py}, \path{check_base.py}
+and \path{check_cnc.py} rebuild the formulas whose hashes they compare (for \path{check_base.py} the base formulas
+only); \path{accept826all.py} and \path{accept739.py} check indices, item data and verdicts.
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item $8$-$26$: \texttt{python3} \path{compute/c826_all/accept826all.py} \path{results/q13_826_all/items_done.txt}, final line
+  \texttt{ACCEPTED: all 6,600 items UNSAT, DRAT-verified} [\path{results/q13_826_all/acceptance.txt}];
+  \texttt{python3} \path{compute/c826_all/rehash826all.py} \path{results/q13_826_all/items_done.txt} \texttt{4}, final line
+  \texttt{REHASH OK: all 6,600 CNF hashes rebuilt and equal} [\path{rehash.txt}].
+\item $6$-$27$, $t_4=39$: \texttt{python3 compute/e627t39/check627.py $c$ 8} for $c=0,\dots,7$; each chunk ends with
+  \texttt{SUMMARY chk627 chunk $c$/8 checked=$n$ ok=$n$ mismatch=0 table=OK sources=OK} with $n=419$ for $c=0,1$ and
+  $n=418$ otherwise (total $3{,}346$) [\path{results/q13_627/check627_actions_47445502240.txt}]. Between $1{,}240$ and
+  $1{,}870$~s per chunk on a runner.
+\item $9$-$28$: \texttt{python3} \path{compute/q13_9_28_lx/check_base.py} \path{results/q13_928/items_done.txt}, final line
+  \texttt{checked 4620 base CNFs [0,4620): 0 mismatches; ACCEPT} [\path{results/q13_928/acceptance.txt}].
+\item $10$-$31$: \texttt{python3} \path{compute/q13_10_31_lx/check_base.py} \path{results/q13_1031/items_done.txt} $a$ $b$ for
+  $(a,b)=(0,660),(660,1320),(1320,1980)$, each ending with \texttt{0 mismatches; ACCEPT}
+  [\path{results/q13_1031/acceptance.txt}].
+\item $8$-$25$ (cube and conquer): \texttt{python3 compute/w\_cnc8/check\_cnc.py 8 25 <log>} with the log of run
+  47426266247 (\path{results/q13_826_cnc/w_cnc8_lines_47426266247.txt.gz}, uncompressed), final line
+  \texttt{8-25: 30/30 items closed  CASE CLOSED} [\path{results/q13_825/cnc/check_cnc_8_25.txt}]. The primary split of
+  $8$-$25$ is recorded in \path{results/q13_825/8-25.tsv} ($6{,}600$ lines, all \texttt{UNSAT-VERIFIED}).
+\item $7$-$24$, $t_4=39$: \texttt{python3 compute/c724\_t39/accept739.py results/q13\_724\_t39/items\_done.txt}
+  (indices, item data and verdicts; no rebuild, item~(4) of Section~\ref{ssec:ver-limits}).
+\item $6$-$27$, $t_4=40$ (exhaustive search): \texttt{bash compute/e640d/run.sh <chunk> <chunks>} ($112$ items); success
+  means $112$ distinct \texttt{RESULT} lines, all with \texttt{rc=0} and \texttt{sols=0}
+  [\path{results/q13_627/6-27-t40-actions_47432469250.txt}, \path{6-27-t40-local.txt}]; the third program:
+  \path{results/independent_checks/e640d_tomv/run627.sh}, input hashes in \path{run627.sha}; its complete output
+  ($28$ lines, all \texttt{rc=0 leaves=0 sols=0}) is archived as \path{paper/pg13/checks/run627.log}, produced by
+  the parallel driver \path{paper/pg13/checks/run627_par.sh} (about $30$ core-minutes).
+\item Orbit list of Lemma~\ref{lem:t3frame}: \texttt{python3 paper/pg13/checks/orbit\_check.py
+  compute/lemmaT25/canon3.txt} prints \texttt{configs 1711 orbit-size-sum 3045328 overlaps 0}
+  [\path{paper/pg13/checks/orbit_check_out.txt}]; about $2$ minutes on one core.
+\end{itemize}
+Re-running the solver and the checker on the items of a route-B case uses
+\texttt{bash compute/<dir>/run.sh <chunk> <chunks>} in the directories \path{compute/c826_all},
+\path{compute/c724_t39}, \path{compute/e627t39}, \path{compute/q13_8_25}, \path{compute/q13_9_28_lx},
+\path{compute/q13_10_31_lx}, \path{compute/w_cnc8}.
+
+\paragraph{Route C (Section~\ref{ssec:routeC}).}
+For a case $k$-$s$ with logs in \path{results/q13_<ks>/xcc_<run>/}:
+\begin{quote}\footnotesize
+\texttt{python3 compute/xcc/accept.py $k$ $s$ results/q13\_<ks>/xcc\_*/*.txt -{}-drop <rule>}
+\end{quote}
+with \texttt{<rule>} $=$ \texttt{d1} for $7$-$25$, $8$-$27$, $10$-$32$, $11$-$34$, no \texttt{-{}-drop} for $9$-$29$, and
+\texttt{d1or11d} for the other eleven cases. The output ends with the line \texttt{ACCEPTED: all $n$ items kept by
+-{}-drop <rule> ($d$ of $N$ dropped) UNSAT, lrat-check-strict c VERIFIED, lrat-trim s VERIFIED, CNF sha rebuilt by
+dcnf.py}, with the numbers of Table~\ref{tab:routeC} [\path{results/q13_<ks>/acceptance_xcc.txt}]. For $11$-$34$ the
+acceptance took $6$~s locally; the largest case, $7$-$27$ with $179{,}960$ items, takes some tens of minutes
+\emph{[estimate]}; all sixteen cases together take of the order of one to two hours \emph{[estimate]}. The program
+first runs \path{check_ranges.py} for the case (plan cases), recomputes the drop set from \path{dropd1.py} or
+\path{dropd1o.py}, and rebuilds the direct CNF of every kept item with \path{dcnf.py}.
+
+\paragraph{Upper bound (Theorem~\ref{thm:upper}).}
+\texttt{python3 src/verify.py results/q13\_cap5.txt 13 5} prints
+\texttt{PG(2,13) |S|=29 lines=183 min=1 max=5 hist=\char`\{1: 71, 2: 54, 3: 24, 4: 15, 5: 19\char`\}} and \texttt{OK}.
+
+\paragraph{Side results.}
+Theorem~\ref{thm:sym}: the programs and verdict files in \path{results/q13_symmetric/} and the two second encodings in
+\path{results/independent_checks/sym_involution/} and \path{sym_odd_classes_nolex/} (Section~\ref{sec:symmetry}). The
+results of Section~\ref{sec:related} are reproduced from the files named there; they are not used in the proof of
+Theorem~\ref{thm:main}.
+
+%---------------------------------------------------------------------------------------------------------------------
+\subsection{One route-C item end to end}\label{app:repro-item}
+
+The item lines of route~C are reproducible exactly, because \path{dcnf.py} and \texttt{xccl} are deterministic. With
+the tools built by \path{compute/xcc/tools.sh} (here with \texttt{gcc} $13.3.0$), the row of index $0$ of case $7$-$26$
+printed by \texttt{python3 compute/allt4q/mkcaseq.py 7 26} gives
+\begin{quote}\footnotesize
+\texttt{bash compute/xcc/run\_item.sh 7 26 0 4,2,1 4,9,10,11,12 2,3,6 5,7 8 2 1,2,3}\\
+\texttt{XITEM 7-26 0 4,2,1 4,9,10,11,12;2,3,6;5,7;8 2 1,2,3 UNSAT bcf5a7584f10d99a 285909 c VERIFIED s VERIFIED 3.9 3.9}
+\end{quote}
+(fields separated by tabs), and the archived line of run~48425434935 for the same index has the same CNF hash
+\texttt{bcf5a7584f10d99a}, the same number $285{,}909$ of lemmas and the same two verdicts; only the times differ
+($4.0$~s on the runner). The fourteen fields are: case, index, type of $P_0$, the pencil
+$M;T;B_2;B_3$, $t$, $Z$, verdict, first $16$ digits of the CNF hash, number of lemmas, the two checker verdicts, and the
+wall times until \texttt{xccl} and until the later checker exit. The environment variable \texttt{XC} (default
+$3600$~s) caps search and checks; \texttt{KEEP=1} keeps the working directory with the CNF and the checker outputs.
+
+%---------------------------------------------------------------------------------------------------------------------
+\subsection{Where the logs are}\label{app:repro-logs}
+
+\paragraph{Route C.} \path{results/q13_<ks>/xcc_<run>/job_<id>.txt}, one file per job, for the runs listed in
+Appendix~\ref{app:cases}. Each file begins with the four lines printed by \path{tools.sh}; for the runs with
+\texttt{xccl}~$1.3$ they read
+\begin{quote}\scriptsize
+\texttt{TOOLS xccl src ba9e135db141dc0c bin 542d0d87d38233d2 xccl 1.3 (compute/xcc, canonical direct CNF v1); compiler 15.2.0}\\
+\texttt{TOOLS lrat-check-strict 2e3b2dc0ecf938addbd779d42877b6ed69d9a985 src e22e60b14e4232d0 bin ba58c5b10dc3b406}\\
+\texttt{\phantom{TOOLS }base bf07c2ac96b9035d patch 5c6efee98ebc355a gcc 15.2.0}\\
+\texttt{TOOLS lrat-trim e4d9bd93af444c6575a908a24da2c4130cb2a1c7 src 16236d5af885f24a bin 22a93a1c72af10a1}\\
+\texttt{\phantom{TOOLS }version 0.2.1-rc3 gcc 15.2.0}\\
+\texttt{TOOLS dcnf 7ec2a0e7e872ec10 run\_item e599c5d0f7087d20 mkcaseq f40d9ff35ae7fa22 pencilreps 033f5d2c2e5b165d}\\
+\texttt{\phantom{TOOLS }verify 5c109f9dafdca3fc}
+\end{quote}
+(each \texttt{TOOLS} line is one line in the log; it is broken here for width), followed by the \texttt{XITEM} lines of
+\S\ref{app:repro-item}. The \texttt{xccl} line for versions $1.0$ and $1.2$ is as in Table~\ref{tab:repro-xccl}.
+\path{accept.py} requires the second and third lines with exactly these commits and source digits in every file that
+has item lines. The acceptance outputs are \path{results/q13_<ks>/acceptance_xcc.txt}.
+
+\paragraph{Route B and the frames.} $8$-$26$: \path{results/q13_826_all/} (\path{items_done.txt},
+\path{summaries_run_47643074726.txt}, \path{acceptance.txt}, \path{rehash.txt}); $9$-$28$: \path{results/q13_928/};
+$10$-$31$: \path{results/q13_1031/}; $7$-$24$ with $t_4=39$: \path{results/q13_724_t39/items_done.txt}; $6$-$27$:
+\path{results/q13_627/} (\path{6-27-t39.tsv} with the full sha256 of every cube CNF and DRAT proof, the outputs of
+\path{check627.py} and of the $t_4=40$ searches); $8$-$25$: \path{results/q13_825/} (\path{8-25.tsv},
+\path{cnc/check_cnc_8_25.txt}) and \path{results/q13_826_cnc/}; frames of Proposition~\ref{prop:tmax}(a):
+\path{compute/lemmaT25/out/} (\path{t3_actions_48210142728.txt}, \path{t3_acceptance.txt}). In the DRAT routes the item
+lines carry the solver verdict \texttt{s UNSATISFIABLE} (or \texttt{UNSAT}), the \texttt{drat-trim} verdict
+\texttt{s VERIFIED}, and the hashes of the CNF and of the proof (first $16$ digits, or full sha256 for $6$-$27$). The
+frames of Proposition~\ref{prop:tmax}(a) log, in every job, the commit and the hashes of \path{run3r.py}
+(\texttt{bcd436ea8234f1f5}), \path{cnfr.py} (\texttt{71f6515e250b1cb4}), \path{canon3.txt} (\texttt{11c4e44a88150d52}),
+CaDiCaL (\texttt{e4d9bd93af44}) and \texttt{drat-trim} (\texttt{2e3b2dc0ecf9}).
+
+\paragraph{Exact certificates.} \path{results/counting/} (\path{verify_out_p13.txt}, \path{l2kills/},
+\path{lemmaT/certs/}, \path{lemmaT25/}, \path{l2T24/}, \path{c724_l2box/}), \path{results/counting/polynomial/}, and
+\path{compute/typeprune/} (\path{certs/}, $163$ files, \path{check_ranges.txt}, \path{check_all.txt}).
+
+%---------------------------------------------------------------------------------------------------------------------
+\subsection{Cost of a re-check}\label{app:repro-cost}
+
+All figures in this subsection are \emph{[estimate]}.
+
+\paragraph{Checks that rebuild formulas or verify certificates.} Everything except the re-running of searches is cheap:
+the counting and polynomial verifiers, the level-two exclusions, the plan check and the archived TMAX certificates take
+a few minutes together on one core (times in \S\ref{app:repro-commands}); the acceptance of the sixteen route-C cases
+takes of the order of one to two hours; \path{check627.py} about four runner-hours; the rebuild of the $4{,}620$ and
+$1{,}980$ base formulas of $9$-$28$ and $10$-$31$ and of the $6{,}600$ formulas of $8$-$26$ is of the same order (not
+timed here). The
+regeneration of the certificates archived by hash only is the slowest of these checks: up to about three hours per item
+($7$-$24$ with $t_4=37$).
+
+\paragraph{Re-running the proofs.} Table~\ref{tab:repro-cost} gives, for each route-C case, the sum over the kept items
+of the logged wall time from the start of the search until the later of the two checkers exits (last field of the
+item line). Each item uses one search process and two checker processes that read the proof as it is written. The
+total is about $5{,}600$ hours for the $575{,}148$ items; on the runners used, with four items per job, this is of the
+order of $1{,}400$ job-hours. For comparison, a calibration with \texttt{xccl}~$1.0$ on $8$ items per case and the drop
+rule D1 had projected about $48{,}000$ runner-slot hours for the fifteen cases other than $9$-$29$; the difference comes
+from the faster versions $1.2$ and $1.3$ of \texttt{xccl} (Table~\ref{tab:repro-xccl}) and from the drop rule
+D1o$+$R11d. For the DRAT routes the logged solver plus checker times sum to about $315$~hours for $8$-$26$, $142$~hours
+for $7$-$24$ with $t_4=39$, $8$~hours for the $3{,}346$ cubes of $6$-$27$, and $44$~core-hours for the $1{,}711$
+frames of Proposition~\ref{prop:tmax}(a); the two search programs for $6$-$27$ with $t_4=40$ take about $2$~core-hours
+for the $112$ items.
+
+\begin{table}[ht]
+\centering
+\caption{Route C: logged time per kept item (seconds from the start of the search until the later checker exits) and
+its sum over the kept items \emph{[estimate]}.}
+\label{tab:repro-cost}
+\footnotesize
+\begin{tabular}{lrrrr@{\qquad}lrrrr}
+\toprule
+case & items & mean & max & sum (h) & case & items & mean & max & sum (h)\\
+\midrule
+$7$-$25$ & $71{,}168$ & $10.4$ & $24$ & $205$ & $8$-$30$ & $39{,}100$ & $91.9$ & $138$ & $998$\\
+$7$-$26$ & $95{,}440$ & $3.8$ & $7$ & $100$ & $8$-$31$ & $14{,}140$ & $167.9$ & $257$ & $660$\\
+$7$-$27$ & $179{,}960$ & $13.3$ & $28$ & $665$ & $9$-$29$ & $4{,}620$ & $146.5$ & $258$ & $188$\\
+$7$-$28$ & $28{,}280$ & $16.1$ & $24$ & $127$ & $9$-$30$ & $8{,}620$ & $56.8$ & $99$ & $136$\\
+$8$-$27$ & $24{,}180$ & $41.9$ & $83$ & $281$ & $9$-$31$ & $14{,}260$ & $183.9$ & $370$ & $728$\\
+$8$-$28$ & $33{,}920$ & $17.5$ & $40$ & $165$ & $9$-$32$ & $5{,}520$ & $234.9$ & $344$ & $360$\\
+$8$-$29$ & $52{,}080$ & $42.2$ & $77$ & $610$ & $10$-$32$ & $1{,}860$ & $290.3$ & $422$ & $150$\\
+ & & & & & $10$-$33$ & $1{,}380$ & $311.0$ & $434$ & $119$\\
+ & & & & & $11$-$34$ & $620$ & $609.8$ & $977$ & $105$\\
+\midrule
+\multicolumn{10}{l}{total: $575{,}148$ items, about $5{,}600$ hours}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Status.} The figures of Table~\ref{tab:repro-cost} are sums of times logged on shared runners and are not
+measurements of a dedicated machine. The re-running of a search is not needed to re-check the proof in the sense of
+Lemma~\ref{lem:ver-accept}: the checkers' verdicts are in the archived logs, and the acceptance programs re-check the
+binding of each verdict to the formula of the paper. Re-running is needed only to remove assumption~\ref{A:logs} for a
+step, since the DRAT and LRAT proofs themselves were not stored (item~(2) of Section~\ref{ssec:ver-limits}).
+\endgroup

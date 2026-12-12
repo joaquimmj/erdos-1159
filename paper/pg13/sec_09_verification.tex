@@ -1,0 +1,398 @@
+% sec_09_verification.tex -- Verification status
+\providecommand{\PG}{\mathrm{PG}}
+\providecommand{\PGL}{\mathrm{PGL}}
+\providecommand{\F}{\mathbb{F}}
+
+\section{Verification status}\label{sec:verification}
+
+This section contains no new mathematics. It lists, for every step of the proof of Theorem~\ref{thm:main}, the kind
+of proof (Section~\ref{sec:intro-kinds}), how the step is established, where the corresponding files are in the
+repository~\cite{repo}, and what has to be trusted beyond the written arguments of this paper
+(\S\ref{ssec:ver-table}). We then state precisely what an accepted computation proves
+(Lemma~\ref{lem:ver-accept}), formulate Theorem~\ref{thm:main} as a statement conditional on an explicit list of
+assumptions about programs (Proposition~\ref{prop:ver-trust}), and list the known limitations of the checks
+(\S\ref{ssec:ver-limits}). Ways in which some steps could be given a stronger kind of proof are recorded in remarks
+(\S\ref{ssec:ver-remarks}); none of them is needed for the proof.
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{What an accepted computation proves}\label{ssec:ver-accept}
+
+All computational steps of the proof have the same logical form: a \emph{generator} $G$ (a program in~\cite{repo})
+maps an \emph{item} $i$ of a finite list $I$ to a CNF formula $G(i)$, a written lemma states that every minimal cap-$4$
+blocking set of the relevant case yields a model of $G(i)$ for some $i\in I$ (a \emph{coverage lemma}), and a
+\emph{checker} certifies that each $G(i)$ is unsatisfiable. Write $H(F)$ for the hash of a file $F$ that is recorded in
+the logs: the sha256 value, or its first $16$ hexadecimal digits (the latter in the item lines of route~C and of route~B except $6$-$27$, whose item lines carry the full sha256).
+
+A checker $C$ is \emph{sound} if it prints its verifying verdict only on a proof that is a valid refutation of the
+formula it read; in particular, if a sound checker prints its verifying verdict, the formula it read is unsatisfiable.
+
+\begin{lemma}[Accepted items]\label{lem:ver-accept}
+\emph{[proof in the paper]}
+Let $i$ be an item and $F$ the file on which a run executed the checkers. Assume:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item the log line of item $i$ was written by the run, and the hash $h$ in it is $H(F)$;
+\item the acceptance program recomputed $G(i)$ from the generator in~\cite{repo} and found $H(G(i))=h$;
+\item $H(F)=H(G(i))$ implies $F=G(i)$.
+\end{enumerate}
+If at least one of the checkers whose verdicts are required in the line is sound, then $G(i)$ is unsatisfiable. If in
+addition a coverage lemma holds for $(G,I)$ and the acceptance program found such a line for every $i\in I$, then the
+case is empty.
+\end{lemma}
+
+\begin{proof}
+Let $C$ be a sound checker whose verdict is in the line. By (a) the formula it read is the file $F$ with $H(F)=h$ (in
+route~C the run script hashes the file, makes it read-only, gives both checkers this file and hashes it again after
+the run, \S\ref{ssec:enc-checking}; in the DRAT routes the hash is taken of the file passed to the solver and to
+\texttt{drat-trim}). Since $C$ is sound, $F$ is unsatisfiable. By (b) and (c), $F=G(i)$, so $G(i)$ is unsatisfiable.
+For the second statement, suppose a minimal cap-$4$ blocking set $S$ of the case exists. By the coverage lemma there is
+an $i\in I$ such that $G(i)$ has a model obtained from $S$; but $G(i)$ is unsatisfiable by the first statement. Hence
+no such $S$ exists.
+\end{proof}
+
+In route~C two checkers are required for every item (\S\ref{ssec:enc-checking}), so the lemma needs only one of
+\texttt{lrat-check-strict} and \texttt{lrat-trim} to be sound. In the DRAT routes there is one checker,
+\texttt{drat-trim}. Assumption~(b) holds in the full form for route~C, for case $8$-$26$, for $6$-$27$ with
+$t_4=39$, for the frames of Proposition~\ref{prop:tmax}(a) and for the cube-and-conquer closure of $8$-$25$; where it
+holds only in a weaker form, this is stated in Table~\ref{tab:ver} and in item~(4) of \S\ref{ssec:ver-limits}.
+Assumption~(c) is the usual collision assumption; for the $16$-digit prefixes it says that the formula checked and the
+formula rebuilt do not differ while agreeing in the first $64$ bits of their sha256 values. For the exact certificates
+the same lemma applies with ``formula'' replaced by ``certificate'' and ``checker'' by the exact verifier of the
+certificate; there no hash of an input formula is involved, since each verifier rebuilds the linear system itself from
+$(q,k,s,t)$ (Sections~\ref{sec:counting} and~\ref{sec:polynomial}).
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{The steps of the proof}\label{ssec:ver-table}
+
+Table~\ref{tab:ver} has one row per step of the proof of Theorem~\ref{thm:main}, in the order of
+Figure~\ref{fig:deps}. The column ``kind'' uses the abbreviations of Table~\ref{tab:cases24}: P $=$ proof in the paper,
+C $=$ exact certificate, D $=$ DRAT-verified solver run, L $=$ LRAT-verified search, E $=$ exhaustive search. The
+column ``residual trust'' lists what has to be trusted in addition to the written proofs of this paper; ``---'' means
+nothing. Hashes are given by their first $16$ hexadecimal digits; full values are in Appendix~\ref{app:repro}.
+Program tests mentioned in the column ``how checked'' are tests, not parts of proofs.
+
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\sloppy
+\begin{longtable}{p{3.0cm}p{1.0cm}p{4.9cm}p{3.1cm}p{2.6cm}}
+\caption{Verification status of the steps of the proof of Theorem~\ref{thm:main}.}\label{tab:ver}\\
+\toprule
+statement & kind & how checked & files & residual trust\\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\emph{Table~\ref{tab:ver}, continued}}\\
+\toprule
+statement & kind & how checked & files & residual trust\\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\emph{continued on the next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+%
+\multicolumn{5}{l}{\emph{Preliminaries (Section~\ref{sec:prelim})}}\\
+Standard equations, moment bound, spectra (Lemmas~\ref{lem:std}, \ref{lem:tsol}, Prop.~\ref{prop:quad}) & P &
+written proofs (double counting) & --- & ---\\
+Reduction to minimal sets, tangents (Lemma~\ref{lem:minimal}); cases (Def.~\ref{def:case}) & P & written proof & --- &
+---\\
+The $37$ cases (Prop.~\ref{prop:cases37}) & P & closed formulas in the text; the same list is printed by
+\path{src/gen_cube.py} \texttt{13 -{}-list} (cross-check) & \path{results/cases_q13_cap4.txt} & ---\\
+Pair equations (E0)--(E3) (Lemma~\ref{lem:pairs}) & P & written proof & --- & ---\\
+\midrule
+\multicolumn{5}{l}{\emph{From $37$ to $24$ cases (Sections~\ref{sec:counting}, \ref{sec:polynomial})}}\\
+Theorem~\ref{thm:count13}, ten cases & C $+$ P & $67$ Farkas certificates; \path{verify_certs.py}
+(\texttt{5fc7b10c57fb2a09}): ``67 certificates verified exactly'', ``27 cases remain open of 37 ; 10 excluded by exact
+certificates''; second checker \path{mycheck.py} (\texttt{c80de09cc85b67ce}): ``67 of 67 certificates verified'', same
+cases and windows & \path{results/counting/certs_p13.json} (\texttt{950152f8ca8f1252}),
+\path{verify_out_p13.txt}, \path{results/independent_checks/counting_checker/} & one of the two verifiers; $z=0$ in
+the $45$ general entries (read off the file, not asserted by either verifier)\\
+Case $7$-$22$ & P & proof by hand (Theorem~\ref{thm:count13}); also excluded by Theorem~\ref{thm:poly} & --- & ---\\
+Lemmas~\ref{lem:P} (pencil) and~\ref{lem:Delta} (discriminant), Cor.~\ref{cor:Delta-lin} & P & written proofs; tested
+on Klein's set of $\PG(2,11)$ and on random minimal blocking sets & \path{results/counting/polynomial/} & ---\\
+Theorem~\ref{thm:poly}(b): $6$-$23$, $7$-$23$ & C $+$ P & $8$ certificates; \path{verify_o.py}
+(\texttt{9f59614592b48170}) re-derives the admitted types from Lemmas~\ref{lem:P}, \ref{lem:Delta}: ``24 of 37 cases
+remain open'' & \path{certs_o_p13.json} (\texttt{6e8c5261bc5dfdf1}), \path{verify_o_p13.txt} & \path{verify_o.py}\\
+\midrule
+\multicolumn{5}{l}{\emph{Tools for route A (Sections~\ref{sec:counting}, \ref{sec:polynomial})}}\\
+Prop.~\ref{prop:l2kills}: $6$-$24$/$33$, $7$-$24$/$31,32$, $10$-$33$/$73$ & C & level-two certificates $1/1$, $4/4$,
+$439/439$, $6/6$; \path{verify_l2bb.py} (\texttt{3a1c95450fe4ba12}): ``CASE IMPOSSIBLE'', ``unconditional'' &
+\path{results/counting/l2kills/} (four files, outputs) & \path{verify_l2bb.py}\\
+Lemmas~\ref{lem:T}, \ref{lem:triple}, root bound~\eqref{eq:B4}, Cor.~\ref{cor:n6} & P & written proofs & --- & ---\\
+Prop.~\ref{prop:tmax}(a) (T3) & D $+$ E $+$ P & frame reduction Lemma~\ref{lem:t3frame} (proof; orbit list by
+\path{enum3.py}, completeness recomputed by the separately written brute-force program
+\path{paper/pg13/checks/orbit_check.py} over all $3{,}045{,}328$ configurations, output archived); $1{,}711$ CNFs \texttt{s VERIFIED} (run 48210142728); \path{accept_t3.py} (\texttt{a099e37e42e8eb47})
+rebuilds every CNF: ``candidates 1711, verified 1711, missing 0, bad 0, cnf hash mismatches 0'' &
+\path{compute/lemmaT25/} (\path{canon3.txt}, \path{out/}) & \texttt{drat-trim} (pinned commit, logged); \path{cnfr.py};
+orbit programs\\
+Remark~\ref{rem:tmaxb} (T4--T6) & D $+$ E & second derivation of $T_{\max}\le3$ at $s=24$; not used &
+\path{results/counting/lemmaT/} & not used\\
+Cor.~\ref{cor:624t36} ($6$-$24$, $t_4=36$) & P $+$ D & three-line count with Prop.~\ref{prop:tmax}(a); cross-check
+$597/597$ certificates with $T_{\max}=3$ & \path{l2_6_36_T3.json.gz} & as Prop.~\ref{prop:tmax}(a)\\
+\midrule
+\multicolumn{5}{l}{\emph{Soundness of the splits (Section~\ref{sec:encodings})}}\\
+Type pruning (Lemma~\ref{lem:typeprune}) & P $+$ C & restricted certificates; \path{check_ranges.py}
+(\texttt{cab361241b371552}) with \path{verify_l2bbK.py}: $14$ times ``PLAN VERIFIED'', ``ALL PLANS VERIFIED''; re-run by
+\path{accept.py} in each plan case & \path{compute/typeprune/} (\path{plan_t4.txt}, \path{check_ranges.txt}) &
+\path{verify_l2bbK.py}\\
+Normal form and reductions (Lemmas~\ref{lem:pencilaction}, \ref{lem:norm}, \ref{lem:nffacts}, \ref{lem:R4},
+\ref{lem:R5}, \ref{lem:R9}, \ref{lem:R8}, \ref{lem:Zsplit}, Cor.~\ref{cor:itemsB}) & P & written proofs; tests
+\path{test_cube.py}, \path{test_R45.py} & --- & ---\\
+Relaxation, base encoding, cubes (Lemmas~\ref{lem:relax}, \ref{lem:basecnf}, \ref{lem:cubes}) & P & written proofs;
+that the generators emit the clauses described is tested on known cap-$4$ sets of $\PG(2,7)$, $\PG(2,11)$ &
+\path{src/}, \path{compute/*/} & generators\\
+All-$t_4$ split, lex-leader, R8g, tangent count, D1/D1o, R11d, kept item (Lemmas~\ref{lem:allt4},
+\ref{lem:lexleader}, \ref{lem:r8g}, \ref{lem:tancount}, Cors.~\ref{cor:d1}, \ref{cor:r11d}, \ref{cor:keptitem}),
+coverage (Thm.~\ref{thm:coverC}) & P & written proofs; tests \path{test_clsvec.py}, \path{test_dropd1.py},
+\path{test_dropd1o.py} & \path{compute/allt4q/}, \path{compute/harditems/} & that \path{mkcaseq.py},
+\path{pencilreps826.py}, \path{dropd1.py}, \path{dropd1o.py} compute the sets defined\\
+Direct CNF (Lemma~\ref{lem:direct}) & P & written proof; \path{dcnf.py} compared with three other builders; all
+$224{,}165$ clauses of item $\#0$ of $8$-$26$ checked by unit propagation (test) & \path{compute/xcc/} &
+\path{dcnf.py}\\
+\midrule
+\multicolumn{5}{l}{\emph{Route A (\S\ref{ssec:routeA})}}\\
+$6$-$24$ (Prop.~\ref{prop:A624}) & C $+$ P $+$ D & $t_4=33$: Prop.~\ref{prop:l2kills}; $35$: $201/201$ certificates,
+$T_{\max}=4$, \path{verify_l2bbT.py}; $36$: Cor.~\ref{cor:624t36} & \path{results/counting/lemmaT/certs/},
+\path{results/counting/l2kills/} & verifiers; T3 as above\\
+$6$-$25$ (Prop.~\ref{prop:A625}) & C $+$ P $+$ D & $T_{\max}=2$ and root bound: no integer level-one vector for
+$t_4=33,\dots,37$; \path{verify_l2bbTg.py}; generated and verified twice (second time run 48218734753), equal hashes &
+\path{results/counting/lemmaT25/} & \path{verify_l2bbTg.py}; certificates archived by hash and command\\
+$7$-$24$, $t_4\in\{31,32,33,$ $35,36,37,40\}$ (Prop.~\ref{prop:A724}) & C $+$ P $+$ D & certificates $4/4$, $439/439$,
+$1{,}566/1{,}566$, $11{,}363/11{,}363$, $13{,}800/13{,}800$, $30{,}114/30{,}114$, $19/19$ (Table~\ref{tab:A724}); runs
+47508316774, 47537866724, 47567655728 and locally, equal hashes & \path{results/counting/l2T24/},
+\path{results/counting/c724_l2box/} & verifiers; $t_4\ge35$ archived by hash and command\\
+$7$-$24$, $t_4=38$ (Prop.~\ref{prop:A724}) & C $+$ P & $2{,}819/2{,}820$ certified; the survivor is excluded by
+Lemma~\ref{lem:P}(P1) (written argument) & \path{compute/c724_l2box/README.md} & survivor copied from that file\\
+\midrule
+\multicolumn{5}{l}{\emph{Route B (\S\ref{ssec:routeB})}}\\
+$6$-$27$, $t_4=39$ (Prop.~\ref{prop:B627a}) & D $+$ P & $3{,}346$ cubes \texttt{s VERIFIED} (run 47400317213);
+\path{check627.py} (\texttt{550e975f2c32f0ae}) rebuilds all: $3{,}346$ equal, $0$ mismatches (run 47445502240) &
+\path{results/q13_627/} & \texttt{drat-trim}; \path{cube39.py}\\
+$6$-$27$, $t_4=40$ (Prop.~\ref{prop:B627b}) & E $+$ P & reduction Lemma~\ref{lem:640red}; two programs, $56$ items
+each, all \texttt{sols=0}, locally and in run 47432469250; third program $28$ items, $0$ solutions (log
+\path{paper/pg13/checks/run627.log}) &
+\path{results/q13_627/}, \path{results/independent_checks/e640d_tomv/} & the search programs (no certificate)\\
+$7$-$24$, $t_4=39$ (Prop.~\ref{prop:B739}) & D $+$ C $+$ P & $18{,}480$ items \texttt{s VERIFIED} (runs 47541192060,
+47559221123); \path{accept739.py} (\texttt{c9e85852e8d17f01}): indices and verdicts, ``ACCEPTED'' &
+\path{results/q13_724_t39/} & \texttt{drat-trim}; generator and run script (no rebuild); facts (F1)--(F3)\\
+$8$-$25$ (Prop.~\ref{prop:B825}) & D $+$ P & $6{,}600$ items (run 47406096813), no rebuild; second closure by cube
+and conquer (run 47426266247), \path{check_cnc.py} (\texttt{f318127cc5c74a0c}) rebuilds all: ``30/30 items closed
+CASE CLOSED'' & \path{results/q13_825/} & \texttt{drat-trim}; \path{check_cnc.py}\\
+$8$-$26$ (Prop.~\ref{prop:B826}) & D $+$ P & $6{,}600$ items (run 47643074726); \path{accept826all.py}
+(\texttt{449fdc0e7e8a9e38}) ``ACCEPTED''; \path{rehash826all.py}: all $6{,}600$ hashes rebuilt and equal &
+\path{results/q13_826_all/} & \texttt{drat-trim}; \path{gen826all.py}\\
+$9$-$28$, $10$-$31$ (Prop.~\ref{prop:B928}) & D $+$ P & $4{,}620$ resp.\ $1{,}980$ Z-items, each with $220$ leaves
+\texttt{s VERIFIED}; \path{check_base.py} (\texttt{eaae56fcb3477934}) rebuilds every base CNF: $0$ mismatches,
+``ACCEPT''; leaves bound by a digest & \path{results/q13_928/}, \path{results/q13_1031/} & \texttt{drat-trim};
+\path{gen2.py}; \path{units.py} and \path{item.sh} for the leaves\\
+\midrule
+\multicolumn{5}{l}{\emph{Route C (\S\ref{ssec:routeC})}}\\
+$16$ cases (Prop.~\ref{prop:routeC}) & L $+$ C $+$ P & $575{,}148$ kept items, each \texttt{UNSAT}, \texttt{c VERIFIED}
+and \texttt{s VERIFIED}; \path{accept.py} (\texttt{843e5663c084cf4b}): plan, pinned tool lines, drop set from one
+program, every CNF rebuilt by \path{dcnf.py}, $0$ mismatches, ``ACCEPTED'' in all $16$ cases &
+\path{results/q13_<ks>/acceptance_xcc.txt}, \path{results/q13_<ks>/xcc_<run>/} & one of the two LRAT checkers;
+programs listed in row ``all-$t_4$ split''; the type plans (C) are used only in the eight cases in which a type is
+excluded\\
+\midrule
+\multicolumn{5}{l}{\emph{Upper bound and assembly (Section~\ref{sec:main})}}\\
+Theorem~\ref{thm:upper} ($29$ points, cap $5$) & P & check of the $183$ lines in the text; \path{src/verify.py}
+(\texttt{5c109f9dafdca3fc}) gives the same spectrum $(71,54,24,15,19)$ & \path{results/q13_cap5.txt}
+(\texttt{5c886ee7d79fe133}) & ---\\
+Proof of Theorem~\ref{thm:main} & P & assembly of the rows above (Prop.~\ref{prop:cases24}, Fig.~\ref{fig:deps}) & ---
+& as the rows above\\
+\end{longtable}
+}
+
+\paragraph{Computations that are not part of the proof.} The following computations are reported in other sections
+or in~\cite{repo} as cross-checks; no step of the proof depends on them: Theorem~\ref{thm:sym} (no symmetric cap-$4$
+set); Remark~\ref{rem:tmaxb}; the level-two certificate of $6$-$24$ with $t_4=36$ and $T_{\max}=3$;
+Remark~\ref{rem:A724T2}; the type-pruning certificates of the static prunings (\path{check_all.txt}); exclusions of
+single values of $t_4$ by exhaustive tomography searches in cases that route~B or C closes for every $t_4$ (for example
+$8$-$26$ with $t_4=36$ and $8$-$27$ with $t_4=39$); partial DRAT runs on cases later closed by another route (for
+example $420$ items of $9$-$29$ with kissat, $440$ items of $7$-$24$ with $t_4=40$). Solver verdicts without a checked
+certificate and estimates (running times, costs of re-checking) never enter the proof.
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{The proof as a conditional statement}\label{ssec:ver-conditional}
+
+The written parts of the proof are complete; the computer-assisted parts depend on programs. The following
+proposition makes the dependence explicit.
+
+\begin{proposition}[Trust base]\label{prop:ver-trust}
+\emph{[proof in the paper]}
+Assume the following.
+\begin{enumerate}[label=\textup{(A\arabic*)}]
+\item\label{A:verif} \emph{Exact verifiers.} For each kind of exact certificate used, the verifier that was run
+  accepts a certificate only if it satisfies the definition in the paper: for Theorem~\ref{thm:count13} at least one of
+  \path{verify_certs.py} and \path{mycheck.py}; \path{verify_o.py}; \path{verify_l2bb.py}; \path{verify_l2bbT.py},
+  \path{verify_l2bbTg.py} and \path{verify_l2bbT4.py} (route A); \path{verify_l2bbK.py} together with
+  \path{check_ranges.py} (type pruning).
+\item\label{A:drat} \emph{DRAT.} \texttt{drat-trim}, as built in each DRAT run, prints \texttt{s VERIFIED} only on a
+  valid DRAT refutation of the formula it read.
+\item\label{A:lrat} \emph{LRAT.} At least one of \texttt{lrat-check-strict} and \texttt{lrat-trim}, at the pinned
+  versions, prints its verifying verdict only on a valid refutation of the formula it read.
+\item\label{A:gen} \emph{Generators.} Each generator emits exactly the formula described in the paper for each item,
+  and the programs that list items and drop sets (\path{mkcaseq.py}, \path{pencilreps826.py}, \path{dropd1.py},
+  \path{dropd1o.py} with the functions \texttt{frames} and \texttt{class\_rank} of \path{compute/harditems/genh.py},
+  \path{compute/allt4p/mkcasep.py} (kept types), \path{items.py}, \path{split826.py}, \path{pencilreps724.py},
+  \path{enum3.py}) compute the sets the paper defines. Where acceptance does not rebuild a formula (item~(4) of \S\ref{ssec:ver-limits}), the run used the
+  generator in~\cite{repo} with the options recorded in its run script.
+\item\label{A:logs} \emph{Logs.} The archived job logs and output files are faithful records of the runs, and
+  assumption~(c) of Lemma~\ref{lem:ver-accept} holds for every logged hash.
+\item\label{A:search} \emph{Exhaustive search.} At least one of the three programs of Proposition~\ref{prop:B627b}
+  enumerates the whole search space defined by Lemma~\ref{lem:640red} (including the correctness of its division into
+  items and of any normalisation it applies) and reports every solution.
+\item\label{A:accept} \emph{Acceptance programs.} Each acceptance program checks what the paper says it checks:
+  \path{accept.py}, \path{accept739.py}, \path{check_base.py}, \path{accept826all.py}, \path{rehash826all.py},
+  \path{check_cnc.py}, \path{check627.py}, \path{accept_t3.py}.
+\end{enumerate}
+Then Theorem~\ref{thm:main} holds.
+\end{proposition}
+
+\begin{proof}
+We follow the proof of Theorem~\ref{thm:main} in Section~\ref{sec:main}. The upper bound (Theorem~\ref{thm:upper}) is a
+proof in the paper. For the lower bound, steps (1) and (2) of that proof are proofs in the paper. Step (3) uses the
+$67$ certificates of Theorem~\ref{thm:count13}, which satisfy the definition by~\ref{A:verif} and then exclude ten
+cases by Lemma~\ref{lem:farkas}, and the proof by hand for $7$-$22$. Step (4) uses the $8$ certificates of
+Theorem~\ref{thm:poly}(b), valid by~\ref{A:verif}, with Lemma~\ref{lem:poly-sound}, whose proof uses
+Lemmas~\ref{lem:P}, \ref{lem:Delta} and Corollary~\ref{cor:Delta-lin}.
+
+Step (5) is Theorem~\ref{thm:cases24}. In route~A each certificate satisfies its definition by~\ref{A:verif}
+(certificates archived by hash only are covered by~\ref{A:logs}, since their verifier output lines are in the logs),
+and Lemmas~\ref{lem:bb}, \ref{lem:level2} and~\ref{lem:l2T} turn them into exclusions; the filter $T_{\max}$ and the
+root bound are justified by Lemmas~\ref{lem:T}, \ref{lem:triple} and Proposition~\ref{prop:tmax}(a). The latter is
+the frame reduction of Lemma~\ref{lem:t3frame}, whose orbit list is correct by~\ref{A:gen}, followed by $1{,}711$ formulas
+that are unsatisfiable by Lemma~\ref{lem:ver-accept} with~\ref{A:drat}, \ref{A:gen}, \ref{A:logs}, \ref{A:accept}
+(the acceptance program rebuilt all of them). The survivor of $7$-$24$ with $t_4=38$ is excluded by Lemma~\ref{lem:P}(P1). In route~B each
+item formula is unsatisfiable by Lemma~\ref{lem:ver-accept} with~\ref{A:drat}, \ref{A:gen}, \ref{A:logs},
+\ref{A:accept} (for $8$-$25$ we use the cube-and-conquer closure, for which (b) and (c) of the lemma hold in full; the
+primary split is a cross-check; where the
+acceptance program did not rebuild the formulas, assumptions (b) and (c) of the lemma are replaced by the last sentence
+of~\ref{A:gen}: the formula checked is then $G(i)$ by that assumption), and the
+coverage lemmas of Sections~\ref{sec:encodings} and~\ref{sec:cases} (Corollary~\ref{cor:itemsB}, Lemmas~\ref{lem:tmz},
+\ref{lem:allt4}, \ref{lem:627struct}--\ref{lem:627cubes}, \ref{lem:739split}, \ref{lem:cubes}) give the exclusion; the
+sub-case $6$-$27$ with $t_4=40$ is excluded by Lemma~\ref{lem:640red} and~\ref{A:search}. The facts (F1)--(F3) of
+Lemma~\ref{lem:739facts} used in the split of $7$-$24$ with $t_4=39$ rest on certificates covered by~\ref{A:verif}
+and~\ref{A:logs}. In route~C, by Lemma~\ref{lem:ver-accept} with~\ref{A:lrat}, \ref{A:gen}, \ref{A:logs}, \ref{A:accept}, the direct
+CNF $\Psi_i$ of every kept item is unsatisfiable; the type plans are valid by~\ref{A:verif}; and
+Theorem~\ref{thm:coverC} gives the exclusion of the $16$ cases. No other ingredient enters.
+\end{proof}
+
+Assumptions \ref{A:verif}--\ref{A:gen} and~\ref{A:accept} concern programs that are short compared with the solvers
+and the search program: the search program \texttt{xccl}, CaDiCaL and kissat are not trusted, since their output is
+accepted only through the checkers. Assumption~\ref{A:logs} concerns the integrity of the archived logs.
+Assumption~\ref{A:search} and the part of~\ref{A:gen} concerning \path{enum3.py} are the only assumptions about
+enumeration programs without a proof certificate; the first is needed for one sub-case only, and for the second the
+orbit list was recomputed by a second, archived program (\path{paper/pg13/checks/orbit_check.py}).
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Trust base and known limitations}\label{ssec:ver-limits}
+
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item \emph{Generators and hashes.} That a generator emits exactly the clauses described in the paper is an
+  implementation claim, supported by tests (\S\ref{ssec:enc-tests}): normal forms of the known cap-$4$ blocking sets of
+  $\PG(2,7)$ and $\PG(2,11)$ satisfy the generated formulas, perturbed sets do not, the direct CNF builder
+  \path{dcnf.py} agrees with three other builders, and one direct CNF was checked clause by clause. A checker certifies
+  only the formula it reads; the logged hashes, compared with the hashes of the rebuilt formulas, bind that formula to
+  the generator in~\cite{repo}.
+\item \emph{Proofs not stored; logs.} The DRAT and LRAT proofs were checked on the runners of a continuous-integration service as they
+  were produced and were not stored (route~C streams each proof to both checkers; in the DRAT routes each proof file
+  was deleted after checking). The verdict lines, hashes and tool lines are in the archived job logs
+  (\path{results/q13_<ks>/xcc_<run>/} for route~C, and the files listed in Table~\ref{tab:ver} for the other routes).
+  The integrity of these logs is assumed (\ref{A:logs}); re-checking a step means re-running it, with the commands of
+  Appendix~\ref{app:repro}.
+\item \emph{Exhaustive search without certificate.} Case $6$-$27$ with $t_4=40$ rests on an exhaustive search: the
+  reduction (Lemma~\ref{lem:640red}) is proved in the paper, and three separately written programs find no solution
+  in the $7$ frames (two of them on all $56$ items each, the third on its own division into $28$ items). No proof
+  certificate exists for this sub-case. The archived source of one of the first two programs differs from the source
+  whose hash was logged in the run by one comment line. The log of the third program is archived as
+  \path{paper/pg13/checks/run627.log}. The only other step resting on an enumeration program without certificate is
+  the orbit list of Lemma~\ref{lem:t3frame}, computed by \path{enum3.py} and recomputed by
+  \path{paper/pg13/checks/orbit_check.py}.
+\item \emph{Acceptance coverage.} The acceptance programs bind the checked formulas to the generators with different
+  strength.
+  \begin{itemize}
+  \item $8$-$25$: for the primary split ($6{,}600$ items) no program rebuilds all formulas; its item script appends an
+    option string that is not logged. The second closure of $8$-$25$ by cube and conquer is accepted with a full
+    rebuild of every item, cover and cube formula (\path{check_cnc.py}).
+  \item $7$-$24$ with $t_4=39$: \path{accept739.py} checks that the $18{,}480$ indices are distinct and complete, that
+    each carries the (pencil, $t$, $Z$) of the index map, and the verdicts; it does not rebuild the formulas. The
+    certificates behind the facts (F1)--(F3) of Lemma~\ref{lem:739facts} are archived by hash and regeneration command.
+  \item $9$-$28$ and $10$-$31$: \path{check_base.py} rebuilds every base formula $F(t,M,Z)$ and compares its hash; a
+    leaf formula is the base formula with the $13$ unit clauses of $Z_m$ written by \path{units.py}, and its hash is
+    recorded in a per-leaf line whose file is bound to the item line only by a digest; the per-leaf files are not
+    archived, and the hashes of \path{item.sh} and \path{units.py} are not logged. For these two cases the archive
+    holds the Z-item verdict lines (\path{items_done.txt}, each \texttt{UNSAT-VERIFIED leaves=220/220}) and the
+    acceptance output; the per-chunk summaries and the logged generator hash (\texttt{df71d9b2c88e2ca0}) are recorded
+    only in \path{results/q13_cap4_status.md}, and the job logs themselves are not archived. Likewise, for $8$-$25$
+    and $7$-$24$ with $t_4=39$ only per-item verdict tables are archived; full job logs are archived for route~C, and
+    chunk summaries for $8$-$26$.
+  \item Some level-two certificates are archived by hash and regeneration command rather than as files: route~A for
+    $7$-$24$ with $t_4\in\{35,36,37,38,40\}$ (files of up to some tens of megabytes) and $6$-$25$ with
+    $t_4\in\{33,\dots,37\}$ (trees without integer vectors; their complete verifier output lines are archived in
+    \path{results/counting/lemmaT25/}). Each was generated and verified on two machines with equal hashes. The
+    certificate of $7$-$24$ with $t_4=33$ is archived as a file. For $7$-$24$ with
+    $t_4=38$ the type vector of the single survivor is recorded in the text of \path{compute/c724_l2box/README.md}, and
+    its exclusion is the written argument with (P1), since the verifier has no option for the bound
+    $v_1\ge2q+1-s$.
+  \item The \texttt{drat-trim} commit is pinned and logged for the frames of Proposition~\ref{prop:tmax}(a) and the
+    checkers of route~C; the other DRAT routes built \texttt{drat-trim} from its public repository at run time without
+    logging the commit.
+  \end{itemize}
+\item \emph{A defect of \texttt{lrat-check-strict}.} The pinned checker can write beyond its clause table on a lemma
+  longer than about half of the current table size (\S\ref{ssec:enc-checking}). This cannot affect an accepted item:
+  acceptance requires the verdict of \texttt{lrat-trim} on the same proof stream and the same file as well, so at worst
+  the acceptance of an item rests on \texttt{lrat-trim} alone, which is what~\ref{A:lrat} allows; moreover the
+  lemmas written by \texttt{xccl} are negated partial assignments of the $169$ point variables, so they have at most
+  $169$ literals, while the table has about $4.4\cdot10^5$ entries from the start.
+\item \emph{Uses of (P1).} The bound $v_1(P)\ge2p+1-s$ of Lemma~\ref{lem:P}(P1) (the Blokhuis--Brouwer
+  bound~\cite{BB86}, Theorem~\ref{thm:BB}) enters the case analysis in three places: the drop rule D1 with $m=2$ tangents
+  for $7$-$25$ (Lemma~\ref{lem:tancount}; $m=\max(1,2p+1-s)$ exceeds $1$ only at $s=25$); the survivor of $7$-$24$ with
+  $t_4=38$; and the side constraint $v_1\ge3$ on $S$ (option \texttt{--tan 3}) in the split of $7$-$24$ with
+  $t_4=39$. Lemma~\ref{lem:P} as a whole, (P1) included, also enters Theorem~\ref{thm:poly} through the admitted
+  types. (P1) is proved in Section~\ref{sec:polynomial}, so the published bound is used only through its proof in this
+  paper.
+\item \emph{Results not used.} Blokhuis' lower bound $3(p+1)/2$ for nontrivial blocking sets~\cite{Blo94} and the
+  classification of small minimal blocking sets of Blokhuis, Brouwer and Wilbrink~\cite{BBW03} are not used anywhere
+  in the proof; they appear only in remarks (Remark~\ref{rem:s21}).
+\end{enumerate}
+
+\paragraph{Further points.} The brute-force program that recomputed the orbit completeness of the $1{,}711$ frames of
+Lemma~\ref{lem:t3frame} is archived as \path{paper/pg13/checks/orbit_check.py}, with its output. The acceptance
+program of route~C prints the hashes of the drop program and of the key table (\texttt{e86e8c735c11fb35} and
+\texttt{17a251b6c22c0e3d} in all eleven D1o acceptances) and of \path{dcnf.py} and \path{run_item.sh}, but does not
+itself refuse a different hash of \path{dropd1o.py} or \path{mkcaseq.py}; the printed values agree with the files
+listed in Appendix~\ref{app:repro}. Several docstrings of pinned programs contain arguments that differ from those of
+this paper (the justification of R11d in \path{dropd1.py}, \S4; see the status paragraph after
+Corollary~\ref{cor:r11d}); the paper's proofs are the reference versions, and the docstrings are not used.
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Possible strengthenings}\label{ssec:ver-remarks}
+
+\begin{remark}[A route with $T_{\max}=2$ for $6$-$24$ and $7$-$24$]\label{rem:ver-tmax2}
+\emph{[not used]}
+The level-two trees of route~A for $6$-$24$ and $7$-$24$ were computed with $T_{\max}\in\{3,4,5\}$, before
+Proposition~\ref{prop:tmax}(a) gave $T_{\max}=2$. Recomputing them with the generator \path{compute/lemmaT25/itemg.py}
+and $T_{\max}=2$ (as was done for $6$-$25$) would give archived certificates for these cases that use only
+Lemmas~\ref{lem:T}, \ref{lem:triple} and the computation T3; Remark~\ref{rem:A724T2} shows that already the existing
+trees exclude $7$-$24$ with $t_4\in\{38,39\}$ under $T_{\max}=2$. Such a route would remove from these cases the
+DRAT-verified split of $7$-$24$ with $t_4=39$ and the use of (P1) for the survivor at $t_4=38$.
+\end{remark}
+
+\begin{remark}[An LRAT route for $6$-$27$]\label{rem:ver-627}
+\emph{[not used]}
+Case $6$-$27$ can be treated by route~C like the other cases: the items of \path{mkcaseq.py} \texttt{6 27} with a drop rule,
+accepted by \path{accept.py}. Since route~C fixes no value of $t_4$, this would give an LRAT-verified closure of the
+whole case, including $t_4=40$, and remove item~(3) of \S\ref{ssec:ver-limits}. The required computation is large and
+has not been carried out.
+\end{remark}
+
+\begin{remark}[Acceptance]\label{rem:ver-accept}
+\emph{[not used]}
+The gaps of item~(4) of \S\ref{ssec:ver-limits} can be closed by computations of moderate size: a full rebuild of the
+$6{,}600$ formulas of the primary split of $8$-$25$ (of the order of $2$ CPU-hours [estimate]) and of the $18{,}480$
+formulas of $7$-$24$ with $t_4=39$ (of the order of $8$ CPU-hours [estimate]); a rebuild of the leaf formulas of
+$9$-$28$ and $10$-$31$ from \path{units.py}, at least on a sample; publication of the large level-two certificates;
+and a verifier option for the bound $v_1\ge2q+1-s$ so that the survivor of $7$-$24$ with $t_4=38$ is excluded by the
+verifier itself. Re-checking a sample of the DRAT proofs with a second checker would in addition reduce~\ref{A:drat}
+for route~B to the same form as~\ref{A:lrat}.
+\end{remark}

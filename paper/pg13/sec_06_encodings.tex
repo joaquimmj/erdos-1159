@@ -1,0 +1,950 @@
+% sec_06_encodings.tex -- Normal forms, splits, encodings and their soundness
+\section{Normal forms, splits, encodings and their soundness}\label{sec:encodings}
+
+This section is the bridge between the mathematics and the computations of Section~\ref{sec:cases}. A computation
+can only show that a finite list of explicit formulas is unsatisfiable; the statements proved here say that this is
+enough. Every lemma, corollary and theorem of this section is \emph{[proof in the paper]}. Programs enter in three
+ways, and each is named where it occurs: (i) some finite sets are defined here mathematically and listed by a program
+that evaluates the definition by exhaustive enumeration (canonical pencils, the sets $\mathrm{canon}_X(13,k)$, the
+item lists); (ii) the generators of the formulas are claimed to emit exactly the clauses described here (an
+implementation claim; for the direct CNF of \S\ref{ssec:enc-direct} it is supported by four separately written
+builders that produce the same clause set); (iii) unsatisfiability itself is certified by the proof checkers of
+\S\ref{ssec:enc-checking}. The tests of \S\ref{ssec:enc-tests} are tests, not proofs.
+
+\emph{Standing conventions.} Throughout, $q=13$ unless stated otherwise (several statements hold verbatim for every
+prime $q$, and are used for $q=7,11$ in tests), $N=q^2+q+1=183$, and points and lines of $\PG(2,13)$ are written in
+homogeneous coordinates over $\F_{13}$; elements of $\F_{13}$ are identified with $0,1,\dots,12$. $S$ denotes a
+minimal cap-$4$ blocking set in case $(k,s)$ (Definition~\ref{def:case}); in every case of
+Table~\ref{tab:cases37} $k\ge6$, so $k\ge2$ always holds. A \emph{$k$-point} of $S$ is a point $P\in S$ with
+$v_4(P)=k$ (\S\ref{ssec:count-typeprune}). Collineations of $\PG(2,13)$ are elements of $\PGL(3,13)$ ($13$ is prime);
+they preserve minimality, the case $(k,s)$, the spectrum and the types of points (\S\ref{ssec:prelim-coord}). We
+use repeatedly that by Lemma~\ref{lem:minimal}(b) every point of $S$ lies on a tangent.
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{The normal form}\label{ssec:enc-normal}
+
+Put
+\begin{gather*}
+  P_0=(0,0,1),\qquad Q_1=(1,0,0),\qquad R=(1,0,1),\\
+  L_0=\{x=0\},\qquad L_1=\{y=0\},\qquad L_2=\{y=x\},\qquad M_1=\{z=0\}.
+\end{gather*}
+The lines through $P_0$ are $L_0$ and the $13$ lines $\{y=\mu x\}$, $\mu\in\F_{13}$; we call $\mu$ the
+\emph{slope} (or pencil coordinate) of $\{y=\mu x\}$ and give $L_0$ the slope $\infty$. Thus the pencil of $P_0$ is
+identified with $\widehat{\F}=\F_{13}\cup\{\infty\}$, and $L_1$, $L_2$ have slopes $0$, $1$. The line
+$\{y=\mu x\}$ consists of $P_0$ and the $13$ \emph{affine points} $(1,\mu,z)$, $z\in\F_{13}$; the line $L_0$
+consists of $P_0$ and the points $(0,1,z)$.
+
+\paragraph{Projective structure of a pencil.} For a point $P$ let $\mathrm{pen}(P)$ be the set of the $14$ lines
+through $P$. For $h\in\PGL(3,13)$ with $h(P)=P_0$ let $\sigma_h\colon\mathrm{pen}(P)\to\widehat\F$ send $L$ to the
+slope of $h(L)$. Recall that $\PGL(2,13)$ acts on $\widehat\F$ by Möbius maps $\mu\mapsto(a\mu+b)/(c\mu+d)$, and
+that it is sharply $3$-transitive: for distinct $a_0,a_1,a_2\in\widehat\F$ there is exactly one
+$\rho\in\PGL(2,13)$ with $\rho(a_0,a_1,a_2)=(\infty,0,1)$.
+
+\begin{lemma}[Action on the pencil]\label{lem:pencilaction}
+\emph{[proof in the paper]}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let $h\in\PGL(3,13)$ fix $P_0$. Then $h$ permutes the lines through $P_0$, and on slopes it acts by a Möbius
+  map. If $h$ also fixes $L_0$, it acts on slopes by an affine map $\mu\mapsto(\beta+\delta\mu)/\alpha$. If $h$ has
+  the form $(x,y,z)\mapsto(x,y,\ell(x,y,z))$ for a linear form $\ell$ with nonzero $z$-coefficient, it fixes every line
+  through $P_0$.
+\item Let $P$ be a point and $L_0',L_1',L_2'$ distinct lines through $P$. There is exactly one map
+  $g\colon\mathrm{pen}(P)\to\widehat\F$ of the form $\rho\circ\sigma_h$ ($\rho\in\PGL(2,13)$, $h(P)=P_0$) with
+  $g(L_0',L_1',L_2')=(\infty,0,1)$. Every collineation $h$ with $h(P)=P_0$, $h(L_0')=L_0$, $h(L_1')=L_1$,
+  $h(L_2')=L_2$ satisfies $\sigma_h=g$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) A matrix of $h$ maps $(0,0,1)$ to a multiple of itself, so its third column is $(0,0,\gamma)^{\mathsf T}$ and
+$h(x,y,z)=(a_{11}x+a_{12}y,\ a_{21}x+a_{22}y,\ a_{31}x+a_{32}y+\gamma z)$ with
+$\det h=\gamma\,(a_{11}a_{22}-a_{12}a_{21})\ne0$. The line through $P_0$ and $(x_0,y_0,0)$ is mapped to the line
+through $P_0$ and $(a_{11}x_0+a_{12}y_0,\ a_{21}x_0+a_{22}y_0,\ 0)$, so on slopes $\mu=y_0/x_0$ the action is
+$\mu\mapsto(a_{21}+a_{22}\mu)/(a_{11}+a_{12}\mu)$, a Möbius map (with the usual conventions at $\infty$). If $h$ fixes
+$L_0$, i.e.\ $\infty$, then $a_{12}=0$ and the map is affine, with $\alpha=a_{11}$, $\beta=a_{21}$, $\delta=a_{22}$.
+If $h$ does not change $x$ and $y$, then $a_{11}=a_{22}=1$, $a_{12}=a_{21}=0$, and the action is the identity.
+
+(b) If $h,h'$ both map $P$ to $P_0$, then $\sigma_{h'}=\sigma_{h'h^{-1}}\circ\sigma_h$, and $h'h^{-1}$ fixes $P_0$,
+so by (a) $\sigma_{h'}$ and $\sigma_h$ differ by a Möbius map. Hence the set
+$\{\rho\circ\sigma_h:\rho\in\PGL(2,13)\}$ does not depend on $h$, and by sharp $3$-transitivity exactly one of its
+elements sends $(L_0',L_1',L_2')$ to $(\infty,0,1)$. A collineation $h$ as in the last sentence gives
+$\sigma_h=\mathrm{id}\circ\sigma_h$ with $\sigma_h(L_0',L_1',L_2')=(\infty,0,1)$, since $L_0,L_1,L_2$ have slopes
+$\infty,0,1$; so $\sigma_h=g$.
+\end{proof}
+
+The maps of the form $\rho\circ\sigma_h$ are the \emph{projectivities} $\mathrm{pen}(P)\to\widehat\F$. If $g$ is a
+projectivity and $c$ a collineation with $c(P')=P$, then $g\circ c$ is a projectivity of $\mathrm{pen}(P')$
+(as $\sigma_h\circ c=\sigma_{hc}$).
+
+\begin{definition}[Normalising data]\label{def:normdata}
+Let $S$ be in case $(k,s)$. \emph{Normalising data} for $S$ is a tuple $D=(P,L_0',L_1',L_2',Q',R',M')$ where $P$ is a
+$k$-point of $S$, $L_0'$ is a tangent of $S$ through $P$, $L_1'\ne L_2'$ are $4$-secants through $P$, $Q'\ne R'$ are
+points of $(S\cap L_1')\setminus\{P\}$ and $M'$ is a tangent of $S$ through $Q'$. A collineation $g$
+\emph{normalises} $D$ if
+\[
+  g(P)=P_0,\ \ g(L_0')=L_0,\ \ g(L_1')=L_1,\ \ g(L_2')=L_2,\ \ g(Q')=Q_1,\ \ g(R')=R,\ \ g(M')=M_1.
+\]
+The set $g(S)$ is then called a \emph{normal form} of $S$ (for $D$).
+\end{definition}
+
+Normalising data exist: a $k$-point exists by definition of the case; it lies on a tangent (minimality); $k\ge2$
+gives two $4$-secants; $|S\cap L_1'|=4$ gives $Q',R'$; and $Q'$ lies on a tangent (minimality).
+
+\begin{lemma}[Normal form]\label{lem:norm}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set of $\PG(2,q)$ in case $(k,s)$ with $k\ge2$, $q$ any prime power. For every
+normalising data $D$ there is a collineation $g$ normalising $D$, and it is unique. Consequently $S$ has a normal
+form, and every normal form $N=g(S)$ is a minimal cap-$4$ blocking set in case $(k,s)$ with: $P_0,Q_1,R\in N$;
+$v_4(P_0)=k$ and the type of $P_0$ in $N$ equals the type of $P$ in $S$; $L_0$ is a tangent at $P_0$; $L_1,L_2$ are
+$4$-secants; $M_1$ is a tangent at $Q_1$.
+\end{lemma}
+
+\begin{proof}
+Write $D=(P,L_0',L_1',L_2',Q',R',M')$. We compose six collineations; each fixes what the previous ones have placed,
+and we rename the images of the data after each step.
+
+(1) $\PGL(3,q)$ is transitive on flags (Lemma~\ref{lem:flag}, whose proof is valid for every $q$), so after a
+collineation $P=P_0$ and $L_0'=L_0$.
+
+(2) Now $L_1'=\{y=\mu_1x\}$ for some $\mu_1\in\F_q$ ($L_1'\ne L_0$ as $L_0$ is a tangent). The map
+$(x,y,z)\mapsto(x,y-\mu_1x,z)$ fixes $P_0$, fixes $L_0$ pointwise and sends $L_1'$ to $L_1$.
+
+(3) Now $Q'=(1,0,b)$ for some $b$ ($Q'\in L_1\setminus\{P_0\}$). The elation $(x,y,z)\mapsto(x,y,z-bx)$ (centre
+$P_0$, axis $L_0$) does not change $x,y$, so it fixes every line through $P_0$ (Lemma~\ref{lem:pencilaction}(a)), and
+it sends $Q'$ to $Q_1$.
+
+(4) $M'$ is a tangent at $Q_1$, so $M'\ne L_1$ (a $4$-secant), hence $P_0\notin M'$ (otherwise $M'=P_0Q_1=L_1$), and
+$M'$ meets $L_0$ in a point $(0,1,r)$. The map $(x,y,z)\mapsto(x,y,z-ry)$ fixes every line through $P_0$
+(Lemma~\ref{lem:pencilaction}(a)), fixes $L_1=\{y=0\}$ pointwise (hence $Q_1$), and sends $(0,1,r)$ to $(0,1,0)$;
+therefore it sends $M'$, the line through $Q_1$ and $(0,1,r)$, to the line through $(1,0,0)$ and $(0,1,0)$, which is
+$M_1$.
+
+(5) $L_2'\ne L_0$ (a tangent) and $L_2'\ne L_1$, so $L_2'=\{y=\mu_2x\}$ with $\mu_2\ne0$. The map
+$\mathrm{diag}(1,\mu_2^{-1},1)$ sends $L_2'$ to $L_2$, fixes $L_1$ pointwise (so $Q_1$ and $P_0$), and maps $L_0$ and
+$M_1$ to themselves. (It does \emph{not} fix every line through $P_0$: it multiplies all slopes by $\mu_2^{-1}$.)
+
+(6) Now $R'=(1,0,c)$ with $c\ne0$ (as $R'\ne Q_1$). The map $\mathrm{diag}(1,1,c^{-1})$ sends $R'$ to $R$; it fixes
+$P_0$, $Q_1$, every line through $P_0$ (it does not change $x,y$ up to a common scalar), in particular
+$L_0,L_1,L_2$, and maps $M_1=\{z=0\}$ to itself.
+
+The composite normalises $D$. \emph{Uniqueness:} if $g,g'$ both normalise $D$, then $c=g'g^{-1}$ fixes $P_0$, $Q_1$,
+$R$ and the lines $L_0,L_2,M_1$, hence also $(0,1,0)=L_0\cap M_1$ and $(1,1,0)=L_2\cap M_1$. Fixing $(1,0,0)$,
+$(0,1,0)$, $(0,0,1)$ forces $c=\mathrm{diag}(a,b,d)$; fixing $(1,0,1)$ forces $a=d$, and fixing $(1,1,0)$ forces
+$a=b$; so $c$ is the identity of $\PGL(3,q)$. The final assertions hold because collineations preserve incidence,
+minimality, the case and the types of points.
+\end{proof}
+
+Uniqueness is not used in any argument below; it is recorded because it makes the phrase ``the normal form for
+$D$'' meaningful. Flag-transitivity holds for every $q$, so primality of $q$ is not used in Lemma~\ref{lem:norm}.
+
+\begin{lemma}[Facts valid in every normal form]\label{lem:nffacts}
+\emph{[proof in the paper]}
+Let $N$ be a normal form as in Lemma~\ref{lem:norm}. Then:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item no point $(0,1,z)$ is in $N$, and no point $(1,\mu,0)$ with $\mu\ne0$ is in $N$;
+\item $N\cap L_1=\{P_0,Q_1,R,(1,0,t)\}$ for exactly one $t\in\F_q\setminus\{0,1\}$;
+\item for every $\mu\ne0$ with $|N\cap\{y=\mu x\}|=4$ there is exactly one $3$-subset $Z_\mu\subseteq\{1,\dots,q-1\}$ with
+  $N\cap\{y=\mu x\}=\{P_0\}\cup\{(1,\mu,z):z\in Z_\mu\}$; we write $Z=Z(N)=Z_1$ (the set of $L_2$);
+\item $|N|=1+\sum_{\mu\in\F_q}\bigl(|N\cap\{y=\mu x\}|-1\bigr)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $L_0$ is a tangent at $P_0$ and $M_1$ a tangent at $Q_1$; the points $(1,\mu,0)$, $\mu\ne0$, are the points of
+$M_1$ other than $Q_1$ and $(0,1,0)$. (b) $L_1$ is a $4$-secant containing $P_0,Q_1,R$; its other points are
+$(1,0,z)$, $z\ne0,1$. (c) The line has $P_0$ and three affine points of $N$, and $(1,\mu,0)\notin N$ for $\mu\ne0$ by
+(a), as $\mu\ne0$. (For $\mu=0$ the corresponding set is $\{0,1,t\}$, by (b).) (d) The $14$ lines
+through $P_0$ partition the other points, and $L_0$ contributes none by (a).
+\end{proof}
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Reductions of the normal form}\label{ssec:enc-reductions}
+
+This subsection provides the reductions used by the case-specific splits of route~B (Section~\ref{sec:cases}).
+
+\paragraph{The ratio and the class of a $4$-secant.} Let $L$ be a line and $P\in L$. An \emph{affine coordinate on
+$L$ with $P$ at infinity} is a bijection $\zeta\colon L\setminus\{P\}\to\F_q$ of the form $\rho\circ\sigma$, where
+$\sigma$ is induced by a collineation mapping $L$ to $\{y=0\}$ and $P$ to $P_0$, $\sigma(1,0,z)=z$, and $\rho$ is an
+affine map of $\F_q$. (Two such coordinates differ by an affine map: with the
+notation of the proof of Lemma~\ref{lem:pencilaction}(a), a collineation fixing $P_0$ and $\{y=0\}$ has $a_{21}=0$ and
+maps $(1,0,z)$ to $(1,0,(a_{31}+\gamma z)/a_{11})$.) For distinct points $A,B,C\in L\setminus\{P\}$ with
+coordinates $a,b,c$ put
+\[
+  r_P(A,B,C)=\frac{c-a}{b-a}\ \in\ \F_q\setminus\{0,1\}.
+\]
+It does not depend on the affine coordinate (an affine map $z\mapsto\alpha z+\beta$ multiplies numerator and
+denominator by $\alpha$), and collineations preserve it: if $c$ is a collineation, then $\zeta\circ c^{-1}$ is an
+affine coordinate on $c(L)$ with $c(P)$ at infinity. Permuting $(A,B,C)$ gives the six values
+\[
+  r,\quad \frac1r,\quad 1-r,\quad \frac1{1-r},\quad \frac r{r-1},\quad \frac{r-1}r
+\]
+(exchanging $B,C$ gives $1/r$; exchanging $A,B$ gives $(c-b)/(a-b)=1-r$; the others are compositions). This is the
+action of the \emph{anharmonic group} $\Gamma\cong S_3$ on $\F_q\setminus\{0,1\}$. For $q=13$ its orbits are
+\[
+  G=\{3,5,6,8,9,11\},\qquad H=\{2,7,12\},\qquad E=\{4,10\}
+\]
+($E$ is the set of roots of $r^2-r+1$, $H=\{-1,2,2^{-1}\}$; a direct computation of the six values). We rank them
+$G<H<E$ and choose the representatives $3\in G$, $2\in H$, $4\in E$; the set of representatives is
+$\mathrm{reps}=\{3,2,4\}$. For a $4$-secant $L$ through a point $P\in S$ with $S\cap L=\{P,A,B,C\}$, the
+\emph{class} $\mathrm{cls}(L)\in\{G,H,E\}$ is the orbit of $r_P(A,B,C)$; it depends neither on the order of $A,B,C$
+nor on the coordinate, and $\mathrm{cls}(c(L))=\mathrm{cls}(L)$ for every collineation $c$ (computed in $c(S)$ at
+$c(P)$). In a normal form, the $z$-coordinate is an affine coordinate on every line $\{y=\mu x\}$ with $P_0$ at
+infinity; so $\mathrm{cls}(L_1)$ is the class of $t=r_{P_0}(Q_1,R,(1,0,t))$, and $\mathrm{cls}(L_2)$ is the class
+of $(z_3-z_1)/(z_2-z_1)$ for $Z=\{z_1<z_2<z_3\}$, denoted $\mathrm{cls}(Z)$.
+
+\begin{lemma}[R4: the fourth point of $L_1$]\label{lem:R4}
+\emph{[proof in the paper]}
+Let $D=(P,L_0',L_1',L_2',Q',R',M')$ be normalising data, $W$ the fourth point of $S\cap L_1'$, and $N=g(S)$ the
+normal form for $D$. Then the $t$ of Lemma~\ref{lem:nffacts}(b) is $t=r_P(Q',R',W)$, and the pencil action of $g$ is
+the unique projectivity $g_F$ with $g_F(L_0',L_1',L_2')=(\infty,0,1)$ (Lemma~\ref{lem:pencilaction}(b)); in
+particular the slopes of the lines through $P_0$ and the sizes $|N\cap\{y=\mu x\}|$ depend only on
+$F=(L_0',L_1',L_2')$, not on $(Q',R',M')$. For $q=13$, among the six orderings of $(S\cap L_1')\setminus\{P\}$ as
+$(Q',R',W)$ exactly $1$, $2$ or $3$ give $t\in\mathrm{reps}$ (according as $\mathrm{cls}(L_1')=G,H,E$), and then $t$
+is the representative of $\mathrm{cls}(L_1')$. In normal-form coordinates the orderings $(u,v)$ of two of
+$\{0,1,t\}$ with $(w-u)/(v-u)=t$ for the third value $w$ (\emph{admissible orderings}) are
+\[
+  t=3:\ (0,1);\qquad t=2:\ (0,1),(2,1);\qquad t=4:\ (0,1),(4,0),(1,4).
+\]
+\end{lemma}
+
+\begin{proof}
+$g$ maps $L_1'$ to $L_1$, $P$ to $P_0$, and $Q',R',W$ to $(1,0,0),(1,0,1),(1,0,t)$; since $r$ is preserved by
+collineations, $r_P(Q',R',W)=r_{P_0}(Q_1,R,(1,0,t))=(t-0)/(1-0)=t$. The statement on the pencil is
+Lemma~\ref{lem:pencilaction}(b). The six orderings give the $\Gamma$-orbit of $t$, i.e.\ $\mathrm{cls}(L_1')$, and each
+value of the orbit is taken by $6/|\mathrm{orbit}|$ orderings; the orbit sizes are $6,3,2$, and each orbit contains
+exactly one element of $\mathrm{reps}$. The list of admissible orderings is the evaluation of $(w-u)/(v-u)$ for the
+six orderings of $\{0,1,t\}$, $t=3,2,4$; e.g.\ for $t=2$: $(2-0)/(1-0)=2$, $(0-2)/(1-2)=2$, while $(1,0)$, $(0,2)$,
+$(2,0)$, $(1,2)$ give $12,7,7,12$.
+\end{proof}
+
+For a frame normalisation $g$ with an ordering $(Q',R')$ that gives $t\notin\mathrm{reps}$, Lemma~\ref{lem:R4} gives
+another ordering of the same three points, with the same $L_0',L_1',L_2'$, that gives the representative; this
+subsumes the weaker reduction $t\leftrightarrow1/t$ (the map $\mathrm{diag}(1,1,t^{-1})$).
+
+\paragraph{Canonical sets of slopes.} For a $k$-subset $K\subseteq\F_{13}$ let
+\[
+  \mathrm{canon}_K(K)=\min_{(a,b)}\ \mathrm{sorted}\Bigl(\frac{K-a}{b-a}\Bigr),
+\]
+the minimum over ordered pairs $a\ne b$ of elements of $K$, of sorted tuples in lexicographic order; and let
+$\mathrm{canon}_X(13,k)$ be the set of $(k-2)$-subsets $M\subseteq\{2,\dots,12\}$ with
+$\mathrm{canon}_K(\{0,1\}\cup M)=\{0,1\}\cup M$. In a normal form with $L_0$ the chosen tangent, let
+$K(N)=\{\mu\in\F_{13}:|N\cap\{y=\mu x\}|=4\}$; then $0,1\in K(N)$, $|K(N)|=k$, and $M(N)=K(N)\setminus\{0,1\}$.
+
+\begin{lemma}[R5: canonical set of $4$-secant slopes]\label{lem:R5}
+\emph{[proof in the paper]}
+Let $P$ be a $k$-point of $S$ and $L_0'$ a tangent at $P$. There are $4$-secants $L_1'\ne L_2'$ through $P$ such that
+every normal form $N$ for data with $(P,L_0',L_1',L_2')$ has $M(N)\in\mathrm{canon}_X(13,k)$.
+\end{lemma}
+
+\begin{proof}
+Fix $h$ with $h(P)=P_0$, $h(L_0')=L_0$ (Lemma~\ref{lem:flag}) and let $K_0$ be the set of slopes $\sigma_h(L)$ of the
+$k$ four-secants $L$ through $P$. For $4$-secants $L_1'\ne L_2'$ with $a=\sigma_h(L_1')$, $b=\sigma_h(L_2')$, the
+pencil action of a normalising $g$ is $g_F=\rho\circ\sigma_h$ with $\rho\in\PGL(2,13)$ sending $(\infty,a,b)$ to
+$(\infty,0,1)$ (Lemma~\ref{lem:pencilaction}(b)); such $\rho$ fixes $\infty$, hence is affine, hence
+$\rho(\mu)=(\mu-a)/(b-a)$. So $K(N)=(K_0-a)/(b-a)$ for every normal form for $(P,L_0',L_1',L_2',\dots)$. Choose
+$(a,b)$ attaining the minimum in $\mathrm{canon}_K(K_0)$; then $\mathrm{sorted}\,K(N)=\mathrm{canon}_K(K_0)$. For every
+affine map $\varphi$ and $a\ne b$ in $K$,
+$(\varphi(x)-\varphi(a))/(\varphi(b)-\varphi(a))=(x-a)/(b-a)$, so $\mathrm{canon}_K$ is constant on affine images and
+$\mathrm{canon}_K(K(N))=\mathrm{canon}_K(K_0)=\mathrm{sorted}\,K(N)$. As $0,1\in K(N)$, $M(N)\in\mathrm{canon}_X(13,k)$.
+\end{proof}
+
+The sets $\mathrm{canon}_X(13,k)$ are listed by evaluating the definition over all $(k-2)$-subsets of
+$\{2,\dots,12\}$ (function \texttt{canon\_X} of \path{compute/w_cnc8/gen2.py}); their sizes for $k=6,\dots,12$ are
+$14,14,10,7,3,1,1$.
+
+\begin{lemma}[R9: the size of $S$ on the pencil]\label{lem:R9}
+\emph{[proof in the paper]}
+In a normal form $N$ with $K=K(N)$,
+\[
+  |N|=s\quad\Longleftrightarrow\quad\#\{(1,\mu,z)\in N:\ \mu\notin K\}=s-1-3k .
+\]
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:nffacts}(d), $|N|=1+\sum_\mu(|N\cap\{y=\mu x\}|-1)$, and each of the $k$ lines with $\mu\in K$
+contributes $3$.
+\end{proof}
+
+For $s=3k+1$ (the \emph{tight} cases; among those treated by case-specific splits: $8$-$25$, $9$-$28$, $10$-$31$) the right-hand side is $0$: every line through
+$P_0$ other than the $4$-secants is a tangent.
+
+\begin{lemma}[R8: choice of the tangent at $Q_1$]\label{lem:R8}
+\emph{[proof in the paper]}
+For $c\in\F_q$ let $e_c(x,y,z)=(x,y,z-cy)$. Let $N$ be a normal form and $c$ such that the line $\{z=cy\}$ is a
+tangent of $N$. Then $e_c(N)$ is a normal form of $S$ with the same $P,L_0',L_1',L_2',Q',R'$ (only $M'$ changes), the
+same $t$ and $K$, and $Z(e_c(N))=Z(N)-c$. Consequently $S$ has a normal form, with any prescribed
+$P,L_0',L_1',L_2',Q',R'$, such that for every $c\in\F_q\setminus Z$ with $\mathrm{sorted}(Z-c)<_{\mathrm{lex}}Z$
+the line $\{z=cy\}$ is not a tangent, i.e.\ some point $(x,1,c)$, $x\in\F_q$, lies in $N$.
+\end{lemma}
+
+\begin{proof}
+$e_c$ does not change $x,y$, so it fixes every line through $P_0$ (Lemma~\ref{lem:pencilaction}(a)); it fixes $L_1$
+pointwise and maps $(1,1,z)$ to $(1,1,z-c)$, and it maps the line $\{z=cy\}$, which passes through $Q_1$, to $M_1$.
+Hence if $g$ normalises $D$, then $e_c\circ g$ normalises $D$ with $M'$ replaced by $g^{-1}(\{z=cy\})$, a tangent at
+$Q'$. The lines through $Q_1$ are $L_1$ and the lines $\{z=cy\}$, $c\in\F_q$ (each consists of $Q_1$ and the points
+$(x,1,c)$). Given a normal form $N$, let $C$ be the set of $c$ with $\{z=cy\}$ a tangent of $N$ ($0\in C$); the normal
+forms $e_c(N)$, $c\in C$, have the sets $Z-c$. Choose $c_0\in C$ with $Z-c_0$ lexicographically least and put
+$N'=e_{c_0}(N)$, $Z'=Z-c_0$. The tangents $\{z=c'y\}$ of $N'$ are the images of the tangents $\{z=(c_0+c')y\}$ of $N$,
+so $Z'-c'=Z-(c_0+c')\ge_{\mathrm{lex}}Z'$ for each of them. For $c\in Z'$ the line $\{z=cy\}$ contains $Q_1$ and
+$(1,1,c)\in N'$, so it is not a tangent anyway; this gives the clause as stated.
+\end{proof}
+
+\begin{lemma}[$Z$ and $Z_m$ splits]\label{lem:Zsplit}
+\emph{[proof in the paper]}
+Let $N$ be a normal form. Then $Z(N)$ is one of the $\binom{12}{3}=220$ three-subsets of $\{1,\dots,12\}$, and for
+every $m\in M(N)$ the set $Z_m$ of Lemma~\ref{lem:nffacts}(c) is one of the same $220$ sets. Hence fixing $Z$ (three
+positive units on $L_2$, the other $(1,1,z)$, $z\ne0$, negative), or fixing $Z_m$ for one $m\in M$, splits any family
+of normal forms into $220$ disjoint subfamilies.
+\end{lemma}
+
+\begin{proof}
+Lemma~\ref{lem:nffacts}(c).
+\end{proof}
+
+No symmetry is used in Lemma~\ref{lem:Zsplit}: once $t$ is a representative and $M$ is fixed, every $Z$ must be run.
+(The map $\mathrm{diag}(1,1,t^{-1})$ sends the subcase $(t,Z)$ to $(t^{-1},Z/t)$, so after the choice $t\in\mathrm{reps}$
+it gives no reduction of $Z$.)
+
+\begin{corollary}[Coverage of the $(t,M)$, $Z$ and $Z_m$ splits]\label{cor:itemsB}
+\emph{[proof in the paper]}
+Every minimal cap-$4$ blocking set $S$ of $\PG(2,13)$ in case $(k,s)$ has a normal form $N$ with
+$t\in\mathrm{reps}=\{3,2,4\}$, $M(N)\in\mathrm{canon}_X(13,k)$, $Z(N)$ satisfying the condition of
+Lemma~\ref{lem:R8}, and $\#\{(1,\mu,z)\in N:\mu\notin K(N)\}=s-1-3k$. For each $m\in M(N)$ it has exactly one $Z_m$.
+\end{corollary}
+
+\begin{proof}
+Choose a $k$-point $P$ and a tangent $L_0'$ at $P$, then $L_1',L_2'$ by Lemma~\ref{lem:R5}; then an ordering
+$(Q',R')$ of two points of $(S\cap L_1')\setminus\{P\}$ with $t\in\mathrm{reps}$ by Lemma~\ref{lem:R4} (this does not
+change $K$, which depends only on the frame); then a tangent $M'$ at $Q'$ by Lemma~\ref{lem:R8} (this changes neither
+$t$ nor $K$). The size statement is Lemma~\ref{lem:R9}, the last one Lemma~\ref{lem:Zsplit}.
+\end{proof}
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{CNF encodings and the relaxation principle}\label{ssec:enc-cnf}
+
+A CNF $F$ is a finite multiset of clauses over Boolean variables; a model is an assignment satisfying every clause.
+
+\begin{lemma}[Relaxation principle]\label{lem:relax}
+\emph{[proof in the paper]}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If $F'\subseteq F$ as multisets of clauses and $F'$ is unsatisfiable, then $F$ is unsatisfiable.
+\item Let $\mathcal S$ be a family of point sets and $F_1,\dots,F_n$ CNFs. Suppose that for every $S\in\mathcal S$ there
+  are $j$ and an assignment $\alpha$ that satisfies $F_j$. If every $F_j$ is unsatisfiable, then $\mathcal S=\emptyset$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) A model of $F$ satisfies every clause of $F$, in particular those of $F'$. (b) The assignment $\alpha$ for some
+$S\in\mathcal S$ would be a model of $F_j$.
+\end{proof}
+
+In all applications $\alpha$ is the indicator vector of a normal form of $S$ on the point variables, extended to the
+auxiliary variables (if any) by their intended values. By (a), deleting clauses from a CNF that every normal form
+satisfies yields a CNF that every normal form satisfies: \emph{omitting constraints only enlarges the set of models}.
+This is what makes the omissions below sound.
+
+\paragraph{The base encoding.} The base CNF of case $(k,s)$ (\path{src/gen_cube.py}; \path{ENCODING.md} \S6) has one
+variable $x_P$ for each of the $183$ points ($x_P\Leftrightarrow P\in S$) and, for each line $\ell$, a sequential
+counter~\cite{Sinz05} on $(x_P)_{P\in\ell}$ with full equivalence: auxiliary variables whose intended value is
+``at least $j$ of the first $i$ inputs are true''. Its outputs $g_{\ell,1},\dots,g_{\ell,5}$ have intended values
+$[|\ell\cap S|\ge j]$. The clauses are:
+\begin{enumerate}[label=(B\arabic*),leftmargin=3.2em]
+\item the counter clauses of every line, and the units $g_{\ell,1}$ and $\neg g_{\ell,5}$ ($1\le|\ell\cap S|\le4$);
+  $y_\ell:=g_{\ell,4}$, so $y_\ell\Leftrightarrow|\ell\cap S|=4$;
+\item the units of the normal form: $x_{P_0},x_{Q_1},x_R$; $\neg x_P$ for the points $P\ne P_0$ of $L_0$ and
+  $P\ne Q_1$ of $M_1$; $y_{L_1}$, $y_{L_2}$;
+\item a counter forcing exactly $k$ of the $14$ lines through $P_0$ to have $y_\ell$ true;
+\item (\texttt{pt}) for every point $P\ne P_0$: $x_P\Rightarrow\sum_{\ell\ni P}y_\ell\le k$ and
+  $x_P\Rightarrow\sum_{\ell\ni P}y_\ell\ge s-1-2q$;
+\item (\texttt{t4}) a window for $t_4=\sum_\ell y_\ell$; (\texttt{size}) $\sum_Px_P=s$.
+\end{enumerate}
+Split options add units or clauses: \texttt{-{}-l1 t} (the fourth point of $L_1$), \texttt{-{}-p0 M} ($y_\ell$ for the
+$4$-secants through $P_0$), \texttt{-{}-l2 Z}, \texttt{-{}-lx m:Zm}, \texttt{-{}-elz} (the clauses of Lemma~\ref{lem:R8}),
+\texttt{-{}-size2} (Lemma~\ref{lem:R9} in place of (B5, \texttt{size})), and in the pencil encodings
+(\path{compute/c826_all/gen826all.py}) \texttt{-{}-p0type} and \texttt{-{}-pencil} (the size of every line through $P_0$).
+The option \texttt{-{}-drop pt,t4} deletes the clause groups (B4) and (B5, \texttt{t4}); \texttt{-{}-drop pt} deletes (B4).
+
+\begin{lemma}[Soundness of the base encoding]\label{lem:basecnf}
+\emph{[proof in the paper]}
+Let $N$ be a normal form of a minimal cap-$4$ blocking set in case $(k,s)$. The assignment $x_P=[P\in N]$, with every
+auxiliary variable at its intended value, satisfies (B1)--(B5) and every split clause whose data ($t$, $M$, $Z$, $Z_m$,
+the type of $P_0$, the sizes of the lines through $P_0$) are those of $N$, and the clauses of Lemma~\ref{lem:R8} if
+$N$ is chosen as there. Every CNF obtained from these by deleting clause groups (\texttt{-{}-drop}) is satisfied as well.
+\end{lemma}
+
+\begin{proof}
+(B1): with the intended values the counter clauses hold (this is the defining property of a counter with full
+equivalence), and $1\le|\ell\cap N|\le4$ because $N$ is a cap-$4$ blocking set. (B2): Lemma~\ref{lem:norm}.
+(B3): $v_4(P_0)=k$. (B4): $v_4(P)\le k$ by the definition of $k$, and $P\in N$ lies on a tangent, on $j=v_4(P)$ lines
+with $3$ further points and on $q-j$ further lines with at most $2$ further points, so $s-1\le3j+2(q-j)$. (B5): $t_4(N)$
+lies in the window (Proposition~\ref{prop:cases37}) and $|N|=s$. The split clauses hold by definition of their data,
+\texttt{-{}-size2} by Lemma~\ref{lem:R9}, \texttt{-{}-elz} by Lemma~\ref{lem:R8}. The last sentence is
+Lemma~\ref{lem:relax}(a).
+\end{proof}
+
+Hence, by Corollary~\ref{cor:itemsB} and Lemma~\ref{lem:relax}(b), the item CNFs
+$F(t,M)=$ \texttt{gen2.py 13 k s -{}-drop pt,t4 -{}-l1 t -{}-p0 M -{}-size2}, $t\in\mathrm{reps}$,
+$M\in\mathrm{canon}_X(13,k)$, refined by \texttt{-{}-l2 Z -{}-elz} and by \texttt{-{}-lx m:Zm} ($m=\min M$), cover the case
+$(k,s)$: if all leaves are unsatisfiable, the case has no minimal cap-$4$ blocking set. This is the split of the
+tight cases $9$-$28$ ($21$ items $(t,M)$, $4{,}620$ $Z$-items, $1{,}016{,}400$ leaves) and $10$-$31$ ($9$ items,
+$1{,}980$ $Z$-items, $435{,}600$ leaves) and, without $Z_m$, of $8$-$25$ ($3\cdot10\cdot220=6{,}600$ items); see
+Section~\ref{sec:cases}.
+
+\paragraph{Status.} Lemma~\ref{lem:basecnf} is a statement about the clauses (B1)--(B5) as described. That the
+generators emit exactly these clauses is an implementation claim. It is supported by the tests of
+\S\ref{ssec:enc-tests} (normal forms of known cap-$4$ blocking sets of $\PG(2,7)$ and $\PG(2,11)$ satisfy the
+generated CNFs), and, for the direct CNF of the exact-cover route, by four separately written builders
+(\S\ref{ssec:enc-direct}).
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Cube-and-conquer}\label{ssec:enc-cubes}
+
+A \emph{cube} is a conjunction $c$ of literals; $\neg c$ denotes the clause of the negated literals.
+
+\begin{lemma}[Cubes]\label{lem:cubes}
+\emph{[proof in the paper]}
+Let $F$ be a CNF and $c_1,\dots,c_n$ cubes. Suppose that
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $F\wedge\neg c_1\wedge\dots\wedge\neg c_n$ is unsatisfiable (a \emph{cover} of $F$; in particular this holds if
+  $\neg c_1\wedge\dots\wedge\neg c_n$ alone is unsatisfiable), and
+\item each $F\wedge c_j$ is unsatisfiable.
+\end{enumerate}
+Then $F$ is unsatisfiable. The same holds recursively: a node with literal list $\lambda$ is \emph{closed} if
+$F\wedge\lambda$ is unsatisfiable, or if it has sub-cubes $d_1,\dots,d_m$ with a cover of $F\wedge\lambda$ and every
+child $\lambda\wedge d_j$ is closed; if the root is closed, $F$ is unsatisfiable.
+\end{lemma}
+
+\begin{proof}
+A model of $F$ violates some $\neg c_j$ by (a), i.e.\ satisfies $c_j$, and is then a model of $F\wedge c_j$,
+contradicting (b). The recursive form follows by induction on the depth of the tree, applying the first part to
+$F\wedge\lambda$.
+\end{proof}
+
+Nothing about the origin of the cubes is used (they may come from a heuristic cuber and may contain auxiliary
+variables). Since a normal form extends to a model of $F$ (Lemma~\ref{lem:basecnf}), the lemma applies to the item
+CNFs. For the cube-and-conquer closure of case $8$-$25$ (\path{compute/w_cnc8}, checker \path{check_cnc.py}) the
+acceptance conditions are: (1) the items $(t,M)\in\mathrm{reps}\times\mathrm{canon}_X(13,8)$ are recomputed by the
+checker, and each item line carries the sha256 of $F(t,M)$ as rebuilt by the checker; (2) each item has a cover line
+(of the pure form $\neg c_1\wedge\dots\wedge\neg c_n$, or $F\wedge\neg c_1\wedge\dots$) with an unsatisfiability
+verdict, a \texttt{drat-trim} verification and a CNF sha equal to the checker's rebuild; (3) every node is closed as in
+Lemma~\ref{lem:cubes}, a leaf by a verified unsatisfiability of $F(t,M)$ plus the unit clauses of its literal list
+(sha rebuilt), an inner node by exactly one split line whose sub-cubes have a cover and whose children are closed; a
+line whose literals differ from the recomputed ones is an error; (4) every item is closed, and there is no
+satisfiable line and no error line. Then Lemma~\ref{lem:cubes} and Corollary~\ref{cor:itemsB} close the case.
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{The all-\texorpdfstring{$t_4$}{t4} split}\label{ssec:enc-allt4}
+
+The splits of \S\ref{ssec:enc-reductions} fix the set of $4$-secant slopes. The route used for most cases fixes
+instead the size of every line through $P_0$ and the type of $P_0$, but not $t_4$; one split then covers all values
+of $t_4$ at once. Recall (\S\ref{ssec:count-typeprune}) that the type of a $k$-point is $(1;v_1,v_2,v_3,k)$ with
+$\theta=(v_1,v_2,v_3)\in\mathcal T(k,s)$, defined by $v_1+v_2+v_3=14-k$, $v_2+2v_3=s-1-3k$, $v_1\ge1$; these two
+equations are the point equations (E0) of Lemma~\ref{lem:pairs} and do not involve $t_4$. (We write $\theta$ for a
+type of $P_0$ to keep $\tau$ for labelled pencils.)
+
+\begin{definition}[Frames, labelled and canonical pencils]\label{def:frame}
+Let $P$ be a $k$-point of $S$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item A \emph{frame} at $P$ is a triple $F=(L_0',L_1',L_2')$ of lines through $P$ with $L_0'$ a tangent and
+  $L_1'\ne L_2'$ four-secants. $g_F$ is the projectivity $\mathrm{pen}(P)\to\widehat\F$ with
+  $g_F(L_0',L_1',L_2')=(\infty,0,1)$ (Lemma~\ref{lem:pencilaction}(b)).
+\item A \emph{labelled pencil} is a map $\tau\colon\widehat\F\to\{1,2,3,4\}$. The labelled pencil of $F$ is
+  $\tau_F(\mu)=|g_F^{-1}(\mu)\cap S|$; it has $\tau_F(\infty)=1$ and $\tau_F(0)=\tau_F(1)=4$. Labelled pencils with these
+  three values are ordered by $\tau\prec\tau'$ iff $(\tau(2),\dots,\tau(12))$ is lexicographically smaller than
+  $(\tau'(2),\dots,\tau'(12))$ (a total order).
+\item The \emph{canonical pencil} at $P$ is $\tau^*=\min_\prec\tau_F$ over all frames $F$ at $P$, and
+  $\Phi=\Phi(S,P)$ is the set of frames $F$ with $\tau_F=\tau^*$.
+\item For a labelled pencil $\tau$ with $\tau(\infty)=1$, a \emph{frame of $\tau$} is a triple $a=(a_0,a_1,a_2)$ of
+  elements of $\widehat\F$ with $\tau(a_0)=1$, $\tau(a_1)=\tau(a_2)=4$, $a_1\ne a_2$; $\rho_a\in\PGL(2,13)$ is the
+  Möbius map with $\rho_a(a)=(\infty,0,1)$. For $n_4+n_1+n_2+n_3=11$ let $\mathrm{Rep}(n_4,n_1,n_2,n_3)$ be the set of
+  labelled pencils $\tau$ with $\tau(\infty)=1$, $\tau(0)=\tau(1)=4$, exactly $n_j$ slopes $\mu\in\{2,\dots,12\}$ with
+  $\tau(\mu)=j$ ($j=4,1,2,3$), and $\tau\preceq\tau\circ\rho_a^{-1}$ for every frame $a$ of $\tau$.
+\end{enumerate}
+\end{definition}
+
+The set $\mathrm{Rep}(n_4,n_1,n_2,n_3)$ is listed by \path{compute/allt4/pencilreps826.py} \texttt{n4 n1 n2 n3}, which
+enumerates all labellings with the given counts and keeps those that satisfy the defining inequality for every frame,
+the Möbius maps being taken from a full enumeration of $\PGL(2,13)$; this is a direct evaluation of the definition.
+An independent check in the same program (option \texttt{-{}-orbits}) verifies that the listed pencils lie in
+distinct $\PGL(2,13)$-orbits whose normalised members are all labellings with the given counts. An item row stores
+$\tau$ as the four sets $M,T,B_2,B_3$ of slopes in $\{2,\dots,12\}$ with $\tau=4,1,2,3$.
+
+\begin{definition}[The families $\mathcal N(F)$]\label{def:NF}
+Let $P$ be a $k$-point and $F=(L_0',L_1',L_2')\in\Phi(S,P)$. $\mathcal N(F)$ is the set of normal forms $g(S)$ for
+normalising data $(P,L_0',L_1',L_2',Q',R',M')$ such that the fourth point $W$ of $S\cap L_1'$ satisfies
+$r_P(Q',R',W)\in\mathrm{reps}$, with $M'$ any tangent at $Q'$.
+\end{definition}
+
+\begin{lemma}[All-$t_4$ split]\label{lem:allt4}
+\emph{[proof in the paper]}
+Let $(k,s)$ be a case of $\PG(2,13)$ and $\mathcal K\subseteq\mathcal T(k,s)$ a set of types such that every minimal
+cap-$4$ blocking set in case $(k,s)$ has a $k$-point whose type is in $\mathcal K$. Let $I(k,s,\mathcal K)$ be the set
+of items $(\theta,\tau,t,Z)$ with $\theta=(v_1,v_2,v_3)\in\mathcal K$, $\tau\in\mathrm{Rep}(k-2,v_1-1,v_2,v_3)$,
+$t\in\{2,3,4\}$ and $Z$ a $3$-subset of $\{1,\dots,12\}$. Let $S$ be a minimal cap-$4$ blocking set in case $(k,s)$
+and $P$ a $k$-point of $S$ with type $\theta\in\mathcal K$. Then $\Phi(S,P)\ne\emptyset$, and for every
+$F\in\Phi(S,P)$ the set $\mathcal N(F)$ is non-empty and every $N\in\mathcal N(F)$ satisfies:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $N$ is a minimal cap-$4$ blocking set in case $(k,s)$, and $P_0$ is a $k$-point of $N$ of type $\theta$;
+\item $|N\cap\{y=\mu x\}|=\tau^*(\mu)$ for every $\mu\in\F_{13}$, where $\tau^*$ is the canonical pencil at $P$, and
+  $\tau^*\in\mathrm{Rep}(k-2,v_1-1,v_2,v_3)$;
+\item $N\cap L_1=\{P_0,Q_1,R,(1,0,t)\}$, where $t\in\mathrm{reps}$ is the representative of $\mathrm{cls}(L_1')$; in
+  particular all elements of $\mathcal N(F)$ have the same $t$;
+\item the facts of Lemma~\ref{lem:nffacts} hold, with $Z(N)$ a $3$-subset of $\{1,\dots,12\}$.
+\end{enumerate}
+In particular $N$ lies in the item $(\theta,\tau^*,t,Z(N))\in I(k,s,\mathcal K)$. The rows of
+\path{compute/allt4/mkcase.py} \texttt{k s} are the items of $I(k,s,\mathcal T(k,s))$, and the rows of
+\path{compute/allt4q/mkcaseq.py} \texttt{k s} are those of $I(k,s,\mathcal K)$ with $\mathcal K=\{\theta:R_\theta\ne\emptyset\}$
+for the cases with a certified plan (Lemma~\ref{lem:typeprune}) and $\mathcal K=\mathcal T(k,s)$ otherwise. The number of
+items is $660\cdot\sum_{\theta\in\mathcal K}|\mathrm{Rep}(k-2,v_1-1,v_2,v_3)|$.
+\end{lemma}
+
+\begin{proof}
+$P$ lies on a tangent (minimality) and on $k\ge2$ four-secants, so frames exist and $\Phi(S,P)\ne\emptyset$ (the
+minimum over a finite non-empty set is attained). Let $F=(L_0',L_1',L_2')\in\Phi(S,P)$. Choose an ordering $(Q',R')$
+with $r_P(Q',R',W)\in\mathrm{reps}$ (Lemma~\ref{lem:R4}) and a tangent $M'$ at $Q'$ (minimality); by
+Lemma~\ref{lem:norm} there is a normalising $g$, so $\mathcal N(F)\ne\emptyset$. Let $N=g(S)\in\mathcal N(F)$.
+
+(i) is Lemma~\ref{lem:norm}. (ii) By Lemma~\ref{lem:pencilaction}(b) the pencil action $\sigma_g$ of $g$ is $g_F$,
+so $|N\cap\{y=\mu x\}|=|g(g_F^{-1}(\mu))\cap g(S)|=|g_F^{-1}(\mu)\cap S|=\tau_F(\mu)=\tau^*(\mu)$. To see that
+$\tau^*\in\mathrm{Rep}$: the counts hold because among the slopes $2,\dots,12$ (the lines other than $L_0',L_1',L_2'$)
+there are $k-2$ four-secants, $v_1-1$ tangents, $v_2$ two-secants and $v_3$ three-secants. Let $a$ be a frame of
+$\tau^*$, and $F'=g_F^{-1}(a)$, a frame at $P$ (it consists of a tangent and two distinct $4$-secants because
+$\tau^*=\tau_F$). The map $\rho_a\circ g_F$ is a projectivity sending $F'$ to $(\infty,0,1)$, so it equals $g_{F'}$, and
+$\tau_{F'}=\tau^*\circ\rho_a^{-1}$. By minimality of $\tau^*$, $\tau^*\preceq\tau_{F'}=\tau^*\circ\rho_a^{-1}$.
+(iii) Lemmas~\ref{lem:nffacts}(b) and~\ref{lem:R4}: $t=r_P(Q',R',W)$ lies in the orbit $\mathrm{cls}(L_1')$ and in
+$\mathrm{reps}$, and $\mathrm{reps}$ meets each orbit once; so $t$ depends only on $L_1'$. (iv) is
+Lemma~\ref{lem:nffacts}.
+
+The program \path{mkcase.py} loops over the solutions $(v_1,v_2,v_3)$ of the two point equations with $v_1\ge1$ (that
+is, over $\mathcal T(k,s)$), over the output of \path{pencilreps826.py} \texttt{(k-2) (v1-1) v2 v3} (that is,
+$\mathrm{Rep}$), over $t\in\{2,3,4\}$ and over the $220$ sets $Z$ in lexicographic order, numbering the rows
+consecutively; \path{mkcaseq.py} keeps the rows whose type has $R_\theta\ne\emptyset$, in the same order, and
+renumbers them. The count follows: $3\cdot220=660$ items per pencil.
+\end{proof}
+
+No value of $t_4$ (or $t_3$) enters the items: the type equations of $P_0$ come from (E0), the pencil and $t,Z$ from
+the normal form. The condition $t_4\in R_\theta$ of Lemma~\ref{lem:typeprune} is not used (it would only remove models).
+When $s-1-3k\le1$ the type of $P_0$ is unique: $v_2+2v_3\in\{0,1\}$ forces $v_3=0$ and $v_2=s-1-3k$. This gives
+$(5,1,0)$ for $8$-$26$ ($10$ pencils, $6{,}600$ items), $(4,1,0)$ for $9$-$29$ ($7$ pencils, $4{,}620$ items),
+$(3,1,0)$ for $10$-$32$ ($3$ pencils, $1{,}980$ items) and $(3,0,0)$ for $11$-$34$ ($1$ pencil, $660$ items).
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Classes of frames and the lex-leader}\label{ssec:enc-lexleader}
+
+The canonical pencil does not use the cross-ratio classes of the $4$-secants through $P_0$; the lex-leader adds them.
+
+\begin{definition}[Class vectors; lex-leader frames]\label{def:lexleader}
+Let $P$ be a $k$-point of $S$ with canonical pencil $\tau^*$. Let $\mu_1=0$, $\mu_2=1$, and let $\mu_3<\dots<\mu_k$ be
+the other slopes $\mu\in\F_{13}$ with $\tau^*(\mu)=4$. For $F\in\Phi(S,P)$ put
+\[
+  v(F)=\bigl(\mathrm{cls}(g_F^{-1}(\mu_1)),\ \dots,\ \mathrm{cls}(g_F^{-1}(\mu_k))\bigr)\in\{G,H,E\}^k,
+\]
+compared lexicographically with $G<H<E$. A \emph{lex-leader frame} is an $F^*\in\Phi(S,P)$ with $v(F^*)$
+lexicographically least.
+\end{definition}
+
+For $F\in\Phi$ the lines $g_F^{-1}(\mu_i)$ are $4$-secants ($\tau_F=\tau^*$), so $v(F)$ is defined. $\Phi$ is finite
+and non-empty, so a lex-leader frame exists. In normal-form coordinates (a normal form $N$ with $P=P_0$), the frames
+$F$ of $N$ at $P_0$ with $\tau_F=\tau$, where $\tau$ is the labelled pencil of $N$ for the frame
+$\mathrm{id}=(L_0,L_1,L_2)$, are the frames $a$ of $\tau$ (Definition~\ref{def:frame}(iv)) with
+$\tau\circ\rho_a^{-1}=\tau$; for them $g_F=\rho_a$ (both are projectivities sending $a$ to $(\infty,0,1)$, and the slope
+map of $N$ is the projectivity $g_{\mathrm{id}}$). These frames depend only on $\tau$; the set of their $L_1$-slopes
+$a_1$ is denoted $\mathrm{Stab}(\tau).0$ (in \path{compute/allt4q/dropd1.py}, \texttt{orbit0}).
+
+\begin{lemma}[Lex-leader]\label{lem:lexleader}
+\emph{[proof in the paper]}
+Let $S$, $P$, $\tau^*$ be as above, $F^*$ a lex-leader frame and $N\in\mathcal N(F^*)$. Then the labelled pencil of
+$N$ at $P_0$ for the frame $\mathrm{id}=(L_0,L_1,L_2)$ is $\tau^*$, and $v(\mathrm{id})\le_{\mathrm{lex}}v(F)$ for every
+frame $F$ of $N$ at $P_0$ with $\tau_F=\tau^*$ (class vectors computed in $N$).
+\end{lemma}
+
+\begin{proof}
+Let $N=g(S)$ with $g$ normalising data with frame $F^*$. Since $g$ is a bijection preserving incidence and
+$|L\cap S|=|g(L)\cap N|$, the frames of $N$ at $P_0$ are exactly the images $g(F')$ of the frames $F'$ of $S$ at $P$.
+For such $F'$, the map $g_{F'}\circ g^{-1}$ is a projectivity of $\mathrm{pen}(P_0)$ (remark after
+Lemma~\ref{lem:pencilaction}) sending $g(F')$ to $(\infty,0,1)$, so $g_{g(F')}=g_{F'}\circ g^{-1}$. Hence, computed in
+$N$,
+\[
+  \tau_{g(F')}(\mu)=\bigl|\,g\bigl(g_{F'}^{-1}(\mu)\bigr)\cap g(S)\bigr|=|g_{F'}^{-1}(\mu)\cap S|=\tau_{F'}(\mu),
+\]
+and if $\tau_{F'}=\tau^*$, then $v(g(F'))=v(F')$, because $g$ maps $g_{F'}^{-1}(\mu_i)$ to $g_{g(F')}^{-1}(\mu_i)$ and
+classes are invariant under collineations. Now $g(F^*)=\mathrm{id}$, so the labelled pencil of $N$ for
+$\mathrm{id}$ is $\tau_{F^*}=\tau^*$ and $v(\mathrm{id})=v(F^*)$. If $F$ is a frame of $N$ with $\tau_F=\tau^*$, write
+$F=g(F')$; then $\tau_{F'}=\tau^*$, i.e.\ $F'\in\Phi(S,P)$, and
+$v(\mathrm{id})=v(F^*)\le_{\mathrm{lex}}v(F')=v(F)$ by the choice of $F^*$.
+\end{proof}
+
+The proof uses only that $g$ maps $F^*$ to $\mathrm{id}$; nothing about $(Q',R',M')$ is used, so the conclusion holds
+for every element of $\mathcal N(F^*)$. (The steps (3), (4), (6) of Lemma~\ref{lem:norm} fix every line through $P_0$,
+but step (5) does not; the argument above does not need either fact, since the pencil action is determined by the frame
+alone, Lemma~\ref{lem:pencilaction}(b).) The direct CNF of \S\ref{ssec:enc-direct} does \emph{not} encode the inequality
+of Lemma~\ref{lem:lexleader}; the lemma is used only through Corollary~\ref{cor:r11d}. (An earlier encoding,
+\path{compute/harditems/genh.py} \texttt{-{}-clsvec}, encoded it with one-hot class indicators and a chained lexicographic
+comparison; it is not used by the accepted runs.)
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{The direct CNF of an item}\label{ssec:enc-direct}
+
+Let $i=(\theta,\tau,t,Z)$ be an item of $I(k,s,\mathcal K)$ and put $c_\mu=\tau(\mu)-1$ for $\mu\in\F_{13}$; so
+$c_\mu=3,0,1,2$ for the slopes of $4$-, $1$-, $2$-, $3$-secants, and $c_0=c_1=3$. The \emph{direct CNF}
+$\Psi_i$ (\path{compute/xcc/dcnf.py}) has the $169$ variables $X(\mu,z)=13\mu+z+1$, $X(\mu,z)\Leftrightarrow(1,\mu,z)\in S$,
+$\mu,z\in\F_{13}$, no auxiliary variables, and the following clauses, in this canonical order:
+\begin{enumerate}[label=(D\arabic*),leftmargin=3.2em]
+\item positive units $X(0,0)$, $X(0,1)$, $X(0,t)$ (the points $Q_1$, $R$, $(1,0,t)$) and $X(1,z)$, $z\in Z$ ascending;
+\item negative units $\neg X(\mu,0)$, $\mu=1,\dots,12$ (the points of $M_1$ other than $Q_1$ and $(0,1,0)$);
+\item for each of the $169$ lines $z=a\mu+b$, $(a,b)\in\F_{13}^2$ in lexicographic order, with affine points
+  $(1,\mu,a\mu+b)$: the clause $\bigvee_\mu X(\mu,a\mu+b)$, and for each of the $\binom{13}{5}=1{,}287$ five-subsets of its
+  points (colex order) the clause of their negations;
+\item for each column $\mu=0,\dots,12$ (the affine points of $\{y=\mu x\}$): ``exactly $c_\mu$'', as the negative
+  clauses of all $(c_\mu+1)$-subsets and, if $c_\mu\ge1$, the positive clauses of all $(14-c_\mu)$-subsets.
+\end{enumerate}
+The first line of the file is a comment describing the item, the second the header \texttt{p cnf 169 $n$}. The
+number of clauses is $18+169\cdot1{,}288+\sum_\mu w(c_\mu)$ with $w(3)=715+78$, $w(0)=13$, $w(1)=78+1$,
+$w(2)=286+13$; e.g.\ $224{,}945$ for item $\#2417$ of $9$-$29$ and $224{,}165$ for item $\#0$ of $8$-$26$. For a
+tangent column the negative unit $\neg X(\mu,0)$ occurs twice (once in (D2), once in (D4)); this is harmless.
+\path{dcnf.py} asserts that the row is an item of case $(k,s)$: the pencil partitions $\{2,\dots,12\}$ with $|M|=k-2$,
+$|T|=v_1-1$, $|B_2|=v_2$, $|B_3|=v_3$, the type satisfies the point equations, and $1+\sum_\mu c_\mu=s$.
+
+\begin{lemma}[Direct CNF]\label{lem:direct}
+\emph{[proof in the paper]}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \emph{(Relaxation.)} Let $N$ be a normal form (Lemma~\ref{lem:norm}) of a minimal cap-$4$ blocking set such that
+  $|N\cap\{y=\mu x\}|=\tau(\mu)$ for all $\mu\in\F_{13}$, $N\cap L_1=\{P_0,Q_1,R,(1,0,t)\}$ and $Z(N)=Z$ (as for the
+  elements of $\mathcal N(F)$ in Lemma~\ref{lem:allt4}). Then $X(\mu,z)=[(1,\mu,z)\in N]$ is a model of $\Psi_i$.
+\item \emph{(Converse.)} For every model $\alpha$ of $\Psi_i$, the set $N_\alpha=\{P_0\}\cup\{(1,\mu,z):\alpha(X(\mu,z))=1\}$
+  is a cap-$4$ blocking set of $\PG(2,13)$ with $|N_\alpha|=s$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+A line $\alpha_1x+\beta y+\gamma z=0$ misses $P_0$ iff $\gamma\ne0$; scaling $\gamma=-1$ it is $\{z=\alpha_1x+\beta y\}$,
+whose points are the $13$ affine points $(1,\mu,\beta\mu+\alpha_1)$ and the single point $(0,1,\beta)$ with $x=0$. So the
+$169$ lines missing $P_0$ are exactly the lines $z=a\mu+b$ of (D3) ($a=\beta$, $b=\alpha_1$), each with one further
+point $(0,1,a)\in L_0\setminus\{P_0\}$; together with the $14$ lines through $P_0$ these are all $183$ lines.
+
+(a) (D1) holds by the hypotheses on $L_1$ and $Z$, (D2) by Lemma~\ref{lem:nffacts}(a). (D4): the affine points of
+$\{y=\mu x\}$ are the points of that line other than $P_0$, and $P_0\in N$, so $N$ has
+$|N\cap\{y=\mu x\}|-1=\tau(\mu)-1=c_\mu$ of them. (D3): for a line $\ell$ missing $P_0$,
+$(0,1,a)\notin N$ (Lemma~\ref{lem:nffacts}(a)), so $|\ell\cap N|$ is the number of affine points of $\ell$ in $N$, which
+lies in $\{1,\dots,4\}$; hence the at-least-one clause and all five-subset clauses hold.
+
+(b) The line $L_0$ meets $N_\alpha$ in $P_0$ only. A line $\{y=\mu x\}$ meets it in $P_0$ and $c_\mu$ affine points by
+(D4), i.e.\ in $1+c_\mu\in\{1,2,3,4\}$ points. A line $z=a\mu+b$ meets it in its affine points of $N_\alpha$ (its point
+$(0,1,a)$ is not in $N_\alpha$), which are at least $1$ and at most $4$ by (D3). Finally
+$|N_\alpha|=1+\sum_\mu c_\mu=s$.
+\end{proof}
+
+\emph{What is omitted.} Compared with the base encoding restricted to the item, $\Psi_i$ omits the $4$-secant counters
+($v_4\le k$ off $P_0$; exactly $k$ four-secants at $P_0$, which is implied by the column sizes), the cardinality
+$|S|=s$ (implied by the column sizes), the type of $P_0$ (implied by the pencil), the lex-leader inequality,
+and minimality beyond the tangents $L_0$ at $P_0$ and $M_1$ at $Q_1$. By Lemma~\ref{lem:relax}(a) each omission only
+enlarges the set of models; Lemma~\ref{lem:direct}(a) states directly what is needed. By (b), a model of $\Psi_i$ is never
+an artefact of the relaxation: it would be a cap-$4$ blocking set (not necessarily minimal), and the run script then
+verifies it with \path{src/verify.py}. No accepted log contains a model line.
+
+\emph{Mechanical cross-check (test).} Every one of the $224{,}165$ clauses of $\Psi_i$ for item $\#0$ of $8$-$26$, and
+every unit and column clause plus $3{,}000$ random line clauses of item $\#2417$ of $9$-$29$, is refuted by unit
+propagation in the base item CNF with \texttt{-{}-clsvec -{}-drop pt} (points mapped to the base variables), i.e.\ is a
+consequence of it; three clauses that are not consequences are not refuted (control). The canonical CNF is built
+by \path{dcnf.py}, and was compared, as a clause set, with three other builders (the writer of the search program
+\texttt{xccl -w}, a set-based builder and a builder that computes the lines of $\PG(2,13)$ by incidence, without the
+affine formula) on items $\#0$ of $8$-$26$, $\#0$, $\#2417$, $\#4619$ of $9$-$29$ and one item each of $7$-$25$,
+$8$-$27$, $11$-$34$: all equal.
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Re-choosing \texorpdfstring{$(Q_1,R,M_1)$}{(Q1,R,M1)} inside a frame}\label{ssec:enc-r8g}
+
+\begin{lemma}[R8g, map form]\label{lem:r8g}
+\emph{[proof in the paper]}
+Let $F^*$ be a frame at a $k$-point $P$ (any $F^*\in\Phi(S,P)$; in the applications a lex-leader frame) and
+$N\in\mathcal N(F^*)$ with $N\cap L_1=\{P_0,(1,0,0),(1,0,1),(1,0,t)\}$ and $Z=Z(N)$. Let $(u,v)$ be an admissible
+ordering (Lemma~\ref{lem:R4}), $w$ the third element of $\{0,1,t\}$, and $e\in\F_{13}$ such that the line $\ell_e$
+through $(1,0,u)$ and $(1,1,e)$ is a tangent of $N$. Then
+\[
+  h(x,y,z)=\Bigl(x,\ y,\ \frac{z-ux-(e-u)y}{v-u}\Bigr)
+\]
+maps $N$ to an element of $\mathcal N(F^*)$, and $Z(h(N))=\mathrm{sorted}\bigl((Z-e)/(v-u)\bigr)$.
+\end{lemma}
+
+\begin{proof}
+$h$ is linear and invertible ($v\ne u$), and does not change $x,y$; by Lemma~\ref{lem:pencilaction}(a) it fixes
+every line through $P_0$, in particular $L_0,L_1,L_2$, and $h(P_0)=P_0$. On $L_1$:
+$h(1,0,z)=(1,0,(z-u)/(v-u))$, so $(1,0,u)\mapsto Q_1$, $(1,0,v)\mapsto R$ and $(1,0,w)\mapsto(1,0,(w-u)/(v-u))=(1,0,t)$
+by admissibility. On $L_2$: $h(1,1,z)=(1,1,(z-e)/(v-u))$, so $h$ maps $(1,1,e)$ to $(1,1,0)$; hence $h(\ell_e)$ is the
+line through $(1,0,0)$ and $(1,1,0)$, which is $M_1$. Write $N=g(S)$ with $g$ normalising
+$D=(P,L_0',L_1',L_2',Q',R',M')$, and put $Q''=g^{-1}(1,0,u)$, $R''=g^{-1}(1,0,v)$, $W''=g^{-1}(1,0,w)$,
+$M''=g^{-1}(\ell_e)$. These are points of $(S\cap L_1')\setminus\{P\}$, distinct, and $M''$ is a tangent of $S$ at
+$Q''$ (as $\ell_e$ is a tangent of $N$ at $(1,0,u)$). The collineation $h\circ g$ maps $P,L_0',L_1',L_2',Q'',R'',M''$
+to $P_0,L_0,L_1,L_2,Q_1,R,M_1$, so it normalises $D''=(P,L_0',L_1',L_2',Q'',R'',M'')$, and
+$r_P(Q'',R'',W'')=r_{P_0}(Q_1,R,(1,0,t))=t\in\mathrm{reps}$. Hence $h(N)=(h\circ g)(S)\in\mathcal N(F^*)$. Its set on $L_2$
+is $h(\{(1,1,z):z\in Z\})=\{(1,1,(z-e)/(v-u)):z\in Z\}$.
+\end{proof}
+
+The case $(u,v)=(0,1)$ is $h=e_e$, i.e.\ Lemma~\ref{lem:R8}. Only admissible orderings may be used: another ordering
+would produce $t'\notin\mathrm{reps}$, a normal form outside the split.
+
+\begin{lemma}[Tangent count]\label{lem:tancount}
+\emph{[proof in the paper]}
+In the situation of Lemma~\ref{lem:r8g}, the lines through $(1,0,u)$ other than $L_1$ are the lines $\ell_e$,
+$e\in\F_{13}$, with distinct $e$ for distinct lines; the tangents of $N$ at $(1,0,u)$ are among them, each with
+$e\notin Z$; and there are at least
+\[
+  m=\max(1,\,2q+1-s)=\max(1,\,27-s)
+\]
+of them. The bound $m\ge2$, which uses part (P1) of Lemma~\ref{lem:P}, is needed only for $s\le25$; among the cases of
+route~C this is $s=25$ (case $7$-$25$, $m=2$).
+\end{lemma}
+
+\begin{proof}
+$(1,0,u)\in N$ and the only line through $P_0$ and $(1,0,u)$ is $L_1$. Every other line through $(1,0,u)$ misses
+$P_0$, so it meets $L_2$ in a point other than $P_0$, i.e.\ in some $(1,1,e)$; two distinct lines through $(1,0,u)$
+meet $L_2$ in distinct points, because $(1,0,u)\notin L_2$. There are $q=13$ such lines and $13$ values of $e$. $L_1$
+is a $4$-secant, so every tangent at $(1,0,u)$ is some $\ell_e$, and $(1,1,e)\notin N$ for it, i.e.\ $e\notin Z$. By
+minimality $(1,0,u)$ lies on at least one tangent; by Lemma~\ref{lem:P}(P1) (for the prime $13$ and the minimal
+blocking set $N$ with $|N|=s\ge14$) it lies on at least $2q+1-s$ tangents.
+\end{proof}
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Drop rules}\label{ssec:enc-drop}
+
+\begin{corollary}[Drop rules D1 and D1o]\label{cor:d1}
+\emph{[proof in the paper]}
+For each $t\in\mathrm{reps}$ let $K_t$ be an injective map from the $3$-subsets of $\{1,\dots,12\}$ to $\mathbb Z$,
+fixed in advance (a \emph{key}). Drop the item $(\theta,\tau,t,Z)$ if for some admissible ordering $(u,v)$
+\begin{equation}\label{eq:d1}
+  \#\bigl\{e\in\F_{13}\setminus Z:\ K_t\bigl(\mathrm{sorted}((Z-e)/(v-u))\bigr)\ge K_t(Z)\bigr\}\ <\ m .
+\end{equation}
+Then for every $S$, every $k$-point $P$ and every lex-leader frame $F^*$ at $P$, every element $N^*\in\mathcal N(F^*)$
+with least $K_t(Z(N^*))$ lies in an item that is not dropped. \emph{D1} is the rule with $K_t$ the lexicographic order
+of sorted triples (\path{compute/allt4q/dropd1.py}); \emph{D1o} is the rule with the pinned key table
+\path{compute/allt4q/d1o_keys.tsv} (sha256 \texttt{17a251b6c22c0e3d49fbc566cc8a84b36ee36748c5e0f45660809cf8029b447f};
+\path{compute/allt4q/dropd1o.py}, which refuses a table with another sha).
+\end{corollary}
+
+\begin{proof}
+$\mathcal N(F^*)$ is finite and non-empty (Lemma~\ref{lem:allt4}) and all its elements have the same $t$
+(Lemma~\ref{lem:allt4}(iii)), so the same key $K_t$ applies to all of them and $N^*$ exists. Let $Z=Z(N^*)$ and fix an
+admissible $(u,v)$. By Lemma~\ref{lem:tancount} there are at least $m$ tangents at $(1,0,u)$, each of the form
+$\ell_e$ for a distinct $e\in\F_{13}\setminus Z$. For each of them, Lemma~\ref{lem:r8g} gives $h(N^*)\in\mathcal N(F^*)$
+with $Z(h(N^*))=\mathrm{sorted}((Z-e)/(v-u))$, and $K_t(Z(h(N^*)))\ge K_t(Z)$ by the choice of $N^*$. So the set
+in~\eqref{eq:d1} has at least $m$ elements for every admissible $(u,v)$, and the item of $N^*$ is kept.
+\end{proof}
+
+The kept normal form $N^*$ depends on the key. A drop set must therefore be computed from \emph{one key only}: never
+as the union of the drop sets of two keys (D1 and D1o included), and never together with the clauses of
+Lemma~\ref{lem:R8} (option \texttt{-{}-elz}), which select a normal form minimal for a different order. The union of two
+keys' drop sets may remove the items of both minimal elements and is not sound in general. D1 and D1o change no item
+row and no CNF; they only select the items to be run. For $t=3$ the only admissible ordering is $(0,1)$ and $e=0$ gives
+$Z-0=Z$, so for $m=1$ no item with $t=3$ is dropped. Per pencil, the pinned D1o key drops $0$, $80$ and $120$ of the
+$220$ sets $Z$ for $t=3,2,4$ (with $m=1$).
+
+\begin{corollary}[Rule R11d]\label{cor:r11d}
+\emph{[proof in the paper]}
+Let $\tau$ be the pencil of an item and suppose $1\in\mathrm{Stab}(\tau).0$, i.e.\ some frame $a$ of $\tau$ with
+$\tau\circ\rho_a^{-1}=\tau$ has $a_1=1$. Then no element of $\mathcal N(F^*)$, for any $S$, $P$ and lex-leader frame
+$F^*$, lies in an item $(\theta,\tau,t,Z)$ with $\mathrm{rank}\,\mathrm{cls}(Z)<\mathrm{rank}\,\mathrm{cls}(t)$, where
+$\mathrm{rank}(G)=0<\mathrm{rank}(H)=1<\mathrm{rank}(E)=2$.
+\end{corollary}
+
+\begin{proof}
+Let $N\in\mathcal N(F^*)$ lie in the item $(\theta,\tau,t,Z)$. By Lemma~\ref{lem:lexleader} the labelled pencil of $N$
+for $\mathrm{id}$ is $\tau^*=\tau$. The frame $a$ gives a frame $F$ of $N$ at $P_0$ with $\tau_F=\tau$ and
+$g_F=\rho_a$ (\S\ref{ssec:enc-lexleader}); the second line of $F$ is the line of slope $a_1=1$, i.e.\
+$g_F^{-1}(0)=\{y=x\}=L_2$. The first coordinate of $v(F)$ is therefore $\mathrm{cls}(L_2)=\mathrm{cls}(Z)$, while the first
+coordinate of $v(\mathrm{id})$ is $\mathrm{cls}(L_1)=\mathrm{cls}(t)$. By Lemma~\ref{lem:lexleader},
+$v(\mathrm{id})\le_{\mathrm{lex}}v(F)$, hence $\mathrm{rank}\,\mathrm{cls}(t)\le\mathrm{rank}\,\mathrm{cls}(Z)$.
+\end{proof}
+
+\begin{corollary}[A kept item for every $S$]\label{cor:keptitem}
+\emph{[proof in the paper]}
+Let $(k,s)$ and $\mathcal K$ be as in Lemma~\ref{lem:allt4}, and let the drop rule be one of: none; D1; D1o; D1$+$R11d;
+D1o$+$R11d (the drop set of ``X$+$R11d'' is the union of the drop set of X with that of R11d). Then every minimal
+cap-$4$ blocking set $S$ in case $(k,s)$ has a normal form $N^*$ that lies in a kept item $i$ of $I(k,s,\mathcal K)$
+and satisfies $\Psi_i$.
+\end{corollary}
+
+\begin{proof}
+Choose a $k$-point $P$ of type in $\mathcal K$, a lex-leader frame $F^*$ at $P$, and $N^*\in\mathcal N(F^*)$ with least
+$K_t(Z(N^*))$ for the key of the rule (any element if the rule is ``none'' or R11d alone). By
+Lemma~\ref{lem:allt4}, $N^*$ lies in an item $i\in I(k,s,\mathcal K)$. By Corollary~\ref{cor:d1}, $i$ is not
+dropped by D1, resp.\ D1o; by Corollary~\ref{cor:r11d}, which holds for every element of $\mathcal N(F^*)$, it is not
+dropped by R11d. By Lemma~\ref{lem:direct}(a), $N^*$ satisfies $\Psi_i$.
+\end{proof}
+
+\paragraph{Status.} The docstring of \path{dropd1.py} (\S4) justifies R11d by the empty clause that the lex-leader
+clauses of \path{compute/harditems/genh.py} \texttt{-{}-clsvec} produce for these items. That argument concerns the
+\texttt{genh} CNFs; the direct CNF $\Psi_i$ has no lex-leader clauses, and Corollary~\ref{cor:r11d} is the
+justification used here. The docstrings also contain the inexact phrase ``steps 3--6 fix every line through $P_0$''
+(step 5 does not), and cite uniqueness of the normalising map from a note that proves only existence; neither is used
+above (Lemma~\ref{lem:pencilaction}(b) replaces the first, Lemma~\ref{lem:norm} proves uniqueness, which is not needed).
+For the CNFs of \path{genh.py} \texttt{-{}-clsvec} the items dropped by R11d are exactly those whose lex-leader clauses
+are contradictory at once. The direct CNF has no lex-leader clauses, so in route C the R11d part removes $1{,}560$ items
+beyond D1o that would otherwise have been searched ($7$-$26$: $240$; $7$-$27$: $360$; $7$-$28$: $240$; $8$-$28$: $120$;
+$8$-$29$: $360$; $8$-$31$: $120$; $9$-$30$: $120$; $8$-$30$, $9$-$31$, $9$-$32$, $10$-$33$: $0$).
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Coverage theorem for route C}\label{ssec:enc-coverage}
+
+\begin{theorem}[Coverage of the exact-cover route]\label{thm:coverC}
+\emph{[proof in the paper]}
+Let $(k,s)$ be one of the $16$ cases $9$-$29$, $7$-$25$, $8$-$27$, $10$-$32$, $11$-$34$, $7$-$26$, $7$-$27$, $7$-$28$,
+$8$-$28$, $8$-$29$, $8$-$30$, $8$-$31$, $9$-$30$, $9$-$31$, $9$-$32$, $10$-$33$. Let $I$ be the set of rows of
+\path{compute/allt4q/mkcaseq.py} \texttt{k s} and $\Delta\subseteq I$ the drop set of the rule used for the case: none for
+$9$-$29$; D1 for $7$-$25$ (with $m=2$), $8$-$27$, $10$-$32$, $11$-$34$; D1o$+$R11d for the other eleven cases. If
+$\Psi_i$ is unsatisfiable for every $i\in I\setminus\Delta$, then $\PG(2,13)$ has no minimal cap-$4$ blocking set in
+case $(k,s)$.
+\end{theorem}
+
+\begin{proof}
+For the thirteen cases other than $9$-$29$, $10$-$32$, $11$-$34$, $(k,s)$ is one of the cases with a certified plan of
+Lemma~\ref{lem:typeprune}(b), and Lemma~\ref{lem:typeprune}(a) shows that every minimal $S$ in case $(k,s)$ has a
+$k$-point with type in $\mathcal K=\{\theta:R_\theta\ne\emptyset\}$ (for $7$-$25$, $8$-$27$, $8$-$28$, $9$-$30$, $9$-$31$
+this is all of $\mathcal T(k,s)$). For $9$-$29$, $10$-$32$, $11$-$34$, $|\mathcal T(k,s)|=1$ and every $k$-point has the
+unique type. In both situations the hypothesis of Lemma~\ref{lem:allt4} holds with the $\mathcal K$ used by
+\path{mkcaseq.py}, so $I=I(k,s,\mathcal K)$. By Corollary~\ref{cor:keptitem} every minimal $S$ in case $(k,s)$ has a
+normal form satisfying $\Psi_i$ for some $i\in I\setminus\Delta$. By Lemma~\ref{lem:relax}(b), if all these $\Psi_i$ are
+unsatisfiable there is no such $S$.
+\end{proof}
+
+The chain of the argument is: Lemma~\ref{lem:typeprune} (which type) $\to$ Lemma~\ref{lem:allt4} (which item) $\to$
+Lemma~\ref{lem:lexleader} (which frame) $\to$ Corollaries~\ref{cor:d1} and~\ref{cor:r11d} (which normal form, and that
+its item is kept) $\to$ Lemma~\ref{lem:direct} (that it is a model). Since every cap-$4$ blocking set contains a minimal
+one (Lemma~\ref{lem:minimal}), Theorem~\ref{thm:coverC} together with the computations of Section~\ref{sec:cases}
+excludes the $16$ cases entirely. No value of $t_4$ is fixed anywhere, so each case is excluded for all $t_4$ at once,
+including values outside the certified windows of Table~\ref{tab:windows}.
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Proof checking}\label{ssec:enc-checking}
+
+\paragraph{DRAT.} For the routes of Section~\ref{sec:cases} other than route~C, unsatisfiability of a CNF is accepted
+only when a SAT solver (CaDiCaL or kissat) reports it, writes a DRAT proof~\cite{WHH14}, and \texttt{drat-trim}
+\cite{drattrim} prints \texttt{s VERIFIED} for the CNF and that proof. The proof files are deleted after checking; the
+job logs record the verdicts and the sha256 of the CNF. Where an acceptance program rebuilds the CNFs from the
+repository and compares their hashes, this is stated with the route; the extent of the rebuild differs between routes
+(Sections~\ref{sec:cases} and~\ref{sec:verification}). The \texttt{drat-trim} commit
+\texttt{2e3b2dc0ecf938addbd779d42877b6ed69d9a985} is logged in the run of the frames of
+Proposition~\ref{prop:tmax}(a); the other DRAT routes built \texttt{drat-trim} from the head of its public repository at
+run time and did not log the commit.
+
+\paragraph{LRAT and the search program.} For route~C the search program \texttt{xccl} (\path{compute/xcc/xccl.c},
+versions $1.0$, $1.2$, $1.3$) reads $\Psi_i$, checks that it equals the canonical CNF of the item described in its
+first line, clause by clause (exit code $5$ on any difference, before the search), performs an exact-cover search
+on the $169$ point variables, and writes an LRAT refutation~\cite{CHHKS17}: every lemma line carries the ids of the
+clauses that, under the negation of the lemma, become unit in turn and end in a conflict (reverse unit propagation,
+RUP), and every lemma except the final empty clause is deleted once it is no longer needed. Versions $1.0$ and $1.2$
+write one lemma per search node; version $1.3$ writes one lemma per search \emph{frame} (it follows forced nodes and
+the last child of each branching node without recursion, and the frame's lemma replays its derivation from the top
+state). \texttt{xccl} is \emph{not trusted}: its output is accepted only through the two checkers below. The proof is
+streamed to both checkers and never stored.
+
+\paragraph{The two checkers.} Both are required for every item.
+\begin{itemize}
+\item \texttt{lrat-check-strict}: the program \texttt{lrat-check.c} of the \texttt{drat-trim} distribution at the
+  pinned commit \texttt{2e3b2dc0ecf938addbd779d42877b6ed69d9a985} (source sha256
+  \texttt{bf07c2ac96b9035da1ebcc578cb95e956a2b795629d613154cdb307f8a8f4a95}), with the $79$-line patch
+  \path{compute/xcc/lrat-check-strict.patch} (patched source sha256
+  \texttt{e22e60b14e4232d080619285c6ef1d95e9c1a9e51a84a74b823ee1e2d9c3a5ff}), compiled with
+  \texttt{gcc -std=c99 -DLONGTYPE -O2}. \emph{Defect of the unpatched checker:} when the hints of a lemma are exhausted
+  without reaching a conflict, the unpatched program does not reject the lemma (the corresponding test is commented
+  out); for the empty clause this means that \emph{every} line deriving the empty clause is accepted. For example the
+  satisfiable formula \texttt{p cnf 1 1 / 1 0} with the one-line proof \texttt{2 0 0} is reported as
+  \texttt{c VERIFIED}. The patch makes every lemma fail unless it is RUP along its hints; rejects RAT hints (which
+  \texttt{xccl} never writes); bounds-checks hint and deletion ids; requires lemma ids to increase strictly; treats
+  the deletion of an unknown or deleted id as an error; requires the number of CNF clauses read to equal the header and
+  the CNF to be fully parsed; and treats unparsed proof text as an error. Verdicts obtained with the unpatched checker
+  are not used.
+\item \texttt{lrat-trim} version 0.2.1-rc3~\cite{lrattrim}, the file \texttt{test/cnf/lrat-trim.c} of CaDiCaL at commit
+  \texttt{e4d9bd93af444c6575a908a24da2c4130cb2a1c7} (source sha256
+  \texttt{16236d5af885f24a5c2c2838bda3233213fade3f6f6cd5b405a1e91c51a0ccc1}), run as
+  \texttt{lrat-trim -{}-rup -S -{}-no-trim}: forward streaming checking with RUP steps only and without trimming. Its
+  verdict is exit code $20$ and \texttt{s VERIFIED} (on an empty or truncated proof it exits $0$ without a verdict). It
+  is a code base independent of the first checker.
+\end{itemize}
+The script \path{compute/xcc/tools.sh} builds both checkers from these pinned sources and checks the source hashes;
+every log carries \texttt{TOOLS} lines with the commits and source hashes.
+
+\paragraph{Guards.} The run script \path{compute/xcc/run_item.sh} writes the verdict \texttt{UNSAT} for an item only
+if all of the following hold: no timeout; \texttt{xccl} exits $0$ and reports that the CNF matches the canonical CNF and
+that the empty clause was emitted; \texttt{lrat-check-strict} exits $0$, prints exactly one line \texttt{c VERIFIED}
+and no line containing \texttt{NOT VERIFIED}, \texttt{FAILED}, \texttt{ERROR}, \texttt{WARNING} or \texttt{STRICT};
+\texttt{lrat-trim} exits $20$ with \texttt{s VERIFIED}; and the counts agree: the number of clauses added by the proof
+(as reported by \texttt{lrat-check-strict}) minus the number of CNF clauses equals the number of lemmas reported by
+\texttt{xccl} (nodes for versions $1.0$, $1.2$, frames for $1.3$), and the number of deletions is one less. Otherwise
+the verdict is \texttt{TIMEOUT}, \texttt{RELAXED-SAT}, \texttt{ERROR}, \texttt{ANOMALY} or \texttt{CHECK-FAIL}.
+
+\paragraph{Input isolation.} \path{dcnf.py} writes the CNF file from the item row; the first $16$ hexadecimal digits of its sha256 are computed
+and logged,
+the file is made read-only, \texttt{xccl} receives a private copy, the two checkers read the logged file, and the file
+is hashed again after the run (a different hash gives \texttt{CHECK-FAIL}). Acceptance rebuilds the CNF of every item
+with \path{dcnf.py} and compares its hash ($16$ hexadecimal digits) with the logged one, so the formula the checkers read is the canonical $\Psi_i$
+of the row. Only the plain decimal output of \path{dcnf.py} is used, so the different number parsers of the programs
+(\texttt{\%i} in \texttt{lrat-check}, \texttt{\%d} in \texttt{xccl}) read the same formula; clause ids are bounded
+(\texttt{xccl} aborts beyond $2\cdot10^9$ ids).
+
+\paragraph{A known defect of \texttt{lrat-check-strict} and why it is harmless.} In the clause table of the pinned
+source (a line not touched by the patch), the table grows by one half of its current size when a new clause does not
+fit, and then the clause and a terminating zero are written. If a lemma has more literals than about half the current
+allocation, the write exceeds the allocated block. The parser accepts duplicate literals and literals of variables
+above the header, so an adversarial proof with one very long lemma has undefined behaviour in this checker. This cannot
+affect an accepted item: (i) an item is accepted only if \texttt{lrat-trim}, an independent program without this code,
+also verifies the same proof stream on the same file, so at worst the acceptance of an item rests on
+\texttt{lrat-trim} alone; (ii) proofs written by \texttt{xccl} cannot reach the defect: $\Psi_i$ has $169$ variables and
+no auxiliary variables, the lemmas of \texttt{xccl} are negated partial assignments of these variables (at most $169$
+literals; at most $169$ were observed), while the table starts at about $4.4\cdot10^5$ entries (twice the number of
+CNF clauses) and only grows, so one growth step always suffices. The count guard and the hash checks are not affected.
+The checker is kept at its pinned version; a corrected version would change the pinned hashes.
+
+\paragraph{Acceptance program.} \path{compute/xcc/accept.py} \texttt{k s <logs> -{}-drop <rule>} (sha256
+\texttt{843e5663c084cf4be58a3e06d9d502dae25f3bf8770a9d823d31c87a244073f3}) prints \texttt{ACCEPTED} only if:
+(1) for plan cases, \path{compute/typeprune/check_ranges.py} prints \texttt{PLAN VERIFIED} for the case
+(Lemma~\ref{lem:typeprune}); (2) every log with item lines carries the \texttt{TOOLS} lines of both pinned checkers
+with the expected commits and source hashes (on $16$ hexadecimal digits), and the hashes of \path{dcnf.py} and \path{run_item.sh} equal those of the
+current files; (3) every index of $I\setminus\Delta$ has an item line with the row's data (type, pencil, $t$, $Z$),
+verdict \texttt{UNSAT}, \texttt{c VERIFIED} and \texttt{s VERIFIED}, and a CNF hash (first $16$ hexadecimal digits of the
+sha256) equal to that of the CNF rebuilt by \path{dcnf.py} (sha256 \texttt{7ec2a0e7e872ec104fb113c8daa682e00a73da8c7739a0191ebd6d1f0ddb3896}); (4) there is no model
+line, no \texttt{RELAXED-SAT} or \texttt{ANOMALY} verdict, no pair of verified lines for one index with different data,
+and no malformed line (in particular none of the $13$-field lines of the version that used the unpatched checker). The
+drop set $\Delta$ is recomputed inside \path{accept.py} from one program only: \path{dropd1.py} for D1,
+\path{dropd1o.py} alone for D1o$+$R11d, whose hash and that of the key table are printed in the acceptance file
+(\texttt{e86e8c735c11fb35} and \texttt{17a251b6c22c0e3d} in all eleven D1o acceptances). \path{accept.py} does not
+itself refuse a different hash of \path{dropd1o.py} or \path{mkcaseq.py}; the printed values agree with the files
+listed in Appendix~\ref{app:repro}.
+
+\paragraph{What the route-C closures rest on.} The proofs of this section and of Lemma~\ref{lem:typeprune}; the plan
+certificates and their verifier; the evaluation of $\mathrm{Rep}$ by \path{pencilreps826.py}; \path{dcnf.py} (about $100$
+lines) and \path{mkcaseq.py}; \path{dropd1.py}, \path{dropd1o.py} with \path{genh.py} (functions \texttt{frames},
+\texttt{class\_rank}); \path{mkcasep.py} (kept types); the acceptance program \path{accept.py}; the two pinned checkers (an item needs both); and the integrity of the job logs (proofs are
+streamed, not stored). The search program is not part of this list.
+
+%-------------------------------------------------------------------------------------------------------------------
+\subsection{Tests}\label{ssec:enc-tests}
+
+The following are tests of the implementations; they do not replace the proofs above.
+\begin{itemize}
+\item \path{src/test_cube.py}: on the cap-$4$ blocking sets of $\PG(2,11)$ (Klein's $21$-point set) and $\PG(2,7)$
+  ($s=16$), each normalised image satisfies exactly one subcase of the $L_1$, $L_2$ and $P_0$ splits ($72$
+  normalisations per set); a random sample of admissible normalisations (up to $150$ at $q=11$, $200$ at $q=7$) of
+  these and further $\PG(2,7)$ sets, mapped to the representative $t$, satisfies its $(t,M,Z)$ CNF. (No output of the
+  full suite of this program is archived.)
+\item \path{compute/w_cnc8/test_R45.py}: on four $\PG(2,7)$ sets and Klein's set, for every $k$-point $P_0$ and every
+  tangent $L_0$, all normal forms are computed by linear algebra; one of them has $t\in\mathrm{reps}$ and canonical
+  $K$, and each such image satisfies $F(t,M)$; for $q=13$ it checks exhaustively the invariance of $\mathrm{canon}_K$
+  and that every $3$-subset has an ordering with $t\in\{2,3,4\}$.
+\item \path{compute/harditems/test_clsvec.py}: for the same sets, every normal form of a lex-leader frame satisfies the
+  lex-leader encoding, and normal forms of canonical-pencil frames with a larger class vector are rejected
+  (non-vacuity).
+\item \path{compute/allt4q/test_dropd1.py}, \path{test_dropd1o.py}: the drop counts; kept rows form a subsequence of the
+  rows of \path{mkcaseq.py}; positive control on minimal sets of $\PG(2,7)$ and on Klein's set: for every $k$-point, every
+  lex-leader frame and every $t$, the minimal-$Z$ item is kept, and the set of $Z$ reached equals the prediction of
+  Lemma~\ref{lem:r8g}; for $m=1$ every D1 drop is a D1o drop; the key table is rebuilt byte for byte.
+\item \path{compute/xcc/test_xcc.py} ($74$ checks): \path{dcnf.py} against three other builders; the mechanical
+  relaxation check of \S\ref{ssec:enc-direct}; negative controls on small LRAT refutations for both checkers (dropped
+  hint, flipped literal, truncated proof, CNF of another item, CNF with a clause removed or added, removed root hints,
+  half proof followed by an empty clause, repeated lines, deletion of an undefined id): none is verified, while the
+  unpatched checker still verifies \texttt{p cnf 1 1 / 1 0} with \texttt{2 0 0}; fake search binaries (root hints removed,
+  only an empty clause, misreported node count, missing messages) never give \texttt{UNSAT}, even with the unpatched
+  checker in place of \texttt{lrat-check-strict}; end-to-end runs and tampered logs rejected by \path{accept.py}.
+\item Differential fuzzing of \texttt{xccl} $1.3$ against $1.0$ and $1.2$ on $1{,}300$ items: $0$ discrepancies; a
+  sanitizer build on $250$ items: clean; $800$ instances satisfiable by construction: all $800$ found satisfiable.
+\item Positive control at $q=11$: the analogue of route~C for case $(4,21)$ of $\PG(2,11)$, where Klein's set exists,
+  $360$ items: $356$ \texttt{UNSAT} and $4$ \texttt{RELAXED-SAT}, each with a model accepted by \path{src/verify.py}.
+\end{itemize}

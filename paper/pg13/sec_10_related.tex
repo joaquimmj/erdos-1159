@@ -1,0 +1,692 @@
+% sec_10_related.tex -- Related results: PG(2,11), quartic curves, the planes of order 17 and 19
+% Fragment: \input from main.tex. Uses only amsmath, amssymb, amsthm, booktabs, longtable, hyperref, url, enumitem.
+\providecommand{\PG}{\mathrm{PG}}
+\providecommand{\PGL}{\mathrm{PGL}}
+\providecommand{\F}{\mathbb{F}}
+
+\section{Related results: \texorpdfstring{$\PG(2,11)$}{PG(2,11)}, quartic curves, the planes of order 17 and 19}
+\label{sec:related}
+
+The methods of Sections~\ref{sec:prelim}--\ref{sec:encodings} apply to other planes. This section collects what
+they give for $q=11$, $17$ and $19$, and for one natural algebraic family of candidate sets. \emph{Nothing in this
+section is used in the proof of Theorem~\ref{thm:main}.} Conversely, the results below use only the general parts of
+the earlier sections: Lemmas~\ref{lem:std}, \ref{lem:minimal}, \ref{lem:tsol}, \ref{lem:pairs},
+Proposition~\ref{prop:quad}, the inequalities~\eqref{eq:casebounds} (whose proof in
+Proposition~\ref{prop:cases37} is valid for every $q$), the soundness lemmas of the linear systems
+(Lemmas~\ref{lem:farkas}, \ref{lem:level2}, \ref{lem:bb}, \ref{lem:poly-sound}), Lemmas~\ref{lem:P}
+and~\ref{lem:Delta}, and the normal form of Lemma~\ref{lem:norm}, all of which are stated and proved for a general
+(prime) order.
+
+Throughout, for a prime $q$ we write $N_q=q^2+q+1$, and ``case $(k,s)$'' is meant in the sense of
+Definition~\ref{def:case}, in $\PG(2,q)$.
+
+%===================================================================================================================
+\subsection{The minimum size of a cap-4 blocking set of \texorpdfstring{$\PG(2,11)$}{PG(2,11)}}\label{ssec:rel-q11}
+
+By Table~\ref{tab:known}, $c(\PG(2,11))=4$, attained by Klein's $(21_4)$ configuration~\cite{Klein1879}: a set of
+$21$ points of $\PG(2,11)$ whose line spectrum is
+\[
+  (t_1,t_2,t_3,t_4)=(84,0,28,21)
+\]
+(file \path{results/q11_cap4.txt} in~\cite{repo}, sha256 \texttt{70398b10d9a59261\ldots}, accepted by
+\path{src/verify.py}; we recomputed the spectrum with a separate ten-line program). Indeed $84+28+21=133=N_{11}$,
+$84+84+84=252=12\cdot21$ and $2\cdot 0+6\cdot28+12\cdot21=420=21\cdot20$, as Lemma~\ref{lem:std} requires. Every
+point of the set lies on exactly $4$ tangents (the program confirms $v_1(P)=4$ for each of the $21$ points, in
+accordance with $\sum_{P\in S}v_1(P)=t_1=84$ from~(E1)), so the set is a minimal blocking set
+(Lemma~\ref{lem:minimal}(b) and its converse: a blocking set in which every point lies on a tangent is minimal). The
+least size of a cap-$4$ blocking set of $\PG(2,11)$ was recorded in~\cite{pw} as lying in $\{19,20,21\}$. We show that
+it is $21$.
+
+\subsubsection{The cases}
+
+\begin{lemma}[The cases of size at most $20$]\label{lem:q11cases}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set of $\PG(2,11)$ with $s=|S|\le20$, in case $(k,s)$. Then $17\le s\le 20$ and
+$(k,s)$ is one of the eight pairs
+\[
+  (5,17),\ (5,18),\ (4,19),\ (5,19),\ (6,19),\ (4,20),\ (5,20),\ (6,20),
+\]
+with $t_4$ in the ranges $[20,21]$, $[19,22]$, $\{19\}$, $[19,23]$, $[19,25]$, $\{20\}$, $[20,25]$, $[20,27]$
+respectively.
+\end{lemma}
+
+\begin{proof}
+For $q=11$ and $C=4$, Proposition~\ref{prop:quad} reads $s^2-49s+532\le0$; the roots of the left side are
+$(49\pm\sqrt{273})/2=16.24\ldots$ and $32.75\ldots$, so $s\ge17$. At $q=11$ we have $3q+4=37$, $2q+3=25$, $4q+5=49$ and
+$N_{11}=133$, so Lemma~\ref{lem:tsol} gives
+\[
+  t_2=3t_4-(s^2-37s+399),\qquad t_3=\tfrac12(s^2-25s+266)-3t_4,\qquad t_1=\tfrac12(s^2-49s+798)-t_4 .
+\]
+For $s=17,18,19,20$ the quantity $s^2-37s+399$ equals $59,57,57,59$ and $s^2-25s+266$ equals $130,140,152,166$;
+so $t_2,t_3\ge0$ give $t_4\ge20,19,19,20$ and $t_4\le21,23,25,27$, respectively, and $t_1\ge0$ (where
+$\tfrac12(s^2-49s+798)=127,120,114,109$) is then automatic. By~\eqref{eq:casebounds}, $4t_4\le ks$ and
+$1+3k\le s\le 1+3k+2(11-k)$. The second condition gives $k\le5$ for $s\in\{17,18\}$ and $k\le6$ for
+$s\in\{19,20\}$, and it gives no lower bound on $k$ in this range ($1+3k+2(11-k)=23+k\ge s$). The first gives
+$k\ge 4t_4/s\ge 4\cdot20/17>4$ at $s=17$, $k\ge 4\cdot19/18>4$ at $s=18$, and $k\ge4$ at $s=19,20$ (as
+$4\cdot19/19=4\cdot20/20=4$). This leaves exactly the eight pairs of the statement, and the $t_4$-ranges are the
+intersections of $[L,U]$ with $t_4\le\lfloor ks/4\rfloor$: e.g.\ for $(5,17)$, $[20,21]\cap[0,21]$; for $(4,19)$,
+$[19,25]\cap[0,19]=\{19\}$; for $(6,20)$, $[20,27]\cap[0,30]$.
+\end{proof}
+
+The same eight cases, with the same ranges, are printed by \path{src/gen_cube.py}~\texttt{11 -{}-list} (first eight lines of its
+output), which enumerates the integer solutions of Lemma~\ref{lem:std} directly.
+
+\subsubsection{The SAT split at \texorpdfstring{$q=11$}{q=11}}
+
+For the cases with $k=6$ we use the normal form of Lemma~\ref{lem:norm} (valid for every $q$) and the base encoding
+of \S\ref{ssec:enc-cnf}, with $q=11$: one variable for each of the $133$ points, a sequential counter with outputs
+$g_{\ell,1},\dots,g_{\ell,5}$ for each of the $133$ lines, and the clause groups (B1)--(B3) and (B5, \texttt{size}),
+where in (B3) the pencil of $P_0$ has $12$ lines. The groups (B4) and (B5, \texttt{t4}) are deleted
+(\texttt{-{}-drop pt,t4}). For $t\in\F_{11}\setminus\{0,1\}$ and a $4$-subset $M\subseteq\{2,\dots,10\}$ let
+$F_s(t,M)$ be this CNF for the case $(6,s)$ together with
+\begin{itemize}
+\item the units $x_{(1,0,t)}$ and $\neg x_{(1,0,u)}$ for $u\in\F_{11}\setminus\{0,1,t\}$ (option \texttt{-{}-l1 t});
+\item the units $y_{\{y=\mu x\}}$ for $\mu\in M$ and $\neg y_{\{y=\mu x\}}$ for $\mu\in\{2,\dots,10\}\setminus M$
+  (option \texttt{-{}-p0 M}).
+\end{itemize}
+This is the output of \path{src/gen_cube.py}~\texttt{11 6 s -{}-drop pt,t4 -{}-l1 t -{}-p0 M}.
+
+\begin{lemma}[Coverage of the $(t,M)$ split at $q=11$]\label{lem:q11split}
+\emph{[proof in the paper]}
+Let $s\in\{19,20\}$. If $F_s(t,M)$ is unsatisfiable for every $t\in\{2,3,5,7,10\}$ and every $4$-subset
+$M\subseteq\{2,\dots,10\}$, then no minimal cap-$4$ blocking set of $\PG(2,11)$ is in case $(6,s)$.
+\end{lemma}
+
+\begin{proof}
+Let $S$ be a minimal cap-$4$ blocking set in case $(6,s)$. Since $k=6\ge2$, normalising data exist and
+Lemma~\ref{lem:norm} gives a normal form $N=g(S)$ for data $D=(P,L_0',L_1',L_2',Q',R',M')$. By
+Lemma~\ref{lem:nffacts}(b) (whose proof uses only the normal form and holds for every $q$),
+$N\cap L_1=\{P_0,Q_1,R,(1,0,t)\}$ for exactly one $t\in\F_{11}\setminus\{0,1\}$.
+
+\emph{Reduction of $t$.} Suppose $t\notin\{2,3,5,7,10\}$. The inverses in $\F_{11}$ pair the elements of
+$\F_{11}\setminus\{0,1\}$ as $\{2,6\},\{3,4\},\{5,9\},\{7,8\},\{10\}$, so $t^{-1}\in\{2,3,5,7,10\}$. Let $W'=g^{-1}(1,0,t)$
+be the fourth point of $S\cap L_1'$, and consider the data $D'=(P,L_0',L_1',L_2',Q',W',M')$, which are normalising
+data as well. The collineation $d=\mathrm{diag}(1,1,t^{-1})$ fixes $P_0$, $Q_1$, the lines $L_0=\{x=0\}$ and
+$M_1=\{z=0\}$, and every line $\{y=\mu x\}$ through $P_0$ (it does not change $x$ and $y$); it maps $(1,0,t)$ to $R$
+and $R=(1,0,1)$ to $(1,0,t^{-1})$. Hence $dg$ normalises $D'$, and $N'=dg(S)$ is a normal form in which the fourth
+point of $L_1$ is $(1,0,t^{-1})$. Moreover $N'$ and $N$ have the same $4$-secants through $P_0$, since $d$ fixes
+every line through $P_0$. So we may assume $t\in\{2,3,5,7,10\}$.
+
+\emph{The set $M$.} By Lemma~\ref{lem:norm}, $v_4(P_0)=6$ in $N$, $L_0$ is a tangent and $L_1=\{y=0\}$,
+$L_2=\{y=x\}$ are $4$-secants. The lines through $P_0$ are $L_0$ and $\{y=\mu x\}$, $\mu\in\F_{11}$, so exactly
+$6-2=4$ of the lines $\{y=\mu x\}$ with $\mu\in\{2,\dots,10\}$ are $4$-secants; let $M$ be the set of their slopes.
+
+By Lemma~\ref{lem:basecnf}, whose proof is unchanged for $q=11$ for the clause groups
+used here ((B1)--(B3) and (B5, \texttt{size}); the only $q=13$-specific reference in that proof concerns the deleted
+group (B5, \texttt{t4})), the indicator vector of $N$ on the point variables,
+extended by the intended values of the counter variables, satisfies (B1)--(B3), (B5, \texttt{size}) and the split
+units for $(t,M)$; that is, it is a model of $F_s(t,M)$. By Lemma~\ref{lem:relax}(b) the statement follows.
+\end{proof}
+
+The number of CNFs is $5\cdot\binom94=5\cdot126=630$ for each of $s=19$ and $s=20$.
+
+\subsubsection{The theorem}
+
+\begin{theorem}[Minimum size at $q=11$]\label{thm:q11}
+\emph{[exact certificate $+$ proof in the paper $+$ DRAT-verified solver run]}
+The minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$. In particular Klein's $(21_4)$ configuration is
+a cap-$4$ blocking set of least size.
+\end{theorem}
+
+\begin{proof}
+Klein's configuration gives the upper bound $21$. Suppose that $S$ is a cap-$4$ blocking set of $\PG(2,11)$ with
+$|S|\le20$. By Lemma~\ref{lem:minimal}, $S$ contains a minimal blocking set $S'$, which is a cap-$4$ blocking set with
+$|S'|\le20$; by Lemma~\ref{lem:q11cases}, $S'$ lies in one of the eight cases listed there. We exclude each of them.
+
+\emph{(i) Level-one certificates.} The file \path{results/counting/certs_p11.json} (sha256
+\texttt{5a81f41dfaa8d216\ldots}) contains $55$ level-one certificates in the sense of Definition~\ref{def:farkas}.
+The exact verifier \path{results/counting/verify_certs.py} (sha256 \texttt{5fc7b10c57fb2a09\ldots}; standard
+library, rational arithmetic) rebuilds the types and the $20$ equations of Definition~\ref{def:level1} for
+$q=11$ and checks~\eqref{eq:farkas} for each certificate. Its output (\path{results/counting/verify_out_p11.txt})
+begins with \texttt{55 certificates verified exactly} and lists
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\texttt{k=5 s=17: EXCLUDED} & \texttt{k=6 s=19: open, t4 in [24]}\\
+\texttt{k=5 s=18: EXCLUDED} & \texttt{k=4 s=20: EXCLUDED}\\
+\texttt{k=4 s=19: EXCLUDED} & \texttt{k=5 s=20: open, t4 in [21, 22, 23]}\\
+\texttt{k=5 s=19: EXCLUDED} & \texttt{k=6 s=20: open, t4 in [22, 23, 26, 27]}
+\end{tabular}
+\end{center}
+By Lemma~\ref{lem:farkas}, the cases $(5,17)$, $(5,18)$, $(4,19)$, $(5,19)$ and $(4,20)$ are excluded, and in the
+three other cases $t_4$ lies in the sets just listed. (We re-ran the verifier when writing this section; the output is
+unchanged.)
+
+\emph{(ii) Case $(5,20)$.} By Theorem~\ref{thm:poly}(a), which rests on Lemmas~\ref{lem:P} and~\ref{lem:Delta} and
+on the certificates of \path{results/counting/polynomial/certs_o_p11.json} (sha256 \texttt{9078f3814d4a9633\ldots}),
+no minimal cap-$4$ blocking set of $\PG(2,11)$ is in case $(5,20)$; the certificates exclude exactly the three values
+$t_4\in\{21,22,23\}$ left by~(i). For $t_4=23$ the argument is written out by hand after Theorem~\ref{thm:poly}.
+
+\emph{(iii) Cases $(6,19)$ and $(6,20)$.} For each $s\in\{19,20\}$, each $t\in\{2,3,5,7,10\}$ and each of the $126$
+sets $M$, the CNF $F_s(t,M)$ was solved by CaDiCaL with a DRAT proof, and \texttt{drat-trim} printed
+\texttt{s VERIFIED}. The results are the files \path{results/q11_p0/6-19-t.tsv} and \path{results/q11_p0/6-20-t.tsv},
+$t\in\{2,3,5,7,10\}$: one line per $M$ with the verdict \texttt{UNSATISFIABLE}, the line \texttt{s VERIFIED}, and the
+sha256 of the CNF and of the proof. Each of the ten files contains all $126$ sets $M$ with verdict
+\texttt{UNSATISFIABLE} and \texttt{s VERIFIED}, i.e.\ $1{,}260$ verified refutations in all (we checked the
+coverage of the $126$ sets in each file by a program). By Lemma~\ref{lem:q11split}, the two cases are excluded.
+Case $(6,19)$ is excluded a second time by Theorem~\ref{thm:poly}(a) (one certificate, $t_4=24$).
+
+All eight cases are excluded, so $S'$ does not exist, a contradiction.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{The eight cases of $\PG(2,11)$ with $s\le20$ (Lemma~\ref{lem:q11cases}) and how each is excluded.
+``Level~1'' means a level-one certificate of \texttt{certs\_p11.json} (Lemma~\ref{lem:farkas}); ``poly'' a certificate
+of Theorem~\ref{thm:poly}(a); ``DRAT'' the split of Lemma~\ref{lem:q11split}. The last column lists the
+lemma-free DRAT cross-checks of the same cases, which are not needed for Theorem~\ref{thm:q11}.}
+\label{tab:q11}
+\small
+\begin{tabular}{@{}cccp{3.1cm}p{4.6cm}@{}}
+\toprule
+case & a-priori $t_4$ & after level 1 & excluded by & further DRAT cross-check\\
+\midrule
+$(5,17)$ & $[20,21]$ & none & level 1 & --- \\
+$(5,18)$ & $[19,22]$ & none & level 1 & $5$ subcases $t$, all verified\\
+$(4,19)$ & $\{19\}$ & none & level 1 & partial: $t=2$ complete, $t=3,5,7$ partial\\
+$(5,19)$ & $[19,23]$ & none & level 1 & $5\times84=420$ subcases $(t,M)$, all verified\\
+$(6,19)$ & $[19,25]$ & $\{24\}$ & DRAT ($630$ CNFs) and poly & ---\\
+$(4,20)$ & $\{20\}$ & none & level 1 & ---\\
+$(5,20)$ & $[20,25]$ & $\{21,22,23\}$ & poly & partial: $t=2$ complete, $t=3$ partial\\
+$(6,20)$ & $[20,27]$ & $\{22,23,26,27\}$ & DRAT ($630$ CNFs) & ---\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Cross-checks that do not use the certificates or the lemmas.} Several cases were also run through the
+SAT split, which uses neither the level-one certificates nor Lemmas~\ref{lem:P} and~\ref{lem:Delta}; these runs are
+not needed for Theorem~\ref{thm:q11}. Case $(5,18)$: the five CNFs of the $t$-split (\texttt{-{}-l1 t} only) are
+\texttt{s VERIFIED}. Case $(5,19)$: all $5\times\binom93=420$ CNFs of the $(t,M)$ split are \texttt{s VERIFIED}
+(\path{results/q11_p0/5-19-t.tsv}). For case $(5,20)$ the $(t,M)$ split is refined by the set $Z$ of
+Lemma~\ref{lem:nffacts}(c) (option \texttt{-{}-l2 Z}, a $3$-subset of $\{1,\dots,10\}$, $\binom{10}3=120$ values),
+giving $\binom93\cdot120=10{,}080$ items per value of $t$. For $t=2$ all $10{,}080$ items are \texttt{s VERIFIED}
+(\path{results/q11_p0/5-20-2-l2.tsv}); for $t=3$, $8{,}692$ of the $10{,}080$ items are \texttt{s VERIFIED} and none
+failed (\path{results/q11_p0/5-20-3-l2.partial.tsv}); $t=5,7,10$ were not run. So this lemma-free check of $(5,20)$ is
+\emph{partial}: it excludes the normal forms with $t=2$ and most of those with $t=3$. For $(4,19)$, refined in the same
+way ($\binom92\cdot120=4{,}320$ items per $t$), the counts are $4{,}320$ of $4{,}320$ for $t=2$, $3{,}484$ for $t=3$,
+$3{,}403$ for $t=5$ and $4{,}260$ for $t=7$, none failed, and $t=10$ was not run. The refinement by $Z$ is covered by the proof of
+Lemma~\ref{lem:q11split} with one addition: in the normal form, $N\cap L_2=\{P_0\}\cup\{(1,1,z):z\in Z\}$ with
+$Z\subseteq\{1,\dots,10\}$, $|Z|=3$ (Lemma~\ref{lem:nffacts}(a),(c)); the map $\mathrm{diag}(1,1,t^{-1})$ used to
+reduce $t$ sends $Z$ to $t^{-1}Z$, so no reduction of $Z$ is made and all $120$ sets $Z$ are run for each
+representative $t$.
+
+\paragraph{Comparison with the literature.} The exclusion of minimal blocking sets of size $18=3(q+1)/2$ was already
+noted in~\cite{pw}, from the structure of minimal blocking sets of that size (cf.~\cite{BBW03}; we did not use this);
+\cite{pw} also refuted three of its $q=11$ cubes and recorded $19\le\min\le21$. Blokhuis' theorem~\cite{Blo94} gives
+$s\ge18$ and would exclude $(5,17)$; we do not use it. We did not find the value $21$ of Theorem~\ref{thm:q11} in the
+literature we could read; the tables of the journal paper of Illés and Pisinger~\cite{IP01} were not available to
+us, so no comparison with them is made.
+
+\paragraph{Status.} Theorem~\ref{thm:q11} rests on: the written proofs of Lemmas~\ref{lem:q11cases},
+\ref{lem:q11split}, \ref{lem:norm}, \ref{lem:basecnf}, \ref{lem:farkas}, \ref{lem:poly-sound}, \ref{lem:P},
+\ref{lem:Delta}; the exact verifiers \path{verify_certs.py} and \path{verify_o.py}; \texttt{drat-trim}; and the CNF
+generator \path{src/gen_cube.py} (sha256 \texttt{df71d9b2c88e2ca0\ldots}). The DRAT proofs were checked on CI runners
+and not stored; the verdict lines with the CNF and proof hashes are the archived evidence. To bind the logged CNFs to
+the generator in the repository, we regenerated all $1{,}260$ CNFs $F_{19}(t,M)$, $F_{20}(t,M)$ with
+\path{src/gen_cube.py} and compared their sha256 with the hashes recorded in the ten \texttt{.tsv} files; all
+$1{,}260$ agree. (This check was run when writing this section; it is reproduced by a one-line loop over the
+\texttt{.tsv} files and is not stored as a separate log.) That \path{src/gen_cube.py} emits exactly the clauses
+(B1)--(B3), (B5) is an implementation claim supported by the tests of \S\ref{ssec:enc-tests}, which include
+normal forms of Klein's set; see the \emph{Status} paragraph after Lemma~\ref{lem:basecnf}. Case $(6,19)$ was also
+refuted, outside the evidence counted here, by an unsplit run and by a run split by $t$ only; their CNF hashes are
+truncated or missing, so we do not count them.
+
+%===================================================================================================================
+\subsection{Quartic curves}\label{ssec:rel-quartic}
+
+A plane curve of degree $4$ over $\F_q$ without an $\F_q$-line component meets every line in at most $4$ points, so
+its set of $\F_q$-points is a cap-$4$ blocking set as soon as it meets every line. Asgarli, Ghioca and
+Yip~\cite{AGY22} (Remark~3.8) state that they do not know whether a smooth or an irreducible blocking quartic exists
+for $q\in\{11,13,16,17\}$; their Theorem~1.4 excludes smooth blocking quartics for $q\ge19$. We settle the prime
+values among these, and $q=19$, for all quartics.
+
+For a ternary form $f$ over $\F_q$ let $Z(f)\subseteq\PG(2,q)$ be its set of $\F_q$-rational zeros. For
+$\lambda\in\F_q\setminus\{0,1\}$ put
+\[
+  h_\lambda(x,y)=xy(x-y)(x-\lambda y)=x^3y-(1+\lambda)x^2y^2+\lambda xy^3 .
+\]
+Let $\Lambda_q\subseteq\F_q\setminus\{0,1\}$ be the set of representatives
+\[
+  \Lambda_{11}=\{2,3\},\qquad \Lambda_{13}=\Lambda_{17}=\{2,3,4\},\qquad \Lambda_{19}=\{2,3,4,8\},
+\]
+and let $\mathcal F_q$ be the family of forms
+\[
+  f=h_\lambda(x,y)+z\,(u\,x^2y+v\,xy^2)+z^2(c_1x^2+c_2xy+c_3y^2)+z^3(c_4x+c_5y)+c_6z^4
+\]
+with $\lambda\in\Lambda_q$, $(u,v)\in\{(0,0),(0,1)\}\cup\{(1,w):w\in\F_q\}$ and $(c_1,\dots,c_6)\in\F_q^6$. It has
+$|\Lambda_q|\,(q+2)\,q^6$ members.
+
+\begin{lemma}[Reduction to a normal form]\label{lem:quartic-nf}
+\emph{[proof in the paper]}
+Let $q\in\{11,13,17,19\}$, and let $f\ne0$ be a ternary quartic form over $\F_q$ such that $Z(f)$
+meets every line of $\PG(2,q)$ in at least $1$ and at most $4$ points. Then there are a collineation $A$ and
+$\kappa\in\F_q^*$ such that $\kappa\,(f\circ A)\in\mathcal F_q$, and $Z(\kappa\,(f\circ A))=A^{-1}(Z(f))$ again meets
+every line in $1$ to $4$ points.
+\end{lemma}
+
+\begin{proof}
+\emph{The anharmonic orbits.} The six maps $\mu\mapsto\mu,\ \mu^{-1},\ 1-\mu,\ (1-\mu)^{-1},\ \mu/(\mu-1),\
+(\mu-1)/\mu$ form a group $\Gamma\cong S_3$ acting on $\F_q\setminus\{0,1\}$ (it is the group of Möbius maps
+permuting $\{\infty,0,1\}$). Its orbits, computed from the definition, are
+\begin{align*}
+q=11:&\ \{2,6,10\},\ \{3,4,5,7,8,9\};\\
+q=13:&\ \{2,7,12\},\ \{3,5,6,8,9,11\},\ \{4,10\};\\
+q=17:&\ \{2,9,16\},\ \{3,6,8,10,12,15\},\ \{4,5,7,11,13,14\};\\
+q=19:&\ \{2,10,18\},\ \{3,7,9,11,13,17\},\ \{4,5,6,14,15,16\},\ \{8,12\}.
+\end{align*}
+(The orbit of $2$ is $\{-1,2,2^{-1}\}$; the orbit of size $2$, present when $q\equiv1\pmod3$, consists of the roots
+of $\mu^2-\mu+1$; all other orbits have size $6$. For instance at $q=19$: $8^2-8+1=57=3\cdot19$.) In each case
+$\Lambda_q$ contains exactly one element of each orbit.
+
+\emph{A $4$-secant.} $Z=Z(f)$ is a cap-$4$ blocking set, and by Proposition~\ref{prop:quad}(a) there is no cap-$3$
+blocking set for $q\ge5$; so some line $L$ meets $Z$ in exactly $4$ points. If $f$ vanished identically on $L$, all
+$q+1\ge6$ points of $L$ would lie in $Z$; so the restriction $f|_L$, a binary form of degree $4$ in coordinates of
+$L$, is nonzero. It vanishes at the $4$ distinct points of $L\cap Z$, so it is a nonzero constant times the product of
+the four linear forms vanishing at these points.
+
+\emph{Moving the $4$-secant.} $\PGL(3,q)$ is transitive on lines, so after a collineation $L=\{z=0\}$. On $L$ we use
+the coordinate $\mu=x/y\in\F_q\cup\{\infty\}$ of $(x:y:0)$; the matrices $\mathrm{diag}(B,1)$, $B\in\mathrm{GL}(2,q)$,
+induce all of $\PGL(2,q)$ on $L$, and $\PGL(2,q)$ is sharply $3$-transitive. Let $P_1,\dots,P_4$ be the points of
+$L\cap Z$. For any choice of three of them, in any order, there is a collineation of this form mapping them to the
+points with $\mu=\infty,0,1$, i.e.\ to $(1:0:0)$, $(0:1:0)$, $(1:1:0)$; the fourth point then goes to $(\lambda:1:0)$
+for some $\lambda\in\F_q\setminus\{0,1\}$. Composing with the six elements of $\PGL(2,q)$ that permute
+$\{\infty,0,1\}$ (they act on the fourth coordinate by $\Gamma$) shows that every element of the $\Gamma$-orbit of
+$\lambda$ arises in this way; we choose the one in $\Lambda_q$. Then $f(x,y,0)=\kappa^{-1}h_\lambda(x,y)$ for some
+$\kappa\ne0$, and after multiplying by $\kappa$,
+\[
+  f=h_\lambda(x,y)+z\,g_1(x,y)+z^2g_2(x,y)+z^3g_3(x,y)+g_4z^4,
+\]
+with $g_i$ binary forms of degree $4-i$; write $g_1=\alpha_3x^3+\alpha_2x^2y+\alpha_1xy^2+\alpha_0y^3$.
+
+\emph{Removing $x^3z$ and $y^3z$.} For $a,b\in\F_q$ the collineation $\sigma_{a,b}\colon(x,y,z)\mapsto(x+az,y+bz,z)$
+fixes $\{z=0\}$ pointwise, so $f\circ\sigma_{a,b}$ still restricts to $h_\lambda$ on $z=0$. Expanding in powers of $z$,
+the coefficient of $z^1$ in $f\circ\sigma_{a,b}$ is
+\[
+  g_1+a\,\partial_xh_\lambda+b\,\partial_yh_\lambda,\qquad
+  \partial_xh_\lambda=3x^2y-2(1+\lambda)xy^2+\lambda y^3,\quad
+  \partial_yh_\lambda=x^3-2(1+\lambda)x^2y+3\lambda xy^2,
+\]
+since the terms $z^jg_j(x+az,y+bz)$ with $j\ge2$ contribute only to $z^{\ge2}$ and $z\,g_1(x+az,y+bz)=z\,g_1(x,y)+O(z^2)$.
+Its coefficients of $x^3$ and $y^3$ are $\alpha_3+b$ and $\alpha_0+\lambda a$. As $\lambda\ne0$, the choice
+$b=-\alpha_3$, $a=-\alpha_0/\lambda$ makes both zero.
+
+\emph{Scaling $z$.} For $c\in\F_q^*$ the collineation $(x,y,z)\mapsto(x,y,cz)$ fixes $\{z=0\}$ pointwise and multiplies
+$g_1$ by $c$ (and $g_j$ by $c^j$). The pair $(u,v)$ of coefficients of $x^2yz$ and $xy^2z$ is thus multiplied by $c$.
+If $(u,v)=(0,0)$ we keep it; if $u=0\ne v$ we take $c=v^{-1}$ and get $(0,1)$; if $u\ne0$ we take $c=u^{-1}$ and get
+$(1,v/u)$. The remaining six coefficients $c_1,\dots,c_6$ (of $x^2z^2,xyz^2,y^2z^2,xz^3,yz^3,z^4$) are arbitrary. The
+resulting form lies in $\mathcal F_q$.
+
+Finally, if $f'=\kappa(f\circ A)$ with $A$ a collineation, then $Z(f')=A^{-1}(Z(f))$, and collineations map lines to
+lines preserving intersection sizes; so $Z(f')$ again meets every line in $1$ to $4$ points.
+\end{proof}
+
+\begin{theorem}[No blocking quartic with cap $4$]\label{thm:quartic}
+\emph{[exhaustive search, two programs $+$ proof in the paper]}
+For $q\in\{11,13,17,19\}$ there is no ternary quartic form $f$ over $\F_q$ whose zero set $Z(f)$ in $\PG(2,q)$ meets
+every line in $1$ to $4$ points. In particular, no plane quartic curve over $\F_q$ without an $\F_q$-line component
+(smooth or singular, irreducible or reducible, for instance a union of two conics) has a set of $\F_q$-points that
+blocks every line.
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:quartic-nf} it suffices to show that no member of $\mathcal F_q$ has a zero set meeting every line
+in $1$ to $4$ points. The family has
+\[
+  |\mathcal F_q|=|\Lambda_q|(q+2)q^6=
+  \begin{cases}
+  2\cdot13\cdot11^6=46{,}060{,}586 & (q=11),\\
+  3\cdot15\cdot13^6=217{,}206{,}405 & (q=13),\\
+  3\cdot19\cdot17^6=1{,}375{,}841{,}433 & (q=17),\\
+  4\cdot21\cdot19^6=3{,}951{,}854{,}004 & (q=19)
+  \end{cases}
+\]
+members. The program \path{results/quartics/quartic.c} (sha256 \texttt{2ccaa277091ff7b8\ldots}) runs through
+$\mathcal F_q$, computes $Z(f)$ and the intersection number of every line with it, and reports the members with all
+intersection numbers in $\{1,\dots,4\}$ (``hits''). It reports $46{,}060{,}586$, $217{,}206{,}405$,
+$1{,}375{,}841{,}433$ and $3{,}951{,}854{,}004$ forms tested and no hit for $q=11,13,17,19$. A second program,
+\path{results/quartics/independent/qv.c} (sha256 \texttt{b21acf3b7d18f7c9\ldots}), written from the statement of
+Lemma~\ref{lem:quartic-nf} without using \path{quartic.c}, evaluates $f(x,y,1)$ on the affine points and uses that on
+$\{z=0\}$ the zeros are exactly the four points of $h_\lambda$; it reproduces the same counts and the absence of hits
+for all four values of $q$. A third program, \path{results/quartics/independent/indep.c} (sha256
+\texttt{74d22625fa5ed3a2\ldots}), evaluates $f$ at every point directly and reproduces, for $q\le13$, the full
+histogram of the number of missed lines produced by \path{quartic.c}.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{The exhaustive search of Theorem~\ref{thm:quartic}. ``Fewest missed lines'' is the least number of lines
+disjoint from $Z(f)$ among the members of $\mathcal F_q$ whose zero set meets every line in at most $4$ points. The
+rows $q=5,7$ are positive controls, with $\Lambda_5=\{2\}$ and $\Lambda_7=\{2,3\}$ (the anharmonic orbits are
+$\{2,3,4\}$ for $q=5$, and $\{2,4,6\}$, $\{3,5\}$ for $q=7$).}
+\label{tab:quartic}
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+$q$ & $|\Lambda_q|$ & forms tested & hits & fewest missed lines\\
+\midrule
+$5$ & $1$ & $109{,}375$ & $2{,}390$ & $0$\\
+$7$ & $2$ & $2{,}117{,}682$ & $35$ & $0$\\
+$11$ & $2$ & $46{,}060{,}586$ & $0$ & $5$\\
+$13$ & $3$ & $217{,}206{,}405$ & $0$ & $7$ ($68$ forms, $25$ points)\\
+$17$ & $3$ & $1{,}375{,}841{,}433$ & $0$ & $29$\\
+$19$ & $4$ & $3{,}951{,}854{,}004$ & $0$ & $35$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Controls and tests.} For $q=5$ and $q=7$ the same program finds $2{,}390$ and $35$ hits, so it does find
+cap-$4$ blocking quartics where they exist; hits written out as point sets
+(\path{results/quartics/q5_quartic_hit.txt}, \path{q7_quartic_hit.txt}) are accepted by \path{src/verify.py}, and the
+blocking quartic over $\F_5$ of~\cite{AGY22} (Theorem~1.8 there, as numbered in our notes; the numbering was not re-checked) normalises into $\mathcal F_5$ and is found. The program
+\path{independent/check.py} applies the reduction of Lemma~\ref{lem:quartic-nf} by explicit projectivities to random
+quartics having a $4$-secant ($q=5,\dots,17$) and checks that each lands on a member of $\mathcal F_q$ with the same line
+spectrum; \path{independent/rnd.py} draws $8$ million random quartics from the full $15$-coefficient space for $q=5$
+and $q=7$, and each of the $19{,}494$ (resp.\ $16$) cap-$4$ blocking ones normalises onto a hit of \path{quartic.c}.
+These are tests of the programs and of the reduction; the reduction itself is the proof of Lemma~\ref{lem:quartic-nf}.
+Unions of two conics form a subfamily; at $q=13$, \path{results/quartics/conics.py} also enumerates them directly
+(the conic $xz=y^2$ with each of the $371{,}124$ nondegenerate conics): no union blocks, and the best one misses $22$
+lines.
+
+\paragraph{Scope.} Theorem~\ref{thm:quartic} answers the question of~\cite{AGY22}, Remark~3.8, for $q=11,13,17$ (and
+extends their Theorem~1.4 at $q=19$ to all quartics); we did not find this in the literature we could read.
+The case $q=16$ is not covered: the programs assume that $q$ is prime. For $\PG(2,13)$ the theorem excludes one
+natural algebraic family only; it is a special case of Theorem~\ref{thm:main}, but its proof is independent of it.
+The $68$ best forms at $q=13$ (zero sets of $25$ points missing $7$ lines) are stored in
+\path{results/quartics/near_q13/}; attempts to repair them by local search did not produce a cap-$4$ blocking set,
+in accordance with Theorem~\ref{thm:main}. Other near misses at $q=13$ are described in Remark~\ref{rem:nearmiss}.
+
+\paragraph{Status.} The \path{README.md} of \path{results/quartics/} refers to run logs that are not stored in the
+repository, and the output of \path{qv.c} for $q=19$ (a CI run) is not archived either; the counts above are those
+printed by the programs. When writing this section we recompiled \path{quartic.c} and \path{qv.c} (gcc~\texttt{-O2})
+and re-ran them: \path{quartic.c} for $q=11,13,17$ and \path{qv.c} for $q=11,13$ reproduce the stated numbers of forms,
+no hit, and the stated minima of missed lines (for $q=13$ both programs report $68$ forms missing $7$ lines). The run
+for $q=19$ takes about a quarter of an hour on one core [estimate] and is reproduced by \texttt{./quartic 19}.
+
+%===================================================================================================================
+\subsection{The planes of order 17 and 19}\label{ssec:rel-1719}
+
+For $q=17$ and $q=19$ the value of $c$ is not known: $c(\PG(2,q))\ge4$ by Proposition~\ref{prop:quad}, and cap-$5$ blocking
+sets exist (Proposition~\ref{prop:cap5-1719} below; for earlier sets see Table~\ref{tab:known}). We record what the
+methods of this paper give.
+
+\subsubsection{Size windows}
+
+\begin{lemma}[Case lists at $q=17,19$]\label{lem:cases1719}
+\emph{[proof in the paper]}
+A minimal cap-$4$ blocking set of $\PG(2,17)$ has $28\le s\le 46$, and one of $\PG(2,19)$ has $31\le s\le 50$. The
+pairs $(k,s)$ allowed by Lemma~\ref{lem:tsol} and~\eqref{eq:casebounds} are $44$ cases for $q=17$ and $47$ cases for
+$q=19$; they are the cases printed by \path{src/gen_cube.py}~\texttt{17 -{}-list} and \path{src/gen_cube.py}~\texttt{19 -{}-list}.
+\end{lemma}
+
+\begin{proof}
+Proposition~\ref{prop:quad} with $C=4$ gives $s^2-73s+1228\le0$ at $q=17$ ($N_{17}=307$), i.e.\
+$26.29\ldots\le s\le 46.70\ldots$, and $s^2-81s+1524\le0$ at $q=19$ ($N_{19}=381$), i.e.\ $29.72\ldots\le s\le51.28\ldots$.
+By Lemma~\ref{lem:tsol}, $t_4\ge(s^2-(3q+4)s+3N_q)/3$, and by~\eqref{eq:casebounds} $4t_4\le ks$ and $1+3k\le s$. Three
+sizes allowed by the moment bound are excluded by these conditions:
+at $q=17$, $s=27$ gives $t_4\ge(729-1485+921)/3=55$, hence $k\ge 4\cdot55/27>8$, while $1+3k\le27$ gives $k\le8$;
+at $q=19$, $s=30$ gives $t_4\ge(900-1830+1143)/3=71$, hence $k\ge4\cdot71/30>9$, while $k\le9$;
+and $s=51$ gives $t_4\ge(2601-3111+1143)/3=211$, hence $k\ge4\cdot211/51>16$, while $k\le16$.
+The remaining pairs are obtained by evaluating the same closed conditions for every $s$ in range, as in
+Proposition~\ref{prop:cases37}; \path{src/gen_cube.py} enumerates the integer solutions of Lemma~\ref{lem:std} directly
+and prints the same $44$ (resp.\ $47$) cases, with $s$ from $28$ to $46$ (resp.\ $31$ to $50$).
+\end{proof}
+
+Blokhuis' bound~\cite{Blo94} gives only $s\ge27$ and $s\ge30$. The certificates of Section~\ref{sec:counting} narrow these
+windows considerably.
+
+\begin{theorem}[Size windows at $q=17,19$]\label{thm:count1719}
+\emph{[exact certificate]}
+A minimal cap-$4$ blocking set of $\PG(2,17)$ has $30\le s\le43$, and at most $30$ of the $44$ cases of
+Lemma~\ref{lem:cases1719} can occur. A minimal cap-$4$ blocking set of $\PG(2,19)$ has $34\le s\le47$, and at most
+$31$ of the $47$ cases can occur. Consequently every cap-$4$ blocking set of $\PG(2,17)$ has at least $30$ points, and
+every cap-$4$ blocking set of $\PG(2,19)$ has at least $34$ points.
+\end{theorem}
+
+\begin{proof}
+\emph{$q=17$.} The file \path{results/counting/certs_p17.json} (sha256 \texttt{c20626cc106f9d7a\ldots}) contains $87$
+level-one certificates. \path{verify_certs.py}~\texttt{17} checks them exactly and reports (\path{verify_out_p17.txt})
+\texttt{87 certificates verified exactly} and
+\begin{quote}\small\texttt{30 cases remain open of 44 ; 14 excluded by exact certificates}.\end{quote} The excluded cases are
+\[
+  8\text{-}28,\ 9\text{-}28,\ 8\text{-}29,\ 9\text{-}29,\ 8\text{-}30,\ 8\text{-}31,\ 8\text{-}32,\ 9\text{-}35,\
+  10\text{-}38,\ 12\text{-}42,\ 13\text{-}43,\ 14\text{-}44,\ 14\text{-}45,\ 15\text{-}46 .
+\]
+By Lemma~\ref{lem:farkas} no minimal cap-$4$ blocking set is in these cases. They are all the cases with
+$s\in\{28,29,44,45,46\}$ (two each for $s=28,29$, one each for $s=44,45,46$), while $9$-$30$ and $14$-$43$ remain;
+hence $30\le s\le43$, and $44-14=30$ cases remain.
+
+\emph{$q=19$.} The file \path{results/counting/certs_p19.json} (sha256 \texttt{cf7e9781255049c0\ldots}) contains $100$
+level-one certificates; \path{verify_certs.py}~\texttt{19} reports \texttt{100 certificates verified exactly} and
+\begin{quote}\small\texttt{34 cases remain open of 47 ; 13 excluded by exact certificates},\end{quote}
+the excluded cases being
+\[
+  10\text{-}31,\ 9\text{-}32,\ 10\text{-}32,\ 9\text{-}33,\ 9\text{-}34,\ 9\text{-}35,\ 10\text{-}38,\ 11\text{-}41,\
+  12\text{-}44,\ 13\text{-}45,\ 14\text{-}47,\ 15\text{-}48,\ 16\text{-}50 .
+\]
+In three further cases a single value of $t_4$ is left: $10$-$33$ with $t_4=81$, $9$-$36$ with $t_4=81$, and
+$16$-$49$ with $t_4=185$. Each of these spectra is excluded at level two (Definition~\ref{def:level2},
+Lemmas~\ref{lem:level2} and~\ref{lem:bb}) by a certificate file: \path{cert_l2_p19_k10_s33.json} (sha256
+\texttt{7feeef9e27f36ddb\ldots}), \path{cert_l2_p19_k9_s36_t81.json} (\texttt{70ce51b0441ae699\ldots}) and
+\path{cert_l2_p19_k16_s49_t185.json} (\texttt{003afdbeffe3d60c\ldots}). The exact checker
+\path{results/counting/verify_l2.py} (sha256 \texttt{6d44a9342aade28d\ldots}; standard library, rational arithmetic)
+re-derives from dual certificates a box containing every integer level-one solution, re-enumerates the integer
+solutions in the box by a pruned search (sound by Lemma~\ref{lem:bb}), and checks one level-two Farkas vector for each
+of them. It reports, for the three files: $14$ integer type vectors and $14$ level-two certificates for $10$-$33$ (spectrum
+$(270,24,6,81)$); $1$ and $1$ for $9$-$36$ (spectrum $(252,0,48,81)$); $43$ and $43$ for $16$-$49$ (spectrum
+$(174,0,22,185)$), each ending with \texttt{case impossible}. So $16$ of the $47$ cases are excluded; they include all
+cases with $s\in\{31,32,33,48,49,50\}$ (one, two, two, one, one, one cases), while $10$-$34$, $11$-$34$ and $15$-$47$
+remain. Hence $34\le s\le47$ and $31$ cases remain.
+
+The last sentence follows from Lemma~\ref{lem:minimal}(a): a cap-$4$ blocking set contains a minimal one.
+\end{proof}
+
+The combined final lists are printed by \path{results/counting/final_status.py} (outputs
+\path{final_status_p17.txt}, \path{final_status_p19.txt}); we re-ran \path{verify_certs.py} for $p=11,17,19$ and
+\path{verify_l2.py} on the four level-two files when writing this section, with unchanged output. The $30$ cases left
+at $q=17$ are
+\[
+\begin{array}{l}
+9\text{-}30,\ 9\text{-}31,\ 10\text{-}31,\ 9\text{-}32,\ 10\text{-}32,\ 8\text{-}33,\ 9\text{-}33,\ 10\text{-}33,\ 9\text{-}34,\ 10\text{-}34,\\
+11\text{-}34,\ 10\text{-}35,\ 11\text{-}35,\ 9\text{-}36,\ 10\text{-}36,\ 11\text{-}36,\ 10\text{-}37,\ 11\text{-}37,\ 12\text{-}37,\ 11\text{-}38,\\
+12\text{-}38,\ 11\text{-}39,\ 12\text{-}39,\ 11\text{-}40,\ 12\text{-}40,\ 13\text{-}40,\ 12\text{-}41,\ 13\text{-}41,\ 13\text{-}42,\ 14\text{-}43
+\end{array}
+\]
+and the $31$ cases left at $q=19$ are
+\[
+\begin{array}{l}
+10\text{-}34,\ 11\text{-}34,\ 10\text{-}35,\ 11\text{-}35,\ 10\text{-}36,\ 11\text{-}36,\ 10\text{-}37,\ 11\text{-}37,\ 12\text{-}37,\ 11\text{-}38,\\
+12\text{-}38,\ 10\text{-}39,\ 11\text{-}39,\ 12\text{-}39,\ 11\text{-}40,\ 12\text{-}40,\ 13\text{-}40,\ 12\text{-}41,\ 13\text{-}41,\ 11\text{-}42,\\
+12\text{-}42,\ 13\text{-}42,\ 12\text{-}43,\ 13\text{-}43,\ 14\text{-}43,\ 13\text{-}44,\ 14\text{-}44,\ 14\text{-}45,\ 14\text{-}46,\ 15\text{-}46,\\
+15\text{-}47
+\end{array}
+\]
+Within these cases the certificates also narrow the windows of $t_4$. In addition, a level-two certificate
+(\path{cert_l2_p17_k9_s31_t60.json}) shows that at $q=17$ the spectrum $t_4=60$ of $9$-$31$ has no integer level-one
+solution at all ($0$ integer type vectors in the box), and Theorem~\ref{thm:poly}(c) removes $t_4\in\{61,62\}$ from
+$9$-$30$ (leaving $t_4=63$) and $t_4\in\{60,61\}$ from $9$-$31$ (leaving $65\le t_4\le69$) at $q=17$, and at $q=19$
+excludes $10$-$33$ once more and removes $t_4=80$ from $10$-$34$ and $t_4=86$ from $11$-$34$. None of these closes a
+further case, so the counts $30$ and $31$ stay. Three further, separately written checkers (own row builders and type
+enumeration, rational arithmetic) were run on all $87+100$ level-one certificates and the four level-two files with
+the same result; their outputs are not archived, and we do not count them as evidence.
+
+One of the level-two exclusions has a short proof by hand, which needs no certificate.
+
+\begin{proposition}[Case $9$-$36$ at $q=19$]\label{prop:q19-936}
+\emph{[proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,19)$ is in case $9$-$36$.
+\end{proposition}
+
+\begin{proof}
+Let $S$ be such a set; $q=19$, $N_{19}=381$, $s=36$, $k=9$. By Lemma~\ref{lem:tsol},
+$t_2=3t_4-(36^2-61\cdot36+1143)=3t_4-243$, so $t_4\ge81$; and $4t_4\le ks=324$ by~\eqref{eq:casebounds}, so
+$t_4=81$. Then $t_2=0$, $t_3=\tfrac12(36^2-41\cdot36+762)-243=291-243=48$ and
+$t_1=\tfrac12(36^2-81\cdot36+2286)-81=333-81=252$; so $t=(252,0,48,81)$.
+
+\emph{Points of $S$.} By~\eqref{eq:4t4}, $\sum_{P\in S}v_4(P)=4t_4=324=36\cdot9$, and $v_4(P)\le9$ for $P\in S$; so
+$v_4(P)=9$ for every $P\in S$. As $t_2=0$, $v_2(P)=0$ for every point $P$ of the plane. By (E0), a point of $S$ has
+$v_1+v_3=20-9=11$ and $2v_3+3\cdot9=35$, so $v_3=4$ and $v_1=7$: every point of $S$ has type $(1;7,0,4,9)$.
+
+\emph{Points outside $S$.} By (E0), $v_1+v_3+v_4=20$ and $v_1+3v_3+4v_4=36$, so $2v_3+3v_4=16$. Hence $v_4$ is even and
+$(v_3,v_4)\in\{(8,0),(5,2),(2,4)\}$ (with $v_1=12,13,14$). Let $a,b,c$ be the numbers of outside points with $v_4=0,2,4$.
+Then $a+b+c=381-36=345$. By (E1), $\sum_Pv_4(P)=20\cdot81=1620$, of which the points of $S$ contribute $324$; so
+$2b+4c=1296$. By (E2), $\sum_P\binom{v_4(P)}2=\binom{81}2=3240$, of which the points of $S$ contribute
+$36\binom92=1296$; so $b+6c=1944$. From $b+2c=648$ and $b+6c=1944$ we get $c=324$, $b=0$, $a=21$. Thus every point
+outside $S$ has $v_4\in\{0,4\}$.
+
+\emph{A $3$-secant.} Since $t_3=48>0$, there is a $3$-secant $\ell$. By (E3) with $i=3$, $j=4$,
+$\sum_{Q\in\ell}v_4(Q)=t_4=81$. The three points of $S$ on $\ell$ contribute $27$, so the $17$ other points of $\ell$,
+all outside $S$, contribute $54$. But each of them contributes $0$ or $4$, so their sum is divisible by $4$, while
+$54$ is not. This contradiction proves the proposition.
+\end{proof}
+
+Each step of this proof is also re-checked by brute force in \path{results/counting/hand_p19_k9_s36.py} (a test).
+
+\subsubsection{Symmetric sets}\label{ssec:rel-1719-sym}
+
+For $q$ prime the collineation group of $\PG(2,q)$ is $\PGL(3,q)$, of order $q^3(q-1)^2(q+1)(q^2+q+1)$. For $q=17$
+this is $2^9\cdot3^2\cdot17^3\cdot307$, and for $q=19$ it is $2^4\cdot3^5\cdot5\cdot19^3\cdot127$
+($18^2=2^2\cdot3^4$, $20=2^2\cdot5$, $381=3\cdot127$).
+
+\begin{lemma}[Subgroups of prime order at least $5$]\label{lem:primeclasses1719}
+\emph{[proof in the paper]}
+Up to conjugacy, $\PGL(3,17)$ has exactly three subgroups of prime order $r\ge5$: two of order $17$ and one of order
+$307$. Up to conjugacy, $\PGL(3,19)$ has exactly four: one of order $5$, two of order $19$ and one of order $127$. The
+two classes of order $q$ are distinguished by their number of fixed points: the elations fix the $q+1$ points of their
+axis, and the regular unipotent elements (one Jordan block of size $3$) fix exactly one point.
+\end{lemma}
+
+\begin{proof}
+The primes $r\ge5$ dividing $|\PGL(3,q)|$ are $17,307$ for $q=17$ and $5,19,127$ for $q=19$, by the factorisations
+above. If $r\ne q$, then $r$ divides $|\PGL(3,q)|$ exactly once, so the subgroups of order $r$ are the Sylow
+$r$-subgroups, which are conjugate by Sylow's theorem: one class each.
+
+Let $r=q$ and let $g=[A]$ have order $q$, so $A^q=\lambda I$ for some $\lambda\in\F_q^*$. Since $\lambda^q=\lambda$,
+the matrix $B=\lambda^{-1}A$ satisfies $B^q=\lambda^{-q}A^q=I$. In characteristic $q$, $(B-I)^q=B^q-I=0$, so $B$ is
+unipotent and $B\ne I$; its Jordan form over $\F_q$ is $J_2\oplus J_1$ or $J_3$. For $1\le j<q$ the matrix
+$B^j-I=(B-I)(I+B+\dots+B^{j-1})$ has the same rank as $B-I$, because $I+B+\dots+B^{j-1}$ has the single eigenvalue $j\not\equiv0\pmod q$ and is
+therefore invertible; so all nontrivial elements of $\langle g\rangle$ have the same Jordan type.
+Two subgroups generated by unipotent matrices of the same Jordan type are conjugate (the matrices are conjugate in
+$\mathrm{GL}(3,q)$). Two of different types are not: if $[gBg^{-1}]=[B']$ with $B,B'$ unipotent, then
+$gBg^{-1}=\mu B'$ for a scalar $\mu$, comparing eigenvalues gives $\mu=1$, and conjugation preserves the Jordan type. Hence there are exactly two classes. The fixed points of
+$[B]$ are the points spanned by eigenvectors, i.e.\ by $\ker(B-I)$, which has dimension $2$ for $J_2\oplus J_1$ (a line,
+$q+1$ points) and $1$ for $J_3$ (one point).
+\end{proof}
+
+\begin{proposition}[No cap-$4$ set with a symmetry of prime order $\ge5$]\label{prop:sym1719}
+\emph{[DRAT-verified solver run $+$ proof in the paper]}
+For $q\in\{17,19\}$ no cap-$4$ blocking set of $\PG(2,q)$ is invariant under a collineation of prime order $r\ge5$.
+Equivalently, the stabiliser in $\PGL(3,q)$ of a cap-$4$ blocking set of $\PG(2,q)$, $q\in\{17,19\}$, is a
+$\{2,3\}$-group.
+\end{proposition}
+
+\begin{proof}
+By the argument of Lemma~\ref{lem:sym-reduce} (a conjugate of an invariant set is invariant under the conjugate
+subgroup) it suffices to treat one representative of each class of Lemma~\ref{lem:primeclasses1719}. The equivalence
+of the two formulations is Cauchy's theorem: a group whose order has a prime factor $r\ge5$ contains an element of
+order $r$.
+
+\emph{Orders $307$ and $127$ (by hand).} A nonidentity collineation $[A]$ fixes at most $q+2$ points: its fixed points
+are spanned by eigenvectors, eigenspaces for distinct eigenvalues are independent, and no eigenspace has dimension $3$
+since $A$ is not scalar; so the fixed points form at most a line and a point. Let $R$ have prime order $r$ and act on
+the $N_q$ points; the orbits have size $1$ or $r$. For $q=17$, $r=307=N_{17}$: the number of fixed points is
+$\equiv 307\equiv0\pmod{307}$ and at most $19$, so it is $0$, and $R$ is transitive on the points; an $R$-invariant
+set is empty or the whole plane, neither of which is a cap-$4$ blocking set. For $q=19$, $r=127$, $N_{19}=381=3\cdot127$:
+the number of fixed points is $\equiv0\pmod{127}$ and at most $21$, so it is $0$, and there are three orbits of size
+$127$; an invariant set has $0$, $127$, $254$ or $381$ points, whereas a cap-$4$ blocking set of $\PG(2,19)$ has
+$30\le s\le51$ (Proposition~\ref{prop:quad}).
+
+\emph{Orders $5$, $17$, $19$ (DRAT).} For a subgroup $R$, the orbit CNF of \path{results/symmetric_q17_19_23/gsat.py}
+(sha256 \texttt{91ab8501893e7872\ldots}) has one variable $x_i$ per point orbit $O_i$, and for one line $L$ in each line
+orbit, with weights $w_i(L)=|O_i\cap L|$, the clause $\bigvee_{w_i(L)>0}x_i$ and a sequential counter~\cite{Sinz05}
+asserting that at most $4$ of the list in which each $x_i$ is repeated $w_i(L)$ times are true. Exactly as in
+Lemma~\ref{lem:sym-orbitcnf} (whose proof does not depend on how ``$\sum_iw_i(L)x_i\le4$'' is encoded, provided the
+encoding is satisfiable, with suitable auxiliary values, exactly when the inequality holds, which is the defining
+property of a sequential counter), the CNF is satisfiable if and only if an $R$-invariant cap-$4$ blocking set exists. The
+representatives and results (\path{runs/prime_ge5_17.jsonl}, \path{runs/prime_ge5_19.jsonl}; each line records the
+generator, the group order computed from it, the numbers of orbits, the sha256 of the CNF and of the DRAT proof, the
+verdict \texttt{UNSATISFIABLE} of CaDiCaL and the line \texttt{s VERIFIED} of \texttt{drat-trim}) are:
+\begin{center}
+\small
+\begin{tabular}{@{}cclrr@{}}
+\toprule
+$q$ & $r$ & class (fixed points of the generator) & point orbits & verdict\\
+\midrule
+$17$ & $17$ & regular unipotent ($1$) & $19$ & \texttt{s VERIFIED}\\
+$17$ & $17$ & elation ($18$) & $35$ & \texttt{s VERIFIED}\\
+$17$ & $307$ & Singer subgroup ($0$) & $1$ & \texttt{s VERIFIED}\\
+$19$ & $5$ & eigenvalues $1,\zeta,\zeta^{-1}$, $\zeta\in\F_{361}$ ($1$) & $77$ & \texttt{s VERIFIED}\\
+$19$ & $19$ & regular unipotent ($1$) & $21$ & \texttt{s VERIFIED}\\
+$19$ & $19$ & elation ($20$) & $39$ & \texttt{s VERIFIED}\\
+$19$ & $127$ & subgroup of a Singer cycle ($0$) & $3$ & \texttt{s VERIFIED}\\
+\bottomrule
+\end{tabular}
+\end{center}
+We recomputed, from the generator matrices in these files, the order of each generator in $\PGL(3,q)$ and its number of
+fixed points; they are as in the table, so by Lemma~\ref{lem:primeclasses1719} the seven generators represent the seven
+classes. (For $r=q$ the orbit counts agree with the fixed points: $(q+1)+q^2/q=2q+1$ orbits for an elation, $1+(N_q-1)/q=q+2$
+for a regular unipotent element; for $r=5$, $1+380/5=77$.) The two classes of orders $307$ and $127$ are also excluded by
+the argument above, independently of the solver.
+\end{proof}
+
+\paragraph{Status and what is open.} A second, independently written orbit encoding (with the clausal at-most-$4$
+constraint of Definition~\ref{def:sym-orbitcnf} and its own class representatives) gave the same seven verdicts and
+finds Klein's set at $q=11$ as a positive control; its outputs are not archived, so Proposition~\ref{prop:sym1719} rests
+on the runs in the table. As calibration, \path{gsat.py} finds Klein's set at $q=11$ for the cyclic classes of order
+$2$, $3$, $4$ and $7$, and at $q=13$ agrees with Theorem~\ref{thm:sym} on the cyclic classes of order at least $7$
+(\path{runs/cyc_q11.jsonl}, \path{runs/cyc13.jsonl}). The classes of order $2$ and $3$ are \emph{not} decided: one class
+of order $2$ and one of order $3$ at $q=17$; one of order $2$ and three of order $3$ at $q=19$; the solver gave no verdict
+on them within the time we allowed. Many further classes and subgroups (cyclic subgroups of composite order $d\ge6$,
+the classes of order $4$, a Klein four-group, monomial groups, subgroups of a conic stabiliser) were refuted with
+\texttt{s VERIFIED} as well (\path{results/symmetric_q17_19_23/README.md}); since every nontrivial group contains an element of
+prime order, they add nothing to Proposition~\ref{prop:sym1719}, and a statement ``no cap-$4$ blocking set of
+$\PG(2,q)$ has a nontrivial collineation'' for $q=17,19$ would need exactly the open classes of order $2$ and $3$.
+
+\subsubsection{Cap-5 blocking sets}\label{ssec:rel-1719-upper}
+
+\begin{proposition}[Cap-$5$ sets at $q=17,19$]\label{prop:cap5-1719}
+\emph{[program-verified witness]}
+The $44$ points
+\begin{gather*}
+(0,1,0),\ (12,1,0),\ \text{and }(a,b,1)\text{ for }(a,b)\in\{\\
+(0,6),(0,11),(1,5),(2,13),(3,4),(3,6),(3,10),(3,11),(4,1),(4,3),(4,12),(4,13),\\
+(5,4),(5,8),(5,10),(5,12),(6,7),(6,13),(6,14),(6,16),(7,3),(7,12),(8,9),(9,5),\\
+(9,12),(10,11),(10,12),(11,1),(11,3),(11,4),(11,15),(12,5),(12,10),(12,13),(12,16),(13,0),\\
+(13,2),(13,13),(15,2),(15,3),(15,10),(15,15)\}
+\end{gather*}
+of $\PG(2,17)$ meet every line in $1$ to $5$ points, with line spectrum $(t_1,\dots,t_5)=(92,84,44,35,52)$. The $50$ points
+\begin{gather*}
+(2,1,0),\ \text{and }(a,b,1)\text{ for }(a,b)\in\{\\
+(0,2),(0,5),(0,7),(0,15),(0,16),(1,0),(1,7),(2,6),(3,6),(3,11),(3,16),(4,1),\\
+(4,6),(4,11),(4,13),(5,13),(6,5),(6,7),(6,13),(6,15),(6,18),(7,5),(7,6),(7,10),\\
+(8,4),(8,7),(9,6),(9,8),(9,10),(9,14),(9,15),(10,0),(10,3),(10,8),(10,17),(11,18),\\
+(12,8),(13,0),(13,8),(14,11),(15,0),(15,5),(15,7),(15,12),(15,15),(16,5),(17,3),(18,3),\\
+(18,9)\}
+\end{gather*}
+of $\PG(2,19)$ meet every line in $1$ to $5$ points, with line spectrum $(123,77,66,50,65)$. Hence
+$c(\PG(2,17))\le5$ and $c(\PG(2,19))\le5$.
+\end{proposition}
+
+\begin{proof}
+The point sets are the files \path{results/q17_cap5.txt} and \path{results/q19_cap5.txt}. The program
+\path{src/verify.py} computes the intersection of each of the $307$ (resp.\ $381$) lines with the set and prints
+\texttt{min=1 max=5} and the histograms \texttt{\{1: 92, 2: 84, 3: 44, 4: 35, 5: 52\}} and
+\texttt{\{1: 123, 2: 77, 3: 66, 4: 50, 5: 65\}}, followed by \texttt{OK}. We repeated the computation with a separately
+written short program (normalise the homogeneous coordinates, and for each line $[l_1:l_2:l_3]$ count the points with
+$l_1a+l_2b+l_3c=0$), with the same spectra (this second program is not archived; it is fully described by the
+preceding parenthesis). The spectra are consistent with Lemma~\ref{lem:std}: $92+84+44+35+52=307$ and
+$92+168+132+140+260=792=18\cdot44$; $123+77+66+50+65=381$ and $123+154+198+200+325=1000=20\cdot50$.
+\end{proof}
+
+The two sets were found by computer search; the proposition rests only on the check of the stored sets. Earlier
+cap-$5$ sets for these planes are listed in Table~\ref{tab:known}; we did not compare sizes with the tables
+of~\cite{IP01}, which were not available to us. We make no claim that $44$ and $50$ are the least sizes of cap-$5$
+sets.
+
+\paragraph{Summary for $q=17,19$.} Combining Propositions~\ref{prop:quad} and~\ref{prop:cap5-1719},
+\[
+  c(\PG(2,17))\in\{4,5\},\qquad c(\PG(2,19))\in\{4,5\},
+\]
+and both values remain undecided. If a cap-$4$ blocking set exists, its minimal subsets have $30\le s\le43$ points
+($q=17$) or $34\le s\le47$ points ($q=19$) and lie in one of the $30$ (resp.\ $31$) cases listed above
+(Theorem~\ref{thm:count1719}); no such set comes from a quartic curve (Theorem~\ref{thm:quartic}); and its stabiliser
+is a $\{2,3\}$-group (Proposition~\ref{prop:sym1719}). The case refutations of Section~\ref{sec:cases} are specific to $\PG(2,13)$ (they use, among
+other things, the type-pruning plans and the normal-form searches of that plane), and both the number of cases and the
+size of the searches grow with $q$; we have not attempted them for $q=17,19$.

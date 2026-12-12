@@ -1,0 +1,888 @@
+% sec_07_cases.tex -- Refutation of the 24 cases
+\section{Refutation of the \texorpdfstring{$24$}{24} cases}\label{sec:cases}
+
+In this section $q=p=13$, $N=183$, and $S$ is a minimal cap-$4$ blocking set of $\PG(2,13)$ with $s=|S|$ points,
+spectrum $t=(t_1,t_2,t_3,t_4)$ and case $(k,s)$ (Definition~\ref{def:case}); we write the case as $k$-$s$. For a
+point $P$, $v_i(P)$ is the number of $i$-secants through $P$ and $(v_1,v_2,v_3,v_4)$ its type; for $P\in S$ these
+satisfy $\sum_iv_i=14$ and $v_2+2v_3+3v_4=s-1$, for $P\notin S$ they satisfy $\sum_iv_i=14$ and
+$v_1+2v_2+3v_3+4v_4=s$ ((E0) of Lemma~\ref{lem:pairs}). Given $s$ and $t_4$, Lemma~\ref{lem:tsol} determines the
+spectrum; for the sizes that occur below,
+\[
+\begin{array}{ll}
+s=24:& t=(153-t_4,\ 3t_4-93,\ 123-3t_4,\ t_4),\\
+s=25:& t=(149-t_4,\ 3t_4-99,\ 133-3t_4,\ t_4),\\
+s=27:& t=(144-t_4,\ 3t_4-117,\ 156-3t_4,\ t_4)
+\end{array}
+\]
+(for $s=27$: $t=(105,0,39,39)$ at $t_4=39$ and $t=(104,3,36,40)$ at $t_4=40$). Each formula is the unique solution of
+the three equations of Lemma~\ref{lem:std}: for instance at $s=24$ they read $\sum t_i=183$, $\sum it_i=336$,
+$\sum i(i-1)t_i=552$; subtracting, $t_2+2t_3+3t_4=153$ and $t_2+3t_3+6t_4=276$, whence $t_3=123-3t_4$ and $t_2=3t_4-93$ (e.g.\ $t=(122,0,30,31)$ at $t_4=31$ and $t=(117,15,15,36)$ at $t_4=36$).
+
+By Theorem~\ref{thm:poly}(b) every minimal cap-$4$ blocking set of $\PG(2,13)$ lies in one of $24$ cases, with
+$t_4$ in the window of Table~\ref{tab:windows}. This section excludes all of them. Table~\ref{tab:cases-routes} lists, for
+every case, the window, the route, the size of the computation and the kinds of proof involved
+(Section~\ref{sec:intro-kinds}). There are three routes:
+\begin{description}[leftmargin=0pt,style=nextline]
+\item[Route A (Section~\ref{ssec:routeA})] Level-one and level-two certificates (Section~\ref{sec:counting}) with
+  two extra constraints coming from Lemma~\ref{lem:T}, Lemma~\ref{lem:triple} and Proposition~\ref{prop:tmax}(a).
+\item[Route B (Section~\ref{ssec:routeB})] A case-specific normal form and a split of the case into finitely many
+  items, each refuted by a DRAT-verified solver run; one sub-case ($6$-$27$ with $t_4=40$) by an exhaustive search.
+\item[Route C (Section~\ref{ssec:routeC})] The all-$t_4$ split of Section~\ref{sec:encodings}, with type pruning and
+  drop rules, each kept item refuted by an LRAT-verified search.
+\end{description}
+Run identifiers of the continuous-integration runs are given where they identify the logs in~\cite{repo}; the
+complete list is in Appendix~\ref{app:cases}, and the commands that reproduce each acceptance check are in
+Appendix~\ref{app:repro}. Theorem~\ref{thm:sym} is not used in this section.
+
+\begin{table}[ht]
+\centering
+\caption{The $24$ cases. ``Window'' is the column ``left'' of Table~\ref{tab:windows}. Kinds of proof:
+EC = exact certificate, PP = proof in the paper, DRAT = DRAT-verified solver run, LRAT = LRAT-verified search,
+ES = exhaustive search (Section~\ref{sec:intro-kinds}). In route A the ingredient DRAT is the computation T3 of
+Proposition~\ref{prop:tmax}(a). In route C the ingredient EC is the type pruning of Lemma~\ref{lem:typeprune};
+it is needed only for the eight cases in which a type is excluded ($7$-$26$, $7$-$27$, $7$-$28$, $8$-$29$, $8$-$30$,
+$8$-$31$, $9$-$32$, $10$-$33$); for $7$-$25$, $8$-$27$, $8$-$28$, $9$-$30$, $9$-$31$ every type is kept, the plan is
+checked by the acceptance program but not used, and the entry EC is omitted.}
+\label{tab:cases-routes}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllll}
+\toprule
+case & window $t_4$ & route & computation & kind of proof & where\\
+\midrule
+6-24 & 33, 35, 36 & A & level two: $1/1$, $201/201$; Cor.~\ref{cor:624t36} & EC $+$ PP $+$ DRAT & Prop.~\ref{prop:A624}\\
+7-24 & 31--33, 35--40 & A, B & level two ($t_4\ne39$); $18{,}480$ items ($t_4=39$) & EC $+$ PP $+$ DRAT & Props.~\ref{prop:A724}, \ref{prop:B739}\\
+6-25 & 35--37 & A & level one with root bound, $t_4=33,\dots,37$ & EC $+$ PP $+$ DRAT & Prop.~\ref{prop:A625}\\
+7-25 & 35--43 & C & $71{,}168$ items & LRAT $+$ PP & Prop.~\ref{prop:routeC}\\
+8-25 & 35--44 & B & $6{,}600$ items (and $30$ cube-and-conquer items) & DRAT $+$ PP & Prop.~\ref{prop:B825}\\
+7-26 & 36--45 & C & $95{,}440$ items & LRAT $+$ EC $+$ PP & Prop.~\ref{prop:routeC}\\
+8-26 & 36, 39--48 & B & $6{,}600$ items (every $t_4$) & DRAT $+$ PP & Prop.~\ref{prop:B826}\\
+6-27 & 39, 40 & B & $3{,}346$ items ($t_4=39$); $7$ frames, $56$ search items ($t_4=40$) & DRAT $+$ PP; ES $+$ PP & Props.~\ref{prop:B627a}, \ref{prop:B627b}\\
+7-27 & 40--47 & C & $179{,}960$ items & LRAT $+$ EC $+$ PP & Prop.~\ref{prop:routeC}\\
+8-27 & 39--52 & C & $24{,}180$ items & LRAT $+$ PP & Prop.~\ref{prop:routeC}\\
+7-28 & 44--49 & C & $28{,}280$ items & LRAT $+$ EC $+$ PP & Prop.~\ref{prop:routeC}\\
+8-28 & 45--56 & C & $33{,}920$ items & LRAT $+$ PP & Prop.~\ref{prop:routeC}\\
+9-28 & 45--56 & B & $4{,}620\times220=1{,}016{,}400$ leaves & DRAT $+$ PP & Prop.~\ref{prop:B928}\\
+8-29 & 48--58 & C & $52{,}080$ items & LRAT $+$ EC $+$ PP & Prop.~\ref{prop:routeC}\\
+9-29 & 48--61 & C & $4{,}620$ items & LRAT $+$ PP & Prop.~\ref{prop:routeC}\\
+8-30 & 54--60 & C & $39{,}100$ items & LRAT $+$ EC $+$ PP & Prop.~\ref{prop:routeC}\\
+9-30 & 53--66 & C & $8{,}620$ items & LRAT $+$ PP & Prop.~\ref{prop:routeC}\\
+8-31 & 60--62 & C & $14{,}140$ items & LRAT $+$ EC $+$ PP & Prop.~\ref{prop:routeC}\\
+9-31 & 60--69 & C & $14{,}260$ items & LRAT $+$ PP & Prop.~\ref{prop:routeC}\\
+10-31 & 60--71 & B & $1{,}980\times220=435{,}600$ leaves & DRAT $+$ PP & Prop.~\ref{prop:B928}\\
+9-32 & 66--72 & C & $5{,}520$ items & LRAT $+$ EC $+$ PP & Prop.~\ref{prop:routeC}\\
+10-32 & 66--77 & C & $1{,}860$ items & LRAT $+$ PP & Prop.~\ref{prop:routeC}\\
+10-33 & 73--82 & C & $1{,}380$ items & LRAT $+$ EC $+$ PP & Prop.~\ref{prop:routeC}\\
+11-34 & 82--84 & C & $620$ items & LRAT $+$ PP & Prop.~\ref{prop:routeC}\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Conventions for the computations.} A list of CNF formulas is \emph{DRAT-refuted} if for every formula of the
+list the log of the run contains the solver verdict \texttt{s UNSATISFIABLE} (CaDiCaL or kissat, as stated) and the
+line \texttt{s VERIFIED} of \texttt{drat-trim} run on that formula and the DRAT proof written by the solver, together
+with the sha256 hash (or its first $16$ hexadecimal digits) of the formula. Proofs were checked on the runner and then
+deleted; the verdict lines are in the archived logs. A list of items is \emph{LRAT-refuted} if every item has a line
+\texttt{UNSAT} with the verdicts \texttt{c VERIFIED} of \texttt{lrat-check-strict} and \texttt{s VERIFIED} of
+\texttt{lrat-trim}, under the guards of Section~\ref{sec:encodings}. An \emph{acceptance program} recomputes the list
+of items from the definition of the split, requires exactly one accepted verdict line per item, and (where stated)
+rebuilds every formula from the generator in the repository and compares its hash with the logged one. In each
+proposition below we state which of these checks was done.
+
+%======================================================================================================================
+\subsection{Route A: counting with cube directions}\label{ssec:routeA}
+
+Route A applies at $s\in\{24,25\}$. Recall from Section~\ref{ssec:poly-cube} that an \emph{LI-secant} is a line $\ell$
+with $|S\setminus\ell|=22$, i.e.\ a $w$-secant with $w=s-22$, and that a \emph{triple point} is a point outside $S$ of
+type $\tau_{\mathrm{tr}}=(10,1,0,3)$ if $s=24$, resp.\ $(10,0,1,3)$ if $s=25$.
+
+\begin{lemma}[Level one and level two with cube directions]\label{lem:l2T}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set of $\PG(2,13)$ in case $(k,s)$ with $s\in\{24,25\}$, $w=s-22$, and let
+$T\ge2$ be an integer. Then
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item the type vector $x(S)$ satisfies $x_{\tau_{\mathrm{tr}}}\le T\,t_w$;
+\item for every $w$-secant $\ell$, the composition $c(\ell)$ of Lemma~\ref{lem:level2} contains $\tau_{\mathrm{tr}}$
+  at most $T$ times.
+\end{enumerate}
+Consequently: let $\mathcal B_T$ be the box of rule (B1) of Lemma~\ref{lem:bb} with the additional bound
+$x_{\tau_{\mathrm{tr}}}\le T\,t_w$ (the \emph{root bound}), and let $\mathcal C_T$ be the set of compositions of
+Definition~\ref{def:level2} in which a composition of type $w$ contains $\tau_{\mathrm{tr}}$ at most $T$ times (the
+\emph{TMAX filter}). If a branch-and-bound tree for the root box $\mathcal B_T$ (or for the box of (B1), if the root
+bound is not used) satisfies the hypotheses of Lemma~\ref{lem:bb}, and every vector listed in it has a level-two
+certificate for the system with columns $\mathcal C_T$, then no minimal cap-$4$ blocking set is in case $(k,s)$ with
+spectrum $t$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:triple}, the triple points on a $w$-secant $\ell$ are exactly the cube directions of $\ell$, and
+Proposition~\ref{prop:tmax}(a) bounds their number by $2\le T$. This is (b), since the entries of $c(\ell)$ equal to
+$\tau_{\mathrm{tr}}$ are the triple points on $\ell$ ($\tau_{\mathrm{tr}}$ is a type of points outside $S$). By
+Lemma~\ref{lem:triple} every triple point lies on exactly one $w$-secant; counting pairs (triple point, $w$-secant
+through it) gives (a), which is~\eqref{eq:B4} with $T$.
+
+For the consequence, $x(S)$ is an integer solution of the level-one system (Lemma~\ref{lem:typevec}) and lies in
+$\mathcal B_T$ by (a) and the bounds of (B1). Lemma~\ref{lem:bb} applies verbatim to the smaller root box, so
+$x(S)$ is one of the listed vectors. By Lemma~\ref{lem:level2}, $y_c=\#\{\ell:\ c(\ell)=c\}$ solves the level-two
+system of $x(S)$, and by (b) $y_c=0$ for every composition $c\notin\mathcal C_T$. Deleting these columns, $y$ restricted
+to $\mathcal C_T$ is a nonnegative solution of the restricted system, with $y_c\le t_{i(c)}$. The computation in the
+proof of Lemma~\ref{lem:level2}, with the sum over $c\in\mathcal C_T$ only, shows that a certificate for the restricted
+system excludes such a solution. This contradiction shows that $S$ does not exist.
+\end{proof}
+
+Three verifiers implement Lemma~\ref{lem:l2T}; each extends the exact level-two verifier of
+Section~\ref{ssec:count-level2} by the additions stated, reads $T$ from the environment variable \texttt{TMAX},
+and prints it in its output:
+\begin{itemize}
+\item \path{results/counting/lemmaT/verify_l2bbT.py} (TMAX filter only; sha256 \texttt{2fe1076de785abf8\ldots});
+\item \path{compute/c724_l2box/verify_l2bbT4.py} (TMAX filter and root bound at $s=24$; sha256
+  \texttt{62d0cc23a60f2e01\ldots});
+\item \path{compute/lemmaT25/verify_l2bbTg.py} (both; sha256 \texttt{792b7ac0fdba958b\ldots}).
+\end{itemize}
+A certificate valid with some $T\ge2$ is a fortiori valid with $T=2$ (a smaller $T$
+only removes columns and lowers the root box), so every certificate below needs exactly Lemmas~\ref{lem:T},
+\ref{lem:triple} and Proposition~\ref{prop:tmax}(a); none uses Lemma~\ref{lem:P} or Lemma~\ref{lem:Delta}.
+
+\begin{proposition}[Case $6$-$24$]\label{prop:A624}
+\emph{[exact certificate $+$ proof in the paper $+$ DRAT-verified solver run]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $6$-$24$.
+\end{proposition}
+
+\begin{proof}
+The window is $\{33,35,36\}$ (Table~\ref{tab:windows}).
+\emph{$t_4=33$}, $t=(120,6,24,33)$: Proposition~\ref{prop:l2kills} (one integer level-one vector, one level-two
+certificate, no lemma).
+\emph{$t_4=35$}, $t=(118,12,18,35)$: the file\\ \path{results/counting/lemmaT/certs/l2_6_35_T4.json.gz} (uncompressed
+sha256 beginning with \texttt{639807f4b98fb151}) contains a branch-and-bound tree for
+the box of (B1) (no root bound) with $201$ integer level-one vectors and a level-two certificate for each, with the TMAX
+filter $T=4$. The verifier \path{verify_l2bbT.py} with \texttt{TMAX=4} prints
+\begin{quote}\footnotesize
+\texttt{201 integer level-1 type vectors, 201 level-2 certificates verified exactly, 0 not certified}\\
+\texttt{unconditional (no lemma filters)}\\
+\texttt{CASE IMPOSSIBLE (k,s,t4) = (6, 24, 35)}
+\end{quote}
+(``unconditional'' refers to Lemmas~\ref{lem:P} and~\ref{lem:Delta}; the TMAX filter is applied). By
+Lemma~\ref{lem:l2T} with $T=4$ this value is excluded.
+\emph{$t_4=36$}: Corollary~\ref{cor:624t36}, a proof by hand from Lemma~\ref{lem:triple} and
+Proposition~\ref{prop:tmax}(a) (at least $60$ triple points, at most $2t_2=30$).
+\end{proof}
+
+\begin{proposition}[Case $6$-$25$]\label{prop:A625}
+\emph{[exact certificate $+$ proof in the paper $+$ DRAT-verified solver run]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $6$-$25$.
+\end{proposition}
+
+\begin{proof}
+The a-priori range of $t_4$ is $33\le t_4\le37$ (Table~\ref{tab:cases37}; the window is $35$--$37$). At $s=25$ the
+LI-secants are the $3$-secants and the triple type is $(10,0,1,3)$; Lemma~\ref{lem:l2T}(a) with $T=2$ gives the root
+bound $x_{(10,0,1,3)}\le2t_3$. For each $t_4\in\{33,\dots,37\}$ the generator \path{compute/lemmaT25/itemg.py} (with
+\path{l2bbTg.py}, \texttt{TMAX=2}, no lemma filter) produced a level-one branch-and-bound tree for the root box
+$\mathcal B_2$ whose leaves are all Farkas leaves (B5) or boxes emptied by bound propagation (B2): no integer level-one
+vector lies in $\mathcal B_2$. The verifier \path{verify_l2bbTg.py} accepted each tree:
+\begin{center}\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{cccccl}
+\toprule
+$t_4$ & $t$ & root bound $2t_3$ & integer level-one vectors & certified & certificate (sha256, first 16 digits)\\
+\midrule
+33 & $(116,0,34,33)$ & 68 & 0 & -- & \texttt{7626fe5a3d28aa3c}\\
+34 & $(115,3,31,34)$ & 62 & 0 & -- & \texttt{695c5098dfcc5e7a}\\
+35 & $(114,6,28,35)$ & 56 & 0 & -- & \texttt{53c315dea5868ab5}\\
+36 & $(113,9,25,36)$ & 50 & 0 & -- & \texttt{edb992655e95c0b4}\\
+37 & $(112,12,22,37)$ & 44 & 0 & -- & \texttt{6a80560e0cde98d7}\\
+\bottomrule
+\end{tabular}}
+\end{center}
+Each output line (\path{results/counting/lemmaT25/l2_T2_6-25-<t4>.txt}) reads, in part,
+\begin{quote}\footnotesize
+\texttt{IMPOSSIBLE-VERIFIED lemmas=0 tmax=2 \dots}\\
+\texttt{VERIFIER-OK 0 integer level-1 type vectors \dots\ unconditional (no lemma filters)}\\
+\texttt{TMAX = 2 on 3-secants, triple type (10, 0, 1, 3); root bound (B4): \dots}\\
+\texttt{CASE IMPOSSIBLE (k,s,t4) = (6, 25, $t_4$)}
+\end{quote}
+(the verifier prints the root bound~\eqref{eq:B4} as ``(B4)''). The five items were
+generated and verified again on a separate machine (run~48218734753, \path{results/counting/lemmaT25/actions_48218734753.txt})
+with the same five certificate hashes. By Lemma~\ref{lem:l2T} no value of $t_4$ is possible.
+\end{proof}
+
+The values $t_4=33,34$ of $6$-$25$ are also excluded by Theorem~\ref{thm:count13}, and again by the type-pruning
+certificates of Lemma~\ref{lem:typeprune}; the certificates above do not need either.
+
+\begin{proposition}[Case $7$-$24$, $t_4\neq39$]\label{prop:A724}
+\emph{[exact certificate $+$ proof in the paper $+$ DRAT-verified solver run]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $7$-$24$ with $t_4\in\{31,32,33,35,36,37,38,40\}$.
+\end{proposition}
+
+\begin{proof}
+Table~\ref{tab:A724} lists, for each value, the spectrum, the constraints of Lemma~\ref{lem:l2T} that are used, the
+number of integer level-one vectors in the tree, and the result of the exact verifier. For $t_4\in\{31,32\}$ no
+lemma is used (Proposition~\ref{prop:l2kills}). For $t_4\in\{33,35,40\}$ the TMAX filter is used (with $T=5,3,3$) but no
+root bound. For $t_4\in\{36,37,38\}$ the level-one enumeration of the box of (B1) does not finish in reasonable time
+(the number of integer vectors exceeds the cap of $400{,}000$ of the generator); with the root bound $x_{(10,1,0,3)}\le3t_2$ of
+Lemma~\ref{lem:l2T}(a) the trees have $13{,}800$, $30{,}114$ and $2{,}820$ listed vectors. In all cases except
+$t_4=38$ every listed vector has a verified level-two certificate, and Lemma~\ref{lem:l2T} excludes the value.
+
+\emph{$t_4=38$.} Here $t=(115,21,9,38)$, and $2{,}819$ of the $2{,}820$ listed vectors have verified level-two
+certificates. The remaining vector (the \emph{survivor}) is
+\[
+\begin{array}{ll}
+\text{on }S: & (1,7,2,4)^{1},\ (2,5,3,4)^{2},\ (4,2,3,5)^{2},\ (5,1,2,6)^{3},\ (5,2,0,7)^{9},\ (6,0,1,7)^{7};\\
+\text{outside }S: & (8,4,0,2)^{16},\ (9,1,3,1)^{1},\ (9,2,1,2)^{62},\ (10,0,2,2)^{17},\ (10,1,0,3)^{63},
+\end{array}
+\]
+where $\tau^{n}$ means $n$ points of type $\tau$. (One checks directly that it satisfies the level-one equations: e.g.\
+$24$ points on $S$ and $159$ outside; $\sum_{P\in S}v_4(P)=4+8+10+18+63+49=152=4t_4$; $\sum_Pv_2(P)=294=14t_2$.)
+It has a point of $S$ with $v_1=1$. Since $S$ is minimal and $s=24\ge p+1$, Lemma~\ref{lem:P}(P1) gives
+$v_1(P)\ge2p+1-s=3$ for every $P\in S$. So $x(S)$ is not the survivor, and by Lemma~\ref{lem:bb} (applied to the tree)
+and Lemma~\ref{lem:l2T} (applied to the other $2{,}819$ vectors) the value $t_4=38$ is excluded. The survivor is also
+excluded by Lemma~\ref{lem:l2T}(a) with $T=2$: it has $63$ triple points, but $2t_2=42$.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{Case $7$-$24$ by route A. ``Filter'' is the TMAX filter $T$ of Lemma~\ref{lem:l2T}(b), ``root'' the root bound
+of Lemma~\ref{lem:l2T}(a). The certificate hash is the sha256 of the JSON file (first 16 hexadecimal digits). ``Run''
+names the continuous-integration run that generated and verified the certificate; every entry was in addition
+generated and verified locally, with the same hash.}
+\label{tab:A724}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{clcclll}
+\toprule
+$t_4$ & $t$ & filter & root & vectors, certified & certificate & source\\
+\midrule
+31 & $(122,0,30,31)$ & -- & -- & $4$, $4/4$ & \texttt{fb20a4bb1702da66} & Prop.~\ref{prop:l2kills}\\
+32 & $(121,3,27,32)$ & -- & -- & $439$, $439/439$ & \texttt{318051b598e23e89} & Prop.~\ref{prop:l2kills}\\
+33 & $(120,6,24,33)$ & 5 & -- & $1{,}566$, $1{,}566/1{,}566$ & \texttt{42ebc063a79fc443} & archived, \path{l2_7_33_T5.json.gz}\\
+35 & $(118,12,18,35)$ & 3 & -- & $11{,}363$, $11{,}363/11{,}363$ & \texttt{e8ff4d6237e9d62d} & run 47508316774\\
+36 & $(117,15,15,36)$ & 3 & $\le45$ & $13{,}800$, $13{,}800/13{,}800$ & \texttt{eabdecca2f31636f} & run 47537866724\\
+37 & $(116,18,12,37)$ & 3 & $\le54$ & $30{,}114$, $30{,}114/30{,}114$ & \texttt{1a0527d3534bcf6b} & run 47567655728\\
+38 & $(115,21,9,38)$ & 3 & $\le63$ & $2{,}820$, $2{,}819/2{,}820$, $1$ survivor & \texttt{2e0924568cdcf968} & run 47537866724\\
+40 & $(113,27,3,40)$ & 3 & -- & $19$, $19/19$ & \texttt{1da9f91ea020b0f2} & run 47508316774\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+For $t_4=33$ the file \path{results/counting/lemmaT/certs/l2_7_33_T5.json.gz} (uncompressed sha256
+beginning with \texttt{42ebc063a79fc443}) is in the repository; \path{verify_l2bbT.py}
+with \texttt{TMAX=5} prints \texttt{1566 integer level-1 type vectors, 1566 level-2 certificates verified exactly, 0 not
+certified} and \texttt{CASE IMPOSSIBLE (k,s,t4) = (7, 24, 33)}. The certificates for $t_4\in\{35,\dots,38,40\}$ are
+files of up to some tens of megabytes and are not stored: the output lines (with certificate hashes, counts, and the line
+\texttt{CASE IMPOSSIBLE}) are in \path{results/counting/l2T24/run_47508316774_tmax3.txt} and
+\path{results/counting/c724_l2box/}, and Appendix~\ref{app:repro} gives the commands that regenerate them. The
+generator is deterministic on a fixed platform; a regenerated file with the logged hash is the certificate that was
+verified, and any other file accepted by the verifier proves the item equally well.
+
+\begin{remark}[A shorter route with $T=2$]\label{rem:A724T2}
+\emph{[exact certificate $+$ proof in the paper; not used]}
+The trees for $7$-$24$ were computed with $T=3$, before Proposition~\ref{prop:tmax}(a) was available. With $T=2$
+two of them give more than is used above. At $t_4=38$, the survivor has $63>2t_2$ triple points (see the proof).
+At $t_4=39$, $t=(114,24,6,39)$, the tree with root bound $x_{(10,1,0,3)}\le3t_2=72$ (run 47537866724, certificate
+\texttt{8d57d5cc93d56cfe}, verifier output \texttt{VERIFIER-OK 120 integer level-1 type vectors}) lists $120$
+vectors, and all of them have exactly $72$ triple points; since every integer level-one vector in the box with the
+bound $2t_2=48$ is listed in this tree, there is none, and $t_4=39$ is excluded by Lemma~\ref{lem:l2T}(a) with $T=2$
+alone. The certificate file of this tree is not archived (only its hash), so we keep the DRAT-verified split of
+Proposition~\ref{prop:B739} as the proof for $t_4=39$ and record this as a second derivation.
+\end{remark}
+
+\paragraph{Status of route A.}
+(i) The written ingredients are Lemmas~\ref{lem:T}, \ref{lem:triple}, \ref{lem:l2T}, \ref{lem:bb}, \ref{lem:level2},
+Corollary~\ref{cor:624t36} and, for $7$-$24$ with $t_4=38$ only, Lemma~\ref{lem:P}(P1); the computational ingredients
+are the certificates above and the $1{,}711$ DRAT-verified frames of Proposition~\ref{prop:tmax}(a).
+(ii) Archived as files: the certificates of $6$-$24$ with $t_4\in\{33,35,36\}$ ($t_4=36$ as a cross-check,
+$597/597$), of $7$-$24$ with $t_4\in\{31,32,33\}$, and the four of Proposition~\ref{prop:l2kills}. The certificates of
+$6$-$25$ ($t_4=33,\dots,37$) and of $7$-$24$ ($t_4=35,\dots,38,40$) are archived by hash and regeneration command only;
+each of them was generated and verified twice, on two machines, with equal hashes (for $7$-$24$, $t_4=37$, the
+verification on the second machine took $10{,}393$~s).
+(iii) The survivor of $7$-$24$ with $t_4=38$ is excluded by the written argument above; the verifier has no option for
+the bound (P1), and the survivor's type vector is recorded in the text of \path{compute/c724_l2box/README.md}, from
+which we copied it. We checked by a short computation that it satisfies all equations (E1) and (E2) for the spectrum
+$(115,21,9,38)$.
+
+%======================================================================================================================
+\subsection{Route B: case-specific splits with DRAT-verified refutations}\label{ssec:routeB}
+
+The normal form of Lemma~\ref{lem:norm} is used throughout: $P_0=(0,0,1)\in S$ with $v_4(P_0)=k$, $L_0=\{x=0\}$ a
+tangent at $P_0$, $L_1=\{y=0\}$ and $L_2=\{y=x\}$ four-secants, $Q_1=(1,0,0)$, $R=(1,0,1)$, the fourth point
+$(1,0,t)$ of $S$ on $L_1$, and $M_1=\{z=0\}$ a tangent at $Q_1$. The lines through $P_0$ other than $L_0$ are
+$y=\mu x$, $\mu\in\F_{13}$ (the pencil coordinate), and $K=\{\mu:\ y=\mu x\text{ is a 4-secant}\}$, $M=K\setminus\{0,1\}$.
+
+\subsubsection{Case \texorpdfstring{$6$-$27$}{6-27}, \texorpdfstring{$t_4=39$}{t4=39}}\label{sssec:627a}
+
+\begin{lemma}[Structure]\label{lem:627struct}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set in case $6$-$27$ with $t_4=39$. Then $t=(105,0,39,39)$; $S=\{P_0\}\cup A$
+where $P_0$ has type $(1,0,13,0)$ and the $26$ points of $A$ have type $(4,0,4,6)$; the unique tangent $L_0$ at $P_0$
+consists of $P_0$ and $13$ points of type $(9,0,2,3)$; every other point outside $S$ has type $(9,0,2,3)$ or
+$(8,0,5,1)$.
+\end{lemma}
+
+\begin{proof}
+\emph{Spectrum.} Lemma~\ref{lem:std} with $s=27$, $t_4=39$: $t_1+t_2+t_3=144$, $t_1+2t_2+3t_3=378-156=222$,
+$2t_2+6t_3=702-468=234$. Subtracting the first from the second, $t_2+2t_3=78$; with $t_2+3t_3=117$ this gives $t_3=39$,
+$t_2=0$, $t_1=105$. In particular no line is a $2$-secant, and $v_2(P)=0$ for every point.
+
+\emph{Types.} For $P\in S$: $v_1+v_3+v_4=14$, $2v_3+3v_4=26$, so $v_4$ is even, $v_4\le k=6$, and the types are
+$(1,0,13,0)$, $(2,0,10,2)$, $(3,0,7,4)$, $(4,0,4,6)$. For $P\notin S$: $v_1+v_3+v_4=14$, $v_1+3v_3+4v_4=27$, so
+$2v_3+3v_4=13$ and the type is $u=(8,0,5,1)$ or $w=(9,0,2,3)$.
+
+\emph{Counts.} Let $a_j$ be the number of points of $S$ with $v_4=j$ and $n_u,n_w$ the numbers of outside points of
+types $u,w$. Then $a_0+a_2+a_4+a_6=27$ and $n_u+n_w=183-27=156$. By (E1) of Lemma~\ref{lem:pairs},
+$\sum_{P\in S}v_4=4t_4=156$ and $\sum_Pv_4=14t_4=546$, so $n_u+3n_w=546-156=390$, whence $n_w=117$, $n_u=39$. By (E2),
+$\sum_P\binom{v_4(P)}2=\binom{39}2=741$, and the outside points contribute $3n_w=351$, so
+$a_2+6a_4+15a_6=390$. Subtracting from $6\cdot27=162$ and $15\cdot27=405$ the identities $2a_2+4a_4+6a_6=156$ and
+$a_2+6a_4+15a_6=390$ gives
+\[
+  3a_0+2a_2+a_4=3,\qquad 15a_0+14a_2+9a_4=15 .
+\]
+The nonnegative solutions of the first are $(a_0,a_2,a_4)=(1,0,0)$, $(0,1,1)$, $(0,0,3)$, with values $15$, $23$, $27$
+of the left side of the second. Hence $a_0=1$, $a_2=a_4=0$, $a_6=26$.
+
+\emph{The tangent at $P_0$.} $P_0$ has $v_1=1$; let $L_0$ be its tangent; the other $13$ lines through $P_0$ are
+$3$-secants. By (E3) of Lemma~\ref{lem:pairs} for $\ell=L_0$ (a $1$-secant) and $j=4$,
+$\sum_{Q\in L_0}v_4(Q)=t_4=39$. $P_0$ contributes $0$ and the other $13$ points of $L_0$ are outside $S$, with
+$v_4\in\{1,3\}$; so $13+2\,\#\{Q\in L_0:\ Q\text{ of type }w\}=39$, and all $13$ have type $w$.
+\end{proof}
+
+By Lemma~\ref{lem:flag} we choose coordinates with $P_0=(0,0,1)$ and $L_0=\{x=0\}$, and write the affine point
+$(1,a,b)$ as $(a,b)\in\F_{13}^2$. The \emph{column} $a$ is the line $y=ax$ without $P_0$, i.e.\
+$\{(a,b):\ b\in\F_{13}\}$. For $m,c\in\F_{13}$ the \emph{line $(m,c)$} is $z=my+cx$; its affine points are
+$\{(a,ma+c)\}$, it passes through the point $(0,1,m)$ of $L_0$ and not through $P_0$. Every line other than $L_0$ is a
+column (together with $P_0$) or a line $(m,c)$, and through an affine point there is one column and, for every slope
+$m$, one line $(m,c)$. Put $n_m(c)=|A\cap(m,c)|$.
+
+\begin{lemma}[Affine constraints]\label{lem:627affine}
+\emph{[proof in the paper]}
+In these coordinates the set $A$ satisfies:
+\begin{enumerate}[label=\textup{(C\arabic*)}]
+\item every column contains exactly $2$ points of $A$;
+\item $n_m(c)\in\{1,3,4\}$ for all $m,c$;
+\item for every $m$, among the $13$ lines of slope $m$ exactly $3$ have $n_m(c)=4$, exactly $2$ have $n_m(c)=3$, and
+  $8$ have $n_m(c)=1$;
+\item every $P\in A$ lies on exactly $6$ lines $(m,c)$ with $n_m(c)=4$ and exactly $3$ with $n_m(c)=3$;
+\item every affine $P\notin A$ lies on exactly $1$ line $(m,c)$ with $n_m(c)=4$ and $4$ with $n_m(c)=3$, or on
+  exactly $3$ with $n_m(c)=4$ and $1$ with $n_m(c)=3$;
+\end{enumerate}
+and the power-sum identities of Lemma~\ref{lem:powersum}(b) with $r=2$: for $1\le k\le11$ the function
+$P_k(m)=\sum_cn_m(c)c^k$ is a polynomial of degree $\le k-1$ in $m$, and $\sum_{j=0}^k(-1)^{k-j}\binom kjP_k(m+j)=0$ for
+all $m$. In particular $P_1$ is constant.
+\end{lemma}
+
+\begin{proof}
+(C1) Each column together with $P_0$ is a line through $P_0$ other than $L_0$, hence a $3$-secant. (C2) The line $(m,c)$
+meets $L_0$ in $(0,1,m)\ne P_0$, which is not in $S$ since $L_0$ is a tangent; so $n_m(c)=|(m,c)\cap S|\in\{1,3,4\}$
+because $t_2=0$. (C3) The lines through $(0,1,m)$ are $L_0$ and the $13$ lines of slope $m$; the point has type
+$(9,0,2,3)$ by Lemma~\ref{lem:627struct}, and $L_0$ is one of its $9$ tangents. (C4) $P\in A$ has type $(4,0,4,6)$; its
+column is a $3$-secant, and the other $13$ lines through $P$ are the lines $(m,c)\ni P$. (C5) The same for an outside
+affine point, of type $(8,0,5,1)$ or $(9,0,2,3)$, whose column is again a $3$-secant. The power-sum identities are
+Lemma~\ref{lem:powersum}(b) with $r=2$ by (C1), $p=13$, $1\le k\le p-2=11$.
+\end{proof}
+
+\paragraph{Configurations and their normalisation.}
+Let $G$ be the group of maps $(a,b)\mapsto(\alpha a+\gamma,\ \mu a+\beta b+\delta)$ with $\alpha\beta\ne0$; in
+homogeneous coordinates $(x,y,z)\mapsto(x,\ \gamma x+\alpha y,\ \delta x+\mu y+\beta z)$, a collineation fixing $P_0$ and
+$L_0$. If $S$ is as in Lemma~\ref{lem:627struct}, so is $g(S)$ for $g\in G$, with the same $P_0$ and $L_0$, so
+Lemma~\ref{lem:627affine} holds for $g(A)$. A point $(a,ma+c)$ is mapped to $(a',b')$ with $a'=\alpha a+\gamma$ and
+$b'=(\mu+\beta m)a+\beta c+\delta$, so $g$ maps the line $(m,c)$ to the line $(m',c')$ with
+\[
+  m'=(\mu+\beta m)/\alpha,\qquad c'=\beta c+\delta-m'\gamma .
+\]
+The \emph{configuration} of slope $m$ is $\mathrm{cf}(m)=(n_m(0),\dots,n_m(12))$; by (C3) it lies in the set $\mathcal C$ of
+vectors with eight entries $1$, two entries $3$ and three entries $4$, $|\mathcal C|=13!/(8!\,2!\,3!)=12{,}870$. The
+group $H=\{c\mapsto\beta c+\delta:\ \beta\ne0\}$ acts on $\mathcal C$ by $(hv)(h(c))=v(c)$. Let $R[0]<\dots<R[84]$ be the
+lexicographically smallest elements of the $85$ orbits of $H$ on $\mathcal C$, and for $v\in\mathcal C$ let $\mathrm{ORB}(v)$
+be the index of its orbit, $\mathrm{TCL}(v)$ the lexicographically smallest of the $13$ translates
+$c\mapsto v(c+g)$, and $\mathrm{KEY}(v)=(\mathrm{ORB}(v),\mathrm{TCL}(v))$, ordered lexicographically. Under $g\in G$
+the configuration of slope $m$ becomes the configuration of slope $m'$ transformed by
+$c\mapsto\beta c+(\delta-m'\gamma)$, an element of $H$; hence $\mathrm{ORB}$ values are carried along with the
+slopes. For $v\in\mathcal C$ put $P_1(v)=\sum_cv(c)c\in\F_{13}$; a translation changes it by
+$g\sum_cv(c)=26g\equiv0$, so $P_1$ is constant on translation classes. Finally let
+\[
+  T_1(i)=\{\mathrm{TCL}(v):\ v\in\mathcal C,\ \mathrm{ORB}(v)\ge i,\ P_1(v)=P_1(R[i])\},
+\]
+\[
+  \mathrm{Sel}(i,v_1)=\{v\in\mathcal C:\ \mathrm{ORB}(v)\ge i,\ \mathrm{KEY}(v)\ge\mathrm{KEY}(v_1)\},
+\]
+and list $T_1(i)$ in increasing order of $\mathrm{KEY}$. A \emph{cube} is a pair $(i,j)$ with $0\le i\le84$ and
+$0\le j<|T_1(i)|$; there are $\sum_i|T_1(i)|=3{,}346$ cubes. (These finite sets are computed by
+\path{compute/e627t39/orbits.py} and \path{mk39L.py} by enumerating $\mathcal C$; the program \path{cube39.py} asserts the
+total $3{,}346$.)
+
+\begin{lemma}[Normalisation]\label{lem:627cubes}
+\emph{[proof in the paper]}
+If $S$ is as in Lemma~\ref{lem:627struct}, then for some $g\in G$ the set $A'=g(A)$ lies in a cube $(i,j)$, in the
+following sense: $\mathrm{cf}(0)=R[i]$; $v_1:=\mathrm{cf}(1)=T_1(i)[j]$; and $\mathrm{cf}(m)\in\mathrm{Sel}(i,v_1)$
+for $m=2,\dots,12$ (configurations of $A'$).
+\end{lemma}
+
+\begin{proof}
+Each step below applies an element of $G$; by the formula for $(m',c')$ we record what it does.
+(1) Let $i=\min_m\mathrm{ORB}(\mathrm{cf}(m))$, attained at $m_0$. The shear $(a,b)\mapsto(a,b-m_0a)$ ($\mu=-m_0$) has
+$m'=m-m_0$, $c'=c$: slopes are permuted, configurations are unchanged, and $m_0$ becomes $0$.
+(2) $(a,b)\mapsto(a,\beta b+\delta)$ has $m'=\beta m$, $c'=\beta c+\delta$; slope $0$ stays $0$ and its configuration is
+transformed by $c\mapsto\beta c+\delta\in H$. Since $\mathrm{ORB}(\mathrm{cf}(0))=i$, we can choose $(\beta,\delta)$ with
+$\mathrm{cf}(0)=R[i]$. All slopes keep their $\mathrm{ORB}$ value, which is $\ge i$.
+(3) Let $m_1\ne0$ be a slope with smallest $\mathrm{KEY}(\mathrm{cf}(m_1))$ among the slopes $\ne0$. The map
+$(a,b)\mapsto(m_1a,b)$ has $m'=m/m_1$, $c'=c$: slope $m_1$ becomes $1$, slope $0$ stays, configurations are unchanged.
+(4) $(a,b)\mapsto(a+\gamma,b)$ has $m'=m$, $c'=c-m\gamma$: slope $0$ is unchanged, the configuration of slope $m\ne0$ is
+translated by $-m\gamma$. Choose $\gamma$ such that $\mathrm{cf}(1)=\mathrm{TCL}(\mathrm{cf}(1))$. Translations do not
+change $\mathrm{ORB}$ or $\mathrm{TCL}$, hence not $\mathrm{KEY}$.
+
+Now $\mathrm{cf}(0)=R[i]$, and $v_1=\mathrm{cf}(1)$ satisfies $v_1=\mathrm{TCL}(v_1)$, $\mathrm{ORB}(v_1)\ge i$, and
+$P_1(v_1)=P_1(R[i])$ because $P_1$ is constant in $m$ (Lemma~\ref{lem:627affine}). Hence $v_1\in T_1(i)$, say
+$v_1=T_1(i)[j]$. For $m\ge2$, $\mathrm{ORB}(\mathrm{cf}(m))\ge i$ by (1)--(2), and
+$\mathrm{KEY}(\mathrm{cf}(m))\ge\mathrm{KEY}(v_1)$ by the choice of $m_1$ in (3) and the invariance in (4); so
+$\mathrm{cf}(m)\in\mathrm{Sel}(i,v_1)$.
+\end{proof}
+
+\paragraph{The CNF of a cube.} The formula of cube $(i,j)$ (\path{compute/e627t39/cube39.py}) has a variable for each of
+the $169$ affine points, and auxiliary variables that are all defined from the point variables: for every column a
+counter for ``exactly $2$''; for every line $(m,c)$ a counter with full equivalence and variables
+$E(m,c,n)\Leftrightarrow n_m(c)=n$ for $n\in\{1,3,4\}$, sizes $0$, $2$ and $\ge5$ forbidden; per slope ``exactly $2$ of
+the $E(m,\cdot,3)$, exactly $3$ of the $E(m,\cdot,4)$''; for a point in $A$ ``exactly $3$ of the $E(m,b-ma,3)$ and
+exactly $6$ of the $E(m,b-ma,4)$'' over $m$, and for a point not in $A$ a selector between the two profiles of (C5); the
+unit clauses $E(0,c,R[i](c))$ and $E(1,c,v_1(c))$ for all $c$; for $k=1,\dots,11$ and every $m$ a chain of one-hot
+variables computing the prefix sums of $\sum_cn_m(c)c^k$ and of $\sum_j(-1)^{k-j}\binom kjP_k(m+j)$, with the nonzero
+values of the latter forbidden; and for every $m\ge2$ and $v\in\mathrm{Sel}(i,v_1)$ a selector
+$\sigma(m,v)\Leftrightarrow\bigwedge_cE(m,c,v(c))$, the clause $\bigvee_{v\in\mathrm{Sel}(i,v_1)}\sigma(m,v)$, and the
+implications $\sigma(m,v)\Rightarrow(P_k(m)=P_k(v))$, $k=1,\dots,11$. In every chain each position has exactly one value
+forced by its predecessor, so every auxiliary variable is a function of the point variables.
+
+\begin{proposition}[Case $6$-$27$, $t_4=39$]\label{prop:B627a}
+\emph{[DRAT-verified solver run $+$ proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $6$-$27$ with $t_4=39$.
+\end{proposition}
+
+\begin{proof}
+Let $S$ be one. By Lemmas~\ref{lem:627struct}, \ref{lem:627affine} and~\ref{lem:627cubes}, after a collineation the
+set $A$ satisfies (C1)--(C5) and the power-sum identities and lies in a cube $(i,j)$. Its characteristic vector,
+extended by the values of the defined auxiliary variables, satisfies every clause of the CNF of that cube: the clauses
+of (C1)--(C5) and the units by the lemmas, the power-sum chains by Lemma~\ref{lem:627affine}, the selector clause
+because $\mathrm{cf}(m)\in\mathrm{Sel}(i,v_1)$, and the implications because $P_k(m)$ is computed from
+$\mathrm{cf}(m)=v$. All $3{,}346$ cube formulas are DRAT-refuted (CaDiCaL; run~47400317213, one line per cube in
+\path{results/q13_627/6-27-t39.tsv}: $3{,}346$ lines \texttt{UNSAT} with \texttt{s VERIFIED}, cubes $0,\dots,3345$ each
+once). Acceptance: \path{compute/e627t39/check627.py} (sha256 \texttt{550e975f2c32f0ae\ldots}) rebuilds every cube
+formula exactly as \path{cube39.py} writes it and compares its sha256 with the logged one; its run~47445502240 reports
+$3{,}346$ formulas checked, $3{,}346$ equal, $0$ mismatches (\path{results/q13_627/check627_actions_47445502240.txt}).
+\end{proof}
+
+Tests of the encoding (not part of the proof): normal forms of the cap-$4$ sets of $\PG(2,7)$ and of Klein's set of
+$\PG(2,11)$ satisfy the analogous formulas, and perturbed sets do not. At $p=7,11$ the columns are not uniform, so the
+combination of selectors, power-sum chains and the $P_1$ filter of $T_1(i)$ is covered by the proofs above only.
+
+\subsubsection{Case \texorpdfstring{$6$-$27$}{6-27}, \texorpdfstring{$t_4=40$}{t4=40}}\label{sssec:627b}
+
+\begin{lemma}[Reduction to a tomography problem]\label{lem:640red}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set in case $6$-$27$ with $t_4=40$. Then there are a collineation $h$, a $4$-set
+$F$ among $7$ fixed representatives of the orbits of $\mathrm{AGL}(1,13)$ on $4$-subsets of $\F_{13}$, and a set $A$ of
+$25$ affine points such that $h(S)=A\cup\{(1,0,0),(1,1,0)\}$ and, with $n_m(c)=|A\cap\{y=mx+c\}|$ and
+$n_{\mathrm{col}}(x)=|A\cap\{X=x\}|$ (affine coordinates $(x,y)$, line at infinity $z=0$):
+\begin{enumerate}[label=\textup{(D\arabic*)}]
+\item $n_{\mathrm{col}}(x)=4$ for $x\in F$ and $n_{\mathrm{col}}(x)=1$ otherwise;
+\item for $m\in\{0,1\}$ the multiset $\{n_m(c):c\in\F_{13}\}$ is $\{0^3,1^1,2^3,3^6\}$;
+\item for $m\in\{2,\dots,12\}$ it is $\{1^{9},4^{4}\}$, $\{1^{8},3^{3},4^{2}\}$ or $\{1^{7},3^{6}\}$;
+\item the vector $(n_2(0),\dots,n_2(12))$ is lexicographically smallest among its $13$ translates;
+\item the functions $Q_k(m)=\sum_cn_m(c)c^k-(-m)^k\sum_xn_{\mathrm{col}}(x)x^k$ ($1\le k\le12$) are polynomials of degree
+  $\le k-1$ in $m$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\emph{Spectrum and types.} By Lemma~\ref{lem:std}, $t=(104,3,36,40)$. By (E1), $\sum_{P\in S}v_4(P)=160=6\cdot27-2$, and
+$v_4\le6$ on $S$, so $\sum_{P\in S}(6-v_4(P))=2$ and $v_4\ge4$ on $S$. Solving $\sum v_i=14$, $v_2+2v_3+3v_4=26$ with
+$v_1\ge1$ (Lemma~\ref{lem:minimal}): for $v_4=6$, $(v_1,v_2,v_3)=(v_3,8-2v_3,v_3)$, giving $(4,0,4,6)$, $(3,2,3,6)$,
+$(2,4,2,6)$, $(1,6,1,6)$; for $v_4=5$, $(v_3-2,11-2v_3,v_3)$, giving $(3,1,5,5)$, $(2,3,4,5)$, $(1,5,3,5)$; for $v_4=4$,
+$(v_3-4,14-2v_3,v_3)$, giving $(3,0,7,4)$, $(2,2,6,4)$, $(1,4,5,4)$. So $v_2$ is odd exactly when $v_4=5$, i.e.\ when the
+deficit $6-v_4$ is $1$.
+
+\emph{The $2$-secant graph.} Let $\Gamma$ be the graph on $S$ whose edges are the pairs $S\cap\ell$, $\ell$ a $2$-secant;
+it has $t_2=3$ edges, and the degree of $P$ is $v_2(P)$. Odd-degree vertices have deficit $1$, the total deficit is $2$,
+so there are at most two of them, and their number is even. Of the five graphs with three edges (triangle, path with
+three edges, star, path with two edges plus a disjoint edge, three disjoint edges) only the triangle ($0$ odd vertices)
+and the path ($2$) qualify. If $\Gamma$ is a path $U$-$X$-$Y$-$V$, then $U,V$ have deficit $1$ and $v_2=1$, i.e.\ type
+$(3,1,5,5)$, and $X,Y$ have deficit $0$ and $v_2=2$, i.e.\ type $(3,2,3,6)$. If $\Gamma$ is a triangle, every vertex has
+$v_2=2$, so type $(3,2,3,6)$ (deficit $0$) or $(2,2,6,4)$ (deficit $2$); at most one has deficit $2$, so two of them,
+$X$ and $Y$, have type $(3,2,3,6)$. In both cases every $2$-secant other than $XY$ passes through $X$ or $Y$.
+
+\emph{The line $XY$.} A point $Q\in XY\setminus\{X,Y\}$ is not in $S$, and a $2$-secant through $Q$ other than $XY$
+would pass through $X$ or $Y$, hence equal $XY$; so $v_2(Q)=1$. For an outside point, $\sum v_i=14$ and
+$v_1+2v_2+3v_3+4v_4=27$ give $v_2+2v_3+3v_4=13$, so $2v_3+3v_4=12$ and $Q$ has type $(9,1,0,4)$, $(8,1,3,2)$ or
+$(7,1,6,0)$. By (E3) for the $2$-secant $XY$ and $j=4$, $\sum_{Q\in XY}v_4(Q)=t_4=40$; $X$ and $Y$ contribute $12$, so
+the twelve values $v_4(Q)\in\{0,2,4\}$ sum to $28>4+11\cdot2$, and at least two of them equal $4$. Let $D$ be a point
+of $XY$ of type $(9,1,0,4)$.
+
+\emph{Frame.} A collineation $h$ maps the three collinear points $X,Y,D$ to $(1,0,0)$, $(1,1,0)$, $(0,1,0)$, and $XY$ to
+$z=0$; we identify $S$ with $h(S)$. Then $S\cap\{z=0\}=\{X,Y\}$ and $A=S\setminus\{X,Y\}$ consists of $25$ affine
+points. The lines through $D$ other than $z=0$ are the columns $X=x$; they meet $z=0$ in $D\notin S$, so
+$n_{\mathrm{col}}(x)=|S\cap\{X=x\}|$, and since $D$ has type $(9,1,0,4)$ and $XY$ is its $2$-secant, $4$ columns have
+$4$ points and $9$ have $1$ point. The lines through $X=(1,0,0)$ other than $z=0$ are the lines $y=c$ (slope $0$); $X$
+has type $(3,2,3,6)$ and $XY$ is one of its $2$-secants, so these $13$ lines are $3$ tangents, one $2$-secant, three
+$3$-secants and six $4$-secants, and $n_0(c)=|S\cap\ell|-1$ gives (D2) for $m=0$; the same for $Y=(1,1,0)$ and slope
+$1$. For $m\ge2$ the point $(1,m,0)$ lies on $XY$, is outside $S$ with $v_2=1$, and has one of the three types above;
+its $13$ lines other than $XY$ meet $S$ only in $A$, which gives (D3).
+
+\emph{Normalisation.} The maps $(x,y)\mapsto(\alpha x+\gamma,\alpha y+\delta)$, $\alpha\ne0$, i.e.\
+$(x,y,z)\mapsto(\alpha x+\gamma z,\alpha y+\delta z,z)$, fix every point of $z=0$, hence $X$, $Y$, $D$ and all slopes,
+and preserve (D1)--(D3). They map the column $x$ to $\alpha x+\gamma$, so we can choose $(\alpha,\gamma)$ with $F$ (the
+set of columns with $4$ points) equal to one of the $7$ orbit representatives; then $y\mapsto y+\delta$ shifts every
+intercept by $\delta$ and leaves the columns alone, and we choose $\delta$ to obtain (D4).
+
+\emph{Power sums.} (D5) is Lemma~\ref{lem:powersum}(a).
+\end{proof}
+
+\begin{proposition}[Case $6$-$27$, $t_4=40$]\label{prop:B627b}
+\emph{[exhaustive search (three programs) $+$ proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $6$-$27$ with $t_4=40$.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:640red} it suffices to show that for none of the $7$ sets $F$ is there a $25$-set $A$ with
+(D1)--(D4); (D5) is a consequence of (D1) and is used only to prune. A search program chooses the vectors
+$(n_m(c))_c$ slope by slope among the vectors allowed by (D2)--(D4), cuts a node only when some remaining slope has no
+allowed vector compatible with the values of $Q_1,\dots,Q_d$ forced (by interpolation, using (D5)) by the $d$ slopes
+already chosen, and at a leaf reconstructs $A$: for an affine point $P=(a,b)$ the $14$ lines through $P$ (its column and
+one line of each slope) contain $|A|+13\,[P\in A]$ points of $A$ counted with multiplicity, so $P\in A$ iff
+$n_{\mathrm{col}}(a)+\sum_mn_m(b-ma)=38$, and every point must give $25$ or $38$; finally every line size is checked
+against (D1)--(D3). The search space of each $F$ is divided into $8$ parts (a partition, tested).
+
+Two programs, \path{compute/e640d/tomod.c} and \path{compute/e640d/tomo2d.c}, each ran all
+$7\times8=56$ items, $112$ items in all; every item ended with \texttt{rc=0 leaves=0 sols=0}, locally
+(\path{results/q13_627/6-27-t40-local.txt}) and in run~47432469250
+(\path{results/q13_627/6-27-t40-actions_47432469250.txt}; the run logged the source hashes
+\texttt{tomod.c 67327e6eae688ea2}, \texttt{tomo2d.c bdf7231249516d66}; the archived \path{tomod.c} differs from the
+logged one in one comment line). A third program, \path{results/independent_checks/e640d_tomv/tomv.c}, written without
+reading the first two and using a different slope order, candidate indexing and translation normalisation, ran
+$7\times4=28$ items, all with \texttt{rc=0 leaves=0 sols=0} ($1.04\cdot10^{10}$ search nodes in all); its inputs are built by
+\path{in627.py} and checked against \path{run627.sha}, and its complete output is archived as
+\path{paper/pg13/checks/run627.log}. No program found a set $A$. (Assumption~\ref{A:search} of
+Proposition~\ref{prop:ver-trust} asks that at least one of the three programs enumerates the whole search space; the
+division into items and the normalisation of the third program are its own and are not proved in the paper.)
+\end{proof}
+
+The programs were tested against brute force on random instances over $\mathrm{AG}(2,5)$ (identical solution sets) and
+on frames built from real cap-$4$ sets of $\PG(2,7)$ and Klein's set of $\PG(2,11)$ (all found). No proof certificate
+exists for this sub-case: a CNF encoding of the frame gave no solver verdict within $10$--$15$ minutes per instance.
+
+\subsubsection{Case \texorpdfstring{$7$-$24$}{7-24}, \texorpdfstring{$t_4=39$}{t4=39}}\label{sssec:739}
+
+Here $t=(114,24,6,39)$. The split uses facts about the type vector that are read off level-one and level-two
+computations.
+
+\begin{lemma}[Facts]\label{lem:739facts}
+\emph{[exact certificate $+$ proof in the paper $+$ DRAT-verified solver run]}
+Let $S$ be a minimal cap-$4$ blocking set in case $7$-$24$ with $t_4=39$. Then:
+\begin{enumerate}[label=\textup{(F\arabic*)}]
+\item exactly $72$ points outside $S$ have $v_4=3$; they have type $(10,1,0,3)$, and every $2$-secant carries exactly
+  three of them; every point outside $S$ has $v_4\ge2$;
+\item $S$ has a point of type $(6,0,1,7)$;
+\item every point of $S$ has $v_4\in\{5,7\}$, and at most $6$ have $v_4=5$;
+\item $\sum_{P\in S}(7-v_4(P))=12$, and $v_1(P)\ge3$ for $P\in S$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(F4) The sum is $7\cdot24-4t_4=12$ by (E1); the bound $v_1\ge3=2p+1-s$ is Lemma~\ref{lem:P}(P1).
+
+(F1)--(F3) The level-one tree for the box of (B1) without root bound (run 47508316774, certificate
+\texttt{73558a2cd38ff920}, verifier output \texttt{VERIFIER-OK}) lists $8{,}015$ integer level-one vectors, and
+$8{,}004$ of them have verified level-two certificates with the TMAX filter $T=3$. By Lemma~\ref{lem:l2T}, $x(S)$ is one
+of the remaining $11$ vectors, which the run prints in full (\path{results/counting/l2T24/run_47508316774_tmax3.txt},
+lines \texttt{SURV 7-24-39}, with the hash line \texttt{SURVHASH}). In each of the $11$ vectors: every point of $S$ has
+$v_4\in\{5,7\}$, with $18$ points with $v_4=7$ ($12$ of type $(5,2,0,7)$ and $6$ of type $(6,0,1,7)$) and $6$ with
+$v_4=5$; every outside point has $v_4\in\{2,3\}$, and exactly $72=3t_2$ outside points have $v_4=3$. An outside point
+with $v_4=3$ has $v_2+2v_3=1$, so it has type $(10,1,0,3)$, i.e.\ it is a triple point. Each triple point lies on
+exactly one $2$-secant (Lemma~\ref{lem:triple}) and each $2$-secant carries at most $3$ of them
+(Lemma~\ref{lem:l2T}(b) with $T=3$); since there are $72=3t_2$, every $2$-secant carries exactly $3$.
+\end{proof}
+
+These statements about the $11$ printed vectors are checked by \path{compute/c724_t39/facts739.py}, which recomputes the
+type list, checks the \texttt{SURVHASH} of the $11$ lines and the level-one equations of each vector, and asserts
+(F1)--(F3) on them (output \texttt{all assertions passed}). It also shows that only one of the $11$ vectors satisfies
+$v_1\ge3$ on $S$; its points of $S$ have types $(3,4,2,5)^6$, $(5,2,0,7)^{12}$, $(6,0,1,7)^6$. With the certificate
+file as a second argument the program also checks the statements about all $8{,}015$ vectors (for instance that $120$
+of them have exactly $72$ triple points, cf.\ Remark~\ref{rem:A724T2}).
+
+\begin{lemma}[Split]\label{lem:739split}
+\emph{[proof in the paper]}
+Let $S$ be as in Lemma~\ref{lem:739facts}. Then $S$ has a normal form (Lemma~\ref{lem:norm}) in which $P_0$ has type
+$(6,0,1,7)$, the labelled pencil of $P_0$ is one of the $14$ canonical pencils of \path{compute/c724_t39/reps.txt},
+$t\in\{2,3,4\}$, and $S\cap L_2=\{P_0\}\cup\{(1,1,z):\ z\in Z\}$ for a $3$-set $Z\subseteq\{1,\dots,12\}$.
+\end{lemma}
+
+\begin{proof}
+By (F2) choose $P_0\in S$ of type $(6,0,1,7)$; $v_4(P_0)=7=k$, so it is admissible in Lemma~\ref{lem:norm}. Through
+$P_0$ there are $7$ four-secants, $6$ tangents, $1$ three-secant and no $2$-secant. The canonical-pencil argument of
+Lemma~\ref{lem:allt4} applies to any type of $P_0$: among the frames $(L_0,L_1,L_2)$ ($L_0$ a tangent, $L_1\ne L_2$
+four-secants through $P_0$) choose the one whose labelled pencil is lexicographically smallest; for this type there are
+$11!/(5!\,5!\,1!)=2{,}772$ labelled pencils and $14$ canonical ones (\path{pencilreps724.py}; its option
+\texttt{-{}-orbits} checks that the $\PGL(2,13)$-orbits of the $14$ are distinct and cover all $2{,}772$). Lemma~\ref{lem:R4}
+then gives $t\in\{3,2,4\}$ without changing any line through $P_0$, and $Z$ is defined because $L_2$ is a $4$-secant
+and $(1,1,0)$ lies on the tangent $M_1$ at $Q_1$.
+\end{proof}
+
+The run uses $t\in\{2,3,4,5,6,12\}$ (representatives of $\{t,1/t\}$), a superset of $\{2,3,4\}$; the items with
+$t\in\{5,6,12\}$ are redundant. Items: $14\times6\times220=18{,}480$.
+
+\begin{proposition}[Case $7$-$24$, $t_4=39$]\label{prop:B739}
+\emph{[DRAT-verified solver run $+$ exact certificate $+$ proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $7$-$24$ with $t_4=39$.
+\end{proposition}
+
+\begin{proof}
+The CNF of an item (\path{compute/c724_t39/gen724.py}, options of \path{run.sh}) consists of the base encoding of
+Section~\ref{sec:encodings} (line counters $1\le|\ell\cap S|\le4$ with $4$-secant indicators, the units of the normal
+form, exactly $k$ four-secants through $P_0$, $v_4\le k$ on $S\setminus\{P_0\}$, $|S|=24$), the units of the pencil, of
+$t$ and of $Z$, and the side constraints: exactly $39$ four-secants and exactly $6$ three-secants (spectrum); no point of
+$S$ with $v_4=6$ and $v_4\ge5$ on $S$, at most $6$ points with $v_4=5$ (F3); deficit $12$ (F4); $v_4\ge2$ outside $S$
+and exactly $72$ outside points with $v_4=3$ (F1); $v_1\ge3$ on $S$ (F4); and the type of $P_0$. By
+Lemmas~\ref{lem:739facts} and~\ref{lem:739split} the normal form of $S$, extended by the defined counter variables, is a
+model of the CNF of its item. All $18{,}480$ formulas are DRAT-refuted (kissat~4.0.4; runs 47541192060 and 47559221123;
+$18{,}480$ lines in \path{results/q13_724_t39/items_done.txt}). The acceptance program
+\path{compute/c724_t39/accept739.py} (sha256 \texttt{c9e85852e8d17f01\ldots}) checks that the $18{,}480$ indices are
+distinct, carry the (pencil, $t$, $Z$) of the index map, and have verdicts \texttt{s UNSATISFIABLE} and
+\texttt{s VERIFIED}; output \texttt{items 18480/18480, missing 0, bad 0} and \texttt{ACCEPTED}.
+\end{proof}
+
+\subsubsection{Cases \texorpdfstring{$8$-$25$}{8-25}, \texorpdfstring{$9$-$28$}{9-28} and \texorpdfstring{$10$-$31$}{10-31}: the split \texorpdfstring{$(t,M)\times Z\times Z_m$}{(t,M) x Z x Zm}}\label{sssec:tmz}
+
+For a $k$-subset $K\subseteq\F_{13}$ let $\mathrm{canon}(K)$ be the lexicographically smallest of the sets
+$\mathrm{sorted}((K-a)/(b-a))$ over ordered pairs $a\ne b$ in $K$, and let $X_k$ be the set of $(k-2)$-sets $M$ with
+$\mathrm{canon}(\{0,1\}\cup M)=\{0,1\}\cup M$; $|X_k|=14,14,10,7,3,1,1$ for $k=6,\dots,12$ (Lemma~\ref{lem:R5}).
+
+\begin{lemma}[The split $(t,M)\times Z\times Z_m$]\label{lem:tmz}
+\emph{[proof in the paper]}
+Let $S$ be a minimal cap-$4$ blocking set in a case $(k,s)$ and let $P_0\in S$ with $v_4(P_0)=k$. Then $S$ has a normal
+form at $P_0$ with $t\in\{3,2,4\}$ and $M\in X_k$, in which, with
+$Z=\{z:\ (1,1,z)\in S\}$, $m=\min M$ and $Z_m=\{z:\ (1,m,z)\in S\}$:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $Z$ and $Z_m$ are $3$-subsets of $\{1,\dots,12\}$;
+\item for every $c\in\{1,\dots,12\}\setminus Z$ with $\mathrm{sorted}(Z-c)<_{\mathrm{lex}}Z$, the line $z=cy$ is not a tangent of $S$;
+\item $\#\{(1,\mu,z)\in S:\ \mu\notin K\}=s-1-3k$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+This is Corollary~\ref{cor:itemsB} (Lemmas~\ref{lem:R5}, \ref{lem:R4}, \ref{lem:R8}, \ref{lem:R9}); (i) is
+Lemma~\ref{lem:Zsplit}. For (i) directly: $L_2$ and $y=mx$ are $4$-secants through $P_0$, so each meets
+$S\setminus\{P_0\}$ in three points $(1,\mu,z)$, and $(1,\mu,0)$ ($\mu\ne0$) lies on the tangent $M_1=\{z=0\}$ at
+$Q_1=(1,0,0)$, so it is not in $S$.
+\end{proof}
+
+For given $(t,M)$, the $220$ values of $Z$ partition the normal forms, and for given $(t,M,Z)$ the $220$ values of $Z_m$
+partition them again. The \emph{Z-item} $(t,M,Z)$ has the CNF
+\[
+  F(t,M,Z)=\texttt{gen2.py 13 k s -{}-drop pt,t4 -{}-l1 t -{}-p0 M -{}-size2 -{}-l2 Z -{}-elz},
+\]
+i.e.\ the base encoding of Section~\ref{ssec:enc-cnf} without the clause groups (B4) and (B5, \texttt{t4}), with the
+units of $t$, $M$, $Z$, the clauses (ii) (\texttt{-{}-elz}) and the condition (iii) (\texttt{-{}-size2}) in place of
+$|S|=s$; a \emph{leaf} adds the $13$ unit clauses of $Z_m$ (\texttt{-{}-lx m:Zm}). By Lemmas~\ref{lem:tmz},
+\ref{lem:basecnf} and~\ref{lem:relax}, the normal form of $S$ (with its counter variables at their intended values) is a
+model of the CNF of its Z-item and of its leaf. There are $3\,|X_k|\cdot220$ Z-items and $3\,|X_k|\cdot220^2$ leaves; this is
+used with $k=8$ (Z-items only), $k=9$ and $k=10$. In the three cases $s=3k+1$, and (iii) says that every point
+$(1,\mu,z)$ with $\mu\notin K$ is outside $S$.
+
+\begin{proposition}[Case $8$-$25$]\label{prop:B825}
+\emph{[DRAT-verified solver run $+$ proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $8$-$25$.
+\end{proposition}
+
+\begin{proof}
+$|X_8|=10$, so there are $3\cdot10\cdot220=6{,}600$ Z-items. All $6{,}600$ formulas $F(t,M,Z)$ are DRAT-refuted (CaDiCaL;
+run~47406096813; one line per item in \path{results/q13_825/8-25.tsv}, each item exactly once, all
+\texttt{UNSAT-VERIFIED} with \texttt{s VERIFIED}). By Lemma~\ref{lem:tmz} the case is empty.
+
+Second, independent closure: cube and conquer on the $30$ formulas $F(t,M)$ (the same without $Z$ and (ii);
+Section~\ref{sec:encodings}). For each of them a list of cubes was produced, the cover condition of
+Lemma~\ref{lem:cubes} and the unsatisfiability of every cube (recursively re-split where needed) were DRAT-verified
+(run~47426266247), and the program \path{compute/w_cnc8/check_cnc.py} (sha256 \texttt{f318127cc5c74a0c\ldots})
+recomputed the item list, rebuilt every item, cover and cube formula and compared its hash, and checked the tree of
+covers; its output is \texttt{8-25: 30/30 items closed  CASE CLOSED} (\path{results/q13_825/cnc/check_cnc_8_25.txt}).
+By Lemma~\ref{lem:cubes}, each $F(t,M)$ is unsatisfiable, and by Corollary~\ref{cor:itemsB}, Lemmas~\ref{lem:basecnf}
+and~\ref{lem:relax} the case is empty.
+\end{proof}
+
+\begin{proposition}[Cases $9$-$28$ and $10$-$31$]\label{prop:B928}
+\emph{[DRAT-verified solver run $+$ proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $9$-$28$ or $10$-$31$.
+\end{proposition}
+
+\begin{proof}
+For $k=9$, $|X_9|=7$: $21$ pairs $(t,M)$, $4{,}620$ Z-items and $4{,}620\times220=1{,}016{,}400$ leaves. For $k=10$,
+$|X_{10}|=3$: $9$ pairs, $1{,}980$ Z-items and $1{,}980\times220=435{,}600$ leaves. In both cases $m=\min M=2$. A Z-item
+is reported \texttt{UNSAT-VERIFIED leaves=220/220} only if all its $220$ leaf formulas have solver exit code $20$
+(CaDiCaL) and \texttt{drat-trim} prints \texttt{s VERIFIED} on each leaf formula and its proof; otherwise it is reported
+open. $9$-$28$: every Z-item line in \path{results/q13_928/items_done.txt} reads \texttt{UNSAT-VERIFIED
+leaves=220/220} (runs 47406114028 and 47441490578). $10$-$31$: likewise for all $1{,}980$ Z-items
+(\path{results/q13_1031/items_done.txt}), in runs 47508137619 to 48166230932 (eleven runs). The chunk summaries
+(\texttt{0 open, 0 SAT leaves, 0 not started}) and the logged hash \texttt{df71d9b2c88e2ca0} of the base generator
+\path{src/gen_cube.py} are recorded in \path{results/q13_cap4_status.md}; the job logs themselves are not archived
+(item~(4) of \S\ref{ssec:ver-limits}). Acceptance: \path{compute/q13_9_28_lx/check_base.py} and its identical copy
+\path{compute/q13_10_31_lx/check_base.py} (sha256 \texttt{eaae56fcb3477934\ldots}) recomputes the item list, requires exactly one verified line per Z-item, and rebuilds every base formula
+$F(t,M,Z)$ and compares its hash: \texttt{items 4620, verified lines 4620, missing 0, extra 0}, $0$ mismatches,
+\texttt{ACCEPT} (\path{results/q13_928/acceptance.txt}); \texttt{ALL 1980 base CNF hashes rebuilt and equal: ACCEPT}
+(\path{results/q13_1031/acceptance.txt}). By Lemma~\ref{lem:tmz} both cases are empty.
+\end{proof}
+
+\subsubsection{Case \texorpdfstring{$8$-$26$}{8-26}, all \texorpdfstring{$t_4$}{t4} at once}\label{sssec:826}
+
+\begin{proposition}[Case $8$-$26$]\label{prop:B826}
+\emph{[DRAT-verified solver run $+$ proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $8$-$26$.
+\end{proposition}
+
+\begin{proof}
+Let $P_0\in S$ with $v_4(P_0)=8$. From $\sum v_i=14$ and $v_2+2v_3+3v_4=25$ we get $v_2+2v_3=1$, so $P_0$ has type
+$(5,1,0,8)$, whatever $t_4$ is. This is the all-$t_4$ split of Lemma~\ref{lem:allt4} with the single type $(5,1,0,8)$:
+$10$ canonical pencils (\path{compute/c826_all/reps.txt}; the program \path{split826.py} counts the orbits by
+Burnside's lemma over the $2{,}184$ elements of $\PGL(2,13)$), $t\in\{2,3,4\}$, and $220$ sets $Z$; $6{,}600$ items with
+index $((\mathrm{rep}-1)\cdot3+\mathrm{pos}(t))\cdot220+\mathrm{pos}(Z)$. The CNF of an item
+(\path{gen826all.py 13 8 26 --p0type 5,1,0 --l1 t --l2 Z --p0 M --pencil "M;T;B2;-"}) is the base encoding (line
+counters, units of the normal form, exactly $8$ four-secants through $P_0$, $v_4\le8$ on $S\setminus\{P_0\}$, $|S|=26$)
+with the type of $P_0$ and the units of the item, and no constraint on $t_4$ or $t_3$; it is a relaxation of the
+formula of every $t_4$ sub-case (its clause list is a prefix of the latter, tested for $t_4=48,47,43,39,36$). By
+Lemma~\ref{lem:allt4} every $S$ of the case has a normal form in one of the items, and by Lemmas~\ref{lem:basecnf}
+and~\ref{lem:relax} this normal form, with the counter variables at their intended values, is a model of the CNF of
+that item. All $6{,}600$ formulas
+are DRAT-refuted (kissat~4.0.4; run~47643074726, $24$ chunks, each summary \texttt{275 unsat-verified, 0 not started, 0
+models}). Acceptance: \path{accept826all.py} (sha256 \texttt{449fdc0e7e8a9e38\ldots}) prints \texttt{items 6600/6600,
+missing 0, bad 0} and \texttt{ACCEPTED}; \path{rehash826all.py} rebuilds all $6{,}600$ formulas and prints
+\texttt{REHASH OK: all 6,600 CNF hashes rebuilt and equal} (\path{results/q13_826_all/}).
+\end{proof}
+
+\paragraph{Status of route B.}
+(i) The written ingredients are Lemmas~\ref{lem:627struct}--\ref{lem:627cubes}, \ref{lem:640red}, \ref{lem:739split},
+\ref{lem:tmz} and the lemmas of Section~\ref{sec:encodings} they cite. (ii) Case $6$-$27$ with $t_4=40$ rests on an
+exhaustive search without certificate; three separately written programs agree. (iii) The acceptance checks bind the
+formulas to the generators with different strength: full rebuild of every formula for $6$-$27$ ($t_4=39$), $8$-$26$,
+and the cube-and-conquer closure of $8$-$25$; for the primary run of $8$-$25$ there is no full rebuild (its item script
+appends an option string that is not logged); for $7$-$24$ with $t_4=39$ the acceptance program checks indices and
+verdicts only; for $9$-$28$ and $10$-$31$ the base formulas are rebuilt, while each leaf formula (base plus $13$ unit
+clauses) is bound only through a digest of the per-leaf hash lines. (iv) The facts (F1)--(F3) of
+Lemma~\ref{lem:739facts} rest on the level-one tree of run 47508316774 (a certificate file of $27$~MB, archived by
+hash and regeneration command, not as a file) and on the $11$ printed survivor vectors (archived);
+Remark~\ref{rem:A724T2} gives a second derivation of the exclusion whose certificate has the same status.
+(v) The \texttt{drat-trim} commit is not recorded in the logs of the route-B runs (it is recorded, and pinned, for T3 and
+for route C).
+
+%======================================================================================================================
+\subsection{Route C: the all-\texorpdfstring{$t_4$}{t4} exact-cover route with LRAT proofs}\label{ssec:routeC}
+
+For a case $(k,s)$ the items of route C are the rows of \path{compute/allt4q/mkcaseq.py k s}: the items
+$(\theta,\tau,t,Z)$ of the all-$t_4$ split (Lemma~\ref{lem:allt4}; $660=3\cdot220$ items per canonical pencil $\tau$)
+whose type $\theta$ of $P_0$ lies in the set $\mathcal K$ of kept types of Lemma~\ref{lem:typeprune} (all types if
+$|\mathcal T(k,s)|=1$). A drop rule removes further items: rule D1 (Corollary~\ref{cor:d1}, lexicographic key) or
+rule D1o with the pinned key table \path{compute/allt4q/d1o_keys.tsv} (sha256 \texttt{17a251b6c22c0e3d\ldots})
+together with R11d (Corollaries~\ref{cor:d1} and~\ref{cor:r11d}), with $m=\max(1,2p+1-s)$ tangents. One drop
+program is used per case, never a union of drop sets. Every kept item is refuted through its direct CNF
+(Lemma~\ref{lem:direct}) by the exact-cover program \texttt{xccl}, whose LRAT proof is accepted by both checkers.
+
+\begin{proposition}[Route C]\label{prop:routeC}
+\emph{[LRAT-verified search $+$ exact certificate $+$ proof in the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in any of the $16$ cases $7$-$25$, $7$-$26$, $7$-$27$, $7$-$28$,
+$8$-$27$, $8$-$28$, $8$-$29$, $8$-$30$, $8$-$31$, $9$-$29$, $9$-$30$, $9$-$31$, $9$-$32$, $10$-$32$, $10$-$33$,
+$11$-$34$.
+\end{proposition}
+
+\begin{proof}
+By Theorem~\ref{thm:coverC} it suffices to show, for each of the $16$ cases, that the direct CNF $\Psi_i$ of every
+item $i$ of \path{mkcaseq.py k s} outside the drop set of the case is unsatisfiable. (Theorem~\ref{thm:coverC} rests on
+the chain Lemma~\ref{lem:typeprune} $\to$ Lemma~\ref{lem:allt4} $\to$ Lemma~\ref{lem:lexleader} $\to$
+Corollaries~\ref{cor:d1} and~\ref{cor:r11d} $\to$ Lemma~\ref{lem:direct}; for the plan cases the certified plan of
+Lemma~\ref{lem:typeprune}(b) enters through the set of kept types; for $7$-$25$ the rule D1 uses $m=2$, i.e.\
+Lemma~\ref{lem:P}(P1); for the other cases $m=1$.) Table~\ref{tab:routeC} lists, for each case, the number of items,
+the rule, and the numbers of dropped and kept items. For every case, the acceptance program
+\path{compute/xcc/accept.py} (sha256 \texttt{843e5663c084cf4b\ldots}), run on the archived logs with the drop option of
+the case, (1) re-runs \path{compute/typeprune/check_ranges.py} on the plan of the case, which re-verifies the plan
+certificate of every spectrum with $4t_4\le ks$ and prints \texttt{PLAN VERIFIED} (plan cases only); (2) requires in every
+log the tool lines of both pinned checkers; (3) recomputes the drop set from the one drop program of the case and
+requires for every other index one line with the row's data, the verdict \texttt{UNSAT}, \texttt{c VERIFIED} of
+\texttt{lrat-check-strict} and \texttt{s VERIFIED} of \texttt{lrat-trim}, and a CNF hash equal to the hash of the
+direct CNF rebuilt by \path{dcnf.py} (first $16$ hexadecimal digits of the sha256); (4) rejects any model line, any
+\texttt{RELAXED-SAT} or \texttt{ANOMALY} verdict, malformed lines and two verified lines with different data for one
+index; lines with \texttt{TIMEOUT}, \texttt{ERROR} or \texttt{CHECK-FAIL} are counted as skipped (the count is $0$ in
+all $16$ acceptance files). For all $16$
+cases its output (\path{results/q13_<ks>/acceptance_xcc.txt}) reads
+\texttt{verified items $n$/$n$, missing 0, bad 0, CNF rebuilt $n$ (sha mismatches 0)} with $n$ the number of kept items,
+and ends with \texttt{ACCEPTED}. Hence every kept item has an unsatisfiable direct CNF (Section~\ref{ssec:enc-checking}), and by
+Theorem~\ref{thm:coverC} the case is empty.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{Route C. ``Items'' are the rows of \texttt{mkcaseq.py k s} (after type pruning, Table~\ref{tab:plans}).
+``Plan spectra'' are the values of $t_4$ (all spectra with $4t_4\le ks$) for which \texttt{accept.py} re-verified the
+type-pruning certificates; ``---'' means that $P_0$ has a unique type and no plan is used. The column \texttt{xccl}
+gives the version of the (untrusted) search program; the verdicts depend only on the two checkers. Kept items:
+$575{,}148$ in all; under D1o$+$R11d the eleven cases keep $472{,}700$ items.}
+\label{tab:routeC}
+\small
+\begin{tabular}{lrlrrll}
+\toprule
+case & items & rule & dropped & kept (LRAT-verified) & plan spectra $t_4$ & \texttt{xccl}\\
+\midrule
+9-29 & 4{,}620 & none & 0 & 4{,}620 & --- & 1.0\\
+7-25 & 84{,}480 & D1 ($m=2$, uses (P1)) & 13{,}312 & 71{,}168 & 33--43 & 1.0\\
+8-27 & 25{,}740 & D1 & 1{,}560 & 24{,}180 & 39--52 & 1.0\\
+10-32 & 1{,}980 & D1 & 120 & 1{,}860 & --- & 1.2\\
+11-34 & 660 & D1 & 40 & 620 & --- & 1.2\\
+7-26 & 137{,}280 & D1o$+$R11d & 41{,}840 & 95{,}440 & 36--45 & 1.3\\
+7-27 & 258{,}720 & D1o$+$R11d & 78{,}760 & 179{,}960 & 39--47 & 1.3\\
+7-28 & 40{,}920 & D1o$+$R11d & 12{,}640 & 28{,}280 & 43--49 & 1.3\\
+8-28 & 48{,}840 & D1o$+$R11d & 14{,}920 & 33{,}920 & 43--56 & 1.3\\
+8-29 & 75{,}240 & D1o$+$R11d & 23{,}160 & 52{,}080 & 48--58 & 1.3\\
+8-30 & 56{,}100 & D1o$+$R11d & 17{,}000 & 39{,}100 & 53--60 & 1.3\\
+8-31 & 20{,}460 & D1o$+$R11d & 6{,}320 & 14{,}140 & 59--62 & 1.3\\
+9-30 & 12{,}540 & D1o$+$R11d & 3{,}920 & 8{,}620 & 53--66 & 1.3\\
+9-31 & 20{,}460 & D1o$+$R11d & 6{,}200 & 14{,}260 & 59--69 & 1.3\\
+9-32 & 7{,}920 & D1o$+$R11d & 2{,}400 & 5{,}520 & 66--72 & 1.3\\
+10-33 & 1{,}980 & D1o$+$R11d & 600 & 1{,}380 & 73--82 & 1.3\\
+\midrule
+total & 797{,}940 & & 222{,}792 & 575{,}148 & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Remarks on the table.}
+(1) The plan spectra are all values of $t_4$ allowed by Lemma~\ref{lem:std} and $4t_4\le ks$; they can be wider than the
+certified windows of Table~\ref{tab:windows} (for example $8$-$30$: plan $53$--$60$, window $54$--$60$; $7$-$25$: plan
+$33$--$43$, window $35$--$43$). Route C does not encode $t_4$ at all, so it covers every $t_4$ regardless of the window;
+the plan only restricts the type of $P_0$, and the whole plan is re-verified.
+(2) The per-type plans are those of Table~\ref{tab:plans}, as printed in the first line of each acceptance file; for
+example $8$-$30$: types $(1,5,0)$ and $(2,3,1)$ dropped, $(3,1,2)$ kept with $R=\{54,\dots,60\}$.
+(3) The cases $9$-$29$, $10$-$32$, $11$-$34$ have a unique type of $P_0$ ($(4,1,0)$, $(3,1,0)$, $(3,0,0)$), so they use no
+certificate. $9$-$29$ uses no drop rule and keeps all $4{,}620$ items.
+(4) The LRAT route of every case was run with the pinned checkers (Section~\ref{sec:encodings}); the logs are in
+\path{results/q13_<ks>/xcc_<run>/} and the runs are listed in Appendix~\ref{app:cases}.\footnote{\emph{[estimate]} Mean
+search times per item from calibration runs (\texttt{xccl}~1.0): $7$-$25$ $8$~s, $7$-$26$ $22$~s,
+$8$-$27$ $38$~s, $8$-$28$ $94$~s, $7$-$27$ $95$~s, $7$-$28$ $154$~s, $8$-$29$ $333$~s, $9$-$30$ $350$~s, $8$-$30$ $680$~s,
+$9$-$31$ $1{,}280$~s, $8$-$31$ $1{,}333$~s, $10$-$32$ $1{,}339$~s, $9$-$32$ $1{,}872$~s, $10$-$33$ $2{,}482$~s, $11$-$34$
+$3{,}080$~s; about $130$~s for $9$-$29$. These numbers play no role in the proof.}
+
+%======================================================================================================================
+\subsection{Conclusion}\label{ssec:cases-concl}
+
+\begin{theorem}[The $24$ cases]\label{thm:cases24}
+\emph{[exact certificate $+$ DRAT-verified solver run $+$ LRAT-verified search $+$ exhaustive search $+$ proof in the
+paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ lies in any of the $24$ cases $6$-$24$, $7$-$24$, $6$-$25$, $7$-$25$,
+$8$-$25$, $7$-$26$, $8$-$26$, $6$-$27$, $7$-$27$, $8$-$27$, $7$-$28$, $8$-$28$, $9$-$28$, $8$-$29$, $9$-$29$, $8$-$30$,
+$9$-$30$, $8$-$31$, $9$-$31$, $10$-$31$, $9$-$32$, $10$-$32$, $10$-$33$, $11$-$34$ of Theorem~\ref{thm:poly}(b).
+\end{theorem}
+
+\begin{proof}
+Route A: $6$-$24$ (Proposition~\ref{prop:A624}) and $6$-$25$ (Proposition~\ref{prop:A625}). Case $7$-$24$: its window
+is contained in $\{31,32,33,35,\dots,40\}$ (Table~\ref{tab:windows}); every value other than $39$ is excluded by
+Proposition~\ref{prop:A724} and $39$ by Proposition~\ref{prop:B739}. Route B: $6$-$27$ (window $\{39,40\}$;
+Propositions~\ref{prop:B627a} and~\ref{prop:B627b}), $8$-$25$ (Proposition~\ref{prop:B825}), $8$-$26$
+(Proposition~\ref{prop:B826}), $9$-$28$ and $10$-$31$ (Proposition~\ref{prop:B928}); the last four do not use the window
+at all. Route C: the remaining $16$ cases (Proposition~\ref{prop:routeC}), also for every $t_4$. Together these are
+the $24$ cases.
+\end{proof}
+
+Where the routes use the windows of Section~\ref{sec:counting}: only route A and the two sub-cases of $6$-$27$ and
+$7$-$24$ with $t_4\in\{39,40\}$ rely on Theorem~\ref{thm:count13}, Theorem~\ref{thm:poly} and
+Proposition~\ref{prop:l2kills} to restrict $t_4$; routes B (for $8$-$25$, $8$-$26$, $9$-$28$, $10$-$31$) and C exclude
+their cases for every value of $t_4$. The case analysis of this section uses Lemma~\ref{lem:P}(P1) in three places (the survivor of
+$7$-$24$ with $t_4=38$, the side constraint $v_1\ge3$ in $7$-$24$ with $t_4=39$, and the rule D1 with $m=2$ for $7$-$25$),
+and Lemma~\ref{lem:Delta} only through Theorem~\ref{thm:poly}, i.e.\ through the restriction $s\ge24$.

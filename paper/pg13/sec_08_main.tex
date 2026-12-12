@@ -1,0 +1,492 @@
+% sec_08_main.tex -- The upper bound and the proof of the main theorem
+% Fragment: \input from main.tex. Uses only amsmath, amssymb, amsthm, booktabs, longtable, hyperref, url, enumitem.
+\providecommand{\PG}{\mathrm{PG}}
+\providecommand{\PGL}{\mathrm{PGL}}
+\providecommand{\F}{\mathbb{F}}
+
+\section{The upper bound and the proof of the main theorem}\label{sec:main}
+
+This section supplies the last ingredient of Theorem~\ref{thm:main}, an explicit cap-$5$ blocking set of $\PG(2,13)$
+(Theorem~\ref{thm:upper}), and then assembles the proof of Theorem~\ref{thm:main} from the results of
+Sections~\ref{sec:prelim}--\ref{sec:cases}.
+
+\subsection{A cap-5 blocking set with 29 points}\label{ssec:main-upper}
+
+Points of $\PG(2,13)$ are written $(x,y,z)$ with $x,y,z\in\F_{13}$, not all zero, up to a non-zero scalar factor.
+Every line of $\PG(2,13)$ is exactly one of the following $183=13^2+13+1$ lines:
+\begin{equation}\label{eq:linelist}
+  \ell_\infty:\ Z=0;\qquad
+  \ell_c:\ X=cZ\quad(c\in\F_{13});\qquad
+  \ell_{m,b}:\ Y=mX+bZ\quad(m,b\in\F_{13}).
+\end{equation}
+Indeed, a line $uX+vY+wZ=0$ with $v\ne0$ can be scaled to $v=-1$ and is then $\ell_{u,w}$; if $v=0\ne u$ it can be
+scaled to $u=1$ and is then $\ell_{-w}$; if $u=v=0$ it is $\ell_\infty$; and distinct parameters give distinct lines.
+An affine point $(x,y,1)$ lies on $\ell_c$ if and only if $x=c$, on $\ell_{m,b}$ if and only if $b=y-mx$, and never
+on $\ell_\infty$. A point $(x,y,0)$ at infinity lies on $\ell_\infty$, on no $\ell_c$ unless $x=0$, and on
+$\ell_{m,b}$ (for every $b$) if and only if $y=mx$.
+
+Let $S_{29}$ be the set of the $29$ points listed in Table~\ref{tab:cap5pts}: the $28$ affine points
+$(x,y,1)$ with $(x,y)$ in the set
+\begin{multline*}
+A=\{(0,3),(0,10),(1,0),(2,1),(2,2),(3,2),(3,4),(3,6),(3,8),(3,12),\\
+(4,1),(4,4),(5,6),(6,1),(6,2),(6,5),(6,6),(6,11),(7,4),\\
+(7,9),(8,7),(9,10),(10,8),(11,2),(11,4),(11,5),(11,11),(12,4)\}
+\end{multline*}
+and the point $R=(3,1,0)$ at infinity. This is the content of the file \path{results/q13_cap5.txt} of~\cite{repo}
+(sha256 \texttt{5c886ee7d79fe1334152f833a6b3d303}\allowbreak\texttt{22ba630e3e09205f13af4488d0baba92}), in the same
+order. Since $3\cdot9=27\equiv1\pmod{13}$, the point $R$ lies on $\ell_\infty$ and on the $13$ lines
+$\ell_{9,b}$, $b\in\F_{13}$, and on no other line.
+
+\begin{table}[ht]
+\centering
+\caption{The $29$ points of $S_{29}$ (homogeneous coordinates, in the order of \texttt{results/q13\_cap5.txt}).}
+\label{tab:cap5pts}
+\small
+\begin{tabular}{lllllll}
+\toprule
+$(0,3,1)$ & $(0,10,1)$ & $(1,0,1)$ & $(2,1,1)$ & $(2,2,1)$ & $(3,2,1)$ & $(3,4,1)$\\
+$(3,6,1)$ & $(3,8,1)$ & $(3,12,1)$ & $(4,1,1)$ & $(4,4,1)$ & $(5,6,1)$ & $(6,1,1)$\\
+$(6,2,1)$ & $(6,5,1)$ & $(6,6,1)$ & $(6,11,1)$ & $(7,4,1)$ & $(7,9,1)$ & $(8,7,1)$\\
+$(9,10,1)$ & $(10,8,1)$ & $(11,2,1)$ & $(11,4,1)$ & $(11,5,1)$ & $(11,11,1)$ & $(12,4,1)$\\
+$(3,1,0)$ & & & & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[A cap-$5$ blocking set]\label{thm:upper}
+\emph{[proof in the paper; the finite check is also carried out by a program]}
+Every line of $\PG(2,13)$ meets $S_{29}$ in at least $1$ and at most $5$ points. The numbers $t_i$ of lines meeting
+$S_{29}$ in exactly $i$ points are
+\[
+  (t_1,t_2,t_3,t_4,t_5)=(71,54,24,15,19),\qquad t_0=t_i=0\ \ (i\ge6).
+\]
+In particular $c(\PG(2,13))\le5$.
+\end{theorem}
+
+\begin{proof}
+We compute $|\ell\cap S_{29}|$ for each of the $183$ lines of~\eqref{eq:linelist}.
+
+\emph{The line $\ell_\infty$.} All points of $A$ have $z=1$, so $\ell_\infty\cap S_{29}=\{R\}$: a $1$-secant.
+
+\emph{The lines $\ell_c$.} $R\notin\ell_c$, so $|\ell_c\cap S_{29}|$ is the number of points of $A$ with first
+coordinate $c$. Reading off $A$, these numbers are, for $c=0,1,\dots,12$,
+\[
+  2,\ 1,\ 2,\ 5,\ 2,\ 1,\ 5,\ 2,\ 1,\ 1,\ 1,\ 4,\ 1
+\]
+(they sum to $28$). All lie in $[1,5]$: the $13$ lines $\ell_c$ comprise six $1$-secants, four $2$-secants, one
+$4$-secant and two $5$-secants ($\ell_3$ and $\ell_6$).
+
+\emph{The lines $\ell_{m,b}$.} For a fixed slope $m$, the $13$ lines $\ell_{m,b}$ partition the affine plane, and the
+point $(x,y,1)$ lies on the one with $b=y-mx$. So
+\[
+  |\ell_{m,b}\cap S_{29}|=\#\{(x,y)\in A:\ y-mx=b\}+\delta_{m,9},
+\]
+where $\delta_{m,9}$ is $1$ if $m=9$ and $0$ otherwise. Table~\ref{tab:intercepts} gives the intercept $y-mx\bmod13$ of every point of $A$ for every slope $m$; counting
+the occurrences of each value $b$ in column $m$, and adding $1$ in column $m=9$ for the point $R$, gives
+Table~\ref{tab:linecounts}. Every entry of Table~\ref{tab:linecounts} lies in $\{1,\dots,5\}$, so no line
+$\ell_{m,b}$ misses $S_{29}$ and none meets it in more than $5$ points.
+
+\emph{Spectrum.} The last five columns of Table~\ref{tab:linecounts} give, for each row, the number of lines of that
+row meeting $S_{29}$ in $1,\dots,5$ points. Summing them over the $14$ rows gives $(70,54,24,15,19)$, and adding the
+$1$-secant $\ell_\infty$ gives $(t_1,\dots,t_5)=(71,54,24,15,19)$.
+\end{proof}
+
+\emph{Consistency checks.} The spectrum satisfies the standard equations of Lemma~\ref{lem:std} with $q=13$, $s=29$:
+$\sum_it_i=183$, $\sum_i i\,t_i=71+108+72+60+95=406=14\cdot29$, and
+$\sum_i i(i-1)\,t_i=0+108+144+180+380=812=29\cdot28$. These identities hold for every point set, so they do not prove
+the theorem; they detect arithmetic slips in the tables.
+
+\emph{Program check.} The verifier \path{src/verify.py} of~\cite{repo}, with sha256
+\begin{center}\small\texttt{5c109f9dafdca3fcbcd1d901ef6e04c6a433b1470fbb2f0b5c9af61ce189f4e2}\end{center}
+(Python standard library
+only, independent of every search program) builds all $183$ points and all $183$ lines of $\PG(2,13)$ as normalised
+vectors, uses the incidence criterion $L\cdot P\equiv0\pmod{13}$, and counts. The command
+\path{python3 src/verify.py results/q13_cap5.txt 13 5} prints
+\begin{center}
+\small\texttt{PG(2,13) |S|=29 lines=183 min=1 max=5 hist=\{1: 71, 2: 54, 3: 24, 4: 15, 5: 19\}}
+\end{center}
+followed by \texttt{OK}. This uses a different incidence test (dot products with dual coordinates) from the
+intercept computation of the proof above.
+
+\emph{A short independent check.} A reader who wants to check Theorem~\ref{thm:upper} without trusting the tables
+can proceed as follows. (1) Check the column counts of the lines $\ell_c$ listed in the proof. (2) For each slope
+$m\ne9$, compute the $28$ intercepts $y-mx\bmod13$, $(x,y)\in A$ (one column of Table~\ref{tab:intercepts}), and check
+that every residue $b\in\F_{13}$ occurs at least once and at most five times; for $m=9$ check that every residue occurs
+at most four times (the point $R$ adds one to every line of slope $9$, so here a residue may also be missing). (3) As a
+spot check of the top of the spectrum, verify the $19$ five-secants of Table~\ref{tab:fivesec}, each by substituting
+five points into one linear equation. Steps (1) and (2) are a program of about ten lines: for every $m$ form the
+multiset $\{y-mx\bmod13:(x,y)\in A\}$, add one occurrence of every residue when $m=9$, and check that each residue has
+multiplicity between $1$ and $5$; do the same for the multiset of first coordinates; and note that $\ell_\infty$ meets
+$S_{29}$ in $R$ only.
+
+\begin{table}[p]
+\centering
+\caption{Intercepts $y-mx\bmod13$ of the $28$ affine points $(x,y)\in A$ of $S_{29}$, for the $13$ slopes $m$.
+The point $(x,y,1)$ lies on the line $\ell_{m,b}$ with $b$ the entry in column $m$.}
+\label{tab:intercepts}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{l*{13}{r}}
+\toprule
+$(x,y)\ \backslash\ m$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12\\
+\midrule
+$(0,3)$ & 3 & 3 & 3 & 3 & 3 & 3 & 3 & 3 & 3 & 3 & 3 & 3 & 3 \\
+$(0,10)$ & 10 & 10 & 10 & 10 & 10 & 10 & 10 & 10 & 10 & 10 & 10 & 10 & 10 \\
+$(1,0)$ & 0 & 12 & 11 & 10 & 9 & 8 & 7 & 6 & 5 & 4 & 3 & 2 & 1 \\
+$(2,1)$ & 1 & 12 & 10 & 8 & 6 & 4 & 2 & 0 & 11 & 9 & 7 & 5 & 3 \\
+$(2,2)$ & 2 & 0 & 11 & 9 & 7 & 5 & 3 & 1 & 12 & 10 & 8 & 6 & 4 \\
+$(3,2)$ & 2 & 12 & 9 & 6 & 3 & 0 & 10 & 7 & 4 & 1 & 11 & 8 & 5 \\
+$(3,4)$ & 4 & 1 & 11 & 8 & 5 & 2 & 12 & 9 & 6 & 3 & 0 & 10 & 7 \\
+$(3,6)$ & 6 & 3 & 0 & 10 & 7 & 4 & 1 & 11 & 8 & 5 & 2 & 12 & 9 \\
+$(3,8)$ & 8 & 5 & 2 & 12 & 9 & 6 & 3 & 0 & 10 & 7 & 4 & 1 & 11 \\
+$(3,12)$ & 12 & 9 & 6 & 3 & 0 & 10 & 7 & 4 & 1 & 11 & 8 & 5 & 2 \\
+$(4,1)$ & 1 & 10 & 6 & 2 & 11 & 7 & 3 & 12 & 8 & 4 & 0 & 9 & 5 \\
+$(4,4)$ & 4 & 0 & 9 & 5 & 1 & 10 & 6 & 2 & 11 & 7 & 3 & 12 & 8 \\
+$(5,6)$ & 6 & 1 & 9 & 4 & 12 & 7 & 2 & 10 & 5 & 0 & 8 & 3 & 11 \\
+$(6,1)$ & 1 & 8 & 2 & 9 & 3 & 10 & 4 & 11 & 5 & 12 & 6 & 0 & 7 \\
+$(6,2)$ & 2 & 9 & 3 & 10 & 4 & 11 & 5 & 12 & 6 & 0 & 7 & 1 & 8 \\
+$(6,5)$ & 5 & 12 & 6 & 0 & 7 & 1 & 8 & 2 & 9 & 3 & 10 & 4 & 11 \\
+$(6,6)$ & 6 & 0 & 7 & 1 & 8 & 2 & 9 & 3 & 10 & 4 & 11 & 5 & 12 \\
+$(6,11)$ & 11 & 5 & 12 & 6 & 0 & 7 & 1 & 8 & 2 & 9 & 3 & 10 & 4 \\
+$(7,4)$ & 4 & 10 & 3 & 9 & 2 & 8 & 1 & 7 & 0 & 6 & 12 & 5 & 11 \\
+$(7,9)$ & 9 & 2 & 8 & 1 & 7 & 0 & 6 & 12 & 5 & 11 & 4 & 10 & 3 \\
+$(8,7)$ & 7 & 12 & 4 & 9 & 1 & 6 & 11 & 3 & 8 & 0 & 5 & 10 & 2 \\
+$(9,10)$ & 10 & 1 & 5 & 9 & 0 & 4 & 8 & 12 & 3 & 7 & 11 & 2 & 6 \\
+$(10,8)$ & 8 & 11 & 1 & 4 & 7 & 10 & 0 & 3 & 6 & 9 & 12 & 2 & 5 \\
+$(11,2)$ & 2 & 4 & 6 & 8 & 10 & 12 & 1 & 3 & 5 & 7 & 9 & 11 & 0 \\
+$(11,4)$ & 4 & 6 & 8 & 10 & 12 & 1 & 3 & 5 & 7 & 9 & 11 & 0 & 2 \\
+$(11,5)$ & 5 & 7 & 9 & 11 & 0 & 2 & 4 & 6 & 8 & 10 & 12 & 1 & 3 \\
+$(11,11)$ & 11 & 0 & 2 & 4 & 6 & 8 & 10 & 12 & 1 & 3 & 5 & 7 & 9 \\
+$(12,4)$ & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 0 & 1 & 2 & 3 \\
+\bottomrule
+\end{tabular}
+
+\bigskip
+\caption{Intersection numbers $|\ell\cap S_{29}|$. Row $m$, column $b$: the line $\ell_{m,b}$ (in row $m=9$ the point
+$R=(3,1,0)$ is included); last row: the lines $\ell_c$, column $c$. The columns $n_1,\dots,n_5$ count the entries of
+the row equal to $1,\dots,5$. The line $\ell_\infty$ (a $1$-secant) is not in the table.}
+\label{tab:linecounts}
+\small
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{l*{13}{r}@{\qquad}rrrrr}
+\toprule
+$m\ \backslash\ b$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & $n_1$ & $n_2$ & $n_3$ & $n_4$ & $n_5$\\
+\midrule
+$0$ & 1 & 3 & 4 & 1 & 5 & 2 & 3 & 1 & 2 & 1 & 2 & 2 & 1 & 5 & 4 & 2 & 1 & 1 \\
+$1$ & 4 & 3 & 1 & 2 & 1 & 3 & 1 & 1 & 1 & 2 & 3 & 1 & 5 & 6 & 2 & 3 & 1 & 1 \\
+$2$ & 1 & 1 & 3 & 3 & 1 & 1 & 5 & 1 & 2 & 4 & 2 & 3 & 1 & 6 & 2 & 3 & 1 & 1 \\
+$3$ & 1 & 2 & 1 & 2 & 3 & 1 & 2 & 1 & 3 & 5 & 5 & 1 & 1 & 6 & 3 & 2 & 0 & 2 \\
+$4$ & 4 & 2 & 1 & 3 & 1 & 1 & 2 & 5 & 2 & 2 & 2 & 1 & 2 & 4 & 6 & 1 & 1 & 1 \\
+$5$ & 2 & 2 & 3 & 1 & 3 & 1 & 2 & 3 & 3 & 1 & 5 & 1 & 1 & 5 & 3 & 4 & 0 & 1 \\
+$6$ & 1 & 4 & 2 & 5 & 2 & 1 & 2 & 2 & 2 & 1 & 4 & 1 & 1 & 5 & 5 & 0 & 2 & 1 \\
+$7$ & 2 & 1 & 2 & 5 & 1 & 1 & 2 & 2 & 1 & 1 & 2 & 3 & 5 & 5 & 5 & 1 & 0 & 2 \\
+$8$ & 1 & 2 & 1 & 2 & 1 & 5 & 3 & 1 & 4 & 1 & 3 & 2 & 2 & 5 & 4 & 2 & 1 & 1 \\
+$9$ & 5 & 2 & 1 & 5 & 4 & 2 & 2 & 5 & 1 & 5 & 4 & 3 & 2 & 2 & 4 & 1 & 2 & 4 \\
+$10$ & 2 & 1 & 1 & 4 & 2 & 2 & 1 & 2 & 3 & 1 & 2 & 4 & 3 & 4 & 5 & 2 & 2 & 0 \\
+$11$ & 2 & 3 & 4 & 2 & 1 & 4 & 1 & 1 & 1 & 1 & 5 & 1 & 2 & 6 & 3 & 1 & 2 & 1 \\
+$12$ & 1 & 1 & 3 & 5 & 2 & 3 & 1 & 2 & 2 & 2 & 1 & 4 & 1 & 5 & 4 & 2 & 1 & 1 \\
+\midrule
+$\ell_c$ & 2 & 1 & 2 & 5 & 2 & 1 & 5 & 2 & 1 & 1 & 1 & 4 & 1 & 6 & 4 & 0 & 1 & 2 \\
+\midrule
+\multicolumn{14}{r}{sum over the $14$ rows} & 70 & 54 & 24 & 15 & 19\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{The $19$ five-secants of $S_{29}$. Affine points are written $(x,y)$ for $(x,y,1)$.}
+\label{tab:fivesec}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll@{\qquad}ll}
+\toprule
+line & points of $S_{29}$ & line & points of $S_{29}$\\
+\midrule
+$X=3Z$ & $(3,2),(3,4),(3,6),(3,8),(3,12)$ & $Y=7X+12Z$ & $(4,1),(6,2),(7,9),(9,10),(11,11)$\\
+$X=6Z$ & $(6,1),(6,2),(6,5),(6,6),(6,11)$ & $Y=8X+5Z$ & $(1,0),(5,6),(6,1),(7,9),(11,2)$\\
+$Y=4Z$ & $(3,4),(4,4),(7,4),(11,4),(12,4)$ & $Y=9X$ & $(5,6),(6,2),(8,7),(12,4),R$\\
+$Y=X+12Z$ & $(1,0),(2,1),(3,2),(6,5),(8,7)$ & $Y=9X+3Z$ & $(0,3),(3,4),(6,5),(11,11),R$\\
+$Y=2X+6Z$ & $(3,12),(4,1),(6,5),(11,2),(12,4)$ & $Y=9X+7Z$ & $(3,8),(4,4),(9,10),(11,2),R$\\
+$Y=3X+9Z$ & $(2,2),(6,1),(7,4),(8,7),(9,10)$ & $Y=9X+9Z$ & $(2,1),(6,11),(10,8),(11,4),R$\\
+$Y=3X+10Z$ & $(0,10),(1,0),(3,6),(6,2),(11,4)$ & $Y=11X+10Z$ & $(0,10),(3,4),(6,11),(7,9),(8,7)$\\
+$Y=4X+7Z$ & $(2,2),(3,6),(6,5),(7,9),(10,8)$ & $Y=12X+3Z$ & $(0,3),(2,1),(7,9),(11,5),(12,4)$\\
+$Y=5X+10Z$ & $(0,10),(3,12),(4,4),(6,1),(10,8)$ & & \\
+$Y=6X+3Z$ & $(0,3),(2,2),(3,8),(4,1),(11,4)$ & & \\
+$Y=7X+3Z$ & $(0,3),(6,6),(8,7),(10,8),(11,2)$ & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{remark}[The set is not minimal]\label{rem:upper-minimal}
+\emph{[proof in the paper]}
+The point $(2,1,1)$ lies on no tangent of $S_{29}$. The lines through it are $\ell_2$ and the thirteen lines
+$\ell_{m,1-2m}$ (row $(2,1)$ of Table~\ref{tab:intercepts}); by the proof of Theorem~\ref{thm:upper} and
+Table~\ref{tab:linecounts} their intersection numbers are $2$ for $\ell_2$ and, for $m=0,1,\dots,12$,
+\[
+  3,\ 5,\ 2,\ 3,\ 2,\ 3,\ 2,\ 2,\ 2,\ 5,\ 2,\ 4,\ 5,
+\]
+so its type $(v_1,\dots,v_5)$ is $(0,7,3,1,3)$. Every line through $(2,1,1)$ meets $S_{29}$ in at least two points, so
+$S_{29}\setminus\{(2,1,1)\}$ still meets every line, and it is a $28$-point cap-$5$ blocking set with spectrum
+$(t_1,\dots,t_5)=(78,50,22,17,16)$ (each line through the removed point loses one point:
+$t_1=71+7$, $t_2=54-7+3$, $t_3=24-3+1$, $t_4=15-1+3$, $t_5=19-3$). A direct computation by program, with the same
+incidence test as \path{src/verify.py}, shows that every point of this $28$-point set lies on a tangent, i.e.\ that it is a minimal blocking set. Neither statement is used below: Theorem~\ref{thm:upper} is stated for the archived
+$29$-point set because that is the file the verifier and its hash refer to.
+\end{remark}
+
+\paragraph{Other cap-$5$ blocking sets of $\PG(2,13)$.} Smaller cap-$5$ sets are known, and any of them would serve
+for the upper bound; we cite them and do not print their coordinates.
+\begin{itemize}
+\item Béres and Illés~\cite{BI93} (1993, Table~3) report a $30$-point set with cap $5$; only its line-type vector is
+  given there, not its coordinates [cited].
+\item Illés and Pisinger~\cite{IP97} found a $24$-point cap-$5$ blocking set. Our copy, taken from the coordinates as
+  recorded in~\cite{pw}, is \path{results/q13_cap5_illes_pisinger24.txt}; \path{src/verify.py} with cap $5$ accepts it
+  and reports the spectrum $(t_1,\dots,t_5)=(117,9,33,18,6)$ [cited; re-checked by program]. The journal
+  version~\cite{IP01} of that work was not available to us, so we cannot say whether it contains smaller sets.
+\item The classification of Blokhuis, Brouwer and Wilbrink~\cite{BBW03} contains a sporadic $21$-point minimal blocking
+  set of $\PG(2,13)$. From the coordinates given in~\cite{dvgyl} we recomputed its spectrum
+  $\{1:126,\ 2:36,\ 4:9,\ 5:12\}$ (no $3$-secants); it is a cap-$5$ set [cited; re-checked by program].
+\end{itemize}
+All three spectra satisfy $\sum_ii\,t_i=14s$ ($406$, $336$, $294$ for $s=29$, $24$, $21$). By the moment bound
+(Proposition~\ref{prop:quad}) with $C=5$, a cap-$5$ blocking set of $\PG(2,13)$ has at least
+$\bigl(71-\sqrt{5041-4\cdot5\cdot183}\bigr)/2=(71-\sqrt{1381})/2>16.9$, i.e.\ at least $17$ points; we do not know
+the least size of a cap-$5$ blocking set of $\PG(2,13)$ and make no claim about it.
+
+\subsection{Assembly of the proof}\label{ssec:main-proof}
+
+We first restate, as one proposition, what Section~\ref{sec:cases} establishes for the $24$ cases that remain after
+Theorem~\ref{thm:poly}, together with the ingredients used for each case.
+
+\begin{proposition}[The $24$ remaining cases]\label{prop:cases24}
+\emph{[exact certificate $+$ DRAT-verified solver run $+$ LRAT-verified search $+$ exhaustive search $+$ proof in
+the paper]}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in any of the $24$ cases listed in Theorem~\ref{thm:poly}(b).
+\end{proposition}
+
+\begin{proof}
+This is the content of Section~\ref{sec:cases}; Table~\ref{tab:cases24} records, case by case, which values of $t_4$
+have to be excluded (the windows of Table~\ref{tab:windows}), by which route, and what kind of proof each step is. We recall the logical form of the
+three routes.
+
+\emph{Route A} (cases $6$-$24$, $6$-$25$ and the values $t_4\ne39$ of $7$-$24$). For each value of $t_4$ in the window,
+the spectrum is fixed (Lemma~\ref{lem:tsol}), and exact certificates (level one, or level two in the sense of
+Lemma~\ref{lem:level2}) show that no integer type vector satisfies the level-one system together with the bounds
+coming from Lemma~\ref{lem:T},
+Lemma~\ref{lem:triple} (the root bound~\eqref{eq:B4}) and Proposition~\ref{prop:tmax}(a); a certificate checked with
+a bound $T_{\max}$ remains valid for every smaller bound, and all bounds used are at least $2$, which
+Proposition~\ref{prop:tmax}(a) provides. The exceptions are $6$-$24$ with $t_4=36$, excluded by
+Corollary~\ref{cor:624t36}, the value $t_4=33$ of $6$-$24$ and $t_4\in\{31,32\}$ of $7$-$24$, excluded by the
+lemma-free certificates of Proposition~\ref{prop:l2kills}, and $7$-$24$ with $t_4=38$: there the level-two
+branch-and-bound leaves exactly one integer level-one vector, and that vector contains points of $S$ with
+$v_1\in\{1,2\}$, while (P1) of Lemma~\ref{lem:P} gives $v_1(P)\ge 2\cdot13+1-24=3$ for every point $P$ of a minimal
+blocking set with $24$ points; so it is not the type vector of any minimal $S$.
+
+\emph{Route B} (cases $6$-$27$, $8$-$25$, $8$-$26$, $9$-$28$, $10$-$31$ and $7$-$24$ with $t_4=39$). Each case is
+split into items whose coverage is proved in the paper (Corollary~\ref{cor:itemsB} for $8$-$25$, $9$-$28$, $10$-$31$;
+Lemma~\ref{lem:allt4} for $8$-$26$; the reductions of Section~\ref{sec:cases}, using Lemma~\ref{lem:powersum} for
+$6$-$27$, and Lemmas~\ref{lem:739facts}, \ref{lem:739split} for $7$-$24$ with $t_4=39$); every minimal $S$ of the case yields a model of the CNF of some item (for
+$8$-$25$, $8$-$26$, $9$-$28$, $10$-$31$ by Lemmas~\ref{lem:basecnf} and~\ref{lem:relax}, and Lemma~\ref{lem:cubes}
+where cubes are used; for the two other splits by the soundness arguments given with them in
+Section~\ref{sec:cases}), and every item CNF
+is unsatisfiable with a DRAT proof accepted by \texttt{drat-trim}. The sub-case $6$-$27$ with $t_4=40$ is reduced in
+the paper to the $7$ frames of Lemma~\ref{lem:640red}; two programs searched all of them in $56$ items each
+($112$ runs), a third in its own $28$ items, and none found a solution [exhaustive search].
+
+\emph{Route C} ($16$ cases). By Theorem~\ref{thm:coverC}, it suffices that the direct CNF $\Psi_i$ of every kept item
+$i\in I\setminus\Delta$ be unsatisfiable; for each of the $575{,}148$ kept items an LRAT refutation was accepted by
+both \texttt{lrat-check-strict} and \texttt{lrat-trim}, and the acceptance program rebuilt every $\Psi_i$ and compared
+its hash (Section~\ref{sec:cases} and \S\ref{ssec:enc-checking}).
+
+In every case of Table~\ref{tab:cases24} each value of $t_4$ of the window is covered (routes B and C cover all values
+of $t_4$ at once, except that the route-B splits for $6$-$27$ and for $7$-$24$ fix $t_4$, and there the values $39,40$
+resp.\ $39$ are exactly the values left to them), so no minimal cap-$4$ blocking set lies in any of the $24$ cases.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{How the $24$ cases are closed. ``Window'' is the column ``left'' of Table~\ref{tab:windows} (values not
+excluded by Theorem~\ref{thm:count13}). In route C the kind C (type pruning) is used only in the eight cases in which
+a type is excluded. Kinds: C $=$ exact certificate, P $=$ proof in
+the paper, D $=$ DRAT-verified solver run, L $=$ LRAT-verified search, E $=$ exhaustive search. Route-C entries give
+kept items / all items and the drop rule. Run identifiers and acceptance files are in Appendix~\ref{app:cases}.}
+\label{tab:cases24}
+\small
+\begin{tabular}{llp{8.6cm}l}
+\toprule
+case & window & how excluded & kinds\\
+\midrule
+$6$-$24$ & $33,35,36$ & $33$: Prop.~\ref{prop:l2kills} ($1/1$); $35$: level two with $T_{\max}=4$ ($201/201$); $36$:
+  Cor.~\ref{cor:624t36} & C, P, D\\
+$7$-$24$ & $31$--$33,35$--$40$ & $31,32$: Prop.~\ref{prop:l2kills} ($4/4$, $439/439$; $31$ also Thm.~\ref{thm:poly});
+  $33$: $T_{\max}=5$ ($1{,}566/1{,}566$); $35$: $T_{\max}=3$ ($11{,}363/11{,}363$); $36$: root bound ($13{,}800/13{,}800$);
+  $37$: root bound ($30{,}114/30{,}114$); $38$: one survivor, excluded by (P1); $39$: $18{,}480$ DRAT items; $40$:
+  $19/19$ & C, P, D\\
+$6$-$25$ & $35$--$37$ & $T_{\max}=2$ (Prop.~\ref{prop:tmax}(a), $1{,}711$ frames) and root bound: no integer level-one
+  vector & C, P, D\\
+$8$-$25$ & $35$--$44$ & $6{,}600$ items $(t,M,Z)$; also a cube-and-conquer closure & D, P\\
+$8$-$26$ & $36,39$--$48$ & all $t_4$: $6{,}600$ items (P$_0$ of type $(5,1,0,8)$) & D, P\\
+$6$-$27$ & $39,40$ & $39$: $3{,}346$ cubes; $40$: $7$ frames, three programs & D, E, P\\
+$9$-$28$ & $45$--$56$ & $4{,}620$ $Z$-items $\times$ $220$ $=1{,}016{,}400$ leaves & D, P\\
+$10$-$31$ & $60$--$71$ & $1{,}980$ $Z$-items $\times$ $220$ $=435{,}600$ leaves & D, P\\
+\midrule
+$9$-$29$ & $48$--$61$ & $4{,}620/4{,}620$, no drop & L, P\\
+$7$-$25$ & $35$--$43$ & $71{,}168/84{,}480$, D1 ($m=2$, uses (P1)) & L, P\\
+$8$-$27$ & $39$--$52$ & $24{,}180/25{,}740$, D1 & L, P\\
+$10$-$32$ & $66$--$77$ & $1{,}860/1{,}980$, D1 & L, P\\
+$11$-$34$ & $82$--$84$ & $620/660$, D1 & L, P\\
+$7$-$26$ & $36$--$45$ & $95{,}440/137{,}280$, D1o$+$R11d & L, C, P\\
+$7$-$27$ & $40$--$47$ & $179{,}960/258{,}720$, D1o$+$R11d & L, C, P\\
+$7$-$28$ & $44$--$49$ & $28{,}280/40{,}920$, D1o$+$R11d & L, C, P\\
+$8$-$28$ & $45$--$56$ & $33{,}920/48{,}840$, D1o$+$R11d & L, P\\
+$8$-$29$ & $48$--$58$ & $52{,}080/75{,}240$, D1o$+$R11d & L, C, P\\
+$8$-$30$ & $54$--$60$ & $39{,}100/56{,}100$, D1o$+$R11d & L, C, P\\
+$8$-$31$ & $60$--$62$ & $14{,}140/20{,}460$, D1o$+$R11d & L, C, P\\
+$9$-$30$ & $53$--$66$ & $8{,}620/12{,}540$, D1o$+$R11d & L, P\\
+$9$-$31$ & $60$--$69$ & $14{,}260/20{,}460$, D1o$+$R11d & L, P\\
+$9$-$32$ & $66$--$72$ & $5{,}520/7{,}920$, D1o$+$R11d & L, C, P\\
+$10$-$33$ & $73$--$82$ & $1{,}380/1{,}980$, D1o$+$R11d ($73$ also by Prop.~\ref{prop:l2kills}) & L, C, P\\
+\midrule
+\multicolumn{2}{l}{route C total} & $575{,}148$ kept items, each LRAT-verified by two checkers & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In Table~\ref{tab:cases24} the kind ``C'' for route-C cases with a certified type plan refers to the certificates of
+Lemma~\ref{lem:typeprune}; for $9$-$29$, $10$-$32$ and $11$-$34$ the type of $P_0$ is unique and no plan is needed.
+The value $t_4=73$ of $10$-$33$ is excluded by Proposition~\ref{prop:l2kills} but is also covered by route C, which
+does not fix $t_4$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+\emph{Lower bound.} Suppose, for a contradiction, that $\PG(2,13)$ has a cap-$C$ blocking set $S$ with $C\le4$. Since
+$|S\cap\ell|\le C\le4$ for every line $\ell$, $S$ is a cap-$4$ blocking set.
+
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item By Lemma~\ref{lem:minimal}(a) (applicable as $C=4\le13$), $S$ contains a minimal blocking set $S'$, and $S'$ is a
+  cap-$4$ blocking set. Let $s=|S'|$ and $k=\max_{P\in S'}v_4(P)$; then $S'$ is in case $(k,s)$
+  (Definition~\ref{def:case}). [proof in the paper]
+\item By Proposition~\ref{prop:cases37}, $(k,s)$ is one of the $37$ cases of Table~\ref{tab:cases37}. [proof in the
+  paper]
+\item By Theorem~\ref{thm:count13}, $(k,s)$ is none of $6$-$20$, $6$-$21$, $6$-$22$, $7$-$22$, $6$-$26$, $7$-$29$,
+  $9$-$33$, $10$-$34$, $11$-$35$, $11$-$36$, $12$-$37$; so it is one of $26$ cases. [exact certificate $+$ proof in
+  the paper]
+\item By Theorem~\ref{thm:poly}(b), $(k,s)$ is neither $6$-$23$ nor $7$-$23$; so it is one of the $24$ cases listed
+  there. [exact certificate $+$ proof in the paper, using Lemmas~\ref{lem:P} and~\ref{lem:Delta}]
+\item By Proposition~\ref{prop:cases24}, $(k,s)$ is none of these $24$ cases. [exact certificate $+$ DRAT-verified
+  solver run $+$ LRAT-verified search $+$ exhaustive search $+$ proof in the paper]
+\end{enumerate}
+This is a contradiction. Hence $\PG(2,13)$ has no cap-$C$ blocking set with $C\le4$, that is,
+$c(\PG(2,13))\ge5$; by
+fact~(ii) of Section~\ref{sec:intro-problem} this is the first assertion of Theorem~\ref{thm:main}: every blocking set
+of $\PG(2,13)$ meets some line in at least five points.
+
+\emph{Upper bound.} By Theorem~\ref{thm:upper}, $S_{29}$ is a cap-$5$ blocking set with $29$ points, so
+$c(\PG(2,13))\le5$.
+
+Together, $c(\PG(2,13))=5$.
+\end{proof}
+
+\paragraph{Structure of the dependencies.} Figure~\ref{fig:deps} shows the chain of the lower bound; each arrow is
+labelled by the statement that justifies it and by its kind of proof. The proof is computer-assisted. The written
+parts, which contain all soundness arguments, are Sections~\ref{sec:prelim}, \ref{sec:counting},
+\ref{sec:polynomial} and~\ref{sec:encodings}; the computations on which steps (3)--(5) rest are listed, one row per
+step, in Section~\ref{sec:verification}, together with what has to be trusted for each of them.
+
+\begin{figure}[ht]
+\centering
+\small
+\[
+\begin{array}{c}
+\text{cap-$4$ blocking set $S$}\\[2pt]
+\Big\downarrow\ \text{Lemma~\ref{lem:minimal}: minimal subset}\quad[\text{proof in the paper}]\\[2pt]
+\text{minimal cap-$4$ set $S'$ in some case $(k,s)$}\\[2pt]
+\Big\downarrow\ \text{Lemmas~\ref{lem:std}, \ref{lem:tsol}; Prop.~\ref{prop:quad}, \ref{prop:cases37}}\quad
+  [\text{proof in the paper}]\\[2pt]
+\text{$37$ cases},\ 20\le s\le37\\[2pt]
+\Big\downarrow\ \text{Thm.~\ref{thm:count13} (Lemma~\ref{lem:pairs}, $67$ certificates; $7$-$22$ by hand)}\quad
+  [\text{exact certificate $+$ proof}]\\[2pt]
+\text{$26$ cases},\ 23\le s\le34\\[2pt]
+\Big\downarrow\ \text{Thm.~\ref{thm:poly} (Lemmas~\ref{lem:P}, \ref{lem:Delta})}\quad[\text{exact certificate $+$
+  proof}]\\[2pt]
+\text{$24$ cases},\ 24\le s\le34\\[2pt]
+\swarrow\qquad\qquad\Big\downarrow\qquad\qquad\searrow\\[2pt]
+\begin{tabular}{p{4.5cm}p{4.5cm}p{4.5cm}}
+\centering route A: $6$-$24$, $6$-$25$, $7$-$24$ ($t_4\ne39$)\\
+  Lemmas~\ref{lem:T}, \ref{lem:triple}, \ref{lem:P}; Prop.~\ref{prop:l2kills}, \ref{prop:tmax};
+  Cor.~\ref{cor:624t36}\\ {[C $+$ P $+$ D]} &
+\centering route B: $6$ cases and $7$-$24$ ($t_4=39$)\\
+  Cor.~\ref{cor:itemsB}; Lemmas~\ref{lem:allt4}, \ref{lem:powersum}, \ref{lem:cubes}, \ref{lem:basecnf}\\
+  {[D $+$ P; one sub-case E]} &
+\centering route C: $16$ cases\\
+  Thm.~\ref{thm:coverC}; Lemmas~\ref{lem:typeprune}, \ref{lem:lexleader}, \ref{lem:direct}\\ {[L $+$ C $+$ P]}
+\end{tabular}\\[2pt]
+\searrow\qquad\qquad\Big\downarrow\qquad\qquad\swarrow\\[2pt]
+\text{no case remains (Prop.~\ref{prop:cases24})}\ \Longrightarrow\ c(\PG(2,13))\ge5\\[6pt]
+\text{Thm.~\ref{thm:upper} [proof in the paper]}\ \Longrightarrow\ c(\PG(2,13))\le5
+\end{array}
+\]
+\caption{Dependencies of the proof of Theorem~\ref{thm:main}. Abbreviations of the kinds of proof as in
+Table~\ref{tab:cases24}. Theorem~\ref{thm:sym} (no symmetric cap-$4$ set) is not used anywhere in this chain.}
+\label{fig:deps}
+\end{figure}
+
+\paragraph{Status.} The proof of Theorem~\ref{thm:main} uses no solver verdict without a checked certificate, no
+estimate and no cited result without proof: the one published bound that enters, the Blokhuis--Brouwer bound
+(Theorem~\ref{thm:BB}), is used only through its reproof as (P1) of Lemma~\ref{lem:P}, in three places in the case
+analysis (the drop rule D1 with $m=2$ for $7$-$25$, the surviving vector of $7$-$24$ with $t_4=38$, and the tangent
+condition in the split of $7$-$24$ with $t_4=39$), and through the admitted types in Theorem~\ref{thm:poly}. The following points are not of the strongest kind, and are listed in full in
+Section~\ref{sec:verification}:
+\begin{enumerate}[label=(\alph*)]
+\item the sub-case $6$-$27$ with $t_4=40$ rests on an exhaustive search by three independently written programs,
+  without a proof certificate, and the orbit list of the $1{,}711$ frames of Lemma~\ref{lem:t3frame} rests on two
+  enumeration programs (\path{enum3.py} and the archived recomputation \path{paper/pg13/checks/orbit_check.py});
+\item the last step for $7$-$24$ with $t_4=38$ (the single surviving level-one vector violates (P1)) is checked by
+  the written argument above and not by the exact verifier, which has no option for the bound $v_1\ge 2q+1-s$; the
+  survivor is described in the documentation of that computation, and the level-two certificates of route A for
+  $7$-$24$ ($t_4\in\{35,\dots,38,40\}$, files of up to some tens of megabytes) and the five small certificates of
+  $6$-$25$ are archived by hash and by the command that regenerates them, not as files;
+\item the DRAT and LRAT proofs were checked when they were produced and were not stored; the verdicts are recorded
+  in archived job logs, whose integrity is assumed;
+\item the acceptance programs bind the checked CNFs to the generators in the repository to different extents: every
+  CNF is rebuilt and its hash compared for route C, for $8$-$26$, for $6$-$27$ with $t_4=39$ and for the $1{,}711$
+  frames of Proposition~\ref{prop:tmax}(a); for $9$-$28$ and $10$-$31$ the base CNFs are rebuilt and the leaf CNFs are
+  bound to them by a digest; for $7$-$24$ with $t_4=39$ the acceptance program checks the item indices and the
+  verdicts, not the CNF hashes; for $8$-$25$ the full rebuild is done for the second, cube-and-conquer closure, not for
+  the primary split.
+\end{enumerate}
+
+\subsection{Consequences}\label{ssec:main-cons}
+
+\begin{corollary}\label{cor:fivesecant}
+\emph{[computer-assisted: as Theorem~\ref{thm:main}]}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Every blocking set of $\PG(2,13)$ has a line meeting it in at least $5$ points.
+\item Every set of points of $\PG(2,13)$ meeting every line in at most $4$ points misses some line; in the language of
+  arcs, every $(n,4)$-arc of $\PG(2,13)$ has an external line.
+\item The largest integer $C$ such that $\PG(2,13)$ has no cap-$C$ blocking set is $4$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(a) is the first assertion of Theorem~\ref{thm:main}. (b) If a set meets every line in at most $4$ points and misses
+no line, it is a cap-$4$ blocking set, which (a) excludes. (c) A cap-$C$ blocking set with $C\le4$ does not exist by
+(a), and $S_{29}$ is a cap-$5$ blocking set (Theorem~\ref{thm:upper}).
+\end{proof}
+
+\begin{remark}[Near misses]\label{rem:nearmiss}
+\emph{[program check of two archived sets]}
+Two point sets found by local search are archived in \path{results/q13_nearmiss/} of~\cite{repo}. The search runs
+themselves are not archived, and we make no claim about what the search reached beyond these two files.
+\begin{itemize}
+\item \path{arc28_4external.txt}: $28$ points, every line meets the set in at most $4$ points, and exactly $4$ lines
+  miss it; spectrum $(t_0,t_1,t_2,t_3,t_4)=(4,81,33,15,50)$. By Corollary~\ref{cor:fivesecant}(b) some external line
+  must exist; this set has four, and no point of the plane lies on all four of them, so adding a single point never
+  produces a blocking set.
+\item \path{set29_one_8secant.txt}: $29$ points, a blocking set in which all lines meet the set in $1$ to $4$ points
+  except one $8$-secant; spectrum $(t_1,t_2,t_3,t_4)=(81,33,21,47)$, $t_8=1$.
+\end{itemize}
+The spectra were recomputed with \path{src/verify.py}: run with cap $4$ on the first set it reports \texttt{min=0
+max=4} and \texttt{FAIL} (as it must, the set is not blocking), and run with cap $8$ on the second set it reports
+\texttt{min=1 max=8} and \texttt{OK}; both spectra satisfy $\sum_ii\,t_i=14s$ ($392=14\cdot28$ and $406=14\cdot29$).
+Both sizes lie in the window $20\le s\le37$ of the moment bound. The two sets are recorded as examples only; they are
+not used in any proof, and they are not evidence for any statement beyond their own spectra.
+\end{remark}

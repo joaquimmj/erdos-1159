@@ -1,0 +1,8 @@
+file notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_23_cap5_s55_1.txt sha256 20d743729e113b0bdcc5e0443ce43acc10ea89af42b4bdb5f4826be2eb2919b1
+p=23 |S|=55 lines=553 min=1 max=5 spectrum={1: 219, 2: 120, 3: 61, 4: 87, 5: 66}
+file notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_29_cap5_s78_1.txt sha256 66c62302f5f23b8b4be7d0de4deaff8636c206a62d8af44d83b8066734337d39
+p=29 |S|=78 lines=871 min=1 max=5 spectrum={1: 273, 2: 208, 3: 91, 4: 117, 5: 182}
+file notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p31_K5_octa.txt sha256 1e0b21b3d4787a5f8f2ad5e808890c3c6d1b603dd5524d3694fabdafdd8e7e5f
+p=31 |S|=77 lines=993 min=1 max=5 spectrum={1: 384, 2: 168, 3: 192, 4: 77, 5: 172}
+file notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p37_K5_singer_7_1.txt sha256 bbbb7bfc08a75103acb85acd20a2ab9327abcd3013cb5b55fe836d829f865a13
+p=37 |S|=84 lines=1407 min=1 max=5 spectrum={1: 609, 2: 308, 3: 210, 4: 63, 5: 217}

@@ -1,0 +1,322 @@
+% sec_11_erdos.tex -- Context: Erdos problem 1159 and barriers
+% Fragment: \input from main.tex. Uses only amsmath, amssymb, amsthm, booktabs, longtable, hyperref, url, enumitem.
+% The \providecommand lines are harmless if main.tex already defines these macros.
+\providecommand{\PG}{\mathrm{PG}}
+\providecommand{\PGL}{\mathrm{PGL}}
+\providecommand{\F}{\mathbb{F}}
+
+\section{Context: Erdős problem~\#1159 and barriers}\label{sec:erdos}
+
+Erdős problem~\#1159 asks whether $c(\Pi)$ (Definition~\ref{def:capC}) is bounded by an absolute constant over all
+finite projective planes $\Pi$. This paper settles one finite case, $c(\PG(2,13))=5$, and does \emph{not} decide the
+general question, which remains open. In this section we record what the result says about the general problem,
+which methods are known (to us) not to reach it, and which upper-bound data we have for larger primes. Apart from
+Corollary~\ref{cor:notconst} and the three short Propositions~\ref{prop:specialisation},~\ref{prop:modp}
+and~\ref{prop:Krpencil}, which are proved here, the statements of this section are summaries of the research notes
+of the repository~\cite{repo}, indexed in \path{notes/research/BARRIERS_INDEX.md}. We call them \emph{barriers in our
+notes}; they are not theorems of this paper, and they are not used anywhere in the proof of Theorem~\ref{thm:main}.
+
+\subsection{What the value at \texorpdfstring{$q=13$}{q=13} says}\label{sec:erdos-value}
+
+\begin{corollary}\label{cor:notconst}
+\emph{[computer-assisted, as Theorem~\ref{thm:main} $+$ cited]}
+The function $p\mapsto c(\PG(2,p))$ on primes is not constant from $p=5$ on: $c(\PG(2,p))=4$ for $p\in\{5,7,11\}$, and
+$c(\PG(2,13))=5$.
+\end{corollary}
+
+\begin{proof}
+For $p\in\{5,7,11\}$ the lower bound $c\ge4$ is Proposition~\ref{prop:quad}(a), and the upper bound is a cap-$4$ set
+recorded in Table~\ref{tab:known} (for $p=11$, Klein's $(21_4)$ configuration~\cite{Klein1879}) [cited]. The value at
+$13$ is Theorem~\ref{thm:main}.
+\end{proof}
+
+Three consequences should be stated, and no more. (i) The moment bound $c\ge4$ of Proposition~\ref{prop:quad} is not
+attained by every prime plane, so a general lower-bound argument can in principle go beyond~$4$ for primes; it
+cannot do so for all orders, since $c(\PG(2,3^r))=4$ for $r\ge2$ (Section~\ref{sec:intro-known}). (ii) The question of
+\#1159 for Desarguesian planes is whether the sequence $c(\PG(2,p))$ is \emph{bounded}; one value~$5$ says nothing
+about growth. (iii) The proof of Theorem~\ref{thm:main} is specific to $q=13$: its decisive steps are case
+refutations in the coordinates of $\PG(2,13)$ (Sections~\ref{sec:encodings} and~\ref{sec:cases}), and it gives no
+mechanism that extends to other primes. For every prime $p$ with $17\le p\le43$ a cap-$5$ set is known, so
+$c(\PG(2,p))\in\{4,5\}$ (Table~\ref{tab:known}, \S\ref{sec:erdos-upper}); for no prime $p\ge17$ is the value
+known (Section~\ref{sec:related}).
+
+\subsection{Lower-bound methods and their limits}\label{sec:erdos-lower}
+
+A proof that $c(\PG(2,p))\to\infty$ along the primes would need a lower-bound method that separates primes from
+powers of~$3$. We first prove three short statements that explain why several natural methods cannot do so, and then
+summarise the further barriers in our notes.
+
+\paragraph{The moment and spectral data.}
+By Remark~\ref{rem:moments}, the first two moments of the line intersection numbers of a set $S$ depend on $|S|$
+only, because the line--point incidence matrix $A$ of any projective plane of order $q$ satisfies
+$A^{\mathsf T}A=qI+J$ (and, dually, $AA^{\mathsf T}=qI+J$). The eigenvalues of $A^{\mathsf T}A$ are therefore
+$(q+1)^2$ (once) and $q$ (with multiplicity $N-1$), the same for all planes of order~$q$; so every quantity
+determined by the spectrum of $A^{\mathsf T}A$, in particular $\sum_\ell x_\ell^2$ for the line intersection numbers
+$x_\ell=|\ell\cap S|$, is the same for all planes and all $s$-sets, and gives nothing beyond the two moment
+identities. These identities give exactly
+$c\ge4$ for every plane of order $q\ge5$ (Proposition~\ref{prop:quad}(a)) and nothing more: for $C=4$ the
+discriminant of~\eqref{eq:quad} is $24q+9>0$ for every $q$, and at $q=13$ the standard equations have nonnegative
+integer solutions with all $t_i=0$ for $i\notin\{1,2,3,4\}$ throughout $20\le s\le37$ (Remark~\ref{rem:moments}).
+
+\paragraph{Field-agnostic arguments.}
+Since $c(\PG(2,3^r))=4$ for every $r\ge2$ (Bruen--Fisher~\cite{BF74}, Theorem~12, with Proposition~\ref{prop:quad})
+[cited], no argument that applies uniformly to all Desarguesian planes of order~$q$, or to all planes of order~$q$,
+can prove $c\ge5$ for all large~$q$. Any proof that $c(\PG(2,p))\ge5$ for large primes $p$ must use a property that
+distinguishes $p$ from $3^r$. The following proposition makes this precise for certificates whose size does not grow
+with~$q$.
+
+\begin{proposition}[Specialisation]\label{prop:specialisation}
+\emph{[proof in the paper, using the Tarski--Seidenberg theorem and~\cite{BF74} (cited)]}
+Fix $m\ge1$. Let $\Sigma(q,y)$ be a finite conjunction of polynomial equations and inequalities (strict or not) in
+a real parameter $q$ and real unknowns $y\in\mathbb R^m$, with real coefficients. Suppose that $\Sigma$ is
+\emph{valid for cap-$4$ sets} in the following sense: for every prime power $q$ and every cap-$4$ blocking set $S$ of
+$\PG(2,q)$ there is a vector $y(S)\in\mathbb R^m$ with $\Sigma(q,y(S))$. Then there is $q_1$ such that $\Sigma(q,\cdot)$
+is feasible for every real $q\ge q_1$. In particular, no certificate of infeasibility of $\Sigma(p,\cdot)$ (Farkas,
+sum-of-squares, Positivstellensatz) exists for any prime $p\ge q_1$, and $\Sigma$ alone cannot prove
+$c(\PG(2,p))\ge5$ for large primes~$p$.
+\end{proposition}
+
+\begin{proof}
+Let $F=\{q\in\mathbb R:\exists\,y\in\mathbb R^m\ \Sigma(q,y)\}$. The set $\{(q,y):\Sigma(q,y)\}\subseteq\mathbb
+R^{1+m}$ is semialgebraic, and $F$ is its image under the coordinate projection to~$q$; by the Tarski--Seidenberg
+theorem [cited] $F$ is a semialgebraic subset of~$\mathbb R$. A semialgebraic subset of $\mathbb R$ is a finite union of
+points and open intervals (its boundary consists of finitely many real roots of the polynomials involved). For every
+$r\ge2$ the plane $\PG(2,3^r)$ has a cap-$4$ blocking set~\cite{BF74} (Theorem~12), so $3^r\in F$ by validity. Thus $F$ is
+unbounded above. A finite union of points and intervals that is unbounded above contains an interval
+$(q_1,\infty)$ for some $q_1$. Hence $\Sigma(q,\cdot)$ is feasible for all $q>q_1$; replacing $q_1$ by $q_1+1$ gives the
+statement. A certificate of infeasibility of $\Sigma(p,\cdot)$ would contradict feasibility.
+\end{proof}
+
+Positive-semidefiniteness of a symmetric matrix of fixed size whose entries are polynomials in $(q,y)$ is a finite
+conjunction of polynomial inequalities (nonnegativity of all principal minors), so Proposition~\ref{prop:specialisation}
+covers linear programs, semidefinite programs, Sherali--Adams and Lasserre levels, and flag-algebra relaxations, as
+long as the number of unknowns is fixed and the coefficients are polynomial in~$q$. In our notes it is shown, in
+addition, that for point configurations of at most six points the number of realisations in $\PG(2,q)$ is a
+polynomial in~$q$, so that relaxations aggregated over configuration types of at most six points have this form;
+we have not re-proved this in the paper. The hypotheses matter: the exact certificates of
+Section~\ref{sec:counting} are not a polynomial family in~$q$, since their unknowns are the counts of point types
+$([P\in S],v_1,\dots,v_4)$ with $v_1+\dots+v_4\le q+1$, and their number grows with~$q$; they are numerical systems
+for $q=13$, and Proposition~\ref{prop:specialisation} says nothing about them.
+
+\paragraph{Arguments modulo $p$.}
+Let $q=p^h$ and let $C_p\subseteq\F_p^{N}$ be the code of $\PG(2,q)$ indexed by lines and spanned by the
+\emph{pencils}: for a point $P$, $\pi_P\in\F_p^N$ is the indicator vector of the $q+1$ lines through~$P$. The load
+vector $x=(|S\cap\ell|)_\ell$ of a point set $S$ is $\sum_{P\in S}\pi_P$, so $x\bmod p\in C_p$. For $u,v\in\F_p^N$ let
+$u*v$ be the coordinatewise product, and let $C_p^{*2}$ be the span of all $u*v$ with $u,v\in C_p$.
+
+\begin{proposition}[Mod-$p$ codes]\label{prop:modp}
+\emph{[proof in the paper]}
+In every projective plane of order $q=p^h$: (a) the all-ones vector $\mathbf 1$ lies in $C_p$; (b)
+$C_p^{*2}=\F_p^N$.
+\end{proposition}
+
+\begin{proof}
+(a) Every line contains $q+1$ points, so $\sum_P\pi_P=(q+1)\mathbf 1$, and $q+1\equiv1\pmod p$. (b) For distinct
+points $P,Q$, the vector $\pi_P*\pi_Q$ is the indicator of the lines through both $P$ and $Q$; there is exactly one
+such line, $PQ$, so $\pi_P*\pi_Q=e_{PQ}$ is a unit vector. Every line contains two distinct points, so every unit
+vector lies in $C_p^{*2}$.
+\end{proof}
+
+By (a) the box condition ``every coordinate lies in $\{1,\dots,C\}$ modulo~$p$'' is met by a codeword for every
+$C\ge1$; by (b) there is no nontrivial relation $\sum_\ell\lambda_\ell u_\ell v_\ell=0$ ($\lambda\in\F_p^N$) valid for all
+$u,v\in C_p$. So conditions that see the load vector only modulo $p$, through $C_p$ and its Schur square ($p$-rank,
+weights, MacWilliams identities, quadratic functions of the loads modulo~$p$), do not by themselves exclude
+any cap; in our notes this is summarised as ``no purely mod-$p$ code
+argument sees anything beyond $C=2$'', which is weaker than the moment bound. For $p$ prime the information that is
+lost modulo~$p$ is kept by the integer lattice $A\mathbb Z^N$ of load vectors, which our notes describe through the
+Smith normal form of~$A$ (computed for $p=3,5,7$, not re-proved here); primality enters the coding side only there.
+The same opening remark applies to the $\F_p$-linear identities of Section~\ref{sec:polynomial}.
+
+\paragraph{Further barriers in our notes.}
+Table~\ref{tab:barriers} lists the remaining routes recorded in \path{notes/research/BARRIERS_INDEX.md}. ``Barrier''
+means that our notes contain an argument that the whole method cannot reach a proof that cap-$4$ (or bounded-cap)
+blocking sets of $\PG(2,p)$ fail to exist for large primes $p$; ``dead end'' means that the route was tried and
+failed without such an argument. None of these statements is proved in this paper, and some of the arguments in the
+notes are at sketch level; they are reported here so that the reader can see which directions we consider closed and
+why.
+
+\begin{longtable}{p{4.6cm}p{9.6cm}}
+\caption{Barriers and dead ends in our notes (summary of \texttt{notes/research/BARRIERS\_INDEX.md}; not theorems
+of this paper).}\label{tab:barriers}\\
+\toprule
+Route & Status in our notes \\
+\midrule
+\endfirsthead
+\toprule
+Route & Status in our notes \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Rédei polynomial: discriminant, subresultants, Wronskian on the curve $G=0$ &
+Barrier: in the cap-$4$ size window these inequalities are vacuous for every prime $p\ge67$ (checked numerically up
+to $2000$; the threshold lies between $61$ and $67$). This is consistent with the vacuity of Lemmas~\ref{lem:P}
+and~\ref{lem:Delta} for $s\ge29$ at $q=13$ (Section~\ref{sec:polynomial}). \\
+Mason--Stothers, Davenport, Brownawell--Masser (abc for polynomials) &
+Barrier: the blocking identity is the equality case of the characteristic-$p$ Mason inequality; abc on the Rédei
+curve reduces to a weak Riemann--Hurwitz bound ($s\ge5p/3$). \\
+Non-rational part of the discriminant; Stöhr--Voloch, Homma--Kim, Weil bounds on the Rédei curve &
+Barrier: an exact degree identity shows the bounds are attained, exactly by Klein's set at $p=11$. \\
+Orbifold Bogomolov--Miyaoka--Yau and related line-arrangement inequalities, transferred to characteristic~$p$ &
+Barrier: points of multiplicity~$4$ enter only through squares (``$r=4$ neutrality''); liftable configurations come
+from characteristic~$0$. Variants with rich conics and cubics need curves that nothing forces to exist (dead end). \\
+Characteristic-$0$ version, then transfer to characteristic $p$ &
+Barrier at the transfer step: Teichmüller, Witt-vector and Hensel lifts are uniform in $q$ and blind to primality;
+an effective transfer would need a statement at least as strong as the one to be proved. \\
+Mod-$3$ load stability, mod-$r$ residue patterns, mod-$r$ invariants with $r\mid p+1$, Alon's permanent lemma &
+Dead ends and one barrier: for $C=4$ mod-$3$ stability is equivalent to the moment identity; residue patterns fail
+on $\Theta(p^2)$ lines of verified witnesses; a uniform mod-$5$ version is refuted by a verified witness at $p=19$;
+the permanent condition is necessary but not sufficient (counterexample at $q=3$). \\
+Ball's $t$-fold blocking bound applied to the dual set of lines of load $\ge2$ &
+Partial: applies only for $s\le2p+1$ and removes one size at nine primes $p\le200$; the centre of the window would
+need an excess bound $3.3$--$4.7$ times stronger, false for general $t$-fold sets at $p=13$. \\
+Signed lattice relaxation (load vectors in the integer lattice, multiplicities of any sign) &
+Dead end as a proof method: no single dual-vector (flatness) certificate exists for $C\ge2$; the relaxation is
+feasible with $C=4$ at $q=3^r$. \\
+Local lemmas from SAT refutations; local realisability &
+Dead end: every bounded local configuration extends; the refutations at $q=13$ are global. \\
+Local-search violation floor as a signal &
+Dead end: the floor is an artefact of the search, positive where verified witnesses exist. \\
+\end{longtable}
+
+The common conclusion of these notes is that counting of bounded configurations, bounded local lemmas, linear and
+semidefinite relaxations with coefficients polynomial in~$q$, and polynomial reformulations through the Rédei
+polynomial all stop at the same point: none of them uses the primality of $p$ in a way that distinguishes $p$ from
+$3^r$.
+
+\subsection{Upper-bound data for larger primes}\label{sec:erdos-upper}
+
+We recall the label [program-verified witness] of Section~\ref{sec:intro-kinds}, used mainly in this section.
+
+\begin{description}[leftmargin=0pt,style=nextline]
+\item[{[program-verified witness]}] An explicit point set, stored in the repository with its sha256 hash, for which
+  at least two independently written programs (one enumerating every line of the plane, one counting pairs of points)
+  report that every line meets the set in at least one and at most $C$ points. The bound $c\le C$ follows directly.
+\end{description}
+
+All sets of Table~\ref{tab:witnesses} were found by searches restricted to unions of orbits of subgroups of
+$\PGL(3,p)$ (Singer subgroups with the Frobenius, split tori and their monomial extensions, and a few further groups,
+such as a subgroup isomorphic to $\mathrm{PSL}(2,7)$), run with time limits.
+Each was checked by the programs of the repository (the cap-$5$ set of $\PG(2,41)$ is
+\path{notes/research/2026-12-11_sweep_p41_151/witnesses/p41_K5.txt}), and for this section once more by a further independently
+written line-enumeration program, which reproduced the line-count histograms recorded in the notes. The searches
+that found nothing are \emph{not} evidence of non-existence: they are non-exhaustive (time limits, local search, and
+restriction to group-invariant sets), and their unsatisfiable answers carry no proof certificate. For these bounds:
+we did not find this in the literature we could read; the tables of Illés and Pisinger~\cite{IP01} were not available to us,
+and the comparison with them has not been made.
+
+\begin{longtable}{rrrp{8.4cm}}
+\caption{Upper bounds $c(\PG(2,p))\le C$ from program-verified witnesses (point sets in the subdirectories of
+\texttt{notes/research/} of~\cite{repo}, with \texttt{SHA256SUMS} files).}\label{tab:witnesses}\\
+\toprule
+$p$ & $C$ & $|S|$ & structure of the witness \\
+\midrule
+\endfirsthead
+\toprule
+$p$ & $C$ & $|S|$ & structure of the witness \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$41$ & $5$ & $99$ & stabiliser $(\mu_4\times\mu_4)\rtimes C_3$ of order $48$ (monomial); line histogram
+  $t_1,\dots,t_5=672,387,256,96,312$ \\
+$43$ & $5$ & $101$ & invariant under a group isomorphic to $\mathrm{PSL}(2,7)$; line histogram
+  $t_1,\dots,t_5=812,360,252,189,280$ \\
+$109$ & $7$ & $399$ & invariant under a Singer subgroup of order $21$ with the Frobenius \\
+$197$ & $7$ & $787$ & invariant under a split torus; the largest prime with a cap-$7$ witness in our data \\
+$199$--$397$ & $8$ & $777$--$1587$ & $27$ of the $33$ primes in this range: 199, 211, 223, 227, 229, 233, 239, 241, 251,
+  257, 263, 269, 271, 277, 281, 283, 293, 307, 311, 313, 317, 331, 337, 347, 353, 359, 397 ($34$ witnesses); none
+  found at 349, 367, 373, 379, 383, 389 \\
+$461$ & $8$ & $1713$ & one regular orbit of the Singer subgroup of order $571$ extended by the Frobenius
+  ($461^2+461+1=373\cdot571$) \\
+$401$ & $9$ & $1603$ & monomial ($\mu_4$) construction \\
+$499$ & $9$ & $1962$ & two orbits of the Singer subgroup of order $327$ with the Frobenius \\
+$631$ & $9$ & $2763$ & one orbit of the Singer subgroup of order $921$ with the Frobenius \\
+$677$ & $9$ & $2707$ & monomial ($\mu_4$) construction \\
+$733$ & $9$ & $2931$ & monomial ($\mu_4$) construction \\
+$797$ & $9$ & $3187$ & monomial ($\mu_4$) construction \\
+$1229$ & $9$ & $4915$ & monomial ($\mu_4$) construction \\
+\end{longtable}
+
+Cap-$7$ witnesses exist in our data at further primes between $59$ and $191$. For comparison, the best sets of
+Béres and Illés~\cite{BI93} have cap $7$ for $29\le q\le47$ and cap $8$ for $53\le q\le89$ (Section~\ref{sec:intro-known}).
+All entries of Table~\ref{tab:witnesses} are [program-verified witness].
+
+Cap-$5$ sets are also stored for $p=23$ ($55$ points), $29$ ($78$), $31$ ($77$) and $37$ ($84$) [checked by one
+program]: \path{paper/pg13/checks/check_cap5_witnesses.py} counts the points of each set on all lines of $\PG(2,p)$ and
+finds every count between $1$ and $5$, with line spectra $(t_1,\dots,t_5)=(219,120,61,87,66)$, $(273,208,91,117,182)$,
+$(384,168,192,77,172)$ and $(609,308,210,63,217)$; the output, with the files and their sha256 values, is
+\path{paper/pg13/checks/check_cap5_witnesses_out.txt}. Together with Table~\ref{tab:witnesses} and
+Proposition~\ref{prop:cap5-1719} this gives a cap-$5$ set for every prime $17\le p\le43$.
+
+\paragraph{A first-moment heuristic.}
+\emph{[estimate]} A first-moment model (the expected number of cap-$C$ blocking sets of a random point set of the
+right size, conditioned on the two moment identities) has thresholds $p_C=11,31,79,181,373,727,1361$ for
+$C=4,\dots,10$, above which the expected number is below~$1$. An affine fit of these thresholds for $C=4,\dots,7$
+gives $c\approx1.07\ln p+1.4$, summarised in our notes as ``$c\sim1.05\ln p$''. The model is not calibrated in either
+direction: Table~\ref{tab:witnesses} beats its thresholds at $C=5$ ($43>31$), $C=7$ ($197>181$), $C=8$ ($461>373$)
+and $C=9$ ($1229>727$), the slopes between consecutive thresholds rise from about $0.97$ to $1.60$, and on the data
+$29\le p\le197$ a logarithmic fit and a curve levelling off at $7.5$--$8$ cannot be told apart. The agreement of the
+threshold $p_4=11$ with Theorem~\ref{thm:main} carries no weight. We state no conjecture.
+
+\paragraph{The family barrier for split tori.}
+Every witness of Table~\ref{tab:witnesses} comes from a fixed recipe (a group and a few orbits), and in our notes
+every such recipe thins out as $p$ grows. For one family this can be proved, and we give the elementary part. Let
+$2\le r\le p-2$ and $K_r=\{\mathrm{diag}(t,t^r,1):t\in\F_p^*\}\le\PGL(3,p)$, acting on points by
+$(x:y:z)\mapsto(tx:t^ry:z)$. Call $V=\{(1:0:0),(0:1:0),(0:0:1)\}$ the vertices of the coordinate triangle.
+
+\begin{proposition}[Pencil lemma for $K_r$]\label{prop:Krpencil}
+\emph{[proof in the paper]}
+Let $S$ be a $K_r$-invariant cap-$C$ blocking set of $\PG(2,p)$ with $C<(p-1)/r$. Then
+$S=(S\cap V)\cup\bigcup_{c\in T}\Gamma_c$ with $T\subseteq\F_p^*$, where $\Gamma_c=\{(u:cu^r:1):u\in\F_p^*\}$, and
+$|T|\le C$.
+\end{proposition}
+
+\begin{proof}
+\emph{Points on the sides.} On the side $y=0$, a point $(x:0:z)$ with $xz\neq0$ has orbit $\{(tx:0:z)\}$ of size $p-1$.
+On the side $x=0$, a point $(0:y:z)$ with $yz\ne0$ has orbit $\{(0:t^ry:z)\}$ of size $|\{t^r\}|=(p-1)/\gcd(r,p-1)\ge
+(p-1)/r$. On the side $z=0$, $(x:y:0)$ with $xy\ne0$ maps to $(tx:t^ry:0)=(x:t^{r-1}y:0)$, an orbit of size
+$(p-1)/\gcd(r-1,p-1)\ge(p-1)/(r-1)$. Each orbit lies on its side, so if $S$ contained a non-vertex point of a side,
+that side would meet $S$ in at least $(p-1)/r>C$ points, which is impossible. \emph{Points off the triangle.} A point
+$(x:y:1)$ with $xy\ne0$ has orbit $\{(tx:t^ry:1):t\in\F_p^*\}$; with $u=tx$ this is $\{(u:cu^r:1):u\neq0\}=\Gamma_c$ for
+$c=y/x^r$, and distinct $c$ give disjoint orbits. So $S$ has the stated form. \emph{The pencil.} Fix $x_0\in\F_p^*$ and
+the line $\ell:\ x=x_0z$, which passes through $(0:1:0)$ but not through $(1:0:0)$ or $(0:0:1)$. Its affine points
+are $(x_0:y:1)$, and it meets $\Gamma_c$ exactly in $(x_0:cx_0^r:1)$. Hence $|S\cap\ell|=|T|+[(0:1:0)\in S]\le C$,
+and $|T|\le C$.
+\end{proof}
+
+So a $K_r$-invariant set with cap $C$ is a union of at most $C$ curve orbits plus vertices. Our notes then show, by a
+sieve over the Galois closure of the covers $cw\,u^r=u+1$ of the $w$-line, $c\in T$ (Galois group $S_r^{|T|}$) and the Hasse--Weil bound,
+that for $|T|$ bounded some line misses $S$ once $p$ is large, so that the cap of $K_r$-invariant blocking sets tends
+to infinity for $r=o(\log p)$, with an explicit but useless constant (beating cap $8$ only for
+$p\gtrsim1.7\cdot10^{24}$). For fixed $r$ this is known in substance from Asgarli, Ghioca and Yip~\cite{AGY}
+(Theorems~1.3 and~3.1: a bounded number of curves of bounded degree does not block for large $q$) [cited]. We do not
+re-prove the sieve here. The corresponding statements for Singer subgroups of order comparable with $p$ are not
+proved: they would need cancellation in sums of Jacobi sums that we cannot supply. The exhaustive searches in the
+$K_3$ family [exhaustive search, one program per family, cross-checked on the overlap with a second solver] find no
+cap-$8$ set at any prime $401\le p\le997$ and no cap-$7$ set at any prime $151\le p\le997$; this concerns the family
+only.
+
+\subsection{Non-Desarguesian planes}\label{sec:erdos-nondes}
+
+Problem~\#1159 concerns all planes. For the generalised twisted field planes $\mathrm{GTF}(27)$ and $\mathrm{GTF}(243)$
+(spreads $\{(x,x\circ m)\}\cup\{x=0\}$ with $x\circ y=xy-c\,x^3y^9$, built and checked against the plane axioms by
+programs of the repository) the construction of Bruen and Fisher with two additive graphs and one point gives cap-$4$
+blocking sets of $54$ and $486$ points [program-verified witness]; with Proposition~\ref{prop:quad}, $c=4$ for both
+planes. For the Hall plane of order~$16$ only cap-$5$ sets were found, so $c(\mathrm{Hall}(16))\in\{4,5\}$: $45$
+group-invariant cap-$4$ models are unsatisfiable [DRAT-verified solver run, group-invariant sets only], and the
+search without symmetry gave no verdict. For the Hall plane of order~$25$ a $64$-point cap-$5$ set was found [checked by one program], so $c(\mathrm{Hall}(25))\in\{4,5\}$. The non-Desarguesian
+planes of order~$9$ have $c=4$~\cite{quantavane} [cited]. All lower bounds known to us for non-Desarguesian planes are
+the moment bound~$4$. These data are consistent with bounded $c$ in these families and prove nothing about the
+general question.
+
+\subsection{Conclusion}\label{sec:erdos-conclusion}
+
+Problem~\#1159 remains open. The value $c(\PG(2,13))=5$ shows that the moment bound is not sharp for every prime, but
+it is one finite value, obtained by refuting finitely many configurations in one plane. The barriers above, which are
+statements of our notes and not theorems of this paper except for
+Propositions~\ref{prop:specialisation}--\ref{prop:Krpencil}, indicate that a proof that $c(\PG(2,p))$ is unbounded
+would need a global arithmetic ingredient that uses the primality of~$p$, since every method in
+Section~\ref{sec:erdos-lower} that does not use it is capped by $c(\PG(2,3^r))=4$. A proof that $c$ is bounded would
+need constructions that do not thin out, and every recipe behind Table~\ref{tab:witnesses} does thin out. We do not
+know which answer is correct.

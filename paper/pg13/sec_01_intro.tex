@@ -1,0 +1,443 @@
+% sec_01_intro.tex -- Introduction
+% Fragment: \input from main.tex. Uses only amsmath, amssymb, amsthm, booktabs, longtable, hyperref, url.
+% The three \providecommand lines are harmless if main.tex already defines these macros.
+\providecommand{\PG}{\mathrm{PG}}
+\providecommand{\PGL}{\mathrm{PGL}}
+\providecommand{\F}{\mathbb{F}}
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The problem}\label{sec:intro-problem}
+
+A \emph{blocking set} of a projective plane is a set of points that meets every line. Following Erdős
+problem~\#1159~\cite{erdos1159} (the formal-conjectures file for it~\cite{fc} gives the
+references~\cite{Er81,ESS83}) we bound the intersections from above as well.
+
+\begin{definition}\label{def:capC}
+Let $\Pi$ be a finite projective plane and $C\ge1$ an integer. A point set $S$ of $\Pi$ is a
+\emph{cap-$C$ blocking set} if
+\[
+  1\ \le\ |S\cap\ell|\ \le\ C\qquad\text{for every line $\ell$ of $\Pi$.}
+\]
+We write $c(\Pi)$ for the least $C$ for which $\Pi$ has a cap-$C$ blocking set.
+\end{definition}
+
+The number $c(\Pi)$ is well defined: the set of all points of a plane of order $q$ meets every line in $q+1$ points,
+so $c(\Pi)\le q+1$. Two elementary facts are used throughout.
+
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Monotonicity under deletion.} If $S$ is a cap-$C$ blocking set and $S'\subseteq S$ is still a blocking
+  set, then $S'$ is a cap-$C$ blocking set, since $|S'\cap\ell|\le|S\cap\ell|$ for every line $\ell$. In particular,
+  if a cap-$C$ blocking set exists, an inclusion-minimal one exists (delete points as long as the set still blocks).
+  This is why the proof of the main theorem only has to exclude \emph{minimal} cap-$4$ blocking sets
+  (Section~\ref{sec:prelim}).
+\item \emph{Reformulation.} $c(\Pi)\ge C+1$ holds if and only if every blocking set of $\Pi$ meets some line in at
+  least $C+1$ points; this is the definition read contrapositively.
+\end{enumerate}
+
+Erdős problem~\#1159 asks whether $c(\Pi)$ is bounded by an absolute constant over all finite projective planes.
+It is open: this paper settles one finite case and does not decide the general question (Section~\ref{sec:erdos}
+summarises what we know about the general problem). As an upper bound, Erdős, Silverman and
+Stein~\cite{ESS83} gave a bound of order $\log q$ for planes of order $q$. A universal bound
+$\lceil e\ln q-\tfrac12\ln\ln q+64\rceil$, with a Lean formalisation, is stated in~\cite{heinz}
+[cited; not checked by us]. Constructions from unions of plane curves are in~\cite{AGY}, and constructions in
+translation planes (orders that are not prime) in~\cite{tp1337}.
+
+Two neighbouring problems should be kept apart from \#1159. The design version (Erdős problem~\#664) asks the same
+question for partial designs; it was answered negatively by Alon~\cite{Alon}, whose note also states a conjecture
+for random deletions (Conjecture~3.2 there). Nie~\cite{Nie} proved that for a uniformly random half $R$ of the points
+of $\PG(2,q)$, with high probability every transversal of the system $\{\ell\cap R\}$ meets some block in at least
+$\log n/(100\log\log n)$ points, where $n=q^2+q+1$, which settles the design version of~\cite{Er81} and the cap form of Alon's
+random-deletion conjecture at deletion probability $1/2$ [cited]. Neither result decides \#1159, which concerns full
+planes. Finally, the commentary to Problem~68 in Green's list~\cite{Gr68} suspects that for large primes $p$ no
+blocking set of $\PG(2,p)$ has $O(1)$ points on every line, that is, that $c(\PG(2,p))\to\infty$ [cited]. The
+research lead~\cite{plasmalead} reduces such a negative answer for large primes to a premise it does not prove:
+that a fixed fraction of every set of at least $(1-\varepsilon)p$ points of $\PG(2,p)$ meeting every line in at most
+$C$ points lies on a curve of degree bounded in terms of~$C$.
+
+\subsection{Known values, and why \texorpdfstring{$\PG(2,13)$}{PG(2,13)}}\label{sec:intro-known}
+
+\paragraph{The lower bound $c\ge4$.} Let $\Pi$ have order $q$ and let $S$ be a cap-$C$ blocking set with $|S|=s$.
+The two standard equations $\sum_i i\,t_i=(q+1)s$ and $\sum_i i(i-1)\,t_i=s(s-1)$ (Lemma~\ref{lem:std}), together with
+$\sum_i(i-1)(C-i)\,t_i\ge0$ (every line has $1\le i\le C$), give the quadratic inequality
+\[
+  s^2-\bigl(C(q+1)+1\bigr)s+C(q^2+q+1)\ \le\ 0
+\]
+of Proposition~\ref{prop:quad} [proof in the paper]. For $C=2$ its discriminant is $-4q^2+4q+1<0$ for all
+$q\ge2$, and for $C=3$ it is $-3q^2+12q+4<0$ for all $q\ge5$. Hence
+\[
+  c(\Pi)\ge3\ \text{ for every plane of order }q\ge2,\qquad c(\Pi)\ge4\ \text{ for every plane of order }q\ge5
+\]
+(Bruen--Fisher~\cite{BF74}, Theorem~6(iv), for the second statement). At $q=13$ and $C=4$ the inequality reads
+$s^2-57s+732\le0$, i.e.\ $20\le s\le37$ (the roots are $(57\pm\sqrt{321})/2$). These are the
+only linear relations among $t_0,\dots,t_{q+1}$ that hold for every set of $s$ points, and they give $c\ge4$ and nothing more
+(Section~\ref{sec:erdos}). Every lower bound $c\ge5$ therefore needs information that is not captured by the line
+spectrum alone.
+
+\paragraph{Small orders.} For $q\le4$ the value $3$ is attained, and for $q=9$ the value $4$; we give the short
+arguments because they are used to read the table below.
+
+\begin{lemma}[Baer subplanes]\label{lem:baer-intro}
+Let $q=r^2$ be a square and let $B$ be the set of points of $\PG(2,q)$ that have a representative in $\F_r^3$ (a Baer
+subplane). Every line of $\PG(2,q)$ meets $B$ in $1$ or $r+1$ points. In particular $B$ is a cap-$(r+1)$ blocking set.
+\end{lemma}
+
+\begin{proof}[Proof {\rm[proof in the paper]}]
+Let $\sigma$ be the Frobenius map $x\mapsto x^r$ of $\F_q$, applied coordinatewise to points and to line
+coordinates; it is a collineation of $\PG(2,q)$ of order $2$. A point $P$ is fixed by $\sigma$ if and only if
+$P\in B$: if $P$ is fixed, normalise its first non-zero coordinate to $1$; then $\sigma(P)=P$ holds for that
+normalised vector itself, so every coordinate satisfies $x^r=x$, i.e.\ lies in $\F_r$; the converse is clear. The
+same statement holds for lines. Let $\ell$ be a line. If $\sigma(\ell)=\ell$, then $\ell$ has coordinates in
+$\F_r$, so it is a line of the plane $\PG(2,r)$ formed by $B$ and contains exactly $r+1$ points of $B$. If
+$\sigma(\ell)\ne\ell$, then $\ell\cap\sigma(\ell)$ is a single point $P$, and $\sigma(P)\in\sigma(\ell)\cap
+\sigma^2(\ell)=\sigma(\ell)\cap\ell=\{P\}$, so $P\in B$. On the other hand $\ell$ contains at most one point of $B$:
+two points of $B$ span a line whose coordinates (the cross product of their representatives) lie in $\F_r$, and
+that line is $\sigma$-invariant. Hence $|\ell\cap B|=1$.
+\end{proof}
+
+\begin{proposition}\label{prop:smallq-intro}
+$c(\PG(2,2))=c(\PG(2,3))=c(\PG(2,4))=3$ and $c(\PG(2,9))=4$.
+\end{proposition}
+
+\begin{proof}[Proof {\rm[proof in the paper, using Proposition~\ref{prop:quad}]}]
+The lower bounds $c\ge3$ (all $q$) and $c\ge4$ ($q=9$) are the moment bound above. Upper bounds:
+\emph{$q=2$.} A line $\ell_0$ meets itself in $3$ points and every other line in $1$ point.
+\emph{$q=4$ and $q=9$.} Lemma~\ref{lem:baer-intro} with $r=2$ and $r=3$ gives caps $3$ and $4$.
+\emph{$q=3$.} Let $E_1=(1,0,0)$, $E_2=(0,1,0)$, $E_3=(0,0,1)$ and $F_1=(0,1,2)$, $F_2=(1,0,2)$, $F_3=(1,2,0)$; so
+$F_i$ lies on the side $E_jE_k$ ($\{i,j,k\}=\{1,2,3\}$) of the triangle (this is the projective triangle of
+$\PG(2,3)$). Put $S=\{E_1,E_2,E_3,F_1,F_2,F_3\}$. The three sides are $3$-secants, and $F_1,F_2,F_3$ are collinear
+(the determinant of their coordinate vectors is $0\cdot(0-4)-1\cdot(0-2)+2\cdot(2-0)=6\equiv0$). These four
+$3$-secants contain $4\cdot3=12$ of the $\binom62=15$ pairs of points of $S$; the remaining three pairs are
+$\{E_i,F_i\}$. The line $E_iF_i$ contains no third point $X$ of $S$, since the pair $\{E_i,X\}$ already lies on a
+side, and two points span one line. So the lines $E_iF_i$ are three distinct $2$-secants, and no line meets $S$ in
+$4$ or more points (it would contain at least $6$ pairs outside the four $3$-secants, and only $3$ exist). With
+$t_3=4$, $t_2=3$, the equation $\sum_ii\,t_i=4s=24$ gives $t_1=24-12-6=6$, and $t_0=13-4-3-6=0$. So $S$ is a cap-$3$
+blocking set.
+\end{proof}
+
+For $q=3$ we also enumerated all $2^{13}$ subsets of $\PG(2,3)$ [exhaustive search]: the minimum cap is $3$
+(program \path{notes/research/2026-12-12_wave26_crossdomain/scripts/w26_checks.py} of~\cite{repo}), and a second
+enumeration counts exactly $468$ blocking sets of cap at most $3$, the projective triangle among them. The proof
+above does not need this search. Earlier summaries of the literature,
+including our own notes, stated ``$c(\PG(2,3^r))=4$'' without the restriction $r\ge2$; Proposition~\ref{prop:smallq-intro}
+shows that $q=3$ is an exception. For $r\ge2$ the construction of Bruen and Fisher~\cite{BF74} (Theorem~12) gives a
+cap-$4$ blocking set of $\PG(2,3^r)$, so $c(\PG(2,3^r))=4$ for $r\ge2$ [cited, with the lower bound of
+Proposition~\ref{prop:quad}], and $c(\PG(2,3))=3$ is the only exception in characteristic~$3$.
+
+\paragraph{Bounded values in fixed characteristic.} In every fixed characteristic $c$ is bounded:
+Bruen--Fisher~\cite{BF74}, Theorem~12 ($q=3^r$); Boros~\cite{Bo88} (a blocking set of $\PG(2,p^r)$ with $2p^r$ points, at most $p+1$ on every line, $p$
+odd); Illés--Szőnyi--Wettl~\cite{ISW91} ($q=2^r$, cap $5$ or $6$), the last two as reported in~\cite{BI93} and in
+Szőnyi's survey~\cite{Sz92s} [cited]. For primes $p$, Abbott and Liu~\cite{AL85} give a blocking set of $\PG(2,p)$
+with fewer than $2h(p)+3$ points on every line, where $h(p)$ is the length of the longest run of consecutive
+quadratic non-residues modulo $p$ (a union of parabolas; as reported in~\cite{BI93}); Szőnyi~\cite{Sz92} builds
+minimal blocking sets from unions of conics; and a bounded number of curves of bounded degree does not block once
+$q$ is large (Ughi~\cite{Ug88}, and~\cite{AGY}) [all cited]. The open part of the problem is therefore large
+characteristic, and in particular large primes.
+
+\paragraph{The table of values.} Table~\ref{tab:known} lists the values of $c(\PG(2,q))$ for the orders we could
+find, with the source of the upper bound. All lower bounds below $5$ are the moment bound. ``$\{4,5\}$'' means that a
+cap-$5$ set is known and the existence of a cap-$4$ set is undecided. The journal version of Illés and
+Pisinger~\cite{IP01} was not available to us; its tables may contain sets that we do not know, and no comparison
+with it is made here.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{llp{10.4cm}}
+\toprule
+$q$ & $c(\PG(2,q))$ & upper bound: source \\
+\midrule
+$2$ & $3$ & a line (Proposition~\ref{prop:smallq-intro}); \cite{pw}, \cite{quantavane} \\
+$3$ & $3$ & projective triangle (Proposition~\ref{prop:smallq-intro}); \cite{pw}, \cite{quantavane} \\
+$4$ & $3$ & Baer subplane (Lemma~\ref{lem:baer-intro}); \cite{pw}, \cite{quantavane} \\
+$5$ & $4$ & \cite{pw}, \cite{plasma}, \cite{quantavane} \\
+$7$ & $4$ & \cite{IP97}, \cite{pw}, \cite{plasma}, \cite{quantavane} \\
+$8$ & $4$ & \cite{BI93} ($18$ points, Table~2), \cite{IP97}, \cite{quantavane} \\
+$9$ & $4$ & Baer subplane (Lemma~\ref{lem:baer-intro}); \cite{BF74}, \cite{IP97}, \cite{quantavane} \\
+$11$ & $4$ & Klein's $(21_4)$ configuration~\cite{Klein1879}; \cite{IP97}, \cite{pw}, \cite{plasma}, \cite{quantavane} \\
+$13$ & $\mathbf{5}$ & Theorem~\ref{thm:main}; earlier cap-$5$ sets: \cite{BI93} ($30$ points), \cite{IP97} ($24$ points),
+      \cite{BBW03} ($21$ points) \\
+$16$ & $4$ & \cite{quantavane} \\
+$17,\ 19$ & $\{4,5\}$ & \cite{IP97} (as recorded in~\cite{pw}); our sets of $44$ and $50$ points (Section~\ref{sec:related}) \\
+$23,\ 29,\ 31,\ 37$ & $\{4,5\}$ & $23$, $29$ also reported in~\cite{plasma}; our stored sets of $55$, $78$, $77$, $84$ points (Section~\ref{sec:erdos-upper}) \\
+$41,\ 43$ & $\{4,5\}$ & our sets of $99$ and $101$ points (Table~\ref{tab:witnesses}) \\
+$3^r$, $r\ge2$ & $4$ & Bruen--Fisher~\cite{BF74}, Theorem~12 \\
+\bottomrule
+\end{tabular}
+\caption{Values of $c(\PG(2,q))$ that we found recorded, and the value proved here for $q=13$. Lower bounds: $c\ge3$
+for all $q$, $c\ge4$ for $q\ge5$ (Proposition~\ref{prop:quad}); for $q=13$, Theorem~\ref{thm:main}. The journal
+version~\cite{IP01} of~\cite{IP97} was not available to us.}
+\label{tab:known}
+\end{table}
+
+For $q=11$ the cap-$4$ set is Klein's $(21_4)$ configuration~\cite{Klein1879}. Illés and Pisinger~\cite{IP97} found
+a $21$-point cap-$4$ set of $\PG(2,11)$ (the best set of~\cite{BI93} for $q=11$ has cap $5$); its identification
+with Klein's configuration, whose stabiliser is $\mathrm{PSL}(2,7)$ of order $168$, is due to~\cite{pw}, who report
+that they did not find it in print. For the three non-Desarguesian planes of order $9$ (Moorhouse's list~\cite{Moor}
+has four planes of order $9$) the value $c=4$ is computed in~\cite{quantavane} [cited].
+
+\paragraph{Why $\PG(2,13)$.} The prime powers below $13$ are $2,3,4,5,7,8,9,11$, and Table~\ref{tab:known} gives
+$c\le4$ for all of them. Theorem~\ref{thm:main} gives $c(\PG(2,13))=5$. Hence:
+
+\begin{quote}
+\emph{$\PG(2,13)$ is the smallest Desarguesian projective plane with $c>4$; in particular $13$ is the smallest prime
+$p$ with $c(\PG(2,p))>4$.}
+\end{quote}
+
+Among all projective planes of order below $13$ the statement is about the Desarguesian ones: there are no planes of
+order $6$ (Bruck--Ryser) or $10$ (Lam, Thiel and Swiercz; the non-existence was re-derived by SAT solving
+in~\cite{Bright}), every plane of order $2,3,4,5,7,8$ is Desarguesian, the non-Desarguesian planes of order $9$
+have $c=4$ by~\cite{quantavane}, and whether non-Desarguesian planes of order $11$, or any plane of order $12$, exist
+is open. Before this work the value at $q=13$ was undecided, with $c(\PG(2,13))\in\{4,5\}$. For every prime $p$
+with $17\le p\le43$ a cap-$5$ set is known (Table~\ref{tab:known}, Table~\ref{tab:witnesses}), so
+$c(\PG(2,p))\in\{4,5\}$; for no prime $p\ge17$ is the value known (Sections~\ref{sec:related}
+and~\ref{sec:erdos}). The comparison with the tables of~\cite{IP01} is not made, since that paper was not available
+to us.
+
+\paragraph{Earlier computational work.} The earliest computational study we know of is that of Béres and
+Illés~\cite{BI93} (1993): an integer linear programming formulation and a greedy delete-and-extend heuristic, run
+for all primes $7\le q\le89$ and for $q=8,9,16$. Their best sets have cap $4$ for $q=8$, cap $5$ for $q=11,13$, cap
+$6$ for $q=16,17,19,23$, cap $7$ for $29\le q\le47$ and cap $8$ for $53\le q\le89$. Illés and Pisinger~\cite{IP97}
+improved several of these by heuristic search, among them a $24$-point cap-$5$ set of $\PG(2,13)$ and a $21$-point
+cap-$4$ set of $\PG(2,11)$; their journal paper~\cite{IP01} (J.\ Heuristics~7 (2001), 59--76) was not available to
+us, and its tables were not read. More recently several independent computational projects studied the problem,
+and we build on and credit them; none of their text or code is reproduced here:
+the cube-and-conquer campaign on $q=13$ of the \texttt{erdosproblemaday-verification} repository~\cite{pw} (six
+cubes, three unsatisfiable by a size floor and three without a verdict at a $6$-hour solver limit; orbit-union
+models for many subgroups of $\PGL(3,13)$; the analogous cubes for the minimum size of a cap-$4$ set at $q=11$);
+the CNF and orbit encodings and the exact small values of~\cite{quantavane}; the Lean proof of~\cite{dvgyl} that no
+blocking set of $\PG(2,13)$ invariant under a fixed-point-free Singer subgroup of order $3$ is a cap-$4$ set; the
+bounds collected by~\cite{plasma} and the research lead~\cite{plasmalead}; and the SAT and pseudo-Boolean trials
+of~\cite{gacha}, which ended without verdicts (that repository also contains an argument excluding $|S|\in\{36,37\}$
+at $q=13$, which we do not use). The classification of Blokhuis, Brouwer and Wilbrink~\cite{BBW03} of small minimal
+blocking sets of $\PG(2,p)$ for $p<41$ contains a sporadic $21$-point blocking set of $\PG(2,13)$; it has cap $5$.
+Our proof uses neither that classification nor Blokhuis' lower bound on the size of non-trivial blocking
+sets~\cite{Blo94}.
+
+\subsection{Main result}\label{sec:intro-main}
+
+\begin{theorem}[computer-assisted: proof in the paper $+$ exact certificate $+$ DRAT-verified solver run $+$
+LRAT-verified search $+$ exhaustive search]\label{thm:main}
+Every set of points of $\PG(2,13)$ that meets every line in at least one point meets some line in at least five
+points. Moreover, $\PG(2,13)$ has a set of $29$ points meeting every line in at least one and at most five points
+(Theorem~\ref{thm:upper}). Hence
+\[
+  c(\PG(2,13))=5 .
+\]
+\end{theorem}
+
+Equivalently: no blocking set of $\PG(2,13)$ has all its line intersections in $\{1,2,3,4\}$. By fact~(i) of
+Section~\ref{sec:intro-problem} it suffices to show that no \emph{minimal} blocking set of $\PG(2,13)$ is a cap-$4$
+set; this is how the theorem is proved. The upper bound is a finite check of the $183$ lines against one explicit
+$29$-point set, printed in full in Section~\ref{sec:main}; its line spectrum is
+$(t_1,\dots,t_5)=(71,54,24,15,19)$. The proof of Theorem~\ref{thm:main} is assembled in Section~\ref{sec:main}, and
+Section~\ref{sec:verification} lists, step by step, how each part is established.
+
+No step of the proof is a solver verdict without a certificate, an estimate, or a result cited without proof: the
+one published bound that enters (the Blokhuis--Brouwer bound on tangents, used in three places in
+Section~\ref{sec:cases} and through the admitted point types of Theorem~\ref{thm:poly}) is reproved as part (P1) of
+Lemma~\ref{lem:P}. Two ingredients rest on enumeration programs without a proof certificate: the orbit list of the
+$1{,}711$ frames of Lemma~\ref{lem:t3frame} (computed by \path{enum3.py}; its completeness was recomputed by a
+second, separately written program, \path{paper/pg13/checks/orbit_check.py}), and the sub-case $6$-$27$ with
+$t_4=40$, an exhaustive search by three independently written programs (Section~\ref{sec:cases}).
+
+\subsection{Kinds of proof}\label{sec:intro-kinds}
+
+Every statement in this paper carries, in brackets after its name, exactly one of the following labels, or a
+combination of them joined by ``$+$'' when the statement has several ingredients. We state for each label what has
+to be trusted.
+
+\begin{description}[leftmargin=0pt,style=nextline]
+\item[{[proof in the paper]}] The statement is proved in the text, completely. Nothing beyond the written argument
+  is needed. Programs may have been used to test such a statement; tests are reported as tests and are never part of
+  the proof.
+\item[{[exact certificate]}] The statement follows from a finite object (a rational Farkas certificate of a linear
+  system, or a level-two certificate of a branch-and-bound over integer vectors, Section~\ref{sec:counting}) stored
+  in the repository~\cite{repo} with its sha256 hash, together with a written proof that such a certificate implies
+  the statement. (The largest level-two certificates of route A are not stored as files; they are recorded by hash
+  and regeneration command, and were generated and verified twice with equal hashes,
+  \S\ref{ssec:ver-limits}, item~(4).) The certificate is re-checked by a verifier written in Python with the standard library only, in
+  exact rational arithmetic; for the level-one certificates a second, independently written checker gives the same
+  result. To be trusted: the verifier and the written soundness argument.
+\item[{[DRAT-verified solver run]}] A SAT solver reported the CNF formula unsatisfiable and wrote a DRAT proof, and
+  the proof checker \texttt{drat-trim} printed \texttt{s VERIFIED} for that proof and that formula. The CNF is
+  produced by a generator in the repository and its sha256 hash is logged with the verdict; at acceptance the CNF is
+  rebuilt from the generator and its hash is compared (the cases where acceptance binds the CNFs in a weaker way are
+  listed in Section~\ref{sec:verification}). To be trusted: \texttt{drat-trim}, the generator, and the written
+  argument that unsatisfiability of the formula excludes the configurations it encodes (Section~\ref{sec:encodings}).
+\item[{[LRAT-verified search]}] A special-purpose exact-cover search program (untrusted) streamed an LRAT refutation
+  of the CNF, and \emph{two} independent LRAT checkers both accepted it: \texttt{lrat-check-strict} (the
+  \texttt{lrat-check} program of the \texttt{drat-trim} distribution, at a pinned commit, with a patch that requires
+  every lemma to be derivable by reverse unit propagation along its hints) and \texttt{lrat-trim}. The CNF is
+  rebuilt and its hash compared at acceptance. To be trusted: either of the two checkers, the CNF generator, and the
+  written soundness argument (Section~\ref{sec:encodings}).
+\item[{[exhaustive search]}] A deterministic program enumerated all candidates of a finite search space and found no
+  solution, without producing a proof certificate. We always state how many independently written programs agree.
+  To be trusted: the programs and the written reduction to the search space.
+\item[{[solver verdict]}] A solver reported unsatisfiable (or found nothing) without a checked certificate. Such
+  results are reported only as supporting information and never enter the proof of Theorem~\ref{thm:main}.
+\item[{[estimate]}] A heuristic or numerical estimate (running times, cost of a re-check, first-moment counts). Never
+  used in a proof.
+\item[{[cited]}] A published or publicly posted result that we quote without re-proving it. Where we have not checked
+  it, we say so.
+\item[{[program-verified witness]}] An explicit point set, stored in~\cite{repo}, whose line intersections were
+  counted by two separately written programs (Section~\ref{sec:erdos}). [checked by one program] is used when only
+  one program counted them.
+\item[{[not used]}] Added to a label when the statement is reported for information and enters no proof of this
+  paper.
+\end{description}
+
+A \emph{computer-assisted} statement is one whose label contains at least one of the four computational kinds
+(exact certificate, DRAT-verified solver run, LRAT-verified search, exhaustive search). A satisfiable answer is
+always checked by giving the point set and verifying every line directly (Theorem~\ref{thm:upper}).
+
+\subsection{Structure of the proof}\label{sec:intro-roadmap}
+
+Let $S$ be a minimal cap-$4$ blocking set of $\PG(2,13)$, $s=|S|$, $t_i$ the number of $i$-secants and, for a
+point $P$, $v_i(P)$ the number of $i$-secants through $P$. The \emph{case} of $S$ is the pair $(k,s)$ with
+$k=\max_{P\in S}v_4(P)$ (Definition~\ref{def:case}); we write it $k$-$s$. The proof proceeds in four stages.
+
+\begin{enumerate}[label=\arabic*.]
+\item \emph{$37$ cases} (Section~\ref{sec:prelim}) [proof in the paper]. The moment bound gives $20\le s\le37$;
+  solving the standard equations for $t_1,t_2,t_3$ in terms of $t_4$, the condition $t_2\ge0$ gives $t_4\ge L(s)$;
+  with $4t_4\le ks$ and $1+3k\le s$ this gives $6\le k\le12$; together these leave $37$ admissible pairs $(k,s)$.
+\item \emph{$37\to26$} (Section~\ref{sec:counting}, Theorem~\ref{thm:count13}) [exact certificate $+$ proof in the
+  paper]. Linear equations obtained by counting pairs of lines through points of given types (Lemma~\ref{lem:pairs})
+  are infeasible, with rational Farkas certificates, in ten cases; the case $7$-$22$ is excluded by a proof by hand.
+  Hence $23\le s\le34$ and $26$ cases remain.
+\item \emph{$26\to24$} (Section~\ref{sec:polynomial}, Theorem~\ref{thm:poly}) [exact certificate $+$ proof in the
+  paper]. Two lemmas from the polynomial method, a pencil lemma (Lemma~\ref{lem:P}) and a discriminant bound on a
+  reduced Rédei polynomial (Lemma~\ref{lem:Delta}), add linear inequalities that exclude $6$-$23$ and $7$-$23$. The
+  remaining $24$ cases have $24\le s\le34$.
+\item \emph{The $24$ cases} (Section~\ref{sec:cases}), by three routes.
+\end{enumerate}
+
+\begin{description}[leftmargin=0pt,style=nextline]
+\item[Route A: counting with cube directions] (cases $6$-$24$, $6$-$25$ and part of $7$-$24$) [exact certificate $+$
+  proof in the paper $+$ DRAT-verified solver run]. Lemma~\ref{lem:T} (``cube directions'') and the triple-point
+  lemma (Lemma~\ref{lem:triple}) identify the points of a special type on a $2$- or $3$-secant with its cube
+  directions; Proposition~\ref{prop:tmax}(a) bounds their number by $2$, and with this bound, level-two certificates (Proposition~\ref{prop:l2kills} and Section~\ref{sec:cases}) leave no integer
+  solution. The bound ``at most two triple points on a $3$-secant'' used for $6$-$25$ comes from $1{,}711$ frames,
+  each refuted by a DRAT-verified solver run (Proposition~\ref{prop:tmax}(a)); at $s=24$ a second, independent set
+  of computations (the T4, T5 and T6 computations of Remark~\ref{rem:tmaxb}, not used in the proof) gives the
+  bound ``at most three'' by another route.
+\item[Route B: case-specific splits with DRAT-verified refutations] (cases $6$-$27$, $7$-$24$ with $t_4=39$,
+  $8$-$25$, $8$-$26$, $9$-$28$, $10$-$31$) [DRAT-verified solver run $+$ proof in the paper; one sub-case exhaustive
+  search]. Each case is split, by a split whose coverage is proved in the paper, into items whose CNF formulas are
+  all unsatisfiable with DRAT proofs checked by \texttt{drat-trim}: $3{,}346$ items ($6$-$27$, $t_4=39$),
+  $18{,}480$ items ($7$-$24$, $t_4=39$), $6{,}600$ items ($8$-$25$), $6{,}600$ items ($8$-$26$), $1{,}016{,}400$
+  leaves ($9$-$28$) and $435{,}600$ leaves ($10$-$31$). The sub-case $6$-$27$ with $t_4=40$ is reduced in the paper to
+  $7$ frames, divided into $56$ items; two programs each ran all $56$ items and a third, separately written program
+  ran its own division into $28$ items; none found a solution.
+\item[Route C: the all-$t_4$ exact-cover route] ($16$ cases: $7$-$25$, $7$-$26$, $7$-$27$, $7$-$28$, $8$-$27$,
+  $8$-$28$, $8$-$29$, $8$-$30$, $8$-$31$, $9$-$29$, $9$-$30$, $9$-$31$, $9$-$32$, $10$-$32$, $10$-$33$, $11$-$34$)
+  [LRAT-verified search $+$ exact certificate $+$ proof in the paper]. A point $P_0$ with $v_4(P_0)=k$ is put in a
+  normal form; its pencil, a parameter $t$ and a set $Z$ define an \emph{item}; type pruning
+  (Lemma~\ref{lem:typeprune}), the lex-leader lemma (Lemma~\ref{lem:lexleader}) and the drop rules
+  (Corollaries~\ref{cor:d1} and~\ref{cor:r11d}) reduce the list of items; and the direct CNF of each kept item is a
+  relaxation (Lemma~\ref{lem:direct}). All $575{,}148$ kept items are refuted by LRAT proofs accepted by both
+  checkers.
+\end{description}
+
+Table~\ref{tab:roadmap} summarises the reduction.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{p{2.9cm}p{2.0cm}p{5.0cm}p{4.0cm}}
+\toprule
+stage & cases left & tool & kind of proof \\
+\midrule
+moment bound, $t_4$ bound & $37$ & Prop.~\ref{prop:quad}, Lemma~\ref{lem:tsol}, Prop.~\ref{prop:cases37} & proof in the paper \\
+line-pair equations & $26$ & Thm.~\ref{thm:count13} ($10$ cases certified, $7$-$22$ by hand) & exact certificate $+$ proof \\
+polynomial method & $24$ & Thm.~\ref{thm:poly} ($6$-$23$, $7$-$23$) & exact certificate $+$ proof \\
+route A & $-2$ ($+$ part of $7$-$24$) & Lemmas~\ref{lem:T}, \ref{lem:triple}; Prop.~\ref{prop:tmax} & exact certificate $+$ DRAT $+$ proof \\
+route B & $-6$ & case splits & DRAT $+$ proof (one sub-case exhaustive) \\
+route C & $-16$ & all-$t_4$ split, exact cover & LRAT $+$ exact certificate $+$ proof \\
+\midrule
+total & $0$ & & \\
+\bottomrule
+\end{tabular}
+\caption{Roadmap of the proof that $\PG(2,13)$ has no cap-$4$ blocking set. Route A closes $6$-$24$ and $6$-$25$
+and, together with route B, the case $7$-$24$; so routes A, B and C close $2+6+16=24$ cases.}
+\label{tab:roadmap}
+\end{table}
+
+In numbers, the computational part of the proof consists of
+\begin{itemize}
+\item $575{,}148$ items refuted by LRAT proofs, each accepted by two independent checkers (route C);
+\item DRAT-verified refutations of $3{,}346+18{,}480+6{,}600+6{,}600$ items and of $1{,}016{,}400+435{,}600$ leaves
+  (route B), and of $1{,}711$ frames (route A, Proposition~\ref{prop:tmax}(a));
+\item the T4, T5 and T6 computations of Remark~\ref{rem:tmaxb} (a second route at $s=24$; not used);
+\item an exhaustive search of $7$ frames by three programs ($6$-$27$, $t_4=40$: $56$ items for each of two programs,
+  $28$ items for the third);
+\item the exact certificates of Sections~\ref{sec:counting} and~\ref{sec:polynomial} and of route A, each re-checked
+  by an exact verifier.
+\end{itemize}
+The written parts are Sections~\ref{sec:prelim}, \ref{sec:counting}, \ref{sec:polynomial} and~\ref{sec:encodings};
+they contain the soundness arguments that turn the computations into a proof. Section~\ref{sec:cases} gives the
+per-case data, Section~\ref{sec:main} assembles the proof, and Section~\ref{sec:verification} lists the trust base
+and the known limitations of the acceptance checks. Appendix~\ref{app:repro} gives tool versions, hashes and
+commands, and Appendix~\ref{app:cases} the full table of the $37$ cases.
+
+\subsection{Other results}\label{sec:intro-other}
+
+\paragraph{No symmetric cap-$4$ set.} Theorem~\ref{thm:sym} [DRAT-verified solver run $+$ proof in the paper]: every
+cap-$4$ blocking set of $\PG(2,13)$ would have trivial stabiliser in $\PGL(3,13)$. The proof treats the eight
+conjugacy classes of subgroups of prime order of $\PGL(3,13)$ by orbit CNF formulas. Theorem~\ref{thm:main} makes this
+statement vacuous, but its proof is independent of the case analysis, and none of the case refutations uses it
+(Section~\ref{sec:symmetry}).
+
+\paragraph{The minimum size at $q=11$.} Theorem~\ref{thm:q11} [exact certificate $+$ proof in the paper $+$
+DRAT-verified solver run]: the minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$, so Klein's
+configuration has the least possible size; it was known to lie in $\{19,20,21\}$~\cite{pw}.
+
+\paragraph{Quartic curves.} Theorem~\ref{thm:quartic} [exhaustive search, two programs $+$ proof in the paper]: for
+$q\in\{11,13,17,19\}$ no plane quartic curve over $\F_q$ without an $\F_q$-line component has a set of
+$\F_q$-points meeting every line in $1$ to $4$ points. This answers a question of Asgarli, Ghioca and Yip for
+$q=11,13,17$; we did not find this in the literature we could read.
+
+\paragraph{Larger primes.} Theorem~\ref{thm:count1719} [exact certificate]: a minimal cap-$4$ blocking set of
+$\PG(2,17)$ has $30$ to $43$ points, and one of $\PG(2,19)$ has $34$ to $47$ points. At $q=17$ and $q=19$ no cap-$4$
+blocking set is invariant under a collineation of prime order at least $5$ [DRAT-verified solver run]; the classes
+of order $2$ and $3$ are not decided, and $c(\PG(2,17))$, $c(\PG(2,19))$ remain in $\{4,5\}$
+(Section~\ref{sec:related}).
+
+\subsection{Credits and novelty}\label{sec:intro-credits}
+
+We state here what is taken from the literature and what we did not find there. We make no claim that any result is
+new; ``we did not find this in the literature we could read'' refers to the sources listed in our dated search log
+(\path{PRIOR_ART.md} in~\cite{repo}), which does not include the journal paper~\cite{IP01}.
+
+\begin{itemize}
+\item The standard equations and the moment bound are classical (Béres--Illés~\cite{BI93}, Bruen--Fisher~\cite{BF74};
+  see also~\cite{Hir}). The line-pair equations of Lemma~\ref{lem:pairs} are elementary double counting; their
+  systematic use with exact Farkas certificates, and the hand proof for the case $7$-$22$: we did not find this in the
+  literature we could read.
+\item Part (P1) of Lemma~\ref{lem:P} is the bound of Blokhuis and Brouwer~\cite{BB86}; we reprove it because (P2) and
+  (P3) come from the same polynomial. Parts (P2) and (P3) use the standard derivative device for lacunary polynomials
+  (Rédei; see~\cite{Blo02}); we did not find them stated in the literature we could read.
+\item In Lemma~\ref{lem:Delta}, step (i) is the reduced Rédei polynomial set-up of Szőnyi and Weiner~\cite{SzW19}: we
+  credit the identity $\prod(T-b+ma)=(T^p-T)G_m(T)$, with $G_m=\prod_c(T-c)^{x_{m,c}-1}$ (our $G(X,m)=Q_m$),
+  to~\cite{SzW19}, where $G$ is the usual reduced Rédei polynomial, and to the research lead~\cite{plasmalead}, which
+  writes it with multiplicities and gives its near-cube form $G_m=U_m^3V_m$ at cap~$4$. Steps (iii)--(v) are a
+  variant of the resultant lemma of Weiner and of Szőnyi--Weiner (\cite{We04}, Lemma~3.4; \cite{SzW19}, Result~2.1
+  and Remark~2.4) with $u=G$ and $v=G_X$, here by the discriminant and with squarefreeness over $\F_p(Y)$ in place of
+  a specialisation. Related results on multisets are in Adriaensen, Szőnyi and Weiner~\cite{ASW24}. Step (ii)
+  (squarefreeness of $G$) and the resulting inequalities for cap-$4$ sets: we did not find this in the literature we
+  could read.
+\item Lemma~\ref{lem:T} (cube directions), the triple-point lemma (Lemma~\ref{lem:triple}) with the root bound (RB),
+  and the power-sum lemma (Lemma~\ref{lem:powersum}) use Newton's identities in the spirit of Rédei's method; in the
+  form stated here we did not find them in the literature we could read.
+\item The SAT methodology (cube-and-conquer, symmetry breaking, DRAT proofs) follows practice established for
+  problems of this kind, for instance the SAT-based treatment of Lam's problem~\cite{Bright}; proof formats and
+  checkers are cited in Section~\ref{sec:encodings}. The exact-cover formulation with LRAT output, the normal forms,
+  the all-$t_4$ split and the drop rules are ours; we did not find them in the literature we could read.
+\item The computational projects~\cite{pw,quantavane,plasma,plasmalead,gacha,dvgyl} are credited in
+  Section~\ref{sec:intro-known} and at the places where their results are compared with ours; we reuse none of their
+  text or code. Point sets of other authors (the $24$-point set of~\cite{IP97}, the $21$-point set of~\cite{BBW03})
+  are cited and not printed.
+\end{itemize}
+
+Whether the tables of~\cite{IP01} contain sets or values that bear on $\PG(2,13)$ beyond those of the $1997$
+report~\cite{IP97}, we cannot say: the journal version was not available to us.
