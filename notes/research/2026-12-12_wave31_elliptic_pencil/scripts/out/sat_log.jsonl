@@ -1,0 +1,12 @@
+{"q": 9, "pencil": "random", "m": 3, "K": 4, "mode": "free", "seed": 1, "nvars": 48, "dhist": {"3": 5, "2": 4}, "status": "INFEASIBLE", "time": 9.3}
+{"q": 9, "pencil": "random", "m": 3, "K": 4, "mode": "off", "seed": 1, "nvars": 38, "dhist": {"3": 5, "2": 4}, "status": "INFEASIBLE", "time": 1.2}
+{"q": 27, "pencil": "random", "m": 3, "K": 4, "mode": "off", "seed": 1, "nvars": 370, "dhist": {"3": 13, "2": 10, "1": 4}, "status": "UNKNOWN", "time": 60.1}
+{"q": 31, "pencil": "hesse", "m": 3, "K": 5, "mode": "off", "seed": 1, "nvars": 225, "dhist": {"3": 28}, "status": "UNKNOWN", "time": 60.1}
+{"q": 31, "pencil": "hesse", "m": 3, "K": 5, "mode": "free", "seed": 1, "nvars": 561, "dhist": {"3": 28}, "status": "UNKNOWN", "time": 60.1}
+{"q": 31, "pencil": "hesse", "m": 3, "K": 6, "mode": "off", "seed": 1, "nvars": 225, "dhist": {"3": 28}, "status": "UNKNOWN", "time": 45.1}
+{"q": 31, "pencil": "hesse", "m": 3, "K": 7, "mode": "off", "seed": 1, "nvars": 225, "dhist": {"3": 28}, "status": "UNKNOWN", "time": 45.1}
+{"q": 31, "pencil": "hesse", "m": 3, "K": 8, "mode": "off", "seed": 1, "nvars": 225, "dhist": {"3": 28}, "status": "OPTIMAL", "time": 1.2, "size": 98, "loads": {"1": 153, "2": 249, "3": 235, "4": 160, "5": 99, "6": 50, "7": 31, "8": 16}, "active_members": 10, "points_on_singular_or_base": 5, "max_per_member": 24}
+{"q": 31, "pencil": "hesse", "m": 1, "K": 5, "mode": "free", "seed": 1, "nvars": 993, "dhist": {"1": 28}, "status": "UNKNOWN", "time": 45.1}
+{"q": 31, "pencil": "hesse", "m": 1, "K": 6, "mode": "free", "seed": 1, "nvars": 993, "dhist": {"1": 28}, "status": "UNKNOWN", "time": 45.1}
+{"q": 31, "pencil": "hesse", "m": 1, "K": 7, "mode": "free", "seed": 1, "nvars": 993, "dhist": {"1": 28}, "status": "OPTIMAL", "time": 42.2, "size": 99, "loads": {"1": 172, "2": 225, "3": 210, "4": 164, "5": 114, "6": 66, "7": 42}, "active_members": 20, "points_on_singular_or_base": 12, "max_per_member": 16}
+{"q": 37, "pencil": "hesse", "m": 3, "K": 6, "mode": "off", "seed": 1, "nvars": 339, "dhist": {"3": 34}, "status": "UNKNOWN", "time": 45.2}

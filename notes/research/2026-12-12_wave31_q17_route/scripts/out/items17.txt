@@ -1,0 +1,35 @@
+9-30	pencils=470	items=789600
+9-31	pencils=1570	items=2637600
+10-31	pencils=17	items=28560
+9-32	pencils=4174	items=7012320
+10-32	pencils=75	items=126000
+8-33	pencils=60869	items=102259920
+9-33	pencils=8804	items=14790720
+10-33	pencils=355	items=596400
+9-34	pencils=15554	items=26130720
+10-34	pencils=1015	items=1705200
+11-34	pencils=10	items=16800
+10-35	pencils=2463	items=4137840
+11-35	pencils=49	items=82320
+9-36	pencils=29024	items=48760320
+10-36	pencils=4536	items=7620480
+11-36	pencils=196	items=329280
+10-37	pencils=7147	items=12006960
+11-37	pencils=511	items=858480
+12-37	pencils=10	items=16800
+11-38	pencils=1078	items=1811040
+12-38	pencils=25	items=42000
+11-39	pencils=1750	items=2940000
+12-39	pencils=97	items=162960
+11-40	pencils=2366	items=3974880
+12-40	pencils=197	items=330960
+13-40	pencils=4	items=6720
+12-41	pencils=375	items=630000
+13-41	pencils=11	items=18480
+13-42	pencils=32	items=53760
+14-43	pencils=3	items=5040
+p=17 total items (before drop rules) = 239,882,160  (2.399e+08)
+
+real	0m0.326s
+user	0m0.100s
+sys	0m0.000s

@@ -1,0 +1,28 @@
+cap_q11_C4       q= 11 s=  21 C=4 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:21/21/21 r=3:21/21/21 r=11:21/21/21 r=1000003:21/21/21
+  random         q= 11 s=  21 C=5 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:21/21/21 r=3:21/21/21 r=11:21/21/21 r=1000003:21/21/21
+cap_q11_C5       q= 11 s=  27 C=5 no-tangent pts=  2 | rank A[.,S]/T1/T2: r=2:27/27/27 r=3:27/27/27 r=11:27/27/27 r=1000003:27/27/27
+  random         q= 11 s=  27 C=6 no-tangent pts= 11 | rank A[.,S]/T1/T2: r=2:27/27/27 r=3:27/27/27 r=11:27/27/27 r=1000003:27/27/27
+cap_q13_C5       q= 13 s=  32 C=5 no-tangent pts=  1 | rank A[.,S]/T1/T2: r=2:32/32/32 r=3:32/32/32 r=13:32/32/32 r=1000003:32/32/32
+  random         q= 13 s=  32 C=6 no-tangent pts=  8 | rank A[.,S]/T1/T2: r=2:32/32/32 r=3:32/32/32 r=13:32/32/32 r=1000003:32/32/32
+cap_q17_C5       q= 17 s=  45 C=5 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:45/45/45 r=3:45/45/45 r=17:45/45/45 r=1000003:45/45/45
+  random         q= 17 s=  45 C=7 no-tangent pts= 10 | rank A[.,S]/T1/T2: r=2:45/45/45 r=3:45/45/45 r=17:45/45/45 r=1000003:45/45/45
+cap_q19_C5       q= 19 s=  48 C=5 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:48/48/48 r=3:48/48/48 r=19:48/48/48 r=1000003:48/48/48
+  random         q= 19 s=  48 C=8 no-tangent pts=  9 | rank A[.,S]/T1/T2: r=2:48/48/48 r=3:48/48/48 r=19:48/48/48 r=1000003:48/48/48
+cap_q23_C6       q= 23 s=  63 C=6 no-tangent pts=  6 | rank A[.,S]/T1/T2: r=2:63/63/63 r=3:63/63/63 r=23:63/63/63 r=1000003:63/63/63
+  random         q= 23 s=  63 C=9 no-tangent pts= 11 | rank A[.,S]/T1/T2: r=2:63/63/63 r=3:63/63/63 r=23:63/63/63 r=1000003:63/63/63
+cap_q29_C6       q= 29 s=  84 C=6 no-tangent pts=  3 | rank A[.,S]/T1/T2: r=2:84/84/84 r=3:84/84/84 r=29:84/84/84 r=1000003:84/84/84
+  random         q= 29 s=  84 C=8 no-tangent pts= 13 | rank A[.,S]/T1/T2: r=2:84/84/84 r=3:84/84/84 r=29:84/84/84 r=1000003:84/84/84
+cap_q31_C6       q= 31 s=  88 C=6 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:88/88/88 r=3:88/88/88 r=31:88/88/88 r=1000003:88/88/88
+  random         q= 31 s=  88 C=9 no-tangent pts=  9 | rank A[.,S]/T1/T2: r=2:88/88/88 r=3:88/88/88 r=31:88/88/88 r=1000003:88/88/88
+baer_q9          q=  9 s=  13 C=4 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:13/13/12 r=3:13/7/13 r=1000003:13/13/13
+  random         q=  9 s=  13 C=4 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:13/13/13 r=3:13/13/13 r=1000003:13/13/13
+q9_unital        q=  9 s=  28 C=4 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:28/21/27 r=3:28/28/28 r=1000003:28/28/28
+  random         q=  9 s=  28 C=7 no-tangent pts= 19 | rank A[.,S]/T1/T2: r=2:28/28/28 r=3:28/28/28 r=1000003:28/28/28
+cap_q9_C4        q=  9 s=  18 C=4 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:18/17/18 r=3:18/18/18 r=1000003:18/18/18
+  random         q=  9 s=  18 C=5 no-tangent pts=  2 | rank A[.,S]/T1/T2: r=2:18/18/18 r=3:18/18/18 r=1000003:18/18/18
+baer_q25         q= 25 s=  31 C=6 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:31/31/30 r=3:31/31/31 r=5:31/16/31 r=1000003:31/31/31
+  random         q= 25 s=  31 C=5 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:31/31/31 r=3:31/31/31 r=5:31/31/31 r=1000003:31/31/31
+cap_q27_C4       q= 27 s=  54 C=4 no-tangent pts=  0 | rank A[.,S]/T1/T2: r=2:54/53/54 r=3:54/54/54 r=1000003:54/54/54
+  random         q= 27 s=  54 C=8 no-tangent pts=  1 | rank A[.,S]/T1/T2: r=2:54/54/54 r=3:54/54/54 r=1000003:54/54/54
+cap_q27_C6       q= 27 s=  77 C=6 no-tangent pts=  1 | rank A[.,S]/T1/T2: r=2:77/77/77 r=3:77/77/77 r=1000003:77/77/77
+  random         q= 27 s=  77 C=8 no-tangent pts= 16 | rank A[.,S]/T1/T2: r=2:77/77/77 r=3:77/77/77 r=1000003:77/77/77

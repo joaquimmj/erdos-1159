@@ -1,0 +1,14 @@
+q=3 C=3 |PGL|=5616 N=468  factor(N)={2: 2, 3: 2, 13: 1}
+  ord   1 |cl|      1 cycles {1: 13} Fix 468  
+  ord   2 |cl|    117 cycles {1: 5, 2: 4} Fix 36  N-Fix mod 2 = 0 OK
+  ord   3 |cl|    624 cycles {1: 1, 3: 4} Fix 6  N-Fix mod 3 = 0 OK
+  ord   3 |cl|    104 cycles {1: 4, 3: 3} Fix 0  N-Fix mod 3 = 0 OK
+  ord   4 |cl|    702 cycles {1: 1, 2: 2, 4: 2} Fix 4  N-Fix mod 2 = 0 OK
+  ord   6 |cl|    936 cycles {1: 2, 2: 1, 3: 1, 6: 1} Fix 0  
+  ord   8 |cl|    702 cycles {1: 1, 4: 1, 8: 1} Fix 0  N-Fix mod 2 = 0 OK
+  ord   8 |cl|    702 cycles {1: 1, 4: 1, 8: 1} Fix 0  N-Fix mod 2 = 0 OK
+  ord  13 |cl|    432 cycles {13: 1} Fix 0  N-Fix mod 13 = 0 OK
+  ord  13 |cl|    432 cycles {13: 1} Fix 0  N-Fix mod 13 = 0 OK
+  ord  13 |cl|    432 cycles {13: 1} Fix 0  N-Fix mod 13 = 0 OK
+  ord  13 |cl|    432 cycles {13: 1} Fix 0  N-Fix mod 13 = 0 OK
+  #orbits = 11232/5616 = 2.0  integral=True  congruence failures=0

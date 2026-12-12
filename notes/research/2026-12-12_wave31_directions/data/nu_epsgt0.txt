@@ -1,0 +1,23 @@
+13 q13_cap5.txt |S|=29 eps=1 flags=12 needed=6 hist={1: 12} nonoptimal=0
+13 q13_cap5.txt |S|=29 eps=2 flags=12 needed=6 hist={2: 12} nonoptimal=0
+13 q13_cap5.txt |S|=29 eps=3 flags=12 needed=6 hist={3: 11, 4: 1} nonoptimal=0
+13 q13_cap5.txt |S|=29 eps=5 flags=12 needed=6 hist={5: 10, 7: 2} nonoptimal=0
+13 q13_cap5.txt |S|=29 eps=8 flags=12 needed=6 hist={12: 12} nonoptimal=0
+19 q19_cap5.txt |S|=50 eps=1 flags=12 needed=9 hist={1: 12} nonoptimal=0
+19 q19_cap5.txt |S|=50 eps=2 flags=12 needed=9 hist={1: 10, 2: 2} nonoptimal=0
+19 q19_cap5.txt |S|=50 eps=3 flags=12 needed=9 hist={2: 12} nonoptimal=0
+19 q19_cap5.txt |S|=50 eps=5 flags=12 needed=9 hist={3: 7, 4: 5} nonoptimal=0
+19 q19_cap5.txt |S|=50 eps=8 flags=12 needed=9 hist={6: 8, 7: 3, 8: 1} nonoptimal=11
+31 cap_q31_C6.txt |S|=88 eps=1 flags=12 needed=15 hist={0: 1, 1: 11} nonoptimal=0
+31 cap_q31_C6.txt |S|=88 eps=2 flags=12 needed=15 hist={1: 12} nonoptimal=4
+31 cap_q31_C6.txt |S|=88 eps=3 flags=12 needed=15 hist={1: 12} nonoptimal=9
+Terminated
+9 cap_q9_C4.txt |S|=18 eps=1 flags=8 needed=4 hist={1: 7, 2: 1} nonoptimal=0
+9 cap_q9_C4.txt |S|=18 eps=2 flags=8 needed=4 hist={3: 8} nonoptimal=0
+9 cap_q9_C4.txt |S|=18 eps=3 flags=8 needed=4 hist={3: 3, 5: 5} nonoptimal=0
+9 q9_unital.txt |S|=28 eps=1 flags=8 needed=4 hist={1: 5, 3: 3} nonoptimal=0
+9 q9_unital.txt |S|=28 eps=2 flags=8 needed=4 hist={2: 5, 3: 3} nonoptimal=0
+9 q9_unital.txt |S|=28 eps=3 flags=8 needed=4 hist={5: 8} nonoptimal=0
+27 cap_q27_C6.txt |S|=77 eps=1 flags=8 needed=13 hist={1: 8} nonoptimal=0
+27 cap_q27_C6.txt |S|=77 eps=2 flags=8 needed=13 hist={1: 7, 2: 1} nonoptimal=1
+27 cap_q27_C6.txt |S|=77 eps=3 flags=8 needed=13 hist={1: 4, 2: 4} nonoptimal=4

@@ -1,0 +1,4 @@
+13 9-30 3,2,0 seed=1 ncol=0 sub=0 rc=0 wall=33.207905342 search-nodes=14474860 nodes=4392208
+13 9-30 4,0,1 seed=1 ncol=0 sub=0 rc=0 wall=15.127979049 search-nodes=7617628 nodes=2242301
+13 9-30 3,2,0 seed=2 ncol=0 sub=0 rc=0 wall=37.235846882 search-nodes=16130398 nodes=4903031
+13 9-30 4,0,1 seed=2 ncol=0 sub=0 rc=0 wall=19.199804684 search-nodes=8113640 nodes=2397404

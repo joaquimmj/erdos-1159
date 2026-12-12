@@ -1,0 +1,12 @@
+q=5 (all): min #determined directions of non-linear f = 4 ; (q+3)/2 = 4.0
+q=7 (rand): min #determined directions of non-linear f = 5 ; (q+3)/2 = 5.0
+q=9 (rand): min #determined directions of non-linear f = 4 ; (q+3)/2 = 6.0 ; x^3 (F_3-linear) determines 4
+q=11 (rand): min #determined directions of non-linear f = 7 ; (q+3)/2 = 7.0
+q=7 q7_cap4.txt |S|=16: non-special (line, direction) flags = 0 of 456
+q=9 q9_baer.txt |S|=13: non-special (line, direction) flags = 78 of 910
+q=9 q9_unital.txt |S|=28: non-special (line, direction) flags = 28 of 910
+q=9 cap_q9_C4.txt |S|=18: non-special (line, direction) flags = 0 of 910
+q=13 q13_cap5.txt |S|=29: non-special (line, direction) flags = 0 of 2562
+q=17 q17_cap5.txt |S|=44: non-special (line, direction) flags = 0 of 5526
+q=19 q19_cap5.txt |S|=50: non-special (line, direction) flags = 0 of 7620
+q=27 q27_subfield_completion_C6.txt |S|=82: non-special (line, direction) flags = 0 of 21196

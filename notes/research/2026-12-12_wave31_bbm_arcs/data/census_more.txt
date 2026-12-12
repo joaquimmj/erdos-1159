@@ -1,0 +1,14 @@
+q=37 C=6 |S|=110 profile={1: 323, 2: 332, 3: 261, 4: 195, 5: 146, 6: 150}  ThmP-threshold q(1-1/C)-1=29.8
+  const      max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=2 r=0    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=2 r=1    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=3 r=0    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=3 r=1    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=3 r=2    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+q=27 C=4 |S|=54 profile={1: 470, 2: 27, 3: 52, 4: 208}  ThmP-threshold q(1-1/C)-1=19.2
+  const      max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=2 r=0    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=2 r=1    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=3 r=0    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan
+  d=3 r=1    max|D|=  1  M+2=  10.00  ThmQ needs |D|>29.2
+  d=3 r=2    max|D|=  0  M+2=    n/a  ThmQ needs |D|>nan

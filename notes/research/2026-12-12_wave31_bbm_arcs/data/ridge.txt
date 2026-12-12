@@ -1,0 +1,56 @@
+(a) full-plane kernel dimensions
+  p=5 d=2 k=1: dim=5 predicted 5
+  p=5 d=2 k=2: dim=9 predicted 9
+  p=5 d=2 k=3: dim=13 predicted 13
+  p=5 d=3 k=1: dim=5 predicted 5
+  p=5 d=3 k=2: dim=9 predicted 9
+  p=5 d=3 k=3: dim=13 predicted 13
+  p=7 d=2 k=1: dim=7 predicted 7
+  p=7 d=2 k=2: dim=13 predicted 13
+  p=7 d=2 k=3: dim=19 predicted 19
+  p=7 d=3 k=1: dim=7 predicted 7
+  p=7 d=3 k=2: dim=13 predicted 13
+  p=7 d=3 k=3: dim=19 predicted 19
+(b) supported on S_aff
+  q=11 C=4 N_aff=18 d=2 k=1: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=11 C=4 N_aff=18 d=2 k=2: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=11 C=4 N_aff=18 d=2 k=3: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=2 k=4: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=2 k=5: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=2 k=6: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=2 k=7: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=3 k=1: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=11 C=4 N_aff=18 d=3 k=2: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=11 C=4 N_aff=18 d=3 k=3: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=3 k=4: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=3 k=5: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=3 k=6: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=11 C=4 N_aff=18 d=3 k=7: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=2 k=1: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=13 C=5 N_aff=30 d=2 k=2: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=13 C=5 N_aff=30 d=2 k=3: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=2 k=4: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=2 k=5: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=2 k=6: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=2 k=7: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=3 k=1: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=13 C=5 N_aff=30 d=3 k=2: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=13 C=5 N_aff=30 d=3 k=3: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=3 k=4: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=3 k=5: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=3 k=6: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=13 C=5 N_aff=30 d=3 k=7: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=2 k=1: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=17 C=5 N_aff=44 d=2 k=2: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=17 C=5 N_aff=44 d=2 k=3: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=2 k=4: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=2 k=5: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=2 k=6: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=2 k=7: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=3 k=1: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=17 C=5 N_aff=44 d=3 k=2: nonzero w found in 0/30 random K; Lemma R excludes: True
+  q=17 C=5 N_aff=44 d=3 k=3: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=3 k=4: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=3 k=5: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=3 k=6: nonzero w found in 0/30 random K; Lemma R excludes: False
+  q=17 C=5 N_aff=44 d=3 k=7: nonzero w found in 0/30 random K; Lemma R excludes: False

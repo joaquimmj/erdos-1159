@@ -1,0 +1,14 @@
+{"label": "ls_q13_C5_s1.txt", "q": 13, "size": 34, "conic_max": 10, "conic_mean": 7.414844941535333, "cubic_max": 15, "cubic_mean": 11.07506974384986, "samples": 4000}
+{"label": "random_control", "q": 13, "size": 34, "conic_max": 13, "conic_mean": 7.592554818969913, "cubic_max": 18, "cubic_mean": 11.256568778979908, "samples": 4000}
+{"label": "ls_q23_C6_s1.txt", "q": 23, "size": 61, "conic_max": 12, "conic_mean": 7.7434607645875255, "cubic_max": 18, "cubic_mean": 11.437012823736485, "samples": 4000}
+{"label": "random_control", "q": 23, "size": 61, "conic_max": 13, "conic_mean": 7.728967254408061, "cubic_max": 19, "cubic_mean": 11.518853695324283, "samples": 4000}
+{"label": "ls_q27_C6_s1.txt", "q": 27, "size": 76, "conic_max": 12, "conic_mean": 7.965092918131592, "cubic_max": 18, "cubic_mean": 11.613550815558344, "samples": 4000}
+{"label": "random_control", "q": 27, "size": 76, "conic_max": 16, "conic_mean": 7.99321608040201, "cubic_max": 22, "cubic_mean": 11.715471698113207, "samples": 4000}
+{"label": "ls_q29_C6_s1.txt", "q": 29, "size": 89, "conic_max": 13, "conic_mean": 8.115346038114343, "cubic_max": 20, "cubic_mean": 11.86815670517328, "samples": 4000}
+{"label": "random_control", "q": 29, "size": 89, "conic_max": 17, "conic_mean": 8.220160481444333, "cubic_max": 21, "cubic_mean": 11.931892435285247, "samples": 4000}
+{"label": "ls_q31_C6_s1.txt", "q": 31, "size": 90, "conic_max": 13, "conic_mean": 7.974693059383613, "cubic_max": 19, "cubic_mean": 11.711817726589885, "samples": 4000}
+{"label": "random_control", "q": 31, "size": 90, "conic_max": 15, "conic_mean": 7.965361445783133, "cubic_max": 21, "cubic_mean": 11.761725608226737, "samples": 4000}
+{"label": "ls_q31_C6_s2.txt", "q": 31, "size": 92, "conic_max": 14, "conic_mean": 8.008295625942685, "cubic_max": 19, "cubic_mean": 11.841564301830033, "samples": 4000}
+{"label": "random_control", "q": 31, "size": 92, "conic_max": 17, "conic_mean": 8.15396188565697, "cubic_max": 24, "cubic_mean": 11.90929648241206, "samples": 4000}
+{"label": "repo_p41_K5.txt", "q": 41, "size": 99, "conic_max": 13, "conic_mean": 7.464062108690208, "cubic_max": 19, "cubic_mean": 11.223697394789578, "samples": 4000}
+{"label": "random_control", "q": 41, "size": 99, "conic_max": 16, "conic_mean": 7.508402307499373, "cubic_max": 21, "cubic_mean": 11.32990724492354, "samples": 4000}

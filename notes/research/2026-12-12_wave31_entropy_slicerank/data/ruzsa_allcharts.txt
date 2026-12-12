@@ -1,0 +1,6 @@
+cap_q9_C4    q=9 s=18 charts=91 best d=1.401 doubling=5.06 n_aff=16; 5 smallest d: [1.401, 1.414, 1.414, 1.414, 1.414]; min doubling 4.53
+q9_unital    q=9 s=28 charts=91 best d=0.977 doubling=2.78 n_aff=27; 5 smallest d: [0.977, 0.977, 0.977, 0.977, 0.977]; min doubling 2.78
+cap_q27_C4   q=27 s=54 charts=757 best d=1.914 doubling=13.75 n_aff=53; 5 smallest d: [1.914, 2.476, 2.476, 2.476, 2.476]; min doubling 13.53
+cap_q27_C6   q=27 s=77 charts=757 best d=2.181 doubling=9.59 n_aff=76; 5 smallest d: [2.181, 2.182, 2.183, 2.184, 2.185]; min doubling 9.57
+cap_q13_C5   q=13 s=32 charts=183 best d=1.591 doubling=5.39 n_aff=31; 5 smallest d: [1.591, 1.593, 1.597, 1.597, 1.597]; min doubling 5.39
+cap_q29_C6   q=29 s=84 charts=871 best d=2.231 doubling=10.11 n_aff=83; 5 smallest d: [2.231, 2.237, 2.24, 2.24, 2.24]; min doubling 10.11

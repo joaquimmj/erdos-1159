@@ -1,0 +1,10 @@
+17 10-31 8,0,0 seed=1 ncol=3 sub=1 rc=0 wall=0.87 search-nodes=66
+17 10-31 8,0,0 seed=1 ncol=3 sub=2 rc=0 wall=1.62 search-nodes=53
+17 10-31 8,0,0 seed=1 ncol=3 sub=3 rc=0 wall=1.41 search-nodes=15
+17 10-31 8,0,0 seed=1 ncol=3 sub=4 rc=0 wall=1.18 search-nodes=206
+17 10-31 8,0,0 seed=1 ncol=3 sub=5 rc=0 wall=1.54 search-nodes=38
+17 10-31 8,0,0 seed=1 ncol=3 sub=6 rc=0 wall=1.78 search-nodes=127
+17 10-31 8,0,0 seed=1 ncol=3 sub=7 rc=0 wall=1.96 search-nodes=49
+17 10-31 8,0,0 seed=1 ncol=3 sub=8 rc=0 wall=1.40 search-nodes=88
+17 10-31 8,0,0 seed=1 ncol=3 sub=9 rc=0 wall=1.32 search-nodes=91
+17 10-31 8,0,0 seed=1 ncol=3 sub=10 rc=0 wall=1.47 search-nodes=280
