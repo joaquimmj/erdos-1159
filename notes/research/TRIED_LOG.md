@@ -29,7 +29,7 @@ Entry format:
 
 ID prefixes: `W<n>-` wave n; `DS2-` dossier step 2; `XR-` cross-ratio panel check; `SW-` sweep p = 41..151 before wave 22; `Q13-` PG(2,13) cap-4 pipeline. Notation: c(Π) is the least cap C such that Π has a blocking set with at most C points on every line; "cap-C set" means such a blocking set; t_i is the number of i-secants; s = |S|; A03 is the target "no cap-4 blocking set in PG(2,p) for p large".
 
-Deduplication: the 139 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
+Deduplication: the 155 entries come from four extraction passes over waves 1–25 plus an audit pass (which added W25-cap8-401, W25-structure-recipes, W25-structure-stabilisers, W25-lit and Q13-round3), plus W25b-singer-oneorbit and 15 wave-26 entries (W26-*, from 2026-12-12_wave26_crossdomain). Leads that appeared in two passes (the PG(2,13) audit and pipeline; the K_r family across waves 9, 23, 24, 25; the Alon Conjecture 3.2 entries of waves 1, 12, 13) are kept as separate entries only when they are separate attempts, and point to each other. Where two sources disagreed, the reviewed (corrected) figure is kept.
 
 ## Table of contents
 
@@ -79,8 +79,18 @@ Deduplication: the 139 entries come from four extraction passes over waves 1–2
 - W25-kr1d-census — Exact 1-D search of kr:2, kr:3 — kr:3 cap 7 dies after 149; cap 8 after 397.
 - W25-singer-S1-S4 — Singer-coset unions: Fourier facts — sieve does not transfer; needs Jacobi-phase cancellation.
 - W25-cap8-401 — lsinv cap-8 search p = 401..509 (kr last) — cap 8 at 461 (singer:571:1, one orbit); 18 primes timeouts.
+- W25b-singer-oneorbit — One/two-orbit Singer-subgroup sets, all p <= 2003 — no cap <= 9 past 631 (one orbit); cap-9 sets at 499, 631.
 - W25-structure-recipes — μ4 / K_3 / all-K_r recipes beyond the data — every recipe thins out; cap-9 sets at 401..1229.
 - W25-nondesarguesian — Capped sets in non-Desarguesian planes — in progress; code only, no results.
+- W26-ergodic-bands — Skew-product band sets, 1-D window reduction — cap 8 at p = 31; first moment and Weil kill the family.
+- W26-topo-homology — Homology / index gap between cap-C and non-blocking complexes — degree version refuted at q = 3, 4; c(PG(2,3)) = 3.
+- W26-topo-singerint — Singer discrete-log intervals — cap ≈ 1.85 ln q, worse than random.
+- W26-arith-frobcoset — Frobenius coset / exceptional covers, μ4 lottery — L1 false as stated; covered by A01 + AGY.
+- W26-alg-mixedtorus — Mixed torus F_{p²}^* invariant sets — uncertified INFEASIBLE; dead family.
+- W26-construct-redei — Rédei-transversal decompositions — no N_B ≥ εp; B = 2 is Segre.
+- W26-construct-segments — Singer segments × cosets — dominated by singer:d; cap 9 at p = 199.
+- W26-meta-progressions — Additive-complement reformulation, Singer progressions — log growth, no better than random.
+- W26-meta-spencer — Biased Spencer / constructive rounding — log factor tight for random bipartite graphs.
 
 ### 2. Lower bounds and structure (NO direction)
 
@@ -142,6 +152,11 @@ Deduplication: the 139 entries come from four extraction passes over waves 1–2
 - W21-covers — Curve-augmented BMY, non-abelian covers — needs rich curves nothing forces; q = 27 artefact.
 - W21-height — Characteristic set and height of M(S) — χ = {p} generic; height route empty.
 - W24-lowerbound-judgement — Moments, spectral, discrepancy, field-agnostic — dead end for c ≥ 5.
+- W26-coding-schur — Mod-p code, Schur powers, lattice Λ — C_p^{*2} = F_p^N; mod-p arguments blind beyond C = 2.
+- W26-coding-R1 — Signed lattice relaxation R1 — single dual-vector certificates impossible; untested numerically.
+- W26-ergodic-loeb — Loeb / ergodic limits — S = a line defeats them; folklore.
+- W26-arith-momentLP — Factorial-moment LP to order C — feasible for C = 5..12; tautological.
+- W26-alg-deltairr — δ_irr irreducible blocking curves — reduction loses the cap; D/√p ≈ 2.0–2.5 data.
 
 ### 3. Computations and data (diagnostics, datasets, heuristic models)
 
@@ -165,6 +180,7 @@ Deduplication: the 139 entries come from four extraction passes over waves 1–2
 - W24-kcensus-firstmoment — x1 / fixr moments per K_r instance — x1 useless; fixr ranks only.
 - W25-kr3-iid-model — Independence model for kr:3 classes — predicts cap-8 cutoff ≈ 550 vs 397 exact.
 - W25-structure-stabilisers — Full stabilisers of 600 verified cap-5..8 sets — no hidden symmetry; five orbit types.
+- W26-phys-locked — Locked witnesses, locked first moment — locking is density; predictor goes the wrong way.
 
 ### 4. Literature and novelty
 
@@ -716,6 +732,34 @@ Deduplication: the 139 entries come from four extraction passes over waves 1–2
 - **Why it stopped:** budget (6 min per prime, very short slices).
 - **Untried variants:** the one-orbit Singer shape tried directly at p = 571, 829, 919, 941, 991, 997, where p²+p+1 has a divisor d with 3d in [3.4p, 4.2p] (review suggestion). The same 19 primes with the default 60 s slices, or complete runs of >= 600 s per group (torus, icosa, octa, tetra have 1000–20000 orbits there). Cap 7 at 461 with long runs on the timed-out groups. Specs above 20000 orbits (raise LSINV_MAXORB). Cap 8 at 349, 367..389 and above 509 with this driver. A controlled comparison of kr-first against kr-last ordering.
 
+### W25b-singer-oneorbit — One- and two-orbit Singer-subgroup sets, all p <= 2003 (family census)
+- **Wave / dir:** wave 25b, 2026-12-12_wave25b_singer_oneorbit (memo.md, table.txt, data/, scripts/, witnesses/)
+- **Direction:** NO for the family (data, heuristic), plus two cap-9 upper bounds
+- **Method & exact parameters:**
+  - Singer difference set D from groups.py's Singer polynomial (point i = x^i, D = {i : [x^2] x^i = 0}).
+  - The loads of coset unions of the order-d subgroup are convolutions of L = image of D in Z_m, m = N/d; the
+    Frobenius is i -> p i.
+  - All primes 3..2003 and all d | p^2+p+1. Single orbits of singer:d:0 (size d) and singer:d:1 (size 3d or d) with
+    size in [2.5p, 6p]. All pairs of orbits: (a) both in the window, (b) union in the window (4.7 M + 23.8 M f = 1
+    pairs, and 41,877 f = 0 translation classes). Variant (b) corrected after review (f = 0 pairs with d in
+    [2.5p, 3p] now also counted under (b)).
+  - Random models: Poisson with m/3 independent classes, and Monte Carlo with 40 random Frobenius-invariant
+    (p+1)-subsets per subgroup. 55 s on 3 cores.
+- **Outcome:**
+  - Solid (exact for the family): the largest p with one-orbit cap <= 7 / 8 / 9 / 10 is 107 / 461 / 631 / 1823;
+    the two-orbit (b) values are 137 / 269 / 499 / 1231 (largest p <= 2003). Every p in 701..2003 has family
+    minimum >= 10, and the minimum is flat at 10 there.
+  - Fractions over 303 primes, one-orbit cap <= 7 / 8 / 9: 2.3% / 5.3% / 7.9%. Only 117 primes are eligible at all.
+  - Decay consistent with the random-line model; the Singer data are somewhat below the model (10 vs 21.6 hits at
+    cap <= 10 for p > 400, about 3.6 sigma under independent Bernoulli; suggestive only).
+  - Every cap <= 8 hit is already covered in the repo. Not found elsewhere in the repo (not claimed new):
+    c(PG(2,631)) <= 9 (one orbit of singer:921:1, 2763 points) and
+    c(PG(2,499)) <= 9 (two orbits of singer:327:1, 1962 points), each checked by 3-4 checkers.
+- **Why it stopped:** finished; family-only answer: no cap <= 9 member for 632 <= p <= 2003 (one orbit) or
+  500 <= p <= 2003 (two orbits); unboundedness is heuristic (Poisson model).
+- **Untried variants:** 3-orbit unions with the union size in the window; orbit sizes outside 2.5p..6p; explaining
+  the deficit against the random model; the scan beyond 2003.
+
 ### W25-structure-recipes — Recipes extracted from the witnesses, tested beyond the data; cap-9 sets up to p = 1229
 - **Wave / dir:** wave 25, 2026-12-12_wave25_structure (memo.md, witnesses/ with SHA256SUMS; no review.md)
 - **Direction:** YES (construction) / family-only NO
@@ -731,6 +775,78 @@ Deduplication: the 139 entries come from four extraction passes over waves 1–2
 - **Outcome:** none recorded yet: no memo, no witnesses directory.
 - **Why it stopped:** in progress.
 - **Untried variants:** to be listed once the memo exists. Candidates: c for every plane of order 9, 16, 25, 27, 32, 64 compared with PG; order-2^n semifield planes, as suggested by W22D-recent-arXiv; lsinv-style dfs on the orbit instances; c(Hall(25)) (W12-otherfamily, W15-sq-witnesses).
+
+### W26-ergodic-bands — Skew-product band sets and k-graph sets (1-D window reduction)
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.1; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** YES (construction)
+- **Method & exact parameters:** S = {(x, φ(x)+t) : 0 ≤ t < w} ∪ {(0:1:0)}, φ: Z/p → Z/p arbitrary; cap C ⇔ for every slope m the shears φ(x) − mx put 1..C points in every cyclic window of length w. Variant: k graphs (k = 2, 3), w = 1. Simulated annealing (C code), 3–6 M moves per run, cost = total line violations; p = 7..53; independent full line check of solutions.
+- **Outcome:** Bands: cap 5 at p = 7 (w = 3); nothing at cap 5 for 13 ≤ p ≤ 31; cap 8 at p = 31 (w = 3, 4; 94 and 125 points; screen re-ran the checker); C = 6 at p = 53 left with cost 207. k-graphs: cap 5 at p = 7, 11 (k = 2, 3), 13 (k = 3 only); none for 17..31. Repo has c(31) ≤ 5, so about 3 caps lost. Screen: KILLED. Heuristic: only p^p choices of φ against p² window constraints, so the first moment forces w ≳ log p. Rigorous for quadratic / bounded-degree φ: Weil gives runs of non-values of length ≈ ½·log₂ p, hence empty windows.
+- **Why it stopped:** refuted as a family (first-moment / Weil).
+- **Untried variants:** none worth running; any φ with structure falls under Weil, unstructured φ under the first-moment barrier.
+
+### W26-topo-homology — Homology / Fadell–Husseini index gap between cap-C sets and non-blocking sets
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.3; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** YES (existence criterion)
+- **Method & exact parameters:** Δ_C = simplicial complex of sets with cap ≤ C; N = complex of non-blocking sets. Criterion: ℓ(Δ_C) (lowest nonzero reduced homology degree) > hdim(Δ_C ∩ N) ⇒ a blocking set with cap ≤ C exists. Exact F_2 homology at (q, C) = (3, 2), (3, 3), (4, 2), (4, 3), (5, 2), each ≤ 10 s. Equivariant variant with a free Z_r ⊂ Singer action, not computed.
+- **Outcome:** Degree version REFUTED: it fails in both YES cases (q = 3, C = 3: ℓ = 5 = hdim; q = 4, C = 3: ℓ = 6, hdim = 8). Equivariant version killed by the screen: (i) by Bruen every face with ≤ q+√q points is non-blocking, so Δ_C ∩ N contains the ≈ (q+√q)-skeleton and the index would have to come from top-dimensional classes (solid); (ii) freeness needs a prime r | q²+q+1 with r > (C−1)(q+1)+1, fails at q = 16, and non-Desarguesian planes have no Singer group; (iii) only finite-q certificates. By-product: c(PG(2,3)) = 3 (468 blocking sets with cap ≤ 3), so c(PG(2,3^r)) = 4 holds for r ≥ 2 only.
+- **Why it stopped:** refuted (degree version); structural obstructions (equivariant version).
+- **Untried variants:** Z_13 index at q = 3 and Z_31 index at q = 5 (curiosity only, cannot reach all q).
+
+### W26-topo-singerint — Singer discrete-log intervals α⁻¹·[0, L) (topology lens)
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.3; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** YES (construction)
+- **Method & exact parameters:** Z_N model, lines D + t. For every unit α of Z_N: S = α⁻¹·[0, L) with L = largest gap of αD; cap = max number of points of αD in a window of length L. All α, all primes 5 ≤ q ≤ 127; best sets checked by direct line loads at q = 13, 31, 59, 71, 101, 127; random (q+1)-subsets of Z_N with the same number of trials as baseline.
+- **Outcome:** Best cap 4 (q = 5), 5 (7, 11, 13), 6 (17–29), 7 (31–59), 8 (61–109; 71 gives 7), 9 (113, 127): ≈ 1.85·ln q. Random baseline gives 7 at q = 127, so Singer intervals are worse than random. Screen re-checked q = 5, 7, 13, 31 independently. KILLED: log growth. Same family as W26-meta-progressions and the e = n case of W26-construct-segments (separate runs).
+- **Why it stopped:** refuted (log growth, first-moment barrier for polynomial-size families).
+- **Untried variants:** none (rank-2 progressions fall under the same barrier, see W26-meta-progressions).
+
+### W26-arith-frobcoset — Frobenius coset / exceptional-cover recipes; μ4–K_r lottery test
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.4; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** YES (construction) / barrier
+- **Method & exact parameters:** Lemma L1: a fixed recipe of cap ≤ C over infinitely many p needs a coset σG_g ⊂ G_a ≠ G_g of the incidence cover whose elements all fix 1..C points; claimed G_a = G_g for unions of plane curves (∏S_{d_i} self-normalising). Test mu4.py: μ4–K_r family, generic lines, cap 9, all r, the 48 primes p ≡ 1 mod 4 in 101..677, loads via discrete logs; compared with an independent-phase model Σ_r exp(−n·P(bad)), n = (p−1)/4.
+- **Outcome:** 1840 good r observed vs 1888 predicted; for p ≥ 400, 572 vs 471; per prime both ways (397: 6 vs 34; 461: 78 vs 36; 677: 14 vs 9.2); per-s failure rate 0.016–0.036, stable, so the family dies like e^{−≈0.006p}. Screen: KILLED. L1 is false as stated (∏S_{d_i} is not self-normalising with two components of equal degree); the conclusion holds only via AGY (row 33) and A01; the remaining object (joint Katz equidistribution of J(χ^r, χ̄)) is already listed open in row 33 and concerns only K_r/μ_m.
+- **Why it stopped:** covered by A01 + AGY (row 33).
+- **Untried variants:** correct the normaliser argument for the equal-degree wreath case (bookkeeping only).
+
+### W26-alg-mixedtorus — Mixed torus F_{p²}^* ⊂ PGL(3,p): invariant cap-C sets
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.5; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** YES (construction)
+- **Method & exact parameters:** Subgroups μ_d, d | p²−1, gcd(d, p−1) ≤ K, acting by spiral similarities. CP-SAT, 1 core, loads re-verified. All orbits of size d ≥ p/4, K = 6, 7, at p = 41, 53, 61, 73, 83, 101; p = 61 up to K = 10; small groups d = 12, 24.
+- **Outcome:** INFEASIBLE everywhere with d ≥ p/4 (< 0.1 s each; solver verdicts, no certificates). Small groups: cap 6 at p = 41 (124 points) and p = 53 (151 points), no better than known. Screen: dead family (few-orbit row). No structural infeasibility lemma proved.
+- **Why it stopped:** dead family.
+- **Untried variants:** a pencil lemma explaining the infeasibility (analogue of K1 for K_r); certify the INFEASIBLE verdicts.
+
+### W26-construct-redei — Rédei-transversal decompositions (pencil-exceptional pieces)
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.7; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** YES (construction) / barrier
+- **Method & exact parameters:** S = ∪A_i, each A_i the graph of f_i, exactly a transversal of the pencils at its undetermined directions Π_i, all loads ≤ B; needs N_B(p) = max #undetermined directions with loads ≤ B to be ≥ εp. CP-SAT, 1 worker, 60 s per case, p = 11..29, B = 2, 3, 4. Screen: simulated annealing, 3 restarts × 20k swaps, p = 11..37, B = 4 (and B = 5, 6, 8 at p = 31).
+- **Outcome:** N_3 = 1, N_4 = 2 at p = 11; N_3 = N_4 = 2 at p = 13 (OPTIMAL); p = 17: N = 3 found (timeout); p = 19, 23: N = 1 (B = 3), 2 (B = 4), timeouts; p = 29 UNKNOWN; B = 2 INFEASIBLE at 11..23. Annealing: N = 2 at 11, 13, 17; N = 1 at 19..37; N = 1 at p = 31 even for B = 5, 6, 8. Screen: KILLED. The reduction is only "⇒"; B = 2 is Segre (N_2 = 1); no example with N_B ≥ εp; the lemma N_B = O(log p) would only block this self-made mechanism.
+- **Why it stopped:** refuted as a construction; barrier lemma judged low value.
+- **Untried variants:** a direction–load tradeoff for orthomorphisms with bounded fibres (literature not checked beyond Lovász–Schrijver, Gács, Evans–Greene–Niederreiter); low priority.
+
+### W26-construct-segments — Singer segments × cosets (Bohr sets in the Singer group)
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.7; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** YES (construction)
+- **Method & exact parameters:** S = θ⁻¹(eZ_n + [0, L)), e | n = p²+p+1, θ a unit; loads = window counts of θD mod e. Exhaustive over θ and every divisor e ≥ p/8, L = max gap. Segments (e = n) at p = 7..199; segment × coset at p = 67..191. Screen re-checked p = 7, 13, 17 with independent F_{p³} code.
+- **Outcome:** Segments, minimum cap: 5, 5, 6, 7, 7, 8, 8, 8, 9 at p = 7, 13, 17, 31, 41, 61, 101, 151, 199 (median 13 at 151, 199; L/p from 2.3 to 4.0). Cosets: cap 6 at 67, 79 (e = 21, L = 1, known singer:d sets); 8 at 101; 9 at 163, 191. Screen: KILLED, dominated by known singer:d witnesses (cap 5 at 41, 7 at 163, 191); lottery behaviour.
+- **Why it stopped:** dominated by known witnesses; first-moment barrier.
+- **Untried variants:** none.
+
+### W26-meta-progressions — Additive-complement reformulation in Z_N; Singer progressions λ⁻¹[0, L)
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.8; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** reduction / YES (construction)
+- **Method & exact parameters:** Reformulation: c(PG(2,q)) ≤ C ⇔ the Singer difference set D has an additive complement S with r_{S−D}(x) ∈ [1, C] for all x. Test: all λ mod {±p^i}, S = λ⁻¹[0, L), L = largest gap; p = 5..197; direct geometric check at p = 11 (31 points, cap 5) and p = 13 (34 points, cap 5); random (q+1)-subsets with the same number of trials. Screen re-checked p = 13 with another Singer generator.
+- **Outcome:** Minimum cap 4, 5, 5, 5 at 5, 7, 11, 13; 6 at 17–29; 7 at 31–59; 8 at 61–101 (7 at 71); 9 at 127; 8 at 151; 9 at 197. Random: 29 → 5, 53 → 6, 97 → 7, 151 → 8, 197 → 8. No literature theorem on bounded-multiplicity complements of a perfect difference set found (Chen's finite Erdős–Turán has both summands free). Screen: KILLED; polynomial-size families (q^{O(1)} members) fall under the first-moment barrier (wave-15 row); the cap-5 set at p = 13 adds nothing (c(13) = 5 already settled).
+- **Why it stopped:** first-moment barrier for polynomial-size families.
+- **Untried variants:** rank-2 generalised progressions (same barrier predicted); progression as seed for SAT repair (covered by repair rows).
+
+### W26-meta-spencer — Biased Spencer / constructive rounding (discrepancy reformulation)
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.8; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** YES (method) / barrier
+- **Method & exact parameters:** Seek x ∈ {0,1}^P with |(Ax)_L − t| ≤ K√t on every line (t > (K+1)² gives a constant cap). Hand first-moment argument on a random d-regular bipartite graph with n + n vertices, d = √n: a cap-C set has ≤ Cn/d points, P(all counts in [1, C]) ≤ exp(−n·e^{−O(C)}), union bound gives cap ≳ log d w.h.p. Not run: Lovett–Meka walk on PG(2,p) vs random bipartite at p = 53..197.
+- **Outcome:** Heuristic: a "parametric" biased Spencer (only n, degrees, sizes) is false. Screen: KILLED; this is the known tightness of the log factor (Spencer, Banaszczyk, Lovett–Meka partial colouring); the stated consequence "must use λ = 1 non-spectrally" is muddled since λ = 1 is AAᵀ = qI+J; the proposed experiment cannot separate PG(2,p) from random.
+- **Why it stopped:** known log-factor tightness; same Θ(log q) wall as random/nibble/LLL.
+- **Untried variants:** none useful (see W12-flat).
 
 ## 2. Lower bounds and structure (NO direction)
 
@@ -835,7 +951,7 @@ Deduplication: the 139 entries come from four extraction passes over waves 1–2
 - **Direction:** NO (meta) + heuristic
 - **Method & exact parameters:**
   - L1: container inputs depend only on (q,C).
-  - T3: q-uniform arguments cannot prove c ≥ 5 because c(PG(2,3^r)) = 4.
+  - T3: q-uniform arguments cannot prove c ≥ 5 because c(PG(2,3^r)) = 4 for r >= 2.
   - P4: random sets with cap ≈ e² ln(4/η).
   - H5: max-entropy/KL heuristic c_heur.
 - **Outcome:**
@@ -1509,9 +1625,49 @@ Deduplication: the 139 entries come from four extraction passes over waves 1–2
 - **Wave / dir:** wave 24 planning judgement (BARRIERS_INDEX row only, not a memo)
 - **Direction:** NO (lower bound)
 - **Method & exact parameters:** Moment identities Σx_L = s(q+1) and Σx_L² = s(q+s); spectral AAᵀ = qI+J; Szemerédi–Trotter over F_p and Vinh applied to S; field-agnostic covering arguments.
-- **Outcome:** Dead end for c >= 5. The moments give only c >= 4. Spectral and Fourier data add nothing (proved). Rich-line bounds cannot force a long secant (heuristic). Any field-agnostic argument is capped by c(PG(2,3^r)) = 4.
+- **Outcome:** Dead end for c >= 5. The moments give only c >= 4. Spectral and Fourier data add nothing (proved). Rich-line bounds cannot force a long secant (heuristic). Any field-agnostic argument is capped by c(PG(2,3^r)) = 4 for r >= 2.
 - **Why it stopped:** barrier.
 - **Untried variants:** third or higher moments with arithmetic input (see W25-singer-S1-S4: the cancellation needed is identified, unproved). Arguments that use the prime field (not field-agnostic).
+
+### W26-coding-schur — Mod-p line code, Schur powers and the integer lattice Λ = A·Z^N
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §0, §1.2; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** NO (lower bound) / barrier
+- **Method & exact parameters:** C_p = F_p-code of PG(2,p) indexed by lines (spanned by pencils). Ranks mod p of C_p and C_p^{*2}, C_p^{*3} from random word products at p = 5, 7, 11, 13; Smith normal form of A from AAᵀ = pI + J. Re-check committed: scripts/w26_checks.py (ranks at p = 3..13, Smith forms at p = 3, 5, 7).
+- **Outcome:** SOLID. rank C_p = (p²+p+2)/2; C_p^{*2} = F_p^N, with a one-line proof pencil_P * pencil_Q = e_PQ (any projective plane); 1 ∈ C_p, so the mod-p box is met at C = 1. No purely mod-p argument (p-rank, weights, MacWilliams, polynomial functions of the loads) sees anything beyond C = 2. Smith factors for p prime: 1, p, p(p+1) (once), so Λ = {y : y mod p ∈ C_p, (p+1) | Σy}; for q = p^h, h > 1, higher p-powers appear (Chandler–Sin–Xiang). Not found in the repo; a barrier, not a route.
+- **Why it stopped:** barrier (proved).
+- **Untried variants:** none on the mod-p side; integer side continues as W26-coding-R1.
+
+### W26-coding-R1 — Signed lattice relaxation R1: y ∈ Λ ∩ [1,C]^N
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §0, §1.2, §3; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** NO (lower bound) / relaxation
+- **Method & exact parameters:** Integer multiplicities m of any sign with every line sum in [1, C] (|m_P| < C). CP-SAT, 1 core, nice 19: full R1, m ∈ [−1, 2], C = 4, 330 s at p = 11, 13; C ≤ 3 at p = 5, 7, 11. Singer subclasses of index 61, 127, 331 at p = 13, 19, 31, 0/1 and signed, C = 4, 5, 60 s each. Screen: hand proof on certificates.
+- **Outcome:** Full R1 at C = 4: UNKNOWN at p = 11 (where c(11) = 4 is known) and 13; C ≤ 3 INFEASIBLE (as moments predict). Subclasses: C = 4 UNKNOWN everywhere; C = 5 OPTIMAL at p = 13 (signed solution has no negative entries), 0/1 OPTIMAL and signed UNKNOWN at p = 19; p = 31 C = 5 stopped. Screen: single dual-vector flatness/Poisson certificates are impossible for C ≥ 2 (every nonzero class of Λ*/Z^N has fractional ℓ1-norm > 1: u/p classes ≥ 2 via min distance 2p of C_p^⊥, a/(p+1) classes ≥ N/(p(p+1)) > 1; proved). Geometry-of-numbers tools prove only existence (YES direction). R1 is feasible with C = 4 at q = 3^r.
+- **Why it stopped:** certificates impossible; numerical test inconclusive within budget.
+- **Untried variants:** compute/lsinv dfs on K_r/Singer subclasses with weight −1 orbits allowed, compared with the wave-24 census (p = 199..397, C = 7): R1 solutions where 0/1 is EXHAUSTED would kill R1; probability of reaching #1159 ≤ 1 %.
+
+### W26-ergodic-loeb — Loeb / ultraproduct / ergodic limits
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.1; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** NO (lower bound) / barrier
+- **Method & exact parameters:** Pen-and-paper: take S = a line (or a line plus any set of size ≤ Kp with loads < C on other lines); at the Loeb scale the pencil condition Σ_{L∋P} x_L ∈ {s, s+p} becomes "pencil mean = σ a.e.". Candidate "C-nuclei" conjecture (o(p²) outside points from which S projects with fibres in [1, C]).
+- **Outcome:** Any argument insensitive to a Loeb-null set of lines or o(p²) incidences cannot prove c ≥ 2 (correct). C-nuclei conjecture refuted by the lens (S = a line makes every outside point a 1-nucleus). Screen: KILLED as folklore; contained in the wave-24 moments row and the waves 16–20 conclusion; the proposed hybrid (μ₂ ∝ x_L(x_L−1) plus Cauchy–Davenport / Rédei–Megyesi) is the Rédei rows again.
+- **Why it stopped:** folklore; no new barrier.
+- **Untried variants:** none.
+
+### W26-arith-momentLP — Factorial-moment LP up to order C with Poisson-type lower bounds
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.4; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** NO (lower bound)
+- **Method & exact parameters:** LP on support {1..C}: m₁ = σ, m₂ = σ² (factorial moments of line loads, σ = |S|/p) and m_r ≥ (1−ε)σ^r for 3 ≤ r ≤ C, ε ∈ {0, 0.1, 0.3}, C = 5..12. Witness moments (loads.py) on 18 verified witnesses, p = 41..677.
+- **Outcome:** Feasible for every C = 5..12; first infeasible order is C+1. σ windows: [1.41, 3.58] (C = 5), [1.31, 5.78] (C = 7), [1.24, 6.81] (C = 8); Blokhuis (σ ≥ 3/2) empties none. Witnesses: m₃/σ³ ∈ [0.912, 1.096], m₄/σ⁴ ∈ [0.680, 1.207], m₅/σ⁵ ∈ [0.265, 1.145]; the (1,4)-law of PG(2,3^r) has m₃/σ³ = 1. Screen: KILLED, tautological (m_{C+1} = 0 by definition; a truncated Poisson law satisfies every constraint of order ≤ C); one sentence for row 29.
+- **Why it stopped:** tautology; covered by row 29.
+- **Untried variants:** none.
+
+### W26-alg-deltairr — δ_irr: least degree of an absolutely irreducible blocking curve
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.5, §3; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** reduction (NO via contrapositive) / data
+- **Method & exact parameters:** (a) a blocking set S with cap C and s ≤ Cp lies on a curve of degree D ≈ √(2s) avoiding F_p-lines; (b) unproved "Bertini with base points": a generic member is absolutely irreducible. Hence YES ⇒ δ_irr = O(√p). Test interp.py: null space mod p of degree-D monomials through repo witnesses at p = 41 (s = 99, D = 13, dim 9, 3 trials), 101 (s = 327, D = 24), 139 (s = 453, D = 29); loads of Γ(F_p) on all lines; F_p-irreducibility certificate from factor degrees on random lines; absolute irreducibility from |Γ(F_p)| ≥ s > D²/2.
+- **Outcome:** 5/5 curves absolutely irreducible and blocking: |Γ(F_p)| = 133–139, 416, 597; loads in [1, 10], [1, 11], [1, 12]; D/√p = 2.03, 2.39, 2.46 (AGY's construction gives ≈ 65 at p = 41). Screen: KILLED as a route. The curve loses the cap (up to ≈ √(2Cp) by Bézout), so δ_irr = ω(√p) is strictly stronger than NO and is contradicted up to √(log p) by random constructions plus (b); it is the AGY heuristic (arXiv:2208.13299); Stöhr–Voloch gives ≈ Dp/2 points, compatible with blocking. Curve certificates accepted by the screen, not recomputed independently.
+- **Why it stopped:** reduction loses the cap; off-topic data.
+- **Untried variants:** min D/√p over all witnesses 41..461 (curve geometry only, not #1159).
 
 ## 3. Computations and data (diagnostics, datasets, heuristic models)
 
@@ -1737,6 +1893,14 @@ Deduplication: the 139 entries come from four extraction passes over waves 1–2
 - **Outcome:** No hidden symmetry: the stabiliser equals the search group for every best-cap witness with p >= 41, except the μ4 sets (|G| = 4(p−1) at 149; 12(p−1) at 173, 197, 293). Three single-orbit Singer sets (229, 283, 359) hit the 60 s limit, so only the search group is certain there. Witnesses use 1 to 11 orbits, of five types: (a) split torus K_r (cap 7 with C = μ4 at 149, 173, 197; cap 8 at 151..397); (b) Singer H_d ⋊ Frobenius, 1–4 cosets (single coset at 67, 79, 107, 229, 283, 359); (c) exceptional groups A5, PSL(2,7), Hesse 216, order 36, G48; (d) monomial (μm × μm) ⋊ C3/S3 at 127, 131, 199, 223, 239, 241 (5–11 orbits); (e) trivial stabiliser only at p <= 43. Every load 1..cap occurs, except gaps in the most symmetric sets (no load 4 at 173, 197; no load 5 at 283). No regularity across primes beyond the two moment identities.
 - **Why it stopped:** finished.
 - **Untried variants:** finish the three timed-out stabilisers (229, 283, 359). Stabilisers and orbit types of the wave-25 sets above 397 (W25-cap8-401, W25-structure-recipes). Low-degree curve structure of the type (d) monomial sets (W22A-p41-curves did only p = 41).
+
+### W26-phys-locked — Locked witnesses and the locked first moment; five stat-phys side routes
+- **Wave / dir:** wave 26, 2026-12-12_wave26_crossdomain (memo.md §1.6; no review.md; the adversarial screen verdict is summarised in the memo)
+- **Direction:** data / heuristic model
+- **Method & exact parameters:** le.py on 8 repo witnesses: p = 41 (cap 5); 59, 89, 113, 139, 191 (cap 7); 199, 233 (cap 8). Counts of removable points, addable points, valid 1-for-1 swaps, tangents per point of S, share of outside points on a full line. Proposed: first moment restricted to locked configurations (minimal, saturated, ≥ 2 tangents per point) for the 44 cap-7 SOL classes of wave 24 (not run). Side routes argued on paper: MacWilliams/Kramers–Wannier mod p, Chevalley–Warning with restricted variables, orbit congruences, Bethe/replica, locking counting constraints in the moment LP.
+- **Outcome:** p = 41, 113, 139, 191, 199: 0 removable, 0 addable, 0 swaps, every outside point on a full line, ≥ 2 tangents per point (2 to 7). p = 59: 150 addable; p = 89: 40; p = 233: 1 addable, 2 swaps. Excess of full lines (p = 191: 3276 lines with 7 points vs 2275 with 6). Screen: KILLED. Locking is explained by density (expected addable points ≈ 10⁻³ at p = 191; heuristic). A locked restriction can only lower E, while the wave-24 discrepancy is an underestimate (700 vs E_fixr = 3.3 at (101, 7, kr:3); 196 vs 0.004 at (197, 7, kr:19)), so calibration within a factor of 10 is impossible. Side routes: MacWilliams mod p vacuous; Chevalley–Warning fails its degree condition by ≈ pC; elation-group congruence gives |Sol| ≡ 0 mod p (empty); Bethe = annealed count (blind to primality); locking constraints add O(1/p) to the moment LP.
+- **Why it stopped:** predictor goes the wrong way; side routes vacuous or blind to primality.
+- **Untried variants:** test whether a typical non-symmetric cap-C solution is locked (all witnesses come from symmetric searches).
 
 ## 4. Literature and novelty
 

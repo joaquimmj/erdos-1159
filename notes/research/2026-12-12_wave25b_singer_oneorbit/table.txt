@@ -1,0 +1,128 @@
+# Per-prime minimum cap in the one/two-orbit Singer family (see memo.md). "-" = no subgroup orbit in the window; "none" = eligible but no blocking set. Two-orbit (a): both orbits of size 2.5p..6p; (b): union size 2.5p..6p, including f = 0 coset pairs with 2.5p <= d <= 3p (corrected after review).
+p | one-orbit min cap (src) | two-orbit, both in window | two-orbit, union in window (src)
+7 | 4 singer:19:0 | 7 | 4 singer:3:1 orbits [1, 2]
+11 | 7 singer:19:1 | 12 | 5 singer:7:1 orbits [0, 1]
+13 | 7 singer:61:0 | 11 | - 
+23 | none  | 10 | - 
+29 | -  | - | 6 singer:13:1 orbits [1, 32]
+37 | 8 singer:201:0 | 14 | 6 singer:21:1 orbits [3, 30]
+47 | 7 singer:61:1 | 10 | 6 singer:37:1 orbits [0, 11]
+61 | 9 singer:97:1 | 13 | 7 singer:39:1 orbits [1, 18]
+67 | 6 singer:217:0 | 11 | 7 singer:31:1 orbits [21, 27]
+79 | 6 singer:301:0 | 11 | 7 singer:43:1 orbits [8, 87]
+83 | 8 singer:367:0 | 13 | - 
+107 | 7 singer:127:1 | 9 | 8 singer:91:1 orbits [0, 4]
+109 | none  | 13 | - 
+137 | 9 singer:259:1 | 13 | 7 singer:73:1 orbits [124, 126]
+139 | none  | 11 | - 
+149 | 8 singer:217:1 | 13 | 8 singer:103:1 orbits [2, 14]
+163 | 8 singer:201:1 | 10 | 9 singer:133:1 orbits [1, 18]
+181 | 8 singer:237:1 | 12 | 9 singer:139:1 orbits [2, 132]
+191 | none  | 9 | 8 singer:217:1 orbits [0, 10]
+211 | 10 singer:1147:0 | 16 | 8 singer:111:1 orbits [14, 103]
+227 | none  | 12 | - 
+229 | 8 singer:291:1 | 12 | 9 singer:181:1 orbits [1, 8]
+251 | 12 singer:1471:0 | 19 | - 
+257 | 9 singer:1087:0 | 14 | - 
+263 | none  | 12 | 11 singer:637:0 cosets [0, 2]
+269 | 10 singer:481:1 | 16 | 8 singer:151:1 orbits [35, 241]
+277 | 9 singer:399:1 | 13 | 9 singer:193:1 orbits [1, 60]
+281 | none  | 10 | 10 singer:727:0 cosets [0, 15]
+283 | 8 singer:1101:0 | 13 | 9 singer:219:1 orbits [5, 215]
+307 | -  | - | 10 singer:733:0 cosets [0, 1]
+313 | 9 singer:543:1 | 15 | 9 singer:181:1 orbits [36, 109]
+337 | none  | 11 | 11 singer:883:0 cosets [0, 2]
+347 | none  | 14 | - 
+359 | 8 singer:499:1 | 13 | 9 singer:259:1 orbits [1, 6]
+373 | 9 singer:1533:0 | 11 | 9 singer:219:1 orbits [2, 74]
+379 | -  | - | 10 singer:787:0 cosets [0, 20]
+397 | none  | 14 | - 
+431 | 9 singer:469:1 | 10 | 9 singer:397:1 orbits [0, 6]
+433 | none  | 13 | - 
+439 | 10 singer:2077:0 | 16 | none 
+449 | none  | 16 | - 
+461 | 8 singer:571:1 | 12 | 9 singer:373:1 orbits [172, 255]
+499 | 11 singer:763:1 | 15 | 9 singer:327:1 orbits [17, 316]
+521 | 10 singer:961:1 | 16 | none 
+547 | none  | 10 | 10 singer:489:1 orbits [2, 223]
+571 | 11 singer:1057:1 | 13 | 10 singer:453:1 orbits [11, 147]
+587 | none  | 11 | 10 singer:631:1 orbits [0, 26]
+593 | none  | 14 | - 
+631 | 9 singer:921:1 | 14 | 10 singer:433:1 orbits [10, 62]
+643 | -  | - | 10 singer:1423:0 cosets [0, 97]
+647 | none  | 12 | - 
+653 | 11 singer:1183:1 | 11 | 11 singer:1729:0 cosets [0, 23]
+719 | 10 singer:1063:1 | 15 | 10 singer:487:1 orbits [3, 576]
+787 | 11 singer:1369:1 | 17 | none 
+797 | none  | 16 | - 
+809 | none  | 13 | none 
+811 | none  | 13 | 13 singer:2263:0 cosets [0, 60]
+821 | 12 singer:1603:1 | 13 | 14 singer:1603:0 cosets [0, 112]
+823 | none  | 11 | 11 singer:751:1 orbits [3, 62]
+829 | none  | 14 | 10 singer:633:1 orbits [25, 51]
+877 | none  | 11 | 10 singer:991:1 orbits [0, 356]
+919 | 11 singer:5187:0 | 12 | 10 singer:741:1 orbits [26, 103]
+929 | 12 singer:5503:0 | 20 | - 
+941 | none  | 11 | 11 singer:811:1 orbits [2, 426]
+947 | none  | 13 | none 
+953 | 13 singer:5023:0 | 19 | - 
+967 | none  | 17 | - 
+971 | none  | 11 | 11 singer:919:1 orbits [8, 410]
+991 | 13 singer:1939:1 | 10 | 10 singer:831:1 orbits [13, 216]
+997 | none  | 13 | 11 singer:823:1 orbits [6, 272]
+1031 | 10 singer:1567:1 | 15 | 11 singer:679:1 orbits [420, 676]
+1033 | none  | 12 | 12 singer:2677:0 cosets [0, 26]
+1049 | none  | 18 | none 
+1069 | 12 singer:1807:1 | 16 | none 
+1087 | 11 singer:1981:1 | 14 | 11 singer:849:1 orbits [5, 415]
+1103 | -  | - | none 
+1109 | none  | 11 | 10 singer:1273:1 orbits [0, 251]
+1123 | none  | 13 | 13 singer:3313:1 orbits [0, 127]
+1129 | 11 singer:1659:1 | 15 | 12 singer:1659:1 orbits [0, 32]
+1151 | none  | 13 | - 
+1153 | none  | 13 | 10 singer:939:1 orbits [267, 417]
+1231 | none  | 11 | 10 singer:1443:1 orbits [0, 171]
+1237 | none  | 11 | 11 singer:1117:1 orbits [39, 604]
+1249 | 13 singer:7129:0 | 20 | - 
+1259 | none  | 14 | 11 singer:937:1 orbits [36, 353]
+1279 | 11 singer:2383:1 | 18 | none 
+1283 | none  | 13 | 13 singer:2947:0 cosets [0, 33]
+1291 | 11 singer:1839:1 | 15 | 12 singer:907:1 orbits [48, 304]
+1301 | none  | 14 | 11 singer:997:1 orbits [3, 35]
+1303 | 10 singer:2293:1 | 17 | none 
+1327 | -  | - | none 
+1367 | none  | 13 | 13 singer:4039:0 cosets [0, 6]
+1381 | 10 singer:6991:0 | 16 | - 
+1399 | none  | 12 | 12 singer:3607:1 orbits [0, 181]
+1429 | 11 singer:2253:1 | 16 | none 
+1439 | -  | - | none 
+1451 | 11 singer:2263:1 | 11 | 11 singer:1387:1 orbits [103, 369]
+1453 | 12 singer:2719:1 | 18 | none 
+1459 | 12 singer:2509:1 | 17 | none 
+1471 | 11 singer:2469:1 | 17 | none 
+1493 | none  | 14 | 14 singer:3787:0 cosets [0, 63]
+1511 | 11 singer:2623:1 | 14 | 14 singer:4087:0 cosets [0, 24]
+1543 | none  | 11 | 11 singer:1443:1 orbits [156, 815]
+1553 | none  | 15 | - 
+1567 | none  | 15 | 11 singer:1137:1 orbits [395, 553]
+1597 | 12 singer:3139:1 | 19 | none 
+1601 | -  | - | 12 singer:3811:0 cosets [0, 48]
+1621 | none  | 21 | - 
+1637 | none  | 14 | 11 singer:1291:1 orbits [36, 240]
+1663 | 11 singer:8841:0 | 15 | 11 singer:1263:1 orbits [113, 338]
+1693 | none  | 11 | 11 singer:1461:1 orbits [1, 874]
+1699 | none  | 15 | 11 singer:1209:1 orbits [745, 1122]
+1721 | none  | 16 | 12 singer:2557:1 orbits [0, 309]
+1733 | none  | 17 | - 
+1759 | none  | 16 | - 
+1783 | none  | 15 | 12 singer:2487:1 orbits [0, 26]
+1789 | 12 singer:9793:0 | 14 | 11 singer:1399:1 orbits [133, 986]
+1823 | 10 singer:2899:1 | 14 | none 
+1831 | 11 singer:2793:1 | 16 | none 
+1867 | 12 singer:3331:1 | 18 | none 
+1871 | 11 singer:3187:1 | 17 | none 
+1873 | 11 singer:3241:1 | 15 | 11 singer:1389:1 orbits [254, 1392]
+1913 | none  | 14 | 11 singer:1477:1 orbits [228, 660]
+1979 | -  | - | none 
+1987 | none  | 12 | 12 singer:1873:1 orbits [4, 520]
+1999 | 11 singer:9363:0 | 16 | none 
