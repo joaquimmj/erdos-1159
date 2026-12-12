@@ -114,3 +114,8 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 
 ## 2026-12-12 09:54 UTC: 8-30 re-dispatch, last third
 - Run 48960238666: `name=y830 chunks=126 only=84..125 tools=no`, ref dev at f02260a (compute/xcc, compute/allt4q, compute/y830, .github unchanged since 41376327 except compute/xcc/NOTE.md). With 48914447463 (chunks 0..41, finished: 13,060 items, all UNSAT, both checkers VERIFIED) and 48938198124 (chunks 42..83: 14 done, 20 running, 8 queued) this covers all 126 chunks of 8-30.
+
+## 2026-12-12 17:12 UTC: 8-30 closed
+- Runs 48914447463 + 48938198124 + 48960238666 (y830, chunks 0..41, 42..83, 84..125), xccl 1.3: 39,100/39,100 D1o+R11d-kept items UNSAT, each LRAT proof checked by lrat-check-strict and lrat-trim; 0 duplicate item indices.
+- `accept.py 8 30 <logs> --drop d1or11d`: ACCEPTED, 17,000 of 56,100 dropped, 0 sha mismatches. Certificates: `results/q13_830/`.
+- 24 of 24 cases closed. Human-review items (Lemma Delta, Lemma T, lex-leader, D1/D1o/R11d corollaries) remain before stating c(PG(2,13)) = 5 as a theorem.
