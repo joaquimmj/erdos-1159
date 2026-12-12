@@ -153,7 +153,7 @@ The window is $\{33,35,36\}$ (Table~\ref{tab:windows}).
 \emph{$t_4=33$}, $t=(120,6,24,33)$: Proposition~\ref{prop:l2kills} (one integer level-one vector, one level-two
 certificate, no lemma).
 \emph{$t_4=35$}, $t=(118,12,18,35)$: the file\\ \path{results/counting/lemmaT/certs/l2_6_35_T4.json.gz} (uncompressed
-sha256 beginning with \texttt{639807f4b98fb151}) contains a branch-and-bound tree for
+sha256 beginning with \hash{639807f4b98fb151}) contains a branch-and-bound tree for
 the box of (B1) (no root bound) with $201$ integer level-one vectors and a level-two certificate for each, with the TMAX
 filter $T=4$. The verifier \path{verify_l2bbT.py} with \texttt{TMAX=4} prints
 \begin{quote}\footnotesize
@@ -185,11 +185,11 @@ vector lies in $\mathcal B_2$. The verifier \path{verify_l2bbTg.py} accepted eac
 \toprule
 $t_4$ & $t$ & root bound $2t_3$ & integer level-one vectors & certified & certificate (sha256, first 16 digits)\\
 \midrule
-33 & $(116,0,34,33)$ & 68 & 0 & -- & \texttt{7626fe5a3d28aa3c}\\
-34 & $(115,3,31,34)$ & 62 & 0 & -- & \texttt{695c5098dfcc5e7a}\\
-35 & $(114,6,28,35)$ & 56 & 0 & -- & \texttt{53c315dea5868ab5}\\
-36 & $(113,9,25,36)$ & 50 & 0 & -- & \texttt{edb992655e95c0b4}\\
-37 & $(112,12,22,37)$ & 44 & 0 & -- & \texttt{6a80560e0cde98d7}\\
+33 & $(116,0,34,33)$ & 68 & 0 & -- & \hash{7626fe5a3d28aa3c}\\
+34 & $(115,3,31,34)$ & 62 & 0 & -- & \hash{695c5098dfcc5e7a}\\
+35 & $(114,6,28,35)$ & 56 & 0 & -- & \hash{53c315dea5868ab5}\\
+36 & $(113,9,25,36)$ & 50 & 0 & -- & \hash{edb992655e95c0b4}\\
+37 & $(112,12,22,37)$ & 44 & 0 & -- & \hash{6a80560e0cde98d7}\\
 \bottomrule
 \end{tabular}}
 \end{center}
@@ -251,20 +251,20 @@ generated and verified locally, with the same hash.}
 \toprule
 $t_4$ & $t$ & filter & root & vectors, certified & certificate & source\\
 \midrule
-31 & $(122,0,30,31)$ & -- & -- & $4$, $4/4$ & \texttt{fb20a4bb1702da66} & Prop.~\ref{prop:l2kills}\\
-32 & $(121,3,27,32)$ & -- & -- & $439$, $439/439$ & \texttt{318051b598e23e89} & Prop.~\ref{prop:l2kills}\\
-33 & $(120,6,24,33)$ & 5 & -- & $1{,}566$, $1{,}566/1{,}566$ & \texttt{42ebc063a79fc443} & archived, \path{l2_7_33_T5.json.gz}\\
-35 & $(118,12,18,35)$ & 3 & -- & $11{,}363$, $11{,}363/11{,}363$ & \texttt{e8ff4d6237e9d62d} & run 47508316774\\
-36 & $(117,15,15,36)$ & 3 & $\le45$ & $13{,}800$, $13{,}800/13{,}800$ & \texttt{eabdecca2f31636f} & run 47537866724\\
-37 & $(116,18,12,37)$ & 3 & $\le54$ & $30{,}114$, $30{,}114/30{,}114$ & \texttt{1a0527d3534bcf6b} & run 47567655728\\
-38 & $(115,21,9,38)$ & 3 & $\le63$ & $2{,}820$, $2{,}819/2{,}820$, $1$ survivor & \texttt{2e0924568cdcf968} & run 47537866724\\
-40 & $(113,27,3,40)$ & 3 & -- & $19$, $19/19$ & \texttt{1da9f91ea020b0f2} & run 47508316774\\
+31 & $(122,0,30,31)$ & -- & -- & $4$, $4/4$ & \hash{fb20a4bb1702da66} & Prop.~\ref{prop:l2kills}\\
+32 & $(121,3,27,32)$ & -- & -- & $439$, $439/439$ & \hash{318051b598e23e89} & Prop.~\ref{prop:l2kills}\\
+33 & $(120,6,24,33)$ & 5 & -- & $1{,}566$, $1{,}566/1{,}566$ & \hash{42ebc063a79fc443} & archived, \path{l2_7_33_T5.json.gz}\\
+35 & $(118,12,18,35)$ & 3 & -- & $11{,}363$, $11{,}363/11{,}363$ & \hash{e8ff4d6237e9d62d} & run 47508316774\\
+36 & $(117,15,15,36)$ & 3 & $\le45$ & $13{,}800$, $13{,}800/13{,}800$ & \hash{eabdecca2f31636f} & run 47537866724\\
+37 & $(116,18,12,37)$ & 3 & $\le54$ & $30{,}114$, $30{,}114/30{,}114$ & \hash{1a0527d3534bcf6b} & run 47567655728\\
+38 & $(115,21,9,38)$ & 3 & $\le63$ & $2{,}820$, $2{,}819/2{,}820$, $1$ survivor & \hash{2e0924568cdcf968} & run 47537866724\\
+40 & $(113,27,3,40)$ & 3 & -- & $19$, $19/19$ & \hash{1da9f91ea020b0f2} & run 47508316774\\
 \bottomrule
 \end{tabular}}
 \end{table}
 
 For $t_4=33$ the file \path{results/counting/lemmaT/certs/l2_7_33_T5.json.gz} (uncompressed sha256
-beginning with \texttt{42ebc063a79fc443}) is in the repository; \path{verify_l2bbT.py}
+beginning with \hash{42ebc063a79fc443}) is in the repository; \path{verify_l2bbT.py}
 with \texttt{TMAX=5} prints \texttt{1566 integer level-1 type vectors, 1566 level-2 certificates verified exactly, 0 not
 certified} and \texttt{CASE IMPOSSIBLE (k,s,t4) = (7, 24, 33)}. The certificates for $t_4\in\{35,\dots,38,40\}$ are
 files of up to some tens of megabytes and are not stored: the output lines (with certificate hashes, counts, and the line
@@ -278,7 +278,7 @@ verified, and any other file accepted by the verifier proves the item equally we
 The trees for $7$-$24$ were computed with $T=3$, before Proposition~\ref{prop:tmax}(a) was available. With $T=2$
 two of them give more than is used above. At $t_4=38$, the survivor has $63>2t_2$ triple points (see the proof).
 At $t_4=39$, $t=(114,24,6,39)$, the tree with root bound $x_{(10,1,0,3)}\le3t_2=72$ (run 47537866724, certificate
-\texttt{8d57d5cc93d56cfe}, verifier output \texttt{VERIFIER-OK 120 integer level-1 type vectors}) lists $120$
+\hash{8d57d5cc93d56cfe}, verifier output \texttt{VERIFIER-OK 120 integer level-1 type vectors}) lists $120$
 vectors, and all of them have exactly $72$ triple points; since every integer level-one vector in the box with the
 bound $2t_2=48$ is listed in this tree, there is none, and $t_4=39$ is excluded by Lemma~\ref{lem:l2T}(a) with $T=2$
 alone. The certificate file of this tree is not archived (only its hash), so we keep the DRAT-verified split of
@@ -585,7 +585,7 @@ Let $S$ be a minimal cap-$4$ blocking set in case $7$-$24$ with $t_4=39$. Then:
 (F4) The sum is $7\cdot24-4t_4=12$ by (E1); the bound $v_1\ge3=2p+1-s$ is Lemma~\ref{lem:P}(P1).
 
 (F1)--(F3) The level-one tree for the box of (B1) without root bound (run 47508316774, certificate
-\texttt{73558a2cd38ff920}, verifier output \texttt{VERIFIER-OK}) lists $8{,}015$ integer level-one vectors, and
+\hash{73558a2cd38ff920}, verifier output \texttt{VERIFIER-OK}) lists $8{,}015$ integer level-one vectors, and
 $8{,}004$ of them have verified level-two certificates with the TMAX filter $T=3$. By Lemma~\ref{lem:l2T}, $x(S)$ is one
 of the remaining $11$ vectors, which the run prints in full (\path{results/counting/l2T24/run_47508316774_tmax3.txt},
 lines \texttt{SURV 7-24-39}, with the hash line \texttt{SURVHASH}). In each of the $11$ vectors: every point of $S$ has
@@ -715,7 +715,7 @@ is reported \texttt{UNSAT-VERIFIED leaves=220/220} only if all its $220$ leaf fo
 open. $9$-$28$: every Z-item line in \path{results/q13_928/items_done.txt} reads \texttt{UNSAT-VERIFIED
 leaves=220/220} (runs 47406114028 and 47441490578). $10$-$31$: likewise for all $1{,}980$ Z-items
 (\path{results/q13_1031/items_done.txt}), in runs 47508137619 to 48166230932 (eleven runs). The chunk summaries
-(\texttt{0 open, 0 SAT leaves, 0 not started}) and the logged hash \texttt{df71d9b2c88e2ca0} of the base generator
+(\texttt{0 open, 0 SAT leaves, 0 not started}) and the logged hash \hash{df71d9b2c88e2ca0} of the base generator
 \path{src/gen_cube.py} are recorded in \path{results/q13_cap4_status.md}; the job logs themselves are not archived
 (item~(4) of \S\ref{ssec:ver-limits}). Acceptance: \path{compute/q13_9_28_lx/check_base.py} and its identical copy
 \path{compute/q13_10_31_lx/check_base.py} (sha256 \texttt{eaae56fcb3477934\ldots}) recomputes the item list, requires exactly one verified line per Z-item, and rebuilds every base formula

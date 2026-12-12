@@ -33,7 +33,7 @@ A=\{(0,3),(0,10),(1,0),(2,1),(2,2),(3,2),(3,4),(3,6),(3,8),(3,12),\\
 (7,9),(8,7),(9,10),(10,8),(11,2),(11,4),(11,5),(11,11),(12,4)\}
 \end{multline*}
 and the point $R=(3,1,0)$ at infinity. This is the content of the file \path{results/q13_cap5.txt} of~\cite{repo}
-(sha256 \texttt{5c886ee7d79fe1334152f833a6b3d303}\allowbreak\texttt{22ba630e3e09205f13af4488d0baba92}), in the same
+(sha256 \hash{5c886ee7d79fe1334152f833a6b3d303}\allowbreak\hash{22ba630e3e09205f13af4488d0baba92}), in the same
 order. Since $3\cdot9=27\equiv1\pmod{13}$, the point $R$ lies on $\ell_\infty$ and on the $13$ lines
 $\ell_{9,b}$, $b\in\F_{13}$, and on no other line.
 
@@ -97,7 +97,7 @@ $\sum_i i(i-1)\,t_i=0+108+144+180+380=812=29\cdot28$. These identities hold for 
 the theorem; they detect arithmetic slips in the tables.
 
 \emph{Program check.} The verifier \path{src/verify.py} of~\cite{repo}, with sha256
-\begin{center}\small\texttt{5c109f9dafdca3fcbcd1d901ef6e04c6a433b1470fbb2f0b5c9af61ce189f4e2}\end{center}
+\begin{center}\small\hash{5c109f9dafdca3fcbcd1d901ef6e04c6a433b1470fbb2f0b5c9af61ce189f4e2}\end{center}
 (Python standard library
 only, independent of every search program) builds all $183$ points and all $183$ lines of $\PG(2,13)$ as normalised
 vectors, uses the incidence criterion $L\cdot P\equiv0\pmod{13}$, and counts. The command
@@ -311,7 +311,7 @@ the paper, D $=$ DRAT-verified solver run, L $=$ LRAT-verified search, E $=$ exh
 kept items / all items and the drop rule. Run identifiers and acceptance files are in Appendix~\ref{app:cases}.}
 \label{tab:cases24}
 \small
-\begin{tabular}{llp{8.6cm}l}
+\begin{tabular}{llP{8.6cm}l}
 \toprule
 case & window & how excluded & kinds\\
 \midrule
@@ -409,7 +409,7 @@ step, in Section~\ref{sec:verification}, together with what has to be trusted fo
   proof}]\\[2pt]
 \text{$24$ cases},\ 24\le s\le34\\[2pt]
 \swarrow\qquad\qquad\Big\downarrow\qquad\qquad\searrow\\[2pt]
-\begin{tabular}{p{4.5cm}p{4.5cm}p{4.5cm}}
+\begin{tabular}{P{4.5cm}P{4.5cm}P{4.5cm}}
 \centering route A: $6$-$24$, $6$-$25$, $7$-$24$ ($t_4\ne39$)\\
   Lemmas~\ref{lem:T}, \ref{lem:triple}, \ref{lem:P}; Prop.~\ref{prop:l2kills}, \ref{prop:tmax};
   Cor.~\ref{cor:624t36}\\ {[C $+$ P $+$ D]} &

@@ -716,7 +716,7 @@ fixed in advance (a \emph{key}). Drop the item $(\theta,\tau,t,Z)$ if for some a
 Then for every $S$, every $k$-point $P$ and every lex-leader frame $F^*$ at $P$, every element $N^*\in\mathcal N(F^*)$
 with least $K_t(Z(N^*))$ lies in an item that is not dropped. \emph{D1} is the rule with $K_t$ the lexicographic order
 of sorted triples (\path{compute/allt4q/dropd1.py}); \emph{D1o} is the rule with the pinned key table
-\path{compute/allt4q/d1o_keys.tsv} (sha256 \texttt{17a251b6c22c0e3d49fbc566cc8a84b36ee36748c5e0f45660809cf8029b447f};
+\path{compute/allt4q/d1o_keys.tsv} (sha256 \hash{17a251b6c22c0e3d49fbc566cc8a84b36ee36748c5e0f45660809cf8029b447f};
 \path{compute/allt4q/dropd1o.py}, which refuses a table with another sha).
 \end{corollary}
 
@@ -821,7 +821,7 @@ only when a SAT solver (CaDiCaL or kissat) reports it, writes a DRAT proof~\cite
 job logs record the verdicts and the sha256 of the CNF. Where an acceptance program rebuilds the CNFs from the
 repository and compares their hashes, this is stated with the route; the extent of the rebuild differs between routes
 (Sections~\ref{sec:cases} and~\ref{sec:verification}). The \texttt{drat-trim} commit
-\texttt{2e3b2dc0ecf938addbd779d42877b6ed69d9a985} is logged in the run of the frames of
+\hash{2e3b2dc0ecf938addbd779d42877b6ed69d9a985} is logged in the run of the frames of
 Proposition~\ref{prop:tmax}(a); the other DRAT routes built \texttt{drat-trim} from the head of its public repository at
 run time and did not log the commit.
 
@@ -839,10 +839,10 @@ streamed to both checkers and never stored.
 \paragraph{The two checkers.} Both are required for every item.
 \begin{itemize}
 \item \texttt{lrat-check-strict}: the program \texttt{lrat-check.c} of the \texttt{drat-trim} distribution at the
-  pinned commit \texttt{2e3b2dc0ecf938addbd779d42877b6ed69d9a985} (source sha256
-  \texttt{bf07c2ac96b9035da1ebcc578cb95e956a2b795629d613154cdb307f8a8f4a95}), with the $79$-line patch
+  pinned commit \hash{2e3b2dc0ecf938addbd779d42877b6ed69d9a985} (source sha256
+  \hash{bf07c2ac96b9035da1ebcc578cb95e956a2b795629d613154cdb307f8a8f4a95}), with the $79$-line patch
   \path{compute/xcc/lrat-check-strict.patch} (patched source sha256
-  \texttt{e22e60b14e4232d080619285c6ef1d95e9c1a9e51a84a74b823ee1e2d9c3a5ff}), compiled with
+  \hash{e22e60b14e4232d080619285c6ef1d95e9c1a9e51a84a74b823ee1e2d9c3a5ff}), compiled with
   \texttt{gcc -std=c99 -DLONGTYPE -O2}. \emph{Defect of the unpatched checker:} when the hints of a lemma are exhausted
   without reaching a conflict, the unpatched program does not reject the lemma (the corresponding test is commented
   out); for the empty clause this means that \emph{every} line deriving the empty clause is accepted. For example the
@@ -853,8 +853,8 @@ streamed to both checkers and never stored.
   the CNF to be fully parsed; and treats unparsed proof text as an error. Verdicts obtained with the unpatched checker
   are not used.
 \item \texttt{lrat-trim} version 0.2.1-rc3~\cite{lrattrim}, the file \texttt{test/cnf/lrat-trim.c} of CaDiCaL at commit
-  \texttt{e4d9bd93af444c6575a908a24da2c4130cb2a1c7} (source sha256
-  \texttt{16236d5af885f24a5c2c2838bda3233213fade3f6f6cd5b405a1e91c51a0ccc1}), run as
+  \hash{e4d9bd93af444c6575a908a24da2c4130cb2a1c7} (source sha256
+  \hash{16236d5af885f24a5c2c2838bda3233213fade3f6f6cd5b405a1e91c51a0ccc1}), run as
   \texttt{lrat-trim -{}-rup -S -{}-no-trim}: forward streaming checking with RUP steps only and without trimming. Its
   verdict is exit code $20$ and \texttt{s VERIFIED} (on an empty or truncated proof it exits $0$ without a verdict). It
   is a code base independent of the first checker.
@@ -894,18 +894,18 @@ CNF clauses) and only grows, so one growth step always suffices. The count guard
 The checker is kept at its pinned version; a corrected version would change the pinned hashes.
 
 \paragraph{Acceptance program.} \path{compute/xcc/accept.py} \texttt{k s <logs> -{}-drop <rule>} (sha256
-\texttt{843e5663c084cf4be58a3e06d9d502dae25f3bf8770a9d823d31c87a244073f3}) prints \texttt{ACCEPTED} only if:
+\hash{843e5663c084cf4be58a3e06d9d502dae25f3bf8770a9d823d31c87a244073f3}) prints \texttt{ACCEPTED} only if:
 (1) for plan cases, \path{compute/typeprune/check_ranges.py} prints \texttt{PLAN VERIFIED} for the case
 (Lemma~\ref{lem:typeprune}); (2) every log with item lines carries the \texttt{TOOLS} lines of both pinned checkers
 with the expected commits and source hashes (on $16$ hexadecimal digits), and the hashes of \path{dcnf.py} and \path{run_item.sh} equal those of the
 current files; (3) every index of $I\setminus\Delta$ has an item line with the row's data (type, pencil, $t$, $Z$),
 verdict \texttt{UNSAT}, \texttt{c VERIFIED} and \texttt{s VERIFIED}, and a CNF hash (first $16$ hexadecimal digits of the
-sha256) equal to that of the CNF rebuilt by \path{dcnf.py} (sha256 \texttt{7ec2a0e7e872ec104fb113c8daa682e00a73da8c7739a0191ebd6d1f0ddb3896}); (4) there is no model
+sha256) equal to that of the CNF rebuilt by \path{dcnf.py} (sha256 \hash{7ec2a0e7e872ec104fb113c8daa682e00a73da8c7739a0191ebd6d1f0ddb3896}); (4) there is no model
 line, no \texttt{RELAXED-SAT} or \texttt{ANOMALY} verdict, no pair of verified lines for one index with different data,
 and no malformed line (in particular none of the $13$-field lines of the version that used the unpatched checker). The
 drop set $\Delta$ is recomputed inside \path{accept.py} from one program only: \path{dropd1.py} for D1,
 \path{dropd1o.py} alone for D1o$+$R11d, whose hash and that of the key table are printed in the acceptance file
-(\texttt{e86e8c735c11fb35} and \texttt{17a251b6c22c0e3d} in all eleven D1o acceptances). \path{accept.py} does not
+(\hash{e86e8c735c11fb35} and \hash{17a251b6c22c0e3d} in all eleven D1o acceptances). \path{accept.py} does not
 itself refuse a different hash of \path{dropd1o.py} or \path{mkcaseq.py}; the printed values agree with the files
 listed in Appendix~\ref{app:repro}.
 
