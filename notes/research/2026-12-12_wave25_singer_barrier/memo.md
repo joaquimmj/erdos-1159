@@ -5,7 +5,7 @@ Scratch: local scratch (not committed), w25side/singerbarrier/ (kr1d.py, histchk
 runall.sh, singer.py, tab_*.txt). Copies of the solver and checker: `tools/`; raw result tables: `results/` (SHA256SUMS in this directory). The kr:2, K = 8 run was stopped after p = 337 (CPU budget).
 
 ## Literature checked first
-- Asgarli–Ghioca–Yip, arXiv:2510.15332 v2 (text already in the repo, C01/agy.txt): Thm 3.1/1.3 (Entin's Chebotarev):
+- Asgarli–Ghioca–Yip, arXiv:2510.15332 v2: Thm 3.1/1.3 (Entin's Chebotarev):
   a *bounded* number of reflexive curves of bounded degree is not blocking for q large; Thm 1.2: conics need ≥ c log q.
 - 1337isnot1337/solved-conjectures, results/asgarli-ghioca-yip-blocking-pencil/REFLEXIVE.md (GitHub, PR 833,
   unrefereed, read 12 Dec): effective form, k ≤ log q/(8d log 2d) curves of degree ≤ d (char > d) leave ≥ q²/(2(d!)^k) skew lines for q large in d.

@@ -122,7 +122,7 @@ Evidence: `./W20-bmy/` (orb.py, orb2.py, verify_identity.py, barrier.py, hensel.
   4. Fix the census text: include amb_19, correct p=13 to ≤ 11, the prime range and the (a−1) factor, and relabel the s21 sets as "no gadget found".
   5. Optional: check whether the q=27 cap-4 set contains the 9-point Reid configuration.
 
-Evidence: `./W20-gadgets/` (gsearch.py, fq.py, real.py, realabs.py, zint.py, decode.py, exh7.py, g27.py, amb_19.txt, out_PG2_13_cap5_s22_1.txt, batch1.sh, batch*.log, g27.txt). Verifier material is in `./ref_W20-gadgets_0/chk.py`, `./ref_W20-gadgets_1/` (d1.py, d2.py, chk.py, exh7.out) and `./ref_W20-gadgets_2/b.txt` (Bell et al. text).
+Evidence: `./W20-gadgets/` (gsearch.py, fq.py, real.py, realabs.py, zint.py, decode.py, exh7.py, g27.py, amb_19.txt, out_PG2_13_cap5_s22_1.txt, batch1.sh, batch*.log, g27.txt). Verifier material is in `./ref_W20-gadgets_0/chk.py`, `./ref_W20-gadgets_1/` (d1.py, d2.py, chk.py, exh7.out) and arXiv:1802.10262 (Bell et al.; text not kept in the repo).
 
 ---
 

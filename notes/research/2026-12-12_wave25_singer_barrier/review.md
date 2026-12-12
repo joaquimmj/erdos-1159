@@ -10,7 +10,7 @@ Scratch: local scratch (not committed), w25side/singerbarrier_rev/ (xc.c, direct
 ## Verdicts per claim
 
 ### Literature
-- **AGY arXiv:2510.15332, Thm 3.1 / 1.2 / 1.3: CONFIRMED.** Checked against the repo copy (C01/agy.txt, lines 92-116 and 262-270).
+- **AGY arXiv:2510.15332, Thm 3.1 / 1.2 / 1.3: CONFIRMED.** Checked against the arXiv text (v2).
   - Thm 3.1 covers bounded unions of reflexive curves of bounded degree, for q large.
   - The curves Γ_c close to y z^{r-1} = c x^r. This closure has degree r and is reflexive for p > r.
   - Caveat: the closure contains (0:1:0) and (0:0:1) but not (1:0:0). AGY therefore does not literally cover S when (1:0:0) ∈ S. "Known in substance" is still a fair description.
