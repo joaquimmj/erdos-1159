@@ -174,3 +174,14 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   primes with bounded loads; Segre-type rigidity for cap 3; containers / entropy counting; exact c(17), c(19);
   fresh ideation (Chebotarev's theorem on minors of the prime-order DFT, Tao's uncertainty principle).
   Directories `notes/research/2026-12-13_wave61_*/`, pushed when recorded.
+
+## 2026-12-13 22:30 UTC: wave 61 judged; wave 62 launched
+- Wave 61: 0/5 routes to proof. Only new fact: a cap-4 blocking set of PG(2,17) has no collineation of order 3, so
+  its stabiliser has order ≤ 2 (LRAT; involution cases still open). c(17), c(19) remain in {4, 5}. Rédei Prop M is
+  known in substance; containers reduce to a tautology (repeat of W31); the prime-only lemma of the ideation track
+  repeats W38 Prop N. Recording follows when its deepen stage ends.
+- Wave 62 (maximum effort on the inverse step "bounded loads ⇒ structure", NO direction): ten angles —
+  minimal blocking sets at primes above 3(p+1)/2, Elekes–Szabó / Green–Tao collinear-triple structure, Fourier slice
+  with Tao's uncertainty principle and Chebotarev's minor theorem, Rédei conjecture M2, a uniform proof for C = 4,
+  ultraproducts / model theory, polynomial method, recent-literature sweep, the merged curve + torus target Q\*(C),
+  and the involution case of the PG(2,17) stabiliser. Directories `notes/research/2026-12-13_wave62_*/`.
