@@ -1,0 +1,40 @@
+{
+  "upload_type": "dataset",
+  "title": "c(PG(2,13)) = 5: programs, certificates, logs and stored clausal proofs",
+  "version": "1.0-draft",
+  "creators": [
+    {
+      "name": "Joaquim Manji Jung",
+      "affiliation": "Paris"
+    }
+  ],
+  "description": "<p>Supplementary material for the paper <em>c(PG(2,13)) = 5</em>, which proves by computer that the projective plane PG(2,13) has no blocking set meeting every line in at most 4 points. The record contains the paper (PDF and LaTeX sources), a snapshot of every program, table, exact certificate and job log the paper cites, and the clausal proofs stored so far.</p><p>Contents: (1) the source snapshot, with per-file sha256 in MANIFEST.tsv and the resolution of every path cited in the paper in CITED_PATHS.tsv; (2) the exclusion of case 7-24 with t4 = 38 by a level-one Farkas certificate under the root bound with T = 2, checked by two independent programs, replacing the earlier argument for a single survivor; (3) the DRAT proofs of the 30 covers of case 8-25, LRAT proofs of a stratified sample of 47 items of the families used by the proof, and the DRAT proofs of the 7,259 items of a second derivation not used by the proof, each accepted by drat-trim where applicable and by two LRAT checkers (lrat-check-strict and lrat-trim), with every refuted formula rebuilt from the generators and equal to the hash logged in the original run; (4) a prepared LRAT route for case 6-27 with t4 = 40, with 2 of its 8,239 cube formulas refuted and one proof stored; this sub-case remains resting on exhaustive search.</p><p>README_ARCHIVE.md describes what each file proves, how to re-check it (commands, expected output, time) and what still has to be trusted. Most DRAT and LRAT proofs of the computation (about 55 TB compressed for route C alone) are not stored; for them the record holds the logged verdicts and hashes.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "blocking sets",
+    "projective planes",
+    "PG(2,13)",
+    "Erdős problem 1159",
+    "computer-assisted proof",
+    "SAT solving",
+    "DRAT",
+    "LRAT",
+    "proof certificates",
+    "Farkas certificates"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/joaquimmj/erdos-1159",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.erdosproblems.com/1159",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Licence proposal: CC-BY-4.0 for the paper, data, certificates, logs and proofs; MIT for the program sources in erdos-1159-src.tar.gz and pg13-hardening.tar.gz. Third-party tools (CaDiCaL, kissat, drat-trim, lrat-trim) are not redistributed; they are fetched at pinned commits."
+}
