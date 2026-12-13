@@ -1,0 +1,19 @@
+# lsinv run 49002426202 job 150722107389: PARAMS chunk=28 p=571 Ks=7,8 budget=18000 cpus=4 verify_py_maxp=500
+# instances=174 skipped=4 RESULT lines=327
+# SKIP p=571 spec=tetra est_orbits=27217 > maxorb
+# SKIP p=571 spec=singer:3:1 est_orbits=36290 > maxorb
+# SKIP p=571 spec=singer:3:0 est_orbits=108871 > maxorb
+# SKIP p=571 spec=singer:7:0 est_orbits=46659 > maxorb
+# DONE p=571 K7=NOT_FOUND K8=FOUND_UNVERIFIED elapsed=9008s
+K=7 NOT_FOUND exhausted(156): singer:326613:1 singer:326613:0 singer:108871:1 singer:46659:1 singer:108871:0 singer:46659:0 singer:15553:1 singer:15553:0 singer:3171:1 singer:2163:1 singer:3171:0 singer:1057:1 singer:2163:0 singer:721:1 singer:453:1 singer:1057:0 singer:309:1 singer:721:0 kr:107 kr:113 kr:122 kr:128 kr:137 kr:14 kr:143 kr:149 kr:158 kr:17 kr:173 kr:182 kr:188 kr:197 kr:23 kr:29 kr:32 kr:44 kr:47 kr:62 kr:74 kr:8 kr:83 kr:89 kr:92 kr:112 kr:117 kr:118 kr:123 kr:124 kr:129 kr:142 kr:147 kr:148 kr:154 kr:159 kr:177 kr:178 kr:183 kr:184 kr:189 kr:202 kr:207 kr:208 kr:213 kr:214 kr:219 kr:22 kr:232 kr:237 kr:238 kr:243 kr:244 kr:249 kr:262 kr:268 kr:27 kr:273 kr:274 kr:279 kr:28 kr:3 kr:33 kr:34 kr:4 kr:52 kr:63 kr:64 kr:69 kr:82 kr:87 kr:88 kr:9 kr:93 kr:94 kr:99 kr:108 kr:109 kr:116 kr:12 kr:125 kr:127 kr:13 kr:132 kr:138 kr:144 kr:146 kr:155 kr:157 kr:169 kr:174 kr:176 kr:18 kr:185 kr:187 kr:192 kr:198 kr:206 kr:215 kr:236 kr:24 kr:245 kr:26 kr:275 kr:35 kr:37 kr:42 kr:43 kr:48 kr:49 kr:5 kr:56 kr:65 kr:7 kr:72 kr:73 kr:79 kr:84 kr:86 kr:126 kr:145 kr:156 kr:175 kr:186 kr:205 kr:216 kr:235 kr:246 kr:25 kr:265 kr:276 kr:36 kr:55 kr:6 kr:66 kr:85 singer:453:0 singer:151:1
+K=7 NOT_FOUND unresolved_timeouts(18): kr:2 singer:309:0 singer:103:1 hesse torus:6 singer:151:0 torus:5 toruscyc:6 singer:103:0 toruscyc:5 singer:21:1 icosa torus:3 hesse_sub toruscyc:3 octa singer:21:0 singer:7:1
+# FOUND_UNVERIFIED p=571 K=8 spec=singer:721:0 mode=dfs orbits=[42, 165, 244] size=2163 STAT mode=dfs maxsel=0 nodes=19 time=0.03 file=out/p571/p571_K8_singer_721_0.txt elapsed=9008s
+# verify_lines: PG(2,571) |S|=2163 lines=326613 min=1 max=8 hist={1: 45423, 2: 49749, 3: 67053, 4: 45423, 5: 47586, 6: 36771, 7: 25956, 8: 8652} OK 
+# verify_pairs: PG(2,571) |S|=2163 hist={1: 45423, 2: 49749, 3: 67053, 4: 45423, 5: 47586, 6: 36771, 7: 25956, 8: 8652} cap<=8: OK
+# src/verify.py: skipped at p=571 > VERIFY_PY_MAXP=500 (it scans all p^2+p+1 lines against all points)
+# SHA 35ea722dfcf9564ffa538a9ebd41ef7dedcca841e6839927c658de23db7f4121  out/p571/p571_K8_singer_721_0.txt
+# VERDICT p=571 K=8 file=out/p571/p571_K8_singer_721_0.txt PARTIAL by: verify_lines.py verify_pairs.py (src/verify.py NOT run: two verifiers OK only; not solid until src/verify.py is run offline on the WITNESS line)
+WITNESS K=8 spec=singer:721:0 size=2163 file=p571_K8_singer_721_0.txt sha256=35ea722dfcf9564ffa538a9ebd41ef7dedcca841e6839927c658de23db7f4121
+ORBITS spec=singer:721:0 chosen_orbit_indices=[42, 165, 244]
+ORBITS_REBUILD spec=singer:721:0 reps=(0:46:1),(0:223:1),(0:376:1) each orbit size 721; build_instance.expand(571,'singer:721:0',reps) reproduces the 2163 points exactly (checked locally)
+OFFLINE_VERIFY 2026-12-13: src/verify.py p571_K8_singer_721_0.txt 571 8 -> OK (min=1 max=8, 8m37s); verify_lines.py OK; verify_pairs.py OK; sha256 matches CI SHA line
