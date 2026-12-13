@@ -1,0 +1,388 @@
+{
+ "q7_cap4": {
+  "p": 7,
+  "s": 16,
+  "C": 4,
+  "threshold_4p_22": 6,
+  "codewords": {
+   "e2": {
+    "n_lines": 9,
+    "weight": 44,
+    "union": 44
+   },
+   "e3": {
+    "n_lines": 13,
+    "weight": 53,
+    "union": 53
+   },
+   "defect_linear": {
+    "n_lines": 22,
+    "weight": 57,
+    "union": 57
+   },
+   "2v2+v3": {
+    "n_lines": 22,
+    "weight": 45,
+    "union": 57
+   }
+  }
+ },
+ "q11_cap4": {
+  "p": 11,
+  "s": 21,
+  "C": 4,
+  "threshold_4p_22": 22,
+  "codewords": {
+   "e2": {
+    "n_lines": 0,
+    "weight": 0,
+    "union": 0
+   },
+   "e3": {
+    "n_lines": 28,
+    "weight": 105,
+    "union": 105
+   },
+   "defect_linear": {
+    "n_lines": 28,
+    "weight": 105,
+    "union": 105
+   },
+   "2v2+v3": {
+    "n_lines": 28,
+    "weight": 105,
+    "union": 105
+   }
+  }
+ },
+ "q13_cap5": {
+  "p": 13,
+  "s": 29,
+  "C": 5,
+  "threshold_4p_22": 30,
+  "codewords": {
+   "e2": {
+    "n_lines": 54,
+    "weight": 182,
+    "union": 182
+   },
+   "e3": {
+    "n_lines": 24,
+    "weight": 157,
+    "union": 157
+   },
+   "e4": {
+    "n_lines": 15,
+    "weight": 134,
+    "union": 134
+   },
+   "defect_linear": {
+    "n_lines": 93,
+    "weight": 183,
+    "union": 183
+   },
+   "2v2+v3": {
+    "n_lines": 78,
+    "weight": 161,
+    "union": 183
+   }
+  }
+ },
+ "q17_cap5": {
+  "p": 17,
+  "s": 44,
+  "C": 5,
+  "threshold_4p_22": 46,
+  "codewords": {
+   "e2": {
+    "n_lines": 84,
+    "weight": 307,
+    "union": 307
+   },
+   "e3": {
+    "n_lines": 44,
+    "weight": 286,
+    "union": 286
+   },
+   "e4": {
+    "n_lines": 35,
+    "weight": 276,
+    "union": 276
+   },
+   "defect_linear": {
+    "n_lines": 163,
+    "weight": 307,
+    "union": 307
+   },
+   "2v2+v3": {
+    "n_lines": 128,
+    "weight": 296,
+    "union": 307
+   }
+  }
+ },
+ "q19_cap5": {
+  "p": 19,
+  "s": 50,
+  "C": 5,
+  "threshold_4p_22": 54,
+  "codewords": {
+   "e2": {
+    "n_lines": 77,
+    "weight": 378,
+    "union": 378
+   },
+   "e3": {
+    "n_lines": 66,
+    "weight": 375,
+    "union": 375
+   },
+   "e4": {
+    "n_lines": 50,
+    "weight": 363,
+    "union": 363
+   },
+   "defect_linear": {
+    "n_lines": 193,
+    "weight": 381,
+    "union": 381
+   },
+   "2v2+v3": {
+    "n_lines": 143,
+    "weight": 376,
+    "union": 381
+   }
+  }
+ },
+ "PG2_11_cap5_s21_1": {
+  "p": 11,
+  "s": 21,
+  "C": 5,
+  "threshold_4p_22": 22,
+  "codewords": {
+   "e2": {
+    "n_lines": 30,
+    "weight": 123,
+    "union": 123
+   },
+   "e3": {
+    "n_lines": 10,
+    "weight": 75,
+    "union": 75
+   },
+   "e4": {
+    "n_lines": 15,
+    "weight": 121,
+    "union": 121
+   },
+   "defect_linear": {
+    "n_lines": 55,
+    "weight": 133,
+    "union": 133
+   },
+   "2v2+v3": {
+    "n_lines": 40,
+    "weight": 123,
+    "union": 123
+   }
+  }
+ },
+ "PG2_13_cap5_s21_1": {
+  "p": 13,
+  "s": 21,
+  "C": 5,
+  "threshold_4p_22": 30,
+  "codewords": {
+   "e2": {
+    "n_lines": 36,
+    "weight": 147,
+    "union": 147
+   },
+   "e3": {
+    "n_lines": 0,
+    "weight": 0,
+    "union": 0
+   },
+   "e4": {
+    "n_lines": 9,
+    "weight": 102,
+    "union": 102
+   },
+   "defect_linear": {
+    "n_lines": 45,
+    "weight": 183,
+    "union": 183
+   },
+   "2v2+v3": {
+    "n_lines": 36,
+    "weight": 147,
+    "union": 147
+   }
+  }
+ },
+ "PG2_17_cap5_s33_1": {
+  "p": 17,
+  "s": 33,
+  "C": 5,
+  "threshold_4p_22": 46,
+  "codewords": {
+   "e2": {
+    "n_lines": 70,
+    "weight": 299,
+    "union": 299
+   },
+   "e3": {
+    "n_lines": 28,
+    "weight": 247,
+    "union": 247
+   },
+   "e4": {
+    "n_lines": 19,
+    "weight": 207,
+    "union": 207
+   },
+   "defect_linear": {
+    "n_lines": 117,
+    "weight": 307,
+    "union": 307
+   },
+   "2v2+v3": {
+    "n_lines": 98,
+    "weight": 307,
+    "union": 307
+   }
+  }
+ },
+ "PG2_19_cap5_s33_1": {
+  "p": 19,
+  "s": 33,
+  "C": 5,
+  "threshold_4p_22": 54,
+  "codewords": {
+   "e2": {
+    "n_lines": 54,
+    "weight": 339,
+    "union": 339
+   },
+   "e3": {
+    "n_lines": 24,
+    "weight": 249,
+    "union": 249
+   },
+   "e4": {
+    "n_lines": 27,
+    "weight": 309,
+    "union": 309
+   },
+   "defect_linear": {
+    "n_lines": 105,
+    "weight": 381,
+    "union": 381
+   },
+   "2v2+v3": {
+    "n_lines": 78,
+    "weight": 381,
+    "union": 381
+   }
+  }
+ },
+ "PG2_23_cap5_s53_1": {
+  "p": 23,
+  "s": 53,
+  "C": 5,
+  "threshold_4p_22": 70,
+  "codewords": {
+   "e2": {
+    "n_lines": 64,
+    "weight": 520,
+    "union": 520
+   },
+   "e3": {
+    "n_lines": 116,
+    "weight": 549,
+    "union": 549
+   },
+   "e4": {
+    "n_lines": 61,
+    "weight": 537,
+    "union": 537
+   },
+   "defect_linear": {
+    "n_lines": 241,
+    "weight": 553,
+    "union": 553
+   },
+   "2v2+v3": {
+    "n_lines": 180,
+    "weight": 553,
+    "union": 553
+   }
+  }
+ },
+ "PG2_29_cap5_s78_1": {
+  "p": 29,
+  "s": 78,
+  "C": 5,
+  "threshold_4p_22": 94,
+  "codewords": {
+   "e2": {
+    "n_lines": 208,
+    "weight": 871,
+    "union": 871
+   },
+   "e3": {
+    "n_lines": 91,
+    "weight": 806,
+    "union": 806
+   },
+   "e4": {
+    "n_lines": 117,
+    "weight": 871,
+    "union": 871
+   },
+   "defect_linear": {
+    "n_lines": 416,
+    "weight": 858,
+    "union": 871
+   },
+   "2v2+v3": {
+    "n_lines": 299,
+    "weight": 871,
+    "union": 871
+   }
+  }
+ },
+ "PG2_31_cap5_s75_1": {
+  "p": 31,
+  "s": 75,
+  "C": 5,
+  "threshold_4p_22": 102,
+  "codewords": {
+   "e2": {
+    "n_lines": 219,
+    "weight": 993,
+    "union": 993
+   },
+   "e3": {
+    "n_lines": 180,
+    "weight": 993,
+    "union": 993
+   },
+   "e4": {
+    "n_lines": 36,
+    "weight": 648,
+    "union": 648
+   },
+   "defect_linear": {
+    "n_lines": 435,
+    "weight": 921,
+    "union": 993
+   },
+   "2v2+v3": {
+    "n_lines": 399,
+    "weight": 993,
+    "union": 993
+   }
+  }
+ }
+}

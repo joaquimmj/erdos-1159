@@ -1,0 +1,1644 @@
+[
+ {
+  "key": "Blokhuis94",
+  "title": "On the size of a blocking set in PG(2,p)",
+  "crossref": [
+   {
+    "doi": "10.33899/edusj.2012.59202",
+    "title": "minimal blocking set of size (30) in PG (2,19) plane",
+    "year": 2012,
+    "venue": "Journal of Education and Science"
+   },
+   {
+    "doi": "10.33899/csmj.2010.163898",
+    "title": "The Minimal Blocking Set Of Size 22 In PG ( 2 , 13 )",
+    "year": 2010,
+    "venue": "AL-Rafidain Journal of Computer Sciences and Mathematics"
+   },
+   {
+    "doi": "10.5539/mas.v13n7p15",
+    "title": "The Optimal Size of {b, t} - Blocking Set When t = 3,4 by Intersection the Tangent in PG (2, q)",
+    "year": 2019,
+    "venue": "Modern Applied Science"
+   }
+  ],
+  "doi": "10.33899/edusj.2012.59202",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://edusj.mosuljournals.com/article_59202_a182e2452155134808170d8159a47b87.pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W3023230043",
+    "doi": null,
+    "title": "Review of Blokuis, A., On the size of a blocking set in PG(2,p)",
+    "year": 1996,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W2024664845",
+    "doi": "https://doi.org/10.1006/jcta.1999.2998",
+    "title": "On the Size of the Smallest Non-Classical Blocking Set of R\u00e9dei Type in PG(2, p)",
+    "year": 2000,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0097316599929989/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2006076861",
+    "doi": "https://doi.org/10.1007/s00022-007-1888-9",
+    "title": "Minimal blocking sets of size 2p \u2013 2 and 2p \u2013 3 in PG(2, p), p prime and p > 5",
+    "year": 2008,
+    "oa_url": null
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2406.01459v1",
+    "title": "Block Sizes in the Block Sets Conjecture"
+   },
+   {
+    "id": "http://arxiv.org/abs/1805.03165v2",
+    "title": "A construction of product blocks with a fixed block size"
+   },
+   {
+    "id": "http://arxiv.org/abs/2611.00598v1",
+    "title": "Quantum Diffusion and the Block-Size Crossover in the Block Anderson Model"
+   }
+  ]
+ },
+ {
+  "key": "BSS11",
+  "title": "Blocking sets in projective spaces Blokhuis Sziklai Szonyi",
+  "crossref": [
+   {
+    "doi": "10.1515/advgeom-2012-0019",
+    "title": "A characterization of multiple (n \u2013 k)-blocking sets in projective spaces of square order",
+    "year": 2012,
+    "venue": "Advances in Geometry"
+   },
+   {
+    "doi": "10.1007/s00022-003-1699-6",
+    "title": "Blocking sets in projective spaces and polar spaces",
+    "year": 2003,
+    "venue": "Journal of Geometry"
+   },
+   {
+    "doi": "10.1112/blms/18.2.132",
+    "title": "Blocking Sets in Desarguesian Projective Planes",
+    "year": 1986,
+    "venue": "Bulletin of the London Mathematical Society"
+   }
+  ],
+  "doi": "10.1515/advgeom-2012-0019",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://biblio.ugent.be/publication/3260012",
+    "https://real.mtak.hu/16785/1/fsszwadv.pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W269686090",
+    "doi": "https://doi.org/10.1016/j.disc.2015.09.016",
+    "title": "On MPS construction of blocking sets in projective spaces: A generalization",
+    "year": 2015,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0012365X15003374/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2075180363",
+    "doi": "https://doi.org/10.1515/advgeom-2012-0019",
+    "title": "A characterization of multiple (n \u2013 k)-blocking sets in projective spaces of square order",
+    "year": 2012,
+    "oa_url": "https://biblio.ugent.be/publication/3260012"
+   },
+   {
+    "id": "https://openalex.org/W3137486103",
+    "doi": "https://doi.org/10.1109/tit.2021.3123730",
+    "title": "Short Minimal Codes and Covering Codes via Strong Blocking Sets in Projective Spaces",
+    "year": 2021,
+    "oa_url": "https://arxiv.org/pdf/2103.07393"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Szonyi97",
+  "title": "Blocking sets in Desarguesian affine and projective planes",
+  "crossref": [],
+  "doi": null,
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2154186200",
+    "doi": "https://doi.org/10.1006/ffta.1996.0176",
+    "title": "Blocking Sets in Desarguesian Affine and Projective Planes",
+    "year": 1997,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1071579796901768/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2583739487",
+    "doi": null,
+    "title": "Blocking sets in Desarguesian planes",
+    "year": 1996,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W1995978860",
+    "doi": "https://doi.org/10.1112/blms/18.2.132",
+    "title": "Blocking Sets in Desarguesian Projective Planes",
+    "year": 1986,
+    "oa_url": "https://ir.cwi.nl/pub/1816/1816D.pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "SzW18",
+  "title": "Stability of k mod p multisets and small weight codewords of the code generated by the lines of PG(2,q)",
+  "crossref": [],
+  "doi": null,
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2792328706",
+    "doi": "https://doi.org/10.1016/j.jcta.2018.02.005",
+    "title": "Stability of k mod p multisets and small weight codewords of the code generated by the lines of PG(2,q)",
+    "year": 2018,
+    "oa_url": "https://doi.org/10.1016/j.jcta.2018.02.005"
+   },
+   {
+    "id": "https://openalex.org/W4405033041",
+    "doi": "https://doi.org/10.1007/s10623-025-01777-8",
+    "title": "Multisets with few special directions and small weight codewords in desarguesian planes",
+    "year": 2026,
+    "oa_url": "https://arxiv.org/pdf/2411.19201"
+   },
+   {
+    "id": "https://openalex.org/W3012711786",
+    "doi": "https://doi.org/10.1016/j.jcta.2020.105395",
+    "title": "Small weight codewords of projective geometric codes",
+    "year": 2021,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0097316520301874"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2406.06984v3",
+    "title": "On the H\u00f6lder Stability of Multiset and Graph Neural Networks"
+   },
+   {
+    "id": "http://arxiv.org/abs/1901.09649v1",
+    "title": "Stability of k mod p multisets and small weight codewords of the code generated by the lines of PG(2, q)"
+   }
+  ]
+ },
+ {
+  "key": "SzW01",
+  "title": "Small blocking sets in higher dimensions",
+  "crossref": [
+   {
+    "doi": "10.1006/jcta.2000.3152",
+    "title": "Small Blocking Sets in Higher Dimensions",
+    "year": 2001,
+    "venue": "Journal of Combinatorial Theory, Series A"
+   },
+   {
+    "doi": "10.1007/pl00009807",
+    "title": "On Small Blocking Sets",
+    "year": 1998,
+    "venue": "COMBINATORICA"
+   },
+   {
+    "doi": "10.1201/9781315120072-9",
+    "title": "Arcs, caps, unitals and blocking sets in higher dimensional spaces",
+    "year": 2019,
+    "venue": "Finite Geometries"
+   }
+  ],
+  "doi": "10.1006/jcta.2000.3152",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://doi.org/10.1006/jcta.2000.3152"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2019004548",
+    "doi": "https://doi.org/10.1006/jcta.2000.3152",
+    "title": "Small Blocking Sets in Higher Dimensions",
+    "year": 2001,
+    "oa_url": "https://doi.org/10.1006/jcta.2000.3152"
+   },
+   {
+    "id": "https://openalex.org/W2156803240",
+    "doi": "https://doi.org/10.1007/jhep12(2014)177",
+    "title": "Holomorphic blocks in three dimensions",
+    "year": 2014,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/JHEP12(2014)177.pdf"
+   },
+   {
+    "id": "https://openalex.org/W1820922198",
+    "doi": "https://doi.org/10.37236/446",
+    "title": "On the Linearity of Higher-Dimensional Blocking Sets",
+    "year": 2010,
+    "oa_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v17i1r174/pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Ball96",
+  "title": "Multiple blocking sets and arcs in finite planes",
+  "crossref": [
+   {
+    "doi": "10.1112/jlms/54.3.581",
+    "title": "Multiple Blocking Sets and Arcs in Finite Planes",
+    "year": 1996,
+    "venue": "Journal of the London Mathematical Society"
+   },
+   {
+    "doi": "10.1201/9781315120072-7",
+    "title": "(k, n)-arcs and multiple blocking sets",
+    "year": 2019,
+    "venue": "Finite Geometries"
+   },
+   {
+    "doi": "10.1016/j.ffa.2019.101624",
+    "title": "On multiple blocking sets and blocking semiovals in finite non-Desarguesian planes",
+    "year": 2020,
+    "venue": "Finite Fields and Their Applications"
+   }
+  ],
+  "doi": "10.1112/jlms/54.3.581",
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2009045150",
+    "doi": "https://doi.org/10.1112/jlms/54.3.581",
+    "title": "Multiple Blocking Sets and Arcs in Finite Planes",
+    "year": 1996,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W1987039975",
+    "doi": "https://doi.org/10.1016/s0195-6698(13)80101-1",
+    "title": "Constructions of Large Arcs and Blocking Sets in Finite Planes",
+    "year": 1991,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0195669813801011/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2324078777",
+    "doi": "https://doi.org/10.37236/5717",
+    "title": "Blocking and Double Blocking Sets in Finite Planes",
+    "year": 2016,
+    "oa_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v23i2p5/pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "BallBlokhuis96",
+  "title": "On the size of a double blocking set in PG(2,q)",
+  "crossref": [
+   {
+    "doi": "10.33899/edusj.2012.59202",
+    "title": "minimal blocking set of size (30) in PG (2,19) plane",
+    "year": 2012,
+    "venue": "Journal of Education and Science"
+   },
+   {
+    "doi": "10.33899/csmj.2010.163898",
+    "title": "The Minimal Blocking Set Of Size 22 In PG ( 2 , 13 )",
+    "year": 2010,
+    "venue": "AL-Rafidain Journal of Computer Sciences and Mathematics"
+   },
+   {
+    "doi": "10.5539/mas.v13n7p15",
+    "title": "The Optimal Size of {b, t} - Blocking Set When t = 3,4 by Intersection the Tangent in PG (2, q)",
+    "year": 2019,
+    "venue": "Modern Applied Science"
+   }
+  ],
+  "doi": "10.33899/edusj.2012.59202",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://edusj.mosuljournals.com/article_59202_a182e2452155134808170d8159a47b87.pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2798373034",
+    "doi": "https://doi.org/10.1016/j.ejc.2019.01.004",
+    "title": "Double blocking sets of size 3q\u22121 in PG(2,q)",
+    "year": 2019,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0195669819300046/pdf"
+   },
+   {
+    "id": "https://openalex.org/W1838523206",
+    "doi": "https://doi.org/10.1002/jcd.21347",
+    "title": "The 2\u2010Blocking Number and the Upper Chromatic Number of PG(2,q)",
+    "year": 2013,
+    "oa_url": "https://real.mtak.hu/13978/1/ucn2blFIN.pdf"
+   },
+   {
+    "id": "https://openalex.org/W1981781899",
+    "doi": "https://doi.org/10.1006/eujc.1996.0036",
+    "title": "On the Size of a Triple Blocking Set inPG(2,q)",
+    "year": 1996,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0195669896900360/pdf"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/1104.0478v1",
+    "title": "Recursive double-size fixed precision arithmetic"
+   },
+   {
+    "id": "http://arxiv.org/abs/2104.10220v1",
+    "title": "Doubling the size of quantum simulators by entanglement forging"
+   },
+   {
+    "id": "http://arxiv.org/abs/1305.6693v1",
+    "title": "Drawing the double circle on a grid of minimum size"
+   }
+  ]
+ },
+ {
+  "key": "DHSV16",
+  "title": "Blocking and double blocking sets in finite planes",
+  "crossref": [
+   {
+    "doi": "10.37236/5717",
+    "title": "Blocking and Double Blocking Sets in Finite Planes",
+    "year": 2016,
+    "venue": "The Electronic Journal of Combinatorics"
+   },
+   {
+    "doi": "10.1016/j.ffa.2019.101624",
+    "title": "On multiple blocking sets and blocking semiovals in finite non-Desarguesian planes",
+    "year": 2020,
+    "venue": "Finite Fields and Their Applications"
+   },
+   {
+    "doi": "10.1006/ffta.1996.0176",
+    "title": "Blocking Sets in Desarguesian Affine and Projective Planes",
+    "year": 1997,
+    "venue": "Finite Fields and Their Applications"
+   }
+  ],
+  "doi": "10.37236/5717",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v23i2p5/pdf",
+    "https://biblio.ugent.be/publication/8507287/file/8566530"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2324078777",
+    "doi": "https://doi.org/10.37236/5717",
+    "title": "Blocking and Double Blocking Sets in Finite Planes",
+    "year": 2016,
+    "oa_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v23i2p5/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2993107159",
+    "doi": "https://doi.org/10.1016/j.ffa.2019.101624",
+    "title": "On multiple blocking sets and blocking semiovals in finite non-Desarguesian planes",
+    "year": 2019,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1071579719301273/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2154186200",
+    "doi": "https://doi.org/10.1006/ffta.1996.0176",
+    "title": "Blocking Sets in Desarguesian Affine and Projective Planes",
+    "year": 1997,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1071579796901768/pdf"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/1805.01267v2",
+    "title": "Double blocking sets of size $3q-1$ in $\\mathrm{PG}(2,q)$"
+   }
+  ]
+ },
+ {
+  "key": "CsH19",
+  "title": "Double blocking sets of size 3q-1 in PG(2,q)",
+  "crossref": [
+   {
+    "doi": "10.55016/ojs/cdm.v15i2.67943",
+    "title": "Minimum size blocking sets of certain line sets with respect to an elliptic quadric in $PG(3,q)$",
+    "year": 2020,
+    "venue": "Contributions to Discrete Mathematics"
+   },
+   {
+    "doi": "10.21203/rs.3.rs-3313695/v1",
+    "title": "Classification of minimal blocking sets in PG(2, 9)",
+    "year": 2023,
+    "venue": ""
+   },
+   {
+    "doi": "10.1007/s00022-007-1888-9",
+    "title": "Minimal blocking sets of size 2p \u2013 2 and 2p \u2013 3 in PG(2, p), p prime and p &gt; 5",
+    "year": 2008,
+    "venue": "Journal of Geometry"
+   }
+  ],
+  "doi": "10.55016/ojs/cdm.v15i2.67943",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://cdm.ucalgary.ca/article/download/67943/54225",
+    "https://biblio.ugent.be/publication/8691938/file/8691941.pdf",
+    "https://doi.org/10.11575/cdm.v15i2.67943",
+    "https://doi.org/10.11575/cdm.v15i2.67943.g54225",
+    "https://cdm.ucalgary.ca/article/download/67943/54225"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2798373034",
+    "doi": "https://doi.org/10.1016/j.ejc.2019.01.004",
+    "title": "Double blocking sets of size 3q\u22121 in PG(2,q)",
+    "year": 2019,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0195669819300046/pdf"
+   },
+   {
+    "id": "https://openalex.org/W1838523206",
+    "doi": "https://doi.org/10.1002/jcd.21347",
+    "title": "The 2\u2010Blocking Number and the Upper Chromatic Number of PG(2,q)",
+    "year": 2013,
+    "oa_url": "https://real.mtak.hu/13978/1/ucn2blFIN.pdf"
+   },
+   {
+    "id": "https://openalex.org/W7165182231",
+    "doi": "https://doi.org/10.1016/j.ejc.2026.104414",
+    "title": "Small 3-fold blocking sets in PG(2,pn)",
+    "year": 2026,
+    "oa_url": "https://doi.org/10.1016/j.ejc.2026.104414"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/1805.01267v2",
+    "title": "Double blocking sets of size $3q-1$ in $\\mathrm{PG}(2,q)$"
+   }
+  ]
+ },
+ {
+  "key": "BLSS07",
+  "title": "On multiple blocking sets in Galois planes",
+  "crossref": [
+   {
+    "doi": "10.1515/advgeom.2007.003",
+    "title": "On multiple blocking sets in Galois planes",
+    "year": 2007,
+    "venue": "advg"
+   },
+   {
+    "doi": "10.1007/bf01204725",
+    "title": "Note on the existence of large minimal blocking sets in galois planes",
+    "year": 1992,
+    "venue": "Combinatorica"
+   },
+   {
+    "doi": "10.1016/j.disc.2007.07.103",
+    "title": "Small proper double blocking sets in Galois planes of prime order",
+    "year": 2008,
+    "venue": "Discrete Mathematics"
+   }
+  ],
+  "doi": "10.1515/advgeom.2007.003",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://research.tue.nl/en/publications/67f2d51b-160a-45e4-9311-604947157378"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2081203530",
+    "doi": "https://doi.org/10.1515/advgeom.2007.003",
+    "title": "On multiple blocking sets in Galois planes",
+    "year": 2007,
+    "oa_url": "https://research.tue.nl/en/publications/67f2d51b-160a-45e4-9311-604947157378"
+   },
+   {
+    "id": "https://openalex.org/W2154186200",
+    "doi": "https://doi.org/10.1006/ffta.1996.0176",
+    "title": "Blocking Sets in Desarguesian Affine and Projective Planes",
+    "year": 1997,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1071579796901768/pdf"
+   },
+   {
+    "id": "https://openalex.org/W66314852",
+    "doi": "https://doi.org/10.1007/978-1-4614-0709-6_15",
+    "title": "The Use of Blocking Sets in Galois Geometries and in Related Research Areas",
+    "year": 2011,
+    "oa_url": "https://biblio.ugent.be/publication/2140360/file/6772457.pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "BSS99",
+  "title": "Lacunary polynomials, multiple blocking sets and Baer subplanes",
+  "crossref": [
+   {
+    "doi": "10.1112/s0024610799007875",
+    "title": "Lacunary Polynomials, Multiple Blocking Sets and Baer Subplanes",
+    "year": 1999,
+    "venue": "Journal of the London Mathematical Society"
+   },
+   {
+    "doi": "10.1090/s0002-9904-1970-12470-3",
+    "title": "Baer subplanes and blocking sets",
+    "year": 1970,
+    "venue": "Bulletin of the American Mathematical Society"
+   },
+   {
+    "doi": "10.1007/s10623-018-0575-1",
+    "title": "Relative blocking sets of unions of Baer subplanes",
+    "year": 2018,
+    "venue": "Designs, Codes and Cryptography"
+   }
+  ],
+  "doi": "10.1112/s0024610799007875",
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2096015492",
+    "doi": "https://doi.org/10.1112/s0024610799007875",
+    "title": "Lacunary Polynomials, Multiple Blocking Sets and Baer Subplanes",
+    "year": 1999,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W2081203530",
+    "doi": "https://doi.org/10.1515/advgeom.2007.003",
+    "title": "On multiple blocking sets in Galois planes",
+    "year": 2007,
+    "oa_url": "https://research.tue.nl/en/publications/67f2d51b-160a-45e4-9311-604947157378"
+   },
+   {
+    "id": "https://openalex.org/W2125513242",
+    "doi": "https://doi.org/10.48550/arxiv.math/0304463",
+    "title": "Combinatorial problems in finite geometry and lacunary polynomials",
+    "year": 2003,
+    "oa_url": "https://arxiv.org/pdf/math/0304463"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Gacs03",
+  "title": "On a generalization of Redei's theorem",
+  "crossref": [
+   {
+    "doi": "10.3840/003532",
+    "title": "A Generalization of Hansen's Theorem",
+    "year": 2008,
+    "venue": "Wolfram Demonstrations Project"
+   },
+   {
+    "doi": "10.3840/08003532",
+    "title": "A Generalization of Hansen's Theorem",
+    "year": 2008,
+    "venue": "Wolfram Demonstrations Project"
+   },
+   {
+    "doi": "10.21136/cpm.1985.118251",
+    "title": "A generalization of Tichonov theorem",
+    "year": 1985,
+    "venue": "\u010casopis pro p\u011bstov\u00e1n\u00ed matematiky"
+   }
+  ],
+  "doi": "10.3840/003532",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://doi.org/10.3840/08003532",
+    "https://doi.org/10.3840/003532"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2074001034",
+    "doi": "https://doi.org/10.1080/09720529.2006.10698064",
+    "title": "Some generalizations of R\u00e9dei\u2019s theorem",
+    "year": 2006,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W2099504239",
+    "doi": "https://doi.org/10.1093/qmath/5.1.130",
+    "title": "THE GENERALIZATION OF A THEOREM OF L. R\u00c9DEI'S",
+    "year": 1954,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W7248984522",
+    "doi": null,
+    "title": "An extension of Redei's generalization of the Euler-Fermat theorem",
+    "year": 1978,
+    "oa_url": null
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Sziklai08",
+  "title": "On small blocking sets and their linearity",
+  "crossref": [
+   {
+    "doi": "10.1016/j.jcta.2008.01.006",
+    "title": "On small blocking sets and their linearity",
+    "year": 2008,
+    "venue": "Journal of Combinatorial Theory, Series A"
+   },
+   {
+    "doi": "10.37236/446",
+    "title": "On the Linearity of Higher-Dimensional Blocking Sets",
+    "year": 2010,
+    "venue": "The Electronic Journal of Combinatorics"
+   },
+   {
+    "doi": "10.1007/pl00009807",
+    "title": "On Small Blocking Sets",
+    "year": 1998,
+    "venue": "COMBINATORICA"
+   }
+  ],
+  "doi": "10.1016/j.jcta.2008.01.006",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://doi.org/10.1016/j.jcta.2008.01.006"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2048349637",
+    "doi": "https://doi.org/10.1016/j.jcta.2008.01.006",
+    "title": "On small blocking sets and their linearity",
+    "year": 2008,
+    "oa_url": "https://doi.org/10.1016/j.jcta.2008.01.006"
+   },
+   {
+    "id": "https://openalex.org/W2068741285",
+    "doi": "https://doi.org/10.48550/arxiv.math/0308288",
+    "title": "Blocking sets in small finite linear spaces",
+    "year": 2003,
+    "oa_url": "https://arxiv.org/pdf/math/0308288"
+   },
+   {
+    "id": "https://openalex.org/W2962755865",
+    "doi": null,
+    "title": "Blockings sets in small finite linear spaces",
+    "year": 2006,
+    "oa_url": null
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "SzGW03",
+  "title": "On the spectrum of minimal blocking sets",
+  "crossref": [
+   {
+    "doi": "10.1016/s0012-365x(99)00082-5",
+    "title": "The spectrum of minimal blocking sets",
+    "year": 1999,
+    "venue": "Discrete Mathematics"
+   },
+   {
+    "doi": "10.1007/s00022-003-1702-2",
+    "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+    "year": 2003,
+    "venue": "Journal of Geometry"
+   },
+   {
+    "doi": "10.21203/rs.3.rs-3313695/v1",
+    "title": "Classification of minimal blocking sets in PG(2, 9)",
+    "year": 2023,
+    "venue": ""
+   }
+  ],
+  "doi": "10.1016/s0012-365x(99)00082-5",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://www.sciencedirect.com/science/article/pii/S0012365X99000825/pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2070377429",
+    "doi": "https://doi.org/10.1016/s0012-365x(99)00082-5",
+    "title": "The spectrum of minimal blocking sets",
+    "year": 1999,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0012365X99000825/pdf"
+   },
+   {
+    "id": "https://openalex.org/W158588660",
+    "doi": "https://doi.org/10.1007/s00022-003-1702-2",
+    "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+    "year": 2003,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W2010734660",
+    "doi": "https://doi.org/10.1007/s10623-010-9372-1",
+    "title": "A spectrum result on minimal blocking sets with respect to the planes of PG(3, q), q odd",
+    "year": 2010,
+    "oa_url": "https://biblio.ugent.be/publication/978929/file/978965.pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "BBBSS99",
+  "title": "On the number of slopes of the graph of a function defined on a finite field",
+  "crossref": [
+   {
+    "doi": "10.1006/jcta.1998.2915",
+    "title": "On the Number of Slopes of the Graph of a Function Defined on a Finite Field",
+    "year": 1999,
+    "venue": "Journal of Combinatorial Theory, Series A"
+   },
+   {
+    "doi": "10.58837/chula.the.2020.302",
+    "title": "Graph and number theoretic properties of certain maps over finite field",
+    "year": null,
+    "venue": ""
+   },
+   {
+    "doi": "10.5802/jtnb.809",
+    "title": "Lower bounds on the class number of algebraic function fields defined over any finite field",
+    "year": 2012,
+    "venue": "Journal de th\u00e9orie des nombres de Bordeaux"
+   }
+  ],
+  "doi": "10.1006/jcta.1998.2915",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://doi.org/10.1006/jcta.1998.2915",
+    "https://research.tue.nl/en/publications/1c926052-ce94-406d-9b8b-b6c7d212effd"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W1985247184",
+    "doi": "https://doi.org/10.1006/jcta.1998.2915",
+    "title": "On the Number of Slopes of the Graph of a Function Defined on a Finite Field",
+    "year": 1999,
+    "oa_url": "https://doi.org/10.1006/jcta.1998.2915"
+   },
+   {
+    "id": "https://openalex.org/W2019830914",
+    "doi": "https://doi.org/10.1007/s10801-006-7396-4",
+    "title": "On the graph of a function in two variables over a finite field",
+    "year": 2006,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10801-006-7396-4.pdf"
+   },
+   {
+    "id": "https://openalex.org/W4406293721",
+    "doi": "https://doi.org/10.1515/forum-2023-0353",
+    "title": "On the stabilizer of the graph of linear functions over finite fields",
+    "year": 2025,
+    "oa_url": "https://arxiv.org/pdf/2401.06085"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/1701.06700v2",
+    "title": "Extreme functions with an arbitrary number of slopes"
+   },
+   {
+    "id": "http://arxiv.org/abs/math/0505295v1",
+    "title": "Sloping Binary Numbers: A New Sequence Related to the Binary Numbers"
+   },
+   {
+    "id": "http://arxiv.org/abs/2108.07599v3",
+    "title": "Slope norm and an algorithm to compute the crosscap number"
+   }
+  ]
+ },
+ {
+  "key": "Ball03",
+  "title": "On intersection sets in Desarguesian affine spaces",
+  "crossref": [
+   {
+    "doi": "10.1006/eujc.2000.0350",
+    "title": "On Intersection Sets in Desarguesian Affine Spaces",
+    "year": 2000,
+    "venue": "European Journal of Combinatorics"
+   },
+   {
+    "doi": "10.1007/s10623-012-9783-2",
+    "title": "On the sharpness of Bruen\u2019s bound for intersection sets in Desarguesian affine spaces",
+    "year": 2012,
+    "venue": "Designs, Codes and Cryptography"
+   },
+   {
+    "doi": "10.37236/3434",
+    "title": "On Sets with Few Intersection Numbers in Finite Projective and Affine Spaces",
+    "year": 2014,
+    "venue": "The Electronic Journal of Combinatorics"
+   }
+  ],
+  "doi": "10.1006/eujc.2000.0350",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://www.sciencedirect.com/science/article/pii/S0195669800903500/pdf",
+    "https://research.tue.nl/en/publications/701985c9-3510-40da-9ad2-127ae0629263"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2017815578",
+    "doi": "https://doi.org/10.1006/eujc.2000.0350",
+    "title": "On Intersection Sets in Desarguesian Affine Spaces",
+    "year": 2000,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0195669800903500/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2027916974",
+    "doi": "https://doi.org/10.1007/s10623-012-9783-2",
+    "title": "On the sharpness of Bruen\u2019s bound for intersection sets in Desarguesian affine spaces",
+    "year": 2012,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W2154186200",
+    "doi": "https://doi.org/10.1006/ffta.1996.0176",
+    "title": "Blocking Sets in Desarguesian Affine and Projective Planes",
+    "year": 1997,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1071579796901768/pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Bagchi",
+  "title": "The fourth smallest Hamming weight in the code of the projective plane over Z/pZ",
+  "crossref": [
+   {
+    "doi": "10.1142/s0219498825410336",
+    "title": "The fourth smallest Hamming weight in the code of the projective plane over \u2124/p\u2124",
+    "year": 2025,
+    "venue": "Journal of Algebra and Its Applications"
+   },
+   {
+    "doi": "10.1109/ncc.2018.8600134",
+    "title": "Determining the Generalized Hamming Weight Hierarchy of the Binary Projective Reed-Muller Code",
+    "year": 2018,
+    "venue": "2018 Twenty Fourth National Conference on Communications (NCC)"
+   },
+   {
+    "doi": "10.33899/jwups.v1i4.28990",
+    "title": "New Linear code From Projective Plane Over GF(13)",
+    "year": 2025,
+    "venue": "Journal of Wahj Al-Ulom for Pure Sciences"
+   }
+  ],
+  "doi": "10.1142/s0219498825410336",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://arxiv.org/pdf/1712.07391"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W4414683135",
+    "doi": "https://doi.org/10.1142/s0219498825410336",
+    "title": "The fourth smallest Hamming weight in the code of the projective plane over \u2124/p\u2124",
+    "year": 2025,
+    "oa_url": "https://arxiv.org/pdf/1712.07391"
+   },
+   {
+    "id": "https://openalex.org/W2784438122",
+    "doi": "https://doi.org/10.1007/s10623-019-00623-y",
+    "title": "A coding theoretic approach to the uniqueness conjecture for projective planes of prime order",
+    "year": 2019,
+    "oa_url": "https://arxiv.org/pdf/1801.07038"
+   },
+   {
+    "id": "https://openalex.org/W4395956596",
+    "doi": "https://doi.org/10.1007/s10623-024-01397-8",
+    "title": "Small weight codewords of projective geometric codes II",
+    "year": 2024,
+    "oa_url": "https://biblio.vub.ac.be/vubirfiles/111579683/Small_weight_codewords_of_projective_geometric_codes_II.pdf"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/1712.07391v1",
+    "title": "The fourth smallest Hamming weight in the code of the projective plane over $\\mathbb{Z}/p \\mathbb{Z}$"
+   }
+  ]
+ },
+ {
+  "key": "FFSVW08",
+  "title": "Small weight codewords in the codes arising from Desarguesian projective planes",
+  "crossref": [],
+  "doi": null,
+  "openalex": [
+   {
+    "id": "https://openalex.org/W1981550344",
+    "doi": "https://doi.org/10.1007/s10623-007-9126-x",
+    "title": "Small weight codewords in the codes arising from Desarguesian projective planes",
+    "year": 2007,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W1998786313",
+    "doi": "https://doi.org/10.1016/j.jcta.2008.09.004",
+    "title": "An empty interval in the spectrum of small weight codewords in the code from points and k-spaces of PG(n,q)",
+    "year": 2009,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0097316509000041/pdf"
+   },
+   {
+    "id": "https://openalex.org/W4405033041",
+    "doi": "https://doi.org/10.1007/s10623-025-01777-8",
+    "title": "Multisets with few special directions and small weight codewords in desarguesian planes",
+    "year": 2026,
+    "oa_url": "https://arxiv.org/pdf/2411.19201"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/2309.00490v1",
+    "title": "Small weight codewords of projective geometric codes II"
+   },
+   {
+    "id": "http://arxiv.org/abs/1104.1320v1",
+    "title": "On the geometry of small weight codewords of dual algebraic geometric codes"
+   },
+   {
+    "id": "http://arxiv.org/abs/2302.04718v1",
+    "title": "A note on small weight codewords of projective geometric codes and on the smallest sets of even type"
+   }
+  ]
+ },
+ {
+  "key": "Ball_book",
+  "title": "Finite Geometry and Combinatorial Applications",
+  "crossref": [],
+  "doi": null,
+  "openalex": [
+   {
+    "id": "https://openalex.org/W1202140774",
+    "doi": "https://doi.org/10.1017/cbo9781316257449",
+    "title": "Finite Geometry and Combinatorial Applications",
+    "year": 2015,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W7249342541",
+    "doi": null,
+    "title": "Book review of: S. Ball, Finite geometry and combinatorial applications",
+    "year": 2017,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W2483136700",
+    "doi": "https://doi.org/10.1016/b978-0-7204-2832-2.50009-9",
+    "title": "SOME COMBINATORIAL APPLICATIONS OF FINITE GEOMETRIES",
+    "year": 1976,
+    "oa_url": null
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "BallBlokhuisGacsSziklaiWeiner",
+  "title": "On linear codes whose weights and length have a common divisor",
+  "crossref": [
+   {
+    "doi": "10.1016/j.aim.2006.07.011",
+    "title": "On linear codes whose weights and length have a common divisor",
+    "year": 2007,
+    "venue": "Advances in Mathematics"
+   },
+   {
+    "doi": "10.1007/s10623-011-9514-0",
+    "title": "On cyclic codes of length $${2^{2^r}-1}$$ with two zeros whose dual codes have three weights",
+    "year": 2011,
+    "venue": "Designs, Codes and Cryptography"
+   },
+   {
+    "doi": "10.1349/ddlp.1727",
+    "title": "Generalized weights for linear codes.",
+    "year": null,
+    "venue": ""
+   }
+  ],
+  "doi": "10.1016/j.aim.2006.07.011",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://doi.org/10.1016/j.aim.2006.07.011",
+    "https://research.tue.nl/en/publications/0d5fa363-4a78-4976-85d4-de8cf907cf2f"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2032139439",
+    "doi": "https://doi.org/10.1016/j.aim.2006.07.011",
+    "title": "On linear codes whose weights and length have a common divisor",
+    "year": 2006,
+    "oa_url": "https://doi.org/10.1016/j.aim.2006.07.011"
+   },
+   {
+    "id": "https://openalex.org/W2808625055",
+    "doi": "https://doi.org/10.1016/j.ffa.2019.02.001",
+    "title": "Two-weight and three-weight linear codes based on Weil sums",
+    "year": 2019,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1071579719300127/pdf"
+   },
+   {
+    "id": "https://openalex.org/W7212174752",
+    "doi": "https://doi.org/10.1007/s00493-026-00225-y",
+    "title": "Multisets Meeting Lines in 0 Modulo p Points and an Improvement of the Bagchi-Inamdar Bound",
+    "year": 2026,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s00493-026-00225-y.pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Weiner_tfold",
+  "title": "On the stability of small blocking sets",
+  "crossref": [
+   {
+    "doi": "10.1007/s10801-013-0487-0",
+    "title": "On the stability of small blocking sets",
+    "year": 2013,
+    "venue": "Journal of Algebraic Combinatorics"
+   },
+   {
+    "doi": "10.1007/pl00009807",
+    "title": "On Small Blocking Sets",
+    "year": 1998,
+    "venue": "COMBINATORICA"
+   },
+   {
+    "doi": "10.1016/s0012-365x(99)00090-4",
+    "title": "Small minimal blocking sets and complete k-arcs in PG(2,p3)",
+    "year": 1999,
+    "venue": "Discrete Mathematics"
+   }
+  ],
+  "doi": "10.1007/s10801-013-0487-0",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://link.springer.com/content/pdf/10.1007%2Fs10801-013-0487-0.pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2012408608",
+    "doi": "https://doi.org/10.1007/s10801-013-0487-0",
+    "title": "On the stability of small blocking sets",
+    "year": 2013,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007%2Fs10801-013-0487-0.pdf"
+   },
+   {
+    "id": "https://openalex.org/W2782559373",
+    "doi": "https://doi.org/10.1016/j.enggeo.2018.01.010",
+    "title": "Block toppling stability in the case of rock blocks with rounded edges",
+    "year": 2018,
+    "oa_url": "https://iris.unito.it/bitstream/2318/1684292/4/ENGEO_2017_1239_ferrero%20LG.pdf"
+   },
+   {
+    "id": "https://openalex.org/W2600248904",
+    "doi": null,
+    "title": "Network Bargaining: Creating Stability Using Blocking Sets",
+    "year": 2012,
+    "oa_url": "https://uwspace.uwaterloo.ca/bitstreams/acccee25-7a11-4b74-bb9e-a76f398b5f88/download"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "HarrachWeiner",
+  "title": "Weighted multisets k mod p blocking",
+  "crossref": [
+   {
+    "doi": "10.1007/s10623-010-9397-5",
+    "title": "Multiple blocking sets and multisets in Desarguesian planes",
+    "year": 2010,
+    "venue": "Designs, Codes and Cryptography"
+   },
+   {
+    "doi": "10.51224/srxiv.590",
+    "title": "Fuzzy Multisets and Iterated Fuzzy Multisets",
+    "year": 2025,
+    "venue": ""
+   },
+   {
+    "doi": "10.3934/math.20241336",
+    "title": "An innovative algorithm based on weighted fuzzy soft multisets and its application in selecting optimal construction materials",
+    "year": 2024,
+    "venue": "AIMS Mathematics"
+   }
+  ],
+  "doi": "10.1007/s10623-010-9397-5",
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2593775422",
+    "doi": "https://doi.org/10.48550/arxiv.1703.02147",
+    "title": "Zero-sum multisets mod p with an application to surface automorphisms",
+    "year": 2017,
+    "oa_url": "https://arxiv.org/pdf/1703.02147"
+   },
+   {
+    "id": "https://openalex.org/W4399317483",
+    "doi": "https://doi.org/10.48550/arxiv.2405.20652",
+    "title": "Sign is Not a Remedy: Multiset-to-Multiset Message Passing for Learning on Heterophilic Graphs",
+    "year": 2024,
+    "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/liang24c/liang24c.pdf"
+   },
+   {
+    "id": "https://openalex.org/W4399115724",
+    "doi": "https://doi.org/10.48550/arxiv.2405.16519",
+    "title": "Fourier Sliced-Wasserstein Embedding for Multisets and Measures",
+    "year": 2025,
+    "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/3dbb8b6b5576b85afb3037e9630812dc-Paper-Conference.pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "BlokhuisMultiset",
+  "title": "Blokhuis Brouwer Szonyi covering all points except one",
+  "crossref": [
+   {
+    "doi": "10.1007/s10801-009-0204-1",
+    "title": "Covering all points except one",
+    "year": 2009,
+    "venue": "Journal of Algebraic Combinatorics"
+   },
+   {
+    "doi": "10.1007/978-0-387-36643-2_3",
+    "title": "Covering All Demand Points",
+    "year": null,
+    "venue": "Springer Optimization and Its Applications"
+   },
+   {
+    "doi": "10.64628/ab.4vyxem97e",
+    "title": "All for one and one for all, except when it comes to NATO",
+    "year": 2015,
+    "venue": ""
+   }
+  ],
+  "doi": "10.1007/s10801-009-0204-1",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://link.springer.com/content/pdf/10.1007/s10801-009-0204-1.pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W4402519177",
+    "doi": "https://doi.org/10.1007/s10474-024-01462-7",
+    "title": "Covering the permutohedron by affine hyperplanes",
+    "year": 2024,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10474-024-01462-7.pdf"
+   },
+   {
+    "id": "https://openalex.org/W3122675848",
+    "doi": "https://doi.org/10.1017/s0963548323000123",
+    "title": "Subspace coverings with multiplicities",
+    "year": 2023,
+    "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/35FD9151D023FE344F47C9CBFB908410/S0963548323000123a.pdf/div-class-title-subspace-coverings-with-multiplicities-div.pdf"
+   },
+   {
+    "id": "https://openalex.org/W4390103527",
+    "doi": "https://doi.org/10.5070/c63362787",
+    "title": "Covering grids with multiplicity",
+    "year": 2023,
+    "oa_url": "https://escholarship.org/content/qt7p97h8mn/qt7p97h8mn.pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Szonyi_tangent",
+  "title": "Szonyi Weiner on the stability of sets of even type",
+  "crossref": [
+   {
+    "doi": "10.1016/j.aim.2014.09.007",
+    "title": "On the stability of sets of even type",
+    "year": 2014,
+    "venue": "Advances in Mathematics"
+   },
+   {
+    "doi": "10.2172/6090264",
+    "title": "Stability of elongated cross-section tokamaks to axisymmetric even poloidal mode number deformations",
+    "year": 1989,
+    "venue": ""
+   },
+   {
+    "doi": "10.1007/s00022-010-0055-x",
+    "title": "Small sets of even type in finite projective planes of even order",
+    "year": 2010,
+    "venue": "Journal of Geometry"
+   }
+  ],
+  "doi": "10.1016/j.aim.2014.09.007",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://www.sciencedirect.com/science/article/pii/S0001870814003119/pdf",
+    "https://real.mtak.hu/21824/1/stabeven_final.pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2040347089",
+    "doi": "https://doi.org/10.1016/j.aim.2014.09.007",
+    "title": "On the stability of sets of even type",
+    "year": 2014,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0001870814003119/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2181361020",
+    "doi": "https://doi.org/10.1007/s00493-016-3442-6",
+    "title": "On Bisecants of R\u00e9dei Type Blocking Sets and Applications",
+    "year": 2017,
+    "oa_url": "https://arxiv.org/pdf/1504.06748"
+   },
+   {
+    "id": "https://openalex.org/W4386782966",
+    "doi": "https://doi.org/10.1137/23m1556277",
+    "title": "A Note on Small Weight Codewords of Projective Geometric Codes and on the Smallest Sets of Even Type",
+    "year": 2023,
+    "oa_url": "https://arxiv.org/pdf/2302.04718"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "BallBlokhuisMazzocca",
+  "title": "Maximal arcs in Desarguesian planes of odd order do not exist",
+  "crossref": [
+   {
+    "doi": "10.1007/bf01196129",
+    "title": "Maximal arcs in Desarguesian planes of odd order do not exist",
+    "year": 1997,
+    "venue": "Combinatorica"
+   },
+   {
+    "doi": "10.1515/advg.2003.015",
+    "title": "More maximal arcs in Desarguesian projective planes and their geometric structure",
+    "year": 2003,
+    "venue": "advg"
+   },
+   {
+    "doi": "10.1515/advg.2003.2003.s1.119",
+    "title": "On Mathon\u2019s construction of maximal arcs in Desarguesian planes",
+    "year": 2003,
+    "venue": "advg"
+   }
+  ],
+  "doi": "10.1007/bf01196129",
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2106257734",
+    "doi": "https://doi.org/10.1007/bf01196129",
+    "title": "Maximal arcs in Desarguesian planes of odd order do not exist",
+    "year": 1997,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W2092375161",
+    "doi": "https://doi.org/10.1006/jcta.2001.3218",
+    "title": "New Maximal Arcs in Desarguesian Planes",
+    "year": 2002,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0097316501932182/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2088269814",
+    "doi": "https://doi.org/10.1515/advg.2003.2003.s1.119",
+    "title": "On Mathon\u2019s construction of maximal arcs in Desarguesian planes",
+    "year": 2003,
+    "oa_url": "https://udspace.udel.edu/bitstreams/2f528d16-bdb0-42c8-be3e-e4eead1b0c7f/download"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/math/0401030v1",
+    "title": "On Mathon's construction of maximal arcs in Desarguesian planes. II"
+   }
+  ]
+ },
+ {
+  "key": "Kiss_Szonyi_book",
+  "title": "Finite Geometries Kiss Szonyi",
+  "crossref": [
+   {
+    "doi": "10.1201/9781315120072",
+    "title": "Finite Geometries",
+    "year": 2019,
+    "venue": ""
+   },
+   {
+    "doi": "10.1201/9781315120072-8",
+    "title": "Algebraic curves and finite geometry",
+    "year": 2019,
+    "venue": "Finite Geometries"
+   },
+   {
+    "doi": "10.1201/9781315120072-11",
+    "title": "Hyperovals",
+    "year": 2019,
+    "venue": "Finite Geometries"
+   }
+  ],
+  "doi": "10.1201/9781315120072",
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2471191173",
+    "doi": "https://doi.org/10.1090/conm/632/12633",
+    "title": "Field reduction and linear sets in finite geometry",
+    "year": 2015,
+    "oa_url": "https://biblio.ugent.be/publication/7161211/file/7257080.pdf"
+   },
+   {
+    "id": "https://openalex.org/W4302981066",
+    "doi": null,
+    "title": "Field reduction and linear sets in finite geometry",
+    "year": 2015,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W7162301990",
+    "doi": "https://doi.org/10.48550/arxiv.2605.23644",
+    "title": "Balanced intersection size distributions in finite geometries and vector spaces",
+    "year": 2026,
+    "oa_url": "https://arxiv.org/pdf/2605.23644"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Heger_thesis",
+  "title": "Results on multiple blocking sets Heger",
+  "crossref": [
+   {
+    "doi": "10.1201/9781315120072-7",
+    "title": "(k, n)-arcs and multiple blocking sets",
+    "year": 2019,
+    "venue": "Finite Geometries"
+   },
+   {
+    "doi": "10.1109/tit.2021.3123730",
+    "title": "Short Minimal Codes and Covering Codes via Strong Blocking Sets in Projective Spaces",
+    "year": 2022,
+    "venue": "IEEE Transactions on Information Theory"
+   },
+   {
+    "doi": "10.1007/s00025-020-01269-2",
+    "title": "A General Construction for Blocking Sets in Finite Affine Geometries",
+    "year": 2020,
+    "venue": "Results in Mathematics"
+   }
+  ],
+  "doi": "10.1201/9781315120072-7",
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2324078777",
+    "doi": "https://doi.org/10.37236/5717",
+    "title": "Blocking and Double Blocking Sets in Finite Planes",
+    "year": 2016,
+    "oa_url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v23i2p5/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2983998951",
+    "doi": "https://doi.org/10.1002/jcd.21686",
+    "title": "On the upper chromatic number and multiple blocking sets of PG(n,q)",
+    "year": 2019,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcd.21686"
+   },
+   {
+    "id": "https://openalex.org/W3107539873",
+    "doi": "https://doi.org/10.1515/forum-2020-0338",
+    "title": "On cutting blocking sets and their codes",
+    "year": 2022,
+    "oa_url": "https://arxiv.org/pdf/2011.11101"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "BlokhuisSemiNuclear",
+  "title": "Characterization of seminuclear sets in a finite projective plane",
+  "crossref": [
+   {
+    "doi": "10.1007/bf01225867",
+    "title": "Characterization of seminuclear sets in a finite projective plane",
+    "year": 1991,
+    "venue": "Journal of Geometry"
+   },
+   {
+    "doi": "10.2307/1990814",
+    "title": "Finite Projective Plane Geometries and Difference Sets",
+    "year": 1953,
+    "venue": "Transactions of the American Mathematical Society"
+   },
+   {
+    "doi": "10.1007/978-1-4612-6385-2_10",
+    "title": "A Finite Projective Plane",
+    "year": 1987,
+    "venue": "Projective Geometry"
+   }
+  ],
+  "doi": "10.1007/bf01225867",
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W2053832740",
+    "doi": "https://doi.org/10.1007/bf01225867",
+    "title": "Characterization of seminuclear sets in a finite projective plane",
+    "year": 1991,
+    "oa_url": null
+   },
+   {
+    "id": "https://openalex.org/W1982352694",
+    "doi": "https://doi.org/10.1016/0021-8693(65)90018-9",
+    "title": "Finite semifields and projective planes",
+    "year": 1965,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/0021869365900189/pdf"
+   },
+   {
+    "id": "https://openalex.org/W2166882067",
+    "doi": "https://doi.org/10.1006/jcta.1996.0042",
+    "title": "On the Number of Directions Determined by a Set of Points in an Affine Galois Plane",
+    "year": 1996,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0097316596900424/pdf"
+   }
+  ],
+  "arxiv": []
+ },
+ {
+  "key": "Ball_tfold_prime_arcs",
+  "title": "On sets of points in a finite affine plane meeting every line in a number of points divisible",
+  "crossref": [
+   {
+    "doi": "10.4153/cmb-1967-014-0",
+    "title": "On Finite Plane Sets Containing for Every Pair of Points an Equidistant Point",
+    "year": 1967,
+    "venue": "Canadian Mathematical Bulletin"
+   },
+   {
+    "doi": "10.5269/bspm.81287",
+    "title": "Four Cross-Ratio Maps Sets of Points and their Algebraic Structures in a Line on Desargues Affine Plane",
+    "year": 2026,
+    "venue": "Boletim da Sociedade Paranaense de Matem\u00e1tica"
+   },
+   {
+    "doi": "10.14293/111.000/000034.v1",
+    "title": "On the number of points included in a plane figure with large pairwise distances",
+    "year": 2022,
+    "venue": ""
+   }
+  ],
+  "doi": "10.4153/cmb-1967-014-0",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/53BD826E64751303A225FE35E19BABDA/S0008439500067126a.pdf/div-class-title-on-finite-plane-sets-containing-for-every-pair-of-points-an-equidistant-point-div.pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W4387835960",
+    "doi": "https://doi.org/10.7302/16639",
+    "title": "On Finite Affine Planes And Collineation Groups Of Low Rank.",
+    "year": 1970,
+    "oa_url": "https://deepblue.lib.umich.edu/bitstreams/b0326827-e6dd-4397-adee-c80a76e08b4f/download"
+   },
+   {
+    "id": "https://openalex.org/W4390576046",
+    "doi": "https://doi.org/10.1016/j.disc.2023.113835",
+    "title": "On regular sets of affine type in finite Desarguesian planes and related codes",
+    "year": 2024,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0012365X23005216"
+   },
+   {
+    "id": "https://openalex.org/W2068564568",
+    "doi": "https://doi.org/10.4153/cjm-1982-018-x",
+    "title": "On Automorphism Groups of Divisible Designs",
+    "year": 1982,
+    "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/045F71A7D2116BB366577CC2D83A5852/S0008414X00032727a.pdf/div-class-title-on-automorphism-groups-of-divisible-designs-div.pdf"
+   }
+  ],
+  "arxiv": [
+   {
+    "id": "http://arxiv.org/abs/1108.3092v1",
+    "title": "Upward Point Set Embeddability for Convex Point Sets is in $P$"
+   },
+   {
+    "id": "http://arxiv.org/abs/1808.00706v1",
+    "title": "On hybrid point sets stemming from Halton-type Hammersley point sets and polynomial lattice point sets"
+   },
+   {
+    "id": "http://arxiv.org/abs/2310.17418v1",
+    "title": "Circuit as Set of Points"
+   }
+  ]
+ },
+ {
+  "key": "BKSz",
+  "title": "Blokhuis Kovacs Szonyi blocking sets with few intersection numbers",
+  "crossref": [
+   {
+    "doi": "10.3390/sym17020179",
+    "title": "Symmetric Point Sets with Few Intersection Numbers in PG(r,q)",
+    "year": 2025,
+    "venue": "Symmetry"
+   },
+   {
+    "doi": "10.37236/3434",
+    "title": "On Sets with Few Intersection Numbers in Finite Projective and Affine Spaces",
+    "year": 2014,
+    "venue": "The Electronic Journal of Combinatorics"
+   },
+   {
+    "doi": "10.1006/eujc.2000.0471",
+    "title": "Sets with few Intersection Numbers from Singer Subgroup Orbits",
+    "year": 2001,
+    "venue": "European Journal of Combinatorics"
+   }
+  ],
+  "doi": "10.3390/sym17020179",
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    "https://www.mdpi.com/2073-8994/17/2/179/pdf?version=1737732352",
+    "https://ricerca.univaq.it/bitstream/11697/257059/1/symmetry-17-00179.pdf"
+   ]
+  },
+  "openalex": [
+   {
+    "id": "https://openalex.org/W4405886164",
+    "doi": "https://doi.org/10.1002/jcd.21968",
+    "title": "Avoiding Secants of Given Size in Finite Projective Planes",
+    "year": 2024,
+    "oa_url": "https://arxiv.org/pdf/2409.14213"
+   },
+   {
+    "id": "https://openalex.org/W4412647336",
+    "doi": "https://doi.org/10.55016/ojs/cdm.v3i1.61964",
+    "title": "A survey on semiovals",
+    "year": 2008,
+    "oa_url": "https://cdm.ucalgary.ca/article/download/61964/46669"
+   },
+   {
+    "id": "https://openalex.org/W7242059648",
+    "doi": null,
+    "title": "Unitals and Ovals in Projective Planes",
+    "year": 2026,
+    "oa_url": "https://udspace.udel.edu/bitstreams/8a0736de-8ef4-4704-b28b-44bd7f2f4a94/download"
+   }
+  ],
+  "arxiv": []
+ }
+]

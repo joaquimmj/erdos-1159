@@ -1,0 +1,2236 @@
+{
+ "seeds": {
+  "IP01": "W2130964243",
+  "BI93": "W2559872112",
+  "ESS83": "W2101258583",
+  "AL85": "W7249094792",
+  "Boros88": "W7249243999",
+  "ISW91": "W2605050281",
+  "GSW03": "W158588660",
+  "GS08": "W2074069969"
+ },
+ "level1": {
+  "IP01": [
+   {
+    "openalex": "W158588660",
+    "doi": "https://doi.org/10.1007/s00022-003-1702-2",
+    "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+    "year": 2003,
+    "authors": [
+     "Tamás Szőnyi",
+     "András Gács",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 37,
+    "abstract": null
+   },
+   {
+    "openalex": "W2074069969",
+    "doi": "https://doi.org/10.1007/s10623-007-9149-3",
+    "title": "Random constructions and density results",
+    "year": 2007,
+    "authors": [
+     "András Gács",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 26,
+    "abstract": null
+   }
+  ],
+  "BI93": [
+   {
+    "openalex": "W2130964243",
+    "doi": "https://doi.org/10.1023/a:1026517829321",
+    "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+    "year": 2001,
+    "authors": [
+     "Tibor Illés",
+     "David Pisinger"
+    ],
+    "venue": "Journal of Heuristics",
+    "cited_by_count": 2,
+    "abstract": null
+   }
+  ],
+  "ESS83": [
+   {
+    "openalex": "W2005616548",
+    "doi": "https://doi.org/10.1007/bf01864160",
+    "title": "Matchings and covers in hypergraphs",
+    "year": 1988,
+    "authors": [
+     "Zoltán Füredi"
+    ],
+    "venue": "Graphs and Combinatorics",
+    "cited_by_count": 199,
+    "abstract": null
+   },
+   {
+    "openalex": "W2074069969",
+    "doi": "https://doi.org/10.1007/s10623-007-9149-3",
+    "title": "Random constructions and density results",
+    "year": 2007,
+    "authors": [
+     "András Gács",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 26,
+    "abstract": null
+   },
+   {
+    "openalex": "W2046223482",
+    "doi": "https://doi.org/10.1007/bf01788662",
+    "title": "Legitimate colorings of projective planes",
+    "year": 1989,
+    "authors": [
+     "Noga Alon",
+     "Zoltán Füredi"
+    ],
+    "venue": "Graphs and Combinatorics",
+    "cited_by_count": 7,
+    "abstract": null
+   },
+   {
+    "openalex": "W2130964243",
+    "doi": "https://doi.org/10.1023/a:1026517829321",
+    "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+    "year": 2001,
+    "authors": [
+     "Tibor Illés",
+     "David Pisinger"
+    ],
+    "venue": "Journal of Heuristics",
+    "cited_by_count": 2,
+    "abstract": null
+   },
+   {
+    "openalex": "W4237818372",
+    "doi": "https://doi.org/10.1002/9781118032497.ch15",
+    "title": "Hypergraphs",
+    "year": 1994,
+    "authors": [
+     "Tommy R. Jensen",
+     "Bjarne Toft"
+    ],
+    "venue": "Wiley eBooks",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W4415879046",
+    "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+    "title": "Blocking sets from a union of plane curves",
+    "year": 2026,
+    "authors": [
+     "Shamil Asgarli",
+     "Dragos Ghioca",
+     "Chi Hoi Yip"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   }
+  ],
+  "AL85": [],
+  "Boros88": [],
+  "ISW91": [
+   {
+    "openalex": "W158588660",
+    "doi": "https://doi.org/10.1007/s00022-003-1702-2",
+    "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+    "year": 2003,
+    "authors": [
+     "Tamás Szőnyi",
+     "András Gács",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 37,
+    "abstract": null
+   },
+   {
+    "openalex": "W2074069969",
+    "doi": "https://doi.org/10.1007/s10623-007-9149-3",
+    "title": "Random constructions and density results",
+    "year": 2007,
+    "authors": [
+     "András Gács",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 26,
+    "abstract": null
+   },
+   {
+    "openalex": "W2609907665",
+    "doi": "https://doi.org/10.37236/7810",
+    "title": "Minimal Multiple Blocking Sets",
+    "year": 2018,
+    "authors": [
+     "Anurag Bishnoi",
+     "Sam Mattheus",
+     "Jeroen Schillewaert"
+    ],
+    "venue": "The Electronic Journal of Combinatorics",
+    "cited_by_count": 15,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1740006672",
+    "doi": "https://doi.org/10.1007/s00373-015-1624-4",
+    "title": "Forcing Posets with Large Dimension to Contain Large Standard Examples",
+    "year": 2015,
+    "authors": [
+     "Csaba Bíró",
+     "Peter Hamburger",
+     "Attila Pór",
+     "William T. Trotter"
+    ],
+    "venue": "Graphs and Combinatorics",
+    "cited_by_count": 11,
+    "abstract": null
+   },
+   {
+    "openalex": "W1975454870",
+    "doi": "https://doi.org/10.1007/s10801-006-9102-y",
+    "title": "Blocking sets in PG(2, qn) from cones of PG(2n, q)",
+    "year": 2006,
+    "authors": [
+     "Francesco Mazzocca",
+     "Olga Polverino"
+    ],
+    "venue": "Journal of Algebraic Combinatorics",
+    "cited_by_count": 10,
+    "abstract": null
+   },
+   {
+    "openalex": "W2074998958",
+    "doi": null,
+    "title": "Current Research Topics on Galois Geometry",
+    "year": 2011,
+    "authors": [
+     "Leo Storme",
+     "Jan De Beule"
+    ],
+    "venue": "Ghent University Academic Bibliography (Ghent University)",
+    "cited_by_count": 8,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1999055900",
+    "doi": "https://doi.org/10.1007/s10623-012-9653-y",
+    "title": "The existence of maximal (q 2, 2)-arcs in projective Hjelmslev planes over chain rings of length 2 and odd prime characteristic",
+    "year": 2012,
+    "authors": [
+     "Thomas Honold",
+     "Michael Kiermaier"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 6,
+    "abstract": null
+   },
+   {
+    "openalex": "W4389995691",
+    "doi": "https://doi.org/10.1007/s00022-023-00702-5",
+    "title": "Classification of minimal blocking sets in PG(2,9)",
+    "year": 2023,
+    "authors": [
+     "Arne Botteldoorn",
+     "Kris Coolsaet",
+     "Veerle Fack"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 5,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2070377429",
+    "doi": "https://doi.org/10.1016/s0012-365x(99)00082-5",
+    "title": "The spectrum of minimal blocking sets",
+    "year": 1999,
+    "authors": [
+     "Stefano Innamorati",
+     "Antonio Maturo"
+    ],
+    "venue": "Discrete Mathematics",
+    "cited_by_count": 10,
+    "abstract": null
+   },
+   {
+    "openalex": "W2019273286",
+    "doi": "https://doi.org/10.1016/j.ffa.2015.02.004",
+    "title": "Blocking sets of the classical unital",
+    "year": 2015,
+    "authors": [
+     "Aart Blokhuis",
+     "Andries E. Brouwer",
+     "Dieter Jungnickel",
+     "Vedran Krčadinac",
+     "Sara Rottey",
+     "Leo Storme",
+     "Tamás Szőnyi",
+     "Peter Vandendriessche"
+    ],
+    "venue": "Finite Fields and Their Applications",
+    "cited_by_count": 5,
+    "abstract": null
+   },
+   {
+    "openalex": "W1542032822",
+    "doi": "https://doi.org/10.1023/a:1008333507040",
+    "title": "Partial Unitals and Related Structures in Desarguesian Planes",
+    "year": 1998,
+    "authors": [
+     "Simeon Ball"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 8,
+    "abstract": null
+   },
+   {
+    "openalex": "W2026105234",
+    "doi": "https://doi.org/10.1006/jcta.1998.2900",
+    "title": "The Return of the Baer Subplane",
+    "year": 1999,
+    "authors": [
+     "Aiden A. Bruen",
+     "Keldon Drudge"
+    ],
+    "venue": "Journal of Combinatorial Theory Series A",
+    "cited_by_count": 8,
+    "abstract": null
+   },
+   {
+    "openalex": "W4402955460",
+    "doi": "https://doi.org/10.48550/arxiv.2409.02099",
+    "title": "New Results on Arcs in Projective Hjelmslev Planes over Small Chain Rings",
+    "year": 2024,
+    "authors": [
+     "Thomas Honold",
+     "Michael Kiermaier",
+     "Ivan Landjev"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2003519002",
+    "doi": "https://doi.org/10.1007/s10623-007-9118-x",
+    "title": "On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q)",
+    "year": 2007,
+    "authors": [
+     "Csaba Mengyán"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 4,
+    "abstract": null
+   },
+   {
+    "openalex": "W2741766169",
+    "doi": null,
+    "title": "Cooperative Games, Finite Geometries and Hyperstructures",
+    "year": 2003,
+    "authors": [
+     "Antonio Maturo"
+    ],
+    "venue": "Ratio mathematica",
+    "cited_by_count": 5,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2036474471",
+    "doi": "https://doi.org/10.1007/s11425-011-4296-4",
+    "title": "The maximal size of 6- and 7-arcs in projective Hjelmslev planes over chain rings of order 9",
+    "year": 2011,
+    "authors": [
+     "Thomas Honold",
+     "Michael Kiermaier"
+    ],
+    "venue": "Science China Mathematics",
+    "cited_by_count": 3,
+    "abstract": null
+   },
+   {
+    "openalex": "W2332522922",
+    "doi": null,
+    "title": "Intertwined results on linear codes and Galois geometries",
+    "year": 2014,
+    "authors": [
+     "Peter Vandendriessche"
+    ],
+    "venue": "Ghent University Academic Bibliography (Ghent University)",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2057605936",
+    "doi": "https://doi.org/10.1002/jcd.20174",
+    "title": "Tangency sets in PG(3, q)",
+    "year": 2007,
+    "authors": [
+     "Klaus Metsch",
+     "Leo Storme"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2558915550",
+    "doi": "https://doi.org/10.1016/j.ejc.2017.05.002",
+    "title": "Partition dimension of projective planes",
+    "year": 2017,
+    "authors": [
+     "Zoltán L. Blázsik",
+     "Zoltán Lóránt Nagy"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 3,
+    "abstract": null
+   },
+   {
+    "openalex": "W2130964243",
+    "doi": "https://doi.org/10.1023/a:1026517829321",
+    "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+    "year": 2001,
+    "authors": [
+     "Tibor Illés",
+     "David Pisinger"
+    ],
+    "venue": "Journal of Heuristics",
+    "cited_by_count": 2,
+    "abstract": null
+   },
+   {
+    "openalex": "W4412646976",
+    "doi": "https://doi.org/10.55016/ojs/cdm.v3i1.61981",
+    "title": "Partitioning the flags of PG(2,q) into strong representative systems",
+    "year": 2008,
+    "authors": [
+     "Csaba Mengyán"
+    ],
+    "venue": "Contributions to Discrete Mathematics",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2262114384",
+    "doi": null,
+    "title": "Blocking sets of the Hermitian unital",
+    "year": 2015,
+    "authors": [
+     "Aart Blokhuis",
+     "Andries E. Brouwer",
+     "Dieter Jungnickel",
+     "Vedran Krčadinac",
+     "Sara Rottey",
+     "Leo Storme",
+     "Tamás Szőnyi",
+     "Peter Vandendriessche"
+    ],
+    "venue": "Repository of the Academy's Library (Library of the Hungarian Academy of Sciences)",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W4316506186",
+    "doi": "https://doi.org/10.1016/j.ffa.2022.102152",
+    "title": "Large blocking sets in PG(2,q2)",
+    "year": 2023,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Finite Fields and Their Applications",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2395397691",
+    "doi": null,
+    "title": "The maximal size of 6-and 7-arcs in projective Hjelmslev planes over chain rings of order 9 Dedicated to Professor Feng Keqin on the Occasion of his 70th Birthday",
+    "year": 2012,
+    "authors": [
+     "Thomas Honold"
+    ],
+    "venue": "Science China Mathematics",
+    "cited_by_count": 0,
+    "abstract": null
+   },
+   {
+    "openalex": "W2573632767",
+    "doi": null,
+    "title": "Bounds for complete arcs in finite projective planes",
+    "year": 2016,
+    "authors": [
+     "E. V. D. Pichanick"
+    ],
+    "venue": "Sussex Research Online (University of Sussex)",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3120277083",
+    "doi": "https://doi.org/10.15476/elte.2019.110",
+    "title": "Graphs and finite geometries",
+    "year": 2020,
+    "authors": [
+     "Zoltán L. Blázsik"
+    ],
+    "venue": "Eötvös Loránd Tudományegyetem",
+    "cited_by_count": 0,
+    "abstract": null
+   },
+   {
+    "openalex": "W4415879046",
+    "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+    "title": "Blocking sets from a union of plane curves",
+    "year": 2026,
+    "authors": [
+     "Shamil Asgarli",
+     "Dragos Ghioca",
+     "Chi Hoi Yip"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   }
+  ],
+  "GSW03": [
+   {
+    "openalex": "W2025392232",
+    "doi": "https://doi.org/10.1016/j.disc.2009.04.007",
+    "title": "Linear sets in finite projective spaces",
+    "year": 2009,
+    "authors": [
+     "Olga Polverino"
+    ],
+    "venue": "Discrete Mathematics",
+    "cited_by_count": 151,
+    "abstract": null
+   },
+   {
+    "openalex": "W7125896099",
+    "doi": "https://doi.org/10.48550/arxiv.2601.19879",
+    "title": "Large point-line matchings and small Nikodym sets",
+    "year": 2026,
+    "authors": [
+     "Zach Hunter",
+     "Cosmin Pohoata",
+     "Jacques A. Verstraete",
+     "Shengtong Zhang"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1970691708",
+    "doi": "https://doi.org/10.1016/j.jcta.2010.08.005",
+    "title": "Constructing permutations of finite fields via linear translators",
+    "year": 2010,
+    "authors": [
+     "Gohar Kyureghyan"
+    ],
+    "venue": "Journal of Combinatorial Theory Series A",
+    "cited_by_count": 86,
+    "abstract": null
+   },
+   {
+    "openalex": "W2074069969",
+    "doi": "https://doi.org/10.1007/s10623-007-9149-3",
+    "title": "Random constructions and density results",
+    "year": 2007,
+    "authors": [
+     "András Gács",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 26,
+    "abstract": null
+   },
+   {
+    "openalex": "W2093048484",
+    "doi": "https://doi.org/10.1007/s10623-008-9203-9",
+    "title": "On the code generated by the incidence matrix of points and hyperplanes in PG(n,q) and its dual",
+    "year": 2008,
+    "authors": [
+     "Michel Lavrauw",
+     "Leo Storme",
+     "Geertrui Van de Voorde"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 24,
+    "abstract": null
+   },
+   {
+    "openalex": "W1978449466",
+    "doi": "https://doi.org/10.1007/s00022-011-0080-4",
+    "title": "On q-analogues and stability theorems",
+    "year": 2011,
+    "authors": [
+     "Aart Blokhuis",
+     "Andries E. Brouwer",
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 21,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1838523206",
+    "doi": "https://doi.org/10.1002/jcd.21347",
+    "title": "The 2‐Blocking Number and the Upper Chromatic Number of PG(2,q)",
+    "year": 2013,
+    "authors": [
+     "Gábor Bacsó",
+     "Tamás Héger",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 20,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2055847334",
+    "doi": "https://doi.org/10.1002/jcd.20017",
+    "title": "On large minimal blocking sets in PG(2, q)",
+    "year": 2004,
+    "authors": [
+     "Tamás Szőnyi",
+     "Antonio Cossidente",
+     "András Gács",
+     "Csaba Mengyán",
+     "Alessandro Siciliano",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 28,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2081203530",
+    "doi": "https://doi.org/10.1515/advgeom.2007.003",
+    "title": "On multiple blocking sets in Galois planes",
+    "year": 2007,
+    "authors": [
+     "Aart Blokhuis",
+     "László Lovász",
+     "Leo Storme",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Advances in Geometry",
+    "cited_by_count": 21,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W4412647336",
+    "doi": "https://doi.org/10.55016/ojs/cdm.v3i1.61964",
+    "title": "A survey on semiovals",
+    "year": 2008,
+    "authors": [
+     "György Kiss"
+    ],
+    "venue": "Contributions to Discrete Mathematics",
+    "cited_by_count": 15,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2806832896",
+    "doi": "https://doi.org/10.2140/iig.2005.1.171",
+    "title": "Small point sets of PG(n,q) intersecting each k-space in 1 modulo points",
+    "year": 2005,
+    "authors": [
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Innovations in incidence geometry",
+    "cited_by_count": 16,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1988384527",
+    "doi": "https://doi.org/10.1002/jcd.20146",
+    "title": "Maximal partial ovoids and maximal partial spreads in hermitian generalized quadrangles",
+    "year": 2007,
+    "authors": [
+     "Klaus Metsch",
+     "Leo Storme"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 14,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2417812136",
+    "doi": "https://doi.org/10.1016/j.jcta.2018.03.013",
+    "title": "Codes arising from incidence matrices of points and hyperplanes in PG(n,q)",
+    "year": 2018,
+    "authors": [
+     "Olga Polverino",
+     "Ferdinando Zullo"
+    ],
+    "venue": "Journal of Combinatorial Theory Series A",
+    "cited_by_count": 11,
+    "abstract": null
+   },
+   {
+    "openalex": "W2324078777",
+    "doi": "https://doi.org/10.37236/5717",
+    "title": "Blocking and Double Blocking Sets in Finite Planes",
+    "year": 2016,
+    "authors": [
+     "Jan De Beule",
+     "Tamás Héger",
+     "Tamás Szőnyi",
+     "Geertrui Van de Voorde"
+    ],
+    "venue": "The Electronic Journal of Combinatorics",
+    "cited_by_count": 10,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2007851196",
+    "doi": "https://doi.org/10.1016/j.ejc.2006.11.001",
+    "title": "On the smallest maximal partial ovoids and spreads of the generalized quadrangles W(q) and Q(4,q)",
+    "year": 2006,
+    "authors": [
+     "Miroslava Cimráková",
+     "Stefaan De Winter",
+     "Veerle Fack",
+     "Leo Storme"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 12,
+    "abstract": null
+   },
+   {
+    "openalex": "W1975454870",
+    "doi": "https://doi.org/10.1007/s10801-006-9102-y",
+    "title": "Blocking sets in PG(2, qn) from cones of PG(2n, q)",
+    "year": 2006,
+    "authors": [
+     "Francesco Mazzocca",
+     "Olga Polverino"
+    ],
+    "venue": "Journal of Algebraic Combinatorics",
+    "cited_by_count": 10,
+    "abstract": null
+   },
+   {
+    "openalex": "W2798373034",
+    "doi": "https://doi.org/10.1016/j.ejc.2019.01.004",
+    "title": "Double blocking sets of size 3q−1 in PG(2,q)",
+    "year": 2019,
+    "authors": [
+     "Bence Csajbók",
+     "Tamás Héger"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 9,
+    "abstract": null
+   },
+   {
+    "openalex": "W2012408608",
+    "doi": "https://doi.org/10.1007/s10801-013-0487-0",
+    "title": "On the stability of small blocking sets",
+    "year": 2013,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Journal of Algebraic Combinatorics",
+    "cited_by_count": 6,
+    "abstract": null
+   },
+   {
+    "openalex": "W1990778649",
+    "doi": "https://doi.org/10.1007/s10623-011-9495-z",
+    "title": "A stability theorem for lines in Galois planes of prime order",
+    "year": 2011,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 5,
+    "abstract": null
+   },
+   {
+    "openalex": "W1566538845",
+    "doi": null,
+    "title": "How to use Redei polynomials in higher dimensional spaces",
+    "year": 2006,
+    "authors": [
+     "Simeon Ball",
+     "Michel Lavrauw"
+    ],
+    "venue": "Le Matematiche",
+    "cited_by_count": 6,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1971128262",
+    "doi": "https://doi.org/10.1002/jcd.20073",
+    "title": "Note on disjoint blocking sets in Galois planes",
+    "year": 2005,
+    "authors": [
+     "János Barát",
+     "Stefano Marcugini",
+     "Fernanda Pambianco",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 6,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2082147929",
+    "doi": "https://doi.org/10.1007/s00022-012-0138-y",
+    "title": "Unique reducibility of multiple blocking sets",
+    "year": 2012,
+    "authors": [
+     "Nóra V. Harrach"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 4,
+    "abstract": null
+   },
+   {
+    "openalex": "W66314852",
+    "doi": "https://doi.org/10.1007/978-1-4614-0709-6_15",
+    "title": "The Use of Blocking Sets in Galois Geometries and in Related Research Areas",
+    "year": 2011,
+    "authors": [
+     "Valentina Pepe",
+     "Leo Storme"
+    ],
+    "venue": "Springer proceedings in mathematics",
+    "cited_by_count": 4,
+    "abstract": null
+   },
+   {
+    "openalex": "W2003519002",
+    "doi": "https://doi.org/10.1007/s10623-007-9118-x",
+    "title": "On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q)",
+    "year": 2007,
+    "authors": [
+     "Csaba Mengyán"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 4,
+    "abstract": null
+   },
+   {
+    "openalex": "W2057605936",
+    "doi": "https://doi.org/10.1002/jcd.20174",
+    "title": "Tangency sets in PG(3, q)",
+    "year": 2007,
+    "authors": [
+     "Klaus Metsch",
+     "Leo Storme"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2917664803",
+    "doi": "https://doi.org/10.2140/iig.2008.6.211",
+    "title": "Minimal blocking sets in PG(2,q) arising from a generalized construction of Megyesi",
+    "year": 2008,
+    "authors": [
+     "Harrach Harrach",
+     "Csaba Mengyán"
+    ],
+    "venue": "Innovations in incidence geometry",
+    "cited_by_count": 2,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2182571160",
+    "doi": null,
+    "title": "Search algorithms for substructures in generalized quadrangles",
+    "year": 2006,
+    "authors": [
+     "Miroslava Cimrov"
+    ],
+    "venue": null,
+    "cited_by_count": 2,
+    "abstract": null
+   },
+   {
+    "openalex": "W2111837541",
+    "doi": "https://doi.org/10.1080/09720529.2009.10698221",
+    "title": "Blocking sets in the complement of hyperplane arrangements in projective space",
+    "year": 2009,
+    "authors": [
+     "Simona Settepanella"
+    ],
+    "venue": "Journal of Discrete Mathematical Sciences and Cryptography",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3157451201",
+    "doi": "https://doi.org/10.1007/978-3-030-76657-3_23",
+    "title": "Power Sum Polynomials in a Discrete Tomography Perspective",
+    "year": 2021,
+    "authors": [
+     "Silvia M.C. Pagani",
+     "Silvia Pianta"
+    ],
+    "venue": "Lecture notes in computer science",
+    "cited_by_count": 2,
+    "abstract": null
+   },
+   {
+    "openalex": "W1539754447",
+    "doi": "https://doi.org/10.48550/arxiv.1206.0317",
+    "title": "Blocking Sets of Index Three",
+    "year": 2012,
+    "authors": [
+     "William Cherowitzo",
+     "Leanne D. Holder"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W4315476267",
+    "doi": "https://doi.org/10.1016/j.ffa.2022.102149",
+    "title": "Threshold functions for incidence properties in finite vector spaces",
+    "year": 2023,
+    "authors": [
+     "Jeong Han Kim",
+     "Ben Lund",
+     "Thang Luong Pham",
+     "Semin Yoo"
+    ],
+    "venue": "Finite Fields and Their Applications",
+    "cited_by_count": 1,
+    "abstract": null
+   },
+   {
+    "openalex": "W4316506186",
+    "doi": "https://doi.org/10.1016/j.ffa.2022.102152",
+    "title": "Large blocking sets in PG(2,q2)",
+    "year": 2023,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Finite Fields and Their Applications",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3128375742",
+    "doi": "https://doi.org/10.1016/j.ejc.2021.103314",
+    "title": "On the stability of Baer subplanes",
+    "year": 2021,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1550119179",
+    "doi": null,
+    "title": "Introducció als polinomis de Rédei",
+    "year": 2006,
+    "authors": [
+     "Simeon Ball"
+    ],
+    "venue": "Butlletí de la Societat Catalana de Matemàtiques",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W4403427149",
+    "doi": "https://doi.org/10.1016/j.ic.2024.105230",
+    "title": "Perspective on complexity measures targeting read-once branching programs",
+    "year": 2024,
+    "authors": [
+     "Yaqiao Li",
+     "Pierre McKenzie"
+    ],
+    "venue": "Information and Computation",
+    "cited_by_count": 0,
+    "abstract": null
+   },
+   {
+    "openalex": "W4407123733",
+    "doi": "https://doi.org/10.48550/arxiv.2502.00549",
+    "title": "Almost All Transverse-Free Plane Curves Are Trivially Transverse-Free",
+    "year": 2025,
+    "authors": [
+     "Alejandro Lopez",
+     "Bella Villarreal",
+     "Ren Watson",
+     "Jaedon Whyte"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   }
+  ],
+  "GS08": [
+   {
+    "openalex": "W3137486103",
+    "doi": "https://doi.org/10.1109/tit.2021.3123730",
+    "title": "Short Minimal Codes and Covering Codes via Strong Blocking Sets in Projective Spaces",
+    "year": 2021,
+    "authors": [
+     "Tamás Héger",
+     "Zoltán Lóránt Nagy"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "cited_by_count": 45,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1480991993",
+    "doi": "https://doi.org/10.1016/j.dam.2015.04.026",
+    "title": "On coupon colorings of graphs",
+    "year": 2015,
+    "authors": [
+     "Bob Chen",
+     "Jeong Han Kim",
+     "Michael Tait",
+     "Jacques A. Verstraete"
+    ],
+    "venue": "Discrete Applied Mathematics",
+    "cited_by_count": 41,
+    "abstract": null
+   },
+   {
+    "openalex": "W2074097394",
+    "doi": "https://doi.org/10.1007/s00022-013-0154-6",
+    "title": "New upper bounds on the smallest size of a complete arc in a finite Desarguesian projective plane",
+    "year": 2013,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 21,
+    "abstract": null
+   },
+   {
+    "openalex": "W979955056",
+    "doi": "https://doi.org/10.1007/s00022-015-0277-z",
+    "title": "Upper bounds on the smallest size of a complete arc in a finite Desarguesian projective plane based on computer search",
+    "year": 2015,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Alexey Kreshchuk",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 12,
+    "abstract": null
+   },
+   {
+    "openalex": "W2047485915",
+    "doi": "https://doi.org/10.1134/s0032946014040036",
+    "title": "Upper bounds on the smallest size of a complete arc in PG(2, q) under a certain probabilistic conjecture",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Alexey Kreshchuk",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Problems of Information Transmission",
+    "cited_by_count": 11,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2001746495",
+    "doi": "https://doi.org/10.1007/s00022-014-0224-4",
+    "title": "New types of estimates for the smallest size of complete arcs in a finite Desarguesian projective plane",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 10,
+    "abstract": null
+   },
+   {
+    "openalex": "W2049746826",
+    "doi": "https://doi.org/10.1016/j.disc.2009.07.024",
+    "title": "On the spectrum of the sizes of semiovals in PG (2,q) , q odd",
+    "year": 2009,
+    "authors": [
+     "György Kiss",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Discrete Mathematics",
+    "cited_by_count": 10,
+    "abstract": null
+   },
+   {
+    "openalex": "W2035466351",
+    "doi": "https://doi.org/10.3934/amc.2015.9.63",
+    "title": "Multiple coverings of the farthest-off points with small density from projective geometry",
+    "year": 2015,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Massimo Giulietti",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Advances in Mathematics of Communications",
+    "cited_by_count": 8,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2782122293",
+    "doi": "https://doi.org/10.48550/arxiv.1404.0469",
+    "title": "Tables, bounds and graphics of sizes of complete arcs in the plane $\\mathrm{PG}(2,q)$ for all $q\\le321007$ and sporadic $q$ in $[323761\\ldots430007]$ obtained by an algorithm with fixed order of points (FOP)",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Alexey Kreshchuk",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 8,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2963071713",
+    "doi": "https://doi.org/10.1109/red.2016.7779320",
+    "title": "New upper bounds on the smallest size of a saturating set in a projective plane",
+    "year": 2016,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Massimo Giulietti",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "International Symposium on Problems of Redundancy in Information and Control Systems (REDUNDANCY)",
+    "cited_by_count": 8,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2222501512",
+    "doi": "https://doi.org/10.48550/arxiv.1312.2155",
+    "title": "Tables, bounds and graphics of the smallest known sizes of complete arcs in the plane $\\mathrm{PG}(2,q)$ for all $q\\le160001$ and sporadic $q$ in the interval $[160801\\ldots 430007]$",
+    "year": 2013,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Alexey Kreshchuk",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 6,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2247063895",
+    "doi": "https://doi.org/10.48550/arxiv.1505.01426",
+    "title": "On upper bounds on the smallest size of a saturating set in a projective plane",
+    "year": 2015,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Massimo Giulietti",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 4,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2160472164",
+    "doi": "https://doi.org/10.48550/arxiv.1405.5862",
+    "title": "Tables of sizes of random complete arcs in the plane $PG(2,q)$",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2558915550",
+    "doi": "https://doi.org/10.1016/j.ejc.2017.05.002",
+    "title": "Partition dimension of projective planes",
+    "year": 2017,
+    "authors": [
+     "Zoltán L. Blázsik",
+     "Zoltán Lóránt Nagy"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 3,
+    "abstract": null
+   },
+   {
+    "openalex": "W2039796011",
+    "doi": "https://doi.org/10.1007/s10623-012-9788-x",
+    "title": "Maximal partial line spreads of non-singular quadrics",
+    "year": 2013,
+    "authors": [
+     "Sara Rottey",
+     "Leo Storme"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 1,
+    "abstract": null
+   },
+   {
+    "openalex": "W2163244493",
+    "doi": null,
+    "title": "Tables of sizes of small complete arcs in the plane PG(2,q), q 360007",
+    "year": 2013,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina"
+    ],
+    "venue": null,
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1949636820",
+    "doi": "https://doi.org/10.1016/j.ejc.2015.10.005",
+    "title": "On the spectrum of sizes of semiovals contained in the Hermitian curve",
+    "year": 2015,
+    "authors": [
+     "Daniele Bartoli",
+     "György Kiss",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 0,
+    "abstract": null
+   },
+   {
+    "openalex": "W2098062672",
+    "doi": "https://doi.org/10.48550/arxiv.1011.5642",
+    "title": "A new class of maximal partial spreads in PG(4,q)",
+    "year": 2010,
+    "authors": [
+     "Sandro Rajola",
+     "Maurizio Iurlo"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2188639634",
+    "doi": null,
+    "title": "Tables of sizes of small complete arcs in the plane PG(2,q), q 190027, obtained by an algorithm with fixed order of points (FOP)",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": null,
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2593722701",
+    "doi": "https://doi.org/10.48550/arxiv.1702.07939",
+    "title": "Upper bounds on the smallest size of a saturating set in projective planes and spaces of even dimension",
+    "year": 2017,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Massimo Giulietti",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3112833869",
+    "doi": "https://doi.org/10.48550/arxiv.2012.07629",
+    "title": "On the metric dimension of incidence graph of Möbius planes",
+    "year": 2022,
+    "authors": [
+     "Ákos Beke"
+    ],
+    "venue": "Australas. J Comb.",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3120277083",
+    "doi": "https://doi.org/10.15476/elte.2019.110",
+    "title": "Graphs and finite geometries",
+    "year": 2020,
+    "authors": [
+     "Zoltán L. Blázsik"
+    ],
+    "venue": "Eötvös Loránd Tudományegyetem",
+    "cited_by_count": 0,
+    "abstract": null
+   },
+   {
+    "openalex": "W4415879046",
+    "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+    "title": "Blocking sets from a union of plane curves",
+    "year": 2026,
+    "authors": [
+     "Shamil Asgarli",
+     "Dragos Ghioca",
+     "Chi Hoi Yip"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W7235013337",
+    "doi": "https://doi.org/10.48550/arxiv.2611.20167",
+    "title": "Maximal Independent Sets in Set Systems",
+    "year": 2026,
+    "authors": [
+     "Jeroen Schillewaert",
+     "Jacques A. Verstraete"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W995054678",
+    "doi": null,
+    "title": "Véges geometria = Finite geometry",
+    "year": 2007,
+    "authors": [
+     "Tamás Szőnyi",
+     "János Barát",
+     "András Gács",
+     "György Kiss",
+     "István Kovács",
+     "Csaba Mengyán",
+     "Gábor P. Nagy",
+     "Nóra Révai",
+     "János Ruff",
+     "Péter Sziklai",
+     "Zsuzsanna Weiner",
+     "Ferenc Wettl"
+    ],
+    "venue": "Repository of the Academy's Library (Library of the Hungarian Academy of Sciences)",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   }
+  ]
+ },
+ "level2": {
+  "W158588660": [
+   {
+    "openalex": "W2025392232",
+    "doi": "https://doi.org/10.1016/j.disc.2009.04.007",
+    "title": "Linear sets in finite projective spaces",
+    "year": 2009,
+    "authors": [
+     "Olga Polverino"
+    ],
+    "venue": "Discrete Mathematics",
+    "cited_by_count": 151,
+    "abstract": null
+   },
+   {
+    "openalex": "W7125896099",
+    "doi": "https://doi.org/10.48550/arxiv.2601.19879",
+    "title": "Large point-line matchings and small Nikodym sets",
+    "year": 2026,
+    "authors": [
+     "Zach Hunter",
+     "Cosmin Pohoata",
+     "Jacques A. Verstraete",
+     "Shengtong Zhang"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1970691708",
+    "doi": "https://doi.org/10.1016/j.jcta.2010.08.005",
+    "title": "Constructing permutations of finite fields via linear translators",
+    "year": 2010,
+    "authors": [
+     "Gohar Kyureghyan"
+    ],
+    "venue": "Journal of Combinatorial Theory Series A",
+    "cited_by_count": 86,
+    "abstract": null
+   },
+   {
+    "openalex": "W2074069969",
+    "doi": "https://doi.org/10.1007/s10623-007-9149-3",
+    "title": "Random constructions and density results",
+    "year": 2007,
+    "authors": [
+     "András Gács",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 26,
+    "abstract": null
+   },
+   {
+    "openalex": "W2093048484",
+    "doi": "https://doi.org/10.1007/s10623-008-9203-9",
+    "title": "On the code generated by the incidence matrix of points and hyperplanes in PG(n,q) and its dual",
+    "year": 2008,
+    "authors": [
+     "Michel Lavrauw",
+     "Leo Storme",
+     "Geertrui Van de Voorde"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 24,
+    "abstract": null
+   },
+   {
+    "openalex": "W1978449466",
+    "doi": "https://doi.org/10.1007/s00022-011-0080-4",
+    "title": "On q-analogues and stability theorems",
+    "year": 2011,
+    "authors": [
+     "Aart Blokhuis",
+     "Andries E. Brouwer",
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 21,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1838523206",
+    "doi": "https://doi.org/10.1002/jcd.21347",
+    "title": "The 2‐Blocking Number and the Upper Chromatic Number of PG(2,q)",
+    "year": 2013,
+    "authors": [
+     "Gábor Bacsó",
+     "Tamás Héger",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 20,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2055847334",
+    "doi": "https://doi.org/10.1002/jcd.20017",
+    "title": "On large minimal blocking sets in PG(2, q)",
+    "year": 2004,
+    "authors": [
+     "Tamás Szőnyi",
+     "Antonio Cossidente",
+     "András Gács",
+     "Csaba Mengyán",
+     "Alessandro Siciliano",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 28,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2081203530",
+    "doi": "https://doi.org/10.1515/advgeom.2007.003",
+    "title": "On multiple blocking sets in Galois planes",
+    "year": 2007,
+    "authors": [
+     "Aart Blokhuis",
+     "László Lovász",
+     "Leo Storme",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Advances in Geometry",
+    "cited_by_count": 21,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W4412647336",
+    "doi": "https://doi.org/10.55016/ojs/cdm.v3i1.61964",
+    "title": "A survey on semiovals",
+    "year": 2008,
+    "authors": [
+     "György Kiss"
+    ],
+    "venue": "Contributions to Discrete Mathematics",
+    "cited_by_count": 15,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2806832896",
+    "doi": "https://doi.org/10.2140/iig.2005.1.171",
+    "title": "Small point sets of PG(n,q) intersecting each k-space in 1 modulo points",
+    "year": 2005,
+    "authors": [
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Innovations in incidence geometry",
+    "cited_by_count": 16,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1988384527",
+    "doi": "https://doi.org/10.1002/jcd.20146",
+    "title": "Maximal partial ovoids and maximal partial spreads in hermitian generalized quadrangles",
+    "year": 2007,
+    "authors": [
+     "Klaus Metsch",
+     "Leo Storme"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 14,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2417812136",
+    "doi": "https://doi.org/10.1016/j.jcta.2018.03.013",
+    "title": "Codes arising from incidence matrices of points and hyperplanes in PG(n,q)",
+    "year": 2018,
+    "authors": [
+     "Olga Polverino",
+     "Ferdinando Zullo"
+    ],
+    "venue": "Journal of Combinatorial Theory Series A",
+    "cited_by_count": 11,
+    "abstract": null
+   },
+   {
+    "openalex": "W2324078777",
+    "doi": "https://doi.org/10.37236/5717",
+    "title": "Blocking and Double Blocking Sets in Finite Planes",
+    "year": 2016,
+    "authors": [
+     "Jan De Beule",
+     "Tamás Héger",
+     "Tamás Szőnyi",
+     "Geertrui Van de Voorde"
+    ],
+    "venue": "The Electronic Journal of Combinatorics",
+    "cited_by_count": 10,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2007851196",
+    "doi": "https://doi.org/10.1016/j.ejc.2006.11.001",
+    "title": "On the smallest maximal partial ovoids and spreads of the generalized quadrangles W(q) and Q(4,q)",
+    "year": 2006,
+    "authors": [
+     "Miroslava Cimráková",
+     "Stefaan De Winter",
+     "Veerle Fack",
+     "Leo Storme"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 12,
+    "abstract": null
+   },
+   {
+    "openalex": "W1975454870",
+    "doi": "https://doi.org/10.1007/s10801-006-9102-y",
+    "title": "Blocking sets in PG(2, qn) from cones of PG(2n, q)",
+    "year": 2006,
+    "authors": [
+     "Francesco Mazzocca",
+     "Olga Polverino"
+    ],
+    "venue": "Journal of Algebraic Combinatorics",
+    "cited_by_count": 10,
+    "abstract": null
+   },
+   {
+    "openalex": "W2798373034",
+    "doi": "https://doi.org/10.1016/j.ejc.2019.01.004",
+    "title": "Double blocking sets of size 3q−1 in PG(2,q)",
+    "year": 2019,
+    "authors": [
+     "Bence Csajbók",
+     "Tamás Héger"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 9,
+    "abstract": null
+   },
+   {
+    "openalex": "W2012408608",
+    "doi": "https://doi.org/10.1007/s10801-013-0487-0",
+    "title": "On the stability of small blocking sets",
+    "year": 2013,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Journal of Algebraic Combinatorics",
+    "cited_by_count": 6,
+    "abstract": null
+   },
+   {
+    "openalex": "W1990778649",
+    "doi": "https://doi.org/10.1007/s10623-011-9495-z",
+    "title": "A stability theorem for lines in Galois planes of prime order",
+    "year": 2011,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 5,
+    "abstract": null
+   },
+   {
+    "openalex": "W1566538845",
+    "doi": null,
+    "title": "How to use Redei polynomials in higher dimensional spaces",
+    "year": 2006,
+    "authors": [
+     "Simeon Ball",
+     "Michel Lavrauw"
+    ],
+    "venue": "Le Matematiche",
+    "cited_by_count": 6,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1971128262",
+    "doi": "https://doi.org/10.1002/jcd.20073",
+    "title": "Note on disjoint blocking sets in Galois planes",
+    "year": 2005,
+    "authors": [
+     "János Barát",
+     "Stefano Marcugini",
+     "Fernanda Pambianco",
+     "Tamás Szőnyi"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 6,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2082147929",
+    "doi": "https://doi.org/10.1007/s00022-012-0138-y",
+    "title": "Unique reducibility of multiple blocking sets",
+    "year": 2012,
+    "authors": [
+     "Nóra V. Harrach"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 4,
+    "abstract": null
+   },
+   {
+    "openalex": "W66314852",
+    "doi": "https://doi.org/10.1007/978-1-4614-0709-6_15",
+    "title": "The Use of Blocking Sets in Galois Geometries and in Related Research Areas",
+    "year": 2011,
+    "authors": [
+     "Valentina Pepe",
+     "Leo Storme"
+    ],
+    "venue": "Springer proceedings in mathematics",
+    "cited_by_count": 4,
+    "abstract": null
+   },
+   {
+    "openalex": "W2003519002",
+    "doi": "https://doi.org/10.1007/s10623-007-9118-x",
+    "title": "On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q)",
+    "year": 2007,
+    "authors": [
+     "Csaba Mengyán"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 4,
+    "abstract": null
+   },
+   {
+    "openalex": "W2057605936",
+    "doi": "https://doi.org/10.1002/jcd.20174",
+    "title": "Tangency sets in PG(3, q)",
+    "year": 2007,
+    "authors": [
+     "Klaus Metsch",
+     "Leo Storme"
+    ],
+    "venue": "Journal of Combinatorial Designs",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2917664803",
+    "doi": "https://doi.org/10.2140/iig.2008.6.211",
+    "title": "Minimal blocking sets in PG(2,q) arising from a generalized construction of Megyesi",
+    "year": 2008,
+    "authors": [
+     "Harrach Harrach",
+     "Csaba Mengyán"
+    ],
+    "venue": "Innovations in incidence geometry",
+    "cited_by_count": 2,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2182571160",
+    "doi": null,
+    "title": "Search algorithms for substructures in generalized quadrangles",
+    "year": 2006,
+    "authors": [
+     "Miroslava Cimrov"
+    ],
+    "venue": null,
+    "cited_by_count": 2,
+    "abstract": null
+   },
+   {
+    "openalex": "W2111837541",
+    "doi": "https://doi.org/10.1080/09720529.2009.10698221",
+    "title": "Blocking sets in the complement of hyperplane arrangements in projective space",
+    "year": 2009,
+    "authors": [
+     "Simona Settepanella"
+    ],
+    "venue": "Journal of Discrete Mathematical Sciences and Cryptography",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3157451201",
+    "doi": "https://doi.org/10.1007/978-3-030-76657-3_23",
+    "title": "Power Sum Polynomials in a Discrete Tomography Perspective",
+    "year": 2021,
+    "authors": [
+     "Silvia M.C. Pagani",
+     "Silvia Pianta"
+    ],
+    "venue": "Lecture notes in computer science",
+    "cited_by_count": 2,
+    "abstract": null
+   },
+   {
+    "openalex": "W1539754447",
+    "doi": "https://doi.org/10.48550/arxiv.1206.0317",
+    "title": "Blocking Sets of Index Three",
+    "year": 2012,
+    "authors": [
+     "William Cherowitzo",
+     "Leanne D. Holder"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W4315476267",
+    "doi": "https://doi.org/10.1016/j.ffa.2022.102149",
+    "title": "Threshold functions for incidence properties in finite vector spaces",
+    "year": 2023,
+    "authors": [
+     "Jeong Han Kim",
+     "Ben Lund",
+     "Thang Luong Pham",
+     "Semin Yoo"
+    ],
+    "venue": "Finite Fields and Their Applications",
+    "cited_by_count": 1,
+    "abstract": null
+   },
+   {
+    "openalex": "W4316506186",
+    "doi": "https://doi.org/10.1016/j.ffa.2022.102152",
+    "title": "Large blocking sets in PG(2,q2)",
+    "year": 2023,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "Finite Fields and Their Applications",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3128375742",
+    "doi": "https://doi.org/10.1016/j.ejc.2021.103314",
+    "title": "On the stability of Baer subplanes",
+    "year": 2021,
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1550119179",
+    "doi": null,
+    "title": "Introducció als polinomis de Rédei",
+    "year": 2006,
+    "authors": [
+     "Simeon Ball"
+    ],
+    "venue": "Butlletí de la Societat Catalana de Matemàtiques",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W4403427149",
+    "doi": "https://doi.org/10.1016/j.ic.2024.105230",
+    "title": "Perspective on complexity measures targeting read-once branching programs",
+    "year": 2024,
+    "authors": [
+     "Yaqiao Li",
+     "Pierre McKenzie"
+    ],
+    "venue": "Information and Computation",
+    "cited_by_count": 0,
+    "abstract": null
+   },
+   {
+    "openalex": "W4407123733",
+    "doi": "https://doi.org/10.48550/arxiv.2502.00549",
+    "title": "Almost All Transverse-Free Plane Curves Are Trivially Transverse-Free",
+    "year": 2025,
+    "authors": [
+     "Alejandro Lopez",
+     "Bella Villarreal",
+     "Ren Watson",
+     "Jaedon Whyte"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   }
+  ],
+  "W2074069969": [
+   {
+    "openalex": "W3137486103",
+    "doi": "https://doi.org/10.1109/tit.2021.3123730",
+    "title": "Short Minimal Codes and Covering Codes via Strong Blocking Sets in Projective Spaces",
+    "year": 2021,
+    "authors": [
+     "Tamás Héger",
+     "Zoltán Lóránt Nagy"
+    ],
+    "venue": "IEEE Transactions on Information Theory",
+    "cited_by_count": 45,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1480991993",
+    "doi": "https://doi.org/10.1016/j.dam.2015.04.026",
+    "title": "On coupon colorings of graphs",
+    "year": 2015,
+    "authors": [
+     "Bob Chen",
+     "Jeong Han Kim",
+     "Michael Tait",
+     "Jacques A. Verstraete"
+    ],
+    "venue": "Discrete Applied Mathematics",
+    "cited_by_count": 41,
+    "abstract": null
+   },
+   {
+    "openalex": "W2074097394",
+    "doi": "https://doi.org/10.1007/s00022-013-0154-6",
+    "title": "New upper bounds on the smallest size of a complete arc in a finite Desarguesian projective plane",
+    "year": 2013,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 21,
+    "abstract": null
+   },
+   {
+    "openalex": "W979955056",
+    "doi": "https://doi.org/10.1007/s00022-015-0277-z",
+    "title": "Upper bounds on the smallest size of a complete arc in a finite Desarguesian projective plane based on computer search",
+    "year": 2015,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Alexey Kreshchuk",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 12,
+    "abstract": null
+   },
+   {
+    "openalex": "W2047485915",
+    "doi": "https://doi.org/10.1134/s0032946014040036",
+    "title": "Upper bounds on the smallest size of a complete arc in PG(2, q) under a certain probabilistic conjecture",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Alexey Kreshchuk",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Problems of Information Transmission",
+    "cited_by_count": 11,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2001746495",
+    "doi": "https://doi.org/10.1007/s00022-014-0224-4",
+    "title": "New types of estimates for the smallest size of complete arcs in a finite Desarguesian projective plane",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Journal of Geometry",
+    "cited_by_count": 10,
+    "abstract": null
+   },
+   {
+    "openalex": "W2049746826",
+    "doi": "https://doi.org/10.1016/j.disc.2009.07.024",
+    "title": "On the spectrum of the sizes of semiovals in PG (2,q) , q odd",
+    "year": 2009,
+    "authors": [
+     "György Kiss",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Discrete Mathematics",
+    "cited_by_count": 10,
+    "abstract": null
+   },
+   {
+    "openalex": "W2035466351",
+    "doi": "https://doi.org/10.3934/amc.2015.9.63",
+    "title": "Multiple coverings of the farthest-off points with small density from projective geometry",
+    "year": 2015,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Massimo Giulietti",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "Advances in Mathematics of Communications",
+    "cited_by_count": 8,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2782122293",
+    "doi": "https://doi.org/10.48550/arxiv.1404.0469",
+    "title": "Tables, bounds and graphics of sizes of complete arcs in the plane $\\mathrm{PG}(2,q)$ for all $q\\le321007$ and sporadic $q$ in $[323761\\ldots430007]$ obtained by an algorithm with fixed order of points (FOP)",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Alexey Kreshchuk",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 8,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2963071713",
+    "doi": "https://doi.org/10.1109/red.2016.7779320",
+    "title": "New upper bounds on the smallest size of a saturating set in a projective plane",
+    "year": 2016,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Massimo Giulietti",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "International Symposium on Problems of Redundancy in Information and Control Systems (REDUNDANCY)",
+    "cited_by_count": 8,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2222501512",
+    "doi": "https://doi.org/10.48550/arxiv.1312.2155",
+    "title": "Tables, bounds and graphics of the smallest known sizes of complete arcs in the plane $\\mathrm{PG}(2,q)$ for all $q\\le160001$ and sporadic $q$ in the interval $[160801\\ldots 430007]$",
+    "year": 2013,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Alexey Kreshchuk",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 6,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2247063895",
+    "doi": "https://doi.org/10.48550/arxiv.1505.01426",
+    "title": "On upper bounds on the smallest size of a saturating set in a projective plane",
+    "year": 2015,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Massimo Giulietti",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 4,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2160472164",
+    "doi": "https://doi.org/10.48550/arxiv.1405.5862",
+    "title": "Tables of sizes of random complete arcs in the plane $PG(2,q)$",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 3,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2558915550",
+    "doi": "https://doi.org/10.1016/j.ejc.2017.05.002",
+    "title": "Partition dimension of projective planes",
+    "year": 2017,
+    "authors": [
+     "Zoltán L. Blázsik",
+     "Zoltán Lóránt Nagy"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 3,
+    "abstract": null
+   },
+   {
+    "openalex": "W2039796011",
+    "doi": "https://doi.org/10.1007/s10623-012-9788-x",
+    "title": "Maximal partial line spreads of non-singular quadrics",
+    "year": 2013,
+    "authors": [
+     "Sara Rottey",
+     "Leo Storme"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 1,
+    "abstract": null
+   },
+   {
+    "openalex": "W2163244493",
+    "doi": null,
+    "title": "Tables of sizes of small complete arcs in the plane PG(2,q), q 360007",
+    "year": 2013,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina"
+    ],
+    "venue": null,
+    "cited_by_count": 1,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W1949636820",
+    "doi": "https://doi.org/10.1016/j.ejc.2015.10.005",
+    "title": "On the spectrum of sizes of semiovals contained in the Hermitian curve",
+    "year": 2015,
+    "authors": [
+     "Daniele Bartoli",
+     "György Kiss",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "European Journal of Combinatorics",
+    "cited_by_count": 0,
+    "abstract": null
+   },
+   {
+    "openalex": "W2098062672",
+    "doi": "https://doi.org/10.48550/arxiv.1011.5642",
+    "title": "A new class of maximal partial spreads in PG(4,q)",
+    "year": 2010,
+    "authors": [
+     "Sandro Rajola",
+     "Maurizio Iurlo"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2188639634",
+    "doi": null,
+    "title": "Tables of sizes of small complete arcs in the plane PG(2,q), q 190027, obtained by an algorithm with fixed order of points (FOP)",
+    "year": 2014,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Giorgio Faina",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": null,
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W2593722701",
+    "doi": "https://doi.org/10.48550/arxiv.1702.07939",
+    "title": "Upper bounds on the smallest size of a saturating set in projective planes and spaces of even dimension",
+    "year": 2017,
+    "authors": [
+     "Daniele Bartoli",
+     "Alexander A. Davydov",
+     "Massimo Giulietti",
+     "Stefano Marcugini",
+     "Fernanda Pambianco"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3112833869",
+    "doi": "https://doi.org/10.48550/arxiv.2012.07629",
+    "title": "On the metric dimension of incidence graph of Möbius planes",
+    "year": 2022,
+    "authors": [
+     "Ákos Beke"
+    ],
+    "venue": "Australas. J Comb.",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W3120277083",
+    "doi": "https://doi.org/10.15476/elte.2019.110",
+    "title": "Graphs and finite geometries",
+    "year": 2020,
+    "authors": [
+     "Zoltán L. Blázsik"
+    ],
+    "venue": "Eötvös Loránd Tudományegyetem",
+    "cited_by_count": 0,
+    "abstract": null
+   },
+   {
+    "openalex": "W4415879046",
+    "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+    "title": "Blocking sets from a union of plane curves",
+    "year": 2026,
+    "authors": [
+     "Shamil Asgarli",
+     "Dragos Ghioca",
+     "Chi Hoi Yip"
+    ],
+    "venue": "Designs Codes and Cryptography",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W7235013337",
+    "doi": "https://doi.org/10.48550/arxiv.2611.20167",
+    "title": "Maximal Independent Sets in Set Systems",
+    "year": 2026,
+    "authors": [
+     "Jeroen Schillewaert",
+     "Jacques A. Verstraete"
+    ],
+    "venue": "arXiv",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   },
+   {
+    "openalex": "W995054678",
+    "doi": null,
+    "title": "Véges geometria = Finite geometry",
+    "year": 2007,
+    "authors": [
+     "Tamás Szőnyi",
+     "János Barát",
+     "András Gács",
+     "György Kiss",
+     "István Kovács",
+     "Csaba Mengyán",
+     "Gábor P. Nagy",
+     "Nóra Révai",
+     "János Ruff",
+     "Péter Sziklai",
+     "Zsuzsanna Weiner",
+     "Ferenc Wettl"
+    ],
+    "venue": "Repository of the Academy's Library (Library of the Hungarian Academy of Sciences)",
+    "cited_by_count": 0,
+    "abstract": "[abstract not stored]"
+   }
+  ]
+ }
+}

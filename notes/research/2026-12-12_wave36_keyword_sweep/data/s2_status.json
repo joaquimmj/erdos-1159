@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-12",
+ "note": "Semantic Scholar unauthenticated API; HTTP 429 on most calls; retried up to 6 times with 10 s waits",
+ "queries": [
+  {
+   "query": "covering number Galois planes small order",
+   "status": "no data after retries (rate limit)",
+   "total": null
+  },
+  {
+   "query": "covering number projective plane blocking",
+   "status": "data",
+   "total": 827
+  },
+  {
+   "query": "blocking set at most points on every line projective plane",
+   "status": "data",
+   "total": 9
+  },
+  {
+   "query": "sets of type (1,n) projective plane",
+   "status": "no data after retries (rate limit)",
+   "total": null
+  },
+  {
+   "query": "sets of class [1,n] projective plane",
+   "status": "data",
+   "total": 1764
+  },
+  {
+   "query": "Erd\u0151s Silverman Stein blocking set",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "transversal projective plane bounded intersection",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "blocking arcs projective plane",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "(k,n)-arc blocking set",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "Erd\u0151s problem 1159",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "property B projective plane multiplicity",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "polychromatic coloring projective plane lines",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "hitting set lines evasive finite field",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "blocking set bounded line intersection",
+   "status": "not run (stopped)",
+   "total": null
+  },
+  {
+   "query": "shallow blocking sets projective plane",
+   "status": "not run (stopped)",
+   "total": null
+  }
+ ],
+ "by_doi": [
+  {
+   "doi": "10.1023/A:1026517829321",
+   "record": "abstract elided by publisher",
+   "citations": [
+    "10.1007/s10623-007-9149-3",
+    "10.1007/S00022-003-1702-2"
+   ]
+  }
+ ]
+}

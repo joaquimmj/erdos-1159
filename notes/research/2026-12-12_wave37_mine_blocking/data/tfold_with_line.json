@@ -1,0 +1,78 @@
+{
+ "description": "CP-SAT (60 s, 4 workers): minimum t-fold blocking set of PG(2,p) containing a fixed line vs Ball's prime bound min((t+1/2)(p+1),(t+1)p). Data only; the theorem is Ball 1996 Thm 2.5(1)/4.2.",
+ "script": "scripts/tfold_with_line.py p 4 60",
+ "rows": [
+  {
+   "p": 5,
+   "t": 2,
+   "status": "OPTIMAL",
+   "best_found": 15,
+   "solver_lower_bound": 15,
+   "ball_bound": 15.0
+  },
+  {
+   "p": 5,
+   "t": 3,
+   "status": "OPTIMAL",
+   "best_found": 20,
+   "solver_lower_bound": 20,
+   "ball_bound": 20.0
+  },
+  {
+   "p": 5,
+   "t": 4,
+   "status": "OPTIMAL",
+   "best_found": 25,
+   "solver_lower_bound": 25,
+   "ball_bound": 25.0
+  },
+  {
+   "p": 7,
+   "t": 2,
+   "status": "FEASIBLE",
+   "best_found": 21,
+   "solver_lower_bound": 18,
+   "ball_bound": 20.0
+  },
+  {
+   "p": 7,
+   "t": 3,
+   "status": "FEASIBLE",
+   "best_found": 28,
+   "solver_lower_bound": 24,
+   "ball_bound": 28.0
+  },
+  {
+   "p": 7,
+   "t": 4,
+   "status": "FEASIBLE",
+   "best_found": 35,
+   "solver_lower_bound": 32,
+   "ball_bound": 35.0
+  },
+  {
+   "p": 11,
+   "t": 2,
+   "status": "FEASIBLE",
+   "best_found": 33,
+   "solver_lower_bound": 23,
+   "ball_bound": 30.0
+  },
+  {
+   "p": 11,
+   "t": 3,
+   "status": "FEASIBLE",
+   "best_found": 44,
+   "solver_lower_bound": 35,
+   "ball_bound": 42.0
+  },
+  {
+   "p": 11,
+   "t": 4,
+   "status": "FEASIBLE",
+   "best_found": 55,
+   "solver_lower_bound": 47,
+   "ball_bound": 54.0
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "ti:\"two values\" ti:polynomials ti:\"prime\"": [
+  {
+   "zbl": "0984.11064",
+   "title": "On polynomials over prime fields taking only two values on the multiplicative group",
+   "year": "2000",
+   "source": "Finite Fields Appl. 6, No. 4, 302-308 (2000).",
+   "authors": [
+    "Biró, András"
+   ],
+   "doi": "10.1006/ffta.2000.0278",
+   "msc": [
+    "11T06",
+    "11L05",
+    "11T24"
+   ],
+   "has_review": true
+  }
+ ],
+ "au:Biro ti:polynomials ti:\"two values\"": [
+  {
+   "zbl": "0984.11064",
+   "title": "On polynomials over prime fields taking only two values on the multiplicative group",
+   "year": "2000",
+   "source": "Finite Fields Appl. 6, No. 4, 302-308 (2000).",
+   "authors": [
+    "Biró, András"
+   ],
+   "doi": "10.1006/ffta.2000.0278",
+   "msc": [
+    "11T06",
+    "11L05",
+    "11T24"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"few values\" ti:polynomials ti:\"finite field\"": [
+  {
+   "error": "HTTP Error 404: Not Found"
+  }
+ ],
+ "au:Szonyi ti:polynomials ti:values": [
+  {
+   "error": "HTTP Error 404: Not Found"
+  }
+ ]
+}

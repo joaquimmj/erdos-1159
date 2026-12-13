@@ -1,0 +1,872 @@
+{
+ "ess_search": [
+  {
+   "id": "https://openalex.org/W2101258583",
+   "display_name": "INTERSECTION PROPERTIES OF FAMILIES CONTAINING SETS OF NEARLY THE SAME SIZE",
+   "publication_year": null,
+   "cited_by_count": 6
+  },
+  {
+   "id": "https://openalex.org/W2887258156",
+   "display_name": "Incompatible Intersection Properties",
+   "publication_year": 2019,
+   "cited_by_count": 5
+  },
+  {
+   "id": "https://openalex.org/W2129550671",
+   "display_name": "Efficient Set Intersection with Simulation-Based Security",
+   "publication_year": 2014,
+   "cited_by_count": 114
+  }
+ ],
+ "ess_citers": [
+  [
+   "Matchings and covers in hypergraphs",
+   1988,
+   "https://doi.org/10.1007/bf01864160"
+  ],
+  [
+   "Random constructions and density results",
+   2007,
+   "https://doi.org/10.1007/s10623-007-9149-3"
+  ],
+  [
+   "Legitimate colorings of projective planes",
+   1989,
+   "https://doi.org/10.1007/bf01788662"
+  ],
+  [
+   "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+   2001,
+   "https://doi.org/10.1023/a:1026517829321"
+  ],
+  [
+   "Hypergraphs",
+   1994,
+   "https://doi.org/10.1002/9781118032497.ch15"
+  ],
+  [
+   "Blocking sets from a union of plane curves",
+   2026,
+   "https://doi.org/10.1007/s10623-026-01958-z"
+  ]
+ ],
+ "zbmath": {
+  "AL_propB": [
+   {
+    "zbl": "0421.05063",
+    "title": "On property B(s)",
+    "year": "1979",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Ars Comb. 7, 255-260 (1979).",
+    "review": []
+   },
+   {
+    "zbl": "0489.05044",
+    "title": "On property B(s). II",
+    "year": "1981",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A. C."
+    ],
+    "source": "Discrete Math. 37, 135-141 (1981).",
+    "review": []
+   },
+   {
+    "zbl": "0597.05017",
+    "title": "Property B(s) and projective planes",
+    "year": "1985",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Ars Comb. 20, 217-220 (1985).",
+    "review": [
+     "A family of sets is said to have property B(s) if there exists a set S such that \\(0<| F\\cap S| <s\\) for every F belonging to the family. \\textit{P. Erdős, R. Silverman} and \\textit{A. Stein} [Ars Comb. 15, 247-259 (1983; Zbl 0521.05004)] proved that if there is a constant \\(c>2e\\) and n is sufficiently large, the family of lines in a projective plane of order n has property B(c log n). The author proves that for the planes over a finite field of odd order the condition for c may be replaced by \\(c>2/\\log 2\\). In the case of PG(2,p) another result of Erdős et al. is also improved and could be much more improved if the generalized Riemann hypothesis were true."
+    ]
+   },
+   {
+    "zbl": "0459.05008",
+    "title": "On property B of families of sets",
+    "year": "1980",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A. C."
+    ],
+    "source": "Can. Math. Bull. 23, 429-435 (1980).",
+    "review": []
+   },
+   {
+    "zbl": "0645.05002",
+    "title": "On a problem of Erdős concerning property B",
+    "year": "1987",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Combinatorica 7, 215-219 (1987).",
+    "review": [
+     "Let \\({\\mathcal A}=(A_ i\\), \\(i\\in I)\\) be a family of sets. Then \\({\\mathcal A}\\) has property B (property B(s)) if there is a set S such that \\(S\\cap A_ i\\neq \\emptyset\\) and \\(S\\not\\supset A\\) \\((0<| A_ i\\cap S| <s)\\) for all \\(i\\in I\\). Let m(n) (m(n,s)) be the size of a smallest family \\({\\mathcal A}=(A_ i,\\quad i\\in I)\\) with \\(| A_ i| =n\\), \\(i\\in I\\) not possessing property B (property B(s)). \n\n\nIt has been proved by \\textit{J. Beck} [Discrete Math. 24, 127-137 (1978; Zbl 0429.05055)] that for every \\(\\epsilon >0\\) and \\(s\\geq s_ 0(\\epsilon)\\) it holds \\(m(s)>s^{1/3-\\epsilon}2\\quad s.\\) The authors show that for \\(s\\geq 1\\), \\(m(2^{s-1},s)\\leq 2\\quad s-1\\) and \\(m(n,s)\\leq 2^{s+2}-2s-4,\\) provided \\(n\\geq 5.2^{2s-3}\\) which together with the result of Beck answers in the negative the question of P. Erdős whether m(n,s)\\(\\geq m(s)\\) for all \\(n\\geq s\\)."
+    ]
+   },
+   {
+    "zbl": "0693.05002",
+    "title": "On property B(4) of families of sets",
+    "year": "1988",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Ars Comb. 26, 59-68 (1988).",
+    "review": [
+     "Summary: A family \\({\\mathcal F}\\) of sets is said to have property B(s) if there exists a set S such that \\(0<| S\\cap F| <s\\) for all \\(F\\in {\\mathcal F}\\). For \\(n\\geq s\\), denote by m(n,s) the least integer m for which there exists a family of m n-element sets which does not have property B(s). In this paper, it is proved that m(n,4)\\(\\leq 29\\) for \\(n\\geq 48\\) and m(n,4)\\(\\leq 33\\) for all \\(n\\geq 4\\)."
+    ]
+   }
+  ],
+  "AL_m4": [
+   {
+    "zbl": "0693.05002",
+    "title": "On property B(4) of families of sets",
+    "year": "1988",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Ars Comb. 26, 59-68 (1988).",
+    "review": [
+     "Summary: A family \\({\\mathcal F}\\) of sets is said to have property B(s) if there exists a set S such that \\(0<| S\\cap F| <s\\) for all \\(F\\in {\\mathcal F}\\). For \\(n\\geq s\\), denote by m(n,s) the least integer m for which there exists a family of m n-element sets which does not have property B(s). In this paper, it is proved that m(n,4)\\(\\leq 29\\) for \\(n\\geq 48\\) and m(n,4)\\(\\leq 33\\) for all \\(n\\geq 4\\)."
+    ]
+   }
+  ],
+  "kw_propBs_plane": [
+   {
+    "zbl": "0938.55004",
+    "title": "The Wecken property of the projective plane",
+    "year": "1999",
+    "authors": [
+     "Jiang, Boju"
+    ],
+    "source": "Jezierski, Jerzy (ed.), Nielsen theory and Reidemeister torsion. Proceedings of the workshop on dynamical zeta functions, Nielsen theory and Reidemeister torsion, Warsaw, Poland, June 24-July 5, 1996. Warszawa: Polish Academy of Sciences, Institute of Mathematics, Banach Cent. Publ. 49, 223-225 (1999).",
+    "review": [
+     "A space \\(X\\) is said to have the Wecken property if for every map \\(f: X \\to X\\) the minimum number of fixed points among all selfmaps homotopic to \\(f\\) is equal to the Nielsen number \\(N(f)\\) of \\(f\\). It is shown that the real projective plane \\(P^2\\) has the Wecken property.\n\nFor the entire collection see [Zbl 0926.00029]."
+    ]
+   },
+   {
+    "zbl": "0678.57003",
+    "title": "A projective plane in \\({\\mathbb{R}}^ 4\\) with three critical points is standard. Strongly invertible knots have property P",
+    "year": "1988",
+    "authors": [
+     "Bleiler, Steven",
+     "Scharlemann, Martin"
+    ],
+    "source": "Topology 27, No. 4, 519-540 (1988).",
+    "review": [
+     "The main result of this paper is that if one gets the unknot by attaching a band to the unknot, then the band is a trivial band with a half twist. The proof uses variations on the combinatorics of the intersection of planar surfaces developed by the second author [Invent. Math. 79, 125-141 (1985; Zbl 0559.57019) and ibid. 82, 37-55 (1985; Zbl 0576.57004)] and which have turned out to be very important elsewhere in 3-manifold topology - e.g. in the solution of the knot complement problem and in the cyclic surgery theorem. The theorems of the title are derived as consequences."
+    ]
+   },
+   {
+    "zbl": "27.0437.08",
+    "title": "A projective proof of the anharmonic property of tangents to a plane curve.",
+    "year": "1896",
+    "authors": [
+     "Dixon, A. C."
+    ],
+    "source": "Messenger (2) 26, 53-54 (1896).",
+    "review": [
+     "Bei dem Beweise des Satzes wird die kubische Curve als die Projection der Schnittcurve zweier Flächen zweiter Ordnung aus irgend einem Punkte in dieser Curve angesehen."
+    ]
+   },
+   {
+    "zbl": "arXiv:2610.09826",
+    "title": "Point-balanced arrangements in the real projective plane and the Hirzebruch property",
+    "year": "2026",
+    "authors": [
+     "Martin de Borbon"
+    ],
+    "source": "Preprint, arXiv:2610.09826 [math.DG] (2026)",
+    "review": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ]
+   },
+   {
+    "zbl": "1244.37052",
+    "title": "A nondensity property of preperiodic points on the projective plane",
+    "year": "2011",
+    "authors": [
+     "Ih, Su-Ion"
+    ],
+    "source": "J. Lond. Math. Soc., II. Ser. 83, No. 3, 691-710 (2011).",
+    "review": [
+     "The main result of this paper concerns Zariski nondensity of \\((D, S)\\)-integral preperiodic points for a certain dynamical system on \\(\\mathbb{P}^2\\). In particular, let \\(k\\) be a number field, let \\(\\rho\\) be the squaring map on \\(\\mathbb{P}^2\\), let \\(S\\) be any finite set of primes of \\(k\\) (including the archimedean ones), and let \\(D\\) be a nonzero effective divisor at least one of whose irreducible components is a line that intersects the torus \\(\\mathbb{S}^1 \\times \\mathbb{S}^1 \\subseteq \\mathbb{A}^2 \\subseteq \\mathbb{P}^2\\) transversely. Then the set of \\((D, S)\\)-integral preperiodic points for \\(\\rho\\) is not Zariski dense. Of course, in this case, preperiodic is the same as being expressible with all coordinates equal to zero or roots of unity. This result fits into a far-reaching conjecture stating that Zariski nondensity of \\((D, S)\\)-integral preperiodic points should be true for any dynamical system where \\(D\\) is a nonzero effective divisor, at least one of whose irreducible components contains no dense subsets of preperiodic points. The result in this paper is the first one toward the above conjecture in the case of a dynamical system in dimension greater than on"
+    ]
+   }
+  ],
+  "kw_blocking_bounded": [
+   {
+    "zbl": "1479.51011",
+    "title": "On Baer cones in \\(\\mathrm{PG}(3,q)\\)",
+    "year": "2021",
+    "authors": [
+     "Napolitano, Vito"
+    ],
+    "source": "J. Geom. 112, No. 3, Paper No. 37, 6 p. (2021).",
+    "review": [
+     "A Baer cone \\(B\\) in \\(\\mathrm{PG}(3,q)\\), \\(q\\) square, is the set of points of a cone with vertex a point \\(P\\) and base a Baer subplane in a plane disjoint from \\(P\\). This set \\(B\\) has size \\(q(q+\\sqrt{q}+1)+1\\) and blocks all lines of \\(\\mathrm{PG}(3,q)\\).\n\nIn [J. Geom. 111, No. 3, Paper No. 45, 10 p. (2020; Zbl 1452.51001)], \\textit{S. Innamorati} and \\textit{F. Zuanni} characterised the Baer cones in \\(\\mathrm{PG}(3,q)\\), \\(q\\) square, as line blocking set meeting every plane in \\(q+1,q+\\sqrt{q}+1\\) or \\(q\\sqrt{q}+q+1\\) points.\n\nIn this paper, the author provides a stronger statement: the assumption that the order of the space is a square is dropped and the different intersection sizes with planes are allowed to be \\(q+1,s+q+1,sq+q+1\\) where \\(s\\) is some fixed integer between \\(2\\) and \\(q\\). It is then shown that such a point set \\(B\\) has \\(s=q\\) and is the union of two planes, or \\(s=\\sqrt{q}\\) (so \\(q\\) is a square) and \\(B\\) is a Baer cone.\n\nThe proof is combinatorial and is based on the fact that a line blocking set in \\(\\mathrm{PG}(2,q)\\) such that every line meets in either \\(1\\) or \\(n\\) points for some \\(2\\leq n\\leq q\\) is a Baer subplane or a Hermitian curve."
+    ]
+   },
+   {
+    "zbl": "1510.51002",
+    "title": "The characterization of cones as pointsets with 3 intersection numbers",
+    "year": "2022",
+    "authors": [
+     "Jena, Dibyayoti Dhananjay"
+    ],
+    "source": "Electron. J. Comb. 29, No. 4, Paper No. P4.34, 16 p. (2022).",
+    "review": [
+     "The characterisation of point sets with few intersection numbers is a well-studied topic within finite geometry. In this paper, the author studies certain cones that are point sets with 3 intersection numbers with respect to hyperplanes, thereby extending known characterisation results of line blocking sets in [\\textit{S. Innamorati} and \\textit{F. Zuanni}, J. Geom. 111, No. 3, Paper No. 45, 10 p. (2020; Zbl 1452.51001)]. A \\(cone\\) in \\(\\mathrm{PG}(n,q)\\) with vertex a subspace \\(V\\) and base a set \\(B\\) contained in a subspace disjoint from \\(V\\) is the set of all points contained in some line joining a point of \\(V\\) with a point of \\(B\\).\n\nThe first result is the most general one and characterises certain Baer cones. More precisely, let \\(q\\geq 16\\) be a square, \\(n\\geq 4\\), and let \\(C_{r,s}\\) denote the number of points in a cone with vertex an \\(r\\)-dimensional space \\(\\cong \\mathrm{PG}(r,q)\\) and base an \\(s\\)-dimensional Baer subgeometry \\(\\cong \\mathrm{PG}(s,\\sqrt{q})\\). Then, the author shows that for \\(2\\leq 2t\\leq n\\) a blocking set with respect to \\(t\\)-spaces that intersects every hyperplane as a Baer cone with vertex an \\((n-2t-1)\\)-space and base \\(\\mathrm{PG}(2t,\\"
+    ]
+   }
+  ]
+ },
+ "openalex_search": {
+  "Erdős problem 1159": [
+   [
+    "Block-Design Erdős Problem #664 Has Deletion-Robust Bounds for Spread Translation Planes: The Block-Design Variant of Erdős Problem #664: Bounded Blocking After Deletions in Translation Planes",
+    2026,
+    "https://doi.org/10.5281/zenodo.24803087"
+   ],
+   [
+    "Erdős–Hajnal for graphs with no 5‐hole",
+    2023,
+    "https://doi.org/10.1112/plms.12504"
+   ],
+   [
+    "Spectral theory of extended Harper’s model and a question by Erdős and Szekeres",
+    2017,
+    "https://doi.org/10.1007/s00222-017-0729-1"
+   ],
+   [
+    "Erdős Problem 664 Has a Uniform Bound for Certain Punctured Translation Plane Completions: The Block-Design Variant of Erdős Problem 664: Bounded Intersections in Punctured Translation Planes",
+    2026,
+    "https://doi.org/10.5281/zenodo.24803080"
+   ],
+   [
+    "Lifshitz tails for spectra of Erdős–Rényi random graphs",
+    2006,
+    "https://doi.org/10.1214/1050516000000719"
+   ],
+   [
+    "Holes with hats and Erdős-Hajnal",
+    2020,
+    "https://doi.org/10.48550/arxiv.2005.02896"
+   ],
+   [
+    "The Average-Case Complexity of Counting Cliques in Erdős-Rényi Hypergraphs",
+    2019,
+    "https://doi.org/10.1109/focs.2019.00078"
+   ],
+   [
+    "The Erdős-Hajnal conjecture for caterpillars and their complements",
+    2017,
+    "https://doi.org/10.48550/arxiv.1710.08701"
+   ],
+   [
+    "Solution of uniform Turán's Tetrahedron Problem",
+    2026,
+    "https://doi.org/10.48550/arxiv.2609.08336"
+   ],
+   [
+    "Remarks on Garsia entropy and multidimensional Erdös measures",
+    2022,
+    "https://doi.org/10.13108/2022-14-4-141"
+   ],
+   [
+    "Towards Erdős-Hajnal for Graphs with No 5-Hole",
+    2019,
+    "https://doi.org/10.1007/s00493-019-3957-8"
+   ],
+   [
+    "Eigenvalues Outside the Bulk of Inhomogeneous Erdős–Rényi Random Graphs",
+    2020,
+    "https://doi.org/10.1007/s10955-020-02644-7"
+   ],
+   [
+    "Towards the Erdős-Hajnal conjecture for $$P_5$$-free graphs",
+    2023,
+    "https://doi.org/10.1007/s40687-023-00413-y"
+   ],
+   [
+    "Strong Erdős-Hajnal Properties in Chordal Graphs",
+    2024,
+    "https://doi.org/10.37236/12111"
+   ],
+   [
+    "The Erdős-Hajnal Property for Graphs with No Fixed Cycle as a Pivot-Minor",
+    2021,
+    "https://doi.org/10.37236/9536"
+   ],
+   [
+    "Congruence Classes of Supporting the Erdös-Straus Conjecture I: Tame Solutions",
+    2026,
+    "https://doi.org/10.48550/arxiv.2605.23601"
+   ],
+   [
+    "Rainbow Ramsey theorems for colorings establishing negative partition relations",
+    2008,
+    "https://doi.org/10.4064/fm198-3-4"
+   ],
+   [
+    "Palettes determine uniform Turán density",
+    2024,
+    "https://doi.org/10.48550/arxiv.2408.09643"
+   ],
+   [
+    "Hypergraphs with uniform Turán density equal to 8/27",
+    2025,
+    "https://doi.org/10.1017/s0963548325100308"
+   ],
+   [
+    "Extremal problems in uniformly dense hypergraphs",
+    2020,
+    "https://doi.org/10.1016/j.ejc.2020.103117"
+   ],
+   [
+    "Uniform Turán density of cycles",
+    2023,
+    "https://doi.org/10.1090/tran/8873"
+   ],
+   [
+    "Projective convergence of columns for inhomogeneous products of matrices with nonnegative entries",
+    2009,
+    "https://doi.org/10.48550/arxiv.0908.4171"
+   ],
+   [
+    "Positive Dual Certificates for Real Separated Subset Sums: Chamber Optimality of the Conway-Guy and Bohman Sets, and Exact Values up to Eight",
+    2026,
+    "https://doi.org/10.48550/arxiv.2611.17360"
+   ],
+   [
+    "Restricted problems in extremal combinatorics",
+    2023,
+    "https://doi.org/10.4171/icm2022/193"
+   ],
+   [
+    "A Nearly Tight Sum-of-Squares Lower Bound for the Planted Clique Problem",
+    2016,
+    "https://doi.org/10.1137/17m1138236"
+   ]
+  ],
+  "blocking set every line bounded number of points projective plane": [
+   [
+    "On blocking sets in projective Hjelmslev planes",
+    2007,
+    "https://doi.org/10.3934/amc.2007.1.65"
+   ],
+   [
+    "Erdős Problem 664's Block-Design Conclusion Holds for Certain Punctured Projective André Planes: Erdős Problem 664, Block-Design Variant: Bounded Intersections in Punctured André Planes",
+    2026,
+    "https://doi.org/10.5281/zenodo.24732985"
+   ],
+   [
+    "On the Chromatic Number of the Visibility Graph of a Set of Points in the Plane",
+    2005,
+    "https://doi.org/10.1007/s00454-005-1177-z"
+   ],
+   [
+    "Conic blocking sets in Desarguesian projective planes",
+    2004,
+    "https://doi.org/10.1007/s00022-004-1762-y"
+   ],
+   [
+    "Blocking and Double Blocking Sets in Finite Planes",
+    2016,
+    "https://doi.org/10.37236/5717"
+   ],
+   [
+    "Blocking sets from a union of plane curves",
+    2026,
+    "https://doi.org/10.1007/s10623-026-01958-z"
+   ],
+   [
+    "Dominating Sets in Projective Planes",
+    2016,
+    "https://doi.org/10.1002/jcd.21527"
+   ],
+   [
+    "On defining sets for projective planes",
+    2005,
+    "https://doi.org/10.1016/j.disc.2004.12.015"
+   ],
+   [
+    "The Desarguesian projective plane of order eleven and related codes",
+    2020,
+    null
+   ],
+   [
+    "Block-Design Erdős Problem #664 Has Deletion-Robust Bounds for Spread Translation Planes: The Block-Design Variant of Erdős Problem #664: Bounded Blocking After Deletions in Translation Planes",
+    2026,
+    "https://doi.org/10.5281/zenodo.24803087"
+   ],
+   [
+    "Generalizing blocking semiovals in finite projective planes",
+    2025,
+    "https://doi.org/10.1016/j.ffa.2025.102688"
+   ],
+   [
+    "Daisy structure in Desarguesian projective planes",
+    2003,
+    "https://doi.org/10.1017/s1446788700003207"
+   ],
+   [
+    "A New Lower Bound for the Size of an Affine Blocking Set",
+    2018,
+    "https://doi.org/10.37236/7827"
+   ],
+   [
+    "Two-coloring the points of a projective plane",
+    2026,
+    "https://doi.org/10.48550/arxiv.2610.41357"
+   ],
+   [
+    "On multiple blocking sets in Galois planes",
+    2007,
+    "https://doi.org/10.1515/advgeom.2007.003"
+   ],
+   [
+    "On Blocking Sets in Affine Hjelmslev Planes",
+    2012,
+    "https://doi.org/10.55630/sjc.2012.6.175-184"
+   ],
+   [
+    "Blocking sets and power residues modulo integers with bounded number of prime factors",
+    2025,
+    "https://doi.org/10.4064/aa250104-8-7"
+   ],
+   [
+    "Sets of mutually orthogoval projective and affine planes",
+    2024,
+    "https://doi.org/10.5070/c64163845"
+   ],
+   [
+    "Partitioning planes of odd order into ⌊q/2⌋ blocking sets",
+    2026,
+    "https://doi.org/10.5281/zenodo.24931440"
+   ],
+   [
+    "A Problem Concerning Nonincident Points and Lines in Projective Planes",
+    2011,
+    "https://doi.org/10.48550/arxiv.1109.1573"
+   ],
+   [
+    "Saturating sets in projective planes and hypergraph covers",
+    2018,
+    "https://doi.org/10.1016/j.disc.2018.01.011"
+   ],
+   [
+    "Difference sets from projective planes",
+    2013,
+    "https://doi.org/10.25673/3955"
+   ],
+   [
+    "Resolving Sets and Semi-Resolving Sets in Finite Projective Planes",
+    2012,
+    "https://doi.org/10.37236/2582"
+   ],
+   [
+    "Blocking sets in line Grassmannians",
+    2006,
+    "https://doi.org/10.1016/j.disc.2006.03.041"
+   ],
+   [
+    "On blocking semiovals with an 8-secant in projective planes of order 9",
+    2006,
+    "https://doi.org/10.14492/hokmj/1285766364"
+   ]
+  ],
+  "property B(s) projective plane": [
+   [
+    "Notes on the Cevian nest property and the Newton property of projective planes",
+    2011,
+    "https://doi.org/10.4171/em/182"
+   ],
+   [
+    "The space of stability conditions on the local projective plane",
+    2011,
+    "https://doi.org/10.1215/00127094-1444249"
+   ],
+   [
+    "On defining sets for projective planes",
+    2005,
+    "https://doi.org/10.1016/j.disc.2004.12.015"
+   ],
+   [
+    "Area‐minimizing projective planes in 3‐manifolds",
+    2010,
+    "https://doi.org/10.1002/cpa.20319"
+   ],
+   [
+    "Projective planes, Severi varieties and spheres",
+    2003,
+    "https://doi.org/10.4310/sdg.2003.v8.n1.a1"
+   ],
+   [
+    "Small Complete Arcs in Projective Planes",
+    2003,
+    "https://doi.org/10.1007/s00493-003-0024-1"
+   ],
+   [
+    "Fake projective planes",
+    2007,
+    "https://doi.org/10.1007/s00222-007-0034-5"
+   ],
+   [
+    "Rational analogs of projective planes",
+    2014,
+    "https://doi.org/10.2140/agt.2014.14.421"
+   ],
+   [
+    "Triangular arrangements on the projective plane",
+    2023,
+    "https://doi.org/10.46298/epiga.2023.7323"
+   ],
+   [
+    "Polynomial cubic differentials and convex polygons in the projective plane",
+    2015,
+    "https://doi.org/10.1007/s00039-015-0344-5"
+   ],
+   [
+    "Maps to the projective plane",
+    2009,
+    "https://doi.org/10.2140/agt.2009.9.549"
+   ],
+   [
+    "Projective Planes and their Look-Alikes",
+    2003,
+    "https://doi.org/10.4310/jdg/1090426887"
+   ],
+   [
+    "Hilbert modular foliations on the projective plane",
+    2005,
+    "https://doi.org/10.4171/cmh/14"
+   ],
+   [
+    "Gyration stability for projective planes",
+    2025,
+    "https://doi.org/10.1016/j.topol.2025.109420"
+   ],
+   [
+    "Rigid flat webs on the projective plane",
+    2013,
+    "https://doi.org/10.4310/ajm.2013.v17.n1.a7"
+   ],
+   [
+    "The Canadian Galactic Plane Survey",
+    2003,
+    "https://doi.org/10.1086/375301"
+   ],
+   [
+    "On symplectic coverings of the projective plane",
+    2005,
+    "https://doi.org/10.1070/im2005v069n04abeh001651"
+   ],
+   [
+    "Subplanes and Coordinatisation of Projective Planes",
+    2026,
+    null
+   ],
+   [
+    "Moufang planes with the Newton property",
+    2013,
+    "https://doi.org/10.1285/i15900932v33n2p1"
+   ],
+   [
+    "An Extremal Characterization of Projective Planes",
+    2008,
+    "https://doi.org/10.37236/867"
+   ],
+   [
+    "The birational geometry of moduli spaces of sheaves on the projective plane",
+    2013,
+    "https://doi.org/10.1007/s10711-013-9927-1"
+   ],
+   [
+    "Projective planes I",
+    2009,
+    "https://doi.org/10.1016/j.ejc.2009.03.031"
+   ],
+   [
+    "The space of stability conditions on the projective plane",
+    2017,
+    "https://doi.org/10.1007/s00029-017-0352-4"
+   ],
+   [
+    "The width of quadrangulations of the projective plane",
+    2018,
+    "https://doi.org/10.1002/jgt.22241"
+   ],
+   [
+    "On the almost generic covers of the projective plane",
+    2020,
+    "https://doi.org/10.4310/pamq.2020.v16.n4.a7"
+   ]
+  ],
+  "covering number projective plane blocking set": [
+   [
+    "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+    2001,
+    "https://doi.org/10.1023/a:1026517829321"
+   ],
+   [
+    "Blocking sets from a union of plane curves",
+    2026,
+    "https://doi.org/10.1007/s10623-026-01958-z"
+   ],
+   [
+    "Dominating Sets in Projective Planes",
+    2016,
+    "https://doi.org/10.1002/jcd.21527"
+   ],
+   [
+    "Blocking and Double Blocking Sets in Finite Planes",
+    2016,
+    "https://doi.org/10.37236/5717"
+   ],
+   [
+    "On defining sets for projective planes",
+    2005,
+    "https://doi.org/10.1016/j.disc.2004.12.015"
+   ],
+   [
+    "Generalizing blocking semiovals in finite projective planes",
+    2025,
+    "https://doi.org/10.1016/j.ffa.2025.102688"
+   ],
+   [
+    "Indecomposability of branched coverings of even degree on the projective plane",
+    2010,
+    "https://doi.org/10.48550/arxiv.1005.0606"
+   ],
+   [
+    "Short Minimal Codes and Covering Codes via Strong Blocking Sets in Projective Spaces",
+    2021,
+    "https://doi.org/10.1109/tit.2021.3123730"
+   ],
+   [
+    "On Blocking Sets in Affine Hjelmslev Planes",
+    2012,
+    "https://doi.org/10.55630/sjc.2012.6.175-184"
+   ],
+   [
+    "Sets of mutually orthogoval projective and affine planes",
+    2024,
+    "https://doi.org/10.5070/c64163845"
+   ],
+   [
+    "Decomposability of minimal defect branched coverings over the projective plane",
+    2025,
+    "https://doi.org/10.1142/s0218216525500695"
+   ],
+   [
+    "Linear nonbinary covering codes and saturating sets in projective spaces",
+    2011,
+    "https://doi.org/10.3934/amc.2011.5.119"
+   ],
+   [
+    "Partitioning planes of odd order into ⌊q/2⌋ blocking sets",
+    2026,
+    "https://doi.org/10.5281/zenodo.24931440"
+   ],
+   [
+    "Resolving Sets and Semi-Resolving Sets in Finite Projective Planes",
+    2012,
+    "https://doi.org/10.37236/2582"
+   ],
+   [
+    "Partitioning the affine plane of square order into ⌊q/2⌋ blocking sets",
+    2026,
+    "https://doi.org/10.5281/zenodo.24917172"
+   ],
+   [
+    "Indecomposable branched coverings over the projective plane by surfaces M with χ(M) ≤ 0",
+    2018,
+    "https://doi.org/10.1142/s021821651850030x"
+   ],
+   [
+    "Saturating sets in projective planes and hypergraph covers",
+    2018,
+    "https://doi.org/10.1016/j.disc.2018.01.011"
+   ],
+   [
+    "On the Chromatic Number of the Visibility Graph of a Set of Points in the Plane",
+    2005,
+    "https://doi.org/10.1007/s00454-005-1177-z"
+   ],
+   [
+    "Blocking the $$k$$ k -Holes of Point Sets in the Plane",
+    2014,
+    "https://doi.org/10.1007/s00373-014-1488-z"
+   ],
+   [
+    "Minimal Blocking Sets inPG(n, 2) and Covering Groups by Subgroups",
+    2008,
+    "https://doi.org/10.1080/00927870701715639"
+   ],
+   [
+    "Full Characterization of Minimal Linear Codes as Cutting Blocking Sets",
+    2021,
+    "https://doi.org/10.1109/tit.2021.3070377"
+   ],
+   [
+    "On multiple blocking sets and blocking semiovals in finite non-Desarguesian planes",
+    2019,
+    "https://doi.org/10.1016/j.ffa.2019.101624"
+   ],
+   [
+    "Blocking sets and hyperplane coverings in Lean 4: the theorems of Jamison, Alon–Füredi, Bruen and Bose–Burton",
+    2026,
+    "https://doi.org/10.5281/zenodo.24982409"
+   ],
+   [
+    "Blocking planes by lines in $${{\\,\\textrm{PG}\\,}}(n,q)$$",
+    2025,
+    "https://doi.org/10.1007/s10623-025-01678-w"
+   ],
+   [
+    "Covering radius for sets of permutations",
+    2005,
+    "https://doi.org/10.1016/j.disc.2004.08.024"
+   ]
+  ],
+  "blocking set at most constant points on every line projective plane": [
+   [
+    "Erdős Problem 664's Block-Design Conclusion Holds for Certain Punctured Projective André Planes: Erdős Problem 664, Block-Design Variant: Bounded Intersections in Punctured André Planes",
+    2026,
+    "https://doi.org/10.5281/zenodo.24732985"
+   ],
+   [
+    "Conic blocking sets in Desarguesian projective planes",
+    2004,
+    "https://doi.org/10.1007/s00022-004-1762-y"
+   ],
+   [
+    "Blocking and Double Blocking Sets in Finite Planes",
+    2016,
+    "https://doi.org/10.37236/5717"
+   ],
+   [
+    "Blocking sets from a union of plane curves",
+    2026,
+    "https://doi.org/10.1007/s10623-026-01958-z"
+   ],
+   [
+    "On defining sets for projective planes",
+    2005,
+    "https://doi.org/10.1016/j.disc.2004.12.015"
+   ],
+   [
+    "On multiple blocking sets in Galois planes",
+    2007,
+    "https://doi.org/10.1515/advgeom.2007.003"
+   ],
+   [
+    "Two-coloring the points of a projective plane",
+    2026,
+    "https://doi.org/10.48550/arxiv.2610.41357"
+   ],
+   [
+    "Sets of mutually orthogoval projective and affine planes",
+    2024,
+    "https://doi.org/10.5070/c64163845"
+   ],
+   [
+    "On the Chromatic Number of the Visibility Graph of a Set of Points in the Plane",
+    2005,
+    "https://doi.org/10.1007/s00454-005-1177-z"
+   ],
+   [
+    "Partitioning planes of odd order into ⌊q/2⌋ blocking sets",
+    2026,
+    "https://doi.org/10.5281/zenodo.24931440"
+   ],
+   [
+    "Difference sets from projective planes",
+    2013,
+    "https://doi.org/10.25673/3955"
+   ],
+   [
+    "Rédei Blocking Sets in Finite Desarguesian Planes",
+    2002,
+    "https://doi.org/10.1006/jcta.2001.3242"
+   ],
+   [
+    "Plane curves giving rise to blocking sets over finite fields",
+    2023,
+    "https://doi.org/10.1007/s10623-023-01264-y"
+   ],
+   [
+    "Most plane curves over finite fields are not blocking",
+    2024,
+    "https://doi.org/10.1016/j.jcta.2024.105871"
+   ],
+   [
+    "Saturating sets in projective planes and hypergraph covers",
+    2018,
+    "https://doi.org/10.1016/j.disc.2018.01.011"
+   ],
+   [
+    "Block-Design Erdős Problem #664 Has Deletion-Robust Bounds for Spread Translation Planes: The Block-Design Variant of Erdős Problem #664: Bounded Blocking After Deletions in Translation Planes",
+    2026,
+    "https://doi.org/10.5281/zenodo.24803087"
+   ],
+   [
+    "Blocking the $$k$$ k -Holes of Point Sets in the Plane",
+    2014,
+    "https://doi.org/10.1007/s00373-014-1488-z"
+   ],
+   [
+    "Blocking planes by lines in $${{\\,\\textrm{PG}\\,}}(n,q)$$",
+    2025,
+    "https://doi.org/10.1007/s10623-025-01678-w"
+   ],
+   [
+    "Avoiding Secants of Given Size in Finite Projective Planes",
+    2024,
+    "https://doi.org/10.1002/jcd.21968"
+   ],
+   [
+    "On arcs in projective Hjelmslev planes",
+    2001,
+    "https://doi.org/10.1016/s0012-365x(00)00323-x"
+   ],
+   [
+    "Partition dimension of projective planes",
+    2017,
+    "https://doi.org/10.1016/j.ejc.2017.05.002"
+   ],
+   [
+    "Minimal Multiple Blocking Sets",
+    2018,
+    "https://doi.org/10.37236/7810"
+   ],
+   [
+    "On $$\\alpha $$-points of q-analogs of the Fano plane",
+    2022,
+    "https://doi.org/10.1007/s10623-022-01033-3"
+   ],
+   [
+    "Blocking Visibility for Points in General Position",
+    2009,
+    "https://doi.org/10.1007/s00454-009-9185-z"
+   ],
+   [
+    "Partitioning points by parallel planes",
+    2004,
+    "https://doi.org/10.1016/j.disc.2003.10.025"
+   ]
+  ]
+ },
+ "arxiv_note": "arXiv API returns Atom XML; see check.md"
+}

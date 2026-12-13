@@ -1,0 +1,14 @@
+{
+ "script": "scripts/prop_r_check.py p results/<file> (run from repo root)",
+ "output_lines": [
+  "== p=7 results/q7_cap4.txt",
+  "witness: |S|=16, loads 1..4, empty lines 0, tangent l_inf=(0, 1, 0), |S'|=15, d0 dir=(2, 1): Phi_r constant along d0-lines: True; control (direction (1, 0)): True",
+  "damaged (removed (0, 1, 5)): empty lines 2 (all off d0: True): Phi_r constant along d0-lines: False",
+  "== p=11 results/q11_cap4.txt",
+  "witness: |S|=21, loads 1..4, empty lines 0, tangent l_inf=(0, 0, 1), |S'|=20, d0 dir=(1, 0): Phi_r constant along d0-lines: True; control (direction (0, 1)): False",
+  "damaged (removed (0, 1, 6)): empty lines 4 (all off d0: True): Phi_r constant along d0-lines: False",
+  "== p=13 results/q13_cap5.txt",
+  "witness: |S|=29, loads 1..5, empty lines 0, tangent l_inf=(0, 0, 1), |S'|=28, d0 dir=(9, 1): Phi_r constant along d0-lines: True; control (direction (1, 0)): False",
+  "damaged (removed (0, 1, 9)): empty lines 2 (all off d0: True): Phi_r constant along d0-lines: False"
+ ]
+}

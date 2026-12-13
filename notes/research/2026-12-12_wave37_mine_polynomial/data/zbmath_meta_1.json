@@ -1,0 +1,190 @@
+{
+ "ti:\"Multiple blocking sets and arcs in finite planes\"": [
+  {
+   "zbl": "0904.51002",
+   "title": "Multiple blocking sets and arcs in finite planes",
+   "year": "1996",
+   "source": "J. Lond. Math. Soc., II. Ser. 54, No. 3, 581-593 (1996).",
+   "authors": [
+    "Ball, Simeon"
+   ],
+   "doi": "10.1112/jlms/54.3.581",
+   "msc": [
+    "51E21"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"On the size of a double blocking set\"": [
+  {
+   "zbl": "0896.51008",
+   "title": "On the size of a double blocking set in \\(\\text{PG}(2,q)\\)",
+   "year": "1996",
+   "source": "Finite Fields Appl. 2, No. 2, 125-137 (1996).",
+   "authors": [
+    "Ball, Simeon",
+    "Blokhuis, Aart"
+   ],
+   "doi": "10.1006/ffta.1996.9999",
+   "msc": [
+    "51E21"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"Lacunary polynomials, multiple blocking sets and Baer subplanes\"": [
+  {
+   "zbl": "0940.51007",
+   "title": "Lacunary polynomials, multiple blocking sets and Baer subplanes",
+   "year": "1999",
+   "source": "J. Lond. Math. Soc., II. Ser. 60, No. 2, 321-332 (1999).",
+   "authors": [
+    "Blokhuis, A.",
+    "Storme, L.",
+    "Szőnyi, T."
+   ],
+   "doi": "10.1112/S0024610799007875",
+   "msc": [
+    "51E21"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"Remarks on a theorem of Redei\"": [
+  {
+   "zbl": "0535.51009",
+   "title": "Remarks on a theorem of Rédei",
+   "year": "1981",
+   "source": "Stud. Sci. Math. Hung. 16, 449-454 (1981).",
+   "authors": [
+    "Lovász, László",
+    "Schrijver, A."
+   ],
+   "doi": null,
+   "msc": [
+    "51E15",
+    "11T06"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"On a generalization of Redei\"": [
+  {
+   "zbl": "1050.51006",
+   "title": "On a generalization of Rédei's theorem",
+   "year": "2003",
+   "source": "Combinatorica 23, No. 4, 585-598 (2003).",
+   "authors": [
+    "Gács, A."
+   ],
+   "doi": "10.1007/s00493-003-0035-y",
+   "msc": [
+    "51E15",
+    "11T06"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"On the number of slopes of the graph of a function\"": [
+  {
+   "zbl": "0945.51002",
+   "title": "On the number of slopes of the graph of a function defined on a finite field",
+   "year": "1999",
+   "source": "J. Comb. Theory, Ser. A 86, No. 1, 187-196 (1999).",
+   "authors": [
+    "Blokhuis, A.",
+    "Ball, S.",
+    "Brouwer, A. E.",
+    "Storme, L.",
+    "Szőnyi, T."
+   ],
+   "doi": "10.1006/jcta.1998.2915",
+   "msc": [
+    "51E20",
+    "05B25"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"The number of directions determined by a function over a finite field\"": [
+  {
+   "zbl": "1045.51004",
+   "title": "The number of directions determined by a function over a finite field.",
+   "year": "2003",
+   "source": "J. Comb. Theory, Ser. A 104, No. 2, 341-350 (2003).",
+   "authors": [
+    "Ball, Simeon"
+   ],
+   "doi": "10.1016/j.jcta.2003.09.006",
+   "msc": [
+    "51E20"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"On the number of directions determined by a set of points in an affine Galois plane\"": [
+  {
+   "zbl": "0852.51006",
+   "title": "On the number of directions determined by a set of points in an affine Galois plane",
+   "year": "1996",
+   "source": "J. Comb. Theory, Ser. A 74, No. 1, 141-146 (1996).",
+   "authors": [
+    "Szönyi, Tamás"
+   ],
+   "doi": "10.1006/jcta.1996.0042",
+   "msc": [
+    "51E15",
+    "51E20"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"Blocking sets in Desarguesian affine and projective planes\"": [
+  {
+   "zbl": "0912.51004",
+   "title": "Blocking sets in Desarguesian affine and projective planes",
+   "year": "1997",
+   "source": "Finite Fields Appl. 3, No. 3, 187-202 (1997).",
+   "authors": [
+    "Szőnyi, Tamás"
+   ],
+   "doi": "10.1006/ffta.1996.0176",
+   "msc": [
+    "51E21",
+    "51E20",
+    "51E15"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"bound for the maximum weight of a linear code\"": [
+  {
+   "zbl": "1279.51001",
+   "title": "A bound for the maximum weight of a linear code",
+   "year": "2013",
+   "source": "SIAM J. Discrete Math. 27, No. 1, 575-583 (2013).",
+   "authors": [
+    "Ball, Simeon",
+    "Blokhuis, Aart"
+   ],
+   "doi": "10.1137/120880100",
+   "msc": [
+    "94B05",
+    "94B25",
+    "11T71",
+    "51E21"
+   ],
+   "has_review": true
+  }
+ ],
+ "ti:\"On the size of a blocking set in PG(2,p)\"": [
+  {
+   "error": "HTTP Error 404: Not Found"
+  }
+ ],
+ "ti:\"Punctured combinatorial Nullstellensatz\"": [
+  {
+   "error": "HTTP Error 404: Not Found"
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "LS81": {
+  "query": "Remarks on a theorem of Redei Lovasz Schrijver",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "BBBSS99": {
+  "query": "On the number of slopes of the graph of a function defined on a finite field",
+  "given_doi": "10.1006/jcta.1998.2915",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://doi.org/10.1006/jcta.1998.2915",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    },
+    {
+     "url": "https://research.tue.nl/en/publications/1c926052-ce94-406d-9b8b-b6c7d212effd",
+     "host_type": "repository",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W1985247184",
+   "cited_by_count": 128,
+   "oa_url": "https://doi.org/10.1006/jcta.1998.2915"
+  }
+ },
+ "Ball03": {
+  "query": "The number of directions determined by a function over a finite field",
+  "given_doi": "10.1016/j.jcta.2003.09.006",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://doi.org/10.1016/j.jcta.2003.09.006",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2004755185",
+   "cited_by_count": 101,
+   "oa_url": "https://doi.org/10.1016/j.jcta.2003.09.006"
+  }
+ },
+ "Gacs03": {
+  "query": "On a generalization of Redei's theorem Gacs",
+  "given_doi": "10.1007/s00493-003-0035-1",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "openalex": {
+   "error": "HTTP Error 404: Not Found"
+  }
+ },
+ "Szonyi96": {
+  "query": "On the number of directions determined by a set of points in an affine Galois plane",
+  "given_doi": "10.1006/jcta.1996.0043",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://doi.org/10.1006/jcta.1996.0043",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2092251932",
+   "cited_by_count": 5,
+   "oa_url": "https://doi.org/10.1006/jcta.1996.0043"
+  }
+ },
+ "Szonyi97": {
+  "query": "Blocking sets in Desarguesian affine and projective planes",
+  "given_doi": "10.1006/ffta.1996.0176",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://www.sciencedirect.com/science/article/pii/S1071579796901768/pdf",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2154186200",
+   "cited_by_count": 104,
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S1071579796901768/pdf"
+  }
+ },
+ "Ball96": {
+  "query": "Multiple blocking sets and arcs in finite planes",
+  "given_doi": "10.1112/jlms/54.3.581",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2009045150",
+   "cited_by_count": 71,
+   "oa_url": null
+  }
+ },
+ "BallBlokhuis96": {
+  "query": "On the size of a double blocking set in PG(2,q)",
+  "given_doi": "10.1006/ffta.1996.0009",
+  "crossref": [
+   {
+    "doi": "10.33899/edusj.2012.59202",
+    "title": "minimal blocking set of size (30) in PG (2,19) plane",
+    "container": "Journal of Education and Science",
+    "year": 2012,
+    "authors": [
+     "Amani Banyan Ibrahim Al-Salim"
+    ]
+   },
+   {
+    "doi": "10.33899/csmj.2010.163898",
+    "title": "The Minimal Blocking Set Of Size 22 In PG ( 2 , 13 )",
+    "container": "AL-Rafidain Journal of Computer Sciences and Mathematics",
+    "year": 2010,
+    "authors": [
+     "Farah H. Kadoo"
+    ]
+   },
+   {
+    "doi": "10.5539/mas.v13n7p15",
+    "title": "The Optimal Size of {b, t} - Blocking Set When t = 3,4 by Intersection the Tangent in PG (2, q)",
+    "container": "Modern Applied Science",
+    "year": 2019,
+    "authors": [
+     "Ibrahim",
+     "Kasm"
+    ]
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://www.sciencedirect.com/science/article/pii/S107157979690009X/pdf",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    },
+    {
+     "url": "https://inria.hal.science/hal-00723500",
+     "host_type": "repository",
+     "version": "submittedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W1975576968",
+   "cited_by_count": 23,
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S107157979690009X/pdf"
+  }
+ },
+ "Blokhuis94": {
+  "query": "On the size of a blocking set in PG(2,p)",
+  "given_doi": "10.1007/BF01305953",
+  "crossref": [
+   {
+    "doi": "10.33899/edusj.2012.59202",
+    "title": "minimal blocking set of size (30) in PG (2,19) plane",
+    "container": "Journal of Education and Science",
+    "year": 2012,
+    "authors": [
+     "Amani Banyan Ibrahim Al-Salim"
+    ]
+   },
+   {
+    "doi": "10.33899/csmj.2010.163898",
+    "title": "The Minimal Blocking Set Of Size 22 In PG ( 2 , 13 )",
+    "container": "AL-Rafidain Journal of Computer Sciences and Mathematics",
+    "year": 2010,
+    "authors": [
+     "Farah H. Kadoo"
+    ]
+   },
+   {
+    "doi": "10.5539/mas.v13n7p15",
+    "title": "The Optimal Size of {b, t} - Blocking Set When t = 3,4 by Intersection the Tangent in PG (2, q)",
+    "container": "Modern Applied Science",
+    "year": 2019,
+    "authors": [
+     "Ibrahim",
+     "Kasm"
+    ]
+   }
+  ],
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2021647730",
+   "cited_by_count": 138,
+   "oa_url": null
+  }
+ },
+ "BSS99": {
+  "query": "Lacunary polynomials, multiple blocking sets and Baer subplanes",
+  "given_doi": "10.1112/S0024610799007875",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": false,
+   "locations": []
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2096015492",
+   "cited_by_count": 71,
+   "oa_url": null
+  }
+ },
+ "BSW03": {
+  "query": "On sets without tangents in Galois planes of even order",
+  "given_doi": "10.1023/A:1024102215347",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "openalex": {
+   "error": "HTTP Error 404: Not Found"
+  }
+ },
+ "FST13": {
+  "query": "The number of directions determined by less than q points",
+  "given_doi": "10.1007/s10801-012-0359-5",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "openalex": {
+   "error": "HTTP Error 404: Not Found"
+  }
+ },
+ "DSW21": {
+  "query": "On the directions determined by a Cartesian product in an affine Galois plane",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "BallSerra09": {
+  "query": "Punctured combinatorial Nullstellensatz",
+  "given_doi": "10.1007/s00493-009-2509-z",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://hdl.handle.net/2117/1404",
+     "host_type": "repository",
+     "version": "submittedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2057141370",
+   "cited_by_count": 36,
+   "oa_url": "https://hdl.handle.net/2117/1404"
+  }
+ },
+ "DKSS13": {
+  "query": "Extensions to the method of multiplicities with applications to Kakeya sets and mergers",
+  "given_doi": "10.1137/100783704",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://arxiv.org/pdf/0901.2529",
+     "host_type": "repository",
+     "version": "submittedVersion"
+    },
+    {
+     "url": "https://dspace.mit.edu/bitstream/1721.1/59284/1/Dvir-2009-Extensions%20to%20the%20method%20of%20multiplicities%2c%20with%20applications%20to%20Kakeya%20sets%20and%20mergers.pdf",
+     "host_type": "repository",
+     "version": "submittedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2150616341",
+   "cited_by_count": 128,
+   "oa_url": "https://arxiv.org/pdf/0901.2529"
+  }
+ },
+ "HegerNagy25": {
+  "query": "Avoiding secants of given size in finite projective planes",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "AlonFuredi93": {
+  "query": "Covering the cube by affine hyperplanes",
+  "given_doi": "10.1006/eujc.1993.1011",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://doi.org/10.1006/eujc.1993.1011",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W1976465342",
+   "cited_by_count": 115,
+   "oa_url": "https://doi.org/10.1006/eujc.1993.1011"
+  }
+ },
+ "SzonyiWeiner11": {
+  "query": "Small blocking sets in higher dimensions",
+  "given_doi": "10.1016/j.jcta.2010.06.001",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://www.sciencedirect.com/science/article/pii/S0097316510000993/pdf",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    },
+    {
+     "url": "https://arxiv.org/pdf/1006.0743",
+     "host_type": "repository",
+     "version": "submittedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2169554077",
+   "cited_by_count": 19,
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0097316510000993/pdf"
+  }
+ },
+ "SzonyiWeiner14": {
+  "query": "On the stability of the sizes of blocking sets  t-fold Szonyi Weiner",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "Weiner_mod": {
+  "query": "Szonyi Weiner a stability theorem for lines in Galois planes",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "Sziklai08": {
+  "query": "On small blocking sets and their linearity",
+  "given_doi": "10.1016/j.jcta.2007.12.006",
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://doi.org/10.1016/j.jcta.2007.12.006",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2110004423",
+   "cited_by_count": 13,
+   "oa_url": "https://doi.org/10.1016/j.jcta.2007.12.006"
+  }
+ },
+ "KissSomlai": {
+  "query": "Special directions on the finite affine plane Kiss Somlai",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "ASW": {
+  "query": "Adriaensen Szonyi Weiner directions multisets modular",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "BlokhuisBrouwerSzonyi": {
+  "query": "Blokhuis Brouwer Szonyi covering all points except one",
+  "given_doi": null,
+  "crossref": [
+   {
+    "doi": "10.1007/s10801-009-0204-1",
+    "title": "Covering all points except one",
+    "container": "Journal of Algebraic Combinatorics",
+    "year": 2009,
+    "authors": [
+     "Blokhuis",
+     "Brouwer",
+     "Szőnyi"
+    ]
+   },
+   {
+    "doi": "10.1007/978-0-387-36643-2_3",
+    "title": "Covering All Demand Points",
+    "container": "Springer Optimization and Its Applications",
+    "year": null,
+    "authors": []
+   },
+   {
+    "doi": "10.64628/ab.4vyxem97e",
+    "title": "All for one and one for all, except when it comes to NATO",
+    "container": "",
+    "year": 2015,
+    "authors": [
+     "Galbreath"
+    ]
+   }
+  ],
+  "unpaywall": {
+   "is_oa": true,
+   "locations": [
+    {
+     "url": "https://link.springer.com/content/pdf/10.1007/s10801-009-0204-1.pdf",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W1998535118",
+   "cited_by_count": 25,
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s10801-009-0204-1.pdf"
+  }
+ },
+ "Ball_t_fold_survey": {
+  "query": "Blocking sets, minimal codewords Ball",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "Szonyi_fewvalues": {
+  "query": "Szonyi polynomials with few distinct values",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ },
+ "BlokhuisSzonyiWeiner_semiovals": {
+  "query": "Blokhuis Szonyi Weiner sets of even type",
+  "given_doi": null,
+  "crossref": [
+   {
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  ]
+ }
+}
