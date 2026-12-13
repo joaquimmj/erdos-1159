@@ -1,0 +1,3 @@
+{"p": 13, "s": 29, "reps": 30, "sets_with_rank_ne_n_minus_free_or_p_defect": 0, "free_points": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"p": 23, "s": 57, "reps": 30, "sets_with_rank_ne_n_minus_free_or_p_defect": 0, "free_points": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+{"p": 41, "s": 99, "reps": 20, "sets_with_rank_ne_n_minus_free_or_p_defect": 0, "free_points": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}

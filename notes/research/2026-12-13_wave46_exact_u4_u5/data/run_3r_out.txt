@@ -1,0 +1,9 @@
+q=27 two-graph |S|=54 loads (1, 4) |G|=729 v=1.818930 A-orbits on G: 8
+  d=3: ||f||_U^8 = 6.126671e-02  N_3 = 4.080263  rho_3 = 0.5230  (4 transforms, 0s)
+  d=4: ||f||_U^16 = 1.391680e+00  N_4 = 8.467184  rho_4 = 0.7569  (1460 transforms, 0s)
+  d=5: ||f||_U^32 = 1.688373e+02  N_5 = 8.573140  rho_5 = 0.8704  (267180 transforms, 3s)
+q=243 two-graph |S|=486 loads (1, 4) |G|=59049 v=1.979475 A-orbits on G: 28
+  d=3: ||f||_U^8 = 1.558249e-03  N_3 = 5.993075  rho_3 = 0.3168  (14 transforms, 0s)
+  d=4: ||f||_U^16 = 2.322397e-02  N_4 = 5.817674  rho_4 = 0.5618  (413350 transforms, 533s)
+q=2187 two-graph |S|=4374 loads (1, 4) |G|=4782969 v=1.997714 A-orbits on G: 160
+  d=3: ||f||_U^8 = 1.844112e-05  N_3 = 5.537979  rho_3 = 0.1811  (80 transforms, 23s)

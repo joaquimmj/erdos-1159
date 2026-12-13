@@ -1,0 +1,18 @@
+q=49 k=2 aff bestcap>7
+q=49 k=3 aff bestcap=7 count=64 example a2=2 u2=0 a3=4 u3=0
+q=49 k=4 aff bestcap>7
+q=49 k=5 aff bestcap=7 count=6 example a2=12 u2=0 a3=13 u3=0
+q=49 k=6 aff bestcap=7 count=19 example a2=2 u2=0 a3=4 u3=0
+q=49 k=7 aff bestcap>7
+q=49 k=8 aff bestcap>7
+q=49 k=9 aff bestcap>7
+q=49 k=10 aff bestcap=7 count=33 example a2=3 u2=0 a3=8 u3=0
+q=49 k=12 aff bestcap>7
+q=49 k=14 aff bestcap=7 count=19 example a2=2 u2=0 a3=4 u3=0
+q=49 k=24 aff bestcap>7
+q=49 k=25 aff bestcap>7
+q=49 k=41 aff bestcap>7
+q=49 k=42 aff bestcap>7
+q=49 k=45 aff bestcap>7
+q=49 k=46 aff bestcap=7 count=64 example a2=2 u2=0 a3=4 u3=0
+q=49 k=47 aff bestcap>7

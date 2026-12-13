@@ -1,0 +1,3 @@
+M_3: sets 425; sets with p-defect > 0: 0; expected from control primes in [p/2,2p]: 0.00
+M_top: sets 425; sets with p-defect > 0: 1; expected from control primes in [p/2,2p]: 1.39
+number of (set, k) pairs with l-defect > 0, l > 7: {11: 2, 13: 1, 19: 2, 23: 2, 29: 2, 41: 1, 43: 1, 47: 1, 61: 1, 97: 1}

@@ -1,0 +1,45 @@
+# Adversarial review: W46-yes-outside-char3
+
+Reviewer budget: about 25 CPU-min, 1 core, nice 19. All independent code is in the reviewer scratchpad. It is not committed and nothing in the repo was edited except this file. The code consists of:
+- my own GF(p^r) tables (gfr.py);
+- an exhaustive two-graph search (two.c);
+- an exhaustive three-graph search that excludes coincident graphs (three.c);
+- a homogeneous-coordinate full incidence checker (fullchk2.py);
+- an exhaustive Prop B(a) checker over all F_p-subspaces (propB.py).
+
+## Per-claim verdicts
+
+| Claim | Verdict | Notes |
+|---|---|---|
+| Lemma 0 | **CORRECT** | Re-derived. B_d ∋ a, so B_d is a nontrivial subgroup of (F_q,+) and has order p^j ≥ p. A line Q+d meets P0+A in ∅ or in a coset of B_d. |
+| Prop A (i)–(iii) | **CORRECT** | Re-derived. (ii) uses an off-S point X ∈ ℓ∞ (one exists because C < q+1); its q affine lines give q distinct affine points of S. (iii) actually gives strict p < KC/θ. At q = p the result is vacuous, as the memo says. For a full coset with C = p, (i) gives only |S∩coset| ≤ q (vacuous), so the partial-anchor question in §2.3 is not settled by Prop A. |
+| Prop B (a), (b) | **CORRECT** | Re-derived, including the cases n_rich ∈ {0,1} and the |B_d| > p case. (a) was checked by brute force over **all** F_p-subspaces of order q of F_q² (non-lines): q = 4 (30), 8 (1386), 9 (120), 25 (780), 27 (33852), 49 (2800). There were 0 violations, and |B_d| ≥ p held in every rich direction. (b) follows from (a) by the stated argument. |
+| Prop B "tightness" sentence | **WRONG AS STATED** | (1) The Baer subplane of PG(2,p^r) has cap √q+1 = p^{r/2}+1. That equals p+1 **only for r = 2**; at r = 4 it is p²+1. Likewise "affine part F_p² of a Baer subplane" holds only for r = 2; in general it is F_{√q}². (2) S_A has loads {1,2,3,Q,Q+1}. It attains p+1 only with Q = p (e = 1), which is always admissible for p odd. With Q = p^e > p it gives Q+1. The phrase "with Q = p^e ≥ 3" must become "with Q = p". |
+| Prop C | **CORRECT (cited theorem)** | Ball's trichotomy (Blokhuis–Ball–Brouwer–Storme–Szőnyi 1999, completed in Ball 2003) is recalled correctly: s = 1 and N ≥ (q+3)/2; or q/s+1 ≤ N ≤ (q−1)/(s−1); or s = q. Since loads are < p ≤ s, s ≥ p is excluded. The case C = p is not covered and the text should say so; Corollary D's "C < p" is consistent. Sziklai's arXiv:2610.28002 ("final missing case": q even, N = q/2+1, concerning linearity) does not affect the N-bound used, and Prop C is vacuous at p = 2. Cite BBBSS 1999 alongside Ball 2003. It is an immediate corollary, so the "untried W31 variant" is executed but adds little. |
+| Corollary D | **CORRECT** | It only restates A–C. |
+| "c(PG(2,3^r)) = 4 is exactly Prop B" | **OVERSTATED** | Prop B gives C ≥ 4 only for sets **containing** a full additive coset. c ≥ 4 for all sets is the separate known lower bound (PRIOR_ART L26 / Boros). "Explained entirely by Prop B" is HEURISTIC and must be labelled so. |
+| Two-graph table (DATA) | **REPRODUCED** at q = 9, 23, 25, 27, 29 by my independent exhaustive search | Same minima and the same attaining (k,l) pairs: 9: (3,3),(6,6); 25: (5,5),(20,20); 27: the same 16 pairs; 23, 29: none ≤ 6. My counts differ by +1 at (q,k,l) = (9,3,3) and (25,5,5) because I also count g = f, the single additive graph, which is a Baer subplane. This is harmless. The q = 47/49/53 two-graph runs (prune 7) did not finish within my budget and are not independently confirmed. |
+| Three-graph table (DATA) | **ERROR in the q = 25 and q = 27 rows** | threegraph.c never excludes (a2,u2) = (1,0) or (a3,u3) = (1,0), so graph 2 or 3 can coincide with graph 1. The shape is therefore "≤ 3 graphs". The out files show this directly: the best examples at q = 25 k = 5, 20 and at **every** cap-4 exponent at q = 27 have a2 = 1, u2 = 0, i.e. they are the two-graph sets again. My search with three distinct graphs gives: **q = 27 minimum cap 6** (attained at 16 exponents: 4, 5, 6, 7, 8, 10, 11, 12, 15, 16, 17, 19, 20, 21, 22, 23), **not 4**, and x³ itself has minimum cap 7. **q = 25: cap 6 at 5 exponents (2, 3, 11, 14, 22), not 7.** q = 23 (16 of 20) and q = 29 (14 of 26) agree exactly. q = 47 agrees exactly on all 18 exponents (ordered counts are 2× the memo's unordered counts). q = 49 also agrees exactly on all 18 exponents (cap 7 at 3, 5, 6, 10, 14, 46). q = 53 was not re-run; coincident configurations reduce to two-graphs, which have cap > 7 there, so that row cannot be affected. The headline (25 and 49 no better than the neighbouring primes) is unaffected. The char-3 control row is wrong, and it is exactly the row that would have shown that genuine three-graphs do *not* reproduce cap 4 at q = 27. |
+| Four rebuilt sets | **REPRODUCED** | Full homogeneous incidence in my own code, using the memo's field convention (primitive modulus, first in lexicographic order): q = 47 x³·{1,4,43}: 140 points, loads 1..6. q = 49 x³·{1,2,4}: 146 points, loads 1..7. q = 25 x³·{1,6,9}: 74 points, cap 6. q = 25 x⁵ ∪ (x⁵+5x): 50 points, cap 6. Note that the coefficient labels 6, 9 (q = 25) depend on the modulus. With a different irreducible polynomial the same labels give cap 7, so the memo should state the modulus. |
+| q = 27 "presumably collineation-equivalent" | HEURISTIC, correctly labelled | Not tested. Exponents fall into orbits {5,6,21,22} and {8,11,16,19} under k ↦ 1−k (the map (x,y) ↦ (1/x, y/x)) and k ↦ k⁻¹ mod 26 (swapping x and y), so that orbit structure needs no explanation. Equivalence to the additive set remains unproved. |
+| Anchored SAT (DATA) | Consistent with Prop B | These are trivial instances. The 31/57-point SAT sets are Baer subplanes ({(x, x^p)} is an F_p-span of two F_q-independent vectors). Fine. |
+| Thinned-support SAT, partial anchor | Correctly reported as inconclusive / UNKNOWN | — |
+| Novelty wording | OK | Prop B substantially overlaps W12 Prop. L and the W33 outcome ("additive two-graph sets too"; "invisible for cap-C sets once p > C"). §0 acknowledges this. Keep "probably folklore"; Prop B is the classical Rédei/linear-set fact in mild generality. |
+| Repeat check | Partial repeat, acknowledged | No W46-yes entry exists yet in TRIED_LOG/BARRIERS_INDEX. The working-tree diffs to those files belong to other leads. |
+| Hygiene | Minor issues | scripts/__pycache__/ is left behind (delete it). sat_partial_anchor.py comment "hi infeasible (Prop 5)" uses a stale label (should be Prop B). The out line "feasible t=0" is assumed, not computed (say so). Nothing is git-added, and no binaries or tables remain. |
+
+## REQUIRED edits
+
+1. **Prop B tightness:** replace "attained when r is even by the Baer subplane" with "attained when r = 2 by the Baer subplane (for r ≥ 4 its cap is p^{r/2}+1)". Replace "the affine part F_p² of a Baer subplane" with "F_{√q}² (= F_p² for r = 2)". Replace "S_A … with Q = p^e ≥ 3" with "S_A with Q = p (its cap is Q+1)". Fix the same wording in the TRIED_LOG draft ("Tight at C = p+1 (Baer, S_A)" → "(Baer for r = 2; S_A with Q = p)").
+2. **Three-graph table:** either exclude coincident graphs, or rename the shape "at most three graphs". With distinct graphs the q = 27 row is **6** (x³ itself: 7) and the q = 25 row is cap 6 at **5 of 22** exponents (2, 3, 11, 14, 22). Update §2.2, the summary table, the outcome bullets and the TRIED_LOG draft. Add the sentence: "genuine three-graph unions do not reproduce cap 4 at q = 27; all cap-4 hits in the old run were the two-graph sets with a duplicated graph".
+3. **Char-3 sentence:** relabel "In char 3 this is exactly c(PG(2,3^r)) = 4 … extremal case" as HEURISTIC/interpretation. State that c ≥ 4 is an independent known bound and that Prop B only covers sets containing a full additive coset.
+4. **Prop C:** cite Blokhuis–Ball–Brouwer–Storme–Szőnyi (JCTA 86, 1999) together with Ball 2003. Note that C = p is not covered.
+5. **Reproducibility:** state the GF modulus convention (first primitive monic polynomial in lexicographic order of the tail), because coefficient labels such as {1,6,9} at q = 25 depend on it.
+6. **Hygiene:** delete scripts/__pycache__/. Fix the "Prop 5" comment. Mark "feasible t=0" as assumed.
+7. **Summary line "Squares of primes do no better":** qualify it with "in the monomial two/three-graph shapes searched". The memo does this; the lead summary should too.
+
+## GO / NO-GO
+
+**GO (as a negative/barrier record), conditional on required edits 1–3.** The proofs of Lemma 0 and Props A–C survive re-derivation and brute force. The main DATA conclusion (no advantage at q = 25, 49 over 23/29, 47/53 in monomial unions) is reproduced independently. There are two concrete errors. The Baer/S_A tightness overstatement is a mathematical error, although it does not affect the bounds. The coincident-graph artefact in the three-graph table makes the q = 27 control row wrong. Neither changes the verdict.
+
+SURVIVES AS ROUTE TO PROOF: no — Props A–C exclude only additive (subgroup) structure and are folklore-level, the data are shape-limited monomial searches, and the needed step "bounded loads ⇒ intermediate-scale structure" for non-additive S at prime p is untouched.

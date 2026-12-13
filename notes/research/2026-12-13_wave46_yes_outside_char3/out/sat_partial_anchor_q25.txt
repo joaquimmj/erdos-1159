@@ -1,0 +1,2 @@
+q=25 C=5 t=12 -> None (30.1s)
+RESULT q=25 C=5: feasible t=0, infeasible/unknown from t=25

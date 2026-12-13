@@ -1,0 +1,42 @@
+q11_cap4.txt             p= 11 s= 21  top members (count,t)=[(4, 9), (3, 3), (3, 2), (2, 8)]  full members=[]  on xyz=0: 4
+q13_cap5.txt             p= 13 s= 29  top members (count,t)=[(5, 1), (4, 9), (4, 6), (4, 3)]  full members=[]  on xyz=0: 4
+PG2_11_cap5_s21_1.txt    p= 11 s= 21  top members (count,t)=[(3, 9), (3, 6), (3, 4), (3, 3)]  full members=[]  on xyz=0: 9
+PG2_11_cap5_s33_1.txt    p= 11 s= 33  top members (count,t)=[(6, 6), (5, 8), (4, 9), (3, 3)]  full members=[]  on xyz=0: 3
+PG2_13_cap5_s21_1.txt    p= 13 s= 21  top members (count,t)=[(3, 9), (3, 3), (3, 1)]  full members=[]  on xyz=0: 12
+PG2_13_cap5_s30_1.txt    p= 13 s= 30  top members (count,t)=[(7, 3), (5, 9), (5, 1), (2, 12)]  full members=[]  on xyz=0: 3
+PG2_13_cap5_s45_1.txt    p= 13 s= 45  top members (count,t)=[(8, 9), (8, 1), (7, 3), (4, 5)]  full members=[]  on xyz=0: 9
+PG2_17_cap5_s33_1.txt    p= 17 s= 33  top members (count,t)=[(4, 14), (4, 9), (3, 6), (3, 2)]  full members=[]  on xyz=0: 7
+PG2_17_cap5_s43_1.txt    p= 17 s= 43  top members (count,t)=[(3, 14), (3, 13), (3, 12), (3, 9)]  full members=[]  on xyz=0: 9
+PG2_17_cap5_s53_1.txt    p= 17 s= 53  top members (count,t)=[(5, 9), (5, 7), (5, 0), (3, 13)]  full members=[]  on xyz=0: 12
+PG2_19_cap5_s33_1.txt    p= 19 s= 33  top members (count,t)=[(9, 16), (9, 8), (3, 3)]  full members=[(9, 16), (9, 8)]  on xyz=0: 12
+PG2_19_cap5_s45_1.txt    p= 19 s= 45  top members (count,t)=[(9, 2), (6, 14), (6, 10), (6, 3)]  full members=[]  on xyz=0: 9
+PG2_19_cap5_s56_1.txt    p= 19 s= 56  top members (count,t)=[(8, 3), (7, 2), (5, 14), (3, 18)]  full members=[]  on xyz=0: 9
+PG2_23_cap5_s53_1.txt    p= 23 s= 53  top members (count,t)=[(5, 21), (5, 18), (5, 7), (4, 12)]  full members=[]  on xyz=0: 7
+PG2_23_cap5_s61_1.txt    p= 23 s= 61  top members (count,t)=[(5, 21), (4, 20), (4, 12), (4, 6)]  full members=[]  on xyz=0: 9
+PG2_23_cap5_s69_1.txt    p= 23 s= 69  top members (count,t)=[(7, 12), (6, 14), (4, 5), (3, 21)]  full members=[]  on xyz=0: 9
+PG2_29_cap5_s78_1.txt    p= 29 s= 78  top members (count,t)=[(5, 12), (4, 25), (4, 15), (4, 10)]  full members=[]  on xyz=0: 8
+PG2_31_cap5_s75_1.txt    p= 31 s= 75  top members (count,t)=[(9, 3), (4, 30), (4, 2), (3, 29)]  full members=[]  on xyz=0: 8
+PG2_31_cap5_s77_1.txt    p= 31 s= 77  top members (count,t)=[(8, 3), (6, 30), (6, 28), (6, 23)]  full members=[]  on xyz=0: 9
+PG2_37_cap5_s77_1.txt    p= 37 s= 77  top members (count,t)=[(6, 4), (5, 30), (4, 3), (4, 0)]  full members=[]  on xyz=0: 5
+PG2_37_cap5_s93_1.txt    p= 37 s= 93  top members (count,t)=[(18, 31), (18, 29), (18, 14), (18, 0)]  full members=[(18, 31), (18, 29), (18, 14), (18, 0)]  on xyz=0: 12
+PG2_43_cap5_s101_1.txt   p= 43 s=101  top members (count,t)=[(6, 29), (6, 27), (6, 24), (6, 23)]  full members=[]  on xyz=0: 3
+p41_K5.txt               p= 41 s= 99  top members (count,t)=[(9, 28), (9, 4), (9, 0), (6, 40)]  full members=[]  on xyz=0: 3
+p59_K7.txt               p= 59 s=195  top members (count,t)=[(9, 50), (9, 40), (9, 28), (9, 23)]  full members=[]  on xyz=0: 15
+p71_K7.txt               p= 71 s=189  top members (count,t)=[(6, 58), (6, 56), (6, 47), (6, 44)]  full members=[]  on xyz=0: 21
+p73_K7.txt               p= 73 s=252  top members (count,t)=[(81, 13), (18, 63), (18, 55), (18, 49)]  full members=[(81, 13)]  on xyz=0: 9
+p83_K7.txt               p= 83 s=304  top members (count,t)=[(8, 55), (8, 34), (7, 45), (7, 15)]  full members=[]  on xyz=0: 10
+p89_K7.txt               p= 89 s=285  top members (count,t)=[(12, 30), (9, 82), (9, 45), (9, 14)]  full members=[]  on xyz=0: 9
+p97_K7.txt               p= 97 s=237  top members (count,t)=[(18, 96), (18, 92), (18, 87), (18, 83)]  full members=[]  on xyz=0: 12
+p101_K7.txt              p=101 s=327  top members (count,t)=[(15, 25), (12, 92), (12, 41), (9, 80)]  full members=[]  on xyz=0: 15
+p103_K7.txt              p=103 s=315  top members (count,t)=[(36, 84), (36, 72), (18, 101), (18, 97)]  full members=[]  on xyz=0: 18
+p107_K7.txt              p=107 s=381  top members (count,t)=[(9, 76), (8, 78), (8, 62), (7, 98)]  full members=[]  on xyz=0: 14
+p109_K7.txt              p=109 s=399  top members (count,t)=[(9, 3), (8, 80), (8, 48), (8, 18)]  full members=[]  on xyz=0: 11
+p113_K7.txt              p=113 s=381  top members (count,t)=[(12, 88), (12, 24), (12, 21), (9, 100)]  full members=[]  on xyz=0: 3
+p137_K7.txt              p=137 s=438  top members (count,t)=[(9, 94), (7, 122), (7, 116), (7, 63)]  full members=[]  on xyz=0: 6
+p139_K7.txt              p=139 s=453  top members (count,t)=[(18, 136), (18, 135), (18, 134), (18, 129)]  full members=[]  on xyz=0: 12
+p151_K8_kr_3.txt         p=151 s=602  top members (count,t)=[(16, 96), (16, 52), (16, 3), (11, 150)]  full members=[]  on xyz=0: 2
+p157_K8_kr_3.txt         p=157 s=626  top members (count,t)=[(16, 118), (16, 36), (16, 3), (8, 149)]  full members=[]  on xyz=0: 2
+p167_K8_kr_3.txt         p=167 s=666  top members (count,t)=[(9, 137), (9, 69), (8, 165), (8, 161)]  full members=[]  on xyz=0: 2
+p179_K8_kr_3.txt         p=179 s=714  top members (count,t)=[(10, 68), (9, 29), (9, 28), (9, 12)]  full members=[]  on xyz=0: 2
+p181_K8_kr_3.txt         p=181 s=722  top members (count,t)=[(17, 144), (17, 34), (17, 3), (8, 177)]  full members=[]  on xyz=0: 2
+p193_K8_kr_3.txt         p=193 s=770  top members (count,t)=[(12, 131), (12, 59), (12, 3), (9, 162)]  full members=[]  on xyz=0: 2
