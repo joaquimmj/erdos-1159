@@ -1,0 +1,12 @@
+q 27 |S| 54 loads [1, 2, 3, 4]
+d=2 r=0 maxD(m notin S)=(0, None) maxD(incl S_inf, affine loads)=(2, 56)
+d=3 r=1 maxD(m notin S)=(1, 2) maxD(incl S_inf, affine loads)=(1, 2)
+const-load max 0
+q 25 |S| 31 loads [1, 6]
+d=2 r=1 maxD(m notin S)=(20, 0) maxD(incl S_inf, affine loads)=(20, 0)
+d=3 r=1 maxD(m notin S)=(20, 0) maxD(incl S_inf, affine loads)=(20, 0)
+const-load max 20
+q 29 |S| 84 loads [1, 2, 3, 4, 5, 6]
+const-load max 0
+q 31 |S| 88 loads [1, 2, 3, 4, 5, 6]
+const-load max 0

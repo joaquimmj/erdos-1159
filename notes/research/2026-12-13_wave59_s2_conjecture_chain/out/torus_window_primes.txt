@@ -1,0 +1,74 @@
+q=31 C=4 (s,t,e)=(1,4,1) |H|=30 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=39 status=INFEASIBLE time=0.0s
+q=31 C=4 (s,t,e)=(3,4,1) |H|=30 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=39 status=INFEASIBLE time=0.0s
+q=31 C=4 (s,t,e)=(1,4,2) |H|=15 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=73 status=INFEASIBLE time=0.0s
+q=31 C=4 (s,t,e)=(3,4,2) |H|=15 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=73 status=INFEASIBLE time=0.0s
+q=31 C=4 (s,t,e)=(1,4,3) |H|=10 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=105 status=INFEASIBLE time=5.6s
+q=31 C=4 (s,t,e)=(3,4,3) |H|=10 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=105 status=INFEASIBLE time=5.4s
+q=31 C=5 (s,t,e)=(1,4,1) |H|=30 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=39 status=INFEASIBLE time=0.0s
+q=31 C=5 (s,t,e)=(3,4,1) |H|=30 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=39 status=INFEASIBLE time=0.0s
+q=31 C=5 (s,t,e)=(1,5,1) |H|=30 width=5 tame_reps(t<=12)=[(1, 5), (2, 7), (4, 5), (5, 7)] orbits=41 status=INFEASIBLE time=0.0s
+q=31 C=5 (s,t,e)=(2,5,1) |H|=30 width=5 tame_reps(t<=12)=[(2, 5), (3, 5), (3, 8), (4, 9), (5, 8), (5, 9)] orbits=43 status=INFEASIBLE time=0.0s
+q=31 C=5 (s,t,e)=(1,4,2) |H|=15 width=4 tame_reps(t<=12)=[(1, 4), (2, 9), (3, 4), (7, 9)] orbits=73 status=INFEASIBLE time=0.0s
+q=31 C=5 (s,t,e)=(1,5,2) |H|=15 width=5 tame_reps(t<=12)=[(1, 5), (2, 7), (4, 5), (5, 7)] orbits=77 status=INFEASIBLE time=0.0s
+q=31 C=5 (s,t,e)=(2,5,2) |H|=15 width=5 tame_reps(t<=12)=[(2, 5), (3, 5), (3, 8), (4, 9), (5, 8), (5, 9)] orbits=81 status=INFEASIBLE time=0.0s
+q=37 C=4 (s,t,e)=(1,4,1) |H|=36 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=47 status=INFEASIBLE time=0.0s
+q=37 C=4 (s,t,e)=(3,4,1) |H|=36 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=47 status=INFEASIBLE time=0.0s
+q=37 C=4 (s,t,e)=(1,4,2) |H|=18 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=87 status=INFEASIBLE time=0.0s
+q=37 C=4 (s,t,e)=(3,4,2) |H|=18 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=87 status=INFEASIBLE time=0.0s
+q=37 C=4 (s,t,e)=(1,4,3) |H|=12 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=135 status=INFEASIBLE time=0.1s
+q=37 C=4 (s,t,e)=(3,4,3) |H|=12 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=135 status=INFEASIBLE time=0.0s
+q=37 C=5 (s,t,e)=(1,4,1) |H|=36 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=47 status=INFEASIBLE time=0.0s
+q=37 C=5 (s,t,e)=(3,4,1) |H|=36 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=47 status=INFEASIBLE time=0.0s
+q=37 C=5 (s,t,e)=(1,5,1) |H|=36 width=5 tame_reps(t<=12)=[(1, 5), (1, 8), (4, 5), (7, 8)] orbits=45 status=INFEASIBLE time=0.0s
+q=37 C=5 (s,t,e)=(2,5,1) |H|=36 width=5 tame_reps(t<=12)=[(2, 5), (3, 5), (3, 10), (7, 10)] orbits=45 status=INFEASIBLE time=0.0s
+q=37 C=5 (s,t,e)=(1,4,2) |H|=18 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (3, 11), (8, 11)] orbits=87 status=INFEASIBLE time=0.0s
+q=37 C=5 (s,t,e)=(1,5,2) |H|=18 width=5 tame_reps(t<=12)=[(1, 5), (1, 8), (4, 5), (7, 8)] orbits=83 status=INFEASIBLE time=3.9s
+q=37 C=5 (s,t,e)=(2,5,2) |H|=18 width=5 tame_reps(t<=12)=[(2, 5), (3, 5), (3, 10), (7, 10)] orbits=87 status=INFEASIBLE time=0.1s
+q=41 C=4 (s,t,e)=(1,4,1) |H|=40 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (4, 11), (7, 11)] orbits=49 status=INFEASIBLE time=0.0s
+q=41 C=4 (s,t,e)=(3,4,1) |H|=40 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (4, 11), (7, 11)] orbits=49 status=INFEASIBLE time=0.0s
+q=41 C=4 (s,t,e)=(1,4,2) |H|=20 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (4, 11), (7, 11)] orbits=95 status=INFEASIBLE time=0.0s
+q=41 C=4 (s,t,e)=(3,4,2) |H|=20 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (4, 11), (7, 11)] orbits=95 status=INFEASIBLE time=0.0s
+q=41 C=5 (s,t,e)=(1,4,1) |H|=40 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (4, 11), (7, 11)] orbits=49 status=INFEASIBLE time=0.0s
+q=41 C=5 (s,t,e)=(3,4,1) |H|=40 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (4, 11), (7, 11)] orbits=49 status=INFEASIBLE time=0.0s
+q=41 C=5 (s,t,e)=(1,5,1) |H|=40 width=5 tame_reps(t<=12)=[(1, 5), (4, 5), (4, 9), (5, 9), (5, 12), (7, 12)] orbits=53 status=INFEASIBLE time=0.0s
+q=41 C=5 (s,t,e)=(2,5,1) |H|=40 width=5 tame_reps(t<=12)=[(2, 5), (3, 5), (5, 11), (6, 11)] orbits=51 status=INFEASIBLE time=0.0s
+q=41 C=5 (s,t,e)=(1,4,2) |H|=20 width=4 tame_reps(t<=12)=[(1, 4), (3, 4), (4, 11), (7, 11)] orbits=95 status=INFEASIBLE time=0.3s
+q=41 C=5 (s,t,e)=(1,5,2) |H|=20 width=5 tame_reps(t<=12)=[(1, 5), (4, 5), (4, 9), (5, 9), (5, 12), (7, 12)] orbits=103 status=INFEASIBLE time=0.0s
+q=41 C=5 (s,t,e)=(2,5,2) |H|=20 width=5 tame_reps(t<=12)=[(2, 5), (3, 5), (5, 11), (6, 11)] orbits=99 status=INFEASIBLE time=0.1s
+q=43 C=4 (s,t,e)=(1,4,1) |H|=42 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=51 status=INFEASIBLE time=0.0s
+q=43 C=4 (s,t,e)=(3,4,1) |H|=42 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=51 status=INFEASIBLE time=0.0s
+q=43 C=4 (s,t,e)=(1,4,2) |H|=21 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=97 status=INFEASIBLE time=0.0s
+q=43 C=4 (s,t,e)=(3,4,2) |H|=21 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=97 status=INFEASIBLE time=0.0s
+q=43 C=4 (s,t,e)=(1,4,3) |H|=14 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=141 status=INFEASIBLE time=0.4s
+q=43 C=4 (s,t,e)=(3,4,3) |H|=14 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=141 status=INFEASIBLE time=0.5s
+q=43 C=5 (s,t,e)=(1,4,1) |H|=42 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=51 status=INFEASIBLE time=0.0s
+q=43 C=5 (s,t,e)=(3,4,1) |H|=42 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=51 status=INFEASIBLE time=0.0s
+q=43 C=5 (s,t,e)=(1,5,1) |H|=42 width=5 tame_reps(t<=12)=[(1, 5), (4, 5)] orbits=49 status=INFEASIBLE time=0.0s
+q=43 C=5 (s,t,e)=(2,5,1) |H|=42 width=5 tame_reps(t<=12)=[(1, 9), (2, 5), (3, 5), (8, 9)] orbits=51 status=INFEASIBLE time=0.0s
+q=43 C=5 (s,t,e)=(1,4,2) |H|=21 width=4 tame_reps(t<=12)=[(1, 4), (2, 11), (3, 4), (9, 11)] orbits=97 status=INFEASIBLE time=0.1s
+q=43 C=5 (s,t,e)=(1,5,2) |H|=21 width=5 tame_reps(t<=12)=[(1, 5), (4, 5)] orbits=93 status=INFEASIBLE time=6.3s
+q=43 C=5 (s,t,e)=(2,5,2) |H|=21 width=5 tame_reps(t<=12)=[(1, 9), (2, 5), (3, 5), (8, 9)] orbits=97 status=INFEASIBLE time=0.1s
+q=61 C=4 (s,t,e)=(1,4,1) |H|=60 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=71 status=INFEASIBLE time=0.0s
+q=61 C=4 (s,t,e)=(3,4,1) |H|=60 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=71 status=INFEASIBLE time=0.0s
+q=61 C=4 (s,t,e)=(1,4,2) |H|=30 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=135 status=INFEASIBLE time=0.0s
+q=61 C=4 (s,t,e)=(3,4,2) |H|=30 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=135 status=INFEASIBLE time=0.0s
+q=61 C=4 (s,t,e)=(1,4,3) |H|=20 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=201 status=INFEASIBLE time=0.1s
+q=61 C=4 (s,t,e)=(3,4,3) |H|=20 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=201 status=INFEASIBLE time=0.2s
+q=61 C=5 (s,t,e)=(1,4,1) |H|=60 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=71 status=INFEASIBLE time=0.0s
+q=61 C=5 (s,t,e)=(3,4,1) |H|=60 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=71 status=INFEASIBLE time=0.0s
+q=61 C=5 (s,t,e)=(1,5,1) |H|=60 width=5 tame_reps(t<=12)=[(1, 5), (4, 5)] orbits=73 status=INFEASIBLE time=0.0s
+q=61 C=5 (s,t,e)=(2,5,1) |H|=60 width=5 tame_reps(t<=12)=[(2, 5), (3, 5)] orbits=73 status=INFEASIBLE time=0.0s
+q=61 C=5 (s,t,e)=(1,4,2) |H|=30 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=135 status=INFEASIBLE time=0.1s
+q=61 C=5 (s,t,e)=(1,5,2) |H|=30 width=5 tame_reps(t<=12)=[(1, 5), (4, 5)] orbits=139 status=INFEASIBLE time=0.1s
+q=61 C=5 (s,t,e)=(2,5,2) |H|=30 width=5 tame_reps(t<=12)=[(2, 5), (3, 5)] orbits=143 status=INFEASIBLE time=0.1s
+q=101 C=4 (s,t,e)=(1,4,1) |H|=100 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=109 status=INFEASIBLE time=0.0s
+q=101 C=4 (s,t,e)=(3,4,1) |H|=100 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=109 status=INFEASIBLE time=0.0s
+q=101 C=4 (s,t,e)=(1,4,2) |H|=50 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=211 status=INFEASIBLE time=0.1s
+q=101 C=4 (s,t,e)=(3,4,2) |H|=50 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=211 status=INFEASIBLE time=0.1s
+q=101 C=5 (s,t,e)=(1,4,1) |H|=100 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=109 status=INFEASIBLE time=0.1s
+q=101 C=5 (s,t,e)=(3,4,1) |H|=100 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=109 status=INFEASIBLE time=0.0s
+q=101 C=5 (s,t,e)=(1,5,1) |H|=100 width=5 tame_reps(t<=12)=[(1, 5), (4, 5)] orbits=113 status=INFEASIBLE time=0.0s
+q=101 C=5 (s,t,e)=(2,5,1) |H|=100 width=5 tame_reps(t<=12)=[(2, 5), (3, 5)] orbits=111 status=INFEASIBLE time=0.0s
+q=101 C=5 (s,t,e)=(1,4,2) |H|=50 width=4 tame_reps(t<=12)=[(1, 4), (3, 4)] orbits=211 status=INFEASIBLE time=0.2s
+q=101 C=5 (s,t,e)=(1,5,2) |H|=50 width=5 tame_reps(t<=12)=[(1, 5), (4, 5)] orbits=219 status=INFEASIBLE time=0.2s
+q=101 C=5 (s,t,e)=(2,5,2) |H|=50 width=5 tame_reps(t<=12)=[(2, 5), (3, 5)] orbits=219 status=INFEASIBLE time=0.2s

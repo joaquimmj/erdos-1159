@@ -1,0 +1,3 @@
+p=7 N=57: max |variance fraction - (E-|S|/N)/(1-|S|/N)| = 5.55e-16;  min ratio (#S on high-fill orbits)/(E|S|/2) = 2.190 (must be >= 1)
+p=11 N=133: max |variance fraction - (E-|S|/N)/(1-|S|/N)| = 1.18e-16;  min ratio (#S on high-fill orbits)/(E|S|/2) = 3.064 (must be >= 1)
+p=13 N=183: max |variance fraction - (E-|S|/N)/(1-|S|/N)| = 1.67e-16;  min ratio (#S on high-fill orbits)/(E|S|/2) = 3.273 (must be >= 1)

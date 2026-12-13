@@ -1,0 +1,4 @@
+q=243 H13            |S|=487  loads in [1,4]  lines with load 0: 0  generic histogram {1: 39204, 4: 19360}
+q=243 H15            |S|=487  loads in [0,6]  lines with load 0: 9680  generic histogram {0: 9680, 1: 12100, 2: 19360, 3: 7260, 4: 7260, 5: 2420, 6: 484}
+q=243 H25(c=1)       |S|=487  loads in [0,4]  lines with load 0: 9680  generic histogram {0: 9680, 1: 15004, 2: 14520, 3: 4840, 4: 14520}
+q=243 H25(c=ns)      |S|=487  loads in [0,4]  lines with load 0: 9680  generic histogram {0: 9680, 1: 15004, 2: 14520, 3: 4840, 4: 14520}

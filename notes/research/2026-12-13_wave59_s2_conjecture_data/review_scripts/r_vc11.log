@@ -1,0 +1,7 @@
+# q=11 N=133 T0=2 T1=0.15 sweeps=30000 seed=1
+restart 0 end_cost 6 restart_best 6 global_best 6 s_end 26 t 0.1
+restart 1 end_cost 6 restart_best 6 global_best 6 s_end 25 t 0.2
+restart 2 end_cost 9 restart_best 6 global_best 6 s_end 25 t 0.3
+restart 3 end_cost 9 restart_best 0 global_best 0 s_end 26 t 0.4
+BEST cost 0 recheck 0 size 21 restarts 4
+loads: t1=84 t3=28 t4=21

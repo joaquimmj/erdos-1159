@@ -1,0 +1,37 @@
+diag s=1 t=2 e=1 |H|=26 E=0.1111 bound=0.1140 
+diag s=1 t=2 e=2 |H|=13 E=0.1111 bound=0.1909 
+diag s=1 t=2 e=13 |H|=2 E=1.0000 bound=1.0370 
+diag s=1 t=3 e=1 |H|=26 E=1.0000 bound=1.0000 
+diag s=1 t=3 e=2 |H|=13 E=1.0000 bound=1.0000 
+diag s=1 t=3 e=13 |H|=2 E=1.0000 bound=1.0000 
+diag s=2 t=3 e=1 |H|=26 E=0.1111 bound=0.1140 
+diag s=2 t=3 e=2 |H|=13 E=0.1111 bound=0.1909 
+diag s=2 t=3 e=13 |H|=2 E=1.0000 bound=1.0370 
+diag s=1 t=4 e=1 |H|=26 E=0.1111 bound=0.1140 
+diag s=1 t=4 e=2 |H|=13 E=0.1111 bound=0.1909 
+diag s=1 t=4 e=13 |H|=2 E=1.0000 bound=1.0370 
+diag s=3 t=4 e=1 |H|=26 E=0.1111 bound=0.1140 
+diag s=3 t=4 e=2 |H|=13 E=0.1111 bound=0.1909 
+diag s=3 t=4 e=13 |H|=2 E=1.0000 bound=1.0370 
+diag s=1 t=5 e=1 |H|=26 E=0.1111 bound=0.1909 
+diag s=1 t=5 e=2 |H|=13 E=0.1111 bound=0.1909 
+diag s=1 t=5 e=13 |H|=2 E=1.0000 bound=2.0370 
+diag s=2 t=5 e=1 |H|=26 E=0.1111 bound=0.1140 
+diag s=2 t=5 e=2 |H|=13 E=0.1111 bound=0.1909 
+diag s=2 t=5 e=13 |H|=2 E=1.0000 bound=1.0370 
+diag s=3 t=5 e=1 |H|=26 E=0.1111 bound=0.1909 
+diag s=3 t=5 e=2 |H|=13 E=0.1111 bound=0.1909 
+diag s=3 t=5 e=13 |H|=2 E=1.0000 bound=2.0370 
+diag s=4 t=5 e=1 |H|=26 E=0.1111 bound=0.1140 
+diag s=4 t=5 e=2 |H|=13 E=0.1111 bound=0.1909 
+diag s=4 t=5 e=13 |H|=2 E=1.0000 bound=1.0370 
+conj s=1 t=7 e=1 E=0.1097
+conj s=1 t=7 e=1 E=0.1147
+conj s=1 t=5 e=1 E=0.1118
+conj s=1 t=7 e=1 E=0.1033
+conj s=2 t=5 e=1 E=0.1097
+conj s=2 t=5 e=1 E=0.1147
+conj s=1 t=3 e=1 E=0.0962
+conj s=1 t=7 e=1 E=0.0976
+conj s=1 t=4 e=1 E=0.0976
+conj s=1 t=7 e=1 E=0.1125

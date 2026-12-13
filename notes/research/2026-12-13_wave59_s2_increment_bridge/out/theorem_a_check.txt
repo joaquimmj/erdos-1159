@@ -1,0 +1,16 @@
+# Random sets, kappa = 3 ln p (Theorem A regime); C(p) = observed max load
+p=31 seed=1 {'size': 335, 'Lmin': 3, 'Lmax': 19, 'singer': 135, 'torus': 156, 'persp': 137, 'randPGL': 142, 'max_over/|S|': 0.466, 'd1_lower/p': 0.37}  (Lmax/ln p = 5.53)
+p=31 seed=2 {'size': 337, 'Lmin': 2, 'Lmax': 20, 'singer': 138, 'torus': 158, 'persp': 139, 'randPGL': 146, 'max_over/|S|': 0.469, 'd1_lower/p': 0.34}  (Lmax/ln p = 5.82)
+p=61 seed=1 {'size': 782, 'Lmin': 2, 'Lmax': 25, 'singer': 208, 'torus': 219, 'persp': 196, 'randPGL': 202, 'max_over/|S|': 0.28, 'd1_lower/p': 2.82}  (Lmax/ln p = 6.08)
+p=61 seed=2 {'size': 775, 'Lmin': 3, 'Lmax': 25, 'singer': 195, 'torus': 220, 'persp': 191, 'randPGL': 203, 'max_over/|S|': 0.284, 'd1_lower/p': 2.75}  (Lmax/ln p = 6.08)
+p=101 seed=1 {'size': 1429, 'Lmin': 3, 'Lmax': 30, 'singer': 241, 'torus': 268, 'persp': 244, 'randPGL': 246, 'max_over/|S|': 0.188, 'd1_lower/p': 4.42}  (Lmax/ln p = 6.50)
+p=101 seed=2 {'size': 1471, 'Lmin': 3, 'Lmax': 29, 'singer': 253, 'torus': 292, 'persp': 263, 'randPGL': 259, 'max_over/|S|': 0.199, 'd1_lower/p': 4.39}  (Lmax/ln p = 6.28)
+p=151 seed=1 {'size': 2325, 'Lmin': 3, 'Lmax': 32, 'singer': 290, 'torus': 324, 'persp': 279, 'randPGL': 283, 'max_over/|S|': 0.139, 'd1_lower/p': 5.55}  (Lmax/ln p = 6.38)
+p=151 seed=2 {'size': 2340, 'Lmin': 3, 'Lmax': 31, 'singer': 295, 'torus': 326, 'persp': 291, 'randPGL': 291, 'max_over/|S|': 0.139, 'd1_lower/p': 5.59}  (Lmax/ln p = 6.18)
+# Stored prime witnesses (homogeneous-coordinate files)
+q7_cap4.txt p=7 {'size': 16, 'Lmin': 1, 'Lmax': 4, 'singer': 7, 'torus': 11, 'persp': 8, 'randPGL': 11, 'max_over/|S|': 0.688, 'd1_lower/p': -0.43}
+q11_cap4.txt p=11 {'size': 21, 'Lmin': 1, 'Lmax': 4, 'singer': 7, 'torus': 10, 'persp': 8, 'randPGL': 11, 'max_over/|S|': 0.524, 'd1_lower/p': -0.05}
+q13_cap5.txt p=13 {'size': 29, 'Lmin': 1, 'Lmax': 5, 'singer': 8, 'torus': 11, 'persp': 9, 'randPGL': 12, 'max_over/|S|': 0.414, 'd1_lower/p': 0.19}
+q13_cap5_illes_pisinger24.txt p=13 {'size': 24, 'Lmin': 1, 'Lmax': 5, 'singer': 9, 'torus': 9, 'persp': 7, 'randPGL': 10, 'max_over/|S|': 0.417, 'd1_lower/p': 0.15}
+q17_cap5.txt p=17 {'size': 44, 'Lmin': 1, 'Lmax': 5, 'singer': 11, 'torus': 15, 'persp': 12, 'randPGL': 17, 'max_over/|S|': 0.386, 'd1_lower/p': 0.29}
+q19_cap5.txt p=19 {'size': 50, 'Lmin': 1, 'Lmax': 5, 'singer': 12, 'torus': 21, 'persp': 15, 'randPGL': 16, 'max_over/|S|': 0.42, 'd1_lower/p': 0.21}

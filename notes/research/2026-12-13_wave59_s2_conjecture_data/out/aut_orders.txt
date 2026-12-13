@@ -1,0 +1,9 @@
+ls_q9_C4_s101.txt aut_orders
+ls_p13_s22_k1.txt aut_orders 2:1 4:2
+ls_p17_s33_k1.txt aut_orders 2:3 3:2
+ls_p19_s33_k1.txt aut_orders 2:9 3:8 4:18
+ls_q11_C4_s2.txt aut_orders 2:21 3:56 4:42 7:48
+PG27_c4.txt aut_orders 2:3 13:12 26:36
+PG25_c5.txt aut_orders 2:45 3:80 4:270 5:144 8:180
+PG16_c4.txt aut_orders 3:80 13:12 39:24
+PG9_c4.txt aut_orders 2:3 3:2

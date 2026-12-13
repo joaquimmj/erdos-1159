@@ -1,0 +1,14 @@
+moments j <= 6
+mu=2.9990 outer feasible: False
+mu=2.9999 outer feasible: False
+mu=3.0000 outer feasible: True
+mu=3.0001 outer feasible: False
+mu=3.0010 outer feasible: False
+mu=3: min m_1 = 1.000000 ; law on {1..7} = [0.333333 0.       0.25     0.333333 0.       0.       0.083333] ; m = [1. 1. 1. 1. 1. 1. 1. 1.]
+moments j <= 5
+mu=2.9990 outer feasible: False
+mu=2.9999 outer feasible: False
+mu=3.0000 outer feasible: True
+mu=3.0001 outer feasible: False
+mu=3.0010 outer feasible: False
+mu=3: min m_1 = 1.000000 ; law on {1..7} = [0.333333 0.       0.25     0.333333 0.       0.       0.083333] ; m = [1. 1. 1. 1. 1. 1. 1. 1.]

@@ -1,0 +1,12 @@
+width t=3: moments j <= 5 (model), j = 6 with additive term; mu step 0.0100
+C= 3  fractional: INFEASIBLE for all mu | outer: INFEASIBLE for all mu | inner: INFEASIBLE for all mu
+C= 4  fractional: INFEASIBLE for all mu | outer: INFEASIBLE for all mu | inner: INFEASIBLE for all mu
+C= 5  fractional: INFEASIBLE for all mu | outer: INFEASIBLE for all mu | inner: INFEASIBLE for all mu
+C= 6  fractional: INFEASIBLE for all mu | outer: INFEASIBLE for all mu | inner: INFEASIBLE for all mu
+C= 7  fractional: INFEASIBLE for all mu | outer: [3.000,3.000] | inner: [3.000,3.000]
+C= 8  fractional: INFEASIBLE for all mu | outer: [3.000,3.530] | inner: [3.000,3.530]
+C= 9  fractional: INFEASIBLE for all mu | outer: [3.000,4.100] | inner: [3.000,4.100]
+C=10  fractional: INFEASIBLE for all mu | outer: [3.000,4.760] | inner: [3.000,4.760]
+C=11  fractional: INFEASIBLE for all mu | outer: [3.000,5.390] | inner: [3.000,5.390]
+C=12  fractional: [3.670,5.260] | outer: [3.000,6.050] | inner: [3.000,6.050]
+C=13  fractional: [3.570,6.090] | outer: [3.000,6.750] | inner: [3.000,6.750]

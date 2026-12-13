@@ -1,0 +1,24 @@
+p=397 (s,t)=(1,2) e=4 curves=(1, 1, 2) m=(1, 2, 1)  T/sqrt(p)=   0.201  +0.201i  |T-main|/(D sqrt p)=0.071  bound (j+4)=7
+p=397 (s,t)=(1,2) e=4 curves=(1, 2, 3) m=(1, 1, 2)  T/sqrt(p)=  -0.602  -0.602i  |T-main|/(D sqrt p)=0.106  bound (j+4)=7
+p=397 (s,t)=(1,2) e=4 curves=(1, 1, 2, 2) m=(1, 1, 3, 3)  T/sqrt(p)=  -0.000 -19.674i  |T-main|/(D sqrt p)=4.918  bound (j+4)=8
+p=397 (s,t)=(1,2) e=4 curves=(1, 1, 2, 2) m=(1, 3, 1, 3)  T/sqrt(p)=  -0.000  +0.000i  |T-main|/(D sqrt p)=0.000  bound (j+4)=8
+p=397 (s,t)=(1,2) e=4 curves=(1, 1, 2, 2) m=(0, 0, 0, 0)  T/sqrt(p)=  19.674  +0.000i  |T-main|/(D sqrt p)=0.063  bound (j+4)=8
+p=397 (s,t)=(1,3) e=3 curves=(1, 1, 2) m=(1, 1, 1)  T/sqrt(p)=   0.703  -0.869i  |T-main|/(D sqrt p)=0.062  bound (j+4)=7
+p=397 (s,t)=(2,3) e=4 curves=(1, 1, 1, 2) m=(1, 1, 1, 1)  T/sqrt(p)=  -3.011  -2.409i  |T-main|/(D sqrt p)=0.214  bound (j+4)=8
+p=397 (s,t)=(1,3) e=6 curves=(1, 1, 1, 2, 2) m=(1, 2, 3, 4, 2)  T/sqrt(p)=  -0.954  +0.000i  |T-main|/(D sqrt p)=0.026  bound (j+4)=9
+p=397 (s,t)=(2,3) e=6 curves=(1, 1, 2, 2, 3) m=(1, 5, 2, 3, 1)  T/sqrt(p)=  -0.502  -2.260i  |T-main|/(D sqrt p)=0.021  bound (j+4)=9
+p=397 (s,t)=(1,3) e=6 curves=(1, 1, 1, 2, 2, 2) m=(1, 1, 1, 5, 5, 5)  T/sqrt(p)= -19.875  +0.000i  |T-main|/(D sqrt p)=0.552  bound (j+4)=10
+p=397 (s,t)=(2,5) e=4 curves=(1, 1, 2) m=(1, 2, 1)  T/sqrt(p)=  -0.201  -0.903i  |T-main|/(D sqrt p)=0.009  bound (j+4)=7
+p=397 (s,t)=(1,4) e=6 curves=(1, 1, 2, 3) m=(1, 1, 1, 3)  T/sqrt(p)=   1.405  +0.522i  |T-main|/(D sqrt p)=0.008  bound (j+4)=8
+p=733 (s,t)=(1,2) e=4 curves=(1, 1, 2) m=(1, 2, 1)  T/sqrt(p)=   0.739  -0.739i  |T-main|/(D sqrt p)=0.261  bound (j+4)=7
+p=733 (s,t)=(1,2) e=4 curves=(1, 2, 3) m=(1, 1, 2)  T/sqrt(p)=  -0.591  +0.591i  |T-main|/(D sqrt p)=0.104  bound (j+4)=7
+p=733 (s,t)=(1,2) e=4 curves=(1, 1, 2, 2) m=(1, 1, 3, 3)  T/sqrt(p)=   0.000 +26.889i  |T-main|/(D sqrt p)=6.722  bound (j+4)=8
+p=733 (s,t)=(1,2) e=4 curves=(1, 1, 2, 2) m=(1, 3, 1, 3)  T/sqrt(p)=  -0.000  +0.000i  |T-main|/(D sqrt p)=0.000  bound (j+4)=8
+p=733 (s,t)=(1,2) e=4 curves=(1, 1, 2, 2) m=(0, 0, 0, 0)  T/sqrt(p)=  26.889  +0.000i  |T-main|/(D sqrt p)=0.046  bound (j+4)=8
+p=733 (s,t)=(1,3) e=3 curves=(1, 1, 2) m=(1, 1, 1)  T/sqrt(p)=   0.739  -0.384i  |T-main|/(D sqrt p)=0.046  bound (j+4)=7
+p=733 (s,t)=(2,3) e=4 curves=(1, 1, 1, 2) m=(1, 1, 1, 1)  T/sqrt(p)=  -1.108  -0.222i  |T-main|/(D sqrt p)=0.063  bound (j+4)=8
+p=733 (s,t)=(1,3) e=6 curves=(1, 1, 1, 2, 2) m=(1, 2, 3, 4, 2)  T/sqrt(p)=  -0.923  +0.000i  |T-main|/(D sqrt p)=0.026  bound (j+4)=9
+p=733 (s,t)=(2,3) e=6 curves=(1, 1, 2, 2, 3) m=(1, 5, 2, 3, 1)  T/sqrt(p)=   0.074  -1.279i  |T-main|/(D sqrt p)=0.012  bound (j+4)=9
+p=733 (s,t)=(1,3) e=6 curves=(1, 1, 1, 2, 2, 2) m=(1, 1, 1, 5, 5, 5)  T/sqrt(p)= -23.934  +0.000i  |T-main|/(D sqrt p)=0.665  bound (j+4)=10
+p=733 (s,t)=(2,5) e=4 curves=(1, 1, 2) m=(1, 2, 1)  T/sqrt(p)=   0.923  +0.185i  |T-main|/(D sqrt p)=0.009  bound (j+4)=7
+p=733 (s,t)=(1,4) e=6 curves=(1, 1, 2, 3) m=(1, 1, 1, 3)  T/sqrt(p)=   0.295  -0.896i  |T-main|/(D sqrt p)=0.005  bound (j+4)=8

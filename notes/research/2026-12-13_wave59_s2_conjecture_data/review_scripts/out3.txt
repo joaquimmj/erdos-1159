@@ -1,0 +1,9 @@
+q13_cap5.txt q 13 C 5 s 29 thr 7.22 adm_best (6, 11, np.float64(21.45), 6) any_best (6, 13, False) pure 0 maxratio 0.287 null 4 maxadmclass 10 1s
+q17_cap5.txt q 17 C 5 s 44 thr 9.44 adm_best (3, 12, np.float64(20.07), 7) any_best (4, 16, False) pure 0 maxratio 0.187 null 4 maxadmclass 8 1s
+q19_cap5.txt q 19 C 5 s 50 thr 10.56 adm_best (3, 14, np.float64(23.6), 6) any_best (4, 16, False) pure 0 maxratio 0.154 null 4 maxadmclass 9 1s
+p19_C6_s31_mine.txt q 19 C 6 s 31 thr 10.56 adm_best (14, 6, np.float64(27.52), 14) any_best (14, 6, True) pure 0 maxratio 0.509 null 4 maxadmclass 14 2s
+p23_C6_s48.txt q 23 C 6 s 48 thr 12.78 adm_best (14, 21, np.float64(37.57), 14) any_best (14, 22, False) pure 0 maxratio 0.373 null 4 maxadmclass 17 4s
+p23_C6_s49.txt q 23 C 6 s 49 thr 12.78 adm_best (13, 20, np.float64(39.87), 13) any_best (14, 23, False) pure 0 maxratio 0.326 null 4 maxadmclass 19 4s
+p23_C6_s50.txt q 23 C 6 s 50 thr 12.78 adm_best (14, 21, np.float64(38.64), 14) any_best (14, 21, True) pure 0 maxratio 0.362 null 4 maxadmclass 18 4s
+p23_C6_s51.txt q 23 C 6 s 51 thr 12.78 adm_best (5, 20, np.float64(34.36), 10) any_best (14, 24, False) pure 0 maxratio 0.152 null 4 maxadmclass 16 4s
+p23_C6_s52.txt q 23 C 6 s 52 thr 12.78 adm_best (5, 20, np.float64(34.02), 12) any_best (13, 26, False) pure 0 maxratio 0.147 null 4 maxadmclass 14 4s
