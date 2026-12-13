@@ -200,4 +200,4 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   5 controls (chunks 12–16: order-3 cases at q = 17 known UNSAT, q = 11 Klein SAT, q = 11 and q = 13 UNSAT). Encoding
   identical to wave 61 (CNF hashes match). Streamed LRAT checked by two checkers; UNSAT only if both pass, SAT only
   if `src/verify.py` passes. Local controls: 3/3 PASS. Independent check: READY.
-- Dispatched with the generic `compute` workflow: name=c17inv, chunks=17, tools=yes (run id below when known).
+- Dispatched with the generic `compute` workflow: name=c17inv, chunks=17, tools=yes (run 49178988828, dispatched 23:29 UTC).
