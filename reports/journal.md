@@ -122,3 +122,55 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 
 ## 2026-12-12 17:14 UTC: lsinv dispatch (wave 24 lead B)
 - Run 49002426202: `name=lsinv chunks=40 tools=no`, ref dev at c5dcf2d (compute/lsinv unchanged since 17966a9). Invariant search for cap-7/cap-8 sets at the 40 primes 199..997 of `compute/lsinv/params.txt`; outputs `VERDICT … VERIFIED/PARTIAL/FAILED/NO_WITNESS` per prime.
+
+## 2026-12-12 17:30 → 2026-12-13 12:00 UTC: waves 24–53
+- Research waves 24 to 53 ran and were recorded one by one; each has a row in `OVERVIEW.md` §3, one entry per lead in
+  `notes/research/TRIED_LOG.md` and rows in `notes/research/BARRIERS_INDEX.md`. Main outcomes: c(PG(2,13)) = 5 paper
+  (`paper/pg13/`), V\*(7) = 2, V\*(8) = 4, c(59) ≤ 6, spectrum of PG(2,9), B0 empty at p = 11 (LRAT).
+
+## 2026-12-13 12:23 UTC: waves 52–53 recorded (41eb871)
+## 2026-12-13 12:59 UTC: wave 51 recorded (1b6414b) — B0 empty at p = 11 (LRAT), c_B(11) = 5.
+## 2026-12-13 14:14 UTC: waves 50 and 56 stopped and saved partially (beeae9f); wave 55 recorded (dce67ca)
+- Decision of the owner: NO direction only; the YES-direction wave 56 and the construction wave 50 were stopped and saved
+  without review (`STATUS_STOPPED.md` in each directory). Wave 57 (ideation) and wave 58 stopped and replaced by wave 59.
+
+## 2026-12-13 14:23 UTC: novelty log created (4823956)
+- `novelty_log.md`: check against Asgarli–Ghioca–Yip, arXiv:2510.15332 (DCC 94 (2026) 217), Thms 1.2, 1.3, 3.1, 1.4.
+  Unions of boundedly many bounded-degree curves are theirs; only torus/Singer subgroups with order and index unbounded,
+  asymptotic in q, are pursued.
+
+## 2026-12-13 14:40 UTC: waves 54 and 50 recorded (a0a017c)
+- c(PG(2,71)) ≤ 6 (213 points, Stab = F21, 4 checkers). Smooth essential-cubic lemma false in char 3 for C ≥ 7.
+  TRIED_LOG 269 entries.
+
+## 2026-12-13 14:59–18:03 UTC: novelty-log entries from wave 59 (6bd24de, 6b8f8d0, 4d78fc3, 4585506)
+
+## 2026-12-13 18:15 UTC: wave 59 recorded (78bb404)
+- Strategies 1 + 2 combined. Strategy 1 (NO for a structured class): solid restricted-class theorem for
+  split-torus-invariant (1..C)-sets with index e or width t unbounded, p prime large (Theorems B, B♭, D, R\*, exact
+  j0(C) certificate). Strategy 2 (one structure conjecture landing in that class): the chain is correct, but every
+  version (S2-AI, RB, X_C) is equivalent to NO_C. Singer: no bound on C without Conjecture J.
+- Honest estimate: about 1 % that this becomes a proof; about 40 % that a torus note is publishable. TRIED_LOG 278.
+
+## 2026-12-13 20:43 UTC: wave 60 recorded (035ad0f)
+- Monodromy lemmas M1, M2, N, W re-proved independently (third pass). Torus narrow widths t = 2, 3 closed (Theorems G,
+  G′, G_rob). Barrier Theorem P: cap-free moment methods cannot pass |H| ≈ p^(2/3).
+- Singer track closed as a route. The inverse step ("bounded loads ⇒ structure") is equivalent to NO_C for four
+  families of statements (algebraic, spectral, Singer, S2-AI). Strategy 1 + 2 bridge blocked.
+- Torus note written: `notes/research/2026-12-13_wave60_torus_note/note.md` and `paper/` (4 review edits R1–R4 still
+  to apply to the PDF). TRIED_LOG 285.
+
+## 2026-12-13 20:10 UTC: external sketch reviewed (no changes made to it)
+- Private repository erdos-1159-research, branch `research/alteration`, `notes/curve_sieve.md` (commit 5b3f3f4):
+  unions of irreducible curves of degrees ≥ 2 with product of degrees ≤ p^(1/100) contain no blocking set.
+- Three independent reviews: A, B, C correct at the level of a careful sketch, five repairs needed (exact-degree
+  condition in the Noether-form test, self-contained generic monodromy, bin bound, drop O_C in A since the cap is not
+  used, cite W38 Thm B). A is an effective, growing-degree version of AGY Thm 3.1. The open §6 concentration assertion
+  is strictly stronger than NO and belongs to the known inverse-step family. 0–5 % toward a full solution.
+- Proposed merged target Q\*(C): curve class of curve_sieve A together with the torus class of waves 59–60.
+
+## 2026-12-13 20:50 UTC: wave 61 launched
+- New architectures after the strategy 1 + 2 bridge stalled (NO direction only): Rédei / lacunary polynomials at
+  primes with bounded loads; Segre-type rigidity for cap 3; containers / entropy counting; exact c(17), c(19);
+  fresh ideation (Chebotarev's theorem on minors of the prime-order DFT, Tao's uncertainty principle).
+  Directories `notes/research/2026-12-13_wave61_*/`, pushed when recorded.
