@@ -175,3 +175,146 @@ Source: v2 HTML downloaded again on 2026-12-13; Thm 1.2, 1.3, 1.4, 3.1 and Remar
   - They are **not** blocking at q = 243 (9680 empty generic lines each), so they are a q = 27 coincidence (Frobenius-twisted exponent classes at n = 26), not a char-3 family.
   - The memo must record them (REQUIRED edit in review.md).
 - **Citation.** The memo cites AGY (arXiv:2510.15332, DCC 94 (2026) 217). Any write-up of this lead must keep the citation.
+
+## 2026-12-13 — Review check of W59-S1-singer against AGY arXiv:2510.15332 (reviewer)
+
+Source: the v2 HTML, downloaded again on 2026-12-13. Thm 1.2, 1.3 and 3.1 were extracted verbatim. Details are in `notes/research/2026-12-13_wave59_s1_singer_invariant/review.md`.
+
+- **Statements agree with the entries above.**
+  - Thm 1.2: q odd, fewer than c₀ log q conics.
+  - Thm 1.3: degrees in {2..d}, char p > d.
+  - Thm 3.1: reflexive components of degree ≥ 2, bounded total degree.
+  - Text search of v2: 0 hits each for "Singer", "torus", "cyclic", "subgroup", "invariant".
+- **Not re-proving AGY: confirmed.** The memo's results concern Singer subgroups of unbounded order d and index m, and asymptotic statements as q → ∞.
+- **Theorem B separates the class from AGY.** The reviewer sharpened it: an orbit of a Singer subgroup of order d lies on no curve of degree < √d, not just √(d/3).
+  - Reason: in Lemma E, |a|, |b|, |a−b| ≤ e, so a² − ab + b² ≤ e².
+  - With A16(B) this pins √d ≤ e_min ≲ √(4d/3).
+  - Hence a Singer-invariant set is contained in no union of ℓ curves of degree ≤ δ unless ℓδ ≥ √d. That excludes AGY's bounded classes as soon as d → ∞, and their O(log q)-curve families of Thm 1.4 once d ≥ (log q)^{2+ε}.
+- **Novelty wording.** "Not found in the repo / literature read" is kept for Theorem B. Theorem A is the size bound (A16(C), W56) and is not new.
+- **Char 3 / q = 27.**
+  - N = 757 is prime, so the class is empty. Theorem A is vacuous there and Theorem B is trivially true.
+  - No NO statement is claimed in the window, so nothing wrongly passes q = 27.
+- **Citation.** Any write-up must cite AGY (arXiv:2510.15332, DCC 94 (2026) 217).
+
+## 2026-12-13 — Review check of W59-S1-robust against AGY arXiv:2510.15332 (reviewer)
+
+Source: the v2 HTML, downloaded again on 2026-12-13. Thm 1.2, Thm 1.3, §3 (Thm 3.1, Entin Thm 3.2, eqs. (3.1)–(3.2)) and Remark 3.3 were read verbatim. Details are in `notes/research/2026-12-13_wave59_s1_almost_invariant/review.md`.
+
+- **Statements agree with the entries above.**
+  - Thm 1.2: q odd, fewer than c₀ log q conics.
+  - Thm 1.3: degrees in {2..d}, char p > d; Bruen–Fisher and Boros show this is sharp.
+  - Thm 3.1: reflexive geometrically irreducible components of degree ≥ 2, q large in terms of the total degree d̃.
+  - Text search of v2: 0 hits each for "torus", "Singer", "subgroup", "cyclic", "stabil", "invariant", "almost".
+- **Correction to the S1-torus review nit.** The *statement* of Thm 3.1 has no parity hypothesis, but §3 opens with "Throughout the section, we assume that q is odd". So "Thm 3.1 (q odd)" is accurate in context.
+- **Positive fraction, confirmed.** (3.1) is Entin's count Π(1/d_i)·q²(1 + O(q^{−1/2})) for full-cycle Frobenius classes. (3.2) is the final bound ≥ q²/d̃^m − (q+1)d̃²/4. Both are products over components, so they tend to 0 as the number of components grows.
+- **Already treated, confirmed.** One-sided stability for bounded e and t: an H-invariant S'' of ≤ K(p−1) torus points lies on ≤ Ke curves y^s = c x^t; lines skew to the full union are skew to S''. The memo does not re-prove it.
+- **Beyond AGY, confirmed.** S1 and S2 are uniform in e → ∞ and t up to p^{1/(2r)} or p^{1/(4j0)}, for primes p → ∞, asymptotically. Both are conditional on S1-torus Theorem B.
+- **Repo-level novelty, corrected.**
+  - S2 is a repeat in substance of W59-S2-conjecture Lemma R + Lemma R2, which hold in the wider range t ≥ j0. S2 is a direct proof with an explicit constant.
+  - R3 is a repeat in substance of the union barrier (BARRIERS row 130 / W46, W49 Thm 1, W59-S2-conjecture Prop U).
+  - S1 keeps "not found in the repo / literature read" as a statement, with the scheme attributed to W28 Prop. S / S1-torus Thm D.
+- **Char 3 / q = 27.**
+  - Two-graph H_{1,3} sets were reproduced at q = 27 (loads {1: 470, 2: 27, 3: 52, 4: 208}) and at q = 9.
+  - At q = 27 the H_{1,5} and H_{1,8} cap-4 sets {y = ±c x^t} exist already with two vertices (54 points).
+  - The memo's arguments fail there only through Theorem B (not a prime field, t = 3 = char, t^j/√q ≫ 1), as required.
+- **Citation.** The memo cites AGY (arXiv:2510.15332, DCC 94 (2026) 217). Any write-up must keep it.
+
+## 2026-12-13 — Review check of W59-S2-conjecture against AGY arXiv:2510.15332 (reviewer)
+
+Source: the v2 HTML (arxiv.org/html/2510.15332v2), downloaded again on 2026-12-13. Thm 1.2, 1.3, 1.4 and 3.1 were read verbatim. Details are in `notes/research/2026-12-13_wave59_s2_conjecture_chain/review.md`.
+
+- **Statements agree with the entries above.**
+  - Thm 1.2: q odd, fewer than c₀ log q conics.
+  - Thm 1.3: degrees in {2..d}, char p > d.
+  - Thm 3.1: reflexive geometrically irreducible components of degree ≥ 2, q large in terms of d̃.
+  - Thm 1.4: about c_d log q curves of degree d do block.
+- **Text search of v2.**
+  - 0 hits each: "Singer", "torus", "cyclic", "subgroup", "invariant", "almost", "increment", "stabil".
+  - "orbit" (4 hits) means Frobenius orbits of L ∩ C only. "multiplicative" (1 hit) is "constant multiplicative factor".
+- **Already treated, confirmed.** The case where t and e are both bounded (near-invariance included) is AGY's class. Lemma R(d) puts S within o(p) points of ≤ Ce curves y^s = c x^t. These are geometrically irreducible, of degree t ≥ 2, and reflexive for p > t. The proof of Thm 3.1 gives a positive proportion of skew lines.
+- **Beyond AGY, confirmed.** Only the case where the index e is unbounded (Ce → ∞ curves; AGY Thm 1.4 shows that such unions can block). The degree t ≤ C is bounded in S2-AI. The statements are asymptotic over primes p → ∞.
+- **Repo-level novelty, corrected.**
+  - Theorem CH is the rigorous completion of the W59-S1-torus §8 robustness sketch (δp-closeness ⇒ chain). It is not independent.
+  - Majority rounding is folklore. The exact-cap and missed-line bounds of Lemma R are "not found in the repo / literature read".
+  - Prop U is a repeat in substance of W49 Thm 1.
+- **Correction.** The chain also works with a constant tolerance η*(C) = ξ(C)/(2C(C+1)). That version is not union-reachable, so "fixed tolerance is as hard as NO" holds only for tolerances independent of C.
+- **Char 3 / q = 27.**
+  - The conjecture is the failing step. At q = 27 its class is already empty quantitatively (4⁴ > √27).
+  - For q = 3^r it is empty only under the tame / char > t reading (the width-4 representations are wild). Under the unrestricted reading, falsity is not established.
+  - Independent CP-SAT runs (uncertified):
+    - q = 27: width-4 H_{1,4} and H_{3,4} at e = 1, 2 carry no invariant (1..4)-set. The tame H_{1,5} (54 points) and H_{2,5}, H_{1,8} (55 points) do carry one.
+    - q = 9: width-4 groups carry 28-point sets.
+- **Citation.** The memo cites AGY (arXiv:2510.15332, DCC 94 (2026) 217). Any write-up must keep it.
+
+## 2026-12-13 — W59-S2-data (empirical test of S2 conjecture shapes) against AGY arXiv:2510.15332
+
+Source: arXiv:2510.15332, abstract page (v1, v2 listed) and v2 HTML, fetched again on 2026-12-13. Checked before and after the work in `notes/research/2026-12-13_wave59_s2_conjecture_data/memo.md`.
+
+**Statements re-read** (they agree with the first entry above):
+- Thm 1.2: q odd; no blocking set from fewer than c₀ log q geometrically irreducible conics.
+- Thm 1.3: ℓ(q) → ∞ for unions of curves of degrees in {2..d}, over q with char p > d.
+- Thm 3.1: components geometrically irreducible, of degree ≥ 2 and reflexive, total degree d̃ ⇒ C(F_q) not blocking for q large in terms of d̃.
+- Remark 3.3: p ∤ d − 1 suffices for nonsingular curves.
+- Text search of the v2 text: "Singer", "torus", "cyclic", "subgroup", "invariant" do not occur. "orbit" occurs only for Frobenius orbits of L ∩ C (proof of Thm 3.1); "multiplicative" only in "constant multiplicative factor".
+
+**Already treated by AGY, not claimed.** Witnesses invariant under K_r = H_{1,r} with r and e bounded are unions of boundedly many bounded-degree reflexive curves (p > r). In the repo these are the 18 kr_3 files and the H_{1,7}·μ₄ set at p = 461. AGY Thm 3.1 covers them for p large. The memo says so (§3.6) and does not re-prove it.
+
+**What the memo adds beyond AGY:**
+- Measurements of the distance of actual (1..C)-sets to sets invariant under arbitrary subgroups of PGL(3,q). This includes torus and Singer subgroups of every order and index, and is not limited to unions of curves.
+- Lemma S (no large-overlap collineation ⇒ η_H ≥ (1 − 1/|H|)(1 − θ) for every H).
+- Lemma P (split-torus almost-invariance ⇒ near-periodic pencil loads).
+- Remark W: the S2-AI window is empty below p = 65536 (C ≤ 7) and below 2.18·10⁹ (C = 8..11).
+- The lemmas and the remark are elementary. AGY contain no such statement. Novelty wording: "not found in the repo / literature read".
+
+**Characteristic.** AGY's p > d is the hypothesis that fails for the q = 27 cap-4 set. The memo computes its stabiliser in PGL(3,27): order 52, containing H_{1,3} (width 3 = char), with a constant pencil at a vertex. In characteristic 3 the structure is present. At primes the corresponding statistics are at the level of uniform controls.
+
+**Citation.** The memo cites AGY (arXiv:2510.15332, DCC 94 (2026) 217).
+
+## 2026-12-13 — Review check of W59-S2-bridge against AGY arXiv:2510.15332 (reviewer)
+
+Source: the abstract page (v1 and v2 listed, no v3) and the v2 HTML, both downloaded again on 2026-12-13. Thm 1.2, 1.3, 1.4, 3.1 and Remark 3.3 were read verbatim. Details are in `notes/research/2026-12-13_wave59_s2_increment_bridge/review.md`.
+
+- **Statements agree with the entries above.**
+  - Thm 1.2: q odd, fewer than c₀ log q conics.
+  - Thm 1.3: d ≥ 3, degrees in {2..d}, char p > d.
+  - Thm 3.1: reflexive geometrically irreducible components of degree ≥ 2, q large in terms of the total degree.
+  - Remark 3.3: p ∤ d − 1 suffices for nonsingular curves.
+  - Thm 1.4: about c_d log q curves block.
+- **Text search of v2.**
+  - 0 hits each: Singer, torus, cyclic, subgroup, invariant, Jacobi, Fourier, incidence, periodic, automorph, collineation.
+  - "orbit" (4 hits) means Frobenius orbits only. "symmetr" (1 hit) is the symmetric group S_d. "random" (6 hits) is the randomised proof of Thm 1.4.
+- **Already treated, confirmed.** Unions of boundedly many bounded-degree reflexive curves, and their o(p)-perturbations through AGY's positive skew fraction, are AGY's. The memo does not re-prove them.
+- **Beyond AGY, confirmed.** Theorem A, Corollary B and Proposition R concern arbitrary sets with bounded loads, or torus / Singer subgroups of unbounded order and index. They are asymptotic in q.
+- **Repo-level novelty, corrected.**
+  - Proposition P repeats W2-amplif in substance (a rearrangement).
+  - Proposition R is a conditional reformulation (RB ⟺ X_C), with the same vacuity as W59-S1-robust, W33 S\* and W38 X_K.
+  - Theorem A keeps "not found in the repo / literature read" and is elementary.
+- **Char 3.**
+  - For the 100% bridge with the full class K, the q = 27 failure is the bounded-t branch, i.e. AGY's reflexivity hypothesis (y = cx³ is a flex at every point, t = 3 = p).
+  - The robust bridge RB of Prop R (class K^{(1)}, t ≥ r(C+1)) is false at q = 3^r: the two-graph (1..4)-sets are ≈ 2q from every K^{(1)}-invariant set (computed 1.992q at q = 243). So any proof of RB must use primality.
+- **Citation.** The memo cites AGY (arXiv:2510.15332, DCC 94 (2026) 217). Any write-up must keep it.
+
+### 2026-12-13 — reviewer check of W59-S2-data against AGY arXiv:2510.15332
+- Re-fetched the v2 HTML. Thms 1.2, 1.3, 3.1 and Remark 3.3 match the entries above. There is no mention of Singer, torus, cyclic subgroups or invariant sets.
+- Scope correction: the W59-S2-data measurements cover q ≤ 27 (Lemma S) and split-torus e ≤ 2 at p ≤ 83 (Lemma P) only. They make **no** statement about torus or Singer subgroups of unbounded order or index, and none asymptotic in q.
+- AGY coverage of the H_{1,3}/H_{1,7}-invariant witnesses needs the positive-proportion-of-skew-lines form from the proof of Thm 3.1, plus ≤ C points per side line. The statement of Thm 3.1 alone (full C(F_q)) does not suffice.
+- q = 27 set independently verified: Stab_PGL = C₂×C₂₆ (contains H_{1,3}), constant pencil at an unoccupied vertex. AGY's p > d is the hypothesis that fails. Cite AGY (arXiv:2510.15332, DCC 94 (2026) 217). Details: notes/research/2026-12-13_wave59_s2_conjecture_data/review.md.
+
+## 2026-12-13 — W59-S1-torus-deep (deepen.md) against AGY arXiv:2510.15332: re-read of Thms 1.2, 1.3, 3.1 before continuing the torus and Singer tracks
+
+Source: arXiv abstract page (v1 17 Oct 2025, v2 30 Sep 2026; no v3) and the v2 HTML, fetched again on 2026-12-13 and read for Thms 1.2, 1.3, 1.4, 3.1, Thm 3.2 (Entin), eqs. (3.1)–(3.2) and Remark 3.3. Work checked: `notes/research/2026-12-13_wave59_s1_torus_invariant/deepen.md`.
+
+- **Statements re-verified.**
+  - Thm 1.2: q odd prime power; no blocking set is a union of fewer than c₀ log q geometrically irreducible conics (c₀ absolute).
+  - Thm 1.3: d ≥ 3; the least number ℓ(q) of curves with degrees in {2..d} forming a blocking set tends to ∞ over prime powers q of characteristic p > d. No constant; p > d is sharp (Bruen–Fisher, Boros).
+  - Thm 3.1: C of total degree d̃, every geometrically irreducible component of degree ≥ 2 and reflexive ⇒ C(F_q) not blocking for q large in terms of d̃. **Correction to the first AGY entry of this log:** the statement of Thm 3.1 itself has no parity hypothesis; "q odd" is the standing assumption of AGY §3 ("Throughout the section, we assume that q is odd"), used for Entin's theorem in reflexive form. Only Thm 1.2 has q odd in its statement.
+  - The proof of Thm 3.1 gives a skew-line fraction ≥ Π_i 1/d_i up to O_{d̃}(q^{−1/2}): ineffective, and it degenerates when the number of components grows. Thm 1.4: c_d log q curves of degree d do block.
+  - Text search of v2: 0 hits for torus, Singer, subgroup, invariant, cyclic, moment.
+- **Already treated (not claimed in deepen.md).** Sets invariant under H_{s,t}^{(e)} with e and t bounded lie on V ∪ (≤ Ce + 3 reflexive curves of degree t, p > t): AGY Thm 3.1/1.3 (W28 Cor. K*e effective). In deepen.md Theorem F (width 3, C = 7) the only surviving LP configuration is three whole cubics, i.e. AGY's class, and is disposed of by citing AGY Thm 3.1.
+- **Beyond AGY (what deepen.md claims), all for sets invariant (or Hamming-close to invariant) under split-torus subgroups, asymptotic in p prime:**
+  - index e → ∞ (unboundedly many curves, ≍ Ce; AGY Thm 1.4 shows that such unions can block, so the bounded cap is used through moments) or width/degree t → ∞;
+  - Theorem B with explicit constant, Prop. B+ (moments up to 2t with an additive-energy term), Theorem D (c₀ = 1/25), Theorem R* (Hamming-robust form), Theorem E (fractional profiles, widths 2 and 3 at e up to p^{1/6} resp. p^{1/10}), Theorem F (widths 2, 3, all profiles, numerical LP certificate), Prop. 3M (|H| ≥ p^{3/4}: structure only).
+  - The Singer track is not advanced here; nothing new was claimed for Singer subgroups.
+- **Characteristic 3.** AGY's p > d corresponds to p > t in Lemma M1 (indecomposability and tameness). At q = 27 the H_{1,3}, H_{1,5}, H_{2,5} two-curve sets are (1..4)-sets (55 points, generic law {1: 468, 4: 208}, recomputed); H_{1,5}, H_{2,5} are not blocking at q = 243 (9680 empty lines). deepen.md states only prime results and records where each step fails at q = 27.
+- **Novelty wording:** "not found in the repo / literature read". Lemma M1 is classical in substance (S. D. Cohen 1980, trinomials; recalled); the moment-LP/Bonferroni scheme is W28 §4 Prop. S.
+- **Citation.** deepen.md and the revised memo.md cite AGY (arXiv:2510.15332, DCC 94 (2026) 217).
