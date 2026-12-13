@@ -201,3 +201,16 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   identical to wave 61 (CNF hashes match). Streamed LRAT checked by two checkers; UNSAT only if both pass, SAT only
   if `src/verify.py` passes. Local controls: 3/3 PASS. Independent check: READY.
 - Dispatched with the generic `compute` workflow: name=c17inv, chunks=17, tools=yes (run 49178988828, dispatched 23:29 UTC).
+
+## 2026-12-14 00:30 UTC: wave 62b finished (never-tried combinations)
+- 20 cross-field combinations generated and checked one by one against TRIED_LOG, BARRIERS and every memo: none fully
+  tried before, 14 partially (a component already used in the same role), 5 never tried (C06, C10, C11, C16, C20);
+  C15 tautological, C16 refuted by computation at p = 13, C03/C14/C17 rest on false claims about q = 27.
+- The three best never-tried ones were worked and reviewed (`notes/research/2026-12-13_wave62b_combo{1,2,3}/`):
+  Weisfeiler–Leman closure → Schur–Wielandt → torus theorem (re-encodes W14 (iii) / AGY; asymptotic form ⇔ NO_C);
+  planar functions → Gluck–Rónyai–Szőnyi–Hiramine (exact identity per slope; witnesses match the random model,
+  612/612); Peluse nonlinear Roth → conics (ratios to random 0.9993–1.0012 for p ≥ 29: killed). No route to proof.
+- Common mechanism of the three failures: any statistic valid at primes for all dense sets cannot tell a (1..C)-set
+  from a random set. To be recorded with wave 62.
+- Also launched: independent review of the external note `notes/cusp_trace.md` (erdos-1159-research, commit
+  5277949: cap-4 sets containing the cuspidal cubic y = x³, elliptic-trace constraints). Read-only.
