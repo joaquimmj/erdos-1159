@@ -1,0 +1,9 @@
+# q=5 window=(7, 18) two-point model, CP-SAT 1 worker, 60s per O'-type; solutions re-checked by verify()
+0 (0, 0, 6, 0) s=18 Vsum=0 k0=3 sigma'=0 INFEASIBLE 0.0s 
+0 (0, 0, 6, 0) s=18 Vsum=0 k0=3 sigma'=1 INFEASIBLE 0.0s 
+0 (0, 6, 0, 0) s=12 Vsum=0 k0=2 sigma'=0 OPTIMAL 0.1s kc=[4, 3, 1, 1, 1]
+0 (0, 6, 0, 0) s=12 Vsum=0 k0=2 sigma'=1 OPTIMAL 0.2s kc=[4, 4, 4, 2, 1]
+1 (0, 0, 6, 0) s=13 Vsum=0 k0=3 sigma'=0 OPTIMAL 0.1s kc=[4, 3, 1, 1, 1]
+1 (0, 0, 6, 0) s=13 Vsum=0 k0=3 sigma'=1 OPTIMAL 0.2s kc=[4, 4, 4, 2, 1]
+1 (0, 6, 0, 0) s=7 Vsum=0 k0=2 sigma'=0 INFEASIBLE 0.0s 
+1 (0, 6, 0, 0) s=7 Vsum=0 k0=2 sigma'=1 INFEASIBLE 0.0s 

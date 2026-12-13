@@ -1,0 +1,7 @@
+orbit 0: |S|=22 k=4 sigma=X3 -> tau_c images in orbits [None, None, None, None, None, None, None, None, None]; pure translations/shears in Stab: [(5, 0, 8), (7, 0, 4)]
+orbit 1: |S|=20 k=2 sigma=O -> tau_c images in orbits [2, 2, 1, 2, 2, 1, 2, 2, 5]; pure translations/shears in Stab: []
+orbit 2: |S|=20 k=2 sigma=O -> tau_c images in orbits [2, 1, 1, 1, 2, 2, 5, 2, 2]; pure translations/shears in Stab: []
+orbit 3: |S|=22 k=4 sigma=X3 -> tau_c images in orbits [None, None, None, None, None, None, None, None, None]; pure translations/shears in Stab: [(3, 0, 7), (6, 0, 5)]
+orbit 4: |S|=19 k=1 sigma=L -> tau_c images in orbits [None, None, None, None, None, None, None, None, None]; pure translations/shears in Stab: [(1, 0, 0), (2, 0, 0)]
+orbit 5: |S|=20 k=2 sigma=L -> tau_c images in orbits [2, 2, 2, 2, 2, 2, 1, 1, 1]; pure translations/shears in Stab: [(1, 0, 0), (2, 0, 0)]
+orbit 6: |S|=21 k=3 sigma=L -> tau_c images in orbits [None, None, None, None, None, None, None, None, None]; pure translations/shears in Stab: [(1, 0, 0), (2, 0, 0)]

@@ -1,0 +1,4 @@
+{"q": 5, "shape": "U3", "result": "SAT", "sec": 0.0, "size": 13, "S": [0, 1, 5, 7, 13, 14,
+{"q": 9, "shape": "U3", "result": "SAT", "sec": 1.2, "size": 21, "S": [0, 1, 9, 11, 22, 25
+{"q": 9, "shape": "U2", "result": "SAT", "sec": 0.1, "size": 20, "S": [0, 1, 9, 12, 21, 23
+{"q": 9, "shape": "B0", "result": "SAT", "sec": 0.0, "size": 20, "S": [0, 1, 9, 10, 18, 19

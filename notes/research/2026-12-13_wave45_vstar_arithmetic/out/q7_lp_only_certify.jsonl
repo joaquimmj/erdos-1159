@@ -1,0 +1,4 @@
+{"summary": "q7_s0_a6-2-0-0", "verdict": "UNSAT-LRAT", "cubes": 1, "unsat_verified": 1, "unknown": 0, "wall": 0.1, "agg_sha": "638f2ace6aa18a42753ff0dd0933e98eb47c1a2d7c965bbc03f3bf906cae4bcf"}
+{"summary": "q7_s0_a5-3-0-0", "verdict": "UNSAT-LRAT", "cubes": 1, "unsat_verified": 1, "unknown": 0, "wall": 0.1, "agg_sha": "78fd1fd26fc2469261762f1063d1e897c74a2f1741d6c85cc7fa539a1ff7980d"}
+{"summary": "q7_s1_a0-6-2-0", "verdict": "UNSAT-LRAT", "cubes": 1, "unsat_verified": 1, "unknown": 0, "wall": 0.1, "agg_sha": "de5d68327502e700ea3819974a6fa0602ef69e941bb2705b9955ec289213f41f"}
+{"summary": "q7_s1_a0-5-3-0", "verdict": "UNSAT-LRAT", "cubes": 1, "unsat_verified": 1, "unknown": 0, "wall": 0.1, "agg_sha": "ea3b1b0ddf5f8f32d90361e2328de9df57d3f7f6c70f00ad5c528e812341ff51"}

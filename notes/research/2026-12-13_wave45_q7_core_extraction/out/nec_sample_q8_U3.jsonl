@@ -1,0 +1,10 @@
+{"q": 8, "shape": "U3", "drop": "UB:13", "result": "SAT", "sec": 0.2, "load": 8}
+{"q": 8, "shape": "U3", "drop": "UB:49", "result": "SAT", "sec": 0.0, "load": 9}
+{"q": 8, "shape": "U3", "drop": "UB:68", "result": "SAT", "sec": 0.0, "load": 9}
+{"q": 8, "shape": "U3", "drop": "UB:63", "result": "SAT", "sec": 0.1, "load": 8}
+{"q": 8, "shape": "U3", "drop": "UB:5", "result": "SAT", "sec": 0.0, "load": 7}
+{"q": 8, "shape": "U3", "drop": "UB:23", "result": "SAT", "sec": 0.7, "load": 8}
+{"q": 8, "shape": "U3", "drop": "LB:20", "result": "SAT", "sec": 0.3, "load": 0}
+{"q": 8, "shape": "U3", "drop": "LB:58", "result": "SAT", "sec": 1.7, "load": 0}
+{"q": 8, "shape": "U3", "drop": "LB:6", "result": "SAT", "sec": 0.4, "load": 0}
+{"q": 8, "shape": "U3", "drop": "LB:30", "result": "SAT", "sec": 0.0, "load": 0}

@@ -1,0 +1,9 @@
+# exact window [1,4] on the V=0 profiles at q = 5, 7, 9 (reproduction / controls)
+0 (0, 0, 6, 0) s=18 Vsum=0 window=[1,4] UNSAT solve=0.0s drat=VERIFIED check=0.1s drat_sha=1789bf14e5510ff9 cnf=7e10ba92c3825fab
+0 (0, 6, 0, 0) s=12 Vsum=0 window=[1,4] SAT solve=0.0s model-checked |S|=12 offloads={1: 9, 2: 3, 3: 7, 4: 6} cnf=371c623a15a5aabe
+1 (0, 0, 6, 0) s=13 Vsum=0 window=[1,4] SAT solve=0.0s model-checked |S|=13 offloads={1: 9, 2: 3, 3: 7, 4: 6} cnf=52d4bd0b37ffae6f
+1 (0, 6, 0, 0) s=7 Vsum=0 window=[1,4] UNSAT solve=0.0s drat=VERIFIED check=0.1s drat_sha=6afa57a96b65cd11 cnf=278ae87a3658fc78
+0 (0, 8, 0, 0) s=16 Vsum=0 window=[1,4] UNSAT solve=2.5s drat=VERIFIED check=1.9s drat_sha=4fcc4b85b369d0e8 cnf=7aa5e9222a734986
+1 (0, 0, 8, 0) s=17 Vsum=0 window=[1,4] UNSAT solve=2.0s drat=VERIFIED check=1.9s drat_sha=982c06e748dc1035 cnf=58059e6afdaaa84a
+0 (0, 10, 0, 0) s=20 Vsum=0 window=[1,4] SAT solve=0.3s model-checked |S|=20 offloads={1: 39, 2: 9, 3: 9, 4: 24} cnf=33aa9be7f20138a2
+1 (0, 0, 10, 0) s=21 Vsum=0 window=[1,4] SAT solve=1.0s model-checked |S|=21 offloads={1: 39, 2: 9, 3: 9, 4: 24} cnf=09a69c17f242ee81

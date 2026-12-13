@@ -1,0 +1,2 @@
+{"summary": "q8_s0_a0-3-6-0", "verdict": "BUDGET", "cubes": 8, "unsat_verified": 0, "unknown": 2, "wall": 80.2, "agg_sha": null}
+{"summary": "q8_s0_a6-3-0-0", "verdict": "UNSAT-LRAT", "cubes": 1, "unsat_verified": 1, "unknown": 0, "wall": 0.2, "agg_sha": "dba041adc1c876672b414e9cbf21dafc494bc27bef287d9f969a41bfbdd2cb9b"}

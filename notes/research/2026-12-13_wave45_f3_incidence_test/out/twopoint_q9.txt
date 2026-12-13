@@ -1,0 +1,5 @@
+# q=9 window=(13, 28) two-point model, CP-SAT 1 worker, 60s per O'-type; solutions re-checked by verify()
+0 (0, 10, 0, 0) s=20 Vsum=0 k0=2 sigma'=0 OPTIMAL 1.5s kc=[4, 4, 4, 1, 1, 1, 1, 1, 1]
+0 (0, 10, 0, 0) s=20 Vsum=0 k0=2 sigma'=1 OPTIMAL 0.7s kc=[4, 4, 4, 4, 4, 4, 1, 1, 1]
+1 (0, 0, 10, 0) s=21 Vsum=0 k0=3 sigma'=0 OPTIMAL 1.6s kc=[4, 4, 4, 1, 1, 1, 1, 1, 1]
+1 (0, 0, 10, 0) s=21 Vsum=0 k0=3 sigma'=1 OPTIMAL 0.7s kc=[4, 4, 4, 4, 4, 4, 1, 1, 1]

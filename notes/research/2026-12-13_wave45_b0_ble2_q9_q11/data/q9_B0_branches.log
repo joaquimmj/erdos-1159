@@ -1,0 +1,9 @@
+q=9 C=4 shape=B0 v=1 affine=150 models=168 time=79.8s  [q=9 C=4 shape=B0 col0=3 col1=3 nodes=116733194 affine_sets=150]
+q=9 C=4 shape=B0 v=2 affine=150 models=168 time=76.1s  [q=9 C=4 shape=B0 col0=3 col1=5 nodes=116733194 affine_sets=150]
+q=9 C=4 shape=B0 v=3 affine=126 models=144 time=82.5s  [q=9 C=4 shape=B0 col0=3 col1=9 nodes=116995895 affine_sets=126]
+q=9 C=4 shape=B0 v=4 affine=126 models=144 time=86.5s  [q=9 C=4 shape=B0 col0=3 col1=17 nodes=117927876 affine_sets=126]
+q=9 C=4 shape=B0 v=5 affine=126 models=144 time=97.3s  [q=9 C=4 shape=B0 col0=3 col1=33 nodes=116373832 affine_sets=126]
+q=9 C=4 shape=B0 v=6 affine=126 models=144 time=117.7s  [q=9 C=4 shape=B0 col0=3 col1=65 nodes=116995895 affine_sets=126]
+q=9 C=4 shape=B0 v=7 affine=126 models=144 time=118.9s  [q=9 C=4 shape=B0 col0=3 col1=129 nodes=116373832 affine_sets=126]
+q=9 C=4 shape=B0 v=8 affine=126 models=144 time=112.2s  [q=9 C=4 shape=B0 col0=3 col1=257 nodes=117927876 affine_sets=126]
+fin
