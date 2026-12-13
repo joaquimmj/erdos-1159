@@ -1,0 +1,9 @@
+c cpu time 1.01426 s
+c propagations 485383
+c decisions 40211
+c conflicts 29284
+c clausal propagations 116611
+c cardinality propagations 298912
+c watched propagations 15372
+c counting propagations 24003
+s UNSATISFIABLE

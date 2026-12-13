@@ -1,0 +1,1580 @@
+{
+"29": [
+{
+"p": 29,
+"s": 86,
+"e": 55,
+"nclean": 14,
+"d_hist": {
+"16": 14
+},
+"best": [
+14,
+16,
+Infinity
+],
+"global_loads": [
+0,
+6
+],
+"family": "split torus",
+"R": [
+1,
+9,
+15
+],
+"O": 0
+},
+{
+"p": 29,
+"s": 86,
+"e": 55,
+"nclean": 14,
+"d_hist": {
+"16": 14
+},
+"best": [
+14,
+16,
+Infinity
+],
+"global_loads": [
+0,
+6
+],
+"family": "split torus",
+"R": [
+1,
+13,
+21
+],
+"O": 0
+},
+{
+"p": 29,
+"s": 86,
+"e": 55,
+"nclean": 14,
+"d_hist": {
+"16": 14
+},
+"best": [
+14,
+16,
+Infinity
+],
+"global_loads": [
+0,
+6
+],
+"family": "split torus",
+"R": [
+1,
+2,
+18
+],
+"O": 0
+},
+{
+"p": 29,
+"s": 72,
+"e": 41,
+"nclean": 14,
+"d_hist": {
+"11": 14
+},
+"best": [
+14,
+11,
+26.38
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+5,
+false
+],
+[
+28,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+5
+],
+[
+"full",
+21
+],
+[
+"half",
+28
+]
+],
+"O": 0,
+"e": 41,
+"mu": 2,
+"orbit": 14,
+"d0": 11,
+"rho": 2,
+"a2star": 26.38,
+"contradiction": false
+}
+},
+{
+"p": 29,
+"s": 72,
+"e": 41,
+"nclean": 14,
+"d_hist": {
+"11": 14
+},
+"best": [
+14,
+11,
+26.38
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+5,
+false
+],
+[
+28,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+5
+],
+[
+"full",
+21
+],
+[
+"half",
+28
+]
+],
+"O": 0,
+"e": 41,
+"mu": 2,
+"orbit": 14,
+"d0": 11,
+"rho": 2,
+"a2star": 26.38,
+"contradiction": false
+}
+},
+{
+"p": 29,
+"s": 45,
+"e": 14,
+"nclean": 14,
+"d_hist": {
+"14": 14
+},
+"best": [
+14,
+14,
+33.83
+],
+"global_loads": [
+0,
+5
+],
+"R_half": [
+[
+1,
+false
+],
+[
+5,
+false
+],
+[
+24,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+5
+],
+[
+"half",
+24
+]
+],
+"O": 1,
+"e": 14,
+"mu": 2,
+"orbit": 14,
+"d0": 14,
+"rho": 2,
+"a2star": 33.83,
+"contradiction": false
+}
+},
+{
+"p": 29,
+"s": 45,
+"e": 14,
+"nclean": 14,
+"d_hist": {
+"14": 14
+},
+"best": [
+14,
+14,
+33.83
+],
+"global_loads": [
+0,
+5
+],
+"R_half": [
+[
+1,
+false
+],
+[
+5,
+false
+],
+[
+24,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+5
+],
+[
+"half",
+24
+]
+],
+"O": 1,
+"e": 14,
+"mu": 2,
+"orbit": 14,
+"d0": 14,
+"rho": 2,
+"a2star": 33.83,
+"contradiction": false
+}
+}
+],
+"31": [
+{
+"p": 31,
+"s": 93,
+"e": 60,
+"nclean": 15,
+"d_hist": {
+"24": 15
+},
+"best": [
+15,
+24,
+Infinity
+],
+"global_loads": [
+0,
+7
+],
+"family": "split torus",
+"R": [
+1,
+7,
+10
+],
+"O": 1
+},
+{
+"p": 31,
+"s": 93,
+"e": 60,
+"nclean": 15,
+"d_hist": {
+"24": 15
+},
+"best": [
+15,
+24,
+Infinity
+],
+"global_loads": [
+0,
+7
+],
+"family": "split torus",
+"R": [
+1,
+9,
+28
+],
+"O": 1
+},
+{
+"p": 31,
+"s": 93,
+"e": 60,
+"nclean": 15,
+"d_hist": {
+"24": 15
+},
+"best": [
+15,
+24,
+Infinity
+],
+"global_loads": [
+0,
+7
+],
+"family": "split torus",
+"R": [
+1,
+10,
+28
+],
+"O": 1
+},
+{
+"p": 31,
+"s": 62,
+"e": 29,
+"nclean": 15,
+"d_hist": {
+"14": 15
+},
+"best": [
+15,
+14,
+26.86
+],
+"global_loads": [
+0,
+5
+],
+"R_half": [
+[
+1,
+false
+],
+[
+2,
+false
+],
+[
+10,
+false
+],
+[
+20,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+2
+],
+[
+"half",
+10
+],
+[
+"half",
+20
+]
+],
+"O": 0,
+"e": 29,
+"mu": 1,
+"orbit": 15,
+"d0": 14,
+"rho": 0,
+"a2star": 26.86,
+"contradiction": false
+}
+},
+{
+"p": 31,
+"s": 62,
+"e": 29,
+"nclean": 15,
+"d_hist": {
+"14": 15
+},
+"best": [
+15,
+14,
+26.86
+],
+"global_loads": [
+0,
+5
+],
+"R_half": [
+[
+1,
+false
+],
+[
+2,
+false
+],
+[
+10,
+false
+],
+[
+20,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+2
+],
+[
+"half",
+10
+],
+[
+"half",
+20
+]
+],
+"O": 0,
+"e": 29,
+"mu": 1,
+"orbit": 15,
+"d0": 14,
+"rho": 0,
+"a2star": 26.86,
+"contradiction": false
+}
+},
+{
+"p": 31,
+"s": 47,
+"e": 14,
+"nclean": 15,
+"d_hist": {
+"14": 15
+},
+"best": [
+15,
+14,
+39.45
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+2,
+false
+],
+[
+8,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+2
+],
+[
+"half",
+8
+]
+],
+"O": 0,
+"e": 14,
+"mu": 1,
+"orbit": 15,
+"d0": 14,
+"rho": 3,
+"a2star": 39.45,
+"contradiction": false
+}
+},
+{
+"p": 31,
+"s": 47,
+"e": 14,
+"nclean": 15,
+"d_hist": {
+"14": 15
+},
+"best": [
+15,
+14,
+39.45
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+2,
+false
+],
+[
+8,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+2
+],
+[
+"half",
+8
+]
+],
+"O": 0,
+"e": 14,
+"mu": 1,
+"orbit": 15,
+"d0": 14,
+"rho": 3,
+"a2star": 39.45,
+"contradiction": false
+}
+}
+],
+"37": [
+{
+"p": 37,
+"s": 92,
+"e": 53,
+"nclean": 18,
+"d_hist": {
+"11": 18
+},
+"best": [
+18,
+11,
+31.86
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+10,
+false
+],
+[
+11,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+10
+],
+[
+"half",
+11
+],
+[
+"full",
+24
+]
+],
+"O": 0,
+"e": 53,
+"mu": 2,
+"orbit": 18,
+"d0": 11,
+"rho": 2,
+"a2star": 31.86,
+"contradiction": false
+}
+},
+{
+"p": 37,
+"s": 92,
+"e": 53,
+"nclean": 18,
+"d_hist": {
+"11": 18
+},
+"best": [
+18,
+11,
+31.86
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+10,
+false
+],
+[
+11,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+10
+],
+[
+"half",
+11
+],
+[
+"full",
+24
+]
+],
+"O": 0,
+"e": 53,
+"mu": 2,
+"orbit": 18,
+"d0": 11,
+"rho": 2,
+"a2star": 31.86,
+"contradiction": false
+}
+},
+{
+"p": 37,
+"s": 57,
+"e": 18,
+"nclean": 18,
+"d_hist": {
+"18": 18
+},
+"best": [
+18,
+18,
+41.62
+],
+"global_loads": [
+0,
+5
+],
+"R_half": [
+[
+1,
+false
+],
+[
+3,
+false
+],
+[
+7,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+3
+],
+[
+"half",
+7
+]
+],
+"O": 1,
+"e": 18,
+"mu": 2,
+"orbit": 18,
+"d0": 18,
+"rho": 2,
+"a2star": 41.62,
+"contradiction": false
+}
+},
+{
+"p": 37,
+"s": 57,
+"e": 18,
+"nclean": 18,
+"d_hist": {
+"18": 18
+},
+"best": [
+18,
+18,
+41.62
+],
+"global_loads": [
+0,
+5
+],
+"R_half": [
+[
+1,
+false
+],
+[
+3,
+false
+],
+[
+7,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+3
+],
+[
+"half",
+7
+]
+],
+"O": 1,
+"e": 18,
+"mu": 2,
+"orbit": 18,
+"d0": 18,
+"rho": 2,
+"a2star": 41.62,
+"contradiction": false
+}
+}
+],
+"41": [
+{
+"p": 41,
+"s": 102,
+"e": 59,
+"nclean": 20,
+"d_hist": {
+"17": 20
+},
+"best": [
+20,
+17,
+37.53
+],
+"global_loads": [
+0,
+7
+],
+"R_half": [
+[
+1,
+false
+],
+[
+4,
+false
+],
+[
+5,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+4
+],
+[
+"half",
+5
+],
+[
+"full",
+6
+]
+],
+"O": 0,
+"e": 59,
+"mu": 3,
+"orbit": 20,
+"d0": 17,
+"rho": 2,
+"a2star": 37.53,
+"contradiction": false
+}
+},
+{
+"p": 41,
+"s": 102,
+"e": 59,
+"nclean": 20,
+"d_hist": {
+"17": 20
+},
+"best": [
+20,
+17,
+37.53
+],
+"global_loads": [
+0,
+7
+],
+"R_half": [
+[
+1,
+false
+],
+[
+4,
+false
+],
+[
+5,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+4
+],
+[
+"half",
+5
+],
+[
+"full",
+6
+]
+],
+"O": 0,
+"e": 59,
+"mu": 3,
+"orbit": 20,
+"d0": 17,
+"rho": 2,
+"a2star": 37.53,
+"contradiction": false
+}
+},
+{
+"p": 41,
+"s": 63,
+"e": 20,
+"nclean": 20,
+"d_hist": {
+"20": 20
+},
+"best": [
+20,
+20,
+51.25
+],
+"global_loads": [
+0,
+5
+],
+"R_half": [
+[
+1,
+false
+],
+[
+4,
+false
+],
+[
+9,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+4
+],
+[
+"half",
+9
+]
+],
+"O": 1,
+"e": 20,
+"mu": 3,
+"orbit": 20,
+"d0": 20,
+"rho": 4,
+"a2star": 51.25,
+"contradiction": false
+}
+},
+{
+"p": 41,
+"s": 63,
+"e": 20,
+"nclean": 20,
+"d_hist": {
+"20": 20
+},
+"best": [
+20,
+20,
+51.25
+],
+"global_loads": [
+0,
+5
+],
+"R_half": [
+[
+1,
+false
+],
+[
+4,
+false
+],
+[
+9,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+4
+],
+[
+"half",
+9
+]
+],
+"O": 1,
+"e": 20,
+"mu": 3,
+"orbit": 20,
+"d0": 20,
+"rho": 4,
+"a2star": 51.25,
+"contradiction": false
+}
+}
+],
+"43": [
+{
+"p": 43,
+"s": 108,
+"e": 63,
+"nclean": 21,
+"d_hist": {
+"18": 21
+},
+"best": [
+21,
+18,
+39.49
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+10,
+false
+],
+[
+15,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"full",
+8
+],
+[
+"half",
+10
+],
+[
+"half",
+15
+]
+],
+"O": 1,
+"e": 63,
+"mu": 1,
+"orbit": 21,
+"d0": 18,
+"rho": 2,
+"a2star": 39.49,
+"contradiction": false
+}
+},
+{
+"p": 43,
+"s": 108,
+"e": 63,
+"nclean": 21,
+"d_hist": {
+"18": 21
+},
+"best": [
+21,
+18,
+39.49
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+10,
+false
+],
+[
+15,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"full",
+8
+],
+[
+"half",
+10
+],
+[
+"half",
+15
+]
+],
+"O": 1,
+"e": 63,
+"mu": 1,
+"orbit": 21,
+"d0": 18,
+"rho": 2,
+"a2star": 39.49,
+"contradiction": false
+}
+},
+{
+"p": 43,
+"s": 86,
+"e": 41,
+"nclean": 21,
+"d_hist": {
+"23": 21
+},
+"best": [
+21,
+23,
+45.57
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+35,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"full",
+2
+],
+[
+"half",
+35
+]
+],
+"O": 0,
+"e": 41,
+"mu": 1,
+"orbit": 21,
+"d0": 23,
+"rho": 6,
+"a2star": 45.57,
+"contradiction": false
+}
+},
+{
+"p": 43,
+"s": 86,
+"e": 41,
+"nclean": 21,
+"d_hist": {
+"23": 21
+},
+"best": [
+21,
+23,
+45.57
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+35,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"full",
+2
+],
+[
+"half",
+35
+]
+],
+"O": 0,
+"e": 41,
+"mu": 1,
+"orbit": 21,
+"d0": 23,
+"rho": 6,
+"a2star": 45.57,
+"contradiction": false
+}
+}
+],
+"47": [
+{
+"p": 47,
+"s": 94,
+"e": 45,
+"nclean": 23,
+"d_hist": {
+"24": 23
+},
+"best": [
+23,
+24,
+46.12
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+2,
+false
+],
+[
+18,
+false
+],
+[
+21,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+2
+],
+[
+"half",
+18
+],
+[
+"half",
+21
+]
+],
+"O": 0,
+"e": 45,
+"mu": 1,
+"orbit": 23,
+"d0": 24,
+"rho": 4,
+"a2star": 46.12,
+"contradiction": false
+}
+},
+{
+"p": 47,
+"s": 94,
+"e": 45,
+"nclean": 23,
+"d_hist": {
+"24": 23
+},
+"best": [
+23,
+24,
+46.12
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+2,
+false
+],
+[
+18,
+false
+],
+[
+21,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+2
+],
+[
+"half",
+18
+],
+[
+"half",
+21
+]
+],
+"O": 0,
+"e": 45,
+"mu": 1,
+"orbit": 23,
+"d0": 24,
+"rho": 4,
+"a2star": 46.12,
+"contradiction": false
+}
+},
+{
+"p": 47,
+"s": 94,
+"e": 45,
+"nclean": 23,
+"d_hist": {
+"33": 23
+},
+"best": [
+23,
+33,
+55.0
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+3,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+3
+],
+[
+"full",
+22
+]
+],
+"O": 0,
+"e": 45,
+"mu": 1,
+"orbit": 23,
+"d0": 33,
+"rho": 8,
+"a2star": 55.0,
+"contradiction": false
+}
+},
+{
+"p": 47,
+"s": 94,
+"e": 45,
+"nclean": 23,
+"d_hist": {
+"33": 23
+},
+"best": [
+23,
+33,
+55.0
+],
+"global_loads": [
+0,
+6
+],
+"R_half": [
+[
+1,
+false
+],
+[
+3,
+false
+]
+],
+"family": "dihedral half-torus",
+"s3b_row": {
+"comb": [
+[
+"half",
+1
+],
+[
+"half",
+3
+],
+[
+"full",
+22
+]
+],
+"O": 0,
+"e": 45,
+"mu": 1,
+"orbit": 23,
+"d0": 33,
+"rho": 8,
+"a2star": 55.0,
+"contradiction": false
+}
+}
+]
+}

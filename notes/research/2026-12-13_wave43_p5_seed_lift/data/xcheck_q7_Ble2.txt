@@ -1,0 +1,2 @@
+7 4 Ble2 UNSAT 59.4s vars 1060 clauses 2568
+exit 0

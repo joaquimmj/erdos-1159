@@ -1,0 +1,14 @@
+# q=7 window=(10, 23)
+0 (0, 8, 0, 0) s=16 Vsum=0 UNSAT solve=2.0s drat=VERIFIED check=1.7s sha=d7fa19257a151f36
+1 (0, 0, 8, 0) s=17 Vsum=0 UNSAT solve=2.4s drat=VERIFIED check=2.0s sha=5cc76ccfb5402bf6
+0 (0, 1, 7, 0) s=23 Vsum=7/8 UNSAT solve=30.1s drat=VERIFIED check=27.9s sha=153f7d53d9905603
+0 (0, 7, 1, 0) s=17 Vsum=7/8 UNSAT solve=12.0s drat=VERIFIED check=12.3s sha=c61183f51680e8c2
+0 (1, 7, 0, 0) s=15 Vsum=7/8 UNSAT solve=1.8s drat=VERIFIED check=1.7s sha=c34f0cf41e6e501b
+1 (0, 0, 7, 1) s=18 Vsum=7/8 UNSAT solve=12.0s drat=VERIFIED check=12.5s sha=eff6fde1a1b39151
+1 (0, 1, 7, 0) s=16 Vsum=7/8 UNSAT solve=2.0s drat=VERIFIED check=1.9s sha=c298989f132bd0d5
+1 (0, 7, 1, 0) s=10 Vsum=7/8 UNSAT solve=0.0s drat=VERIFIED check=0.1s sha=81ad90678fa57100
+0 (0, 2, 6, 0) s=22 Vsum=3/2 UNSAT solve=54.4s drat=VERIFIED check=57.7s sha=f9ff9ea5661fe356
+0 (0, 6, 2, 0) s=18 Vsum=3/2 UNSAT solve=22.2s drat=VERIFIED check=23.3s sha=324d566179271b50
+0 (2, 6, 0, 0) s=14 Vsum=3/2 UNSAT solve=2.1s drat=VERIFIED check=1.8s sha=a06356c40e1f40c7
+0 (6, 2, 0, 0) s=10 Vsum=3/2 UNSAT solve=0.0s drat=VERIFIED check=0.1s sha=869890a720c0a2e9
+1 (0, 0, 2, 6) s=23 Vsum=3/2 UNSAT solve=59.1s drat=VERIFIED check=63.9s sha=d6a9ae9c9529eae6

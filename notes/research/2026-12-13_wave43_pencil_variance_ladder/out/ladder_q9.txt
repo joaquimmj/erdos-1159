@@ -1,0 +1,13 @@
+# q=9 window=(13, 28)
+0 (0, 10, 0, 0) s=20 Vsum=0 SAT solve=1.0s |S|=20 t=[39, 19, 9, 24] checked sha=49ec679cb99fac24
+1 (0, 0, 10, 0) s=21 Vsum=0 SAT solve=0.9s |S|=21 t=[39, 9, 19, 24] checked sha=05732976d3dfb08a
+0 (0, 9, 1, 0) s=21 Vsum=9/10 UNKNOWN 12s sha=faf07f8d19c56d67
+0 (1, 9, 0, 0) s=19 Vsum=9/10 SAT solve=0.6s |S|=19 t=[40, 27, 0, 24] checked sha=569164e59b5b3758
+1 (0, 0, 9, 1) s=22 Vsum=9/10 UNKNOWN 12s sha=5b8f201127ec11d0
+1 (0, 1, 9, 0) s=20 Vsum=9/10 SAT solve=1.2s |S|=20 t=[39, 19, 9, 24] checked sha=a56b7b293b23f190
+0 (0, 8, 2, 0) s=22 Vsum=8/5 SAT solve=1.3s |S|=22 t=[31, 24, 3, 33] checked sha=1e3bb890ad4922c3
+0 (2, 8, 0, 0) s=18 Vsum=8/5 SAT solve=0.3s |S|=18 t=[50, 9, 16, 16] checked sha=5c5ed4ac43ba5317
+1 (0, 0, 8, 2) s=23 Vsum=8/5 SAT solve=0.4s |S|=23 t=[31, 16, 9, 35] checked sha=9d59383731dbd59d
+1 (0, 2, 8, 0) s=19 Vsum=8/5 SAT solve=0.6s |S|=19 t=[48, 3, 24, 16] checked sha=6c2e069b95c69a13
+0 (1, 8, 1, 0) s=20 Vsum=2 UNKNOWN 12s sha=454d6f8f8e2ec0ac
+1 (0, 1, 8, 1) s=21 Vsum=2 UNKNOWN 12s sha=788b0466fb35753e

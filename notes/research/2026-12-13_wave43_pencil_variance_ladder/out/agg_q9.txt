@@ -1,0 +1,15 @@
+# q=9 window=(13, 28)
+0 (0, 10, 0, 0) s=20 Vsum=0 LP=feasible ILP=feasible(exact-checked)
+1 (0, 0, 10, 0) s=21 Vsum=0 LP=feasible ILP=feasible(exact-checked)
+0 (0, 9, 1, 0) s=21 Vsum=9/10 LP=feasible ILP=feasible(exact-checked)
+0 (1, 9, 0, 0) s=19 Vsum=9/10 LP=feasible ILP=feasible(exact-checked)
+1 (0, 0, 9, 1) s=22 Vsum=9/10 LP=feasible ILP=feasible(exact-checked)
+1 (0, 1, 9, 0) s=20 Vsum=9/10 LP=feasible ILP=feasible(exact-checked)
+0 (0, 2, 8, 0) s=28 Vsum=8/5 LP=infeasible ILP=-
+0 (0, 8, 2, 0) s=22 Vsum=8/5 LP=feasible ILP=feasible(exact-checked)
+0 (2, 8, 0, 0) s=18 Vsum=8/5 LP=feasible ILP=feasible(exact-checked)
+1 (0, 0, 8, 2) s=23 Vsum=8/5 LP=feasible ILP=feasible(exact-checked)
+1 (0, 2, 8, 0) s=19 Vsum=8/5 LP=feasible ILP=feasible(exact-checked)
+1 (0, 8, 2, 0) s=13 Vsum=8/5 LP=infeasible ILP=-
+0 (1, 8, 1, 0) s=20 Vsum=2 LP=feasible ILP=feasible(exact-checked)
+1 (0, 1, 8, 1) s=21 Vsum=2 LP=feasible ILP=feasible(exact-checked)

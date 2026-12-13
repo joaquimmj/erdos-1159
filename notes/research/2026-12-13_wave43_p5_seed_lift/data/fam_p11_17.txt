@@ -1,0 +1,280 @@
+11 x^2 const 0 mincap 11 |S| 33 hist 11:110
+11 x^2 const 1 mincap 11 |S| 33 hist 11:110
+11 x^2 chi 0 mincap 7 |S| 29 hist 7:10 8:20 9:20 10:40 11:10
+11 x^2 chi 1 mincap 6 |S| 28 hist 6:40 7:40 11:20
+11 x^3 const 0 mincap 7 |S| 29 hist 7:110
+11 x^3 const 1 mincap 7 |S| 29 hist 7:110
+11 x^3 chi 0 mincap 6 |S| 28 hist 6:5 7:50 8:45
+11 x^3 chi 1 mincap 7 |S| 29 hist 7:20 8:80
+11 x^4 const 0 mincap 7 |S| 29 hist 7:110
+11 x^4 const 1 mincap 7 |S| 29 hist 7:110
+11 x^4 chi 0 mincap 7 |S| 28 hist 7:20 8:30 9:30 10:20
+11 x^4 chi 1 mincap 7 |S| 29 hist 7:20 8:40 9:40
+11 x^5 const 0 mincap 6 |S| 23 hist 6:66 7:22 11:22
+11 x^5 const 1 mincap 6 |S| 28 hist 6:66 7:22 11:22
+11 x^5 chi 0 mincap 6 |S| 28 hist 6:48 7:24 11:27 12:1
+11 x^5 chi 1 mincap 6 |S| 28 hist 6:36 7:28 11:36
+11 x^6 const 0 mincap 7 |S| 29 hist 7:55 8:55
+11 x^6 const 1 mincap 7 |S| 29 hist 7:110
+11 x^6 chi 0 mincap 7 |S| 29 hist 7:5 8:95
+11 x^6 chi 1 mincap 7 |S| 29 hist 7:20 8:80
+11 D5(1) const 0 mincap 6 |S| 28 hist 6:44 7:22 8:44
+11 D5(1) const 1 mincap 6 |S| 28 hist 6:44 7:66
+11 D5(1) chi 0 mincap 5 |S| 27 hist 5:2 6:12 7:40 8:36 9:8 10:2
+11 D5(1) chi 1 mincap 6 |S| 28 hist 6:8 7:44 8:32 9:8 10:8
+11 D5(nu) const 0 mincap 5 |S| 27 hist 5:22 7:66 8:22
+11 D5(nu) const 1 mincap 5 |S| 27 hist 5:22 6:22 7:66
+11 D5(nu) chi 0 mincap 5 |S| 27 hist 5:2 6:7 7:34 8:51 9:6
+11 D5(nu) chi 1 mincap 5 |S| 27 hist 5:4 6:4 7:44 8:40 9:8
+11 x^-1 const 0 mincap 8 |S| 30 hist 8:110
+11 x^-1 const 1 mincap 7 |S| 29 hist 7:110
+11 x^-1 chi 0 mincap 6 |S| 28 hist 6:5 7:15 8:60 9:20
+11 x^-1 chi 1 mincap 7 |S| 29 hist 7:100
+11 x^((p+1)/2) const 0 mincap 7 |S| 29 hist 7:55 8:55
+11 x^((p+1)/2) const 1 mincap 7 |S| 29 hist 7:110
+11 x^((p+1)/2) chi 0 mincap 7 |S| 29 hist 7:5 8:95
+11 x^((p+1)/2) chi 1 mincap 7 |S| 29 hist 7:20 8:80
+11 x^((p+3)/2) const 0 mincap 7 |S| 29 hist 7:110
+11 x^((p+3)/2) const 1 mincap 7 |S| 29 hist 7:110
+11 x^((p+3)/2) chi 0 mincap 7 |S| 29 hist 7:50 8:40 9:10
+11 x^((p+3)/2) chi 1 mincap 7 |S| 29 hist 7:20 8:80
+11 x^((p-1)/2+3) const 0 mincap 7 |S| 29 hist 7:110
+11 x^((p-1)/2+3) const 1 mincap 7 |S| 29 hist 7:110
+11 x^((p-1)/2+3) chi 0 mincap 7 |S| 29 hist 7:30 8:30 9:40
+11 x^((p-1)/2+3) chi 1 mincap 7 |S| 29 hist 7:20 8:80
+11 rand0 const 0 mincap 7 |S| 28 hist 7:44 8:55 10:11
+11 rand0 const 1 mincap 7 |S| 28 hist 7:22 8:66 9:22
+11 rand0 chi 0 mincap 6 |S| 28 hist 6:5 7:44 8:34 9:16 10:1
+11 rand0 chi 1 mincap 7 |S| 28 hist 7:28 8:56 9:16
+11 rand1 const 0 mincap 6 |S| 28 hist 6:22 7:88
+11 rand1 const 1 mincap 6 |S| 28 hist 6:22 7:88
+11 rand1 chi 0 mincap 6 |S| 28 hist 6:4 7:66 8:22 9:8
+11 rand1 chi 1 mincap 6 |S| 28 hist 6:12 7:40 8:40 9:8
+11 rand2 const 0 mincap 7 |S| 29 hist 7:55 8:55
+11 rand2 const 1 mincap 6 |S| 28 hist 6:22 7:44 8:44
+11 rand2 chi 0 mincap 6 |S| 28 hist 6:3 7:47 8:39 9:10 10:1
+11 rand2 chi 1 mincap 6 |S| 28 hist 6:20 7:20 8:52 9:4 10:4
+13 x^2 const 0 mincap 13 |S| 39 hist 13:156
+13 x^2 const 1 mincap 13 |S| 39 hist 13:156
+13 x^2 chi 0 mincap 9 |S| 35 hist 9:9 11:105 13:30
+13 x^2 chi 1 mincap 9 |S| 35 hist 9:96 11:24 13:24
+13 x^2 omega3 0 mincap 9 |S| 35 hist 9:36 11:78 13:18
+13 x^2 omega3 1 mincap 6 |S| 31 hist 6:6 7:12 8:6 9:96 13:12
+13 x^2 omega4 0 mincap 10 |S| 36 hist 10:12 11:60 12:36 13:12
+13 x^2 omega4 1 mincap 9 |S| 35 hist 9:84 11:24 13:12
+13 x^2 omega6 0 mincap 11 |S| 37 hist 11:36 12:6 13:53 14:1
+13 x^2 omega6 1 mincap 11 |S| 37 hist 11:36 13:60
+13 x^3 const 0 mincap 7 |S| 33 hist 7:104 8:52
+13 x^3 const 1 mincap 7 |S| 33 hist 7:156
+13 x^3 chi 0 mincap 7 |S| 33 hist 7:64 8:20 10:60
+13 x^3 chi 1 mincap 6 |S| 30 hist 6:4 7:88 8:8 10:40 13:4
+13 x^3 omega3 0 mincap 7 |S| 33 hist 7:8 8:4 9:48 10:36 11:36
+13 x^3 omega3 1 mincap 7 |S| 33 hist 7:60 8:12 9:60
+13 x^3 omega4 0 mincap 7 |S| 33 hist 7:53 8:8 10:48 13:10 14:1
+13 x^3 omega4 1 mincap 6 |S| 30 hist 6:2 7:40 8:8 10:52 13:18
+13 x^3 omega6 0 mincap 7 |S| 33 hist 7:8 8:4 9:12 10:60 11:12
+13 x^3 omega6 1 mincap 7 |S| 33 hist 7:36 8:24 9:24 10:12
+13 x^4 const 0 mincap 6 |S| 31 hist 6:39 9:117
+13 x^4 const 1 mincap 9 |S| 35 hist 9:156
+13 x^4 chi 0 mincap 6 |S| 31 hist 6:3 7:60 8:6 9:75
+13 x^4 chi 1 mincap 7 |S| 33 hist 7:24 9:96 11:24
+13 x^4 omega3 0 mincap 5 |S| 27 hist 5:2 6:9 7:7 8:2 9:100 13:11 14:1
+13 x^4 omega3 1 mincap 6 |S| 31 hist 6:2 9:98 13:32
+13 x^4 omega4 0 mincap 6 |S| 31 hist 6:3 8:24 9:45 10:24 11:24
+13 x^4 omega4 1 mincap 9 |S| 35 hist 9:48 10:48 11:24
+13 x^4 omega6 0 mincap 6 |S| 31 hist 6:3 7:12 8:6 9:45 11:30
+13 x^4 omega6 1 mincap 7 |S| 33 hist 7:12 8:12 9:36 11:36
+13 x^5 const 0 mincap 9 |S| 35 hist 9:156
+13 x^5 const 1 mincap 9 |S| 35 hist 9:156
+13 x^5 chi 0 mincap 8 |S| 34 hist 8:48 9:60 10:36
+13 x^5 chi 1 mincap 8 |S| 34 hist 8:72 9:48 10:24
+13 x^5 omega3 0 mincap 8 |S| 34 hist 8:24 9:60 10:36 11:12
+13 x^5 omega3 1 mincap 7 |S| 33 hist 7:36 8:72 9:24
+13 x^5 omega4 0 mincap 7 |S| 33 hist 7:12 8:24 9:60 10:18 11:6
+13 x^5 omega4 1 mincap 9 |S| 35 hist 9:48 10:48 11:24
+13 x^5 omega6 0 mincap 8 |S| 34 hist 8:12 9:60 11:24
+13 x^5 omega6 1 mincap 7 |S| 33 hist 7:4 8:56 9:12 10:24
+13 x^6 const 0 mincap 7 |S| 33 hist 7:52 8:52 13:52
+13 x^6 const 1 mincap 7 |S| 27 hist 7:78 8:26 13:52
+13 x^6 chi 0 mincap 7 |S| 33 hist 7:60 8:46 13:37 14:1
+13 x^6 chi 1 mincap 7 |S| 27 hist 7:60 8:28 13:56
+13 x^6 omega3 0 mincap 7 |S| 33 hist 7:16 8:4 9:78 11:30 13:4
+13 x^6 omega3 1 mincap 6 |S| 31 hist 6:6 7:30 8:8 9:66 12:6 13:16
+13 x^6 omega4 0 mincap 7 |S| 33 hist 7:36 8:12 10:68 13:4
+13 x^6 omega4 1 mincap 7 |S| 33 hist 7:22 8:18 10:72 13:8
+13 x^6 omega6 0 mincap 7 |S| 33 hist 7:4 8:4 9:51 10:6 11:27 13:4
+13 x^6 omega6 1 mincap 7 |S| 27 hist 7:6 8:2 9:60 11:24 13:4
+13 D5(1) const 0 mincap 7 |S| 33 hist 7:52 8:78 10:26
+13 D5(1) const 1 mincap 6 |S| 32 hist 6:26 7:78 8:26 10:26
+13 D5(1) chi 0 mincap 7 |S| 33 hist 7:8 8:68 9:46 10:22
+13 D5(1) chi 1 mincap 6 |S| 32 hist 6:4 7:36 8:48 9:36 10:12 11:8
+13 D5(1) omega3 0 mincap 7 |S| 32 hist 7:12 8:56 9:38 10:26
+13 D5(1) omega3 1 mincap 6 |S| 32 hist 6:2 7:26 8:38 9:34 10:20 11:12
+13 D5(1) omega4 0 mincap 6 |S| 32 hist 6:1 7:16 8:49 9:48 10:6
+13 D5(1) omega4 1 mincap 6 |S| 32 hist 6:2 7:8 8:48 9:34 10:24 11:4
+13 D5(1) omega6 0 mincap 7 |S| 33 hist 7:16 8:28 9:36 10:16
+13 D5(1) omega6 1 mincap 6 |S| 32 hist 6:2 7:16 8:36 9:24 10:18
+13 D5(nu) const 0 mincap 8 |S| 34 hist 8:78 9:78
+13 D5(nu) const 1 mincap 7 |S| 33 hist 7:26 8:26 9:104
+13 D5(nu) chi 0 mincap 7 |S| 33 hist 7:2 8:24 9:50 10:44 11:24
+13 D5(nu) chi 1 mincap 7 |S| 33 hist 7:24 8:32 9:76 10:12
+13 D5(nu) omega3 0 mincap 7 |S| 33 hist 7:4 8:22 9:40 10:52 11:14
+13 D5(nu) omega3 1 mincap 6 |S| 32 hist 6:2 7:20 8:40 9:48 10:18 11:4
+13 D5(nu) omega4 0 mincap 6 |S| 32 hist 6:1 7:6 8:31 9:46 10:31 11:5
+13 D5(nu) omega4 1 mincap 7 |S| 33 hist 7:12 8:22 9:66 10:20
+13 D5(nu) omega6 0 mincap 8 |S| 34 hist 8:20 9:28 10:40 11:8
+13 D5(nu) omega6 1 mincap 6 |S| 32 hist 6:2 7:18 8:28 9:32 10:14 12:2
+13 x^-1 const 0 mincap 11 |S| 37 hist 11:156
+13 x^-1 const 1 mincap 11 |S| 37 hist 11:156
+13 x^-1 chi 0 mincap 9 |S| 35 hist 9:84 10:48 11:12
+13 x^-1 chi 1 mincap 7 |S| 33 hist 7:12 8:96 9:12 11:24
+13 x^-1 omega3 0 mincap 9 |S| 35 hist 9:24 10:60 11:48
+13 x^-1 omega3 1 mincap 7 |S| 33 hist 7:36 8:60 9:12 10:12 11:12
+13 x^-1 omega4 0 mincap 8 |S| 34 hist 8:3 9:12 10:57 11:48
+13 x^-1 omega4 1 mincap 7 |S| 33 hist 7:6 9:30 10:48 11:36
+13 x^-1 omega6 0 mincap 9 |S| 35 hist 9:24 10:24 11:40 12:8
+13 x^-1 omega6 1 mincap 6 |S| 32 hist 6:4 7:4 8:60 9:16 11:12
+13 x^((p+1)/2) const 0 mincap 9 |S| 34 hist 9:156
+13 x^((p+1)/2) const 1 mincap 8 |S| 34 hist 8:156
+13 x^((p+1)/2) chi 0 mincap 9 |S| 31 hist 9:144
+13 x^((p+1)/2) chi 1 mincap 8 |S| 34 hist 8:96 9:48
+13 x^((p+1)/2) omega3 0 mincap 8 |S| 29 hist 8:44 9:72 10:12 11:4
+13 x^((p+1)/2) omega3 1 mincap 7 |S| 33 hist 7:12 8:72 9:24 10:20 13:4
+13 x^((p+1)/2) omega4 0 mincap 8 |S| 32 hist 8:33 9:72 10:15
+13 x^((p+1)/2) omega4 1 mincap 8 |S| 30 hist 8:96 9:24
+13 x^((p+1)/2) omega6 0 mincap 8 |S| 34 hist 8:36 9:60
+13 x^((p+1)/2) omega6 1 mincap 6 |S| 32 hist 6:12 7:36 8:24 10:24
+13 x^((p+3)/2) const 0 mincap 9 |S| 35 hist 9:78 13:78
+13 x^((p+3)/2) const 1 mincap 9 |S| 35 hist 9:78 13:78
+13 x^((p+3)/2) chi 0 mincap 7 |S| 33 hist 7:6 8:6 9:48 11:60 13:24
+13 x^((p+3)/2) chi 1 mincap 7 |S| 33 hist 7:24 9:60 11:48 13:12
+13 x^((p+3)/2) omega3 0 mincap 5 |S| 31 hist 5:3 6:6 9:102 10:6 13:15
+13 x^((p+3)/2) omega3 1 mincap 7 |S| 31 hist 7:6 9:102 10:6 13:18
+13 x^((p+3)/2) omega4 0 mincap 9 |S| 35 hist 9:6 10:36 11:48 12:24 13:6
+13 x^((p+3)/2) omega4 1 mincap 9 |S| 35 hist 9:42 10:48 11:24 13:6
+13 x^((p+3)/2) omega6 0 mincap 7 |S| 33 hist 7:2 9:44 11:42 13:8
+13 x^((p+3)/2) omega6 1 mincap 7 |S| 33 hist 7:12 9:54 10:2 11:12 13:16
+13 x^((p-1)/2+3) const 0 mincap 7 |S| 33 hist 7:104 8:52
+13 x^((p-1)/2+3) const 1 mincap 7 |S| 33 hist 7:52 8:52 10:52
+13 x^((p-1)/2+3) chi 0 mincap 7 |S| 33 hist 7:64 8:12 10:68
+13 x^((p-1)/2+3) chi 1 mincap 7 |S| 33 hist 7:88 8:8 10:40 13:8
+13 x^((p-1)/2+3) omega3 0 mincap 7 |S| 33 hist 7:8 8:4 9:24 10:48 11:48
+13 x^((p-1)/2+3) omega3 1 mincap 7 |S| 33 hist 7:40 8:52 9:36 10:4
+13 x^((p-1)/2+3) omega4 0 mincap 7 |S| 33 hist 7:56 8:12 10:50 13:2
+13 x^((p-1)/2+3) omega4 1 mincap 7 |S| 33 hist 7:24 8:44 10:48 13:4
+13 x^((p-1)/2+3) omega6 0 mincap 7 |S| 33 hist 7:8 8:28 9:24 10:12 11:12 12:12
+13 x^((p-1)/2+3) omega6 1 mincap 6 |S| 32 hist 6:12 7:16 8:28 10:40
+13 rand0 const 0 mincap 7 |S| 33 hist 7:52 8:39 9:65
+13 rand0 const 1 mincap 7 |S| 33 hist 7:52 8:52 9:52
+13 rand0 chi 0 mincap 7 |S| 33 hist 7:15 8:40 9:52 10:30 11:5 12:2
+13 rand0 chi 1 mincap 7 |S| 33 hist 7:12 8:20 9:44 10:52 11:16
+13 rand0 omega3 0 mincap 7 |S| 33 hist 7:7 8:36 9:41 10:31 11:16 12:1
+13 rand0 omega3 1 mincap 7 |S| 33 hist 7:6 8:12 9:36 10:42 11:30 12:6
+13 rand0 omega4 0 mincap 7 |S| 33 hist 7:9 8:20 9:44 10:36 11:11
+13 rand0 omega4 1 mincap 7 |S| 33 hist 7:4 8:16 9:30 10:42 11:24 12:4
+13 rand0 omega6 0 mincap 7 |S| 33 hist 7:7 8:15 9:40 10:22 11:10 12:2
+13 rand0 omega6 1 mincap 7 |S| 33 hist 7:6 8:10 9:18 10:42 11:18 12:2
+13 rand1 const 0 mincap 8 |S| 34 hist 8:26 9:52 10:65 11:13
+13 rand1 const 1 mincap 8 |S| 34 hist 8:52 9:26 10:52 11:26
+13 rand1 chi 0 mincap 7 |S| 33 hist 7:4 8:20 9:38 10:50 11:28 12:4
+13 rand1 chi 1 mincap 8 |S| 34 hist 8:24 9:24 10:52 11:44
+13 rand1 omega3 0 mincap 7 |S| 33 hist 7:4 8:16 9:43 10:43 11:22 12:4
+13 rand1 omega3 1 mincap 8 |S| 34 hist 8:14 9:32 10:48 11:30 12:8
+13 rand1 omega4 0 mincap 7 |S| 33 hist 7:1 8:14 9:30 10:45 11:26 12:4
+13 rand1 omega4 1 mincap 7 |S| 33 hist 7:6 8:10 9:24 10:48 11:30 12:2
+13 rand1 omega6 0 mincap 8 |S| 34 hist 8:6 9:26 10:37 11:24 12:3
+13 rand1 omega6 1 mincap 8 |S| 34 hist 8:6 9:22 10:40 11:16 12:12
+13 rand2 const 0 mincap 7 |S| 33 hist 7:13 8:26 9:13 10:52 11:52
+13 rand2 const 1 mincap 8 |S| 34 hist 8:26 9:52 10:52 11:26
+13 rand2 chi 0 mincap 7 |S| 33 hist 7:5 8:16 9:38 10:49 11:35 12:1
+13 rand2 chi 1 mincap 8 |S| 34 hist 8:20 9:40 10:48 11:28 12:8
+13 rand2 omega3 0 mincap 7 |S| 33 hist 7:2 8:16 9:27 10:45 11:37 12:5
+13 rand2 omega3 1 mincap 8 |S| 34 hist 8:14 9:40 10:40 11:28 12:10
+13 rand2 omega4 0 mincap 7 |S| 33 hist 7:3 8:9 9:30 10:44 11:29 12:5
+13 rand2 omega4 1 mincap 8 |S| 34 hist 8:16 9:30 10:48 11:20 12:6
+13 rand2 omega6 0 mincap 7 |S| 33 hist 7:3 8:8 9:21 10:37 11:25 12:2
+13 rand2 omega6 1 mincap 7 |S| 33 hist 7:4 8:16 9:26 10:32 11:14 12:4
+17 x^2 const 0 mincap 17 |S| 51 hist 17:272
+17 x^2 const 1 mincap 17 |S| 51 hist 17:272
+17 x^2 chi 0 mincap 13 |S| 47 hist 13:8 15:88 17:160
+17 x^2 chi 1 mincap 9 |S| 43 hist 9:16 13:144 17:96
+17 x^2 omega4 0 mincap 15 |S| 49 hist 15:136 17:88
+17 x^2 omega4 1 mincap 9 |S| 43 hist 9:16 13:136 17:72
+17 x^3 const 0 mincap 11 |S| 45 hist 11:272
+17 x^3 const 1 mincap 12 |S| 46 hist 12:272
+17 x^3 chi 0 mincap 11 |S| 45 hist 11:16 13:32 14:128 15:80
+17 x^3 chi 1 mincap 11 |S| 45 hist 11:32 12:96 13:32 14:96
+17 x^3 omega4 0 mincap 11 |S| 45 hist 11:16 13:32 14:160 15:16
+17 x^3 omega4 1 mincap 10 |S| 44 hist 10:16 12:48 13:80 14:48 15:32
+17 x^4 const 0 mincap 13 |S| 47 hist 13:204 17:68
+17 x^4 const 1 mincap 9 |S| 43 hist 9:204 17:68
+17 x^4 chi 0 mincap 9 |S| 43 hist 9:28 10:8 13:180 17:40
+17 x^4 chi 1 mincap 9 |S| 43 hist 9:140 17:116
+17 x^4 omega4 0 mincap 9 |S| 43 hist 9:24 13:138 17:61 18:1
+17 x^4 omega4 1 mincap 9 |S| 43 hist 9:42 13:120 17:62
+17 x^5 const 0 mincap 12 |S| 46 hist 12:272
+17 x^5 const 1 mincap 12 |S| 46 hist 12:272
+17 x^5 chi 0 mincap 12 |S| 46 hist 12:48 13:64 14:112 15:32
+17 x^5 chi 1 mincap 10 |S| 44 hist 10:32 11:96 12:64 13:32 14:32
+17 x^5 omega4 0 mincap 12 |S| 46 hist 12:80 13:32 14:112
+17 x^5 omega4 1 mincap 8 |S| 42 hist 8:16 10:32 11:80 12:48 13:16 14:16 15:16
+17 x^6 const 0 mincap 11 |S| 45 hist 11:136 13:136
+17 x^6 const 1 mincap 9 |S| 43 hist 9:136 13:136
+17 x^6 chi 0 mincap 11 |S| 45 hist 11:32 13:56 15:136 17:32
+17 x^6 chi 1 mincap 9 |S| 43 hist 9:32 13:176 17:48
+17 x^6 omega4 0 mincap 11 |S| 45 hist 11:32 13:64 15:112 17:16
+17 x^6 omega4 1 mincap 9 |S| 43 hist 9:48 13:136 17:40
+17 D5(1) const 0 mincap 8 |S| 42 hist 8:34 10:68 11:68 12:102
+17 D5(1) const 1 mincap 10 |S| 44 hist 10:68 11:136 12:68
+17 D5(1) chi 0 mincap 8 |S| 42 hist 8:2 10:4 11:10 12:48 13:104 14:58 15:30
+17 D5(1) chi 1 mincap 9 |S| 43 hist 9:4 10:32 11:36 12:100 13:60 14:16 15:8
+17 D5(1) omega4 0 mincap 8 |S| 42 hist 8:2 10:6 11:10 12:26 13:54 14:78 15:48
+17 D5(1) omega4 1 mincap 10 |S| 44 hist 10:12 11:36 12:72 13:48 14:44 15:12
+17 D5(nu) const 0 mincap 9 |S| 43 hist 9:34 10:34 11:68 12:34 13:68 14:34
+17 D5(nu) const 1 mincap 10 |S| 44 hist 10:34 11:68 12:68 13:102
+17 D5(nu) chi 0 mincap 9 |S| 43 hist 9:4 10:2 11:8 12:24 13:80 14:98 15:40
+17 D5(nu) chi 1 mincap 10 |S| 44 hist 10:20 11:36 12:88 13:56 14:48 15:8
+17 D5(nu) omega4 0 mincap 9 |S| 43 hist 9:2 10:2 11:6 12:22 13:42 14:96 15:54
+17 D5(nu) omega4 1 mincap 10 |S| 44 hist 10:8 11:32 12:68 13:80 14:22 15:14
+17 x^-1 const 0 mincap 16 |S| 50 hist 16:272
+17 x^-1 const 1 mincap 15 |S| 49 hist 15:272
+17 x^-1 chi 0 mincap 13 |S| 47 hist 13:48 14:32 15:160 16:16
+17 x^-1 chi 1 mincap 11 |S| 45 hist 11:96 12:128 15:32
+17 x^-1 omega4 0 mincap 14 |S| 48 hist 14:16 15:192 16:16
+17 x^-1 omega4 1 mincap 11 |S| 45 hist 11:32 12:80 13:80 14:16 15:16
+17 x^((p+1)/2) const 0 mincap 11 |S| 44 hist 11:272
+17 x^((p+1)/2) const 1 mincap 10 |S| 44 hist 10:272
+17 x^((p+1)/2) chi 0 mincap 11 |S| 44 hist 11:256
+17 x^((p+1)/2) chi 1 mincap 10 |S| 44 hist 10:160 11:96
+17 x^((p+1)/2) omega4 0 mincap 10 |S| 44 hist 10:64 11:128 12:32
+17 x^((p+1)/2) omega4 1 mincap 9 |S| 43 hist 9:48 10:16 11:80 12:64 13:16
+17 x^((p+3)/2) const 0 mincap 13 |S| 47 hist 13:136 17:136
+17 x^((p+3)/2) const 1 mincap 13 |S| 47 hist 13:136 17:136
+17 x^((p+3)/2) chi 0 mincap 13 |S| 47 hist 13:40 15:160 17:56
+17 x^((p+3)/2) chi 1 mincap 9 |S| 43 hist 9:16 13:144 17:96
+17 x^((p+3)/2) omega4 0 mincap 13 |S| 47 hist 13:64 15:128 17:32
+17 x^((p+3)/2) omega4 1 mincap 9 |S| 43 hist 9:40 13:144 17:40
+17 x^((p-1)/2+3) const 0 mincap 11 |S| 45 hist 11:272
+17 x^((p-1)/2+3) const 1 mincap 12 |S| 46 hist 12:272
+17 x^((p-1)/2+3) chi 0 mincap 11 |S| 45 hist 11:16 13:48 14:96 15:96
+17 x^((p-1)/2+3) chi 1 mincap 12 |S| 46 hist 12:96 13:96 14:64
+17 x^((p-1)/2+3) omega4 0 mincap 11 |S| 45 hist 11:16 12:16 13:32 14:48 15:112
+17 x^((p-1)/2+3) omega4 1 mincap 10 |S| 44 hist 10:16 11:16 12:32 13:80 14:48 15:32
+17 rand0 const 0 mincap 13 |S| 47 hist 13:68 14:119 15:68 16:17
+17 rand0 const 1 mincap 13 |S| 47 hist 13:68 14:102 15:68 16:34
+17 rand0 chi 0 mincap 11 |S| 45 hist 11:1 12:10 13:39 14:87 15:89 16:30
+17 rand0 chi 1 mincap 11 |S| 45 hist 11:4 12:12 13:28 14:92 15:96 16:24
+17 rand0 omega4 0 mincap 12 |S| 46 hist 12:4 13:17 14:71 15:86 16:45 17:1
+17 rand0 omega4 1 mincap 12 |S| 46 hist 12:4 13:14 14:74 15:96 16:36
+17 rand1 const 0 mincap 13 |S| 47 hist 13:102 14:68 15:68 16:34
+17 rand1 const 1 mincap 13 |S| 47 hist 13:136 15:102 17:34
+17 rand1 chi 0 mincap 12 |S| 46 hist 12:3 13:33 14:68 15:110 16:42
+17 rand1 chi 1 mincap 12 |S| 46 hist 12:4 13:36 14:60 15:128 16:24 17:4
+17 rand1 omega4 0 mincap 11 |S| 45 hist 11:1 12:9 13:29 14:64 15:85 16:36
+17 rand1 omega4 1 mincap 11 |S| 45 hist 11:2 12:4 13:34 14:66 15:92 16:24 17:2
+17 rand2 const 0 mincap 12 |S| 46 hist 12:34 14:85 15:136 16:17
+17 rand2 const 1 mincap 12 |S| 46 hist 12:68 14:136 15:34 16:34
+17 rand2 chi 0 mincap 11 |S| 45 hist 11:1 12:6 13:27 14:66 15:111 16:45
+17 rand2 chi 1 mincap 12 |S| 46 hist 12:8 13:8 14:76 15:120 16:44
+17 rand2 omega4 0 mincap 11 |S| 45 hist 11:1 12:7 13:18 14:65 15:94 16:39
+17 rand2 omega4 1 mincap 11 |S| 45 hist 11:2 12:8 13:20 14:84 15:70 16:40

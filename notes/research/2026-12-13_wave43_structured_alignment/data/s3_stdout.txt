@@ -1,0 +1,17 @@
+29 0 clean: 3 best viol: 0 A2* bites for e in [1, 19] d0 up to 0
+31 0 clean: 3 best viol: 0 A2* bites for e in [1, 20] d0 up to 0
+37 0 clean: 0 best viol: 2 A2* bites for e in [1, 25] d0 up to 1
+41 0 clean: 0 best viol: 2 A2* bites for e in [1, 28] d0 up to 1
+43 1 clean: 0 best viol: 2 A2* bites for e in [1, 29] d0 up to 1
+47 1 clean: 0 best viol: 2 A2* bites for e in [1, 32] d0 up to 1
+53 1 clean: 0 best viol: 2 A2* bites for e in [1, 37] d0 up to 1
+59 2 clean: 0 best viol: 4 A2* bites for e in [1, 41] d0 up to 1
+61 3 clean: 0 best viol: 5 A2* bites for e in [1, 43] d0 up to 1
+67 3 clean: 0 best viol: 6 A2* bites for e in [1, 47] d0 up to 1
+71 4 clean: 0 best viol: 6 A2* bites for e in [1, 50] d0 up to 2
+73 5 clean: 0 best viol: 6 A2* bites for e in [1, 52] d0 up to 2
+79 7 clean: 0 best viol: 8 A2* bites for e in [1, 56] d0 up to 2
+83 8 clean: 0 best viol: 10 A2* bites for e in [1, 59] d0 up to 2
+89 11 clean: 0 best viol: 9 A2* bites for e in [1, 64] d0 up to 2
+97 13 clean: 0 best viol: 11 A2* bites for e in [1, 70] d0 up to 2
+101 16 clean: 0 best viol: 10 A2* bites for e in [1, 73] d0 up to 3

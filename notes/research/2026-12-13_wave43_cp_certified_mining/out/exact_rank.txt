@@ -1,0 +1,23 @@
+largest K with an integer r  (=> CG rank >= K+1);  floor((C-1)/2) shown for comparison
+C\q     5     7     8     9    11    13    17    27    49   101   307  1009 10007
+  3     1     1     1     1     1     1     1     1     1     1     1     1     1   | 1
+  4     2     2     1     2     1     1     1     1     1     1     1     1     1   | 1
+  5     4     2     3     2     2     2     2     2     2     2     2     2     2   | 2
+  6     4     4     3     3     3     3     3     2     2     2     2     2     2   | 2
+  7     4     6     5     4     4     3     3     3     3     3     3     3     3   | 3
+  8     4     6     7     6     4     5     4     4     3     3     3     3     3   | 3
+q=5 C=3: r valid for K=1: [3]; k = N/r in [10.33, 10.33]
+q=7 C=3: r valid for K=1: [4]; k = N/r in [14.25, 14.25]
+q=9 C=3: r valid for K=1: [5]; k = N/r in [18.20, 18.20]
+q=27 C=3: r valid for K=1: [14]; k = N/r in [54.07, 54.07]
+q=13 C=4: r valid for K=1: [5, 6, 7]; k = N/r in [26.14, 36.60]
+q=27 C=4: r valid for K=1: [9, 10, 11, 12, 13, 14]; k = N/r in [54.07, 84.11]
+q=101 C=4: r valid for K=1: [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]; k = N/r in [202.02, 303.03]
+q=101 C=5: r valid for K=1: [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]; k = N/r in [202.02, 396.27]
+PG(2,5) C=3 K=1 r=3: (1/3)*1 in P^(1) [k=10.333]; exact random step tests: failures=0, cases={'raise': 41, 'integral': 70, 'lowerT': 89}
+PG(2,7) C=3 K=1 r=4: (1/4)*1 in P^(1) [k=14.250]; exact random step tests: failures=0, cases={'lowerT': 104, 'integral': 36, 'raise': 60}
+PG(2,9) C=3 K=1 r=5: (1/5)*1 in P^(1) [k=18.200]; exact random step tests: failures=0, cases={'raise': 70, 'lowerT': 91, 'integral': 39}
+PG(2,27) C=3 K=1 r=14: (1/14)*1 in P^(1) [k=54.071]; exact random step tests: failures=0, cases={'lowerT': 16, 'integral': 3, 'raise': 11}
+PG(2,7) C=5 K=2 r=2: (1/2)*1 in P^(2) [k=28.500]; exact random step tests: failures=0, cases={'integral': 92, 'lowerT': 65, 'raise': 42, 'lowerA': 1}
+PG(2,9) C=5 K=2 r=3: (1/3)*1 in P^(2) [k=30.333]; exact random step tests: failures=0, cases={'lowerT': 81, 'integral': 62, 'raise': 56, 'lowerA': 1}
+PG(2,13) C=4 K=1 r=5: (1/5)*1 in P^(1) [k=36.600]; exact random step tests: failures=0, cases={'raise': 73, 'lowerT': 93, 'integral': 34}
