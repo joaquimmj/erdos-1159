@@ -1,0 +1,93 @@
+# p C |T| curve k_max | Prop O set S' | minimal subset | Prop O + greedy pruning
+  11 4    21 fermat k_max=   4 (0.364 p) | S': loads 1..6, ess E =    7 (tangents per ess. point: max 4) | minimal: |S|=24 ess E =    7 (0.636 p) | +greedy: ess E = 7 (0.636 p)  klein_q11_repo.txt
+  13 5    21 cusp   k_max=   6 (0.462 p) | S': loads 1..7, ess E =    8 (tangents per ess. point: max 3) | minimal: |S|=26 ess E =    8 (0.615 p)  PG2_13_cap5_s21_1.txt
+  13 5    45 cusp   k_max=   2 (0.154 p) | S': loads 1..8, ess E =    2 (tangents per ess. point: max 1) | minimal: |S|=33 ess E =    7 (0.538 p)  PG2_13_cap5_s45_1.txt
+  17 5    33 fermat k_max=   8 (0.471 p) | S': loads 1..7, ess E =   11 (tangents per ess. point: max 2) | minimal: |S|=40 ess E =   12 (0.706 p) | +greedy: ess E = 17 (1.000 p)  PG2_17_cap5_s33_1.txt
+  17 5    53 fermat k_max=   3 (0.176 p) | S': loads 1..8, ess E =    6 (tangents per ess. point: max 1) | minimal: |S|=46 ess E =   12 (0.706 p) | +greedy: ess E = 18 (1.059 p)  PG2_17_cap5_s53_1.txt
+  19 6    31 cusp   k_max=  10 (0.526 p) | S': loads 1..8, ess E =   14 (tangents per ess. point: max 6) | minimal: |S|=40 ess E =   14 (0.737 p)  icosa31_p19.txt
+  19 7    84 cusp   k_max=   0 (0.000 p) | S': loads 2..10, ess E =    0 (tangents per ess. point: max 0) | minimal: |S|=50 ess E =   10 (0.526 p)  hesse_p19_C7.txt
+  23 6    48 fermat k_max=  10 (0.435 p) | S': loads 1..8, ess E =   13 (tangents per ess. point: max 5) | minimal: |S|=58 ess E =   18 (0.783 p) | +greedy: ess E = 17 (0.739 p)  p23_C6_s48.txt
+  23 5    69 fermat k_max=   4 (0.174 p) | S': loads 1..8, ess E =    6 (tangents per ess. point: max 1) | minimal: |S|=65 ess E =   18 (0.783 p) | +greedy: ess E = 20 (0.870 p)  PG2_23_cap5_s69_1.txt
+  29 6    51 fermat k_max=  14 (0.483 p) | S': loads 1..9, ess E =   15 (tangents per ess. point: max 4) | minimal: |S|=64 ess E =   15 (0.517 p) | +greedy: ess E = 27 (0.931 p)  icosa_p29_C6.txt
+  31 8    57 cusp   k_max=  18 (0.581 p) | S': loads 1..11, ess E =   21 (tangents per ess. point: max 10) | minimal: |S|=74 ess E =   21 (0.677 p)  hesse_p31_C8.txt
+  31 6    84 cusp   k_max=   8 (0.258 p) | S': loads 1..9, ess E =    9 (tangents per ess. point: max 2) | minimal: |S|=92 ess E =   21 (0.677 p)  p31_C6_s84.txt
+  37 5    77 cusp   k_max=  14 (0.378 p) | S': loads 1..8, ess E =   15 (tangents per ess. point: max 3) | minimal: |S|=90 ess E =   15 (0.405 p)  PG2_37_cap5_s77_1.txt
+  37 6   108 cusp   k_max=   7 (0.189 p) | S': loads 1..9, ess E =    7 (tangents per ess. point: max 1) | minimal: |S|=115 ess E =   23 (0.622 p)  p37_C6_s108.txt
+  41 7    75 fermat k_max=  18 (0.439 p) | S': loads 1..10, ess E =   21 (tangents per ess. point: max 10) | minimal: |S|=93 ess E =   23 (0.561 p) | +greedy: ess E = 23 (0.561 p)  icosa_p41_C7.txt
+  43 5   101 cusp   k_max=  12 (0.279 p) | S': loads 1..8, ess E =   15 (tangents per ess. point: max 6) | minimal: |S|=115 ess E =   20 (0.465 p)  PG2_43_cap5_s101_1.txt
+  43 6   132 cusp   k_max=   8 (0.186 p) | S': loads 1..9, ess E =   11 (tangents per ess. point: max 2) | minimal: |S|=138 ess E =   25 (0.581 p)  p43_C6_s132.txt
+  47 6   129 fermat k_max=   8 (0.170 p) | S': loads 1..9, ess E =   10 (tangents per ess. point: max 4) | minimal: |S|=143 ess E =   22 (0.468 p) | +greedy: ess E = 38 (0.809 p)  p47_K6_octa.txt
+  47 6   151 fermat k_max=   6 (0.128 p) | S': loads 1..9, ess E =    7 (tangents per ess. point: max 2) | minimal: |S|=153 ess E =   24 (0.511 p) | +greedy: ess E = 38 (0.809 p)  p47_K6_gl2_6_1.txt
+  53 6   151 fermat k_max=  18 (0.340 p) | S': loads 1..9, ess E =   22 (tangents per ess. point: max 3) | minimal: |S|=166 ess E =   26 (0.491 p) | +greedy: ess E = 46 (0.868 p)  p53_K6_gl2_24_0.txt
+  53 6   211 fermat k_max=   3 (0.057 p) | S': loads 1..9, ess E =    8 (tangents per ess. point: max 2) | minimal: |S|=210 ess E =   40 (0.755 p) | +greedy: ess E = 50 (0.943 p)  p53_K6_mm_4.txt
+  59 7   135 fermat k_max=  16 (0.271 p) | S': loads 1..10, ess E =   18 (tangents per ess. point: max 6) | minimal: |S|=153 ess E =   22 (0.373 p) | +greedy: ess E = 21 (0.356 p)  icosa_p59_C7.txt
+  59 7   195 fermat k_max=  12 (0.203 p) | S': loads 1..10, ess E =   14 (tangents per ess. point: max 3) | minimal: |S|=208 ess E =   40 (0.678 p) | +greedy: ess E = 58 (0.983 p)  p59_K7.txt
+  61 6   195 cusp   k_max=   5 (0.082 p) | S': loads 1..9, ess E =   10 (tangents per ess. point: max 3) | minimal: |S|=216 ess E =   42 (0.689 p)  p61_K6_singer_13_1.txt
+  71 7   189 fermat k_max=  16 (0.225 p) | S': loads 1..10, ess E =   17 (tangents per ess. point: max 3) | minimal: |S|=211 ess E =   27 (0.380 p) | +greedy: ess E = 44 (0.620 p)  p71_K7.txt
+  71 6   213 fermat k_max=  10 (0.141 p) | S': loads 1..9, ess E =   14 (tangents per ess. point: max 5) | minimal: |S|=229 ess E =   27 (0.380 p) | +greedy: ess E = 61 (0.859 p)  q71_K6_dg_7_1_3_cy.txt
+  73 7   252 cusp   k_max=   7 (0.096 p) | S': loads 1..10, ess E =   13 (tangents per ess. point: max 4) | minimal: |S|=251 ess E =   41 (0.562 p)  p73_K7.txt
+  83 7   304 fermat k_max=   6 (0.072 p) | S': loads 1..10, ess E =    7 (tangents per ess. point: max 3) | minimal: |S|=314 ess E =   32 (0.386 p) | +greedy: ess E = 67 (0.807 p)  p83_K7.txt
+  89 7   285 fermat k_max=  14 (0.157 p) | S': loads 1..10, ess E =   17 (tangents per ess. point: max 2) | minimal: |S|=312 ess E =   41 (0.461 p) | +greedy: ess E = 70 (0.787 p)  p89_K7.txt
+  97 7   237 cusp   k_max=  42 (0.433 p) | S': loads 1..10, ess E =   44 (tangents per ess. point: max 6) | minimal: |S|=278 ess E =   44 (0.454 p)  p97_K7.txt
+  97 7   303 cusp   k_max=  20 (0.206 p) | S': loads 1..10, ess E =   23 (tangents per ess. point: max 6) | minimal: |S|=326 ess E =   35 (0.361 p)  p97_K7_G36.txt
+ 101 7   327 fermat k_max=  14 (0.139 p) | S': loads 1..10, ess E =   15 (tangents per ess. point: max 1) | minimal: |S|=346 ess E =   45 (0.446 p) | +greedy: ess E = 67 (0.663 p)  p101_K7.txt
+ 103 7   315 cusp   k_max=  24 (0.233 p) | S': loads 1..10, ess E =   25 (tangents per ess. point: max 2) | minimal: |S|=346 ess E =   42 (0.408 p)  p103_K7.txt
+ 103 7   315 cusp   k_max=  22 (0.214 p) | S': loads 1..10, ess E =   27 (tangents per ess. point: max 6) | minimal: |S|=338 ess E =   30 (0.291 p)  p103_K7_G36.txt
+ 107 7   381 fermat k_max=   3 (0.028 p) | S': loads 1..10, ess E =    5 (tangents per ess. point: max 1) | minimal: |S|=407 ess E =   62 (0.579 p) | +greedy: ess E = 85 (0.794 p)  p107_K7.txt
+ 109 7   399 cusp   k_max=   6 (0.055 p) | S': loads 1..10, ess E =    8 (tangents per ess. point: max 2) | minimal: |S|=405 ess E =   55 (0.505 p)  p109_K7.txt
+ 113 7   381 fermat k_max=  28 (0.248 p) | S': loads 1..10, ess E =   31 (tangents per ess. point: max 10) | minimal: |S|=419 ess E =   65 (0.575 p) | +greedy: ess E = 103 (0.912 p)  p113_K7.txt
+ 127 7   390 cusp   k_max=  30 (0.236 p) | S': loads 1..10, ess E =   34 (tangents per ess. point: max 9) | minimal: |S|=421 ess E =   38 (0.299 p)  p127_K7_torus_3.txt
+ 127 8   465 cusp   k_max=  18 (0.142 p) | S': loads 1..11, ess E =   21 (tangents per ess. point: max 4) | minimal: |S|=497 ess E =   63 (0.496 p)  p127_K8_G36.txt
+ 131 7   468 fermat k_max=  35 (0.267 p) | S': loads 1..10, ess E =   38 (tangents per ess. point: max 6) | minimal: |S|=501 ess E =   77 (0.588 p) | +greedy: ess E = 110 (0.840 p)  p131_K7_torus_5.txt
+ 137 7   438 fermat k_max=  11 (0.080 p) | S': loads 1..10, ess E =   13 (tangents per ess. point: max 6) | minimal: |S|=456 ess E =   22 (0.161 p) | +greedy: ess E = 52 (0.380 p)  p137_K7.txt
+ 139 7   453 cusp   k_max=  36 (0.259 p) | S': loads 1..10, ess E =   41 (tangents per ess. point: max 5) | minimal: |S|=496 ess E =   54 (0.388 p)  p139_K7.txt
+ 139 8   513 cusp   k_max=  10 (0.072 p) | S': loads 1..11, ess E =   14 (tangents per ess. point: max 3) | minimal: |S|=541 ess E =   74 (0.532 p)  p139_K8_G36.txt
+ 151 8   602 cusp   k_max=   5 (0.033 p) | S': loads 1..11, ess E =    8 (tangents per ess. point: max 3) | minimal: |S|=636 ess E =   62 (0.411 p)  p151_K8_kr_3.txt
+ 157 8   626 cusp   k_max=   5 (0.032 p) | S': loads 1..11, ess E =   11 (tangents per ess. point: max 3) | minimal: |S|=655 ess E =   84 (0.535 p)  p157_K8_kr_3.txt
+ 163 7   513 cusp   k_max=  11 (0.067 p) | S': loads 1..10, ess E =   16 (tangents per ess. point: max 7) | minimal: |S|=523 ess E =   16 (0.098 p)  p163_K7_singer_57_1.txt
+ 167 8   666 fermat k_max=   7 (0.042 p) | S': loads 1..11, ess E =   12 (tangents per ess. point: max 3) | minimal: |S|=690 ess E =  109 (0.653 p) | +greedy: ess E = 136 (0.814 p)  p167_K8_kr_3.txt
+ 179 8   714 fermat k_max=   4 (0.022 p) | S': loads 1..11, ess E =   10 (tangents per ess. point: max 4) | minimal: |S|=752 ess E =   99 (0.553 p) | +greedy: ess E = 165 (0.922 p)  p179_K8_kr_3.txt
+ 181 8   722 cusp   k_max=   5 (0.028 p) | S': loads 1..11, ess E =    7 (tangents per ess. point: max 1) | minimal: |S|=745 ess E =   94 (0.519 p)  p181_K8_kr_3.txt
+ 191 7   637 fermat k_max=  12 (0.063 p) | S': loads 1..10, ess E =   17 (tangents per ess. point: max 8) | minimal: |S|=659 ess E =   30 (0.157 p) | +greedy: ess E = 80 (0.419 p)  p191_K7_singer_91_1.txt
+ 193 8   770 cusp   k_max=  65 (0.337 p) | S': loads 1..11, ess E =   71 (tangents per ess. point: max 4) | minimal: |S|=835 ess E =  115 (0.596 p)  p193_K8_kr_3.txt
+ 199 8   777 cusp   k_max=  72 (0.362 p) | S': loads 1..11, ess E =   73 (tangents per ess. point: max 1) | minimal: |S|=845 ess E =  119 (0.598 p)  p199_K8_toruscyc_6.txt
+ 211 8   777 cusp   k_max=  12 (0.057 p) | S': loads 1..11, ess E =   13 (tangents per ess. point: max 5) | minimal: |S|=814 ess E =   64 (0.303 p)  p211_K8_singer_111_1.txt
+ 211 8   837 cusp   k_max=   7 (0.033 p) | S': loads 1..11, ess E =   10 (tangents per ess. point: max 4) | minimal: |S|=885 ess E =   90 (0.427 p)  p211_K8_singer_93_1.txt
+ 223 8   777 cusp   k_max=  96 (0.430 p) | S': loads 1..11, ess E =   96 (tangents per ess. point: max 1) | minimal: |S|=877 ess E =  104 (0.466 p)  p223_K8_torus_6.txt
+ 227 8   876 fermat k_max=   8 (0.035 p) | S': loads 1..11, ess E =   17 (tangents per ess. point: max 5) | minimal: |S|=925 ess E =   71 (0.313 p) | +greedy: ess E = 168 (0.740 p)  p227_K8_singer_73_1.txt
+ 229 8   873 cusp   k_max=   8 (0.035 p) | S': loads 1..11, ess E =   13 (tangents per ess. point: max 5) | minimal: |S|=916 ess E =   56 (0.245 p)  p229_K8_singer_291_1.txt
+ 229 8   873 cusp   k_max=   8 (0.035 p) | S': loads 1..11, ess E =   10 (tangents per ess. point: max 4) | minimal: |S|=919 ess E =   59 (0.258 p)  p229_K8_singer_97_1.txt
+ 233 8   930 fermat k_max=   8 (0.034 p) | S': loads 1..11, ess E =   14 (tangents per ess. point: max 4) | minimal: |S|=974 ess E =   87 (0.373 p) | +greedy: ess E = 176 (0.755 p)  p233_K8_kr_3.txt
+ 239 8   934 fermat k_max= 105 (0.439 p) | S': loads 1..11, ess E =  109 (tangents per ess. point: max 5) | minimal: |S|=1054 ess E =  154 (0.644 p) | +greedy: ess E = 211 (0.883 p)  p239_K8_toruscyc_7.txt
+ 241 8   921 cusp   k_max=  90 (0.373 p) | S': loads 1..11, ess E =   94 (tangents per ess. point: max 5) | minimal: |S|=1031 ess E =  136 (0.564 p)  p241_K8_toruscyc_6.txt
+ 251 8  1003 fermat k_max=   8 (0.032 p) | S': loads 1..11, ess E =   11 (tangents per ess. point: max 5) | minimal: |S|=1057 ess E =   75 (0.299 p) | +greedy: ess E = 184 (0.733 p)  p251_K8_kr_3.txt
+ 257 8   976 fermat k_max=  11 (0.043 p) | S': loads 1..11, ess E =   15 (tangents per ess. point: max 6) | minimal: |S|=1030 ess E =   71 (0.276 p) | +greedy: ess E = 163 (0.634 p)  p257_K8_singer_61_1.txt
+ 263 8   981 fermat k_max=  11 (0.042 p) | S': loads 1..11, ess E =   14 (tangents per ess. point: max 7) | minimal: |S|=1018 ess E =   48 (0.183 p) | +greedy: ess E = 138 (0.525 p)  p263_K8_singer_109_1.txt
+ 263 8  1092 fermat k_max=  13 (0.049 p) | S': loads 1..11, ess E =   16 (tangents per ess. point: max 8) | minimal: |S|=1151 ess E =  115 (0.437 p) | +greedy: ess E = 205 (0.779 p)  p263_K8_singer_91_1.txt
+ 269 8   906 fermat k_max=  14 (0.052 p) | S': loads 1..11, ess E =   16 (tangents per ess. point: max 7) | minimal: |S|=940 ess E =   39 (0.145 p) | +greedy: ess E = 86 (0.320 p)  p269_K8_singer_151_1.txt
+ 271 8  1082 cusp   k_max=  91 (0.336 p) | S': loads 1..11, ess E =   95 (tangents per ess. point: max 5) | minimal: |S|=1201 ess E =  167 (0.616 p)  p271_K8_kr_3.txt
+ 277 8  1107 cusp   k_max=  92 (0.332 p) | S': loads 1..11, ess E =   99 (tangents per ess. point: max 4) | minimal: |S|=1222 ess E =  139 (0.502 p)  p277_K8_kr_3.txt
+ 281 8   981 fermat k_max=  17 (0.060 p) | S': loads 1..11, ess E =   21 (tangents per ess. point: max 9) | minimal: |S|=997 ess E =   21 (0.075 p) | +greedy: ess E = 31 (0.110 p)  p281_K8_singer_109_1.txt
+ 283 8  1022 cusp   k_max=  14 (0.049 p) | S': loads 1..11, ess E =   19 (tangents per ess. point: max 8) | minimal: |S|=1053 ess E =   40 (0.141 p)  p283_K8_singer_73_1.txt
+ 283 8  1101 cusp   k_max=   9 (0.032 p) | S': loads 1..11, ess E =   12 (tangents per ess. point: max 7) | minimal: |S|=1152 ess E =   62 (0.219 p)  p283_K8_singer_367_1.txt
+ 293 8  1170 fermat k_max=  10 (0.034 p) | S': loads 1..11, ess E =   14 (tangents per ess. point: max 5) | minimal: |S|=1227 ess E =   72 (0.246 p) | +greedy: ess E = 195 (0.666 p)  p293_K8_kr_3.txt
+ 293 8  1171 fermat k_max=   6 (0.020 p) | S': loads 1..11, ess E =    9 (tangents per ess. point: max 5) | minimal: |S|=1247 ess E =  105 (0.358 p) | +greedy: ess E = 222 (0.758 p)  p293_K8_krmu_m4_r9.txt
+ 307 8  1161 cusp   k_max=  13 (0.042 p) | S': loads 1..11, ess E =   16 (tangents per ess. point: max 6) | minimal: |S|=1186 ess E =   31 (0.101 p)  p307_K8_singer_129_1.txt
+ 311 8  1242 fermat k_max=   8 (0.026 p) | S': loads 1..11, ess E =   16 (tangents per ess. point: max 5) | minimal: |S|=1317 ess E =  104 (0.334 p) | +greedy: ess E = 213 (0.685 p)  p311_K8_kr_3.txt
+ 313 8  1251 cusp   k_max=  11 (0.035 p) | S': loads 1..11, ess E =   15 (tangents per ess. point: max 8) | minimal: |S|=1291 ess E =   55 (0.176 p)  p313_K8_kr_22.txt
+ 317 8  1266 fermat k_max=   9 (0.028 p) | S': loads 1..11, ess E =   16 (tangents per ess. point: max 6) | minimal: |S|=1327 ess E =   88 (0.278 p) | +greedy: ess E = 208 (0.656 p)  p317_K8_kr_3.txt
+ 331 8  1323 cusp   k_max=   9 (0.027 p) | S': loads 1..11, ess E =   13 (tangents per ess. point: max 5) | minimal: |S|=1381 ess E =   76 (0.230 p)  p331_K8_kr_3.txt
+ 337 8  1290 cusp   k_max=  16 (0.047 p) | S': loads 1..11, ess E =   18 (tangents per ess. point: max 5) | minimal: |S|=1334 ess E =   53 (0.157 p)  p337_K8_singer_129_1.txt
+ 347 8  1387 fermat k_max=  12 (0.035 p) | S': loads 1..11, ess E =   19 (tangents per ess. point: max 8) | minimal: |S|=1446 ess E =   86 (0.248 p) | +greedy: ess E = 199 (0.573 p)  p347_K8_kr_3.txt
+ 353 8  1411 fermat k_max=  11 (0.031 p) | S': loads 1..11, ess E =   13 (tangents per ess. point: max 5) | minimal: |S|=1433 ess E =   28 (0.079 p) | +greedy: ess E = 169 (0.479 p)  p353_K8_kr_3.txt
+ 359 8  1497 fermat k_max=   8 (0.022 p) | S': loads 1..11, ess E =   15 (tangents per ess. point: max 4) | minimal: |S|=1534 ess E =   50 (0.139 p) | +greedy: ess E = 216 (0.602 p)  p359_K8_singer_499_1.txt
+ 397 8  1587 cusp   k_max= 132 (0.332 p) | S': loads 1..11, ess E =  136 (tangents per ess. point: max 9) | minimal: |S|=1750 ess E =  180 (0.453 p)  p397_K8_kr_3.txt
+ 401 9  1603 fermat k_max= 200 (0.499 p) | S': loads 1..12, ess E =  207 (tangents per ess. point: max 7) | minimal: |S|=1815 ess E =  225 (0.561 p) | +greedy: ess E = 277 (0.691 p)  p401_K9_krmu_m4_r3.txt
+ 461 8  1713 fermat k_max=  14 (0.030 p) | S': loads 1..11, ess E =   17 (tangents per ess. point: max 8) | minimal: |S|=1726 ess E =   17 (0.037 p) | +greedy: ess E = 64 (0.139 p)  p461_K8_singer_571_1.txt
+ 461 9  1843 fermat k_max=  12 (0.026 p) | S': loads 1..12, ess E =   14 (tangents per ess. point: max 7) | minimal: |S|=1864 ess E =   27 (0.059 p) | +greedy: ess E = 61 (0.132 p)  p461_K9_krmu_m4_r7.txt
+ 499 9  1962 cusp   k_max=  13 (0.026 p) | S': loads 1..12, ess E =   15 (tangents per ess. point: max 6) | minimal: |S|=1984 ess E =   26 (0.052 p)  p499_K9_singer_327_1_twoorbit.txt
+ 631 9  2763 cusp   k_max=  10 (0.016 p) | S': loads 1..12, ess E =   14 (tangents per ess. point: max 7) | minimal: |S|=2790 ess E =   34 (0.054 p)  p631_K9_singer_921_1.txt
+ 677 9  2707 fermat k_max=   9 (0.013 p) | S': loads 1..12, ess E =   16 (tangents per ess. point: max 7) | minimal: |S|=2779 ess E =   91 (0.134 p) | +greedy: ess E = 297 (0.439 p)  p677_K9_krmu_m4_r23.txt
+ 733 9  2931 cusp   k_max=  18 (0.025 p) | S': loads 1..12, ess E =   23 (tangents per ess. point: max 11) | minimal: |S|=2947 ess E =   23 (0.031 p)  p733_K9_krmu_m4_r14.txt
+ 797 9  3187 fermat k_max=  30 (0.038 p) | S': loads 1..12, ess E =   34 (tangents per ess. point: max 18) | minimal: |S|=3215 ess E =   34 (0.043 p) | +greedy: ess E = 34 (0.043 p)  p797_K9_krmu_m4_r93.txt
+1229 9  4915 fermat k_max=  33 (0.027 p) | S': loads 1..12, ess E =   39 (tangents per ess. point: max 18) | minimal: |S|=4946 ess E =   39 (0.032 p) | +greedy: ess E = 42 (0.034 p)  p1229_K9_krmu_m4_r18.txt

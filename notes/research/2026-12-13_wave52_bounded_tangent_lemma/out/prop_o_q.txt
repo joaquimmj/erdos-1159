@@ -1,0 +1,6 @@
+SB   q=   8 |T|=  23 cap 6, tangent degrees min 0 mean 0.1 max 1 (0.125 q) | |E|=9, S' loads 1..8, ess E = 1 | minimal |S|=16, loads 1..6, ess E = 3 (0.375 q), their tangent degrees mean 2.67 max 3
+SB   q=  32 |T|=  95 cap 6, tangent degrees min 0 mean 0.0 max 1 (0.031 q) | |E|=33, S' loads 1..9, ess E = 1 | minimal |S|=88, loads 1..8, ess E = 16 (0.500 q), their tangent degrees mean 1.75 max 3
+SB   q= 128 |T|= 383 cap 6, tangent degrees min 0 mean 0.0 max 1 (0.008 q) | |E|=129, S' loads 1..9, ess E = 1 | minimal |S|=393, loads 1..9, ess E = 44 (0.344 q), their tangent degrees mean 1.50 max 7
+SA   q= 125 |T|= 250 cap 6, tangent degrees min 1 mean 25.1 max 63 (0.504 q) | |E|=126, S' loads 1..9, ess E = 64 | minimal |S|=312, loads 1..9, ess E = 64 (0.512 q), their tangent degrees mean 1.23 max 16
+SA8  q= 512 |T|=1024 cap 9, tangent degrees min 1 mean 64.2 max 366 (0.715 q) | |E|=513, S' loads 1..12, ess E = 366 | minimal |S|=1389, loads 1..12, ess E = 366 (0.715 q), their tangent degrees mean 1.00 max 1
+SA   q=1331 |T|=2662 cap 12, tangent degrees min 1 mean 121.3 max 1065 (0.800 q) | |E|=1332, S' loads 1..15, ess E = 1068 | minimal |S|=3726, loads 1..15, ess E = 1068 (0.802 q), their tangent degrees mean 1.17 max 65

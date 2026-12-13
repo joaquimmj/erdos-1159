@@ -155,7 +155,7 @@ Erdős #1159 : existe-t-il une constante C telle que tout plan projectif fini Π
 |---|---|
 | `notes/OBJECTIVE_1159.md`, `notes/RESEARCH_BRIEF_2026-12-05.md`, `notes/L03_priority_check_2026-12-06.md` | objectif, brief de recherche, contrôle de priorité |
 | `notes/research/BARRIERS_INDEX.md` | **toutes les routes tuées / barrières**, une ligne par route, renvoi au memo |
-| `notes/research/TRIED_LOG.md` | **toutes les tentatives (252 entrées, table des matières en tête, §1 constructions, §2 bornes inférieures, §3 données, §4 littérature, §5 outils, §6 pipeline PG(2,13))** ; à consulter avant toute nouvelle piste |
+| `notes/research/TRIED_LOG.md` | **toutes les tentatives (256 entrées, table des matières en tête, §1 constructions, §2 bornes inférieures, §3 données, §4 littérature, §5 outils, §6 pipeline PG(2,13))** ; à consulter avant toute nouvelle piste |
 | `notes/research/<date>_wave<n>_<sujet>/` | un répertoire par piste : `memo.md` (ligne Status/Verdict), `review.md`, `scripts/`, `out/` ou `data/`, `witnesses/` |
 
 ### `drafts/`
@@ -228,9 +228,11 @@ Source : noms des répertoires de `notes/research/`, ligne Status/Verdict de cha
 | 12-13 | 49 | `2026-12-13_wave49_*` | 4/4 NO-GO : p = 103 Hesse partiel forcé par le stabilisateur d'ordre 36 + coïncidence ; lemme de proportion sur une cubique ⇔ NO (moyennage d'unions) ; T1 premier normalisé au niveau nul (11/19) ; richesse cubique = contrôles symétriques (Lemma OB = Corrádi) | — |
 | 12-13 | 50 | `2026-12-13_wave50_*` | **en cours, non commité** : cap 6 à p = 71, 73 (pas encore de témoin), recensement pinceaux lourds | — |
 | 12-13 | 51 | `2026-12-13_wave51_*` | **en cours, non commité** : finir B0 à p = 11, multi-centre SA2 | — |
+| 12-13 | 52 | `2026-12-13_wave52_*` | 3/3 NO-GO, aucun survivant : Ess lisse faux à q = 5^impair, C ≥ 9 (corollaire de S_A W33 + Prop O ; preuves supposant car > C non exclues), réductions Prop O / Prop F solides mais non séparantes ; N3 = 3Φ_E + Φ_H − Ω + R_gen exact mais Comp(S) = ρ₃ → 0 renommé ; 26 ensembles asymétriques p = 59..139 au niveau aléatoire/intermédiaire | 26 témoins à stabilisateur trivial |
+| 12-13 | 53 | `2026-12-13_wave53_direction_weights` | NO SEPARATION : poids de partition de l'unité dépendant de la direction résolubles ssi S bloque les droites affines (C ne joue aucun rôle), D_min monotone, dépend du repère, suit \|S\| empiriquement (pas une fonction de \|S\|) ; car. 3 pas plus bas que les premiers | — |
 
-Les vagues 49–51 sont exclues localement de git (`.git/info/exclude`, motifs `notes/research/2026-12-13_wave4*/` et
-`notes/research/2026-12-13_wave5*/` ; les vagues 42–48 déjà commitées restent suivies) jusqu'à revue.
+Les vagues 49–52 sont exclues localement de git (`.git/info/exclude`, motifs `notes/research/2026-12-13_wave4*/` et
+`notes/research/2026-12-13_wave5*/` ; les vagues 42–48 déjà commitées restent suivies) jusqu'à revue ; la vague 53 est déjà commitée (`c5fc1db`), malgré le motif.
 
 ---
 
@@ -280,6 +282,7 @@ Autres collections de témoins :
 - Bord bas |S| ≈ 2p + K (scans SAT invariants, minima exacts p = 17, 19) : `2026-12-13_wave47_loweredge_decay/data/` (`gscan_all.txt`, `exact_min.txt`).
 - Ensembles (1..B) mod r : `2026-12-12_wave28_p2_pplus1/witnesses/` ; signés : `2026-12-12_wave27_r1_signed/witnesses/`.
 - p = 97..139 Hesse, cap 7/8 (vague 49) : `2026-12-13_wave49_p103_partial_hesse/out/witnesses/`.
+- 26 ensembles à stabilisateur trivial (asymétriques), C = 7 à p = 59, 71, 73 ; C = 8 à p = 103, 113 ; C = 9 à p = 139 (vague 52 ; en-tête : graine, f, chevauchement) : `2026-12-13_wave52_asymmetric_witnesses/witnesses/` (vérifier avec `src/verify.py <fichier> <p> <C>`).
 
 ### 4b. Résultats UNSAT certifiés et où sont les certificats
 | Résultat | Certificats / hashes |

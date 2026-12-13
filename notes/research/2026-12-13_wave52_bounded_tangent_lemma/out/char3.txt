@@ -1,0 +1,11 @@
+q=9 two-graph |S|=18 loads 1..4 ; tangent degrees: min 1 mean 2.78 max 3  (q/3 = 3.0); load profile [50, 9, 16, 16]
+   union with smooth cubic |E|=10: loads <= 6, |gT n E|=0, deleted 6, ess E after T-pruning 6, in minimal set 7 (0.778 q)
+   union with smooth cubic |E|=8: loads <= 7, |gT n E|=0, deleted 6, ess E after T-pruning 7, in minimal set 7 (0.778 q)
+q=27 two-graph |S|=54 loads 1..4 ; tangent degrees: min 1 mean 8.70 max 9  (q/3 = 9.0); load profile [470, 27, 52, 208]
+   union with smooth cubic |E|=26: loads <= 7, |gT n E|=0, deleted 3, ess E after T-pruning 10, in minimal set 11 (0.407 q)
+   union with smooth cubic |E|=36: loads <= 7, |gT n E|=0, deleted 7, ess E after T-pruning 16, in minimal set 20 (0.741 q)
+q=81 two-graph |S|=162 loads 1..4 ; tangent degrees: min 1 mean 26.68 max 27  (q/3 = 27.0); load profile [4322, 81, 160, 2080]
+   union with smooth cubic |E|=80: loads <= 6, |gT n E|=0, deleted 2, ess E after T-pruning 3, in minimal set 3 (0.037 q)
+   union with smooth cubic |E|=72: loads <= 5, |gT n E|=0, deleted 1, ess E after T-pruning 1, in minimal set 1 (0.012 q)
+q=243 two-graph |S|=486 loads 1..4 ; tangent degrees: min 1 mean 80.67 max 81  (q/3 = 81.0); load profile [39206, 243, 484, 19360]
+   union with smooth cubic |E|=249: loads <= 4, |gT n E|=0, deleted 0, ess E after T-pruning 0, in minimal set 0 (0.000 q)

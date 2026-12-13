@@ -1,8 +1,10 @@
 # Wave 53: direction-dependent partition-of-unity weights (D_min test)
 
-Status: research memo, not reviewed. Verdict: **NO SEPARATION** under the pre-registered criterion.
+Status: research memo, reviewed (crosscheck/review.md, an independent re-implementation that reproduces every value); NO SEPARATION: existence of direction-dependent weights ⇔ S blocks the affine lines (C plays no role), D_min is monotone under inclusion and frame-dependent, and tracks |S| only empirically (D ≈ 0.965 q(q+1)/|S| − 1.78, R² 0.93; not a function of |S|), and char 3 is not lower than primes. Corrections from the review applied (§6).
 
-Verdict line: D_min tracks the counting null q(q+1)/|S| in every family (char 3, primes, random minimal blocking
+Verdict: **NO SEPARATION** under the pre-registered criterion.
+
+Verdict line: D_min tracks the counting null q(q+1)/|S| empirically in every family (a genericity heuristic, not a function of |S|; see §6) (char 3, primes, random minimal blocking
 sets). The char-3 (1..4)-sets at q = 27 have D_hom/q = 0.33 in the file frame and 0.48 in generic frames, against
 0.15–0.62 at primes. D = 0 occurs only when all line loads are ≡ 1 mod p (Baer subplane, unital, a line), plus one
 q = 9 local-search set. That is the known mod-p phenomenon, and the repo has already recorded it as blind beyond
@@ -179,8 +181,8 @@ Ratio D_hom(generic) / (q(q+1)/|S|), excluding sets whose loads are all ≡ 1 mo
 
 ## 3. Findings
 
-1. **(solid, computation) Main model: no separation.** D_hom is governed by |S|/q, not by the characteristic or
-   by C. In generic frames:
+1. **(solid, computation) Main model: no separation.** D_hom is governed empirically by |S|/q and by the frame, not by the
+   characteristic or by C (it is not a function of |S|: three |S| = 21 sets at q = 13 give D_hom = 8, 6, 0; §6). In generic frames:
    - the q = 27 two-graph and PG27 sets give D_hom = 13 = D_count (ratio 0.48);
    - primes give 0.15–0.62 (p = 41: 17/41 = 0.41);
    - random minimal blocking sets give 0.22–0.38. They are larger, so their D is smaller.
@@ -221,13 +223,13 @@ Ratio D_hom(generic) / (q(q+1)/|S|), excluding sets whose loads are all ≡ 1 mo
 
 ## 4. Verdict
 
-**SEPARATION: no.** D_min/q follows the counting null q/|S| (ratio to q(q+1)/|S| about 0.5–1 in every family).
+**SEPARATION: no.** D_min/q follows the counting null q/|S| empirically (ratio to q(q+1)/|S| about 0.5–1 in every family; least squares on the 60 rows not all ≡ 1 mod p: D ≈ 0.965·q(q+1)/|S| − 1.78, R² = 0.93, and adding C or a char-3 indicator raises R² only to 0.945, with C coefficient −0.26 and char-3 coefficient +0.40).
 The char-3 (1..4)-sets are not lower than primes or random sets at comparable |S|/q. The only D = 0 cases are the
 1-mod-p sets, whose blindness is already recorded. The post-hoc observations (§3.3, §3.4) are structure-of-
 construction effects at a single q, and they are not evidence for a NO route.
 
-Novelty: the direction-polynomial weight invariant D_min was not found in the repo / literature read. The degree-0
-case is the classical F_p column-space question, already covered by W26.
+Novelty: the direction-polynomial weight invariant D_min and the elementary lemmas of §6 were not found in the repo /
+literature read. The degree-0 case is the classical F_p column-space question, already covered by W26.
 
 ## 5. Files
 
@@ -243,3 +245,37 @@ case is the classical F_p column-space question, already covered by W26.
 - `scripts/table.py`: builds `out/table.md`.
 - `out/`: `char3.jsonl`, `primes.jsonl`, `sq.jsonl`, `controls.jsonl`, `vscan_*.jsonl`, `v1extra_*.jsonl`,
   `crosscheck_sympy.txt`, `table.md`.
+- `crosscheck/`: independent re-implementation and review (`cc.py`, `load.py`, `run_cc.py`, `extra.py`,
+  `sympy_check.py`, outputs `out_cc.jsonl`, `out_extra.jsonl`, `sympy_check.txt`, `review.md`). The compiled
+  library `libgelim.so` is not stored; rebuild it with the command above.
+
+## 6. Corrections and additions from the review (crosscheck/review.md)
+
+- **Reproduction.** Every value recomputed independently (own field arithmetic, F_p-expanded systems, sympy ranks)
+  equals this memo's value on the 8 witness sets and controls checked. The witness-file moduli were determined
+  independently (PG9_c4: x²+x+2; wave-39 q = 9: x²+2x+2; PG27_c4: x³+2x²+1).
+- **Existence ⇔ affine blocking; C plays no role (Lemma 2, Fredholm alternative).** At D = q−1 the sep system is
+  solvable iff every affine line meets S. So D_sep ≤ q−1 and D_hom ≤ q exactly for sets blocking all affine lines,
+  whatever C is. C enters only through how far below q−1 the threshold falls.
+- **Monotone under inclusion (Lemma 1).** If T ⊆ S is solvable at degree D, so is S (zero weights on S \ T). Any
+  set containing a line, a Baer subplane or a unital has D = 0, for C as large as q+1 (line + 7 random points at
+  q = 13, C = 14: D = 0). So D_min cannot be a lower-bound invariant that grows with C.
+- **D_hom = 0 (Lemma 3).** It is a property of the 0/1 incidence matrix (same over F_q and F_p). It is impossible if
+  S ∩ ℓ∞ = ∅ and S ⊉ AG(2,q); sufficient conditions are all loads ≡ 1 mod p, or at p = 3 signed ±1 weights (the w39
+  seed1 case). All are mod-p coincidences blind beyond C = 2.
+- **Not a function of |S| or of the line spectrum; frame-dependent.** q = 13, |S| = 21: Hesse C = 5 gives D_hom 8 / 7
+  (file / random frame), the projective triangle C = 8 gives 6 / 8, line + 7 points gives 0 / 0. PG27_c4: D_sep 0 vs
+  9, D_hom 9 vs 13 across frames; projective triangle at q = 17: D_hom 8 vs 11. The counting rule
+  D ≈ q(q+1)/|S| − 1 is a genericity heuristic, not a theorem.
+- **Char 3 is not lower than primes.** q = 9 small-D values are forced by square-order substructure (Baer subplanes
+  are (1..4)-sets at q = 9), so q = 27 is the only informative char-3 order: D_hom/q = 0.33 (file frame) / 0.48
+  (random frames), against 0.15–0.62 at primes. In the regression the char-3 coefficient is +0.40 (higher, not
+  lower).
+- **Nothing uses primality.** The model is uniform over F_q; F_3-linearised polynomials have degrees that are powers
+  of 3 and are charged in full, so additive structure is not rewarded. The only characteristic-dependent mechanisms
+  are the mod-p identities of Lemma 3.
+- **Same limitation for rank / interpolation reformulations.** Any reformulation of these weights as a rank or
+  interpolation condition inherits the same defect: maximal rank (solvability) is equivalent to affine blocking, so
+  it cannot see the cap C.
+
+ROUTE TO PROOF: no.
