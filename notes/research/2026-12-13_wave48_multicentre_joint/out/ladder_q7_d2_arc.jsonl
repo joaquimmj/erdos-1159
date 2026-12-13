@@ -1,0 +1,2 @@
+{"q": 7, "centres": [49, 0], "d": 2, "k": 2, "exact_lines": 15, "far_lines": 42, "status": "UNKNOWN", "sec": 60.01, "solver": "cpsat", "conf": "arc", "prof": "U2", "variantB": false}
+{"q": 7, "centres": [49, 0, 56], "d": 2, "k": 3, "exact_lines": 21, "far_lines": 36, "status": "UNKNOWN", "sec": 60.01, "solver": "cpsat", "conf": "arc", "prof": "U2", "variantB": false}

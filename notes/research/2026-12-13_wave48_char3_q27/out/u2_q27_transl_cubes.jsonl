@@ -1,0 +1,1 @@
+{"q": 27, "cube": 0, "m1": 1, "orbit": [1, 2], "result": "UNKNOWN", "cpu_s": 584, "note": "pysat Cadical195 interrupt did not fire; killed by hand after 12.9 min wall / 9.7 min CPU; cubes 1-4 not run"}

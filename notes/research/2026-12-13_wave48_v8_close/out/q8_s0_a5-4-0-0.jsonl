@@ -1,0 +1,4 @@
+{"header": "q8_s0_a5-4-0-0_vnone", "raw_cubes": 6, "cubes": 2, "base_sha": "d9110e6f370b1c4c4f709e72aa294fd938df3ef74da07e7f62b9e920ecf511a3"}
+{"cube": 0, "cnf_sha": "2c72858548473fcfb2678243778ff1db49e4421de557959fc34c0686dd29092d", "solve": 0.7, "v": "UNSAT", "lrat": "VERIFIED", "check": 0.16, "proof_sha": "102178f5ca944d5e540750e50feaa84e90a63fdf60571df84f9f53703570b601", "proof_mb": 3.1}
+{"cube": 1, "cnf_sha": "1198095c8040c454aef9a7643332d03b5c7b067f45c0c6bcff36f6d7056a4cc6", "solve": 0.51, "v": "UNSAT", "lrat": "VERIFIED", "check": 0.15, "proof_sha": "4afe987bbbf5ed042811c9672eaeff85466b9caece56ae52881c187757e7b0f0", "proof_mb": 3.4}
+{"summary": "q8_s0_a5-4-0-0_vnone", "part": null, "verdict": "UNSAT-LRAT(part)", "cubes_total": 2, "done": 2, "unsat_verified": 2, "unknown": 0, "wall": 1.6}

@@ -1,0 +1,2 @@
+{"q": 7, "centres": [49], "d": 2, "k": 1, "exact_lines": 8, "far_lines": 49, "status": "OPTIMAL", "sec": 19.55, "solver": "cpsat", "model_ok": true, "info": {"s": 16, "far_bad": 1, "far_bad_loads": [0], "far_hist": {"0": 1, "1": 16, "2": 16, "4": 16}}, "S": [0, 1, 7, 8, 16, 20, 23, 27, 28, 29, 35, 36, 45, 47, 50, 55], "seed": 0}
+{"q": 7, "centres": [49], "d": 2, "k": 1, "exact_lines": 8, "far_lines": 49, "status": "UNKNOWN", "sec": 60.0, "solver": "cpsat", "seed": 1}
