@@ -1,0 +1,4 @@
+hesse_p13_C5 sep D=7 own: solvable=False rank=139 sympy rank A, [A|b] = (139, 140)
+hesse_p13_C5 sep D=8 own: solvable=True rank=147 sympy rank A, [A|b] = (147, 147)
+PG9_c4 hom D=2 own: solvable=False rank=114 sympy rank A, [A|b] = (114, 115)
+PG9_c4 hom D=3 own: solvable=True rank=134 sympy rank A, [A|b] = (134, 134)

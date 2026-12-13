@@ -1,0 +1,6 @@
+{"name": "proj_triangle", "q": 11, "size": 18, "C": 7, "D_sep": 5, "D_hom": 5, "frame": [6, 7], "D_count": 7}
+{"name": "proj_triangle", "q": 13, "size": 21, "C": 8, "D_sep": 6, "D_hom": 6, "frame": [7, 8], "D_count": 8}
+{"name": "proj_triangle", "q": 9, "size": 15, "C": 6, "D_sep": 4, "D_hom": 4, "frame": [4, 5], "D_count": 5}
+{"name": "proj_triangle", "q": 17, "size": 27, "C": 10, "D_sep": 8, "D_hom": 8, "frame": [10, 11], "D_count": 11}
+{"name": "line+7", "q": 13, "size": 21, "C": 14, "D_sep": 0, "D_hom": 0, "frame": [0, 0], "D_count": 8}
+{"name": "line+9", "q": 11, "size": 21, "C": 12, "D_sep": 0, "D_hom": 0, "frame": [0, 0], "D_count": 6}

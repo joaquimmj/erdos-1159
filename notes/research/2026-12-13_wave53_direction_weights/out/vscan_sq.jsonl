@@ -1,0 +1,2 @@
+{"q": 25, "family": "q25", "name": "PG25_c5", "size": 45, "G0": false, "n_V_D0": 0, "n_V_D0_onS": 0, "sec": 0.1}
+{"q": 25, "family": "q25-struct", "name": "baer25", "size": 31, "G0": true, "n_V_D0": 651, "n_V_D0_onS": 31, "sec": 0.4}
