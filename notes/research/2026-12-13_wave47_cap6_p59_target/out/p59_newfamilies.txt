@@ -1,0 +1,72 @@
+RESULT p=59 K=6 spec=mm:2 nP=931 nR=931 UNKNOWN by=cpsat t=51.1
+RESULT p=59 K=6 spec=mm2:2 nP=481 nR=481 UNKNOWN by=cpsat t=50.2
+RESULT p=59 K=6 spec=mm:29 nP=13 nR=13 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=mm2:29 nP=9 nR=9 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=mm:58 nP=7 nR=7 SKIP_FEW
+RESULT p=59 K=6 spec=mm2:58 nP=5 nR=5 SKIP_FEW
+RESULT p=59 K=6 spec=aff:1 nP=61 nR=61 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=aff:2 nP=61 nR=61 EXHAUSTED by=dfs t=15.1
+RESULT p=59 K=6 spec=aff:29 nP=5 nR=5 SKIP_FEW
+RESULT p=59 K=6 spec=aff:58 nP=5 nR=5 SKIP_FEW
+RESULT p=59 K=6 spec=gl2:2:0 SKIP SKIP nP=1801 > maxorb=1500
+RESULT p=59 K=6 spec=gl2:2:1 nP=931 nR=931 UNKNOWN by=cpsat t=50.2
+RESULT p=59 K=6 spec=gl2:3:0 nP=1181 nR=1181 UNKNOWN by=cpsat t=50.4
+RESULT p=59 K=6 spec=gl2:3:1 nP=621 nR=621 UNKNOWN by=cpsat t=50.2
+RESULT p=59 K=6 spec=gl2:4:0 nP=901 nR=901 UNKNOWN by=cpsat t=50.3
+RESULT p=59 K=6 spec=gl2:4:1 nP=481 nR=481 UNKNOWN by=cpsat t=50.2
+RESULT p=59 K=6 spec=gl2:5:0 nP=709 nR=709 UNKNOWN by=cpsat t=50.2
+RESULT p=59 K=6 spec=gl2:5:1 nP=385 nR=385 UNKNOWN by=cpsat t=50.1
+RESULT p=59 K=6 spec=gl2:6:0 nP=601 nR=601 UNKNOWN by=cpsat t=50.2
+RESULT p=59 K=6 spec=gl2:6:1 nP=331 nR=331 UNKNOWN by=cpsat t=50.1
+RESULT p=59 K=6 spec=gl2:8:0 nP=451 nR=451 UNKNOWN by=cpsat t=50.1
+RESULT p=59 K=6 spec=gl2:8:1 nP=241 nR=241 UNKNOWN by=cpsat t=50.0
+RESULT p=59 K=6 spec=gl2:10:0 nP=361 nR=361 UNKNOWN by=cpsat t=50.1
+RESULT p=59 K=6 spec=gl2:10:1 nP=211 nR=211 UNKNOWN by=cpsat t=50.1
+RESULT p=59 K=6 spec=gl2:12:0 nP=301 nR=301 SOL by=ls t=10.8 size=175 file=p59_K6_gl2_12_0.txt
+RESULT p=59 K=6 spec=gl2:12:1 nP=181 nR=181 UNKNOWN by=cpsat t=50.1
+RESULT p=59 K=6 spec=gl2:15:0 nP=237 nR=237 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:15:1 nP=149 nR=149 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:20:0 nP=181 nR=181 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:20:1 nP=121 nR=121 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:24:0 nP=151 nR=151 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:24:1 nP=91 nR=91 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:29:0 nP=181 nR=181 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:29:1 nP=93 nR=93 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:30:0 nP=121 nR=121 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:30:1 nP=91 nR=91 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:40:0 nP=91 nR=91 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:40:1 nP=61 nR=61 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:58:0 nP=121 nR=121 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:58:1 nP=63 nR=63 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:60:0 nP=61 nR=61 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:60:1 nP=61 nR=61 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:87:0 nP=61 nR=61 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:87:1 nP=33 nR=33 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:116:0 nP=61 nR=61 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:116:1 nP=33 nR=33 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:120:0 nP=31 nR=31 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:120:1 nP=31 nR=31 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:145:0 nP=37 nR=37 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:145:1 nP=21 nR=21 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:174:0 nP=41 nR=41 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:174:1 nP=23 nR=23 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:232:0 nP=31 nR=31 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:232:1 nP=17 nR=17 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:290:0 nP=25 nR=25 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:290:1 nP=15 nR=15 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:348:0 nP=21 nR=21 EXHAUSTED by=dfs t=15.0
+RESULT p=59 K=6 spec=gl2:348:1 nP=13 nR=13 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:435:0 nP=13 nR=13 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:435:1 nP=9 nR=9 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:580:0 nP=13 nR=13 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:580:1 nP=9 nR=9 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:696:0 nP=11 nR=11 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:696:1 nP=7 nR=7 SKIP_FEW
+RESULT p=59 K=6 spec=gl2:870:0 nP=9 nR=9 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=59 K=6 spec=gl2:870:1 nP=7 nR=7 SKIP_FEW
+RESULT p=59 K=6 spec=gl2:1160:0 nP=7 nR=7 SKIP_FEW
+RESULT p=59 K=6 spec=gl2:1160:1 nP=5 nR=5 SKIP_FEW
+RESULT p=59 K=6 spec=gl2:1740:0 nP=5 nR=5 SKIP_FEW
+RESULT p=59 K=6 spec=gl2:1740:1 nP=5 nR=5 SKIP_FEW
+RESULT p=59 K=6 spec=gl2:3480:0 nP=3 nR=3 SKIP_FEW
+RESULT p=59 K=6 spec=gl2:3480:1 nP=3 nR=3 SKIP_FEW

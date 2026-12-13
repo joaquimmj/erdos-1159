@@ -1,0 +1,1 @@
+RESULT p=59 K=6 spec=singer:1:1 nP=1181 nR=1181 UNKNOWN by=cpsat t=210.8

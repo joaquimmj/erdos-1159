@@ -1,0 +1,27 @@
+## review_deepen_chk F 22 12345
+rank C = 37
+frame 39 50 34 10
+F: W=22 K/side=10 |R|=17
+phase 1 nodes 14002143030
+phase 2 nodes 14002143030
+rank on R 17, subcode dim 20
+raw count weight 18: 6
+raw count weight 19: 6
+weight 18 up to scalar: line 0, l1-l2 3, l1+l2 0, OTHER 0
+weight 19 up to scalar: line 0, l1-l2 0, l1+l2 3, OTHER 0
+
+real	10m24.661s
+user	7m33.539s
+sys	0m0.368s
+## review_deepen_chk U 17 777
+rank C = 37
+U: W=17 K/side=8 |R|=17
+phase 1 nodes 11365330034
+phase 2 nodes 11365330034
+raw count weight 10: 364
+weight 10 up to scalar: line 91, l1-l2 0, l1+l2 0, OTHER 0
+
+real	8m14.721s
+user	5m26.474s
+sys	0m0.255s
+## review_deepen_chk U 13 1: A_10=182 (91 up to scalar), nothing else <=13, 4.8 s

@@ -1,0 +1,2 @@
+RESULT p=47 K=6 spec=singer:1:1 nP=753 nR=753 NOSOL by=ls t=45.0
+RESULT p=47 K=6 spec=singer:1:0 nP=2257 nR=2257 NOSOL by=ls t=45.2

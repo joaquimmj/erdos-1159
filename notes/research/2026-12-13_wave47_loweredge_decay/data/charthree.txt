@@ -1,0 +1,9 @@
+q=9 C=4 min=13 last=TIMEOUT (bound 12)
+q=9 C=5 min=13 last=TIMEOUT (bound 12)
+q=9 C=6 min=13 last=TIMEOUT (bound 12)
+q=9 C=7 min=13 last=TIMEOUT (bound 12)
+q=9 C=8 min=13 last=TIMEOUT (bound 12)
+q=27 Frobenius orbits: 261 (sizes [1, 3])
+q=27 C=8 K=5:TIMEOUT K=0:TIMEOUT K=-7:TIMEOUT  Frobenius-invariant min=69 (last call TIMEOUT at bound 68)
+q=27 C=7 K=5:TIMEOUT K=0:TIMEOUT K=-7:TIMEOUT  Frobenius-invariant min=63 (last call TIMEOUT at bound 62)
+# NOTE (review R5): "min" above means the smallest size found before a time-out, not a proven minimum. A (1..7)-set is a (1..8)-set, so the best q = 27 C = 8 value found is <= 63. No q = 27 witness was saved (unverified).

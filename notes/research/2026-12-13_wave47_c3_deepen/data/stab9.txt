@@ -1,0 +1,4 @@
+# scripts/stab9.py on the wave-42 q = 9 type witnesses: printed number = (linear stabiliser count) + (a partial
+# count of semilinear maps x -> T x^3); it is a LOWER BOUND for |Aut(S) in PGammaL(3,9)| (see memo 2.3)
+tAAB 18: 8 ; tAAA 19: 16 ; tABB 23: 1 ; tBBB 22: 3 ; cAAA 22: 18 ; cAAB 21: 6 ; cABB 20: 6 ; cBBB1 19: 18 ; cBBB4 22: 6
+all ten witnesses re-verified: loads in [1,4] (cAAA: {1,3,4}; cBBB1, cBBB4: {1,2,4})

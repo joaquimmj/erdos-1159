@@ -1,0 +1,4 @@
+src/ls.c (repo) q C = 9 4, 12 s: 1 improvements, last: t=0.0 restart=1 new best cost=0 (size 20), FOUND lines: 2
+src/ls.c (repo) q C = 27 6, 12 s: 1 improvements, last: t=0.0 restart=1 new best cost=0 (size 76), FOUND lines: 2
+src/ls.c (repo) q C = 27 5, 12 s: 2 improvements, last: NOTFOUND p=27 C=5 best_cost=10 steps=2287787 time=12.0 restarts=2 hist: 10:1 11:1, FOUND lines: 1
+src/ls.c (repo) q C = 27 4, 12 s: 2 improvements, last: NOTFOUND p=27 C=4 best_cost=22 steps=2372212 time=12.0 restarts=2 hist: 22:1 23:1, FOUND lines: 1

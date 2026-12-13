@@ -1,0 +1,18 @@
+47 octa nP=113 maxorb=24 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.3
+47 octa nP=113 maxorb=24 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=16.4
+47 octa nP=113 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=24.5
+47 octa nP=113 maxorb=24 C=5 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=35.4
+47 singer:37:1 nP=21 maxorb=111 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+47 singer:61:1 nP=13 maxorb=183 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 torus:23 nP=5 maxorb=1587 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 torus:46 nP=3 maxorb=2116 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 toruscyc:23 nP=5 maxorb=1587 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 toruscyc:46 nP=3 maxorb=2116 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 cnd:3 nP=401 SKIPPED (too many orbits)
+47 cnd:4 nP=601 SKIPPED (too many orbits)
+47 cnd:6 nP=401 SKIPPED (too many orbits)
+47 cnd:8 nP=313 SKIPPED (too many orbits)
+47 cnd:12 nP=217 SKIPPED (too many orbits)
+47 cnd:16 nP=169 SKIPPED (too many orbits)
+47 cnd:24 nP=121 maxorb=24 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.2
+47 cnd:24 nP=121 maxorb=24 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=16.3

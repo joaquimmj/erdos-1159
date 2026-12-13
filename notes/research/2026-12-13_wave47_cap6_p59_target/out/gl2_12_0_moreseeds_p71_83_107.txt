@@ -1,0 +1,3 @@
+RESULT p=71 K=6 spec=gl2:12:0 nP=433 nR=433 NOSOL by=ls t=200.1
+RESULT p=83 K=6 spec=gl2:12:0 nP=589 nR=589 NOSOL by=ls t=200.1
+RESULT p=107 K=6 spec=gl2:12:0 nP=973 nR=973 NOSOL by=ls t=200.2

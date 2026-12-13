@@ -1,0 +1,21 @@
+# q = 9 CNF runs (scripts/sat9.py), CaDiCaL 3.1.0 (built from source in scratch), drat-trim, one core, nice 19.
+# CNFs are regenerated deterministically by sat9.py; sha256 of the exact CNF given. DRAT files of UNKNOWN runs were
+# deleted (no certificate exists for an unfinished run).
+# LOCAL=0 encoding (line totalisers, global F and t3+3t4=K, 3-secant normal form):
+q=9 s=18 F=25 K=64 vars=6569 clauses=33302 result=UNKNOWN(60s) cnf_sha256=2b5892c8da2bfd532f7441b158c20b2cf7bd3ca3e09d0a69dc9a8c25f843908f   [s=18 is SAT; control]
+q=9 s=21 F=28 K=91 vars=6581 clauses=33501 result=UNKNOWN(60s) cnf_sha256=bad2f3ac838750a7f7f20b56d60009be01d751c5e66270d778685fcbecae82fd   [s=21 is SAT; control]
+q=9 s=16 F=18 K=51 vars=6534 clauses=32795 result=UNKNOWN(300s) cnf_sha256=ca12966cf20a56e26ccfc33b480eb367cce465e1a9410f5fda044602a66be9f8
+# LOCAL=1 encoding (+ per-point counting identities):
+q=9 s=16 vars=18819 clauses=77931 result=UNKNOWN(240s) cnf_sha256=292014ca5fcc3ac017eee91784cedc6811fcb2958ffb453ca798ef1c61896ab1
+# LOCAL=1, cubes t3 = 18,15,12,9,6,3,0 (25 s each): all UNKNOWN
+t3=18 cnf_sha256=f3ade6ddad9e898296c690565238736afa3bdb1f9a0b27338424a6ca68e50d01
+t3=15 cnf_sha256=0c32d7f7788493bd4e0bfb4ccdff4afddf462fee6b1221f1bb0ba18319f6ae97
+t3=12 cnf_sha256=acb0108947df2c516f6a717e2ea795c6259ab1be2c65c0b7d1f4879b0e45bea8
+t3=9  cnf_sha256=2654ed85457d296b0d827041f4e18db14993f9505a6af44b48ff025f677c7478
+t3=6  cnf_sha256=0cdc0e9199ef887dfccd11cfbce033f6f3701654d22ac4674217ab9e47d45b1b
+t3=3  cnf_sha256=ddb9772fd4c1d4c7f364af4bf98b2aa5cc6b8c62f50a352b0d06612ce4c6e055
+t3=0  cnf_sha256=73b67c7f41a354fb9e135f9da6171d1e22d8755c7cc07a547ad16b0f553077fa
+# CP-SAT (scripts/cpsat9.py, same constraints, 1 worker; NOT certified):
+q=9 s=18 OPTIMAL 7.3 s (control)
+q=9 s=16 INFEASIBLE 22.2 s
+q=9 s=25 UNKNOWN 90 s ; s=17 UNKNOWN 90 s ; s=24 UNKNOWN 90 s
