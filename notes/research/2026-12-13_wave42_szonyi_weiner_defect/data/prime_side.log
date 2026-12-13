@@ -1,0 +1,12 @@
+q7_cap4.txt 0.0
+q11_cap4.txt 0.0
+q13_cap5.txt 0.0
+q17_cap5.txt 0.0
+q19_cap5.txt 0.0
+q7_cap4_k5_s16.txt 0.0
+q7_cap4_k5_s17.txt 0.0
+q7_cap4_k6_s19.txt 0.0
+q7_cap4_k6_s20.txt 0.0
+anneal 5 0.0
+anneal 7 4.7
+ranks {5: {'N': 31, 'rank_F3': 30, 'p_plus_1_mod3': 0}, 7: {'N': 57, 'rank_F3': 57, 'p_plus_1_mod3': 2}, 11: {'N': 133, 'rank_F3': 132, 'p_plus_1_mod3': 0}, 13: {'N': 183, 'rank_F3': 183, 'p_plus_1_mod3': 2}, 17: {'N': 307, 'rank_F3': 306, 'p_plus_1_mod3': 0}, 19: {'N': 381, 'rank_F3': 381, 'p_plus_1_mod3': 2}}

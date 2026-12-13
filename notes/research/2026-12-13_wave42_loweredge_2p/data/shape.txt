@@ -1,0 +1,9 @@
+PG2_13_cap5_s21_1.txt        q=13 C=5 |S|=21  min_R #(lines>=3 through R)=1   delta_1=57  PropD>=12  SW-threshold=36
+PG2_19_cap5_s33_1.txt        q=19 C=5 |S|=33  min_R #(lines>=3 through R)=2   delta_1=129  PropD>=31  SW-threshold=62
+PG2_17_cap5_s33_1.txt        q=17 C=5 |S|=33  min_R #(lines>=3 through R)=2   delta_1=143  PropD>=31  SW-threshold=52
+PG2_37_cap5_s77_1.txt        q=37 C=5 |S|=77  min_R #(lines>=3 through R)=8   delta_1=721  PropD>=173  SW-threshold=163
+ls_p17_C6_s34.txt            q=17 C=6 |S|=34  min_R #(lines>=3 through R)=1   delta_1=161  PropD>=23  SW-threshold=52
+ls_p19_C6_s38.txt            q=19 C=6 |S|=38  min_R #(lines>=3 through R)=2   delta_1=189  PropD>=29  SW-threshold=62
+ls_p29_C8_s65.txt            q=29 C=8 |S|=65  min_R #(lines>=3 through R)=6   delta_1=517  PropD>=48  SW-threshold=114
+char3 S_A                    q=9 C=4 |S|=18  min_R #(lines>=3 through R)=0   delta_1=41  PropD>=14  SW-threshold=21
+char3 S_A                    q=27 C=4 |S|=54  min_R #(lines>=3 through R)=0   delta_1=287  PropD>=132  SW-threshold=103

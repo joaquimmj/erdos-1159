@@ -1,0 +1,33 @@
+(1) weighted ceiling at the C = 4 centre, |A| = 2p+1
+  p=101: tbar=0 -> 0.5050p ; tbar=1.5 -> 0.5000p (shift 0.50) ; tbar=h -> 0.4035p ;  |A|/4=0.5025p, |A|/5=0.4020p
+  p=1009: tbar=0 -> 0.5005p ; tbar=1.5 -> 0.5000p (shift 0.50) ; tbar=h -> 0.4004p ;  |A|/4=0.5002p, |A|/5=0.4002p
+  p=10007: tbar=0 -> 0.5000p ; tbar=1.5 -> 0.5000p (shift 0.50) ; tbar=h -> 0.4000p ;  |A|/4=0.5000p, |A|/5=0.4000p
+(2) weighted A2* (C = 4 centre)
+  p=101 d0=0 rho=0: tbar=0 0.5578p ; tbar=1.5 0.5497p (shift 0.816) ; tbar=sigma(simple contact everywhere) 0.4183p
+  p=101 d0=10 rho=0: tbar=0 0.6408p ; tbar=1.5 0.6315p (shift 0.938) ; tbar=sigma(simple contact everywhere) 0.4581p
+  p=101 d0=10 rho=5: tbar=0 0.6738p ; tbar=1.5 0.6636p (shift 1.036) ; tbar=sigma(simple contact everywhere) 0.4927p
+  p=1009 d0=0 rho=0: tbar=0 0.5558p ; tbar=1.5 0.5550p (shift 0.832) ; tbar=sigma(simple contact everywhere) 0.4168p
+  p=1009 d0=10 rho=0: tbar=0 0.5645p ; tbar=1.5 0.5637p (shift 0.845) ; tbar=sigma(simple contact everywhere) 0.4213p
+  p=1009 d0=10 rho=5: tbar=0 0.5673p ; tbar=1.5 0.5665p (shift 0.853) ; tbar=sigma(simple contact everywhere) 0.4245p
+  p=10007 d0=0 rho=0: tbar=0 0.5556p ; tbar=1.5 0.5555p (shift 0.833) ; tbar=sigma(simple contact everywhere) 0.4167p
+  p=10007 d0=10 rho=0: tbar=0 0.5565p ; tbar=1.5 0.5564p (shift 0.834) ; tbar=sigma(simple contact everywhere) 0.4171p
+  p=10007 d0=10 rho=5: tbar=0 0.5567p ; tbar=1.5 0.5567p (shift 0.835) ; tbar=sigma(simple contact everywhere) 0.4175p
+(3) dimension heuristic, C = 4 centre, |M'| = p
+  p=101 beta=0.333 gamma=1: max margin/p^2 = -0.2684 at h=81 (h_exist=0.816p); contradiction possible: False
+  p=101 beta=0.333 gamma=2: max margin/p^2 = -0.2681 at h=81 (h_exist=0.816p); contradiction possible: False
+  p=101 beta=0.500 gamma=1: max margin/p^2 = -0.4751 at h=100 (h_exist=1.000p); contradiction possible: False
+  p=101 beta=0.500 gamma=2: max margin/p^2 = -0.4702 at h=100 (h_exist=1.000p); contradiction possible: False
+  p=101 beta=0.667 gamma=1: max margin/p^2 = -inf at h=None (h_exist=1.155p); contradiction possible: False
+  p=101 beta=0.667 gamma=2: max margin/p^2 = -inf at h=None (h_exist=1.155p); contradiction possible: False
+  p=1009 beta=0.333 gamma=1: max margin/p^2 = -0.2973 at h=823 (h_exist=0.816p); contradiction possible: False
+  p=1009 beta=0.333 gamma=2: max margin/p^2 = -0.2967 at h=823 (h_exist=0.816p); contradiction possible: False
+  p=1009 beta=0.500 gamma=1: max margin/p^2 = -0.4975 at h=1008 (h_exist=1.000p); contradiction possible: False
+  p=1009 beta=0.500 gamma=2: max margin/p^2 = -0.4970 at h=1008 (h_exist=1.000p); contradiction possible: False
+  p=1009 beta=0.667 gamma=1: max margin/p^2 = -inf at h=None (h_exist=1.155p); contradiction possible: False
+  p=1009 beta=0.667 gamma=2: max margin/p^2 = -inf at h=None (h_exist=1.155p); contradiction possible: False
+  p=10007 beta=0.333 gamma=1: max margin/p^2 = -0.2994 at h=8170 (h_exist=0.816p); contradiction possible: False
+  p=10007 beta=0.333 gamma=2: max margin/p^2 = -0.2994 at h=8170 (h_exist=0.816p); contradiction possible: False
+  p=10007 beta=0.500 gamma=1: max margin/p^2 = -0.4998 at h=10006 (h_exist=1.000p); contradiction possible: False
+  p=10007 beta=0.500 gamma=2: max margin/p^2 = -0.4997 at h=10006 (h_exist=1.000p); contradiction possible: False
+  p=10007 beta=0.667 gamma=1: max margin/p^2 = -inf at h=None (h_exist=1.155p); contradiction possible: False
+  p=10007 beta=0.667 gamma=2: max margin/p^2 = -inf at h=None (h_exist=1.155p); contradiction possible: False

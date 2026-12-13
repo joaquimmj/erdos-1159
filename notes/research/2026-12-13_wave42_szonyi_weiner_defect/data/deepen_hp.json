@@ -1,0 +1,493 @@
+[
+ {
+  "kind": "witness",
+  "p": 7,
+  "s": 16,
+  "file": "q7_cap4.txt",
+  "N": 57,
+  "cap": 4,
+  "minload": 1,
+  "delta0_modp": 37,
+  "LB3_modp": 13,
+  "delta0_Z": 28,
+  "LB3_Z": 4,
+  "LB3_modp_over_p": 1.86,
+  "delta0_over_N": 0.649
+ },
+ {
+  "kind": "random",
+  "p": 7,
+  "s": 16,
+  "delta0_modp": [
+   39,
+   34,
+   39,
+   36,
+   38
+  ],
+  "LB3_modp_over_p": [
+   2.14,
+   1.43,
+   2.14,
+   1.71,
+   2.0
+  ],
+  "delta0_over_N": [
+   0.684,
+   0.596,
+   0.684,
+   0.632,
+   0.667
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 11,
+  "s": 21,
+  "file": "q11_cap4.txt",
+  "N": 133,
+  "cap": 4,
+  "minload": 1,
+  "delta0_modp": 49,
+  "LB3_modp": 13,
+  "delta0_Z": 28,
+  "LB3_Z": -8,
+  "LB3_modp_over_p": 1.18,
+  "delta0_over_N": 0.368
+ },
+ {
+  "kind": "random",
+  "p": 11,
+  "s": 21,
+  "delta0_modp": [
+   95,
+   97,
+   101,
+   91,
+   97
+  ],
+  "LB3_modp_over_p": [
+   5.36,
+   5.55,
+   5.91,
+   5.0,
+   5.55
+  ],
+  "delta0_over_N": [
+   0.714,
+   0.729,
+   0.759,
+   0.684,
+   0.729
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 13,
+  "s": 29,
+  "file": "q13_cap5.txt",
+  "N": 183,
+  "cap": 5,
+  "minload": 1,
+  "delta0_modp": 122,
+  "LB3_modp": 80,
+  "delta0_Z": 111,
+  "LB3_Z": 69,
+  "LB3_modp_over_p": 6.15,
+  "delta0_over_N": 0.667
+ },
+ {
+  "kind": "random",
+  "p": 13,
+  "s": 29,
+  "delta0_modp": [
+   134,
+   136,
+   138,
+   143,
+   134
+  ],
+  "LB3_modp_over_p": [
+   7.08,
+   7.23,
+   7.38,
+   7.77,
+   7.08
+  ],
+  "delta0_over_N": [
+   0.732,
+   0.743,
+   0.754,
+   0.781,
+   0.732
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 17,
+  "s": 44,
+  "file": "q17_cap5.txt",
+  "N": 307,
+  "cap": 5,
+  "minload": 1,
+  "delta0_modp": 229,
+  "LB3_modp": 175,
+  "delta0_Z": 215,
+  "LB3_Z": 161,
+  "LB3_modp_over_p": 10.29,
+  "delta0_over_N": 0.746
+ },
+ {
+  "kind": "random",
+  "p": 17,
+  "s": 44,
+  "delta0_modp": [
+   229,
+   236,
+   232,
+   229,
+   228
+  ],
+  "LB3_modp_over_p": [
+   10.29,
+   10.71,
+   10.47,
+   10.29,
+   10.24
+  ],
+  "delta0_over_N": [
+   0.746,
+   0.769,
+   0.756,
+   0.746,
+   0.743
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 19,
+  "s": 50,
+  "file": "q19_cap5.txt",
+  "N": 381,
+  "cap": 5,
+  "minload": 1,
+  "delta0_modp": 288,
+  "LB3_modp": 228,
+  "delta0_Z": 268,
+  "LB3_Z": 208,
+  "LB3_modp_over_p": 12.0,
+  "delta0_over_N": 0.756
+ },
+ {
+  "kind": "random",
+  "p": 19,
+  "s": 50,
+  "delta0_modp": [
+   294,
+   297,
+   286,
+   285,
+   275
+  ],
+  "LB3_modp_over_p": [
+   12.32,
+   12.47,
+   11.89,
+   11.84,
+   11.32
+  ],
+  "delta0_over_N": [
+   0.772,
+   0.78,
+   0.751,
+   0.748,
+   0.722
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 23,
+  "s": 56,
+  "file": "PG2_23_cap5_56pts.txt",
+  "N": 553,
+  "cap": 5,
+  "minload": 1,
+  "delta0_modp": 385,
+  "LB3_modp": 313,
+  "delta0_Z": 357,
+  "LB3_Z": 285,
+  "LB3_modp_over_p": 13.61,
+  "delta0_over_N": 0.696
+ },
+ {
+  "kind": "random",
+  "p": 23,
+  "s": 56,
+  "delta0_modp": [
+   440,
+   426,
+   431,
+   440,
+   430
+  ],
+  "LB3_modp_over_p": [
+   16.0,
+   15.39,
+   15.61,
+   16.0,
+   15.57
+  ],
+  "delta0_over_N": [
+   0.796,
+   0.77,
+   0.779,
+   0.796,
+   0.778
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 29,
+  "s": 78,
+  "file": "PG2_29_cap5_78pts.txt",
+  "N": 871,
+  "cap": 5,
+  "minload": 1,
+  "delta0_modp": 598,
+  "LB3_modp": 508,
+  "delta0_Z": 572,
+  "LB3_Z": 482,
+  "LB3_modp_over_p": 17.52,
+  "delta0_over_N": 0.687
+ },
+ {
+  "kind": "random",
+  "p": 29,
+  "s": 78,
+  "delta0_modp": [
+   701,
+   709,
+   686,
+   702,
+   701
+  ],
+  "LB3_modp_over_p": [
+   21.07,
+   21.34,
+   20.55,
+   21.1,
+   21.07
+  ],
+  "delta0_over_N": [
+   0.805,
+   0.814,
+   0.788,
+   0.806,
+   0.805
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 37,
+  "s": 77,
+  "file": "cap5_PG2_37_coords.txt",
+  "N": 1407,
+  "cap": 5,
+  "minload": 1,
+  "delta0_modp": 987,
+  "LB3_modp": 873,
+  "delta0_Z": 931,
+  "LB3_Z": 817,
+  "LB3_modp_over_p": 23.59,
+  "delta0_over_N": 0.701
+ },
+ {
+  "kind": "random",
+  "p": 37,
+  "s": 77,
+  "delta0_modp": [
+   1195,
+   1181,
+   1187,
+   1196,
+   1181
+  ],
+  "LB3_modp_over_p": [
+   29.22,
+   28.84,
+   29.0,
+   29.24,
+   28.84
+  ],
+  "delta0_over_N": [
+   0.849,
+   0.839,
+   0.844,
+   0.85,
+   0.839
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 41,
+  "s": 99,
+  "file": "p41_K5.txt",
+  "N": 1723,
+  "cap": 5,
+  "minload": 1,
+  "delta0_modp": 1348,
+  "LB3_modp": 1222,
+  "delta0_Z": 1303,
+  "LB3_Z": 1177,
+  "LB3_modp_over_p": 29.8,
+  "delta0_over_N": 0.782
+ },
+ {
+  "kind": "random",
+  "p": 41,
+  "s": 99,
+  "delta0_modp": [
+   1448,
+   1439,
+   1438,
+   1459,
+   1462
+  ],
+  "LB3_modp_over_p": [
+   32.24,
+   32.02,
+   32.0,
+   32.51,
+   32.59
+  ],
+  "delta0_over_N": [
+   0.84,
+   0.835,
+   0.835,
+   0.847,
+   0.849
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 47,
+  "s": 129,
+  "file": "PG2_47_cap6_129pts.txt",
+  "N": 2257,
+  "cap": 6,
+  "minload": 1,
+  "delta0_modp": 1765,
+  "LB3_modp": 1621,
+  "delta0_Z": 1693,
+  "LB3_Z": 1549,
+  "LB3_modp_over_p": 34.49,
+  "delta0_over_N": 0.782
+ },
+ {
+  "kind": "random",
+  "p": 47,
+  "s": 129,
+  "delta0_modp": [
+   1877,
+   1886,
+   1894,
+   1881,
+   1907
+  ],
+  "LB3_modp_over_p": [
+   36.87,
+   37.06,
+   37.23,
+   36.96,
+   37.51
+  ],
+  "delta0_over_N": [
+   0.832,
+   0.836,
+   0.839,
+   0.833,
+   0.845
+  ]
+ },
+ {
+  "kind": "witness",
+  "p": 61,
+  "s": 195,
+  "file": "cap6_PG2_61_coords.txt",
+  "N": 3783,
+  "cap": 6,
+  "minload": 1,
+  "delta0_modp": 3081,
+  "LB3_modp": 2895,
+  "delta0_Z": 3003,
+  "LB3_Z": 2817,
+  "LB3_modp_over_p": 47.46,
+  "delta0_over_N": 0.814
+ },
+ {
+  "kind": "random",
+  "p": 61,
+  "s": 195,
+  "delta0_modp": [
+   3151,
+   3119,
+   3141,
+   3168,
+   3150
+  ],
+  "LB3_modp_over_p": [
+   48.61,
+   48.08,
+   48.44,
+   48.89,
+   48.59
+  ],
+  "delta0_over_N": [
+   0.833,
+   0.824,
+   0.83,
+   0.837,
+   0.833
+  ]
+ },
+ {
+  "kind": "S_A",
+  "p": 9,
+  "s": 18,
+  "N": 91,
+  "cap": 4,
+  "minload": 1,
+  "delta0_modp": 19,
+  "LB3_modp": -11,
+  "delta0_Z": 19,
+  "LB3_Z": -11,
+  "LB3_modp_over_p": -1.22,
+  "delta0_over_N": 0.209,
+  "n1_values_off_sides_inS": [
+   3
+  ],
+  "n1_values_off_sides_notS": [
+   6
+  ]
+ },
+ {
+  "kind": "S_A",
+  "p": 27,
+  "s": 54,
+  "N": 757,
+  "cap": 4,
+  "minload": 1,
+  "delta0_modp": 55,
+  "LB3_modp": -29,
+  "delta0_Z": 55,
+  "LB3_Z": -29,
+  "LB3_modp_over_p": -1.07,
+  "delta0_over_N": 0.073,
+  "n1_values_off_sides_inS": [
+   9
+  ],
+  "n1_values_off_sides_notS": [
+   18
+  ]
+ }
+]

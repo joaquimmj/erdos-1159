@@ -340,3 +340,15 @@ papers.
 - **CiteSeerX record 10.1.1.11.6355** [meta]: listed by OpenAlex as a submitted-version location of Illés–Pisinger 2001
   (J. Heuristics 7, 59–76). Plausibly the DIKU technical report 97-13, but UNVERIFIED (no title or report number in the
   record; host not reachable from here). The most promising route to the IP01 table.
+
+## 2026-12-13: waves 42–44 (related Sylvester–Gallai literature)
+
+Citations only (titles and abstracts checked on arXiv; full texts not read or stored). Related to the (x, x^p) /
+linearised Sylvester–Gallai families met in the wave-44 SG-core lead and the characteristic-3 cubic sets of wave 42;
+neither paper addresses bounded-load blocking sets or c(Π).
+- **X. Roulleau, *The cuspidal cubic and line arrangements with only triple points*, arXiv:2412.19334**: line
+  arrangements with only triple points attached to the cuspidal cubic in small characteristic; relevant as a
+  characteristic-p source of Sylvester–Gallai-free configurations of the (x, x^p) type.
+- **L. Kühne, T. Szemberg, H. Tutaj-Gasińska, *Line arrangements with many triple points*, arXiv:2401.14766**:
+  arrangements with many triple points, including finite-field examples; relevant as a comparison family for
+  SG-free / triple-point-rich sets in positive characteristic.

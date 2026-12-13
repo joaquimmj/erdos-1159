@@ -1,0 +1,6 @@
+p=13 s=26 cpl=False fold=False F hist=[0, 84, 60, 15, 5, 19] Krange=[48,72] -> INFEASIBLE 
+p=13 s=27 cpl=False fold=False F hist=[0, 79, 55, 24, 14, 5, 6] Krange=[52,78] -> UNKNOWN 
+p=13 s=28 cpl=False fold=False F hist=[0, 77, 50, 28, 9, 19] Krange=[57,83] -> OPTIMAL |K|=83 |D|=0 K by F-load=[0, 6, 29, 22, 7, 19] D by F-load=[0, 0, 0, 0, 0, 0]
+p=13 s=29 cpl=False fold=False F hist=[0, 74, 46, 30, 15, 18] Krange=[61,87] -> OPTIMAL |K|=79 |D|=13 K by F-load=[0, 1, 22, 25, 14, 17] D by F-load=[0, 1, 8, 2, 1, 1]
+p=13 s=30 cpl=False fold=False F hist=[0, 69, 47, 30, 18, 19] Krange=[66,92] -> UNKNOWN 
+p=13 s=31 cpl=False fold=False F hist=[0, 66, 44, 31, 23, 19] Krange=[72,96] -> OPTIMAL |K|=94 |D|=3 K by F-load=[0, 9, 14, 30, 22, 19] D by F-load=[0, 3, 0, 0, 0, 0]

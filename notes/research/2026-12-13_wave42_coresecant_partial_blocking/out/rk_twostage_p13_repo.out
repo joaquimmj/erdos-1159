@@ -1,0 +1,5 @@
+p=13 s=29 repo cap-5 set |U|=88: stage1 none
+p=13 s=29 repo cap-5 set |U|=89: stage1 none
+p=13 s=29 repo cap-5 set |U|=90: stage1 none
+p=13 s=29 repo cap-5 set |U|=91: stage1 none
+p=13 s=29 repo cap-5 set |U|=92 (E=22): stage2 OPTIMAL (79, 13, (91, 13, 27, 52))

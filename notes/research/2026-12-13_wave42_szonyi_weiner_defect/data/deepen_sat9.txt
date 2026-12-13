@@ -1,0 +1,10 @@
+# q = 9 full-plane SAT (deepen_sat9.py), CaDiCaL 3.1.0, one core, nice 19
+# encoding v1 (4 fixed points: frame on a 4-secant + origin): s=16 run aborted after ~9 CPU-min, no answer
+# encoding v2 (P on two 4-secants, 5 fixed points; see deepen.md 2.1):
+q=9 s=16 status=UNKNOWN (timeout 240 s)
+q=9 s=25 status=UNKNOWN (timeout 110 s)
+q=9 s=24 status=UNKNOWN (timeout 110 s)
+# s=17 not run (budget); s=21 decided SAT by deepen_types.py (type cAAB witness in deepen_types.jsonl)
+# deepen_phi27.py output:
+# q=9 : weight 18, point sums {0}, rank A = 37, rank [A|v] = 38 -> v NOT in code
+# q=27: weight 54, point sums {0}, rank A = 217, rank [A|v] = 218 -> v NOT in code
