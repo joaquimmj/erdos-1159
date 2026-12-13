@@ -1,0 +1,18 @@
+# chunk id q C cls case expected   (one line per chunk, in chunk order; '#' lines ignored)
+0 inv17_00 17 4 inv 0 open
+1 inv17_01 17 4 inv 1 open
+2 inv17_02 17 4 inv 2 open
+3 inv17_03 17 4 inv 3 open
+4 inv17_04 17 4 inv 4 open
+5 inv17_05 17 4 inv 5 open
+6 inv17_06 17 4 inv 6 open
+7 inv17_07 17 4 inv 7 open
+8 inv17_08 17 4 inv 8 open
+9 inv17_09 17 4 inv 9 open
+10 inv17_10 17 4 inv 10 open
+11 inv17_11 17 4 inv 11 open
+12 nst3_17_00 17 4 nst3 0 UNSAT
+13 nst3_17_01 17 4 nst3 1 UNSAT
+14 nst3_11_00 11 4 nst3 0 SAT
+15 nst3_11_01 11 4 nst3 1 UNSAT
+16 inv13_00 13 4 inv 0 UNSAT

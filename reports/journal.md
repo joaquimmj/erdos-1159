@@ -194,3 +194,10 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   memo; only the three best never-tried combinations are worked on (`notes/research/2026-12-13_wave62b_combo*/`).
 - The owner approved GitHub Actions compute. The PG(2,17) cap-4 involution-stabiliser cases are being packaged as
   `compute/c17inv/` for the generic `compute` workflow (dispatch after an independent check).
+
+## 2026-12-13 23:55 UTC: compute/c17inv committed and dispatched
+- `compute/c17inv/`: the 12 open involution-stabiliser cases of a cap-4 blocking set in PG(2,17) (chunks 0–11) plus
+  5 controls (chunks 12–16: order-3 cases at q = 17 known UNSAT, q = 11 Klein SAT, q = 11 and q = 13 UNSAT). Encoding
+  identical to wave 61 (CNF hashes match). Streamed LRAT checked by two checkers; UNSAT only if both pass, SAT only
+  if `src/verify.py` passes. Local controls: 3/3 PASS. Independent check: READY.
+- Dispatched with the generic `compute` workflow: name=c17inv, chunks=17, tools=yes (run id below when known).
