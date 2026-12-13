@@ -1,0 +1,27 @@
+family	sampled	stored_kind	logged_items	logged_runner_h	estimate_GB_zstd19	band_GB	lrat_alt_GB	est_runner_h	note
+T3	6	DRAT	1711	44.3	15.55	13.12-25.74	51.3	48	
+B627	4	DRAT	3346	8.0	2.87	1.76-16.60	0.7	8	 logged text DRAT total 98.9 GB
+B739	4	DRAT	18480	141.5	77.04	62.67-130.56	89.8	148	
+B826	3	DRAT	6600	315.3	142.97	125.90-216.40	261.0	327	
+B825C	4	DRAT	7680	28.5	12.27	10.32-45.76	24.6	31	
+B825	2	DRAT	6600	29.4	20.40	16.43-30.82	37.8	33	cross-check only (8-25 primary split)
+BLX928	6	DRAT	1016400	480	700.3	476.2-1076.5	1025.3	743	local core-h of the sample x leaves (no per-leaf log)
+BLX1031	6	DRAT	435600	1663	1671.7	538.1-2974.3	3305.4	2596	local core-h of the sample x leaves (no per-leaf log)
+C:7-25	2	LRAT	71168	205	245	242-246	-	205	raw text 1.2 TB; pinned-xccl lemmas/logged 0.08
+C:7-26	2	LRAT	95440	100	1082	1075-1090	-	100	raw text 5.3 TB; pinned-xccl lemmas/logged 1.00
+C:7-27	1	LRAT	179960	665	7605	7605-7605	-	665	raw text 37.4 TB; pinned-xccl lemmas/logged 1.00
+C:7-28	2	LRAT	28280	127	1418	1415-1421	-	127	raw text 7.0 TB; pinned-xccl lemmas/logged 1.00
+C:8-27	1	LRAT	24180	281	412	412-412	-	281	raw text 2.0 TB; pinned-xccl lemmas/logged 0.10
+C:8-28	1	LRAT	33920	165	1794	1794-1794	-	165	raw text 8.8 TB; pinned-xccl lemmas/logged 1.00
+C:8-29	1	LRAT	52080	610	7052	7052-7052	-	610	raw text 34.9 TB; pinned-xccl lemmas/logged 1.00
+C:8-30	1	LRAT	39100	998	11302	11302-11302	-	998	raw text 56.0 TB; pinned-xccl lemmas/logged 1.00
+C:8-31	1	LRAT	14140	660	7512	7512-7512	-	660	raw text 37.3 TB; pinned-xccl lemmas/logged 1.00
+C:9-29	1	LRAT	4620	188	257	257-257	-	188	raw text 1.3 TB; pinned-xccl lemmas/logged 0.09
+C:9-30	1	LRAT	8620	136	1556	1556-1556	-	136	raw text 7.7 TB; pinned-xccl lemmas/logged 1.00
+C:9-31	1	LRAT	14260	728	7822	7822-7822	-	728	raw text 39.0 TB; pinned-xccl lemmas/logged 1.00
+C:9-32	1	LRAT	5520	360	3980	3980-3980	-	360	raw text 19.9 TB; pinned-xccl lemmas/logged 1.00
+C:10-32	1	LRAT	1860	150	1018	1018-1018	-	150	raw text 5.1 TB; pinned-xccl lemmas/logged 0.32
+C:10-33	1	LRAT	1380	119	1319	1319-1319	-	119	raw text 6.6 TB; pinned-xccl lemmas/logged 1.00
+C:11-34	1	LRAT	620	105	766	766-766	-	105	raw text 3.9 TB; pinned-xccl lemmas/logged 0.32
+C total		LRAT	575148		55.1 TB	55.1-55.2 TB			raw text 273 TB
+DRAT families total (route B + frames + T4)					2643 GB			2738

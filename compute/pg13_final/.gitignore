@@ -1,0 +1,9 @@
+zenodo/
+proof_archive/store/
+**/work/
+__pycache__/
+*.lrat
+*.lrat.gz
+*.lrat.zst
+*.drat
+*.cnf

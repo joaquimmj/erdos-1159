@@ -1,0 +1,14 @@
+# End-to-end test of run640.sh (2026-12-12), tools built by compute/xcc/tools.sh:
+# TOOLS lrat-check-strict 2e3b2dc0ecf938addbd779d42877b6ed69d9a985 src e22e60b14e4232d0 (patched lrat-check.c)
+# TOOLS lrat-trim e4d9bd93af444c6575a908a24da2c4130cb2a1c7 src 16236d5af885f24a version 0.2.1-rc3
+# CaDiCaL 3.1.0 (commit e4d9bd93af444c6575a908a24da2c4130cb2a1c7)
+# Formula: gen640.build for a random frame of the PG(2,7) set results/q7_cap4.txt (control640.params, K = 6) plus the
+# 49 point units of the affine set with one point moved inside its column (control (c); UNSAT).  sha256 of the CNF below.
+# run640.sh as archived (KEEP_PROOF=0, then KEEP_PROOF=1; the LRAT text is identical in both runs):
+R640	neg7	UNSAT	651434bec7881c377e60ce1af9601284ddf1ada676870270cc0586bdcdcd66f6	e2470d070fa03ca98a0a96a84c45c6a452fce0e201b5b05bbec1a43d4c08ee78:32310	lrat-check-strict:c VERIFIED/rc0 lrat-trim:s VERIFIED/rc20	solve=0.2s total=0.2s	cnf:neg7.cnf
+R640	neg7	UNSAT	651434bec7881c377e60ce1af9601284ddf1ada676870270cc0586bdcdcd66f6	e2470d070fa03ca98a0a96a84c45c6a452fce0e201b5b05bbec1a43d4c08ee78:32310,29b5820dc01fb30f0154cf8dd5d682fb7bbc138737a75352d914b44489381dc6:10769	lrat-check-strict:c VERIFIED/rc0 lrat-trim:s VERIFIED/rc20	solve=0.2s total=0.2s	cnf:neg7.cnf
+# Tampered copies of that LRAT proof (1,012 lines), each given to both checkers:
+#   original                                   : lrat-check-strict 'c VERIFIED'                          ; lrat-trim exit 20 's VERIFIED'
+#   final empty-clause line with its hints cut : lrat-check-strict 'c STRICT: hints end without a conflict'; lrat-trim exit 1, no verdict
+#   final empty-clause line removed            : lrat-check-strict 'c NOT VERIFIED'                      ; lrat-trim exit 0, no verdict
+# run640.sh writes UNSAT only with both verdicts, so neither tampered proof would be accepted.

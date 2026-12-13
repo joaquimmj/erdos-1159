@@ -1,0 +1,16 @@
+# python3 compute/pg13_final/c627_t40/control640.py <cadical 3.1.0 binary> 2 7   (2026-12-12; gen640.py sha256/16 592002927dce9340, control640.py f2a0009eb38c60af)
+CONTROL q7_cap4.txt p=7 C=4 frame 0: |A|=12 |S at inf|=4 sel=3 types_in=6 types_out=5 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL q7_cap4.txt p=7 C=4 frame 1: |A|=12 |S at inf|=4 sel=3 types_in=5 types_out=5 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL test_sets/q7_cap4_k5_s16.txt p=7 C=4 frame 0: |A|=14 |S at inf|=2 sel=5 types_in=5 types_out=5 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL test_sets/q7_cap4_k5_s16.txt p=7 C=4 frame 1: |A|=15 |S at inf|=1 sel=6 types_in=5 types_out=5 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL test_sets/q7_cap4_k5_s17.txt p=7 C=4 frame 0: |A|=13 |S at inf|=4 sel=3 types_in=5 types_out=7 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL test_sets/q7_cap4_k5_s17.txt p=7 C=4 frame 1: |A|=13 |S at inf|=4 sel=3 types_in=6 types_out=7 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL test_sets/q7_cap4_k6_s19.txt p=7 C=4 frame 0: |A|=16 |S at inf|=3 sel=4 types_in=5 types_out=5 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL test_sets/q7_cap4_k6_s19.txt p=7 C=4 frame 1: |A|=15 |S at inf|=4 sel=3 types_in=5 types_out=6 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL test_sets/q7_cap4_k6_s20.txt p=7 C=4 frame 0: |A|=16 |S at inf|=4 sel=3 types_in=4 types_out=5 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL test_sets/q7_cap4_k6_s20.txt p=7 C=4 frame 1: |A|=16 |S at inf|=4 sel=3 types_in=4 types_out=5 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL q11_cap4.txt p=11 C=4 frame 0: |A|=20 |S at inf|=1 sel=0 types_in=1 types_out=2 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL q11_cap4.txt p=11 C=4 frame 1: |A|=20 |S at inf|=1 sel=0 types_in=1 types_out=2 (a) SAT (b) SAT model-ok=True (c) UNSAT (d) UNSAT -> OK
+CONTROL q13_cap5.txt p=13 C=5 frame 0: |A|=28 |S at inf|=1 sel=0 types_in=23 types_out=30 (a) SAT (b) skipped model-ok=False (c) UNSAT (d) UNSAT -> OK
+CONTROL q13_cap5.txt p=13 C=5 frame 1: |A|=28 |S at inf|=1 sel=0 types_in=24 types_out=29 (a) SAT (b) skipped model-ok=False (c) UNSAT (d) UNSAT -> OK
+CONTROLS 14/14 OK
