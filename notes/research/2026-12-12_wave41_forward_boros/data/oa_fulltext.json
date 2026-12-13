@@ -1,0 +1,1565 @@
+{
+ "has property B(p+2)": [
+  {
+   "openalex": "W7249243999",
+   "title": "PG(2,p^3), p>2 has property B(p+2)",
+   "year": 1988,
+   "doi": null,
+   "authors": [
+    "Endre Boros"
+   ]
+  },
+  {
+   "openalex": "W7241970510",
+   "title": "Erdős Problem 664's Block-Design Conclusion Holds for Certain Punctured Projective André Planes: Erdős Problem 664, Block-Design Variant: Bounded Intersections in Punctured André Planes",
+   "year": 2026,
+   "doi": "https://doi.org/10.5281/zenodo.24732985",
+   "authors": [
+    "Yi Yu"
+   ]
+  },
+  {
+   "openalex": "W4415879046",
+   "title": "Blocking sets from a union of plane curves",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+   "authors": [
+    "Shamil Asgarli",
+    "Dragos Ghioca",
+    "Chi Hoi Yip"
+   ]
+  },
+  {
+   "openalex": "W2063550606",
+   "title": "Transfer of Fourier Multipliers into Schur Multipliers and Sumsets in a Discrete Group",
+   "year": 2011,
+   "doi": "https://doi.org/10.4153/cjm-2011-053-9",
+   "authors": [
+    "Stefan Neuwirth",
+    "Éric Ricard"
+   ]
+  },
+  {
+   "openalex": "W3095875270",
+   "title": "Quantitative aspects of unconditionality",
+   "year": 2008,
+   "doi": null,
+   "authors": [
+    "Stefan Neuwirth"
+   ]
+  }
+ ],
+ "Property B(s) and projective planes": [
+  {
+   "openalex": "W7249094792",
+   "title": "Property B(s) and projective planes",
+   "year": 1985,
+   "doi": null,
+   "authors": [
+    "H. L. Abbott",
+    "A. H. Liu"
+   ]
+  },
+  {
+   "openalex": "W4237818372",
+   "title": "Hypergraphs",
+   "year": 1994,
+   "doi": "https://doi.org/10.1002/9781118032497.ch15",
+   "authors": [
+    "Tommy R. Jensen",
+    "Bjarne Toft"
+   ]
+  },
+  {
+   "openalex": "W4415879046",
+   "title": "Blocking sets from a union of plane curves",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+   "authors": [
+    "Shamil Asgarli",
+    "Dragos Ghioca",
+    "Chi Hoi Yip"
+   ]
+  }
+ ],
+ "property B(s)": [
+  {
+   "openalex": "W7249330670",
+   "title": "Minimal families lacking property B(s). II",
+   "year": 1980,
+   "doi": null,
+   "authors": [
+    "R. S. Silverman",
+    "A. Stein"
+   ]
+  },
+  {
+   "openalex": "W1964240948",
+   "title": "Comparison theorems for functional differential equations with deviating arguments",
+   "year": 1981,
+   "doi": "https://doi.org/10.2969/jmsj/03330509",
+   "authors": [
+    "T. Kusano",
+    "Manabu Naito"
+   ]
+  },
+  {
+   "openalex": "W2050698347",
+   "title": "Norm attaining operators on some classical Banach spaces",
+   "year": 1983,
+   "doi": "https://doi.org/10.2140/pjm.1983.105.427",
+   "authors": [
+    "Walter Schachermayer"
+   ]
+  },
+  {
+   "openalex": "W4237818372",
+   "title": "Hypergraphs",
+   "year": 1994,
+   "doi": "https://doi.org/10.1002/9781118032497.ch15",
+   "authors": [
+    "Tommy R. Jensen",
+    "Bjarne Toft"
+   ]
+  },
+  {
+   "openalex": "W2012699368",
+   "title": "On fields with Property (B)",
+   "year": 2014,
+   "doi": "https://doi.org/10.1090/s0002-9939-2014-11925-3",
+   "authors": [
+    "Francesco Amoroso",
+    "Sinnou David",
+    "Umberto M. Zannier"
+   ]
+  },
+  {
+   "openalex": "W2158628968",
+   "title": "Inverse zero-sum problems III",
+   "year": 2010,
+   "doi": "https://doi.org/10.4064/aa141-2-1",
+   "authors": [
+    "Weidong Gao",
+    "Alfred Geroldinger",
+    "David J. Grynkiewicz"
+   ]
+  },
+  {
+   "openalex": "W2884070321",
+   "title": "Properties 𝐴 and 𝐵 of 𝑛th Order Linear Differential Equations with Deviating Argument",
+   "year": 1999,
+   "doi": "https://doi.org/10.1515/gmj.1999.553",
+   "authors": [
+    "Roman Koplatadze",
+    "Giorgi Kvinikadze",
+    "Ioannis P. Stavroulakis"
+   ]
+  },
+  {
+   "openalex": "W2344460771",
+   "title": null,
+   "year": 1999,
+   "doi": "https://doi.org/10.1023/a:1022962129926",
+   "authors": [
+    "Roman Koplatadze",
+    "Giorgi Kvinikadze",
+    "Ioannis P. Stavroulakis"
+   ]
+  },
+  {
+   "openalex": "W2080190157",
+   "title": "On the Generalized -Riesz Difference Sequence Space and -Property",
+   "year": 2009,
+   "doi": "https://doi.org/10.1155/2009/385029",
+   "authors": [
+    "Metin Başarır",
+    "Mustafa Kayıkçı"
+   ]
+  },
+  {
+   "openalex": "W2716941741",
+   "title": "Asymptotic behaviour of a class of third order delay-differential equations",
+   "year": 2000,
+   "doi": null,
+   "authors": [
+    "N. Parhi",
+    "Seshadev Padhi"
+   ]
+  },
+  {
+   "openalex": "W2004604977",
+   "title": "Properties of Third‐Order Nonlinear Functional Differential Equations with Mixed Arguments",
+   "year": 2011,
+   "doi": "https://doi.org/10.1155/2011/857860",
+   "authors": [
+    "Blanka Baculíková"
+   ]
+  },
+  {
+   "openalex": "W2094804702",
+   "title": "Barrelledness conditions onC 0 (E)",
+   "year": 1978,
+   "doi": "https://doi.org/10.1007/bf01226496",
+   "authors": [
+    "Antonio Marquina",
+    "Jesús María Sanz-Serna"
+   ]
+  },
+  {
+   "openalex": "W1972740121",
+   "title": "Splitting Strongly Almost Disjoint Families",
+   "year": 1986,
+   "doi": "https://doi.org/10.1090/s0002-9947-1986-0831204-9",
+   "authors": [
+    "András Sándor Hajnal",
+    "István Juhász",
+    "Saharon Shelah"
+   ]
+  },
+  {
+   "openalex": "W2028932094",
+   "title": "Optimisation and hypergraph theory",
+   "year": 1990,
+   "doi": "https://doi.org/10.1016/0377-2217(90)90004-u",
+   "authors": [
+    "C. Berge"
+   ]
+  },
+  {
+   "openalex": "W2030290364",
+   "title": "On the existence of zero-sum subsequences of distinct lengths",
+   "year": 2012,
+   "doi": "https://doi.org/10.1216/rmj-2012-42-2-583",
+   "authors": [
+    "Benjamin Girard"
+   ]
+  },
+  {
+   "openalex": "W4361234040",
+   "title": "Oscillation and Property B for third-order differential equations with advanced arguments",
+   "year": 2016,
+   "doi": null,
+   "authors": [
+    "Blanka Baculíková",
+    "Jozef Džurina"
+   ]
+  },
+  {
+   "openalex": "W4319261042",
+   "title": "On Zero-Sum Sequences in Z/nZ + Z/nZ",
+   "year": 2003,
+   "doi": "https://doi.org/10.5281/zenodo.7607523",
+   "authors": [
+    "Weidong Gao",
+    "Alfred Geroldinger"
+   ]
+  },
+  {
+   "openalex": "W2006646285",
+   "title": "An equivalence theorem on properties A, B for third order differential equations",
+   "year": 1997,
+   "doi": "https://doi.org/10.1007/bf01783478",
+   "authors": [
+    "Mariella Cecchi",
+    "Zuzana Došlá",
+    "Mauro Marini"
+   ]
+  },
+  {
+   "openalex": "W2320934496",
+   "title": "On A Combinatorial Problem III",
+   "year": 1969,
+   "doi": "https://doi.org/10.4153/cmb-1969-051-5",
+   "authors": [
+    "Paul Erdős"
+   ]
+  },
+  {
+   "openalex": "W7221595682",
+   "title": "A proof of the theorem according to which every prime number possesses property B",
+   "year": 2010,
+   "doi": "https://doi.org/10.18453/rosdok_id00005826",
+   "authors": [
+    "Christian Reiher"
+   ]
+  },
+  {
+   "openalex": "W1995256611",
+   "title": "A note on Riesz spaces with property-b",
+   "year": 2006,
+   "doi": "https://doi.org/10.1007/s10587-006-0054-0",
+   "authors": [
+    "Şafak Alpay",
+    "Birol Altın",
+    "Cevriye Tonyali"
+   ]
+  },
+  {
+   "openalex": "W2079353031",
+   "title": "On the regularity of thePn-integral and its application to summable trigonometric series",
+   "year": 1974,
+   "doi": "https://doi.org/10.2140/pjm.1974.55.233",
+   "authors": [
+    "S. N. Mukhopadhyay"
+   ]
+  },
+  {
+   "openalex": "W2018076929",
+   "title": "On Third Order Differential Equations with Property A and B",
+   "year": 1999,
+   "doi": "https://doi.org/10.1006/jmaa.1998.6247",
+   "authors": [
+    "Mariella Cecchi",
+    "Zuzana Došlá",
+    "Mauro Marini"
+   ]
+  },
+  {
+   "openalex": "W4245338716",
+   "title": "On Property B of Families of Sets",
+   "year": 1980,
+   "doi": "https://doi.org/10.4153/cmb-1980-063-6",
+   "authors": [
+    "H. L. Abbott",
+    "A. C. Liu"
+   ]
+  },
+  {
+   "openalex": "W2963434953",
+   "title": "Zero Lie product determined Banach algebras, II",
+   "year": 2019,
+   "doi": "https://doi.org/10.1016/j.jmaa.2019.02.034",
+   "authors": [
+    "Jerónimo Alaminos",
+    "Matej Brešar",
+    "J. Extremera",
+    "A. R. Villena"
+   ]
+  },
+  {
+   "openalex": "W1982201382",
+   "title": "On property B and on Steiner systems",
+   "year": 1977,
+   "doi": "https://doi.org/10.1007/bf01179788",
+   "authors": [
+    "Hans Ludwig de Vries"
+   ]
+  },
+  {
+   "openalex": "W1993332336",
+   "title": "On property (B) of higher order delay differential equations",
+   "year": 2012,
+   "doi": "https://doi.org/10.5817/am2012-4-301",
+   "authors": [
+    "Blanka Baculíková",
+    "Jozef Džurina"
+   ]
+  },
+  {
+   "openalex": "W2089842120",
+   "title": "The Br property and chromatic numbers of generalized graphs",
+   "year": 1972,
+   "doi": "https://doi.org/10.1016/0095-8956(72)90031-7",
+   "authors": [
+    "Marcel Herzog",
+    "Johanan Schönheim"
+   ]
+  },
+  {
+   "openalex": "W2770713192",
+   "title": "Property B of the Four-Dimensional Neutral Difference System",
+   "year": 2017,
+   "doi": "https://doi.org/10.1007/978-981-10-6409-8_9",
+   "authors": [
+    "Jana Krejčová"
+   ]
+  },
+  {
+   "openalex": "W2406055284",
+   "title": "Weyl Type Theorems for Unbounded Hyponormal Operators",
+   "year": 2015,
+   "doi": "https://doi.org/10.5666/kmj.2015.55.3.531",
+   "authors": [
+    "Anuradha Gupta",
+    "Karuna Mamtani"
+   ]
+  },
+  {
+   "openalex": "W2117932221",
+   "title": "SOLUTION TO $\\overline{\\partial}$-EQUATIONS WITH EXACT SUPPORT ON PSEUDO-CONVEX MANIFOLDS",
+   "year": 2007,
+   "doi": "https://doi.org/10.1142/s0219887807002090",
+   "authors": [
+    "Osama Abdelkader",
+    "Sayed Saber"
+   ]
+  },
+  {
+   "openalex": "W2110033558",
+   "title": "Improper Choosability and Property B",
+   "year": 2012,
+   "doi": "https://doi.org/10.1002/jgt.21680",
+   "authors": [
+    "Ross J. Kang"
+   ]
+  },
+  {
+   "openalex": "W7248364540",
+   "title": "On construction hypergraphs without property B",
+   "year": 1990,
+   "doi": null,
+   "authors": [
+    "Geoffrey Exoo"
+   ]
+  },
+  {
+   "openalex": "W4244092470",
+   "title": "The Local Lemma",
+   "year": 2000,
+   "doi": "https://doi.org/10.1002/0471722154.ch5",
+   "authors": [
+    "Noga Alon",
+    "Joel Spencer"
+   ]
+  },
+  {
+   "openalex": "W2564613993",
+   "title": "On Higher-Order Generalized Emden-Fowler Differential Equations with Delay Argument",
+   "year": 2016,
+   "doi": "https://doi.org/10.1007/s10958-016-3195-1",
+   "authors": [
+    "Alexander Domoshnitsky",
+    "Roman Koplatadze"
+   ]
+  },
+  {
+   "openalex": "W2005827724",
+   "title": "APPROXIMATELY BIPROJECTIVE BANACH ALGEBRAS AND NILPOTENT IDEALS",
+   "year": 2012,
+   "doi": "https://doi.org/10.1017/s0004972712000251",
+   "authors": [
+    "Hasan Pourmahmood-Aghababa"
+   ]
+  },
+  {
+   "openalex": "W1987078941",
+   "title": "On the oscillation of solutions of higher order Emden–Fowler state dependent advanced differential equations",
+   "year": 2001,
+   "doi": "https://doi.org/10.1016/s0362-546x(01)00507-7",
+   "authors": [
+    "Elena Litsyn",
+    "Ioannis P. Stavroulakis"
+   ]
+  },
+  {
+   "openalex": "W2057350555",
+   "title": "Equitable two-colorings of uniform hypergraphs",
+   "year": 2014,
+   "doi": "https://doi.org/10.1016/j.ejc.2014.08.029",
+   "authors": [
+    "Dmitry Aleksandrovich Shabanov"
+   ]
+  },
+  {
+   "openalex": "W2002247754",
+   "title": "A Class of Countably Paracompact Spaces",
+   "year": 1970,
+   "doi": "https://doi.org/10.1090/s0002-9939-1970-0256349-x",
+   "authors": [
+    "Phillip Zenor"
+   ]
+  },
+  {
+   "openalex": "W2009908788",
+   "title": "Property (B) and oscillation of third-order differential equations with mixed arguments",
+   "year": 2013,
+   "doi": "https://doi.org/10.1515/jaa-2013-0004",
+   "authors": [
+    "Jozef Džurina",
+    "Blanka Baculíková"
+   ]
+  },
+  {
+   "openalex": "W2334247092",
+   "title": "Small height in fields generated by singular moduli",
+   "year": 2016,
+   "doi": "https://doi.org/10.1090/proc/13058",
+   "authors": [
+    "Aurélien Galateau"
+   ]
+  },
+  {
+   "openalex": "W2057750410",
+   "title": "Localized SVEP, Property (b) and Property (ab)",
+   "year": 2013,
+   "doi": "https://doi.org/10.1007/s00009-013-0257-1",
+   "authors": [
+    "Pietro Aiena",
+    "Jesús R. Guillén",
+    "Pedro Peña"
+   ]
+  },
+  {
+   "openalex": "W4280539792",
+   "title": "A multiplicative property for zero-sums I",
+   "year": 2022,
+   "doi": "https://doi.org/10.1016/j.disc.2022.112974",
+   "authors": [
+    "David J. Grynkiewicz",
+    "Chao Liu"
+   ]
+  },
+  {
+   "openalex": "W2332549450",
+   "title": "Disconjugate operators and related differential equations",
+   "year": 1999,
+   "doi": "https://doi.org/10.14232/ejqtde.1999.5.4",
+   "authors": [
+    "Zuzana Došlá",
+    "Mariella Cecchi",
+    "Mauro Marini"
+   ]
+  },
+  {
+   "openalex": "W1979318534",
+   "title": "Subspaces with property (b) in locally convex spaces of quasi-barrelled type",
+   "year": 1980,
+   "doi": "https://doi.org/10.1017/s0305004100057649",
+   "authors": [
+    "Bella Tsirulnikov"
+   ]
+  },
+  {
+   "openalex": "W1685507114",
+   "title": "Approximate Hypergraph Coloring under Low-discrepancy and Related Promises",
+   "year": 2015,
+   "doi": "https://doi.org/10.1184/r1/6603560",
+   "authors": [
+    "Vijay Bhattiprolu",
+    "Venkatesan Guruswami",
+    "Euiwoong Lee"
+   ]
+  },
+  {
+   "openalex": "W2739893856",
+   "title": "Tensor product and property (b)",
+   "year": 2017,
+   "doi": "https://doi.org/10.1007/s10998-017-0207-y",
+   "authors": [
+    "Mohammad H. M. Rashid"
+   ]
+  },
+  {
+   "openalex": "W3137657259",
+   "title": "On (monotonically) metacompact subspaces of GO-spaces and related conclusions",
+   "year": 2021,
+   "doi": "https://doi.org/10.1016/j.topol.2021.107672",
+   "authors": [
+    "Liang-Xue Peng",
+    "Chunjie Ma",
+    "Lijun Wang"
+   ]
+  },
+  {
+   "openalex": "W2166968710",
+   "title": "Some generalizations of Property B and the splitting property",
+   "year": 1999,
+   "doi": "https://doi.org/10.1007/bf01609875",
+   "authors": [
+    "Péter L. Erdős"
+   ]
+  },
+  {
+   "openalex": "W7242598485",
+   "title": "Certified Partial Results for Property B at Uniformity 5",
+   "year": 2026,
+   "doi": "https://doi.org/10.5281/zenodo.24813591",
+   "authors": [
+    "Stylianos Iordanis"
+   ]
+  },
+  {
+   "openalex": "W2262056127",
+   "title": "Fixed point theorems in Banach spaces with normal structure",
+   "year": 2001,
+   "doi": null,
+   "authors": [
+    "Dilip Ganguly",
+    "Debasish Bandyopadhyay"
+   ]
+  },
+  {
+   "openalex": "W175761755",
+   "title": "Oscillatory Properties of Solutions of Generalized Emden–Fowler Equations",
+   "year": 2013,
+   "doi": "https://doi.org/10.1007/978-1-4614-7333-6_4",
+   "authors": [
+    "Roman Koplatadze"
+   ]
+  },
+  {
+   "openalex": "W2064855039",
+   "title": "On reflexivity of operators",
+   "year": 1987,
+   "doi": "https://doi.org/10.1016/0022-247x(87)90042-4",
+   "authors": [
+    "José Barría",
+    "H. W. Kim",
+    "Carl M. Pearcy"
+   ]
+  },
+  {
+   "openalex": "W1969809069",
+   "title": "The structure of maximal zero-sum free sequences",
+   "year": 2010,
+   "doi": "https://doi.org/10.4064/aa143-1-2",
+   "authors": [
+    "Gautami Bhowmik",
+    "Immanuel Halupczok",
+    "Jan-Christoph Schlage-Puchta"
+   ]
+  },
+  {
+   "openalex": "W1950797339",
+   "title": "On the oscillation of solutions of higher order emden—fowler advanced differential equaitions",
+   "year": 1998,
+   "doi": "https://doi.org/10.1080/00036819808840679",
+   "authors": [
+    "Ivan Tarielovich Kiguradze",
+    "Ioannis P. Stavroulakis"
+   ]
+  },
+  {
+   "openalex": "W2088042372",
+   "title": "Randomized algorithms for colourings of hypergraphs",
+   "year": 2008,
+   "doi": "https://doi.org/10.1070/sm2008v199n07abeh003955",
+   "authors": [
+    "Dmitry Aleksandrovich Shabanov"
+   ]
+  },
+  {
+   "openalex": "W2039746870",
+   "title": "Chlodovsky type operators on parabolic domain",
+   "year": 2014,
+   "doi": "https://doi.org/10.15352/bjma/1381782083",
+   "authors": [
+    "Sezgin Sucu",
+    "Ertan İbikli"
+   ]
+  },
+  {
+   "openalex": "W126688531",
+   "title": "Denseness of norm attaining mappings",
+   "year": 2006,
+   "doi": null,
+   "authors": [
+    "María Dolores Acosta Vigil"
+   ]
+  },
+  {
+   "openalex": "W1991584634",
+   "title": "Spaces of Vector‐Valued Integrable Functions and Localization of Bounded Subsets",
+   "year": 1995,
+   "doi": "https://doi.org/10.1002/mana.19951740109",
+   "authors": [
+    "Miguel Florencio",
+    "Fernando Mayoral",
+    "Pedro J. Paúl"
+   ]
+  },
+  {
+   "openalex": "W2033138158",
+   "title": "On Banach lattices with Levi norms",
+   "year": 2006,
+   "doi": "https://doi.org/10.1090/s0002-9939-06-08536-4",
+   "authors": [
+    "Birol Altın"
+   ]
+  },
+  {
+   "openalex": "W2766376322",
+   "title": "Qualitative properties of solutions of higher order difference equations with deviating arguments",
+   "year": 2017,
+   "doi": "https://doi.org/10.3934/dcdsb.2018016",
+   "authors": [
+    "Alina Gleska",
+    "Małgorzata Migda"
+   ]
+  },
+  {
+   "openalex": "W2593379477",
+   "title": "Asymptotic behavior of third-order functional differential equations with a negative middle term",
+   "year": 2017,
+   "doi": "https://doi.org/10.1186/s13662-017-1127-0",
+   "authors": [
+    "Jozef Džurina",
+    "Irena Jadlovská"
+   ]
+  },
+  {
+   "openalex": "W2901304164",
+   "title": "On the b-weakly compact operators",
+   "year": 2018,
+   "doi": null,
+   "authors": [
+    "Morvarid Aghazadeh"
+   ]
+  },
+  {
+   "openalex": "W2921860614",
+   "title": "Nonlinear Quotients of Banach Spaces",
+   "year": 2016,
+   "doi": null,
+   "authors": [
+    "Sheng Zhang"
+   ]
+  },
+  {
+   "openalex": "W7204145176",
+   "title": "An Exact Locked-Permutation Certificate for Property B: m(5) >= 33",
+   "year": 2026,
+   "doi": "https://doi.org/10.5281/zenodo.22070116",
+   "authors": [
+    "Ayush Agarwal"
+   ]
+  },
+  {
+   "openalex": "W1993905265",
+   "title": "Applications of variational equations to ordinary and partial differential equations—Multiple solutions of boundary value problems",
+   "year": 1975,
+   "doi": "https://doi.org/10.1016/0022-0396(75)90039-x",
+   "authors": [
+    "Klaus Schmitt"
+   ]
+  },
+  {
+   "openalex": "W2736999695",
+   "title": "The Relationship between M-Weakly Compact Operator and Order Weaky Compact Operator",
+   "year": 2013,
+   "doi": null,
+   "authors": [
+    "Kazem Haghnejad Azar",
+    "Mina Matin"
+   ]
+  },
+  {
+   "openalex": "W7214078447",
+   "title": "The Scaling Window of Random $k$-SAT",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2609.26222",
+   "authors": [
+    "Gaia Carenini"
+   ]
+  },
+  {
+   "openalex": "W3026695703",
+   "title": "Operator Differential Equations",
+   "year": 2020,
+   "doi": "https://doi.org/10.1201/9780429321689-18",
+   "authors": [
+    "Leonid Berezansky",
+    "Alexander Domoshnitsky",
+    "Roman Koplatadze"
+   ]
+  },
+  {
+   "openalex": "W7168236019",
+   "title": "Probabilistic Methods and Random Graphs",
+   "year": 2026,
+   "doi": "https://doi.org/10.1017/9781009585835.005",
+   "authors": [
+    "Dhruv Mubayi",
+    "Jacques A. Verstraete"
+   ]
+  },
+  {
+   "openalex": "W7249243999",
+   "title": "PG(2,p^3), p>2 has property B(p+2)",
+   "year": 1988,
+   "doi": null,
+   "authors": [
+    "Endre Boros"
+   ]
+  },
+  {
+   "openalex": "W2057677172",
+   "title": "On solutions of third order nonlinear differential equations",
+   "year": 2006,
+   "doi": "https://doi.org/10.1007/s11533-005-0004-3",
+   "authors": [
+    "Ivan Mojsej",
+    "Ján Ohriska"
+   ]
+  },
+  {
+   "openalex": "W7220915011",
+   "title": "Property B for random non-uniform hypergraphs",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2610.07379",
+   "authors": [
+    "Grzegorz Ryn",
+    "Jakub Kozik"
+   ]
+  },
+  {
+   "openalex": "W2015734290",
+   "title": "Intersection properties of functions on cardinals",
+   "year": 1986,
+   "doi": "https://doi.org/10.1017/s0305004100066081",
+   "authors": [
+    "Greg G. Gibbon"
+   ]
+  },
+  {
+   "openalex": "W7249211314",
+   "title": "Paracompactness and property b",
+   "year": 1989,
+   "doi": null,
+   "authors": [
+    "Jiguang Jiang"
+   ]
+  },
+  {
+   "openalex": "W7224108960",
+   "title": "A Nonuniform Counterexample in Weighted Hypergraph Coloring",
+   "year": 2026,
+   "doi": "https://doi.org/10.2139/ssrn.7674721",
+   "authors": [
+    "Alex Chan"
+   ]
+  },
+  {
+   "openalex": "W2809241422",
+   "title": "A study on monotonically metacompact and property (A) ((B))",
+   "year": 2018,
+   "doi": "https://doi.org/10.1016/j.topol.2018.06.003",
+   "authors": [
+    "Liang-Xue Peng",
+    "Lijun Wang"
+   ]
+  },
+  {
+   "openalex": "W2887974077",
+   "title": "Polychromatic colorings and cover decompositions of hypergraphs",
+   "year": 2018,
+   "doi": "https://doi.org/10.1016/j.amc.2018.07.019",
+   "authors": [
+    "Tingting Li",
+    "Xia Zhang"
+   ]
+  },
+  {
+   "openalex": "W3082690547",
+   "title": "Random hypergraphs and property B",
+   "year": 2020,
+   "doi": "https://doi.org/10.1016/j.ejc.2020.103205",
+   "authors": [
+    "Lech Duraj",
+    "Jakub Kozik",
+    "Dmitry Aleksandrovich Shabanov"
+   ]
+  },
+  {
+   "openalex": "W1991103027",
+   "title": "Families of sets having property B",
+   "year": 1981,
+   "doi": "https://doi.org/10.1007/bf01849785",
+   "authors": [
+    "Neil H. Williams"
+   ]
+  },
+  {
+   "openalex": "W2024402189",
+   "title": "Equivalency for Disconjugate Operators",
+   "year": 2001,
+   "doi": "https://doi.org/10.1002/1522-2616(200107)227:1<19::aid-mana19>3.0.co;2-5",
+   "authors": [
+    "Mariella Cecchi",
+    "Zuzana Došlá",
+    "Mauro Marini"
+   ]
+  },
+  {
+   "openalex": "W2588689382",
+   "title": "Asymptotic behaviour of solutions of delay differential equations of $n$-th order",
+   "year": 2001,
+   "doi": null,
+   "authors": [
+    "N. Parhi",
+    "Seshadev Padhi"
+   ]
+  },
+  {
+   "openalex": "W2056549601",
+   "title": "EXTENDED WEYL TYPE THEOREMS AND PERTURBATIONS",
+   "year": 2010,
+   "doi": "https://doi.org/10.1353/mpr.2010.0011",
+   "authors": [
+    "Mohammed Berkani",
+    "Hassan Zariouh"
+   ]
+  },
+  {
+   "openalex": "W1965820285",
+   "title": "The transversal property implies Property B",
+   "year": 1976,
+   "doi": "https://doi.org/10.1007/bf02082693",
+   "authors": [
+    "G. Hoffmann",
+    "Péter Komjáth"
+   ]
+  },
+  {
+   "openalex": "W2461360729",
+   "title": "41 Counterexamples to property (B) of the discrete time bomber problem",
+   "year": 2016,
+   "doi": "https://doi.org/10.1007/s10479-016-2265-6",
+   "authors": [
+    "Takashi Kamihigashi"
+   ]
+  },
+  {
+   "openalex": "W7217360408",
+   "title": "Oscillation and property (B) of third order delay difference equations with a damping term",
+   "year": 2023,
+   "doi": null,
+   "authors": [
+    "Srinivasan R., Dharuman C., Graef J.R., Thandapani E.",
+    "Dharuman C.",
+    "Graef J.R.",
+    "Thandapani E."
+   ]
+  },
+  {
+   "openalex": "W1481751351",
+   "title": "On property (B) in Musielak-Orlicz sequence spaces of Bochner type",
+   "year": 2000,
+   "doi": null,
+   "authors": [
+    "Paweł Kolwicz"
+   ]
+  },
+  {
+   "openalex": "W4406904701",
+   "title": "Noncanonical Third-Order Advanced Differential Equations of Unstable Type: Oscillation and Property B via Canonical Transform",
+   "year": 2025,
+   "doi": "https://doi.org/10.3390/axioms14020091",
+   "authors": [
+    "Bose Rani",
+    "George E. Chatzarakis",
+    "E. Thandapani"
+   ]
+  },
+  {
+   "openalex": "W2089120790",
+   "title": "On asymptotic behaviors of solutions of “almost linear” and essential nonlinear functional differential equations",
+   "year": 2008,
+   "doi": "https://doi.org/10.1016/j.na.2008.11.074",
+   "authors": [
+    "Roman Koplatadze"
+   ]
+  },
+  {
+   "openalex": "W2568845398",
+   "title": "Tipos de holomorfia em Espaços de Banach",
+   "year": 2014,
+   "doi": null,
+   "authors": [
+    "Leodan A. Torres"
+   ]
+  },
+  {
+   "openalex": "W2100333653",
+   "title": "Hille–Wintner type comparison criteria for the half-linear differential equations of third order",
+   "year": 2014,
+   "doi": "https://doi.org/10.1515/jaa-2014-0011",
+   "authors": [
+    "Jozef Kiseľák"
+   ]
+  },
+  {
+   "openalex": "W4416696355",
+   "title": "Flatness and Nonforking without the Continuum Hypothesis",
+   "year": 2025,
+   "doi": "https://doi.org/10.48550/arxiv.2509.01785",
+   "authors": [
+    "Philani Rodney Majozi"
+   ]
+  },
+  {
+   "openalex": "W2047135167",
+   "title": "Some properties of non-bicolorable hypergraphs and the four-color problem",
+   "year": 1996,
+   "doi": "https://doi.org/10.1016/0166-218x(95)00028-p",
+   "authors": [
+    "C. Berge"
+   ]
+  },
+  {
+   "openalex": "W83819121",
+   "title": "Families of 4-Sets Without Property B.",
+   "year": 2001,
+   "doi": null,
+   "authors": [
+    "H. L. Abbott",
+    "Donovan R. Hare"
+   ]
+  },
+  {
+   "openalex": "W2066932693",
+   "title": "Intersections of nilpotent Hall subgroups",
+   "year": 1971,
+   "doi": "https://doi.org/10.2140/pjm.1971.36.331",
+   "authors": [
+    "Marcel Herzog"
+   ]
+  },
+  {
+   "openalex": "W1964505990",
+   "title": "On property B",
+   "year": 1976,
+   "doi": "https://doi.org/10.1016/0095-8956(76)90067-8",
+   "authors": [
+    "David S. Johnson"
+   ]
+  },
+  {
+   "openalex": "W4377832862",
+   "title": "Perturbations of Weyl’s Theorems for Unbounded Class-A Operators",
+   "year": 2023,
+   "doi": "https://doi.org/10.31642/jokmc/2018/100113",
+   "authors": [
+    "Dalia Sami"
+   ]
+  },
+  {
+   "openalex": "W1937760090",
+   "title": "A characterization of paracompactness of locally Lindelöf spaces",
+   "year": 1993,
+   "doi": "https://doi.org/10.21099/tkbjm/1496162266",
+   "authors": [
+    "Lecheng Yang"
+   ]
+  },
+  {
+   "openalex": "W7248616508",
+   "title": "Comparison theorems for differential equations with several deviations. The case of property B.",
+   "year": 2002,
+   "doi": null,
+   "authors": [
+    "R. G. Koplatadze"
+   ]
+  },
+  {
+   "openalex": "W260995842",
+   "title": "On asymptotic property of solutions of higher order functional differential equations",
+   "year": 2011,
+   "doi": null,
+   "authors": [
+    "Seshadev Padhi",
+    "Chenyin Qian"
+   ]
+  }
+ ],
+ "Intersection properties of families containing sets of nearly the same size": [
+  {
+   "openalex": "W2101258583",
+   "title": "INTERSECTION PROPERTIES OF FAMILIES CONTAINING SETS OF NEARLY THE SAME SIZE",
+   "year": null,
+   "doi": null,
+   "authors": [
+    "Paul Erdős",
+    "R Silverman",
+    "Alan H. Stein"
+   ]
+  },
+  {
+   "openalex": "W4415879046",
+   "title": "Blocking sets from a union of plane curves",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+   "authors": [
+    "Shamil Asgarli",
+    "Dragos Ghioca",
+    "Chi Hoi Yip"
+   ]
+  }
+ ],
+ "covering number of Galois-planes": [
+  {
+   "openalex": "W2130964243",
+   "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+   "year": 2001,
+   "doi": "https://doi.org/10.1023/a:1026517829321",
+   "authors": [
+    "Tibor Illés",
+    "David Pisinger"
+   ]
+  }
+ ],
+ "covering number of finite projective planes": [
+  {
+   "openalex": "W2130964243",
+   "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+   "year": 2001,
+   "doi": "https://doi.org/10.1023/a:1026517829321",
+   "authors": [
+    "Tibor Illés",
+    "David Pisinger"
+   ]
+  }
+ ],
+ "maximal strong representative systems": [
+  {
+   "openalex": "W2605050281",
+   "title": "Blocking sets and maximal strong representative systems in finite projective planes",
+   "year": 1991,
+   "doi": null,
+   "authors": [
+    "Tibor Illés",
+    "Tamás Szőnyi",
+    "Ferenc Wettl"
+   ]
+  },
+  {
+   "openalex": "W2070377429",
+   "title": "The spectrum of minimal blocking sets",
+   "year": 1999,
+   "doi": "https://doi.org/10.1016/s0012-365x(99)00082-5",
+   "authors": [
+    "Stefano Innamorati",
+    "Antonio Maturo"
+   ]
+  },
+  {
+   "openalex": "W4316506186",
+   "title": "Large blocking sets in PG(2,q2)",
+   "year": 2023,
+   "doi": "https://doi.org/10.1016/j.ffa.2022.102152",
+   "authors": [
+    "Tamás Szőnyi",
+    "Zsuzsa Weiner"
+   ]
+  },
+  {
+   "openalex": "W4412646976",
+   "title": "Partitioning the flags of PG(2,q) into strong representative systems",
+   "year": 2008,
+   "doi": "https://doi.org/10.55016/ojs/cdm.v3i1.61981",
+   "authors": [
+    "Csaba Mengyán"
+   ]
+  },
+  {
+   "openalex": "W2609907665",
+   "title": "Minimal Multiple Blocking Sets",
+   "year": 2018,
+   "doi": "https://doi.org/10.37236/7810",
+   "authors": [
+    "Anurag Bishnoi",
+    "Sam Mattheus",
+    "Jeroen Schillewaert"
+   ]
+  },
+  {
+   "openalex": "W2741766169",
+   "title": "Cooperative Games, Finite Geometries and Hyperstructures",
+   "year": 2003,
+   "doi": null,
+   "authors": [
+    "Antonio Maturo"
+   ]
+  },
+  {
+   "openalex": "W1740006672",
+   "title": "Forcing Posets with Large Dimension to Contain Large Standard Examples",
+   "year": 2015,
+   "doi": "https://doi.org/10.1007/s00373-015-1624-4",
+   "authors": [
+    "Csaba Bíró",
+    "Peter Hamburger",
+    "Attila Pór",
+    "William T. Trotter"
+   ]
+  },
+  {
+   "openalex": "W2558915550",
+   "title": "Partition dimension of projective planes",
+   "year": 2017,
+   "doi": "https://doi.org/10.1016/j.ejc.2017.05.002",
+   "authors": [
+    "Zoltán L. Blázsik",
+    "Zoltán Lóránt Nagy"
+   ]
+  },
+  {
+   "openalex": "W2019273286",
+   "title": "Blocking sets of the classical unital",
+   "year": 2015,
+   "doi": "https://doi.org/10.1016/j.ffa.2015.02.004",
+   "authors": [
+    "Aart Blokhuis",
+    "Andries E. Brouwer",
+    "Dieter Jungnickel",
+    "Vedran Krčadinac",
+    "Sara Rottey"
+   ]
+  },
+  {
+   "openalex": "W4415879046",
+   "title": "Blocking sets from a union of plane curves",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+   "authors": [
+    "Shamil Asgarli",
+    "Dragos Ghioca",
+    "Chi Hoi Yip"
+   ]
+  },
+  {
+   "openalex": "W1975454870",
+   "title": "Blocking sets in PG(2, qn) from cones of PG(2n, q)",
+   "year": 2006,
+   "doi": "https://doi.org/10.1007/s10801-006-9102-y",
+   "authors": [
+    "Francesco Mazzocca",
+    "Olga Polverino"
+   ]
+  },
+  {
+   "openalex": "W4389995691",
+   "title": "Classification of minimal blocking sets in PG(2,9)",
+   "year": 2023,
+   "doi": "https://doi.org/10.1007/s00022-023-00702-5",
+   "authors": [
+    "Arne Botteldoorn",
+    "Kris Coolsaet",
+    "Veerle Fack"
+   ]
+  },
+  {
+   "openalex": "W2573632767",
+   "title": "Bounds for complete arcs in finite projective planes",
+   "year": 2016,
+   "doi": null,
+   "authors": [
+    "E. V. D. Pichanick"
+   ]
+  },
+  {
+   "openalex": "W4402955460",
+   "title": "New Results on Arcs in Projective Hjelmslev Planes over Small Chain Rings",
+   "year": 2024,
+   "doi": "https://doi.org/10.48550/arxiv.2409.02099",
+   "authors": [
+    "Thomas Honold",
+    "Michael Kiermaier",
+    "Ivan Landjev"
+   ]
+  },
+  {
+   "openalex": "W3120277083",
+   "title": "Graphs and finite geometries",
+   "year": 2020,
+   "doi": "https://doi.org/10.15476/elte.2019.110",
+   "authors": [
+    "Zoltán L. Blázsik"
+   ]
+  }
+ ],
+ "legitimate colorings of projective planes": [
+  {
+   "openalex": "W2046223482",
+   "title": "Legitimate colorings of projective planes",
+   "year": 1989,
+   "doi": "https://doi.org/10.1007/bf01788662",
+   "authors": [
+    "Noga Alon",
+    "Zoltán Füredi"
+   ]
+  },
+  {
+   "openalex": "W2766860801",
+   "title": "Compressão de Entropia e Colorações Legítimas em Planos Projetivos",
+   "year": 2017,
+   "doi": "https://doi.org/10.13140/rg.2.2.10886.73283",
+   "authors": [
+    "Rodrigo Bissacot",
+    "Luís Doin"
+   ]
+  },
+  {
+   "openalex": "W7241939626",
+   "title": "An asymptotic version of the Burris--Schelp conjecture for regular graphs of fixed degree",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2611.40105",
+   "authors": [
+    "Sebastian Czerwiński"
+   ]
+  },
+  {
+   "openalex": "W4285804632",
+   "title": "A General Framework for Hypergraph Coloring",
+   "year": 2022,
+   "doi": "https://doi.org/10.1137/21m1421015",
+   "authors": [
+    "Ian M. Wanless",
+    "David R. Wood"
+   ]
+  },
+  {
+   "openalex": "W7162301990",
+   "title": "Balanced intersection size distributions in finite geometries and vector spaces",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2605.23644",
+   "authors": [
+    "Zoltán Lóránt Nagy",
+    "Zsuzsa Weiner"
+   ]
+  },
+  {
+   "openalex": "W7225127089",
+   "title": "Two-coloring the points of a projective plane",
+   "year": 2026,
+   "doi": "https://doi.org/10.48550/arxiv.2610.41357",
+   "authors": [
+    "Aart Blokhuis",
+    "Ádám Markó",
+    "Tamás Szőnyi",
+    "Zsuzsa Weiner"
+   ]
+  },
+  {
+   "openalex": "W2965172573",
+   "title": "Beyond the Lovász Local Lemma: Point to Set Correlations and Their Algorithmic Applications",
+   "year": 2019,
+   "doi": "https://doi.org/10.1109/focs.2019.00049",
+   "authors": [
+    "Dimitris Achlioptas",
+    "Fotis Iliopoulos",
+    "Alistair Sinclair"
+   ]
+  },
+  {
+   "openalex": "W2991590939",
+   "title": "Stochastic Local Search and the Lovasz Local Lemma",
+   "year": 2019,
+   "doi": null,
+   "authors": [
+    "Fotios Iliopoulos"
+   ]
+  }
+ ],
+ "blocking set with at most": [
+  {
+   "openalex": "W2152935891",
+   "title": "Blocking Coloured Point Sets",
+   "year": 2010,
+   "doi": "https://doi.org/10.48550/arxiv.1002.0190",
+   "authors": [
+    "Greg Aloupis",
+    "Brad Ballinger",
+    "Sébastien Collette",
+    "Stefan Langerman",
+    "Attila Pór"
+   ]
+  },
+  {
+   "openalex": "W2952389794",
+   "title": "Blocking Colored Point Sets",
+   "year": 2012,
+   "doi": "https://doi.org/10.1007/978-1-4614-0110-0_4",
+   "authors": [
+    "Greg Aloupis",
+    "Brad Ballinger",
+    "Sébastien Collette",
+    "Stefan Langerman",
+    "Attila Pór"
+   ]
+  },
+  {
+   "openalex": "W2125513242",
+   "title": "Combinatorial problems in finite geometry and lacunary polynomials",
+   "year": 2003,
+   "doi": "https://doi.org/10.48550/arxiv.math/0304463",
+   "authors": [
+    "Aart Blokhuis"
+   ]
+  },
+  {
+   "openalex": "W3155341823",
+   "title": "Matrix Factorization Under Contamination",
+   "year": 2020,
+   "doi": null,
+   "authors": [
+    "Peter Ballen"
+   ]
+  },
+  {
+   "openalex": "W1539754447",
+   "title": "Blocking Sets of Index Three",
+   "year": 2012,
+   "doi": "https://doi.org/10.48550/arxiv.1206.0317",
+   "authors": [
+    "William Cherowitzo",
+    "Leanne D. Holder"
+   ]
+  },
+  {
+   "openalex": "W3210751931",
+   "title": "Building Boron Heterocycles into DNA-Encoded Libraries",
+   "year": 2021,
+   "doi": "https://doi.org/10.1021/acs.orglett.1c03262",
+   "authors": [
+    "Pinwen Cai",
+    "Lukas A. Schneider",
+    "Cedric Stress",
+    "Dennis G. Gillingham"
+   ]
+  },
+  {
+   "openalex": "W2963245981",
+   "title": "A Deterministic Distributed Algorithm for Exact Weighted All-Pairs Shortest Paths in Õ(n 3/2 ) Rounds",
+   "year": 2018,
+   "doi": "https://doi.org/10.1145/3212734.3212773",
+   "authors": [
+    "Udit Agarwal",
+    "Vijaya Ramachandran",
+    "Valerie King",
+    "Matteo Pontecorvi"
+   ]
+  },
+  {
+   "openalex": "W2012186776",
+   "title": "The characterisation of the smallest two fold blocking sets in PG(n, 2)",
+   "year": 2011,
+   "doi": "https://doi.org/10.1007/s10623-011-9541-x",
+   "authors": [
+    "Manohar L. Aggarwal",
+    "Andreas Klein",
+    "Leo Storme"
+   ]
+  },
+  {
+   "openalex": "W2962850301",
+   "title": "A dense G-delta set of Riemannian metrics without the finite blocking property",
+   "year": 2011,
+   "doi": "https://doi.org/10.4310/mrl.2011.v18.n3.a1",
+   "authors": [
+    "Marlies Gerber",
+    "Wah-Kwan Ku"
+   ]
+  },
+  {
+   "openalex": "W4399051511",
+   "title": "Blocking sets, minimal codes and trifferent codes",
+   "year": 2024,
+   "doi": "https://doi.org/10.1112/jlms.12938",
+   "authors": [
+    "Anurag Bishnoi",
+    "Jozefien D’haeseleer",
+    "Dion Gijswijt",
+    "Aditya Potukuchi"
+   ]
+  },
+  {
+   "openalex": "W2105257834",
+   "title": "A Generalization of AT-Free Graphs and a Generic Algorithm for Solving Triangulation Problems",
+   "year": 2002,
+   "doi": "https://doi.org/10.1007/s00453-001-0091-x",
+   "authors": [
+    "Hajo J. Broersma",
+    "Kloks",
+    "Kratsch",
+    "Haiko Müller"
+   ]
+  },
+  {
+   "openalex": "W3164325506",
+   "title": "The Electronic Digests Formation and Categorization for Textual Commercial Content.",
+   "year": 2021,
+   "doi": null,
+   "authors": [
+    "Lyubomyr Chyrun",
+    "Vasyl Andrunyk",
+    "Liliya Chyrun",
+    "Aleksandr P. Gozhyj",
+    "Anatolii Vysotskyi"
+   ]
+  },
+  {
+   "openalex": "W7160631003",
+   "title": "FAA Horizons: December 25, 1967",
+   "year": 1967,
+   "doi": "https://doi.org/10.21949/m9kj-0c70",
+   "authors": [
+    "Federal Aviation Administration"
+   ]
+  },
+  {
+   "openalex": "W4408667458",
+   "title": "Influence Minimization via Blocking Strategies",
+   "year": 2025,
+   "doi": "https://doi.org/10.1287/ijoc.2024.0591",
+   "authors": [
+    "Jiadong Xie",
+    "Fan Zhang",
+    "Kai Wang",
+    "Jialu Liu",
+    "Xuemin Lin"
+   ]
+  },
+  {
+   "openalex": "W4401352249",
+   "title": "Efficient Influence Minimization via Node Blocking",
+   "year": 2024,
+   "doi": "https://doi.org/10.14778/3675034.3675042",
+   "authors": [
+    "Jinghao Wang",
+    "Yanping Wu",
+    "Xiaoyang Wang",
+    "Ying Zhang",
+    "Lu Qin"
+   ]
+  },
+  {
+   "openalex": "W2600248904",
+   "title": "Network Bargaining: Creating Stability Using Blocking Sets",
+   "year": 2012,
+   "doi": null,
+   "authors": [
+    "David Steiner"
+   ]
+  },
+  {
+   "openalex": "W760617926",
+   "title": "Development of a Notational Analysis System to Evaluate Setting Performance in Volleyball",
+   "year": 2007,
+   "doi": null,
+   "authors": [
+    "Nina Puikkonen Mortensen"
+   ]
+  },
+  {
+   "openalex": "W7117999034",
+   "title": "Boundaried Kernelization",
+   "year": 2026,
+   "doi": "https://doi.org/10.1007/978-3-032-11835-6_1",
+   "authors": [
+    "Leonid Antipov",
+    "Stefan Kratsch"
+   ]
+  },
+  {
+   "openalex": "W7240273708",
+   "title": "The relationship among mother's parental attitude, child temperament and mother-child play behaviors",
+   "year": 2022,
+   "doi": null,
+   "authors": [
+    "Feyza Yeliz Bayindir"
+   ]
+  }
+ ],
+ "blocking sets with few points on each line": []
+}

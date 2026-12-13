@@ -1,0 +1,24 @@
+p=31 C=3 k=2 mode=1 best=7 final=7 bij=1 cap=4
+p=31 C=3 k=3 mode=1 best=14 final=15 bij=1 cap=4
+p=31 C=4 k=2 mode=1 best=0 final=0 bij=2 cap=4 f=5,18,22,17,24,27,28,13,16,
+p=31 C=4 k=3 mode=1 best=4 final=4 bij=2 cap=5
+p=31 C=5 k=2 mode=1 best=0 final=0 bij=2 cap=5 f=1,18,25,30,16,8,3,27,22,17
+p=31 C=5 k=3 mode=1 best=3 final=3 bij=2 cap=5
+p=31 C=6 k=2 mode=1 best=0 final=0 bij=2 cap=6 f=16,10,23,19,9,0,12,2,21,24
+p=31 C=6 k=3 mode=1 best=3 final=3 bij=2 cap=6
+p=53 C=3 k=2 mode=1 best=24 final=25 bij=1 cap=5
+p=53 C=3 k=3 mode=1 best=39 final=39 bij=1 cap=4
+p=53 C=4 k=2 mode=1 best=0 final=0 bij=2 cap=4 f=47,3,50,52,48,26,7,30,33,1
+p=53 C=4 k=3 mode=1 best=8 final=8 bij=1 cap=4
+p=53 C=5 k=2 mode=1 best=0 final=0 bij=2 cap=5 f=21,50,32,8,0,7,29,11,1,37,
+p=53 C=5 k=3 mode=1 best=5 final=5 bij=1 cap=5
+p=53 C=6 k=2 mode=1 best=0 final=0 bij=2 cap=6 f=20,36,33,0,32,26,52,45,14,
+p=53 C=6 k=3 mode=1 best=5 final=5 bij=1 cap=6
+p=101 C=3 k=2 mode=1 best=107 final=107 bij=1 cap=6
+p=101 C=3 k=3 mode=1 best=136 final=136 bij=1 cap=6
+p=101 C=4 k=2 mode=1 best=3 final=3 bij=1 cap=4
+p=101 C=4 k=3 mode=1 best=21 final=21 bij=1 cap=4
+p=101 C=5 k=2 mode=1 best=0 final=0 bij=2 cap=5 f=22,49,65,78,82,91,1,59,92
+p=101 C=5 k=3 mode=1 best=10 final=10 bij=1 cap=5
+p=101 C=6 k=2 mode=1 best=0 final=0 bij=2 cap=6 f=10,85,68,31,80,13,59,69,9
+p=101 C=6 k=3 mode=1 best=6 final=6 bij=1 cap=6

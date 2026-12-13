@@ -1,0 +1,200 @@
+START mode=R q=401 K=5 thinned_u=161203 start_u=36381 frac=0.22568 size=602 dead=0 build=1.1s
+RESULT mode=R q=401 K=5 spec=- seed=1 T=15.0 it=493760 thinned=161203 start=36381 best=35403 frac=0.219618 size=606 mu=1.511 maxload=5 dead=0 deadfrac=0.000000 tbest=0.5 hist: 35403 54855 39244 20005 8226 3470
+START mode=R q=401 K=5 thinned_u=161203 start_u=36096 frac=0.22392 size=607 dead=0 build=1.1s
+RESULT mode=R q=401 K=5 spec=- seed=2 T=15.0 it=487680 thinned=161203 start=36096 best=34627 frac=0.214804 size=615 mu=1.534 maxload=5 dead=0 deadfrac=0.000000 tbest=0.3 hist: 34627 54575 39263 20406 8749 3583
+GAMMA k=2 |Gamma|=802 maxload=5 missGamma=26666 (frac 0.16542) hist: [3^-k=0.11111] 26666 40135 27603 53336 260 13203
+START mode=C q=401 K=5 thinned_u=26666 start_u=26666 frac=0.16542 size=802 dead=26666 build=1.1s
+RESULT mode=C q=401 K=5 spec=3,2 seed=1 T=0.0 it=0 thinned=26666 start=26666 best=26666 frac=0.165419 size=802 mu=2.000 maxload=5 dead=26666 deadfrac=0.165419 tbest=0.0 hist: 26666 40135 27603 53336 260 13203
+GAMMA k=2 |Gamma|=802 maxload=5 missGamma=26673 (frac 0.16546) hist: [3^-k=0.11111] 26673 40117 27617 53332 263 13201
+START mode=C q=401 K=5 thinned_u=26673 start_u=26673 frac=0.16546 size=802 dead=26673 build=1.1s
+RESULT mode=C q=401 K=5 spec=3,2 seed=2 T=0.0 it=0 thinned=26673 start=26673 best=26673 frac=0.165462 size=802 mu=2.000 maxload=5 dead=26673 deadfrac=0.165462 tbest=0.0 hist: 26673 40117 27617 53332 263 13201
+GAMMA k=2 |Gamma|=802 maxload=5 missGamma=26666 (frac 0.16542) hist: [3^-k=0.11111] 26666 40135 27603 53336 260 13203
+START mode=CF q=401 K=5 thinned_u=26666 start_u=26665 frac=0.16541 size=803 dead=0 build=1.1s
+RESULT mode=CF q=401 K=5 spec=3,2 seed=1 T=6.0 it=95744 thinned=26666 start=26665 best=26665 frac=0.165413 size=803 mu=2.002 maxload=5 dead=0 deadfrac=0.000000 tbest=0.0 hist: 26665 40136 27202 53737 260 13203
+GAMMA k=2 |Gamma|=802 maxload=5 missGamma=26673 (frac 0.16546) hist: [3^-k=0.11111] 26673 40117 27617 53332 263 13201
+START mode=CF q=401 K=5 thinned_u=26673 start_u=26672 frac=0.16546 size=803 dead=0 build=1.1s
+RESULT mode=CF q=401 K=5 spec=3,2 seed=2 T=6.0 it=91968 thinned=26673 start=26672 best=26672 frac=0.165456 size=803 mu=2.002 maxload=5 dead=0 deadfrac=0.000000 tbest=0.0 hist: 26672 39918 27816 53133 463 13201
+GAMMA k=2 |Gamma|=799 maxload=6 missGamma=17921 (frac 0.11117) hist: [3^-k=0.11111] 17921 53879 40288 18511 25990 434 4180
+START mode=C q=401 K=5 thinned_u=44282 start_u=43771 frac=0.27153 size=513 dead=17921 build=1.1s
+RESULT mode=C q=401 K=5 spec=3,3 seed=1 T=6.2 it=488384 thinned=44282 start=43771 best=38516 frac=0.238929 size=532 mu=1.327 maxload=5 dead=17921 deadfrac=0.111170 tbest=1.3 hist: 38516 71186 21080 22304 6979 1138
+GAMMA k=2 |Gamma|=802 maxload=6 missGamma=17766 (frac 0.11021) hist: [3^-k=0.11111] 17766 53653 40504 18182 26636 119 4343
+START mode=C q=401 K=5 thinned_u=44849 start_u=44045 frac=0.27323 size=508 dead=17766 build=1.1s
+RESULT mode=C q=401 K=5 spec=3,3 seed=2 T=6.3 it=488320 thinned=44849 start=44045 best=38066 frac=0.236137 size=538 mu=1.342 maxload=5 dead=17766 deadfrac=0.110209 tbest=1.2 hist: 38066 70457 21878 22343 7261 1198
+GAMMA k=3 |Gamma|=1198 maxload=9 missGamma=6045 (frac 0.03750) hist: [3^-k=0.03704] 6045 26925 40015 29796 27131 19507 4691 6343 103 647
+START mode=C q=401 K=5 thinned_u=43784 start_u=42792 frac=0.26545 size=533 dead=6045 build=1.1s
+RESULT mode=C q=401 K=5 spec=3,3,3 seed=1 T=6.0 it=379904 thinned=43784 start=42792 best=40574 frac=0.251695 size=549 mu=1.369 maxload=5 dead=6045 deadfrac=0.037499 tbest=0.5 hist: 40574 57800 36554 17462 6661 2152
+GAMMA k=3 |Gamma|=1202 maxload=9 missGamma=5881 (frac 0.03648) hist: [3^-k=0.03704] 5881 26881 40050 29528 27092 20015 4553 6454 41 708
+START mode=C q=401 K=5 thinned_u=45185 start_u=43585 frac=0.27037 size=524 dead=5881 build=1.1s
+RESULT mode=C q=401 K=5 spec=3,3,3 seed=2 T=6.0 it=374720 thinned=45185 start=43585 best=41134 frac=0.255169 size=544 mu=1.357 maxload=5 dead=5881 deadfrac=0.036482 tbest=0.5 hist: 41134 57821 36505 17193 6472 2078
+GAMMA k=1 |Gamma|=401 maxload=3 missGamma=53601 (frac 0.33251) hist: [3^-k=0.33333] 53601 80602 400 26600
+START mode=CF q=401 K=5 thinned_u=53601 start_u=30667 frac=0.19024 size=628 dead=0 build=1.1s
+RESULT mode=CF q=401 K=5 spec=3 seed=1 T=6.0 it=189440 thinned=53601 start=30667 best=29518 frac=0.183111 size=634 mu=1.581 maxload=5 dead=0 deadfrac=0.000000 tbest=0.5 hist: 29518 64138 30024 23139 10655 3729
+GAMMA k=1 |Gamma|=401 maxload=3 missGamma=53601 (frac 0.33251) hist: [3^-k=0.33333] 53601 80602 400 26600
+START mode=CF q=401 K=5 thinned_u=53601 start_u=30787 frac=0.19098 size=628 dead=0 build=1.1s
+RESULT mode=CF q=401 K=5 spec=3 seed=2 T=6.0 it=198464 thinned=53601 start=30787 best=29599 frac=0.183613 size=637 mu=1.589 maxload=5 dead=0 deadfrac=0.000000 tbest=0.1 hist: 29599 63175 30675 23235 10751 3768
+GAMMA k=2 |Gamma|=802 maxload=4 missGamma=39900 (frac 0.24751) hist: [3^-k=0.11111] 39900 402 80601 400 39900
+START mode=CF q=401 K=5 thinned_u=39900 start_u=36572 frac=0.22687 size=839 dead=0 build=1.1s
+RESULT mode=CF q=401 K=5 spec=2,2 seed=1 T=6.0 it=193856 thinned=39900 start=36572 best=33122 frac=0.205468 size=679 mu=1.693 maxload=5 dead=0 deadfrac=0.000000 tbest=0.2 hist: 33122 44121 43346 24395 12135 4084
+GAMMA k=2 |Gamma|=800 maxload=4 missGamma=40101 (frac 0.24876) hist: [3^-k=0.11111] 40101 403 80203 1193 39303
+START mode=CF q=401 K=5 thinned_u=40101 start_u=36471 frac=0.22624 size=840 dead=0 build=1.1s
+RESULT mode=CF q=401 K=5 spec=2,2 seed=2 T=6.0 it=189632 thinned=40101 start=36471 best=33396 frac=0.207167 size=665 mu=1.658 maxload=5 dead=0 deadfrac=0.000000 tbest=0.3 hist: 33396 46429 42425 23681 11352 3920
+START mode=R q=401 K=6 thinned_u=161203 start_u=21024 frac=0.13042 size=825 dead=0 build=1.1s
+RESULT mode=R q=401 K=6 spec=- seed=1 T=15.1 it=489024 thinned=161203 start=21024 best=18933 frac=0.117448 size=836 mu=2.085 maxload=6 dead=0 deadfrac=0.000000 tbest=0.4 hist: 18933 44885 41944 28835 15701 7440 3465
+START mode=R q=401 K=6 thinned_u=161203 start_u=21083 frac=0.13079 size=821 dead=0 build=1.1s
+RESULT mode=R q=401 K=6 spec=- seed=2 T=15.0 it=472896 thinned=161203 start=21083 best=18980 frac=0.117740 size=835 mu=2.082 maxload=6 dead=0 deadfrac=0.000000 tbest=0.3 hist: 18980 44804 42254 28695 15541 7465 3464
+GAMMA k=2 |Gamma|=799 maxload=6 missGamma=17921 (frac 0.11117) hist: [3^-k=0.11111] 17921 53879 40288 18511 25990 434 4180
+START mode=C q=401 K=6 thinned_u=17921 start_u=17921 frac=0.11117 size=799 dead=17921 build=1.1s
+RESULT mode=C q=401 K=6 spec=3,3 seed=1 T=0.0 it=0 thinned=17921 start=17921 best=17921 frac=0.111170 size=799 mu=1.993 maxload=6 dead=17921 deadfrac=0.111170 tbest=0.0 hist: 17921 53879 40288 18511 25990 434 4180
+GAMMA k=2 |Gamma|=802 maxload=6 missGamma=17766 (frac 0.11021) hist: [3^-k=0.11111] 17766 53653 40504 18182 26636 119 4343
+START mode=C q=401 K=6 thinned_u=17766 start_u=17766 frac=0.11021 size=802 dead=17766 build=1.1s
+RESULT mode=C q=401 K=6 spec=3,3 seed=2 T=0.0 it=0 thinned=17766 start=17766 best=17766 frac=0.110209 size=802 mu=2.000 maxload=6 dead=17766 deadfrac=0.110209 tbest=0.0 hist: 17766 53653 40504 18182 26636 119 4343
+GAMMA k=2 |Gamma|=799 maxload=6 missGamma=17921 (frac 0.11117) hist: [3^-k=0.11111] 17921 53879 40288 18511 25990 434 4180
+START mode=CF q=401 K=6 thinned_u=17921 start_u=17883 frac=0.11093 size=801 dead=0 build=1.1s
+RESULT mode=CF q=401 K=6 spec=3,3 seed=1 T=6.0 it=182144 thinned=17921 start=17883 best=17883 frac=0.110935 size=801 mu=1.997 maxload=6 dead=0 deadfrac=0.000000 tbest=0.0 hist: 17883 53782 39917 18967 25967 505 4182
+GAMMA k=2 |Gamma|=802 maxload=6 missGamma=17766 (frac 0.11021) hist: [3^-k=0.11111] 17766 53653 40504 18182 26636 119 4343
+START mode=CF q=401 K=6 thinned_u=17766 start_u=17765 frac=0.11020 size=803 dead=0 build=1.1s
+RESULT mode=CF q=401 K=6 spec=3,3 seed=2 T=6.0 it=177664 thinned=17766 start=17765 best=17765 frac=0.110203 size=803 mu=2.002 maxload=6 dead=0 deadfrac=0.000000 tbest=0.0 hist: 17765 53520 40439 18379 26572 185 4343
+GAMMA k=3 |Gamma|=1198 maxload=9 missGamma=6045 (frac 0.03750) hist: [3^-k=0.03704] 6045 26925 40015 29796 27131 19507 4691 6343 103 647
+START mode=C q=401 K=6 thinned_u=25886 start_u=25804 frac=0.16007 size=725 dead=6045 build=1.0s
+RESULT mode=C q=401 K=6 spec=3,3,3 seed=1 T=6.0 it=436480 thinned=25886 start=25804 best=17893 frac=0.110997 size=801 mu=1.997 maxload=6 dead=6045 deadfrac=0.037499 tbest=1.5 hist: 17893 53481 40659 18324 26304 237 4305
+GAMMA k=3 |Gamma|=1202 maxload=9 missGamma=5881 (frac 0.03648) hist: [3^-k=0.03704] 5881 26881 40050 29528 27092 20015 4553 6454 41 708
+START mode=C q=401 K=6 thinned_u=26563 start_u=26095 frac=0.16188 size=723 dead=5881 build=1.1s
+RESULT mode=C q=401 K=6 spec=3,3,3 seed=2 T=6.0 it=398080 thinned=26563 start=26095 best=17878 frac=0.110904 size=802 mu=2.000 maxload=6 dead=5881 deadfrac=0.036482 tbest=1.4 hist: 17878 53451 40551 18175 26715 132 4301
+GAMMA k=3 |Gamma|=1203 maxload=6 missGamma=19794 (frac 0.12279) hist: [3^-k=0.03704] 19794 307 60012 991 59993 306 19800
+START mode=C q=401 K=6 thinned_u=19794 start_u=19794 frac=0.12279 size=1203 dead=19794 build=1.1s
+RESULT mode=C q=401 K=6 spec=2,2,2 seed=1 T=0.0 it=0 thinned=19794 start=19794 best=19794 frac=0.122789 size=1203 mu=3.000 maxload=6 dead=19794 deadfrac=0.122789 tbest=0.0 hist: 19794 307 60012 991 59993 306 19800
+GAMMA k=3 |Gamma|=1199 maxload=6 missGamma=20001 (frac 0.12407) hist: [3^-k=0.03704] 20001 302 59805 1791 59018 1075 19211
+START mode=C q=401 K=6 thinned_u=20001 start_u=20001 frac=0.12407 size=1199 dead=20001 build=1.1s
+RESULT mode=C q=401 K=6 spec=2,2,2 seed=2 T=0.0 it=0 thinned=20001 start=20001 best=20001 frac=0.124073 size=1199 mu=2.990 maxload=6 dead=20001 deadfrac=0.124073 tbest=0.0 hist: 20001 302 59805 1791 59018 1075 19211
+GAMMA k=2 |Gamma|=802 maxload=5 missGamma=26666 (frac 0.16542) hist: [3^-k=0.11111] 26666 40135 27603 53336 260 13203
+START mode=CF q=401 K=6 thinned_u=26666 start_u=20575 frac=0.12763 size=910 dead=0 build=1.1s
+RESULT mode=CF q=401 K=6 spec=3,2 seed=1 T=6.0 it=179328 thinned=26666 start=20575 best=16497 frac=0.102337 size=854 mu=2.130 maxload=6 dead=0 deadfrac=0.000000 tbest=0.3 hist: 16497 48266 38741 28702 17069 8390 3538
+GAMMA k=2 |Gamma|=802 maxload=5 missGamma=26673 (frac 0.16546) hist: [3^-k=0.11111] 26673 40117 27617 53332 263 13201
+START mode=CF q=401 K=6 thinned_u=26673 start_u=20406 frac=0.12659 size=914 dead=0 build=1.1s
+RESULT mode=CF q=401 K=6 spec=3,2 seed=2 T=6.0 it=164800 thinned=26673 start=20406 best=16226 frac=0.100656 size=852 mu=2.125 maxload=6 dead=0 deadfrac=0.000000 tbest=0.5 hist: 16226 49032 38798 28164 17061 8392 3530
+GAMMA k=4 |Gamma|=1594 maxload=12 missGamma=2044 (frac 0.01268) hist: [3^-k=0.01235] 2044 12035 26960 30810 28875 26579 16223 8908 6263 1055 1335 27 89
+START mode=C q=401 K=6 thinned_u=26721 start_u=25515 frac=0.15828 size=739 dead=2044 build=1.1s
+RESULT mode=C q=401 K=6 spec=3,3,3,3 seed=1 T=6.0 it=289664 thinned=26721 start=25515 best=23821 frac=0.147770 size=757 mu=1.888 maxload=6 dead=2044 deadfrac=0.012680 tbest=0.3 hist: 23821 48016 42010 26604 13274 5498 1980
+GAMMA k=4 |Gamma|=1598 maxload=12 missGamma=1989 (frac 0.01234) hist: [3^-k=0.01235] 1989 11989 26762 31005 28519 26802 16172 9179 6283 1050 1314 25 114
+START mode=C q=401 K=6 thinned_u=26817 start_u=25969 frac=0.16110 size=734 dead=1989 build=1.1s
+RESULT mode=C q=401 K=6 spec=3,3,3,3 seed=2 T=6.0 it=286400 thinned=26817 start=25969 best=23730 frac=0.147206 size=760 mu=1.895 maxload=6 dead=1989 deadfrac=0.012338 tbest=0.3 hist: 23730 47617 42190 26715 13460 5408 2083
+START mode=R q=401 K=8 thinned_u=161203 start_u=6280 frac=0.03896 size=1308 dead=0 build=1.1s
+RESULT mode=R q=401 K=8 spec=- seed=1 T=15.0 it=374080 thinned=161203 start=6280 best=3680 frac=0.022828 size=1330 mu=3.317 maxload=8 dead=0 deadfrac=0.000000 tbest=0.8 hist: 3680 22946 33065 34020 27546 19025 11417 6319 3185
+START mode=R q=401 K=8 thinned_u=161203 start_u=6427 frac=0.03987 size=1301 dead=0 build=1.1s
+RESULT mode=R q=401 K=8 spec=- seed=2 T=15.0 it=363136 thinned=161203 start=6427 best=3706 frac=0.022990 size=1325 mu=3.304 maxload=8 dead=0 deadfrac=0.000000 tbest=0.4 hist: 3706 22981 33373 34294 27532 18607 11367 6068 3275
+GAMMA k=3 |Gamma|=1197 maxload=8 missGamma=8973 (frac 0.05566) hist: [3^-k=0.03704] 8973 27002 29070 36499 32975 9806 14538 323 2017
+START mode=C q=401 K=8 thinned_u=8973 start_u=8973 frac=0.05566 size=1197 dead=8973 build=1.1s
+RESULT mode=C q=401 K=8 spec=3,3,2 seed=1 T=0.0 it=0 thinned=8973 start=8973 best=8973 frac=0.055663 size=1197 mu=2.985 maxload=8 dead=8973 deadfrac=0.055663 tbest=0.0 hist: 8973 27002 29070 36499 32975 9806 14538 323 2017
+GAMMA k=3 |Gamma|=1201 maxload=8 missGamma=8770 (frac 0.05440) hist: [3^-k=0.03704] 8770 26883 29240 36333 33266 9303 15132 139 2137
+START mode=C q=401 K=8 thinned_u=8770 start_u=8770 frac=0.05440 size=1201 dead=8770 build=1.1s
+RESULT mode=C q=401 K=8 spec=3,3,2 seed=2 T=0.0 it=0 thinned=8770 start=8770 best=8770 frac=0.054403 size=1201 mu=2.995 maxload=8 dead=8770 deadfrac=0.054403 tbest=0.0 hist: 8770 26883 29240 36333 33266 9303 15132 139 2137
+GAMMA k=3 |Gamma|=1197 maxload=8 missGamma=8973 (frac 0.05566) hist: [3^-k=0.03704] 8973 27002 29070 36499 32975 9806 14538 323 2017
+START mode=CF q=401 K=8 thinned_u=8973 start_u=6320 frac=0.03921 size=1349 dead=0 build=1.0s
+RESULT mode=CF q=401 K=8 spec=3,3,2 seed=1 T=6.0 it=124416 thinned=8973 start=6320 best=3278 frac=0.020335 size=1347 mu=3.359 maxload=8 dead=0 deadfrac=0.000000 tbest=0.2 hist: 3278 22485 33223 33123 27546 19644 12005 6432 3467
+GAMMA k=3 |Gamma|=1201 maxload=8 missGamma=8770 (frac 0.05440) hist: [3^-k=0.03704] 8770 26883 29240 36333 33266 9303 15132 139 2137
+START mode=CF q=401 K=8 thinned_u=8770 start_u=6141 frac=0.03809 size=1353 dead=0 build=1.0s
+RESULT mode=CF q=401 K=8 spec=3,3,2 seed=2 T=6.0 it=124992 thinned=8770 start=6141 best=3362 frac=0.020856 size=1346 mu=3.357 maxload=8 dead=0 deadfrac=0.000000 tbest=0.2 hist: 3362 22478 33298 32721 27933 19605 11958 6434 3414
+GAMMA k=3 |Gamma|=1198 maxload=9 missGamma=6045 (frac 0.03750) hist: [3^-k=0.03704] 6045 26925 40015 29796 27131 19507 4691 6343 103 647
+START mode=C q=401 K=8 thinned_u=9684 start_u=9662 frac=0.05994 size=1060 dead=6045 build=1.1s
+RESULT mode=C q=401 K=8 spec=3,3,3 seed=1 T=6.0 it=387584 thinned=9684 start=9662 best=9545 frac=0.059211 size=1061 mu=2.646 maxload=8 dead=6045 deadfrac=0.037499 tbest=0.0 hist: 9545 33683 40978 31061 24264 13362 4807 3032 471
+GAMMA k=3 |Gamma|=1202 maxload=9 missGamma=5881 (frac 0.03648) hist: [3^-k=0.03704] 5881 26881 40050 29528 27092 20015 4553 6454 41 708
+START mode=C q=401 K=8 thinned_u=9680 start_u=9680 frac=0.06005 size=1056 dead=5881 build=1.1s
+RESULT mode=C q=401 K=8 spec=3,3,3 seed=2 T=6.0 it=399040 thinned=9680 start=9680 best=9601 frac=0.059558 size=1057 mu=2.636 maxload=8 dead=5881 deadfrac=0.036482 tbest=0.0 hist: 9601 33964 41040 31130 23935 13370 4690 3034 439
+GAMMA k=4 |Gamma|=1594 maxload=12 missGamma=2044 (frac 0.01268) hist: [3^-k=0.01235] 2044 12035 26960 30810 28875 26579 16223 8908 6263 1055 1335 27 89
+START mode=C q=401 K=8 thinned_u=8237 start_u=8031 frac=0.04982 size=1158 dead=2044 build=1.1s
+RESULT mode=C q=401 K=8 spec=3,3,3,3 seed=1 T=6.0 it=337024 thinned=8237 start=8031 best=7621 frac=0.047276 size=1149 mu=2.865 maxload=8 dead=2044 deadfrac=0.012680 tbest=0.1 hist: 7621 28857 38256 34446 24945 15067 7368 3276 1367
+GAMMA k=4 |Gamma|=1598 maxload=12 missGamma=1989 (frac 0.01234) hist: [3^-k=0.01235] 1989 11989 26762 31005 28519 26802 16172 9179 6283 1050 1314 25 114
+START mode=C q=401 K=8 thinned_u=8251 start_u=8167 frac=0.05066 size=1160 dead=1989 build=1.1s
+RESULT mode=C q=401 K=8 spec=3,3,3,3 seed=2 T=6.0 it=343360 thinned=8251 start=8167 best=7673 frac=0.047598 size=1151 mu=2.870 maxload=8 dead=1989 deadfrac=0.012338 tbest=0.1 hist: 7673 28702 37978 34648 25021 15108 7409 3290 1374
+GAMMA k=5 |Gamma|=1989 maxload=15 missGamma=683 (frac 0.00424) hist: [3^-k=0.00412] 683 4968 15136 24327 26980 28165 23643 15781 10920 6059 2437 1570 224 288 6 16
+START mode=C q=401 K=8 thinned_u=8215 start_u=7830 frac=0.04857 size=1192 dead=683 build=1.1s
+RESULT mode=C q=401 K=8 spec=3,3,3,3,3 seed=1 T=6.0 it=269568 thinned=8215 start=7830 best=7085 frac=0.043951 size=1191 mu=2.970 maxload=8 dead=683 deadfrac=0.004237 tbest=0.1 hist: 7085 26683 36800 34750 25988 16094 8422 3753 1628
+GAMMA k=5 |Gamma|=1997 maxload=15 missGamma=639 (frac 0.00396) hist: [3^-k=0.00412] 639 4999 14964 23882 27121 27885 24109 15651 11183 6116 2449 1696 215 271 1 22
+START mode=C q=401 K=8 thinned_u=8185 start_u=7899 frac=0.04900 size=1199 dead=639 build=1.1s
+RESULT mode=C q=401 K=8 spec=3,3,3,3,3 seed=2 T=6.0 it=261376 thinned=8185 start=7899 best=7007 frac=0.043467 size=1181 mu=2.945 maxload=8 dead=639 deadfrac=0.003964 tbest=0.2 hist: 7007 27444 37062 34934 25704 15671 8113 3601 1667
+GAMMA k=2 |Gamma|=799 maxload=6 missGamma=17921 (frac 0.11117) hist: [3^-k=0.11111] 17921 53879 40288 18511 25990 434 4180
+START mode=CF q=401 K=8 thinned_u=17921 start_u=5024 frac=0.03117 size=1315 dead=0 build=1.2s
+RESULT mode=CF q=401 K=8 spec=3,3 seed=1 T=6.0 it=124992 thinned=17921 start=5024 best=3556 frac=0.022059 size=1337 mu=3.334 maxload=8 dead=0 deadfrac=0.000000 tbest=0.2 hist: 3556 22810 33090 33196 27932 19511 11469 6313 3326
+GAMMA k=2 |Gamma|=802 maxload=6 missGamma=17766 (frac 0.11021) hist: [3^-k=0.11111] 17766 53653 40504 18182 26636 119 4343
+START mode=CF q=401 K=8 thinned_u=17766 start_u=5100 frac=0.03164 size=1310 dead=0 build=1.2s
+RESULT mode=CF q=401 K=8 spec=3,3 seed=2 T=6.0 it=127552 thinned=17766 start=5100 best=3413 frac=0.021172 size=1340 mu=3.342 maxload=8 dead=0 deadfrac=0.000000 tbest=0.2 hist: 3413 22662 33347 33214 27775 19259 11816 6345 3372
+START mode=R q=401 K=10 thinned_u=161203 start_u=1796 frac=0.01114 size=1821 dead=0 build=1.1s
+RESULT mode=R q=401 K=10 spec=- seed=1 T=15.0 it=269696 thinned=161203 start=1796 best=59 frac=0.000366 size=1859 mu=4.636 maxload=10 dead=0 deadfrac=0.000000 tbest=0.3 hist: 59 8890 18014 26406 28890 26248 20817 14619 9082 5289 2889
+START mode=R q=401 K=10 thinned_u=161203 start_u=1712 frac=0.01062 size=1822 dead=0 build=1.1s
+RESULT mode=R q=401 K=10 spec=- seed=2 T=15.0 it=273536 thinned=161203 start=1712 best=66 frac=0.000409 size=1856 mu=4.628 maxload=10 dead=0 deadfrac=0.000000 tbest=0.3 hist: 66 9012 18007 26404 28913 26254 20969 14463 9047 5159 2909
+GAMMA k=4 |Gamma|=1592 maxload=10 missGamma=4498 (frac 0.02790) hist: [3^-k=0.01235] 4498 13569 19097 31730 31744 22996 23114 5339 7954 234 928
+START mode=C q=401 K=10 thinned_u=4498 start_u=4498 frac=0.02790 size=1592 dead=4498 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,2,2 seed=1 T=0.0 it=0 thinned=4498 start=4498 best=4498 frac=0.027903 size=1592 mu=3.970 maxload=10 dead=4498 deadfrac=0.027903 tbest=0.0 hist: 4498 13569 19097 31730 31744 22996 23114 5339 7954 234 928
+GAMMA k=4 |Gamma|=1598 maxload=10 missGamma=4399 (frac 0.02729) hist: [3^-k=0.01235] 4399 13408 19177 31532 31615 22820 23888 4914 8308 132 1010
+START mode=C q=401 K=10 thinned_u=4399 start_u=4399 frac=0.02729 size=1598 dead=4399 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,2,2 seed=2 T=0.0 it=0 thinned=4399 start=4399 best=4399 frac=0.027289 size=1598 mu=3.985 maxload=10 dead=4399 deadfrac=0.027289 tbest=0.0 hist: 4399 13408 19177 31532 31615 22820 23888 4914 8308 132 1010
+GAMMA k=3 |Gamma|=1198 maxload=9 missGamma=6045 (frac 0.03750) hist: [3^-k=0.03704] 6045 26925 40015 29796 27131 19507 4691 6343 103 647
+START mode=CF q=401 K=10 thinned_u=6045 start_u=1274 frac=0.00790 size=1836 dead=0 build=1.1s
+RESULT mode=CF q=401 K=10 spec=3,3,3 seed=1 T=6.0 it=101504 thinned=6045 start=1274 best=54 frac=0.000335 size=1858 mu=4.633 maxload=10 dead=0 deadfrac=0.000000 tbest=5.6 hist: 54 8926 18139 26210 28780 26633 20833 14231 9255 5278 2864
+GAMMA k=3 |Gamma|=1202 maxload=9 missGamma=5881 (frac 0.03648) hist: [3^-k=0.03704] 5881 26881 40050 29528 27092 20015 4553 6454 41 708
+START mode=CF q=401 K=10 thinned_u=5881 start_u=1258 frac=0.00780 size=1836 dead=0 build=1.1s
+RESULT mode=CF q=401 K=10 spec=3,3,3 seed=2 T=6.0 it=108736 thinned=5881 start=1258 best=66 frac=0.000409 size=1859 mu=4.636 maxload=10 dead=0 deadfrac=0.000000 tbest=2.1 hist: 66 8956 18056 26117 28857 26517 20890 14480 9068 5318 2878
+GAMMA k=4 |Gamma|=1594 maxload=12 missGamma=2044 (frac 0.01268) hist: [3^-k=0.01235] 2044 12035 26960 30810 28875 26579 16223 8908 6263 1055 1335 27 89
+START mode=C q=401 K=10 thinned_u=2648 start_u=2648 frac=0.01643 size=1512 dead=2044 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,3,3 seed=1 T=6.0 it=219520 thinned=2648 start=2648 best=2618 frac=0.016240 size=1507 mu=3.758 maxload=10 dead=2044 deadfrac=0.012680 tbest=0.0 hist: 2618 14702 29204 31938 29505 24366 14377 8038 4477 1084 894
+GAMMA k=4 |Gamma|=1598 maxload=12 missGamma=1989 (frac 0.01234) hist: [3^-k=0.01235] 1989 11989 26762 31005 28519 26802 16172 9179 6283 1050 1314 25 114
+START mode=C q=401 K=10 thinned_u=2820 start_u=2820 frac=0.01749 size=1499 dead=1989 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,3,3 seed=2 T=6.0 it=230144 thinned=2820 start=2820 best=2745 frac=0.017028 size=1475 mu=3.678 maxload=10 dead=1989 deadfrac=0.012338 tbest=0.0 hist: 2745 16054 29832 32425 29353 23739 13739 7659 3874 1019 764
+GAMMA k=5 |Gamma|=1989 maxload=15 missGamma=683 (frac 0.00424) hist: [3^-k=0.00412] 683 4968 15136 24327 26980 28165 23643 15781 10920 6059 2437 1570 224 288 6 16
+START mode=C q=401 K=10 thinned_u=2316 start_u=2285 frac=0.01417 size=1609 dead=683 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,3,3,3 seed=1 T=6.0 it=366656 thinned=2316 start=2285 best=2039 frac=0.012649 size=1542 mu=3.845 maxload=10 dead=683 deadfrac=0.004237 tbest=0.1 hist: 2039 14500 27032 32215 30337 23745 15547 8692 4261 1962 873
+GAMMA k=5 |Gamma|=1997 maxload=15 missGamma=639 (frac 0.00396) hist: [3^-k=0.00412] 639 4999 14964 23882 27121 27885 24109 15651 11183 6116 2449 1696 215 271 1 22
+START mode=C q=401 K=10 thinned_u=2281 start_u=2241 frac=0.01390 size=1624 dead=639 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,3,3,3 seed=2 T=6.0 it=371712 thinned=2281 start=2241 best=2028 frac=0.012580 size=1581 mu=3.943 maxload=10 dead=639 deadfrac=0.003964 tbest=0.0 hist: 2028 13280 25502 31780 30530 24338 16312 9428 4805 2180 1020
+GAMMA k=6 |Gamma|=2383 maxload=18 missGamma=242 (frac 0.00150) hist: [3^-k=0.00137] 242 2013 7514 16010 21876 25623 26213 21526 16119 11286 6421 3506 1750 622 370 53 54 1 4
+START mode=C q=401 K=10 thinned_u=2233 start_u=2191 frac=0.01359 size=1667 dead=242 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,3,3,3,3 seed=1 T=6.0 it=286592 thinned=2233 start=2191 best=1629 frac=0.010105 size=1584 mu=3.950 maxload=10 dead=242 deadfrac=0.001501 tbest=0.1 hist: 1629 13778 25299 31741 30541 24343 16372 9397 4745 2261 1097
+GAMMA k=6 |Gamma|=2392 maxload=18 missGamma=189 (frac 0.00117) hist: [3^-k=0.00137] 189 1953 7594 15617 21944 25319 26306 21766 15955 11491 6517 3579 1898 574 397 44 55 1 4
+START mode=C q=401 K=10 thinned_u=2151 start_u=2023 frac=0.01255 size=1688 dead=189 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,3,3,3,3 seed=2 T=6.0 it=286144 thinned=2151 start=2023 best=1612 frac=0.010000 size=1583 mu=3.948 maxload=10 dead=189 deadfrac=0.001172 tbest=0.1 hist: 1612 13853 25306 31737 30626 24259 16218 9564 4721 2203 1104
+GAMMA k=7 |Gamma|=2778 maxload=20 missGamma=78 (frac 0.00048) hist: [3^-k=0.00046] 78 763 3583 9227 15618 20847 24183 24049 20458 16166 11285 6954 4179 2114 973 486 155 65 12 7 1
+START mode=C q=401 K=10 thinned_u=2197 start_u=2068 frac=0.01283 size=1709 dead=78 build=1.2s
+RESULT mode=C q=401 K=10 spec=3,3,3,3,3,3,3 seed=1 T=6.0 it=231360 thinned=2197 start=2068 best=1351 frac=0.008381 size=1615 mu=4.027 maxload=10 dead=78 deadfrac=0.000484 tbest=0.2 hist: 1351 13215 24319 30972 30848 24858 16636 10056 5207 2495 1246
+GAMMA k=7 |Gamma|=2788 maxload=21 missGamma=57 (frac 0.00035) hist: [3^-k=0.00046] 57 770 3539 8935 15629 20764 23978 24114 20454 16243 11566 7021 4237 2124 993 546 126 92 4 10 0 1
+START mode=C q=401 K=10 thinned_u=2198 start_u=2067 frac=0.01282 size=1704 dead=57 build=1.1s
+RESULT mode=C q=401 K=10 spec=3,3,3,3,3,3,3 seed=2 T=6.0 it=234688 thinned=2198 start=2067 best=1332 frac=0.008263 size=1609 mu=4.012 maxload=10 dead=57 deadfrac=0.000354 tbest=0.4 hist: 1332 13378 24390 31531 30563 24653 16671 9883 5140 2397 1265
+START mode=R q=401 K=12 thinned_u=161203 start_u=355 frac=0.00220 size=2348 dead=0 build=1.1s
+RESULT mode=R q=401 K=12 spec=- seed=1 T=0.0 it=143 thinned=161203 start=355 best=0 frac=0.000000 size=2312 mu=5.766 maxload=12 dead=0 deadfrac=0.000000 tbest=0.0 hist: 0 3479 8703 16239 23035 26418 25543 20925 15330 9817 6082 3538 2094
+START mode=R q=401 K=12 thinned_u=161203 start_u=354 frac=0.00220 size=2348 dead=0 build=1.1s
+RESULT mode=R q=401 K=12 spec=- seed=2 T=0.0 it=152 thinned=161203 start=354 best=0 frac=0.000000 size=2327 mu=5.803 maxload=12 dead=0 deadfrac=0.000000 tbest=0.0 hist: 0 3397 8405 15961 23007 26184 25358 21132 15644 10084 6183 3570 2278
+GAMMA k=4 |Gamma|=1594 maxload=12 missGamma=2044 (frac 0.01268) hist: [3^-k=0.01235] 2044 12035 26960 30810 28875 26579 16223 8908 6263 1055 1335 27 89
+START mode=C q=401 K=12 thinned_u=2044 start_u=2044 frac=0.01268 size=1594 dead=2044 build=1.1s
+RESULT mode=C q=401 K=12 spec=3,3,3,3 seed=1 T=0.0 it=0 thinned=2044 start=2044 best=2044 frac=0.012680 size=1594 mu=3.975 maxload=12 dead=2044 deadfrac=0.012680 tbest=0.0 hist: 2044 12035 26960 30810 28875 26579 16223 8908 6263 1055 1335 27 89
+GAMMA k=4 |Gamma|=1598 maxload=12 missGamma=1989 (frac 0.01234) hist: [3^-k=0.01235] 1989 11989 26762 31005 28519 26802 16172 9179 6283 1050 1314 25 114
+START mode=C q=401 K=12 thinned_u=1989 start_u=1989 frac=0.01234 size=1598 dead=1989 build=1.1s
+RESULT mode=C q=401 K=12 spec=3,3,3,3 seed=2 T=0.0 it=0 thinned=1989 start=1989 best=1989 frac=0.012338 size=1598 mu=3.985 maxload=12 dead=1989 deadfrac=0.012338 tbest=0.0 hist: 1989 11989 26762 31005 28519 26802 16172 9179 6283 1050 1314 25 114
+GAMMA k=4 |Gamma|=1594 maxload=12 missGamma=2044 (frac 0.01268) hist: [3^-k=0.01235] 2044 12035 26960 30810 28875 26579 16223 8908 6263 1055 1335 27 89
+START mode=CF q=401 K=12 thinned_u=2044 start_u=165 frac=0.00102 size=2338 dead=0 build=1.1s
+RESULT mode=CF q=401 K=12 spec=3,3,3,3 seed=1 T=0.0 it=90 thinned=2044 start=165 best=0 frac=0.000000 size=2319 mu=5.783 maxload=12 dead=0 deadfrac=0.000000 tbest=0.0 hist: 0 3085 8621 16803 22974 26157 25220 21012 15496 9982 6062 3501 2290
+GAMMA k=4 |Gamma|=1598 maxload=12 missGamma=1989 (frac 0.01234) hist: [3^-k=0.01235] 1989 11989 26762 31005 28519 26802 16172 9179 6283 1050 1314 25 114
+START mode=CF q=401 K=12 thinned_u=1989 start_u=142 frac=0.00088 size=2327 dead=0 build=1.1s
+RESULT mode=CF q=401 K=12 spec=3,3,3,3 seed=2 T=0.0 it=83 thinned=1989 start=142 best=0 frac=0.000000 size=2315 mu=5.773 maxload=12 dead=0 deadfrac=0.000000 tbest=0.0 hist: 0 2990 8812 16768 23187 26257 25340 20780 15299 9973 6039 3456 2302
+GAMMA k=6 |Gamma|=2383 maxload=18 missGamma=242 (frac 0.00150) hist: [3^-k=0.00137] 242 2013 7514 16010 21876 25623 26213 21526 16119 11286 6421 3506 1750 622 370 53 54 1 4
+START mode=C q=401 K=12 thinned_u=597 start_u=589 frac=0.00365 size=2072 dead=242 build=1.1s
+RESULT mode=C q=401 K=12 spec=3,3,3,3,3,3 seed=1 T=6.0 it=411584 thinned=597 start=589 best=378 frac=0.002345 size=1923 mu=4.795 maxload=12 dead=242 deadfrac=0.001501 tbest=4.5 hist: 378 6949 15942 25177 28901 27677 22317 15373 9398 5092 2396 1028 575
+GAMMA k=6 |Gamma|=2392 maxload=18 missGamma=189 (frac 0.00117) hist: [3^-k=0.00137] 189 1953 7594 15617 21944 25319 26306 21766 15955 11491 6517 3579 1898 574 397 44 55 1 4
+START mode=C q=401 K=12 thinned_u=534 start_u=523 frac=0.00324 size=2073 dead=189 build=1.2s
+RESULT mode=C q=401 K=12 spec=3,3,3,3,3,3 seed=2 T=6.0 it=433536 thinned=534 start=523 best=315 frac=0.001954 size=1936 mu=4.828 maxload=12 dead=189 deadfrac=0.001172 tbest=5.5 hist: 315 6748 15723 24764 28946 27778 22408 15471 9626 5206 2487 1137 594
+GAMMA k=7 |Gamma|=2778 maxload=20 missGamma=78 (frac 0.00048) hist: [3^-k=0.00046] 78 763 3583 9227 15618 20847 24183 24049 20458 16166 11285 6954 4179 2114 973 486 155 65 12 7 1
+START mode=C q=401 K=12 thinned_u=481 start_u=465 frac=0.00288 size=2169 dead=78 build=1.2s
+RESULT mode=C q=401 K=12 spec=3,3,3,3,3,3,3 seed=1 T=0.6 it=24656 thinned=481 start=465 best=78 frac=0.000484 size=1992 mu=4.968 maxload=12 dead=78 deadfrac=0.000484 tbest=0.6 hist: 78 6252 14441 23396 28412 27942 22705 16694 10389 5881 2891 1399 723
+GAMMA k=7 |Gamma|=2788 maxload=21 missGamma=57 (frac 0.00035) hist: [3^-k=0.00046] 57 770 3539 8935 15629 20764 23978 24114 20454 16243 11566 7021 4237 2124 993 546 126 92 4 10 0 1
+START mode=C q=401 K=12 thinned_u=506 start_u=490 frac=0.00304 size=2161 dead=57 build=1.1s
+RESULT mode=C q=401 K=12 spec=3,3,3,3,3,3,3 seed=2 T=0.5 it=19134 thinned=506 start=490 best=57 frac=0.000354 size=2001 mu=4.990 maxload=12 dead=57 deadfrac=0.000354 tbest=0.5 hist: 57 6147 14330 23001 28400 27884 23018 16718 10574 5880 2945 1512 737
+GAMMA k=8 |Gamma|=3176 maxload=22 missGamma=27 (frac 0.00017) hist: [3^-k=0.00015] 27 284 1570 4956 9807 15280 20129 22842 22611 19621 15718 11308 7544 4636 2482 1313 647 259 115 30 20 3 1
+START mode=C q=401 K=12 thinned_u=502 start_u=471 frac=0.00292 size=2229 dead=27 build=1.1s
+RESULT mode=C q=401 K=12 spec=3,3,3,3,3,3,3,3 seed=1 T=0.0 it=948 thinned=502 start=471 best=27 frac=0.000167 size=2031 mu=5.065 maxload=12 dead=27 deadfrac=0.000167 tbest=0.0 hist: 27 5993 13586 22418 27540 27786 23665 17180 11012 6396 3305 1547 748
+GAMMA k=8 |Gamma|=3186 maxload=22 missGamma=18 (frac 0.00011) hist: [3^-k=0.00015] 18 298 1553 4717 9860 15420 19870 22423 22682 19519 15941 11591 7636 4724 2556 1342 633 259 116 21 23 0 1
+START mode=C q=401 K=12 thinned_u=483 start_u=465 frac=0.00288 size=2228 dead=18 build=1.1s
+RESULT mode=C q=401 K=12 spec=3,3,3,3,3,3,3,3 seed=2 T=0.0 it=1170 thinned=483 start=465 best=18 frac=0.000112 size=2026 mu=5.052 maxload=12 dead=18 deadfrac=0.000112 tbest=0.0 hist: 18 6055 13720 22321 27920 27930 23302 16988 11102 6322 3304 1470 751
+GAMMA k=9 |Gamma|=3571 maxload=24 missGamma=16 (frac 0.00010) hist: [3^-k=0.00005] 16 110 680 2400 5792 10296 15284 19393 21450 21515 18787 15286 11449 7811 4973 2914 1626 782 357 170 75 29 5 2 1
+START mode=C q=401 K=12 thinned_u=543 start_u=481 frac=0.00298 size=2247 dead=16 build=1.1s
+RESULT mode=C q=401 K=12 spec=3,3,3,3,3,3,3,3,3 seed=1 T=0.0 it=643 thinned=543 start=481 best=16 frac=0.000099 size=2052 mu=5.117 maxload=12 dead=16 deadfrac=0.000099 tbest=0.0 hist: 16 5833 13186 21774 27411 27693 23399 17707 11699 6611 3532 1590 752
+GAMMA k=9 |Gamma|=3580 maxload=23 missGamma=7 (frac 0.00004) hist: [3^-k=0.00005] 7 102 681 2417 5651 10435 15202 19013 21302 21251 19049 15462 11570 8077 5015 2890 1663 807 334 172 67 27 6 3
+START mode=C q=401 K=12 thinned_u=511 start_u=465 frac=0.00288 size=2266 dead=7 build=1.1s
+RESULT mode=C q=401 K=12 spec=3,3,3,3,3,3,3,3,3 seed=2 T=0.0 it=612 thinned=511 start=465 best=7 frac=0.000043 size=2064 mu=5.147 maxload=12 dead=7 deadfrac=0.000043 tbest=0.0 hist: 7 5628 13071 21563 27109 27621 23656 17827 11703 6944 3688 1629 757

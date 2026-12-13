@@ -1,0 +1,49 @@
+p=31 N=100000 random functions: rows cap, columns #bij=0..7+
+  cap= 4:     3304        0        0        0        0        0        0        0
+  cap= 5:    62984        0        0        0        0        0        0        0
+  cap= 6:    29133        0        0        0        0        0        0        0
+  cap= 7:     4104        0        0        0        0        0        0        0
+  cap= 8:      427        0        0        0        0        0        0        0
+  cap= 9:       47        0        0        0        0        0        0        0
+  cap=10:        1        0        0        0        0        0        0        0
+p=31 N=100000 random permutations: rows cap, columns #bij=0..7+
+  cap= 4:        0     1464        0        0        0        0        0        0
+  cap= 5:        0    54043        0        0        0        0        0        0
+  cap= 6:        0    37021        0        0        0        0        0        0
+  cap= 7:        0     6525        0        0        0        0        0        0
+  cap= 8:        0      847        0        0        0        0        0        0
+  cap= 9:        0       94        0        0        0        0        0        0
+  cap=10:        0        6        0        0        0        0        0        0
+p=53 N=100000 random functions: rows cap, columns #bij=0..7+
+  cap= 4:        2        0        0        0        0        0        0        0
+  cap= 5:    23516        0        0        0        0        0        0        0
+  cap= 6:    60372        0        0        0        0        0        0        0
+  cap= 7:    14285        0        0        0        0        0        0        0
+  cap= 8:     1671        0        0        0        0        0        0        0
+  cap= 9:      141        0        0        0        0        0        0        0
+  cap=10:       13        0        0        0        0        0        0        0
+p=53 N=100000 random permutations: rows cap, columns #bij=0..7+
+  cap= 5:        0    17307        0        0        0        0        0        0
+  cap= 6:        0    61805        0        0        0        0        0        0
+  cap= 7:        0    18070        0        0        0        0        0        0
+  cap= 8:        0     2535        0        0        0        0        0        0
+  cap= 9:        0      255        0        0        0        0        0        0
+  cap=10:        0       26        0        0        0        0        0        0
+  cap=11:        0        2        0        0        0        0        0        0
+p=101 N=100000 random functions: rows cap, columns #bij=0..7+
+  cap= 5:      290        0        0        0        0        0        0        0
+  cap= 6:    47564        0        0        0        0        0        0        0
+  cap= 7:    44101        0        0        0        0        0        0        0
+  cap= 8:     7160        0        0        0        0        0        0        0
+  cap= 9:      801        0        0        0        0        0        0        0
+  cap=10:       76        0        0        0        0        0        0        0
+  cap=11:        8        0        0        0        0        0        0        0
+p=101 N=100000 random permutations: rows cap, columns #bij=0..7+
+  cap= 5:        0      155        0        0        0        0        0        0
+  cap= 6:        0    42367        0        0        0        0        0        0
+  cap= 7:        0    47564        0        0        0        0        0        0
+  cap= 8:        0     8799        0        0        0        0        0        0
+  cap= 9:        0     1018        0        0        0        0        0        0
+  cap=10:        0       88        0        0        0        0        0        0
+  cap=11:        0        6        0        0        0        0        0        0
+  cap=12:        0        3        0        0        0        0        0        0

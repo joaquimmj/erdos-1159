@@ -325,3 +325,18 @@ independently checked, check.md; nothing status-changing). Reading status: [rev]
   universal bound for unrestricted planes remains open); doi 10.5281/zenodo.24803080 (punctured completions of
   translation planes); doi 10.5281/zenodo.24732985 (punctured André planes); doi 10.5281/zenodo.24762576 (*Partial
   results on Erdős problems, Part V (1056–1209)*; whether #1159 is covered is unknown).
+
+## 2026-12-13: wave 41 (open-access hunt; forward citations of Boros 1988)
+
+Sources: `notes/research/2026-12-12_wave41_oa_hunt/` and `notes/research/2026-12-12_wave41_forward_boros/` (both
+independently checked, check.md; nothing status-changing). Citations only; no new full text was read for the c(Π)
+papers.
+- **Blokhuis, *Blocking sets in projective and affine planes*, notes for the intensive course, Ghent, April 14–24,
+  1998, 19 pp. (cage.ugent.be/geometry/notes/intensive1998/blo.ps)** [read outside the repo, not stored]: survey of
+  blocking-set sizes, Rédei type, the spectrum, and complements of t-fold blocking sets as (n,k)-arcs. "Erdős" occurs
+  only in a reference title; no Erdős–Silverman–Stein, no "covering number"; cites Illés–Szőnyi–Wettl 1991 only for
+  PG(2,9) spectrum constructions and strong representative systems. Weak negative evidence on the 1998 status of the
+  question.
+- **CiteSeerX record 10.1.1.11.6355** [meta]: listed by OpenAlex as a submitted-version location of Illés–Pisinger 2001
+  (J. Heuristics 7, 59–76). Plausibly the DIKU technical report 97-13, but UNVERIFIED (no title or report number in the
+  record; host not reachable from here). The most promising route to the IP01 table.

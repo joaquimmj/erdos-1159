@@ -1,0 +1,4 @@
+{'q': 9, 'subfield': 3, 'n_lines': 13, 'external': 0, 'tangent': 4, 'secant': 9, 'phi': 1.0}
+{'q': 27, 'subfield': 3, 'n_lines': 13, 'external': 3, 'tangent': 4, 'secant': 6, 'phi': 0.7692307692307693}
+{'q': 81, 'subfield': 9, 'n_lines': 91, 'external': 0, 'tangent': 10, 'secant': 81, 'phi': 1.0}
+{'q': 81, 'subfield': 3, 'n_lines': 13, 'external': 0, 'tangent': 4, 'secant': 9, 'phi': 1.0}

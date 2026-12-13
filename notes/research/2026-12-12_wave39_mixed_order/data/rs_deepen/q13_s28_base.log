@@ -1,0 +1,90 @@
+c RoundingSat 2
+c branch master
+c commit d4edbf7
+c #variables 183 #constraints 554
+c cpu time 300.004 s
+c deterministic time 31039871549 3.10e+10
+c optimization time 0.000383 s
+c total solve time 299.996 s
+c core-guided solve time 0 s
+c propagation time 235.201 s
+c conflict analysis time 52.5198 s
+c propagations 73018405
+c resolve steps 19663453
+c decisions 4057761
+c conflicts 2440200
+c restarts 4094
+c inprocessing phases 147
+c input clauses 184
+c input cardinalities 187
+c input general constraints 183
+c input average constraint length 71.02
+c input average constraint degree 50.47
+c learned clauses 1782013
+c learned cardinalities 880
+c learned general constraints 657307
+c learned average constraint length 67.38
+c learned average constraint degree 12.77
+c watched constraints 617761
+c counting constraints 39729
+c gcd simplifications 8438
+c detected cardinalities 0
+c weakened non-implied lits 56043948
+c weakened non-implying lits 59996
+c original variables 183
+c clausal propagations 13045218
+c cardinality propagations 49363379
+c watched propagations 4047466
+c counting propagations 4001088
+c watch lookups 4932341749
+c watch backjump lookups 2942538951
+c watch checks 21955357716
+c propagation checks 534673944
+c constraint additions 518366761
+c trail pops 79516261
+c formula constraints 554
+c learned constraints 2440200
+c bound constraints 0
+c core-guided constraints 0
+c encountered formula constraints 17266221
+c encountered learned constraints 4837432
+c encountered bound constraints 0
+c encountered core-guided constraints 0
+c LP total time 0 s
+c LP solve time 0 s
+c LP constraints added 0
+c LP constraints removed 0
+c LP pivots internal 0
+c LP pivots root 0
+c LP calls 0
+c LP optimalities 0
+c LP no pivot count 0
+c LP infeasibilities 0
+c LP valid Farkas constraints 0
+c LP learned Farkas constraints 0
+c LP basis resets 0
+c LP cycling count 0
+c LP singular count 0
+c LP no primal count 0
+c LP no farkas count 0
+c LP other issue count 0
+c LP Gomory cuts 0
+c LP learned cuts 0
+c LP deleted cuts 0
+c LP encountered Gomory constraints 0
+c LP encountered Farkas constraints 0
+c LP encountered learned Farkas constraints 0
+c CG auxiliary variables introduced 0
+c CG solutions found 0
+c CG cores constructed 0
+c CG core cardinality constraints returned 0
+c CG unit cores 0
+c CG single cores 0
+c CG blocks removed during cardinality reduction 0
+c CG first core best 0
+c CG decision core best 0
+c CG core reduction tie 0
+c CG core degree average 0.00
+c CG core slack average 0.00
+c CG core upper bound improvements 0
+s TIMELIMIT

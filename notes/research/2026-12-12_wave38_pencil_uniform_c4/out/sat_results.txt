@@ -1,0 +1,34 @@
+# CaDiCaL 1.9.x (from repo-adjacent source) + drat-trim; one core, nice 19. Format: tag verdict times cnf sha256 prefix.
+# O=(0:1:0); breaking (0,0),(0,1),(1,0) in S unless tag says norm2 (scheme B, memo 3.1).
+q5_C4_U3_O1 SAT solve=0.02s |S|=13 pencil={3:6} t={1:9,2:3,3:13,4:6} cnf_sha=094c577d796f70b4
+q5_C4_U3m1_O1 SAT |S|=11 pencil={1:1,3:5} cnf_sha=6ff4b840ca96bd4c
+q5_C4_U23_O1 SAT |S|=11 pencil={2:2,3:4} cnf_sha=e10dea82099b5315
+q5_C4_U34_O1 SAT |S|=14 pencil={3:5,4:1} cnf_sha=a956e77d4f09cfd5
+q4_C4_U3_O1 SAT |S|=11 pencil={3:5} t={1:4,2:4,3:9,4:4} cnf_sha=33e324739ced6e29
+q7_C4_U3_O1 UNSAT solve=2.1s drat-trim:[s VERIFIED] check=1.8s cnf_sha=e002321aba0c31ca
+q7_C4_U3m1_O1 UNSAT solve=3.4s drat-trim:[s VERIFIED] check=3.7s cnf_sha=8959daa664097c78
+q7_C4_U23_O1 SAT |S|=13 pencil={2:4,3:4} cnf_sha=406dc4758a6f7245
+q7_C4_U34_O1 UNKNOWN 120s cnf_sha=956e8044337db57f
+q8_C4_U3_O1 UNSAT solve=80.6s drat-trim:[s VERIFIED] check=116.8s cnf_sha=503b4c78c5724787
+q9_C4_U3_O1 SAT solve=0.7s |S|=21 pencil={3:10} t={1:39,2:9,3:19,4:24} cnf_sha=da272a77cb85f8bb
+q9_C4_U3m1_O1 SAT |S|=21 cnf_sha=dd810e2620055a29
+q9_C4_U23_O1 SAT |S|=19 pencil={2:2,3:8} cnf_sha=713d87717868c23f
+q9_C4_U34_O1 SAT |S|=23 pencil={3:8,4:2} cnf_sha=71faed27c455b2ef
+q11_C4_U3_O1 UNKNOWN 300s cnf_sha=9b97be51e420c6e2
+q11_C5_Uk-3_O1 SAT solve=1.1s |S|=25 loads=1..5 pencil={3:12} t={1:58,2:17,3:31,4:20,5:7} cnf_sha=53a79d579fd1f52d
+q11_C4_U3_O1_norm2:0,1 UNKNOWN 60s cnf_sha=f25bff6a2ee285b3
+q11_C4_U3_O1_norm2:2,5 UNKNOWN 60s cnf_sha=64c73efc07329653
+# CP-SAT (1 worker, pencil identities as redundant constraints): q7 U3 INFEASIBLE 4.5s; q11 U3 UNKNOWN 240s;
+# q27 U3 Frobenius-invariant: CaDiCaL UNKNOWN 120s, CP-SAT UNKNOWN 150s; q27 U3 plain CaDiCaL UNKNOWN 150s.
+q27_C4_U3_O1 UNKNOWN(rc=124) time=150.019982977s cnf_sha=9be9ab88320b4d0c
+q7_C4_U34_O1_s=17-17 UNSAT solve=3.165032963s drat-trim:[s VERIFIED] check=2.598946503s cnf_sha=7442be05f07f8a19
+q7_C4_U34_O1_s=18-18 UNKNOWN(rc=124) time=60.018011035s cnf_sha=8c2bf8253c818c27
+q7_C4_U34_O1_s=19-19 UNKNOWN(rc=124) time=60.037002565s cnf_sha=e279971ba95986cc
+q7_C4_U34_O1_s=20-20 UNKNOWN(rc=124) time=60.015362155s cnf_sha=b0efe1dc81c72747
+q7_C4_U34_O1_s=21-21 UNKNOWN(rc=124) time=60.029812993s cnf_sha=2ff0c6d9e194293b
+q7_C4_U34_O1_s=22-22 UNKNOWN(rc=124) time=60.014427891s cnf_sha=4a92f9bc0f1ce958
+q7_C4_U34_O1_s=23-23 UNKNOWN(rc=124) time=60.020081805s cnf_sha=07aec129f6f88183
+q7_C4_U23_O0 UNKNOWN(rc=124) time=60.026363248s cnf_sha=5491abeba256d133
+q7_C4_Uk-2_O0 UNSAT solve=3.748844888s drat-trim:[s VERIFIED] check=3.226934687s cnf_sha=85168453e52c15a0
+q8_C4_U23_O1 UNKNOWN(rc=124) time=60.022705810s cnf_sha=d422b0c8f12465b5
+q8_C4_U34_O1 UNKNOWN(rc=124) time=60.028720404s cnf_sha=0ba70a59a83c2f8b

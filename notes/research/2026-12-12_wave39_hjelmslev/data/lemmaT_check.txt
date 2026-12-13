@@ -1,0 +1,6 @@
+11 q11_cap4.txt teich: (True, 34, 36)  naive: (True, 34, 36)
+11 PG2_11_cap5_s21_1.txt teich: (True, 34, 24)  naive: (True, 34, 24)
+13 PG2_13_cap5_s21_1.txt teich: (True, 34, 20)  naive: (True, 34, 20)
+13 q13_cap5.txt teich: (False, 50, 61)  naive: (False, 50, 61)
+41 p41_K5.txt teich: (False, 190, 1194)  naive: (False, 190, 1194)
+random sets p=7,11,13 n=8..16: agreement 120/120, ob=0 in 92

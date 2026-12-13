@@ -1,0 +1,14 @@
+# Branch k >= 1 (every Q notin S has e_Q >= r+3), (1..4)-sets of size s, one point forced into S.
+# RoundingSat 2 (d4edbf7), single thread, nice 19; model scripts/deepen_mkopb_k1.py. CP-SAT 1 worker: scripts/deepen_cpsat_k1.py
+q  s  u r  nmin  solver      limit  result     conflicts
+7  18 4 2  5     RoundingSat  60 s  TIMELIMIT  347935
+8  19 3 2  5     RoundingSat  60 s  TIMELIMIT  794215
+9  20 2 2  5     RoundingSat  60 s  TIMELIMIT  921528
+9  23 5 2  6     RoundingSat  60 s  TIMELIMIT  798643
+11 25 3 2  6     RoundingSat 240 s  TIMELIMIT  2377541
+9  19 1 0  4     RoundingSat  60 s  SAT (1.06 s)  28300     (control, r = 0)
+9  22 4 0  5     RoundingSat  60 s  SAT (0.04 s)  1589      (control, r = 0)
+7  18 4 2  5     CP-SAT      120 s  UNKNOWN    127097
+8  19 3 2  5     CP-SAT      120 s  UNKNOWN    133380
+# Validity of the pencil encoding (scripts/deepen_mkopb.py, mode pen) on feasible instances:
+# q = 9 s = 22: SAT, 17505 conflicts, 0.66 s;  q = 7 s = 16: SAT, 7 conflicts.

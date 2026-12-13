@@ -1,0 +1,244 @@
+{
+ "IP01": {
+  "doi": "10.1023/A:1026517829321",
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "locations": []
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2130964243",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "locations": [
+    {
+     "landing": "https://doi.org/10.1023/a:1026517829321",
+     "pdf": null,
+     "source": "Journal of Heuristics",
+     "version": "publishedVersion"
+    },
+    {
+     "landing": "https://researchprofiles.ku.dk/da/publications/44f46470-74c8-11db-bee9-02004c4f4f50",
+     "pdf": null,
+     "source": "Research at the University of Copenhagen (University of Copenhagen)",
+     "version": "submittedVersion"
+    },
+    {
+     "landing": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.11.6355",
+     "pdf": null,
+     "source": null,
+     "version": "submittedVersion"
+    }
+   ]
+  },
+  "s2": {
+   "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+   "isOpenAccess": false,
+   "openAccessPdf": "",
+   "citationCount": 2
+  }
+ },
+ "SGW03": {
+  "doi": "10.1007/s00022-003-1702-2",
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "locations": []
+  },
+  "openalex": {
+   "id": "https://openalex.org/W158588660",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "locations": [
+    {
+     "landing": "https://doi.org/10.1007/s00022-003-1702-2",
+     "pdf": null,
+     "source": "Journal of Geometry",
+     "version": "publishedVersion"
+    },
+    {
+     "landing": "http://eprints.sztaki.hu/5122/",
+     "pdf": null,
+     "source": "SZTAKI Publication Repository (Hungarian Academy of Sciences)",
+     "version": "submittedVersion"
+    }
+   ]
+  },
+  "s2": {
+   "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+   "isOpenAccess": false,
+   "openAccessPdf": "",
+   "citationCount": 43
+  }
+ },
+ "GS08": {
+  "doi": "10.1007/s10623-007-9149-3",
+  "unpaywall": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "locations": []
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2074069969",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "locations": [
+    {
+     "landing": "https://doi.org/10.1007/s10623-007-9149-3",
+     "pdf": null,
+     "source": "Designs Codes and Cryptography",
+     "version": "publishedVersion"
+    },
+    {
+     "landing": "http://eprints.sztaki.hu/5644/",
+     "pdf": null,
+     "source": "SZTAKI Publication Repository (Hungarian Academy of Sciences)",
+     "version": "submittedVersion"
+    }
+   ]
+  },
+  "s2": {
+   "title": "Random constructions and density results",
+   "isOpenAccess": false,
+   "openAccessPdf": "",
+   "citationCount": 27
+  }
+ },
+ "BST05": {
+  "doi": "10.1016/j.disc.2004.12.015",
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "bronze",
+   "locations": [
+    {
+     "url": "https://www.sciencedirect.com/science/article/pii/S0012365X05003985/pdf",
+     "url_for_pdf": "https://www.sciencedirect.com/science/article/pii/S0012365X05003985/pdf",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2037488180",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0012365X05003985/pdf",
+    "any_repository_has_fulltext": false
+   },
+   "locations": [
+    {
+     "landing": "https://doi.org/10.1016/j.disc.2004.12.015",
+     "pdf": "https://www.sciencedirect.com/science/article/pii/S0012365X05003985/pdf",
+     "source": "Discrete Mathematics",
+     "version": "publishedVersion"
+    },
+    {
+     "landing": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/On-defining-sets-for-projective-planes/991031665473204646",
+     "pdf": null,
+     "source": "Rutgers University Community Repository (Rutgers University)",
+     "version": "submittedVersion"
+    },
+    {
+     "landing": "http://eprints.sztaki.hu/4026/",
+     "pdf": null,
+     "source": "SZTAKI Publication Repository (Hungarian Academy of Sciences)",
+     "version": "submittedVersion"
+    }
+   ]
+  },
+  "s2": {
+   "title": "On defining sets for projective planes",
+   "isOpenAccess": true,
+   "openAccessPdf": "https://www.sciencedirect.com/science/article/pii/S0012365X05003985/pdf",
+   "citationCount": 28
+  },
+  "zbmath": [
+   {
+    "id": 2242135,
+    "zbl": "1086.51008",
+    "title": "On defining sets for projective planes",
+    "keywords": [
+     "projective plane",
+     "dense set",
+     "saturated set",
+     "defining set"
+    ],
+    "review": [
+     "A set \\(X\\) of lines of a projective plane \\(P\\) is called defining, if \\(P\\) is the only projective plane containing \\(X\\). By sharpening results of \\textit{J. Kahn} [Combinatorica 12, 417--423 (1992; Zbl 0768.05027)], the authors prove that every finite projective plane of sufficiently large order \\(q\\) has a defining set of size at most \\(22 q \\log q\\). Moreover, the desarguesian plane \\(PG(2,q)\\) of order \\(q\\) has a defining set of size at most \\(5 q \\sqrt{q\\log q}\\); this improves a result of \\textit{B. D. Gray, N. Hamilton} and \\textit{C. M. O'Keefe} [Bull. Inst. Comb. Appl. 21, 91--94 (1997; Zbl 0881.05016)], compare also \\textit{S. J. Kovács} [Rend. Mat. Roma 12, 157--164 (1992; Zbl 0757.05036)]."
+    ]
+   }
+  ]
+ },
+ "Kahn94": {
+  "doi": "10.1090/S0894-0347-1994-1224593-5",
+  "unpaywall": {
+   "is_oa": true,
+   "oa_status": "bronze",
+   "locations": [
+    {
+     "url": "https://www.ams.org/jams/1994-07-01/S0894-0347-1994-1224593-5/S0894-0347-1994-1224593-5.pdf",
+     "url_for_pdf": "https://www.ams.org/jams/1994-07-01/S0894-0347-1994-1224593-5/S0894-0347-1994-1224593-5.pdf",
+     "host_type": "publisher",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "openalex": {
+   "id": "https://openalex.org/W2908483388",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.ams.org/jams/1994-07-01/S0894-0347-1994-1224593-5/S0894-0347-1994-1224593-5.pdf",
+    "any_repository_has_fulltext": false
+   },
+   "locations": [
+    {
+     "landing": "https://doi.org/10.1090/s0894-0347-1994-1224593-5",
+     "pdf": "https://www.ams.org/jams/1994-07-01/S0894-0347-1994-1224593-5/S0894-0347-1994-1224593-5.pdf",
+     "source": "Journal of the American Mathematical Society",
+     "version": "publishedVersion"
+    },
+    {
+     "landing": "https://doi.org/10.2307/2152722",
+     "pdf": null,
+     "source": "Journal of the American Mathematical Society",
+     "version": "publishedVersion"
+    }
+   ]
+  },
+  "s2": {
+   "title": "On a problem of Erdős and Lovász. II. $n(r)=O(r)$",
+   "isOpenAccess": true,
+   "openAccessPdf": "https://www.ams.org/jams/1994-07-01/S0894-0347-1994-1224593-5/S0894-0347-1994-1224593-5.pdf",
+   "citationCount": 19
+  },
+  "zbmath": [
+   {
+    "id": 493403,
+    "zbl": "0792.05080",
+    "title": "On a problem of Erdős and Lovász. II: \\(n(r) = O(r)\\)",
+    "keywords": [
+     "problem of Erdős and Lovász",
+     "hypergraph",
+     "lower bound"
+    ],
+    "review": [
+     "The author solved a long standing problem of Erdős and Lovász by showing that the smallest size \\(n(r)\\) of an \\(r\\)-uniform, intersecting hypergraph, with vertex cover number \\(r\\), is \\(O(r)\\). The best previous bound of \\(O(r \\log r)\\), valid only whenever there exists a projective plane of order \\(r-1\\), was proved by the same author in the first part [Combinatorica 12, No. 4, 417-423 (1992; Zbl 0768.05027)]. The result is, up to a multiplicative constant, best possible, as there is a lower bound \\(n(r) \\geq {8 \\over 3}r-3\\). The proof is involved and nonconstructive."
+    ]
+   }
+  ]
+ }
+}

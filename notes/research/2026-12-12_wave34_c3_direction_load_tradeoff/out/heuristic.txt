@@ -1,0 +1,26 @@
+p     C=3   C=4   C=5   C=6   C=7   C=8  
+11    2     2     2     2     2     2    
+13    2     3     3     3     3     3    
+17    2     3     3     3     3     3    
+19    3     3     3     3     3     3    
+23    3     3     3     3     3     3    
+31    3     3     3     3     3     3    
+41    3     3     3     3     3     3    
+53    3     4     4     4     4     4    
+61    3     4     4     4     4     4    
+71    3     4     4     4     4     4    
+83    2     4     4     4     4     4    
+101   2     4     4     4     4     4    
+151   2     4     5     5     5     5    
+211   1     4     5     5     5     5    
+307   0     4     5     5     5     5    
+401   0     4     5     6     6     6    
+601   0     4     6     6     6     6    
+1009  0     3     6     6     6     6    
+2003  0     0     6     7     7     7    
+C=3: predicted end of the random regime (largest prime with log E(p,C,1) >= 0) = 233
+C=4: predicted end of the random regime (largest prime with log E(p,C,1) >= 0) = 1759
+C=5: predicted end of the random regime (largest prime with log E(p,C,1) >= 0) = 14431
+C=6: predicted end of the random regime (largest prime with log E(p,C,1) >= 0) = 129379
+C=7: predicted end of the random regime (largest prime with log E(p,C,1) >= 0) = None
+C=8: predicted end of the random regime (largest prime with log E(p,C,1) >= 0) = None

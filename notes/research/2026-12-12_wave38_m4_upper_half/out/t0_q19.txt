@@ -1,0 +1,28 @@
+q=19 s=32 a=s-2q=-6 mint0_found=38
+q=19 s=33 a=s-2q=-5 mint0_found=36
+q=19 s=34 a=s-2q=-4 mint0_found=33
+q=19 s=35 a=s-2q=-3 mint0_found=31
+q=19 s=36 a=s-2q=-2 mint0_found=31
+q=19 s=37 a=s-2q=-1 mint0_found=31
+q=19 s=38 a=s-2q=0 mint0_found=31
+q=19 s=39 a=s-2q=1 mint0_found=31
+q=19 s=40 a=s-2q=2 mint0_found=32
+q=19 s=41 a=s-2q=3 mint0_found=33
+q=19 s=42 a=s-2q=4 mint0_found=34
+q=19 s=43 a=s-2q=5 mint0_found=39
+q=19 s=44 a=s-2q=6 mint0_found=1099511627776
+q=19 s=45 a=s-2q=7 mint0_found=1099511627776
+q=19 s=46 a=s-2q=8 mint0_found=1099511627776
+q=19 s=47 a=s-2q=9 mint0_found=1099511627776
+q=19 s=48 a=s-2q=10 mint0_found=1099511627776
+q=19 s=49 a=s-2q=11 mint0_found=1099511627776
+mirror pairs (s, 4q+5-s): t0(upper), t0(lower)
+  41 40: 33 32
+  42 39: 34 31
+  43 38: 39 31
+  44 37: 1099511627776 31
+  45 36: 1099511627776 31
+  46 35: 1099511627776 31
+  47 34: 1099511627776 33
+  48 33: 1099511627776 36
+  49 32: 1099511627776 38

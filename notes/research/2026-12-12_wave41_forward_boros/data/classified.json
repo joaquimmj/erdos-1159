@@ -1,0 +1,202 @@
+{
+ "note": "Depth-1 forward citations and keyword hits, classified for bearing on c(Pi). bearing: none / context / class-result. read: abs = abstract, rev = zbMATH review, src = arXiv source read (not stored), meta = metadata only. new_to_repo = not found by grep in the repo before this sweep (excluding this directory). Flags corrected after check.md (2026-12-13).",
+ "seeds": {
+  "Boros88": {
+   "openalex": "W7249243999",
+   "oa_citers": 0,
+   "s2_match": false,
+   "oa_fulltext_hits": [
+    "W4415879046 (AGY 2026, known)",
+    "W7241970510 (Yi Yu, zenodo.24732985, known)"
+   ]
+  },
+  "AL85": {
+   "openalex": "W7249094792",
+   "oa_citers": 0,
+   "s2_match": false,
+   "oa_fulltext_hits": [
+    "W4237818372 (Jensen-Toft chapter, known)",
+    "W4415879046 (AGY 2026, known)"
+   ]
+  },
+  "AL81_PropB_II": {
+   "openalex": "W1980155286",
+   "oa_citers": 2,
+   "s2_citers": 3
+  },
+  "AL87_Combinatorica": {
+   "openalex": "W2296168133",
+   "oa_citers": 1,
+   "s2_citers": 1
+  },
+  "AHL81_extremal_II": {
+   "openalex": "W2044328054",
+   "oa_citers": 2
+  },
+  "SS80_lackingB_II": {
+   "openalex": "W7249330670",
+   "oa_citers": 0
+  },
+  "ESS83": {
+   "openalex": "W2101258583",
+   "oa_citers": 6,
+   "s2_citers": 5
+  },
+  "ISW91": {
+   "openalex": "W2605050281",
+   "oa_citers": 27,
+   "s2_citers": 32
+  },
+  "AF89": {
+   "openalex": "W2046223482",
+   "oa_citers": 7,
+   "s2_match": false
+  },
+  "BD17": {
+   "openalex": "W2766860801",
+   "oa_citers": 3,
+   "s2_match": false
+  }
+ },
+ "new_items": [
+  {
+   "title": "An asymptotic version of the Burris--Schelp conjecture for regular graphs of fixed degree",
+   "authors": "S. Czerwinski",
+   "year": 2026,
+   "id": "arXiv:2611.40105",
+   "cites": "AF89",
+   "bearing": "none (vertex-distinguishing edge colourings)",
+   "read": "meta",
+   "new_to_repo": false,
+   "check_note": "already in wave36_cites_ip data (verify.json) as an arXiv DOI"
+  },
+  {
+   "title": "Ramsey Theory on the Integers (2nd ed.)",
+   "authors": "B. M. Landman, A. Robertson",
+   "year": 2014,
+   "doi": "10.1090/STML/073",
+   "cites": "AL81 (S2)",
+   "bearing": "none (integer colourings)",
+   "read": "meta",
+   "new_to_repo": true
+  },
+  {
+   "title": "On r-graphs and r-multihypergraphs with given maximum degree",
+   "authors": "Z. Furedi",
+   "year": 1991,
+   "doi": "10.1017/s1446788700032699",
+   "cites": "Abbott-Hanson-Liu 1981",
+   "bearing": "none",
+   "read": "meta",
+   "new_to_repo": true
+  },
+  {
+   "title": "Beyond the Lovasz Local Lemma: point to set correlations and their algorithmic applications",
+   "authors": "D. Achlioptas, F. Iliopoulos, A. Sinclair",
+   "year": 2019,
+   "id": "arXiv:1805.02026",
+   "cites": "BD17",
+   "bearing": "none: BD17 cited only for entropy compression as a method (source grepped)",
+   "read": "src",
+   "new_to_repo": true
+  },
+  {
+   "title": "Stochastic local search and the Lovasz Local Lemma (thesis)",
+   "authors": "F. Iliopoulos",
+   "year": 2019,
+   "cites": "BD17",
+   "bearing": "none (same context)",
+   "read": "meta",
+   "new_to_repo": true
+  },
+  {
+   "title": "A general framework for hypergraph coloring",
+   "authors": "I. M. Wanless, D. R. Wood",
+   "year": 2022,
+   "doi": "10.1137/21m1421015",
+   "id": "arXiv:2008.00775",
+   "cites": "BD17",
+   "bearing": "none directly: BD17 cited once in a list of entropy-compression references; no projective-plane or blocking-set statement in the source (grepped). Already in PRIOR_ART via the lefttosolve2 PR.",
+   "read": "src",
+   "new_to_repo": false
+  },
+  {
+   "title": "Forcing posets with large dimension to contain large standard examples",
+   "authors": "C. Biro, P. Hamburger, A. Por, W. T. Trotter",
+   "year": 2015,
+   "doi": "10.1007/s00373-015-1624-4",
+   "id": "arXiv:1402.5113",
+   "cites": "ISW91",
+   "bearing": "none: cites ISW91 only for |X||Y| bound d <= q*sqrt(q)+1 (point set X disjoint from line set Y)",
+   "read": "src",
+   "new_to_repo": false
+  },
+  {
+   "title": "Blocking sets of index three",
+   "authors": "W. Cherowitzo, L. D. Holder",
+   "year": 2012,
+   "id": "arXiv:1206.0317",
+   "cites": "keyword hit",
+   "bearing": "false positive: 'index' = least number of lines covering the set (Beutelspacher-Eugeni 1985), not the maximum line intersection",
+   "read": "src",
+   "new_to_repo": false,
+   "check_note": "already in wave36_cites_ip data (crawl_s2.json, verify.json)"
+  },
+  {
+   "title": "Counting arcs in F_q^2",
+   "authors": "K. Bhowmick, O. Roche-Newton",
+   "year": 2024,
+   "doi": "10.1007/s00454-023-00622-w",
+   "id": "arXiv:2209.03064",
+   "cites": "keyword hit (zbMATH 'Erdos')",
+   "bearing": "context: containers for 2-arcs, |A(q)| <= 2^{(1+o(1))q}; same method family as Nie 2609.07736; nothing on blocking",
+   "read": "abs",
+   "new_to_repo": true
+  },
+  {
+   "title": "On irreducible blocking sets dually contained in a k-arc",
+   "authors": "F. Zuanni",
+   "year": 1993,
+   "zbl": "0807.51010",
+   "cites": "keyword hit",
+   "bearing": "context: Bruen-Fisher dual-of-chords family (cap <= k-1); conditions for containing known types; no cap bound beyond k-1",
+   "read": "rev",
+   "new_to_repo": false
+  },
+  {
+   "title": "Blocking sets in desarguesian planes (survey)",
+   "authors": "A. Blokhuis",
+   "year": 1996,
+   "zbl": "0849.51005",
+   "venue": "Combinatorics, Paul Erdos is eighty, Vol. 2, Bolyai Soc. Math. Stud. 2, 133-155",
+   "bearing": "context: survey of smallest blocking sets; the review does not mention ESS or bounded intersections",
+   "read": "rev",
+   "new_to_repo": "metadata only (wave37 zbmath_meta.json)"
+  },
+  {
+   "title": "Kiss-Szonyi, Finite Geometries (CRC 2019), chapters 'Arcs, ovals and blocking sets' and '(k,n)-arcs and multiple blocking sets'",
+   "doi": "10.1201/9781315120072-6, 10.1201/9781315120072-7",
+   "bearing": "unread; the natural textbook place for a statement of the ESS / covering-number problem",
+   "read": "meta",
+   "new_to_repo": "book in PRIOR_ART; chapter -7 already in wave37 oa_lookup.json; only -6 new"
+  },
+  {
+   "title": "Arcs and blocking sets I, II",
+   "authors": "A. A. Bruen, Robert Silverman (per zbMATH; not the Ruth Silverman of ESS)",
+   "year": "1981, 1987",
+   "zbl": "0472.51006, 0638.51013",
+   "bearing": "none: lower bound q+1+sqrt(2q) for non-square q (= Blokhuis-Brouwer 1986); no cap statement in the review",
+   "read": "rev (II only; zbMATH has no review text for I)",
+   "new_to_repo": "partly: II already in a wave-36 reference list (verify.json)"
+  },
+  {
+   "title": "Threshold functions for incidence properties in finite vector spaces",
+   "authors": "J. H. Kim, B. Lund, T. Pham, S. Yoo",
+   "year": 2023,
+   "doi": "10.1016/j.ffa.2022.102149",
+   "bearing": "context: thresholds for random sets to be blocking and for l-rich flats separately; no joint (blocking and bounded-rich) statement in the review",
+   "read": "rev",
+   "new_to_repo": "metadata only (wave36 crawl)"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+orbits 24004 in band d in [p,1.5p]: 11006
+K<=7  min z overall (10, 809, 2653, 0)   min z in band (30, 823, 903, 37)
+K<=8  min z overall (3, 811, 3007, 0)   min z in band (16, 823, 903, 300)
+K<=9  min z overall (3, 811, 3007, 0)   min z in band (6, 829, 1087, 102)

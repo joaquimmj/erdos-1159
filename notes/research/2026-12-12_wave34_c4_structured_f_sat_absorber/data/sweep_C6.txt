@@ -1,0 +1,9 @@
+{"q": 17, "f": "sq", "C": 6, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "inv", "C": 6, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "cube", "C": 6, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "D3", "C": 6, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "D5", "C": 6, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "rand3", "C": 6, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "rand4", "C": 6, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "rand5", "C": 6, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "none", "C": 6, "seed": 1, "inf": true, "t_build": 0.03, "t_solve": 0.03, "res": "SAT", "size": 48, "hist": {"1": 83, "2": 55, "3": 64, "4": 61, "5": 29, "6": 15}}

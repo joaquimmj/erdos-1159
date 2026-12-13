@@ -1,0 +1,32 @@
+q=9 s=13 a=s-2q=-5 mint0_found=0
+set 23 26 24 21 77 16 46 89 56 32 41 0 67
+q=9 s=14 a=s-2q=-4 mint0_found=6
+q=9 s=15 a=s-2q=-3 mint0_found=6
+q=9 s=16 a=s-2q=-2 mint0_found=3
+q=9 s=17 a=s-2q=-1 mint0_found=1
+q=9 s=18 a=s-2q=0 mint0_found=0
+set 39 72 32 22 5 40 4 43 0 82 8 60 9 65 84 89 36 46
+q=9 s=19 a=s-2q=1 mint0_found=0
+set 5 8 29 37 81 16 44 28 34 72 24 60 69 55 6 41 13 57 10
+q=9 s=20 a=s-2q=2 mint0_found=0
+set 74 55 42 0 61 1 64 65 83 14 43 66 35 23 38 41 47 71 59 49
+q=9 s=21 a=s-2q=3 mint0_found=0
+set 31 54 82 34 63 27 70 65 25 11 26 78 56 10 36 59 13 49 21 67 2
+q=9 s=22 a=s-2q=4 mint0_found=0
+set 29 8 30 18 36 86 9 82 3 75 48 58 32 1 19 89 63 88 42 28 5 16
+q=9 s=23 a=s-2q=5 mint0_found=0
+set 69 12 20 39 21 90 76 56 18 63 86 50 6 36 23 82 34 1 59 60 55 88 2
+q=9 s=24 a=s-2q=6 mint0_found=3
+q=9 s=25 a=s-2q=7 mint0_found=3
+q=9 s=26 a=s-2q=8 mint0_found=2
+q=9 s=27 a=s-2q=9 mint0_found=1
+q=9 s=28 a=s-2q=10 mint0_found=1099511627776
+mirror pairs (s, 4q+5-s): t0(upper), t0(lower)
+  21 20: 0 0
+  22 19: 0 0
+  23 18: 0 0
+  24 17: 3 1
+  25 16: 3 3
+  26 15: 2 6
+  27 14: 1 6
+  28 13: 1099511627776 0

@@ -1,0 +1,23 @@
+q=11 s=18 a=s-2q=-4 mint0_found=9
+q=11 s=19 a=s-2q=-3 mint0_found=7
+q=11 s=20 a=s-2q=-2 mint0_found=4
+q=11 s=21 a=s-2q=-1 mint0_found=0
+set 50 33 102 7 114 25 90 13 9 125 2 122 58 87 130 85 70 104 123 100 81
+q=11 s=22 a=s-2q=0 mint0_found=3
+q=11 s=23 a=s-2q=1 mint0_found=2
+q=11 s=24 a=s-2q=2 mint0_found=2
+q=11 s=25 a=s-2q=3 mint0_found=2
+q=11 s=26 a=s-2q=4 mint0_found=2
+q=11 s=27 a=s-2q=5 mint0_found=4
+q=11 s=28 a=s-2q=6 mint0_found=5
+q=11 s=29 a=s-2q=7 mint0_found=6
+q=11 s=30 a=s-2q=8 mint0_found=9
+q=11 s=31 a=s-2q=9 mint0_found=13
+mirror pairs (s, 4q+5-s): t0(upper), t0(lower)
+  25 24: 2 2
+  26 23: 2 2
+  27 22: 4 3
+  28 21: 5 0
+  29 20: 6 4
+  30 19: 9 7
+  31 18: 13 9

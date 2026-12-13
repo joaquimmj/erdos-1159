@@ -1,0 +1,12 @@
+[   0.4s] order 9 (n=18, e=1) orbits 93 [44,53] -> UNSAT 
+[  15.4s] order 4 (n=728, e=0) orbits 197 [44,53] -> UNKNOWN 
+[  24.9s] order 8 (n=728, e=0) orbits 99 [44,53] -> UNSAT 
+[  39.9s] order 6 (n=24, e=1) orbits 137 [44,53] -> UNKNOWN 
+[  54.9s] order 4 (n=364, e=0) orbits 197 [44,53] -> UNKNOWN 
+[  70.0s] order 6 (n=18, e=1) orbits 141 [44,53] -> UNKNOWN 
+[  15.0s] order 4 (n=12, e=2) orbits 197 [56,69] -> UNKNOWN 
+[  30.1s] order 9 (n=9, e=2) orbits 85 [56,69] -> UNKNOWN 
+[  45.1s] order 6 (n=12, e=1) orbits 137 [56,69] -> UNKNOWN 
+[  60.1s] order 6 (n=12, e=1) orbits 137 [56,69] -> UNKNOWN 
+[  60.8s] order 9 (n=18, e=2) orbits 93 [56,69] -> UNSAT 
+[  64.9s] order 8 (n=24, e=2) orbits 99 [56,69] -> UNSAT 

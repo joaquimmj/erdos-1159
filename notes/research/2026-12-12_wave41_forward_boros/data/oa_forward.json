@@ -1,0 +1,635 @@
+{
+ "Boros88": {
+  "seed": "W7249243999",
+  "citers": []
+ },
+ "AL85": {
+  "seed": "W7249094792",
+  "citers": []
+ },
+ "AL81_PropB_II": {
+  "seed": "W1980155286",
+  "citers": [
+   {
+    "openalex": "W2296168133",
+    "title": "On a problem of Erdős concerning property B",
+    "year": 1987,
+    "doi": "https://doi.org/10.1007/bf02579298",
+    "venue": "COMBINATORICA",
+    "authors": [
+     "H. L. Abbott",
+     "A. Liu"
+    ],
+    "cited_by_count": 1
+   },
+   {
+    "openalex": "W4237818372",
+    "title": "Hypergraphs",
+    "year": 1994,
+    "doi": "https://doi.org/10.1002/9781118032497.ch15",
+    "venue": "Wiley eBooks",
+    "authors": [
+     "Tommy R. Jensen",
+     "Bjarne Toft"
+    ],
+    "cited_by_count": 0
+   }
+  ]
+ },
+ "AL87_Combinatorica": {
+  "seed": "W2296168133",
+  "citers": [
+   {
+    "openalex": "W4237818372",
+    "title": "Hypergraphs",
+    "year": 1994,
+    "doi": "https://doi.org/10.1002/9781118032497.ch15",
+    "venue": "Wiley eBooks",
+    "authors": [
+     "Tommy R. Jensen",
+     "Bjarne Toft"
+    ],
+    "cited_by_count": 0
+   }
+  ]
+ },
+ "AHL81_extremal_II": {
+  "seed": "W2044328054",
+  "citers": [
+   {
+    "openalex": "W2005616548",
+    "title": "Matchings and covers in hypergraphs",
+    "year": 1988,
+    "doi": "https://doi.org/10.1007/bf01864160",
+    "venue": "Graphs and Combinatorics",
+    "authors": [
+     "Zoltán Füredi"
+    ],
+    "cited_by_count": 199
+   },
+   {
+    "openalex": "W2118798415",
+    "title": "On r-graphs and r-multihypergraphs with given maximum degree",
+    "year": 1991,
+    "doi": "https://doi.org/10.1017/s1446788700032699",
+    "venue": "Journal of the Australian Mathematical Society Series A Pure Mathematics and Statistics",
+    "authors": [
+     "Zoltán Füredi"
+    ],
+    "cited_by_count": 0
+   }
+  ]
+ },
+ "SS80_lackingB_II": {
+  "seed": "W7249330670",
+  "citers": []
+ },
+ "ESS83": {
+  "seed": "W2101258583",
+  "citers": [
+   {
+    "openalex": "W2005616548",
+    "title": "Matchings and covers in hypergraphs",
+    "year": 1988,
+    "doi": "https://doi.org/10.1007/bf01864160",
+    "venue": "Graphs and Combinatorics",
+    "authors": [
+     "Zoltán Füredi"
+    ],
+    "cited_by_count": 199
+   },
+   {
+    "openalex": "W2074069969",
+    "title": "Random constructions and density results",
+    "year": 2007,
+    "doi": "https://doi.org/10.1007/s10623-007-9149-3",
+    "venue": "Designs Codes and Cryptography",
+    "authors": [
+     "András Gács",
+     "Tamás Szőnyi"
+    ],
+    "cited_by_count": 26
+   },
+   {
+    "openalex": "W2046223482",
+    "title": "Legitimate colorings of projective planes",
+    "year": 1989,
+    "doi": "https://doi.org/10.1007/bf01788662",
+    "venue": "Graphs and Combinatorics",
+    "authors": [
+     "Noga Alon",
+     "Zoltán Füredi"
+    ],
+    "cited_by_count": 7
+   },
+   {
+    "openalex": "W2130964243",
+    "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+    "year": 2001,
+    "doi": "https://doi.org/10.1023/a:1026517829321",
+    "venue": "Journal of Heuristics",
+    "authors": [
+     "Tibor Illés",
+     "David Pisinger"
+    ],
+    "cited_by_count": 2
+   },
+   {
+    "openalex": "W4237818372",
+    "title": "Hypergraphs",
+    "year": 1994,
+    "doi": "https://doi.org/10.1002/9781118032497.ch15",
+    "venue": "Wiley eBooks",
+    "authors": [
+     "Tommy R. Jensen",
+     "Bjarne Toft"
+    ],
+    "cited_by_count": 0
+   },
+   {
+    "openalex": "W4415879046",
+    "title": "Blocking sets from a union of plane curves",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+    "venue": "Designs Codes and Cryptography",
+    "authors": [
+     "Shamil Asgarli",
+     "Dragos Ghioca",
+     "Chi Hoi Yip"
+    ],
+    "cited_by_count": 0
+   }
+  ]
+ },
+ "ISW91": {
+  "seed": "W2605050281",
+  "citers": [
+   {
+    "openalex": "W158588660",
+    "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+    "year": 2003,
+    "doi": "https://doi.org/10.1007/s00022-003-1702-2",
+    "venue": "Journal of Geometry",
+    "authors": [
+     "Tamás Szőnyi",
+     "András Gács",
+     "Zsuzsa Weiner"
+    ],
+    "cited_by_count": 37
+   },
+   {
+    "openalex": "W2074069969",
+    "title": "Random constructions and density results",
+    "year": 2007,
+    "doi": "https://doi.org/10.1007/s10623-007-9149-3",
+    "venue": "Designs Codes and Cryptography",
+    "authors": [
+     "András Gács",
+     "Tamás Szőnyi"
+    ],
+    "cited_by_count": 26
+   },
+   {
+    "openalex": "W2609907665",
+    "title": "Minimal Multiple Blocking Sets",
+    "year": 2018,
+    "doi": "https://doi.org/10.37236/7810",
+    "venue": "The Electronic Journal of Combinatorics",
+    "authors": [
+     "Anurag Bishnoi",
+     "Sam Mattheus",
+     "Jeroen Schillewaert"
+    ],
+    "cited_by_count": 15
+   },
+   {
+    "openalex": "W1740006672",
+    "title": "Forcing Posets with Large Dimension to Contain Large Standard Examples",
+    "year": 2015,
+    "doi": "https://doi.org/10.1007/s00373-015-1624-4",
+    "venue": "Graphs and Combinatorics",
+    "authors": [
+     "Csaba Bíró",
+     "Peter Hamburger",
+     "Attila Pór",
+     "William T. Trotter"
+    ],
+    "cited_by_count": 11
+   },
+   {
+    "openalex": "W1975454870",
+    "title": "Blocking sets in PG(2, qn) from cones of PG(2n, q)",
+    "year": 2006,
+    "doi": "https://doi.org/10.1007/s10801-006-9102-y",
+    "venue": "Journal of Algebraic Combinatorics",
+    "authors": [
+     "Francesco Mazzocca",
+     "Olga Polverino"
+    ],
+    "cited_by_count": 10
+   },
+   {
+    "openalex": "W2074998958",
+    "title": "Current Research Topics on Galois Geometry",
+    "year": 2011,
+    "doi": null,
+    "venue": "Ghent University Academic Bibliography (Ghent University)",
+    "authors": [
+     "Leo Storme",
+     "Jan De Beule"
+    ],
+    "cited_by_count": 8
+   },
+   {
+    "openalex": "W1999055900",
+    "title": "The existence of maximal (q 2, 2)-arcs in projective Hjelmslev planes over chain rings of length 2 and odd prime characteristic",
+    "year": 2012,
+    "doi": "https://doi.org/10.1007/s10623-012-9653-y",
+    "venue": "Designs Codes and Cryptography",
+    "authors": [
+     "Thomas Honold",
+     "Michael Kiermaier"
+    ],
+    "cited_by_count": 6
+   },
+   {
+    "openalex": "W4389995691",
+    "title": "Classification of minimal blocking sets in PG(2,9)",
+    "year": 2023,
+    "doi": "https://doi.org/10.1007/s00022-023-00702-5",
+    "venue": "Journal of Geometry",
+    "authors": [
+     "Arne Botteldoorn",
+     "Kris Coolsaet",
+     "Veerle Fack"
+    ],
+    "cited_by_count": 5
+   },
+   {
+    "openalex": "W2070377429",
+    "title": "The spectrum of minimal blocking sets",
+    "year": 1999,
+    "doi": "https://doi.org/10.1016/s0012-365x(99)00082-5",
+    "venue": "Discrete Mathematics",
+    "authors": [
+     "Stefano Innamorati",
+     "Antonio Maturo"
+    ],
+    "cited_by_count": 10
+   },
+   {
+    "openalex": "W2019273286",
+    "title": "Blocking sets of the classical unital",
+    "year": 2015,
+    "doi": "https://doi.org/10.1016/j.ffa.2015.02.004",
+    "venue": "Finite Fields and Their Applications",
+    "authors": [
+     "Aart Blokhuis",
+     "Andries E. Brouwer",
+     "Dieter Jungnickel",
+     "Vedran Krčadinac",
+     "Sara Rottey",
+     "Leo Storme",
+     "Tamás Szőnyi",
+     "Peter Vandendriessche"
+    ],
+    "cited_by_count": 5
+   },
+   {
+    "openalex": "W1542032822",
+    "title": "Partial Unitals and Related Structures in Desarguesian Planes",
+    "year": 1998,
+    "doi": "https://doi.org/10.1023/a:1008333507040",
+    "venue": "Designs Codes and Cryptography",
+    "authors": [
+     "Simeon Ball"
+    ],
+    "cited_by_count": 8
+   },
+   {
+    "openalex": "W2026105234",
+    "title": "The Return of the Baer Subplane",
+    "year": 1999,
+    "doi": "https://doi.org/10.1006/jcta.1998.2900",
+    "venue": "Journal of Combinatorial Theory Series A",
+    "authors": [
+     "Aiden A. Bruen",
+     "Keldon Drudge"
+    ],
+    "cited_by_count": 8
+   },
+   {
+    "openalex": "W4402955460",
+    "title": "New Results on Arcs in Projective Hjelmslev Planes over Small Chain Rings",
+    "year": 2024,
+    "doi": "https://doi.org/10.48550/arxiv.2409.02099",
+    "venue": "arXiv",
+    "authors": [
+     "Thomas Honold",
+     "Michael Kiermaier",
+     "Ivan Landjev"
+    ],
+    "cited_by_count": 3
+   },
+   {
+    "openalex": "W2003519002",
+    "title": "On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q)",
+    "year": 2007,
+    "doi": "https://doi.org/10.1007/s10623-007-9118-x",
+    "venue": "Designs Codes and Cryptography",
+    "authors": [
+     "Csaba Mengyán"
+    ],
+    "cited_by_count": 4
+   },
+   {
+    "openalex": "W2741766169",
+    "title": "Cooperative Games, Finite Geometries and Hyperstructures",
+    "year": 2003,
+    "doi": null,
+    "venue": "Ratio mathematica",
+    "authors": [
+     "Antonio Maturo"
+    ],
+    "cited_by_count": 5
+   },
+   {
+    "openalex": "W2036474471",
+    "title": "The maximal size of 6- and 7-arcs in projective Hjelmslev planes over chain rings of order 9",
+    "year": 2011,
+    "doi": "https://doi.org/10.1007/s11425-011-4296-4",
+    "venue": "Science China Mathematics",
+    "authors": [
+     "Thomas Honold",
+     "Michael Kiermaier"
+    ],
+    "cited_by_count": 3
+   },
+   {
+    "openalex": "W2332522922",
+    "title": "Intertwined results on linear codes and Galois geometries",
+    "year": 2014,
+    "doi": null,
+    "venue": "Ghent University Academic Bibliography (Ghent University)",
+    "authors": [
+     "Peter Vandendriessche"
+    ],
+    "cited_by_count": 3
+   },
+   {
+    "openalex": "W2057605936",
+    "title": "Tangency sets in PG(3, q)",
+    "year": 2007,
+    "doi": "https://doi.org/10.1002/jcd.20174",
+    "venue": "Journal of Combinatorial Designs",
+    "authors": [
+     "Klaus Metsch",
+     "Leo Storme"
+    ],
+    "cited_by_count": 3
+   },
+   {
+    "openalex": "W2558915550",
+    "title": "Partition dimension of projective planes",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.ejc.2017.05.002",
+    "venue": "European Journal of Combinatorics",
+    "authors": [
+     "Zoltán L. Blázsik",
+     "Zoltán Lóránt Nagy"
+    ],
+    "cited_by_count": 3
+   },
+   {
+    "openalex": "W2130964243",
+    "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+    "year": 2001,
+    "doi": "https://doi.org/10.1023/a:1026517829321",
+    "venue": "Journal of Heuristics",
+    "authors": [
+     "Tibor Illés",
+     "David Pisinger"
+    ],
+    "cited_by_count": 2
+   },
+   {
+    "openalex": "W4412646976",
+    "title": "Partitioning the flags of PG(2,q) into strong representative systems",
+    "year": 2008,
+    "doi": "https://doi.org/10.55016/ojs/cdm.v3i1.61981",
+    "venue": "Contributions to Discrete Mathematics",
+    "authors": [
+     "Csaba Mengyán"
+    ],
+    "cited_by_count": 1
+   },
+   {
+    "openalex": "W2262114384",
+    "title": "Blocking sets of the Hermitian unital",
+    "year": 2015,
+    "doi": null,
+    "venue": "Repository of the Academy's Library (Library of the Hungarian Academy of Sciences)",
+    "authors": [
+     "Aart Blokhuis",
+     "Andries E. Brouwer",
+     "Dieter Jungnickel",
+     "Vedran Krčadinac",
+     "Sara Rottey",
+     "Leo Storme",
+     "Tamás Szőnyi",
+     "Peter Vandendriessche"
+    ],
+    "cited_by_count": 1
+   },
+   {
+    "openalex": "W4316506186",
+    "title": "Large blocking sets in PG(2,q2)",
+    "year": 2023,
+    "doi": "https://doi.org/10.1016/j.ffa.2022.102152",
+    "venue": "Finite Fields and Their Applications",
+    "authors": [
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "cited_by_count": 1
+   },
+   {
+    "openalex": "W2395397691",
+    "title": "The maximal size of 6-and 7-arcs in projective Hjelmslev planes over chain rings of order 9 Dedicated to Professor Feng Keqin on the Occasion of his 70th Birthday",
+    "year": 2012,
+    "doi": null,
+    "venue": "Science China Mathematics",
+    "authors": [
+     "Thomas Honold"
+    ],
+    "cited_by_count": 0
+   },
+   {
+    "openalex": "W2573632767",
+    "title": "Bounds for complete arcs in finite projective planes",
+    "year": 2016,
+    "doi": null,
+    "venue": "Sussex Research Online (University of Sussex)",
+    "authors": [
+     "E. V. D. Pichanick"
+    ],
+    "cited_by_count": 0
+   },
+   {
+    "openalex": "W3120277083",
+    "title": "Graphs and finite geometries",
+    "year": 2020,
+    "doi": "https://doi.org/10.15476/elte.2019.110",
+    "venue": "Eötvös Loránd Tudományegyetem",
+    "authors": [
+     "Zoltán L. Blázsik"
+    ],
+    "cited_by_count": 0
+   },
+   {
+    "openalex": "W4415879046",
+    "title": "Blocking sets from a union of plane curves",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s10623-026-01958-z",
+    "venue": "Designs Codes and Cryptography",
+    "authors": [
+     "Shamil Asgarli",
+     "Dragos Ghioca",
+     "Chi Hoi Yip"
+    ],
+    "cited_by_count": 0
+   }
+  ]
+ },
+ "AF89": {
+  "seed": "W2046223482",
+  "citers": [
+   {
+    "openalex": "W7225127089",
+    "title": "Two-coloring the points of a projective plane",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2610.41357",
+    "venue": "arXiv",
+    "authors": [
+     "Aart Blokhuis",
+     "Ádám Markó",
+     "Tamás Szőnyi",
+     "Zsuzsa Weiner"
+    ],
+    "cited_by_count": 2
+   },
+   {
+    "openalex": "W7162301990",
+    "title": "Balanced intersection size distributions in finite geometries and vector spaces",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2605.23644",
+    "venue": "arXiv",
+    "authors": [
+     "Zoltán Lóránt Nagy",
+     "Zsuzsa Weiner"
+    ],
+    "cited_by_count": 1
+   },
+   {
+    "openalex": "W7241939626",
+    "title": "An asymptotic version of the Burris--Schelp conjecture for regular graphs of fixed degree",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.40105",
+    "venue": "arXiv",
+    "authors": [
+     "Sebastian Czerwiński"
+    ],
+    "cited_by_count": 1
+   },
+   {
+    "openalex": "W2115000186",
+    "title": "Coin-Flipping Games Immune against Linear-Sized Coalitions",
+    "year": 1993,
+    "doi": "https://doi.org/10.1137/0222030",
+    "venue": "SIAM Journal on Computing",
+    "authors": [
+     "Noga Alon",
+     "Moni Naor"
+    ],
+    "cited_by_count": 57
+   },
+   {
+    "openalex": "W2166841657",
+    "title": "Coin-flipping games immune against linear-sized coalitions",
+    "year": 2002,
+    "doi": "https://doi.org/10.1109/fscs.1990.89523",
+    "venue": "Annual Symposium on Foundations of Computer Science",
+    "authors": [
+     "Noga Alon",
+     "Moni Naor"
+    ],
+    "cited_by_count": 7
+   },
+   {
+    "openalex": "W2043610469",
+    "title": "Progressions in Sequences of Nearly Consecutive Integers",
+    "year": 1998,
+    "doi": "https://doi.org/10.1006/jcta.1998.2886",
+    "venue": "Journal of Combinatorial Theory Series A",
+    "authors": [
+     "Noga Alon",
+     "Ayal Zaks"
+    ],
+    "cited_by_count": 5
+   },
+   {
+    "openalex": "W2766860801",
+    "title": "Compressão de Entropia e Colorações Legítimas em Planos Projetivos",
+    "year": 2017,
+    "doi": "https://doi.org/10.13140/rg.2.2.10886.73283",
+    "venue": "arXiv",
+    "authors": [
+     "Rodrigo Bissacot",
+     "Luís Doin"
+    ],
+    "cited_by_count": 3
+   }
+  ]
+ },
+ "BD17": {
+  "seed": "W2766860801",
+  "citers": [
+   {
+    "openalex": "W4285804632",
+    "title": "A General Framework for Hypergraph Coloring",
+    "year": 2022,
+    "doi": "https://doi.org/10.1137/21m1421015",
+    "venue": "SIAM Journal on Discrete Mathematics",
+    "authors": [
+     "Ian M. Wanless",
+     "David R. Wood"
+    ],
+    "cited_by_count": 35
+   },
+   {
+    "openalex": "W2965172573",
+    "title": "Beyond the Lovász Local Lemma: Point to Set Correlations and Their Algorithmic Applications",
+    "year": 2019,
+    "doi": "https://doi.org/10.1109/focs.2019.00049",
+    "venue": "Annual Symposium on Foundations of Computer Science",
+    "authors": [
+     "Dimitris Achlioptas",
+     "Fotis Iliopoulos",
+     "Alistair Sinclair"
+    ],
+    "cited_by_count": 36
+   },
+   {
+    "openalex": "W2991590939",
+    "title": "Stochastic Local Search and the Lovasz Local Lemma",
+    "year": 2019,
+    "doi": null,
+    "venue": "eScholarship (California Digital Library)",
+    "authors": [
+     "Fotios Iliopoulos"
+    ],
+    "cited_by_count": 2
+   }
+  ]
+ }
+}

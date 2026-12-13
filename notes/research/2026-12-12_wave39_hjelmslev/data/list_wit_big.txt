@@ -1,0 +1,8 @@
+notes/research/2026-12-12_wave23_largep/witnesses/p211_K8_singer_111_1.txt
+notes/research/2026-12-12_wave23_largep/witnesses/p307_K8_singer_129_1.txt
+notes/research/2026-12-12_wave25_structure/witnesses/p401_K9_krmu_m4_r3.txt
+notes/research/2026-12-12_wave25_cap8_401/witnesses/p461_K8_singer_571_1.txt
+notes/research/2026-12-12_wave25b_singer_oneorbit/witnesses/p499_K9_singer_327_1_twoorbit.txt
+notes/research/2026-12-12_wave25b_singer_oneorbit/witnesses/p631_K9_singer_921_1.txt
+notes/research/2026-12-12_wave25_structure/witnesses/p797_K9_krmu_m4_r93.txt
+notes/research/2026-12-12_wave25_structure/witnesses/p1229_K9_krmu_m4_r18.txt

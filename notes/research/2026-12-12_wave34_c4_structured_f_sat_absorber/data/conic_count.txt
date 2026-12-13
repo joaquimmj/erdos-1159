@@ -1,0 +1,8 @@
+9 point classes (passants, tangents) -> count: {(4, 2): 36, (5, 0): 36}
+11 point classes (passants, tangents) -> count: {(6, 0): 55, (5, 2): 55}
+13 point classes (passants, tangents) -> count: {(6, 2): 78, (7, 0): 78}
+27 point classes (passants, tangents) -> count: {(14, 0): 351, (13, 2): 351}
+31 point classes (passants, tangents) -> count: {(16, 0): 465, (15, 2): 465}
+C=4 threshold: smallest q (odd) from which lhs > rhs: 47
+C=5: lhs at q=101: (0.0, 1755.0)
+C=6: lhs at q=101: (0.0, 2406.0)

@@ -1,0 +1,120 @@
+order 13 e=0 [44,53] -> UNSAT after 0
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [44,53] -> UNSAT after 0
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 26 e=0 [44,53] -> UNSAT after 0
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 12 e=1 [44,53] -> UNSAT after 0
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> UNSAT after 4
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> UNSAT after 4
+order 13 e=0 [44,53] -> UNSAT after 0
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [55,69] -> SAT s=55
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 13 e=0 [54,54] -> SAT s=54
+order 26 e=0 [44,53] -> UNSAT after 0
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [55,69] -> SAT s=55
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 26 e=0 [54,54] -> SAT s=54
+order 12 e=1 [44,53] -> UNSAT after 0
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> UNSAT after 4
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> UNSAT after 4
+order 12 e=1 [44,53] -> UNSAT after 0
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> UNSAT after 4
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> UNSAT after 4
+order 12 e=1 [44,53] -> UNSAT after 0
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> UNSAT after 4
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> UNSAT after 4
+order 12 e=1 [44,53] -> UNSAT after 0
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> SAT s=55
+order 12 e=1 [55,69] -> UNSAT after 4
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> SAT s=54
+order 12 e=1 [54,54] -> UNSAT after 4

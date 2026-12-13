@@ -1,0 +1,7 @@
+order 16 e=0 [143,186] -> UNKNOWN after 0
+order 16 e=0 [143,186] -> UNSAT after 0
+order 20 e=0 [143,186] -> UNKNOWN after 0
+order 20 e=0 [143,186] -> UNSAT after 0
+order 40 e=0 [143,186] -> SAT s=162
+order 40 e=0 [143,186] -> SAT s=162
+order 40 e=0 [143,186] -> UNSAT after 0

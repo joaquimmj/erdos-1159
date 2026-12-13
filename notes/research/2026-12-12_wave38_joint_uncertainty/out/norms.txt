@@ -1,0 +1,10 @@
+p=  7 witness cap4       |S|= 16 charts=4 directions= 32 N>0:32 N=|A|^(p-1) mod p:32 v_p(N)=j*:32 (j*>0 in 24) logN/((p-1)/2 log p): min 0.000 mean 0.915
+p=  7 random same size   |S|= 16 charts=4 directions= 32 N>0:32 N=|A|^(p-1) mod p:32 v_p(N)=j*:32 (j*>0 in 32) logN/((p-1)/2 log p): min 0.333 mean 0.867
+p= 11 witness cap4       |S|= 21 charts=1 directions= 12 N>0:12 N=|A|^(p-1) mod p:12 v_p(N)=j*:12 (j*>0 in 0) logN/((p-1)/2 log p): min 0.916 mean 1.070
+p= 11 random same size   |S|= 21 charts=1 directions= 12 N>0:12 N=|A|^(p-1) mod p:12 v_p(N)=j*:12 (j*>0 in 0) logN/((p-1)/2 log p): min 0.523 mean 0.933
+p= 13 witness cap5       |S|= 29 charts=4 directions= 56 N>0:56 N=|A|^(p-1) mod p:56 v_p(N)=j*:56 (j*>0 in 42) logN/((p-1)/2 log p): min 0.709 mean 1.032
+p= 13 random same size   |S|= 29 charts=4 directions= 56 N>0:56 N=|A|^(p-1) mod p:56 v_p(N)=j*:56 (j*>0 in 42) logN/((p-1)/2 log p): min 0.214 mean 0.957
+p= 17 witness cap5       |S|= 44 charts=1 directions= 18 N>0:18 N=|A|^(p-1) mod p:18 v_p(N)=j*:18 (j*>0 in 0) logN/((p-1)/2 log p): min 0.850 mean 1.051
+p= 17 random same size   |S|= 44 charts=1 directions= 18 N>0:18 N=|A|^(p-1) mod p:18 v_p(N)=j*:18 (j*>0 in 0) logN/((p-1)/2 log p): min 0.938 mean 1.103
+p= 19 witness cap5       |S|= 50 charts=1 directions= 20 N>0:20 N=|A|^(p-1) mod p:20 v_p(N)=j*:20 (j*>0 in 0) logN/((p-1)/2 log p): min 0.939 mean 1.096
+p= 19 random same size   |S|= 50 charts=1 directions= 20 N>0:20 N=|A|^(p-1) mod p:20 v_p(N)=j*:20 (j*>0 in 0) logN/((p-1)/2 log p): min 0.878 mean 1.097

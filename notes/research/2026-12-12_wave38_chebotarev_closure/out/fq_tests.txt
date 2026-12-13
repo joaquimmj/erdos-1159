@@ -1,0 +1,32 @@
+## q=9
+# (1) k random nondegenerate conics: skew, 2^-k N, ThmC lower bound
+k=1 skew=[36, 36, 36, 36, 36] main=45.5 thmC_LB=8.0
+k=2 skew=[19, 12, 12, 15, 14] main=22.8 thmC_LB=-65.5
+k=3 skew=[7, 5, 8, 5, 3] main=11.4 thmC_LB=-138.8
+k=4 skew=[1, 4, 4, 2, 2] main=5.7 thmC_LB=-216.4
+k=5 skew=[3, 3, 2, 1, 0] main=2.8 thmC_LB=-300.7
+# (2) k random cubics with q+1-2sqrt(q) <= N, no line component: skew vs 3^-k N
+k=1 skew=[24, 32, 16, 21, 42] main=30.3
+k=2 skew=[25, 5, 11, 5, 3] main=10.1
+k=3 skew=[14, 1, 0, 3, 3] main=3.4
+k=4 skew=[2, 0, 2, 0, 0] main=1.1
+# (3) pair y = c x^3, y = c' x^3 (c = 1): skew non-vertical lines (a != 0 and a = 0) by c'
+c'/c nonsquare: skew-counts [0], max nv load [4]
+c'/c square   : skew-counts [16], max nv load [6]
+joint root-count patterns (c'=3), a!=0: (0, 1):0.3333, (1, 0):0.3333, (1, 3):0.1667, (3, 1):0.1667   coset prediction: (0,1):1/3 (1,0):1/3 (1,3):1/6 (3,1):1/6
+## q=27
+# (1) k random nondegenerate conics: skew, 2^-k N, ThmC lower bound
+k=1 skew=[351, 351, 351, 351, 351] main=378.5 thmC_LB=239.4
+k=2 skew=[157, 154, 157, 159, 168] main=189.2 thmC_LB=-144.1
+k=3 skew=[80, 72, 77, 85, 77] main=94.6 thmC_LB=-474.0
+k=4 skew=[26, 38, 36, 34, 33] main=47.3 thmC_LB=-790.6
+k=5 skew=[17, 12, 14, 22, 14] main=23.7 thmC_LB=-1114.0
+# (2) k random cubics with q+1-2sqrt(q) <= N, no line component: skew vs 3^-k N
+k=1 skew=[277, 330, 254, 202, 244] main=252.3
+k=2 skew=[95, 80, 64, 52, 66] main=84.1
+k=3 skew=[33, 28, 14, 33, 15] main=28.0
+k=4 skew=[2, 17, 8, 7, 9] main=9.3
+# (3) pair y = c x^3, y = c' x^3 (c = 1): skew non-vertical lines (a != 0 and a = 0) by c'
+c'/c nonsquare: skew-counts [0], max nv load [4]
+c'/c square   : skew-counts [156], max nv load [6]
+joint root-count patterns (c'=2), a!=0: (0, 1):0.3333, (1, 0):0.3333, (1, 3):0.1667, (3, 1):0.1667   coset prediction: (0,1):1/3 (1,0):1/3 (1,3):1/6 (3,1):1/6

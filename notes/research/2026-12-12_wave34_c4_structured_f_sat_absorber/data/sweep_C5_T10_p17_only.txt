@@ -1,0 +1,10 @@
+{"q": 17, "f": "sq", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "inv", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "cube", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "D3", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "D5", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "rand3", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "rand4", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "rand5", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "none", "C": 5, "res": "TIMEOUT", "wall": 10}
+{"q": 17, "f": "pow4", "C": 5, "res": "TIMEOUT", "wall": 10}

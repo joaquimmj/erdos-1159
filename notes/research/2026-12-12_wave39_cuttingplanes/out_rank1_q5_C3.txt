@@ -1,0 +1,6 @@
+q=5 C=3 N=31 LP interval [1/6,1/2] = [0.1667,0.5000]; k-cuts give [6/31,15/31] = [0.1935,0.4839]
+t=0.1945: best violation 0.0000 (status 1, 30.0s)
+t=0.3387: best violation 0.0000 (status 0, 3.3s)
+t=0.4829: best violation 0.0000 (status 1, 30.0s)
+t=0.1925: best violation 0.0000 (status 1, 30.0s)
+t=0.4849: best violation 0.0000 (status 1, 30.0s)

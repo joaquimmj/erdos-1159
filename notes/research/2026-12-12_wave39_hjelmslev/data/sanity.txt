@@ -1,0 +1,6 @@
+Hesse p=7 {'n': 9, 'rich': 12, 'eqs': 12, 'hist': [0, 0, 0, 12], 'ob_zero': True, 'rows_used': 12, 'rank': 10, 'iters': 1, 'unknowns_Fq': 18, 'rankJ_Fp': 10, 'dimH1_Fq': 2}
+PG(2,3) all points {'n': 13, 'rich': 13, 'eqs': 26, 'hist': [0, 0, 0, 0, 13], 'ob_zero': False, 'rows_used': 26, 'rank': 18, 'iters': 1, 'unknowns_Fq': 26, 'rankJ_Fp': 18, 'dimH1_Fq': 8} 0.01
+PG(2,5) all points {'n': 31, 'rich': 31, 'eqs': 124, 'hist': [0, 0, 0, 0, 0, 0, 31], 'ob_zero': False, 'rows_used': 102, 'rank': 54, 'iters': 1, 'unknowns_Fq': 62, 'rankJ_Fp': 54, 'dimH1_Fq': 70} 0.03
+PG(2,7) all points {'n': 57, 'rich': 57, 'eqs': 342, 'hist': [0, 0, 0, 0, 0, 0, 0, 0, 57], 'ob_zero': False, 'rows_used': 154, 'rank': 105, 'iters': 1, 'unknowns_Fq': 114, 'rankJ_Fp': 106, 'dimH1_Fq': 236} 0.11
+Baer in PG(2,9) 13 [ 0 78  0  0 13] {'n': 13, 'rich': 13, 'eqs': 26, 'hist': [0, 0, 0, 0, 13], 'ob_zero': False, 'rows_used': 52, 'rank': 36, 'iters': 1, 'unknowns_Fq': 26, 'rankJ_Fp': 36, 'dimH1_Fq': 8}
+Baer in PG(2,25) 31 [  0 620   0   0   0   0  31] {'n': 31, 'rich': 31, 'eqs': 124, 'hist': [0, 0, 0, 0, 0, 0, 31], 'ob_zero': False, 'rows_used': 164, 'rank': 108, 'iters': 1, 'unknowns_Fq': 62, 'rankJ_Fp': 108, 'dimH1_Fq': 70}

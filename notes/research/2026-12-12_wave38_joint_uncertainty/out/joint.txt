@@ -1,0 +1,45 @@
+# columns: see module docstring; gamma = 0.5772
+q=   7 witness cap4           |S|=  16 loads 1.. 4 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=32/32 MOD0=    0 sizes[] gap=0.475 orbmin=-0.00 orbmean=2.80 b_proj=0
+q=   7 random same size       |S|=  16 loads 0.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=32/32 MOD0=    0 sizes[] gap=0.436 orbmin=0.00 orbmean=2.66 b_proj=0
+q=   7 random same size       |S|=  16 loads 0.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=32/32 MOD0=    0 sizes[] gap=0.578 orbmin=-0.00 orbmean=2.43 b_proj=0
+q=  11 witness cap4           |S|=  21 loads 1.. 4 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=48/48 MOD0=    0 sizes[] gap=0.357 orbmin=2.62 orbmean=5.07 b_proj=0
+q=  11 random same size       |S|=  21 loads 0.. 6 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=48/48 MOD0=    0 sizes[] gap=0.511 orbmin=2.45 orbmean=4.58 b_proj=0
+q=  11 random same size       |S|=  21 loads 0.. 6 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=48/48 MOD0=    0 sizes[] gap=0.509 orbmin=1.31 orbmean=4.47 b_proj=0
+q=  13 witness cap5           |S|=  29 loads 1.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=56/56 MOD0=    0 sizes[] gap=0.485 orbmin=3.03 orbmean=6.10 b_proj=0
+q=  13 random same size       |S|=  29 loads 0.. 6 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=56/56 MOD0=    0 sizes[] gap=0.541 orbmin=2.90 orbmean=5.94 b_proj=0
+q=  13 random same size       |S|=  29 loads 0.. 6 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=56/56 MOD0=    0 sizes[] gap=0.487 orbmin=3.26 orbmean=5.92 b_proj=0
+q=  17 witness cap5           |S|=  44 loads 1.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=72/72 MOD0=    0 sizes[] gap=0.505 orbmin=6.30 orbmean=8.63 b_proj=0
+q=  17 random same size       |S|=  44 loads 0.. 7 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=72/72 MOD0=    0 sizes[] gap=0.532 orbmin=5.83 orbmean=8.42 b_proj=0
+q=  17 random same size       |S|=  44 loads 0.. 7 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=72/72 MOD0=    0 sizes[] gap=0.464 orbmin=5.41 orbmean=8.63 b_proj=0
+q=  19 witness cap5           |S|=  50 loads 1.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=80/80 MOD0=    0 sizes[] gap=0.513 orbmin=6.94 orbmean=9.73 b_proj=0
+q=  19 random same size       |S|=  50 loads 0.. 9 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=80/80 MOD0=    0 sizes[] gap=0.532 orbmin=6.65 orbmean=9.62 b_proj=0
+q=  19 random same size       |S|=  50 loads 0.. 8 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=80/80 MOD0=    0 sizes[] gap=0.514 orbmin=6.47 orbmean=9.70 b_proj=0
+q=  23 witness cap5           |S|=  55 loads 1.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=96/96 MOD0=    0 sizes[] gap=0.544 orbmin=8.61 orbmean=11.59 b_proj=0
+q=  23 random same size       |S|=  55 loads 0.. 7 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=96/96 MOD0=    0 sizes[] gap=0.525 orbmin=8.44 orbmean=11.57 b_proj=0
+q=  23 random same size       |S|=  55 loads 0.. 7 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=96/96 MOD0=    0 sizes[] gap=0.543 orbmin=7.15 orbmean=11.40 b_proj=0
+q=  29 witness cap5           |S|=  78 loads 1.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=120/120 MOD0=    0 sizes[] gap=0.524 orbmin=12.24 orbmean=15.33 b_proj=0
+q=  29 random same size       |S|=  78 loads 0..10 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=120/120 MOD0=    0 sizes[] gap=0.532 orbmin=11.70 orbmean=15.22 b_proj=0
+q=  29 random same size       |S|=  78 loads 0.. 8 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=120/120 MOD0=    0 sizes[] gap=0.609 orbmin=10.15 orbmean=14.84 b_proj=0
+q=  31 witness cap5           |S|=  77 loads 1.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=128/128 MOD0=    0 sizes[] gap=0.704 orbmin=9.91 orbmean=15.33 b_proj=0
+q=  31 random same size       |S|=  77 loads 0..10 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=128/128 MOD0=    0 sizes[] gap=0.541 orbmin=11.26 orbmean=15.98 b_proj=0
+q=  31 random same size       |S|=  77 loads 0.. 8 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=128/128 MOD0=    0 sizes[] gap=0.559 orbmin=11.54 orbmean=15.94 b_proj=0
+q=  41 witness cap5           |S|=  99 loads 1.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=168/168 MOD0=    0 sizes[] gap=0.764 orbmin=9.95 orbmean=20.05 b_proj=0
+q=  41 random same size       |S|=  99 loads 0.. 8 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=168/168 MOD0=    0 sizes[] gap=0.550 orbmin=17.55 orbmean=21.23 b_proj=0
+q=  41 random same size       |S|=  99 loads 0.. 8 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=168/168 MOD0=    0 sizes[] gap=0.558 orbmin=17.05 orbmean=21.23 b_proj=0
+q=  59 witness cap7           |S|= 195 loads 1.. 7 charts=2 Z_cone=  0 Z_iso=    0 LU(formula ok)=120/120 MOD0=    0 sizes[] gap=0.927 orbmin=20.90 orbmean=30.19 b_proj=0
+q=  59 random same size       |S|= 195 loads 0..12 charts=2 Z_cone=  0 Z_iso=    0 LU(formula ok)=120/120 MOD0=    0 sizes[] gap=0.549 orbmin=28.57 orbmean=32.95 b_proj=0
+q= 101 witness cap7           |S|= 327 loads 1.. 7 charts=2 Z_cone=  0 Z_iso=    0 LU(formula ok)=204/204 MOD0=    0 sizes[] gap=0.930 orbmin=40.86 orbmean=52.04 b_proj=0
+q= 101 random same size       |S|= 327 loads 0..11 charts=2 Z_cone=  0 Z_iso=    0 LU(formula ok)=204/204 MOD0=    0 sizes[] gap=0.563 orbmin=50.45 orbmean=55.99 b_proj=0
+q=   9 Baer subplane          |S|=  13 loads 1.. 4 charts=4 Z_cone= 18 Z_iso=   72 LU(formula ok)=0/0 MOD0=  240 sizes[3] gap=0.022 orbmin=2.00 orbmean=3.52 b_proj=78
+q=   9 Hermitian unital       |S|=  28 loads 1.. 4 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=0/0 MOD0=  768 sizes[3] gap=0.134 orbmin=2.00 orbmean=2.38 b_proj=28
+q=   9 local search cap4      |S|=  20 loads 1.. 4 charts=4 Z_cone=  0 Z_iso=    8 LU(formula ok)=0/0 MOD0=  106 sizes[3] gap=0.383 orbmin=-0.00 orbmean=2.06 b_proj=0
+q=   9 local search cap4      |S|=  22 loads 1.. 4 charts=4 Z_cone=  0 Z_iso=   18 LU(formula ok)=0/0 MOD0=  144 sizes[3] gap=0.425 orbmin=-0.00 orbmean=2.12 b_proj=0
+q=   9 local search cap5      |S|=  30 loads 1.. 5 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=0/0 MOD0=  204 sizes[3] gap=0.574 orbmin=-0.00 orbmean=2.10 b_proj=0
+q=   9 random size 22         |S|=  22 loads 0.. 6 charts=4 Z_cone=  0 Z_iso=   10 LU(formula ok)=0/0 MOD0=  224 sizes[3, 6] gap=0.313 orbmin=-0.00 orbmean=2.12 b_proj=0
+q=   9 random size 22         |S|=  22 loads 0.. 6 charts=4 Z_cone=  0 Z_iso=    6 LU(formula ok)=0/0 MOD0=  192 sizes[3, 6] gap=0.363 orbmin=-0.00 orbmean=2.02 b_proj=0
+q=   9 random size 22         |S|=  22 loads 0.. 6 charts=4 Z_cone=  0 Z_iso=   14 LU(formula ok)=0/0 MOD0=  258 sizes[3, 6] gap=0.387 orbmin=-0.00 orbmean=2.07 b_proj=0
+q=  27 two-graph + 1          |S|=  54 loads 1.. 4 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=0/0 MOD0= 1728 sizes[3] gap=1.229 orbmin=-0.00 orbmean=2.38 b_proj=0
+q=  27 local search cap6      |S|=  80 loads 1.. 6 charts=4 Z_cone=  0 Z_iso=   10 LU(formula ok)=0/0 MOD0= 4720 sizes[3, 6] gap=0.496 orbmin=-0.00 orbmean=3.40 b_proj=0
+q=  27 local search cap6      |S|=  95 loads 1.. 6 charts=4 Z_cone=  0 Z_iso=    0 LU(formula ok)=0/0 MOD0= 5286 sizes[3, 6] gap=0.535 orbmin=-0.00 orbmean=3.50 b_proj=0
+q=  27 random size 80         |S|=  80 loads 0.. 9 charts=4 Z_cone=  0 Z_iso=   24 LU(formula ok)=0/0 MOD0= 5536 sizes[3, 6, 9] gap=0.488 orbmin=-0.00 orbmean=3.36 b_proj=0
+q=  27 random size 80         |S|=  80 loads 0.. 9 charts=4 Z_cone=  0 Z_iso=   28 LU(formula ok)=0/0 MOD0= 4880 sizes[3, 6, 9] gap=0.453 orbmin=-0.00 orbmean=3.41 b_proj=0
