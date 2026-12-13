@@ -1,0 +1,6 @@
+W19_q9_0               q= 9 s= 18 a=  0 f= 25 mind=1 n0,n1,n2=[0, 16, 8] Delta=  40 LBline=  8 LP= 10.00 tau3=11 sig2=+2.0 sig3=+1.0 sig4=-2.0 D3=fails |D|+tau3-4q=+0
+W19_q9_4               q= 9 s= 28 a= 10 f=  0 mind=0 n0,n1,n2=[91, 0, 0] Delta= 273 LBline= 30 LP= 27.30 tau3=36(lb 31.0) sig2=+1.0 sig3=+1.0 sig4=-2.0 D3=fails |D|+tau3-4q=+0
+W19_q9_6               q= 9 s= 22 a=  4 f= 27 mind=2 n0,n1,n2=[0, 0, 24] Delta=  24 LBline=  8 LP=  8.00 tau3=9 sig2=+2.0 sig3=+1.0 sig4=-2.0 D3=fails |D|+tau3-4q=+0
+W19_q9_10              q= 9 s= 19 a=  1 f= 27 mind=0 n0,n1,n2=[7, 0, 0] Delta=  21 LBline=  3 LP= 15.00 tau3=15 sig2=+10.0 sig3=+7.0 sig4=+4.0 D3=fails |D|+tau3-4q=+6
+W19_q9_20              q= 9 s= 20 a=  2 f= 28 mind=1 n0,n1,n2=[0, 28, 0] Delta=  56 LBline=  8 LP= 14.00 tau3=14 sig2=+10.0 sig3=+7.0 sig4=+4.0 D3=fails |D|+tau3-4q=+6
+Baer_PG(2,3)_in_PG(2,9) q= 9 s= 13 a= -5 f=  0 mind=0 n0,n1,n2=[91, 0, 0] Delta= 273 LBline= 30 LP= 27.30 tau3=36(lb 30.0) sig2=+1.0 sig3=+1.0 sig4=-2.0 D3=fails |D|+tau3-4q=+0

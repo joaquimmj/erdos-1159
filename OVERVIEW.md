@@ -156,7 +156,7 @@ Erdős #1159 : existe-t-il une constante C telle que tout plan projectif fini Π
 |---|---|
 | `notes/OBJECTIVE_1159.md`, `notes/RESEARCH_BRIEF_2026-12-05.md`, `notes/L03_priority_check_2026-12-06.md` | objectif, brief de recherche, contrôle de priorité |
 | `notes/research/BARRIERS_INDEX.md` | **toutes les routes tuées / barrières**, une ligne par route, renvoi au memo |
-| `notes/research/TRIED_LOG.md` | **toutes les tentatives (259 entrées, table des matières en tête, §1 constructions, §2 bornes inférieures, §3 données, §4 littérature, §5 outils, §6 pipeline PG(2,13))** ; à consulter avant toute nouvelle piste |
+| `notes/research/TRIED_LOG.md` | **toutes les tentatives (262 entrées, table des matières en tête, §1 constructions, §2 bornes inférieures, §3 données, §4 littérature, §5 outils, §6 pipeline PG(2,13))** ; à consulter avant toute nouvelle piste |
 | `notes/research/<date>_wave<n>_<sujet>/` | un répertoire par piste : `memo.md` (ligne Status/Verdict), `review.md`, `scripts/`, `out/` ou `data/`, `witnesses/` |
 
 ### `drafts/`
@@ -227,10 +227,15 @@ Source : noms des répertoires de `notes/research/`, ligne Status/Verdict de cha
 | 12-13 | 47 | `2026-12-13_wave47_*` | cap 6 à p = 59, C3 approfondi, bord bas, pinceau léger | **c(59) ≤ 6** ; **spectre PG(2,9)** |
 | 12-13 | 48 | `2026-12-13_wave48_*` | multi-centre (réfuté), char 3 q = 27/81, B0 p = 11 (partiel), V\*(8) | **V\*(8) = 4** |
 | 12-13 | 49 | `2026-12-13_wave49_*` | 4/4 NO-GO : p = 103 Hesse partiel forcé par le stabilisateur d'ordre 36 + coïncidence ; lemme de proportion sur une cubique ⇔ NO (moyennage d'unions) ; T1 premier normalisé au niveau nul (11/19) ; richesse cubique = contrôles symétriques (Lemma OB = Corrádi) | — |
-| 12-13 | 50 | `2026-12-13_wave50_*` | **en cours, non commité** : cap 6 à p = 71, 73 (pas encore de témoin), recensement pinceaux lourds | — |
+| 12-13 | 50 | `2026-12-13_wave50_*` | **arrêtée pendant l'approfondissement, sauvegardée partiellement** (voir `STATUS_STOPPED.md`) : c(PG(2,71)) ≤ 6 (213 points, 4 vérificateurs ; nouveauté face à Illés–Pisinger non vérifiée) ; rien à 73 ; H50 réfutée ; lemmes A, B dérivés de résultats connus | — |
 | 12-13 | 51 | `2026-12-13_wave51_*` | 0/3 survivant : B0 vide à p = 11 (LRAT, c_B(11) = 5, 5/3 ≤ V\*(11) ≤ 57/4) ; LP produit de degré 2 (pas SA niveau 2) réalisable même pour q = 7 exact, 1/16 cubes VeriPB ; audit des lacunes : « détecteur car. 3 » BR-1 réfuté (quasi-triangle de pinceaux), BR-2 répète W30/W46 | **B0 vide à p = 11** |
 | 12-13 | 52 | `2026-12-13_wave52_*` | 3/3 NO-GO, aucun survivant : Ess lisse faux à q = 5^impair, C ≥ 9 (corollaire de S_A W33 + Prop O ; preuves supposant car > C non exclues), réductions Prop O / Prop F solides mais non séparantes ; N3 = 3Φ_E + Φ_H − Ω + R_gen exact mais Comp(S) = ρ₃ → 0 renommé ; 26 ensembles asymétriques p = 59..139 au niveau aléatoire/intermédiaire | 26 témoins à stabilisateur trivial |
 | 12-13 | 53 | `2026-12-13_wave53_direction_weights` | NO SEPARATION : poids de partition de l'unité dépendant de la direction résolubles ssi S bloque les droites affines (C ne joue aucun rôle), D_min monotone, dépend du repère, suit \|S\| empiriquement (pas une fonction de \|S\|) ; car. 3 pas plus bas que les premiers | — |
+| 12-13 | 54 | `2026-12-13_wave54_*` | **en cours, non commité** : corridor car > C, Prop O en car. 3, recensement des tangentes | — |
+| 12-13 | 55 | `2026-12-13_wave55_*` | 0/3 survivant, trois memos de barrière : lemme D3 sans instance vraie aux premiers p ≥ 7 (Ball ; répète W51 Prop B / W37 Result A), verdicts q ≤ 9 imposés par m₃(5, 7, 8, 9) = 20, 28, 31, 36 (Braun), m₃(9) = 36 donc D3 échoue à q = 9 ; D(S_A(3^h)) quasi-triangle, σ₃ ≥ q/2 − 5,5 ; lemme d'alignement A2\* = reformulation à C = 4, vide à C ≥ 5 (W37/W40), recensement corrigé ≤ 124/129, égalité A2\* sur deux ensembles de Hesse ; BR-7 fermé (Bruen, exemple de Rédei x³, Szőnyi–Weiner non propre aux premiers, « NT minimal » faux) | — |
+| 12-13 | 56 | `2026-12-13_wave56_*` | **arrêtée (décision : priorité au NON), sauvegardée sans relecture** : pistes OUI, chiffres non vérifiés | — |
+| 12-13 | 57 | — | **arrêtée pendant l'idéation** (rien dans le dépôt) | — |
+| 12-13 | 59 | `2026-12-13_wave59_*` | **en cours** : stratégies 1 + 2 combinées (NON pour ensembles invariants tore/Singer, version presque invariante, conjecture de structure + chaîne conditionnelle, pont, données) | — |
 
 Les vagues 49–52 sont exclues localement de git (`.git/info/exclude`, motifs `notes/research/2026-12-13_wave4*/` et
 `notes/research/2026-12-13_wave5*/` ; les vagues 42–48 déjà commitées restent suivies) jusqu'à revue ; la vague 53 est déjà commitée (`c5fc1db`), malgré le motif.

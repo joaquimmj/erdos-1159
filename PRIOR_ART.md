@@ -352,3 +352,7 @@ neither paper addresses bounded-load blocking sets or c(Π).
 - **L. Kühne, T. Szemberg, H. Tutaj-Gasińska, *Line arrangements with many triple points*, arXiv:2401.14766**:
   arrangements with many triple points, including finite-field examples; relevant as a comparison family for
   SG-free / triple-point-rich sets in positive characteristic.
+
+## 2026-12-13: wave 55 (exact small-q values used by the W55-D3 review)
+
+- **M. Braun, arXiv:1808.02702, Table 1** [table consulted]: exact m_r(2,q) (largest (n,r)-arcs) for q ≤ 9, hence exact t-fold blocking numbers m₃(5, 7, 8, 9) = 20, 28, 31, 36 by complementation; these force every D3 / σ₃ verdict at q ≤ 9 (W55-D3 review); see also the Part II row above.

@@ -1,0 +1,9 @@
+PG2_5_cap4_9pts        q= 5 s=  9 a= -1 f= 10 mind=0 n0,n1,n2=[6, 0, 15] Delta=  33 LBline=  8 LP=  9.00 tau3=10 sig2=+1.0 sig3=-1.0 sig4=-2.0 D3=HOLDS |D|+tau3-4q=+0
+q7_cap4                q= 7 s= 16 a=  2 f= 22 mind=1 n0,n1,n2=[0, 9, 7] Delta=  25 LBline=  3 LP=  7.20 tau3=8 sig2=+6.0 sig3=+2.0 sig4=+0.0 D3=fails |D|+tau3-4q=+2
+q7_k6_s20              q= 7 s= 20 a=  6 f= 16 mind=0 n0,n1,n2=[3, 11, 24] Delta=  55 LBline=  8 LP=  9.84 tau3=12 sig2=+2.0 sig3=+0.0 sig4=-1.0 D3=fails |D|+tau3-4q=+0
+q7_k5_s16              q= 7 s= 16 a=  2 f= 22 mind=0 n0,n1,n2=[1, 8, 5] Delta=  24 LBline=  4 LP=  7.75 tau3=8 sig2=+6.0 sig3=+2.0 sig4=+0.0 D3=fails |D|+tau3-4q=+2
+q7_k5_s17              q= 7 s= 17 a=  3 f= 22 mind=0 n0,n1,n2=[2, 2, 19] Delta=  29 LBline=  4 LP=  7.18 tau3=8 sig2=+5.0 sig3=+2.0 sig4=+0.0 D3=fails |D|+tau3-4q=+2
+q7_k6_s19              q= 7 s= 19 a=  5 f= 19 mind=0 n0,n1,n2=[3, 7, 15] Delta=  38 LBline=  5 LP=  9.02 tau3=10 sig2=+4.0 sig3=+1.0 sig4=-1.0 D3=fails |D|+tau3-4q=+1
+S_A(9)                 q= 9 s= 18 a=  0 f= 25 mind=1 n0,n1,n2=[0, 16, 8] Delta=  40 LBline=  8 LP= 10.00 tau3=11 sig2=+2.0 sig3=+1.0 sig4=-2.0 D3=fails |D|+tau3-4q=+0
+q11_Klein              q=11 s= 21 a= -1 f= 28 mind=0 n0,n1,n2=[28, 0, 0] Delta=  84 LBline=  9 LP= 21.00 tau3=21 sig2=+14.0 sig3=+7.0 sig4=+5.0 D3=fails |D|+tau3-4q=+5
+S_A(27)                q=27 s= 54 a=  0 f= 79 mind=1 n0,n1,n2=[0, 52, 26] Delta= 130 LBline= 26 LP= 28.00 tau3=29 sig2=+11.0 sig3=+10.0 sig4=+22.0 D3=fails |D|+tau3-4q=+0

@@ -1,0 +1,4 @@
+relax_p31_M12_free.txt s 64 e 32 clean 12 v4 values [0, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5] | max class 3 aligned 2 d0 20 B 35.32 null 2
+relax_p31_M24_free.txt s 64 e 32 clean 27 v4 values [0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 5, 6] | max class 9 aligned 3 d0 23 B 38.48 null 3
+relax_p31_M6_v8.txt s 64 e 32 clean 6 v4 values [8, 8, 8, 8, 8, 8] | max class 6 aligned 2 d0 8 B 23.87 null 2
+relax_p31_M8_v7.txt s 64 e 32 clean 8 v4 values [7, 7, 7, 7, 7, 7, 7, 7] | max class 8 aligned 3 d0 11 B 27.3 null 3

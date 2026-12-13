@@ -1,0 +1,9 @@
+PG2_5_cap4_9pts        q= 5 f= 10 | D: E+/N=0.000 (D3 needs < 1.065) maxd= 3 LP=  9.00 (D3 needs tau3 < 11.0) | random-W: E+/N=0.071 LP=  8.06
+q7_cap4                q= 7 f= 22 | D: E+/N=0.526 (D3 needs < 0.930) maxd= 6 LP=  7.20 (D3 needs tau3 < 6.0) | random-W: E+/N=0.523 LP=  6.48
+q7_k6_s20              q= 7 f= 16 | D: E+/N=0.211 (D3 needs < 0.930) maxd= 5 LP=  9.84 (D3 needs tau3 < 12.0) | random-W: E+/N=0.179 LP= 10.48
+q7_k5_s16              q= 7 f= 22 | D: E+/N=0.509 (D3 needs < 0.930) maxd= 6 LP=  7.75 (D3 needs tau3 < 6.0) | random-W: E+/N=0.547 LP=  7.03
+q7_k5_s17              q= 7 f= 22 | D: E+/N=0.596 (D3 needs < 0.930) maxd= 5 LP=  7.18 (D3 needs tau3 < 6.0) | random-W: E+/N=0.533 LP=  6.82
+q7_k6_s19              q= 7 f= 19 | D: E+/N=0.333 (D3 needs < 0.930) maxd= 5 LP=  9.02 (D3 needs tau3 < 9.0) | random-W: E+/N=0.337 LP=  8.92
+S_A(9)                 q= 9 f= 25 | D: E+/N=0.187 (D3 needs < 0.846) maxd= 9 LP= 10.00 (D3 needs tau3 < 10.0) | random-W: E+/N=0.398 LP= 11.58
+q11_Klein              q=11 f= 28 | D: E+/N=0.158 (D3 needs < 0.789) maxd= 4 LP= 21.00 (D3 needs tau3 < 14.0) | random-W: E+/N=0.325 LP= 16.21
+S_A(27)                q=27 f= 79 | D: E+/N=0.094 (D3 needs < 0.625) maxd=27 LP= 28.00 (D3 needs tau3 < 19.0) | random-W: E+/N=0.576 LP= 41.65
