@@ -48,8 +48,9 @@ Erdős #1159 : existe-t-il une constante C telle que tout plan projectif fini Π
 |---|---|---|
 | c(PG(2,p)) ≤ 5 pour p = 13, 17, 19, 23, 29, 31, 37, 41, 43 | voir §4 | 23, 29 aussi dans plasma-ai/erdos |
 | **c(PG(2,59)) ≤ 6** (175 pts, invariant μ12, tore mixte ; avant : 7) | `notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p59_K6_gl2_12_0.txt` (sha256 `5a4fda18…47ce7b`) | revu, re-vérifié indépendamment |
+| **c(PG(2,71)) ≤ 6** (213 pts = 3p, Stab = F21 exactement, monomial diag(w, w³, 1) + 3-cycle ; avant dans le dépôt : 7 ; nouveauté vs Illés–Pisinger non vérifiée) | `notes/research/2026-12-13_wave50_cap6_71_73/witnesses/q71_K6_dg_7_1_3_cy.txt` (sha256 `dd78f519…0f37`) | revu (vague 50), 4 vérificateurs, contrôle C = 5 FAIL ; donnée record, pas une route de preuve |
 | c ≤ 6 pour p = 47, 53, 61, 67, 79 | §4 | p = 47 nouveau (W4) |
-| c ≤ 7 pour 19 premiers de 71 à 197 (p = 197 : W9-C3) | §4 | pas pour 151, 157, 167, 179, 181, 193 (meilleur connu : cap 8) ; pas de cap 6 connu à 71, 73 |
+| c ≤ 7 pour 19 premiers de 71 à 197 (p = 197 : W9-C3) | §4 | pas pour 151, 157, 167, 179, 181, 193 (meilleur connu : cap 8) ; pas de cap 6 connu à 73 (71 : cap 6, vague 50, ci-dessus) |
 | c ≤ 8 jusqu'à p = 571 (où trouvé ; pas à tout p) | §4 | **p = 571 : cap 8, 2 163 pts** `results/lsinv/run_49002426202/p571_K8_singer_721_0.txt` (avant : 10) |
 | **c ≤ 9 pour 8 premiers jusqu'à p = 1229** (p = 401, 461, 499, 631, 677, 733, 797, 1229 ; pas à tout p) | `notes/research/2026-12-12_wave25_structure/witnesses/`, `.../wave25b_singer_oneorbit/witnesses/` | familles K_r / μ4 / Singer |
 | c(PG(2,25)) ≤ 5, c(PG(2,49)) ≤ 6 | `notes/research/2026-12-10_wave15_growth_squareorder/` | |
@@ -227,7 +228,7 @@ Source : noms des répertoires de `notes/research/`, ligne Status/Verdict de cha
 | 12-13 | 47 | `2026-12-13_wave47_*` | cap 6 à p = 59, C3 approfondi, bord bas, pinceau léger | **c(59) ≤ 6** ; **spectre PG(2,9)** |
 | 12-13 | 48 | `2026-12-13_wave48_*` | multi-centre (réfuté), char 3 q = 27/81, B0 p = 11 (partiel), V\*(8) | **V\*(8) = 4** |
 | 12-13 | 49 | `2026-12-13_wave49_*` | 4/4 NO-GO : p = 103 Hesse partiel forcé par le stabilisateur d'ordre 36 + coïncidence ; lemme de proportion sur une cubique ⇔ NO (moyennage d'unions) ; T1 premier normalisé au niveau nul (11/19) ; richesse cubique = contrôles symétriques (Lemma OB = Corrádi) | — |
-| 12-13 | 50 | `2026-12-13_wave50_*` | **arrêtée pendant l'approfondissement, sauvegardée partiellement** (voir `STATUS_STOPPED.md`) : c(PG(2,71)) ≤ 6 (213 points, 4 vérificateurs ; nouveauté face à Illés–Pisinger non vérifiée) ; rien à 73 ; H50 réfutée ; lemmes A, B dérivés de résultats connus | — |
+| 12-13 | 50 | `2026-12-13_wave50_*` | **arrêtée pendant l'approfondissement, sauvegardée partiellement** (voir `STATUS_STOPPED.md`) : c(PG(2,71)) ≤ 6 (213 points, 4 vérificateurs ; nouveauté face à Illés–Pisinger non vérifiée) ; rien à 73 ; H50 réfutée ; lemmes A, B dérivés de résultats connus ; PG(2,27) : 54 ≤ \|S\| ≤ 59 | **c(71) ≤ 6** (nouveauté vs Illés–Pisinger non vérifiée) |
 | 12-13 | 51 | `2026-12-13_wave51_*` | 0/3 survivant : B0 vide à p = 11 (LRAT, c_B(11) = 5, 5/3 ≤ V\*(11) ≤ 57/4) ; LP produit de degré 2 (pas SA niveau 2) réalisable même pour q = 7 exact, 1/16 cubes VeriPB ; audit des lacunes : « détecteur car. 3 » BR-1 réfuté (quasi-triangle de pinceaux), BR-2 répète W30/W46 | **B0 vide à p = 11** |
 | 12-13 | 52 | `2026-12-13_wave52_*` | 3/3 NO-GO, aucun survivant : Ess lisse faux à q = 5^impair, C ≥ 9 (corollaire de S_A W33 + Prop O ; preuves supposant car > C non exclues), réductions Prop O / Prop F solides mais non séparantes ; N3 = 3Φ_E + Φ_H − Ω + R_gen exact mais Comp(S) = ρ₃ → 0 renommé ; 26 ensembles asymétriques p = 59..139 au niveau aléatoire/intermédiaire | 26 témoins à stabilisateur trivial |
 | 12-13 | 53 | `2026-12-13_wave53_direction_weights` | NO SEPARATION : poids de partition de l'unité dépendant de la direction résolubles ssi S bloque les droites affines (C ne joue aucun rôle), D_min monotone, dépend du repère, suit \|S\| empiriquement (pas une fonction de \|S\|) ; car. 3 pas plus bas que les premiers | — |
@@ -267,8 +268,9 @@ Format des fichiers : un point projectif `x y z` par ligne, commentaires `#`. V�
 | **59** | **6** | **175** | `2026-12-13_wave47_cap6_p59_target/witnesses/p59_K6_gl2_12_0.txt` |
 | 61 | 6 | 182 | `2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p61_K6_singer_13_1.txt` |
 | 67 | 6 | 217 | `2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p67_K6_singer_31_1.txt` |
+| **71** | **6** | **213** | `2026-12-13_wave50_cap6_71_73/witnesses/q71_K6_dg_7_1_3_cy.txt` (nouveauté vs Illés–Pisinger non vérifiée) |
 | 79 | 6 | 301 | `2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p79_K6_singer_43_1.txt` |
-| 71, 73, 83, 89, 97, 101, 103, 107, 109, 113, 137, 139 | 7 | 189..453 | `2026-12-11_sweep_p41_151/witnesses/p<p>_K7.txt` |
+| 73, 83, 89, 97, 101, 103, 107, 109, 113, 137, 139 | 7 | 189..453 | `2026-12-11_sweep_p41_151/witnesses/p<p>_K7.txt` (cap 7 aussi à 71, 189 pts) |
 | 127, 131 | 7 | 390, 468 | `2026-12-11_wave22_B_local_invariant_search/witnesses/` |
 | 149, 173 | 7 | 595, 691 | `2026-12-10_wave10_status_polymult_q17/W10-status/ver/torus_p149_r3_C7.txt`, `torus_p173_r7_C7.txt` |
 | 163, 191 | 7 | 513, 637 | `2026-12-11_wave22_C_invariant_first_moment/witnesses/` |

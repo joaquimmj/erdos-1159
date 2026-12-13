@@ -1,0 +1,182 @@
+# 265 distinct sets at 72 primes (p = 7..1229)
+# primary: per-prime MIN over sets, minimal subsets M
+M_min per-prime min, all p                     n=72 | LOO-RMSE M0 3.228 M1 3.117 M2 3.188 | M0 a=2.85 | M1 -1.54+0.879 log p, b CI [0.361, 1.521] | M2 1.17+0.1223 sqrt p, b CI [0.0205, 0.2798] | -> M0 (no detectable growth)
+M_min per-prime min, p>=50                     n=60 | LOO-RMSE M0 3.424 M1 3.432 M2 3.471 | M0 a=3.22 | M1 -1.08+0.800 log p, b CI [-0.212, 2.130] | M2 2.18+0.0669 sqrt p, b CI [-0.0557, 0.2833] | -> M0 (no detectable growth)
+M_min per-prime median, all p                  n=72 | LOO-RMSE M0 3.287 M1 3.196 M2 3.264 | M0 a=3.19 | M1 -0.93+0.827 log p, b CI [0.291, 1.473] | M2 1.63+0.1140 sqrt p, b CI [0.0099, 0.2725] | -> M0 (no detectable growth)
+M_min per-prime median, p>=50                  n=60 | LOO-RMSE M0 3.498 M1 3.512 M2 3.551 | M0 a=3.52 | M1 -0.78+0.801 log p, b CI [-0.264, 2.200] | M2 2.47+0.0675 sqrt p, b CI [-0.0621, 0.2920] | -> M0 (no detectable growth)
+M_p10 per-prime min, all p                     n=72 | LOO-RMSE M0 5.823 M1 4.544 M2 3.598 | M0 a=5.26 | M1 -12.60+3.579 log p, b CI [2.222, 5.231] | M2 -4.94+0.7435 sqrt p, b CI [0.4759, 0.9466] | -> M2
+M_p10 per-prime min, p>=50                     n=60 | LOO-RMSE M0 6.047 M1 4.312 M2 3.616 | M0 a=6.10 | M1 -29.24+6.586 log p, b CI [3.852, 9.180] | M2 -8.15+0.9215 sqrt p, b CI [0.5478, 1.1638] | -> M2
+M_p10 per-prime median, all p                  n=72 | LOO-RMSE M0 5.692 M1 4.557 M2 3.693 | M0 a=5.62 | M1 -11.21+3.371 log p, b CI [2.015, 4.990] | M2 -4.09+0.7075 sqrt p, b CI [0.4306, 0.9128] | -> M2
+M_p10 per-prime median, p>=50                  n=60 | LOO-RMSE M0 5.965 M1 4.380 M2 3.703 | M0 a=6.36 | M1 -27.62+6.333 log p, b CI [3.538, 8.884] | M2 -7.46+0.8933 sqrt p, b CI [0.5102, 1.1385] | -> M2
+M_med per-prime min, all p                     n=72 | LOO-RMSE M0 5.471 M1 4.076 M2 3.300 | M0 a=6.58 | M1 -11.14+3.551 log p, b CI [2.338, 5.027] | M2 -3.13+0.7082 sqrt p, b CI [0.4554, 0.8940] | -> M2
+M_med per-prime min, p>=50                     n=60 | LOO-RMSE M0 5.528 M1 4.077 M2 3.509 | M0 a=7.52 | M1 -23.94+5.862 log p, b CI [3.171, 8.305] | M2 -5.20+0.8221 sqrt p, b CI [0.4423, 1.0657] | -> M2
+M_med per-prime median, all p                  n=72 | LOO-RMSE M0 5.273 M1 4.193 M2 3.487 | M0 a=7.01 | M1 -8.73+3.153 log p, b CI [1.913, 4.603] | M2 -1.91+0.6496 sqrt p, b CI [0.3847, 0.8487] | -> M2
+M_med per-prime median, p>=50                  n=60 | LOO-RMSE M0 5.496 M1 4.129 M2 3.580 | M0 a=7.72 | M1 -22.98+5.722 log p, b CI [3.001, 8.181] | M2 -4.74+0.8054 sqrt p, b CI [0.4227, 1.0519] | -> M2
+M_min per-prime min, p<=700 (robustness)       n=69 | LOO-RMSE M0 3.275 M1 3.087 M2 3.091 | M0 a=2.93 | M1 -2.75+1.156 log p, b CI [0.586, 1.874] | M2 -0.00+0.2251 sqrt p, b CI [0.0950, 0.3690] | -> M0 (no detectable growth)
+M_p10 per-prime min, p<=700 (robustness)       n=69 | LOO-RMSE M0 3.387 M1 2.454 M2 2.174 | M0 a=4.32 | M1 -7.05+2.314 log p, b CI [1.825, 2.964] | M2 -1.96+0.4824 sqrt p, b CI [0.4121, 0.5645] | -> M2
+M_med per-prime min, p<=700 (robustness)       n=69 | LOO-RMSE M0 3.149 M1 2.003 M2 1.902 | M0 a=5.70 | M1 -6.04+2.387 log p, b CI [2.052, 2.836] | M2 -0.36+0.4657 sqrt p, b CI [0.4070, 0.5366] | -> M2
+# secondary: stored sets T, essential points only (k>=1)
+Te_min per-prime min, all p                    n=72 | LOO-RMSE M0 6.097 M1 4.877 M2 3.975 | M0 a=4.72 | M1 -13.29+3.607 log p, b CI [2.159, 5.319] | M2 -5.59+0.7519 sqrt p, b CI [0.4666, 0.9623] | -> M2
+Te_p10 per-prime min, all p                    n=72 | LOO-RMSE M0 5.924 M1 4.499 M2 3.540 | M0 a=5.15 | M1 -13.65+3.766 log p, b CI [2.409, 5.413] | M2 -5.39+0.7684 sqrt p, b CI [0.5045, 0.9650] | -> M2
+Te_med per-prime min, all p                    n=72 | LOO-RMSE M0 5.674 M1 4.052 M2 3.251 | M0 a=6.46 | M1 -12.70+3.838 log p, b CI [2.615, 5.307] | M2 -3.83+0.7499 sqrt p, b CI [0.5044, 0.9328] | -> M2
+# sensitivity: Singer-orbit sets only (one value per set)
+M_min singer only                              n=24 | LOO-RMSE M0 3.658 M1 2.936 M2 2.839 | M0 a=6.96 | M1 -11.85+3.470 log p, b CI [2.443, 5.635] | M2 -1.61+0.5462 sqrt p, b CI [0.3827, 0.8018] | -> GROWING, rate undetermined (M1~M2)
+M_p10 singer only                              n=24 | LOO-RMSE M0 3.658 M1 2.936 M2 2.839 | M0 a=6.96 | M1 -11.85+3.470 log p, b CI [2.443, 5.635] | M2 -1.61+0.5462 sqrt p, b CI [0.3827, 0.8018] | -> GROWING, rate undetermined (M1~M2)
+M_med singer only                              n=24 | LOO-RMSE M0 3.096 M1 2.226 M2 2.311 | M0 a=8.33 | M1 -9.89+3.362 log p, b CI [2.521, 4.500] | M2 0.59+0.4935 sqrt p, b CI [0.3115, 0.6883] | -> GROWING, rate undetermined (M1~M2)
+# sensitivity: excluding Singer and krmu (orbit-uniform k)
+M_min per-prime min, non-Singer/krmu           n=50 | LOO-RMSE M0 1.657 M1 1.650 M2 1.661 | M0 a=1.62 | M1 0.54+0.233 log p, b CI [0.021, 0.528] | M2 1.26+0.0321 sqrt p, b CI [-0.0152, 0.1020] | -> M0 (no detectable growth)
+M_p10 per-prime min, non-Singer/krmu           n=50 | LOO-RMSE M0 2.340 M1 1.742 M2 1.547 | M0 a=3.02 | M1 -4.16+1.550 log p, b CI [1.161, 2.028] | M2 -1.13+0.3667 sqrt p, b CI [0.2986, 0.4301] | -> M2
+M_med per-prime min, non-Singer/krmu           n=50 | LOO-RMSE M0 2.476 M1 1.567 M2 1.486 | M0 a=4.54 | M1 -4.16+1.877 log p, b CI [1.569, 2.231] | M2 -0.13+0.4124 sqrt p, b CI [0.3567, 0.4706] | -> M2
+
+# free-set coverage: best witness per prime, max K-free set (exact unless lower..upper), as fraction of p
+# rule: Prop F_K covers if best >= p/20 at a majority of primes p >= 100
+T K=3: covered at 19/52 primes p>=100 (undecided by ILP bounds: 0) -> does not cover; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 193 199 211 233 239 263
+T K=4: covered at 21/52 primes p>=100 (undecided by ILP bounds: 0) -> does not cover; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 193 199 211 233 239 241 263 271
+T K=5: covered at 26/52 primes p>=100 (undecided by ILP bounds: 0) -> does not cover; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 193 199 211 227 233 239 241 263 271 277 311 317 347
+T K=6: covered at 31/52 primes p>=100 (undecided by ILP bounds: 0) -> COVERS; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 193 199 211 227 229 233 239 241 251 257 263 271 277 311 313 317 331 347
+T K=7: covered at 35/52 primes p>=100 (undecided by ILP bounds: 0) -> COVERS; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 191 193 199 211 223 227 229 233 239 241 251 257 263 271 277 293 311 313 317 331 337 347
+T K=8: covered at 39/52 primes p>=100 (undecided by ILP bounds: 0) -> COVERS; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 191 193 199 211 223 227 229 233 239 241 251 257 263 271 277 283 293 307 311 313 317 331 337 347 353 397
+M K=3: covered at 19/52 primes p>=100 (undecided by ILP bounds: 0) -> does not cover; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 193 199 211 233 239 263
+M K=4: covered at 21/52 primes p>=100 (undecided by ILP bounds: 0) -> does not cover; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 193 199 211 233 239 241 263 271
+M K=5: covered at 26/52 primes p>=100 (undecided by ILP bounds: 0) -> does not cover; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 193 199 211 227 233 239 241 263 271 277 311 317 347
+M K=6: covered at 32/52 primes p>=100 (undecided by ILP bounds: 0) -> COVERS; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 193 199 211 227 229 233 239 241 251 257 263 271 277 293 311 313 317 331 347
+M K=7: covered at 35/52 primes p>=100 (undecided by ILP bounds: 0) -> COVERS; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 191 193 199 211 223 227 229 233 239 241 251 257 263 271 277 293 311 313 317 331 337 347
+M K=8: covered at 40/52 primes p>=100 (undecided by ILP bounds: 0) -> COVERS; covered primes: 101 103 107 109 113 127 131 139 151 157 167 179 181 191 193 199 211 223 227 229 233 239 241 251 257 263 271 277 283 293 307 311 313 317 331 337 347 353 359 397
+# descriptive (not pre-registered): coverage of M_free8 >= p/20 by range of p
+  p in [100,200): K=3 covered 15/18
+  p in [100,200): K=6 covered 15/18
+  p in [100,200): K=8 covered 16/18
+  p in [200,300): K=3 covered 4/16
+  p in [200,300): K=6 covered 12/16
+  p in [200,300): K=8 covered 14/16
+  p in [300,400): K=3 covered 0/10
+  p in [300,400): K=6 covered 5/10
+  p in [300,400): K=8 covered 10/10
+  p in [400,2000): K=3 covered 0/8
+  p in [400,2000): K=6 covered 0/8
+  p in [400,2000): K=8 covered 0/8
+
+# per-prime table (best witness = max T_free8 lower bound; min of M_p10 over sets)
+# p nsets | minM_min minM_p10 minM_med | max over sets of M_free3..8 / T_free3..8 (lower bounds) | families
+   7  3 |  1  1  1 | M   8   8   8   8   8   8 | T   8   8   8   8   8   8 | b4,hesse,other
+  11  6 |  1  1  1 | M  15  15  15  15  15  15 | T  15  15  15  15  15  15 | b4,cap5,icosa,klein
+  13 25 |  1  1  1 | M  19  19  19  19  19  19 | T  24  24  24  24  24  24 | cap5
+  17 21 |  1  1  2 | M  25  25  25  25  25  25 | T  25  25  25  25  25  25 | cap5
+  19 25 |  1  1  1 | M  22  23  23  23  23  23 | T  23  24  24  24  24  24 | cap5,hesse,icosa,other:2026-1
+  23 17 |  1  1  2 | M  24  26  27  27  27  27 | T  28  29  29  29  29  29 | cap5,other:2026-1
+  29 11 |  1  1  1 | M  33  33  34  34  34  34 | T  13  42  42  42  42  42 | cap5,icosa,klein,kr3,other:2026-1
+  31 17 |  1  1  3 | M  18  24  27  30  30  30 | T  19  24  27  30  30  30 | cap5,hesse,icosa,other:2026-1
+  37 17 |  1  2  3 | M  25  32  34  34  35  36 | T  25  32  34  34  35  36 | cap5,other:2026-1
+  41 14 |  1  1  2 | M  35  38  39  39  39  39 | T  30  35  37  38  38  38 | icosa,kr3,other:2026-1
+  43  2 |  1  1  3 | M  27  34  37  39  40  40 | T  29  34  39  39  40  42 | cap5,other:2026-1
+  47  5 |  1  1  3 | M  38  38  47  48  49  49 | T  38  38  47  48  49  49 | other:2026-1,singer
+  53  3 |  1  2  3 | M  88  88  88  88  88  88 | T  87  87  87  87  87  87 | other:2026-1,singer
+  59  7 |  1  1  3 | M  50  60  60  60  60  60 | T  53  60  60  61  61  61 | icosa,other:2026-1
+  61  1 |  3  3  4 | M  39  39  51  51  51  51 | T  39  39  51  51  51  51 | singer
+  71  7 |  1  1  3 | M  52  56  58  59  61  61 | T  53  59  62  64  64  64 | other:2026-1
+  73  6 |  1  1  3 | M  47  57  57  58  61  61 | T  51  57  58  60  60  63 | other:2026-1
+  83  1 |  2  2  4 | M  56  61  61  81  81  81 | T  56  61  61  81  81  81 | other:2026-1
+  89  1 |  4  4  5 | M   0  24  51  60  60  60 | T   0  24  51  60  60  60 | other:2026-1
+  97  2 |  3  3  6 | M  26  33  33  45  49  52 | T  26  33  33  45  49  52 | other:2026-1
+ 101  1 |  1  2  5 | M  36  36  48  48  48  64 | T  35  35  48  48  48  64 | other:2026-1
+ 103  6 |  1  1  3 | M  69  77  82  85  85  85 | T  73  81  84  85  86  87 | other:2026-1
+ 107  1 |  3  3  3 | M  59  59  60  62  62  62 | T  58  58  58  58  58  58 | other:2026-1
+ 109  1 |  1  1  5 | M  53  61  67  69  69  69 | T  58  63  70  71  71  71 | other:2026-1
+ 113  5 |  1  1  3 | M  77  84  89  90  90  91 | T  79  89  93  93  95  95 | other:2026-1
+ 127  2 |  2  2  4 | M  72  79  80  81  84  84 | T  72  75  75  79  82  82 | other:2026-1,torus
+ 131  1 |  2  2  5 | M  50  50  67  67  67  69 | T  50  50  67  67  67  68 | torus
+ 137  1 | 10 10 10 | M   0   0   0   0   0   0 | T   0   0   0   0   0   0 | other:2026-1
+ 139  6 |  1  1  3 | M  98 105 111 111 111 111 | T 109 120 120 120 121 121 | other:2026-1
+ 151  1 |  1  3  5 | M 151 151 151 151 151 151 | T 151 151 151 151 151 151 | kr3
+ 157  1 |  1  2  3 | M  87  87 113 114 116 116 | T  87  87  90  90  90  90 | kr3
+ 163  1 |  9  9  9 | M   0   0   0   0   0   0 | T   0   0   0   0   0   0 | singer
+ 167  1 |  1  2  3 | M 167 167 167 167 167 167 | T 112 112 112 112 112 112 | kr3
+ 179  1 |  1  3  3 | M 107 111 114 114 114 114 | T 106 106 106 106 106 106 | kr3
+ 181  1 |  1  2  3 | M 101 101 108 109 109 109 | T 100 100 100 100 100 100 | kr3
+ 191  1 |  7  7  9 | M   0   0   0   0  57  57 | T   0   0   0   0  57  57 | singer
+ 193  1 |  1  3  4 | M  86 124 124 125 126 127 | T  86 124 124 124 124 124 | kr3
+ 199  1 |  2  2  6 | M  72  72  92  92 112 112 | T  72  72  92  92  92  92 | torus
+ 211  3 |  1  1  5 | M  93  93 100 101 115 115 | T  93  93 100 100 100 100 | singer
+ 223  1 |  7  7 10 | M   0   0   0   0  72  72 | T   0   0   0   0  72  72 | torus
+ 227  1 |  5  5  6 | M   0   0 219 219 219 219 | T   0   0 219 219 219 219 | singer
+ 229  2 |  6  6  7 | M   0   0   0  61 111 128 | T   0   0   0  61  61  61 | singer
+ 233  1 |  1  3  6 | M 233 233 233 233 233 233 | T 233 233 233 233 233 233 | kr3
+ 239  1 |  3  5  7 | M  49  49 120 120 133 136 | T  49  49 120 120 120 120 | torus
+ 241  1 |  4  4  9 | M   0 108 108 108 108 108 | T   0 108 108 108 108 108 | torus
+ 251  1 |  1  6  6 | M   1   1   1 145 155 155 | T   0   0   0 129 129 129 | kr3
+ 257  1 |  6  6  9 | M   0   0   0  74  74  74 | T   0   0   0  74  74  74 | singer
+ 263  2 |  3  3  5 | M  91  91 184 184 184 184 | T  91  91 184 184 184 184 | singer
+ 269  1 | 12 12 13 | M   0   0   0   0   0   0 | T   0   0   0   0   0   0 | singer
+ 271  1 |  1  4  6 | M   1 135 135 143 148 148 | T   1 135 135 143 143 143 | kr3
+ 277  1 |  1  5  8 | M   1   1 171 171 171 171 | T   0   0 170 170 170 170 | kr3
+ 281  1 | 13 13 13 | M   0   0   0   0   0   0 | T   0   0   0   0   0   0 | singer
+ 283  2 |  8  8  9 | M   0   0   0   0   0  64 | T   0   0   0   0   0  64 | singer
+ 293  2 |  1  6  6 | M   1   1   1 132 151 151 | T   1   1   1   1 144 144 | kr3,krmu
+ 307  1 |  8  8 10 | M   0   0   0   0   0 129 | T   0   0   0   0   0 129 | singer
+ 311  1 |  1  5  6 | M   1   1 139 140 140 140 | T   1   1 139 139 139 139 | kr3
+ 313  1 |  1  6  7 | M   1   1   1 125 131 131 | T   0   0   0 124 130 130 | kr
+ 317  1 |  1  5  6 | M   1   1 135 145 145 145 | T   1   1 135 145 145 145 | kr3
+ 331  1 |  1  6  6 | M   1   1   1 141 145 145 | T   0   0   0 134 134 134 | kr3
+ 337  1 |  7  7  8 | M   0   0   0   0  75  96 | T   0   0   0   0  75  75 | singer
+ 347  1 |  1  5  7 | M   1   1 177 177 177 177 | T   0   0 176 176 176 176 | kr3
+ 353  1 |  1  8  9 | M   1   1   1   1   1 151 | T   0   0   0   0   0 150 | kr3
+ 359  1 |  8  8  8 | M   0   0   0   0   0 163 | T   0   0   0   0   0   0 | singer
+ 397  1 |  1  8  9 | M   1   1   1   1   1 192 | T   0   0   0   0   0 175 | kr3
+ 401  1 |  1  9  9 | M   1   1   1   1   1   1 | T   0   0   0   0   0   0 | krmu
+ 461  2 |  1 12 12 | M   1   1   1   1   1   1 | T   0   0   0   0   0   0 | krmu,singer
+ 499  1 | 12 12 12 | M   0   0   0   0   0   0 | T   0   0   0   0   0   0 | singer
+ 631  1 | 10 10 10 | M   0   0   0   0   0   0 | T   0   0   0   0   0   0 | singer
+ 677  1 |  1  9  9 | M   1   1   1   1   1   1 | T   0   0   0   0   0   0 | krmu
+ 733  1 |  1 18 18 | M   1   1   1   1   1   1 | T   0   0   0   0   0   0 | krmu
+ 797  1 |  1 30 30 | M   1   1   1   1   1   1 | T   0   0   0   0   0   0 | krmu
+1229  1 |  1 33 33 | M   1   1   1   1   1   1 | T   0   0   0   0   0   0 | krmu
+
+# Lemma V check (standard equations): n_1 >= [s(q+s) - (C+2)s(q+1) + 2C(q^2+q+1)]/(C-1), on stored T
+# columns: p C s sigma=s/p n1 bound n1/bound(if bound>0) | sets with bound > 0 (C<=5, or sigma outside window)
+  19 6   31 1.63    260     232.4 1.12
+  19 6   31 1.63    260     232.4 1.12
+  19 6   31 1.63    260     232.4 1.12
+  23 6   48 2.09    248     165.6 1.50
+  23 6   49 2.13    245     151.2 1.62
+  23 6   50 2.17    230     137.2 1.68
+  23 6   51 2.22    226     123.6 1.83
+  23 6   52 2.26    219     110.4 1.98
+  23 6   53 2.30    214      97.6 2.19
+  23 6   54 2.35    206      85.2 2.42
+  29 6   51 1.76    570     458.4 1.24
+  29 6   66 2.28    343     176.4 1.94
+  29 6   67 2.31    333     160.8 2.07
+  29 6   68 2.34    332     145.6 2.28
+  29 6   69 2.38    311     130.8 2.38
+  29 6   70 2.41    315     116.4 2.71
+  29 6   71 2.45    298     102.4 2.91
+  29 6   72 2.48    298      88.8 3.36
+  31 6   71 2.29    362     196.4 1.84
+  31 6   73 2.35    369     164.0 2.25
+  31 6   74 2.39    356     148.4 2.40
+  31 6   75 2.42    353     133.2 2.65
+  31 6   76 2.45    343     118.4 2.90
+  31 6   77 2.48    324     104.0 3.12
+  31 6   78 2.52    331      90.0 3.68
+  31 6   79 2.55    315      76.4 4.12
+  31 6   80 2.58    309      63.2 4.89
+  31 6   81 2.61    295      50.4 5.85
+  31 6   82 2.65    296      38.0 7.79
+  31 6   83 2.68    295      26.0 11.35
+  31 6   84 2.71    283      14.4 19.65
+  31 7   67 2.16    432     195.3 2.21
+  31 8   57 1.84    540     380.6 1.42
+  37 6   95 2.57    461     108.8 4.24
+  37 6   96 2.59    436      93.6 4.66
+  37 6   97 2.62    433      78.8 5.49
+  37 6   98 2.65    435      64.4 6.75
+  37 6   99 2.68    420      50.4 8.33
+  37 6  100 2.70    400      36.8 10.87
+  37 6  101 2.73    406      23.6 17.20
+  37 6  102 2.76    408      10.8 37.78
+  41 6  105 2.56    600     145.2 4.13
+  41 7   75 1.83    990     745.3 1.33
+  47 6  129 2.74    672      50.4 13.33
+  59 7  135 2.29   1561     477.3 3.27
+  97 7  237 2.44   3259     537.0 6.07
+# violations: 0 (must be 0); sets with positive bound: 136 of 265

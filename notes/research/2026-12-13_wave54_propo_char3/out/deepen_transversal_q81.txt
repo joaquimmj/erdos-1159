@@ -1,0 +1,16 @@
+q=81 T3 |T|=162 cap 4, t with k=27 tangents (q/3=27)
+  SSbij |E|=82 a(O)=[0, 82, 0, 0] G=6 [2s]
+     all-E transversal: lines over cap, C=5: [82, 82, 83, 90, 92, 102] ; C=6: [9, 10, 10, 11, 11, 11]
+     C=4: yield per g (value/bound/status)  ; best yield None (0.000q), ess E in S' None
+     C=5: yield per g (value/bound/status)  ; best yield None (0.000q), ess E in S' None
+     C=6: yield per g (value/bound/status) 23/23O 22/22O 22/22O 23/23O 22/22O 21/21O ; best yield 23 (0.284q), ess E in S' 23
+  SSsq  |E|=64 a(O)=[26, 52, 0, 4] G=6 [2s]
+     all-E transversal: lines over cap, C=5: [36, 37, 38, 39, 45, 47] ; C=6: [1, 2, 3, 4, 6, 6]
+     C=4: yield per g (value/bound/status)  ; best yield None (0.000q), ess E in S' None
+     C=5: yield per g (value/bound/status)  ; best yield None (0.000q), ess E in S' None
+     C=6: yield per g (value/bound/status) 16/16O 17/17O 16/16O 16/16O 16/16O 16/16O ; best yield 17 (0.210q), ess E in S' 18
+  ord   |E|=89 a(O)=[17, 53, 0, 12] G=6 [2s]
+     all-E transversal: lines over cap, C=5: [51, 60, 61, 64, 66, 69] ; C=6: [4, 5, 5, 5, 7, 7]
+     C=4: yield per g (value/bound/status)  ; best yield None (0.000q), ess E in S' None
+     C=5: yield per g (value/bound/status)  ; best yield None (0.000q), ess E in S' None
+     C=6: yield per g (value/bound/status) 20/20O 17/17O 22/22O 19/19O 19/19O 17/17O ; best yield 22 (0.272q), ess E in S' 24

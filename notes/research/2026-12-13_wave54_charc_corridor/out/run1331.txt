@@ -1,0 +1,4 @@
+RESULT q=1331 K=12 kf=0 seed=1 T=60 it=113792 start=10531 best_uncovered=1348 size=7078 maxload=12 tbest=19.2
+RESULT q=1331 K=11 kf=0 seed=1 T=60 it=138112 start=19538 best_uncovered=7103 size=6215 maxload=11 tbest=10.5
+RESULT q=1331 K=10 kf=0 seed=1 T=60 it=173568 start=36227 best_uncovered=20620 size=5305 maxload=10 tbest=16.7
+RESULT q=1331 K=7 kf=0 seed=1 T=60 it=189888 start=200629 best_uncovered=197937 size=2915 maxload=7 tbest=15.8

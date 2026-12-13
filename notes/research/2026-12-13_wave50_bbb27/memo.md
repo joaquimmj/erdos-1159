@@ -1,6 +1,7 @@
 # Wave 50 (lens `bbb27`): the triangle ABB/BBB classes of Theorem C3 at q = 27, and the (1..4)-spectrum of PG(2,27)
 
-Status: research memo, not yet reviewed. Date 2026-12-13, branch dev.
+Status: research memo, reviewed (review.md); GO as a characteristic-3 side result, NO-GO as a route: every (1..4)-set of PG(2,27) has 54 ≤ |S| ≤ 59 (53, 60 excluded; SOLID mod Szőnyi–Weiner Thm 3.6), no tBBB/tABB with an automorphism group of order divisible by 9 (CERTIFIED, DRAT + independent CP-SAT); ⟨ρ⟩, ⟨φ⟩, ⟨ρφ⟩, ⟨τ⟩ UNKNOWN; nothing transfers to primes. Review edits R1–R5 applied. Wave 50 was stopped during deepen (STATUS_STOPPED.md); this lead had no deepen files.
+Date 2026-12-13, branch dev.
 
 Inputs read:
 - wave 42 `2026-12-13_wave42_szonyi_weiner_defect/` (memo, deepen, both reviews);
@@ -42,8 +43,8 @@ are the solvers' own process times.
 2. **Symmetry reduction for tBBB at q = 27 (SOLID, §2).**
    - Every automorphism of a tBBB set fixes the centre triangle.
    - No nontrivial torus element is an automorphism (orbits of size 2 or 13 against |T| = 49).
-   - Hence a tBBB set with a nontrivial automorphism is invariant under a conjugate of exactly one of
-     τ (transposition), ρ (cyclic), φ (Frobenius) or ρφ.
+   - Hence a tBBB set with a nontrivial automorphism is invariant under a conjugate of at least one of
+     τ (transposition), ρ (cyclic), φ (Frobenius) or ρφ (order-6 stabilisers contain conjugates of two of them).
    - Each subgroup of order 9 of the triangle stabiliser is conjugate to ⟨ρ, φ⟩ (Sylow).
 3. **Frobenius-plus-cyclic ansatz ⟨ρ, φ⟩: no tBBB at q = 27 (CERTIFIED, §3).**
    - kissat 4.0.4 and CaDiCaL 3.1.0 each return UNSAT in 0.4 s; both DRAT proofs are VERIFIED by drat-trim.
@@ -69,8 +70,9 @@ are the solvers' own process times.
      (s = 55, tAAA), both from perturbed S_A starts.
    - The same code finds tBBB/tABB easily at q = 9.
    - At q = 27, random starts fall into a trivial attractor: a full line in S plus scattered points, with exactly
-     one violated line (load 28). This happens in 14 of the 15 random runs of batch 2 (13 with a full line, 1 with a
-     load-26 line), so the "v = 1" near-misses of batch 1 are, very probably, this artefact.
+     one violated line (load 28). This happens in 13 of the 15 random runs of batch 2 (12 with a full line, 1 with a
+     load-26 line; of the other two, one has 4 violated lines and one 43), so the "v = 1" near-misses of batch 1 are,
+     very probably, this artefact.
    - Perturbed S_A starts at s ≥ 56 stall at S_A plus extra points, with 7–27 overloaded lines (load 5–6).
    - No near-miss has a nearly-three-pencil defect except S_A-type (AAA/AAB) ones. Local search samples nothing near
      tBBB.
@@ -106,6 +108,9 @@ are the solvers' own process times.
 - Also 12 > 2δ/28 + 5 for δ ≤ 97: at δ = 97 the right side is 11.93.
 - `scripts/sw27_check.py` checks every δ exactly in rational arithmetic; the first failure is at δ = 98. ∎
 
+(`sw27_check.py` uses the over-inclusive range 78–82 for 3-line supports; this is conservative for the exclusion, and
+the exact set {79, 81, 82} is derived in the text.)
+
 **Corollary 1.2 (SOLID mod SW Thm 3.6).** Let c be a codeword of the ternary line code C_1(2,27) with
 w(c) ≤ 97. Then c is a linear combination of exactly ⌈w(c)/28⌉ distinct lines. The derivation is word for word
 SW's proof of Thm 4.3 from Thm 3.6.
@@ -136,7 +141,8 @@ tBBB, cAAA, cAAB, cABB, cBBB1, cBBB4.
   - spectrum(27) = {54, 55} ∪ {56, 57 : chain} ∪ {58 : tBBB or chain or cBBB4} ∪ {59 : tBBB},
   - with 54 (S_A) and 55 (S_A + B-centre) realised (wave 47 `sa_check`).
 - Literature status (as read): SW Thm 4.3 excludes q = 27 in its statement. Adriaensen arXiv:2309.00490 needs
-  q ≥ 32. The LSV gap result is for q = p², not p³. A q = 27 statement of Cor. 1.2 type was not found in the repo or
+  q ≥ 32. No result excluding weight 76 at q = 27 was found in the literature read (the abstract of LSV
+  arXiv:1201.3290 states no gap result; the earlier remark about it is withdrawn). A q = 27 statement of Cor. 1.2 type was not found in the repo or
   the literature read. It is a routine check of SW's argument and may well be known to specialists.
 
 ## 2. Symmetries of a tBBB set (SOLID)
@@ -288,12 +294,14 @@ starts, 1.5·10⁶ steps each.
   `data/ls27_classified.jsonl`, 4 distinct sets).
 - Everything else ends with violated lines:
   - random starts: almost always exactly one violated line;
-  - S_A starts at s ≥ 56: 7, 14, 19–20 or 24–26 violated lines.
+  - S_A starts at s ≥ 56: 7, 14, 19–20 or 24–26 violated lines, except two S_A-perturbed runs that end with v = 1
+    (s = 57 and s = 59), very probably the same full-line artefact.
 
 **q = 27, batch 2** (`scripts/ls27b.c`, `data/ls27b_summary.json`, `data/near27.jsonl`): 30 runs, sizes 56–59 and
 54, random and S_A starts, final sets analysed by `near27.py`.
-- Random starts: in 14 of 15 runs (the remaining one has 43 bad lines) there is a unique violated line. In 13 of
-  them the final set **contains that full line**; in one case the line has load 26.
+- Random starts: in 13 of 15 runs there is a unique violated line (of the other two, one has 4 violated lines with
+  loads 0, 0, 5, 26, and one has 43). In 12 of the 13 the final set **contains that full line**; in one case the line
+  has load 26.
   - This is a trivial attractor. A line ℓ ⊂ S meets every other line once, so the other s − 28 ≈ 30 points need only
     avoid putting 4 points on a line. The penalty max(0, x − 4) = 24 on ℓ is too weak to leave it.
   - So the "one violated line" near-misses of batch 1 are artefacts of the cost function, not near-tBBB sets.
@@ -341,7 +349,7 @@ candidate for a Frobenius-compatible lift, is certified empty at q = 27.
   - The collinear chain (sizes 56, 57) and cBBB4 (58) were not attacked in this wave.
   - Hence 56–59 are all undecided.
 - **Spectrum method:** the "F(s) is a code weight" principle at q = 27 removes exactly 53 and 60, and only through the
-  exact-line-count form (Cor. 1.2). The weights alone (LSV-type gap results) do not decide anything in 54–59.
+  exact-line-count form (Cor. 1.2). The weights alone (weight-gap results) do not decide anything in 54–59.
 - **Not done:**
   - a cube-and-conquer split of the ⟨ρ⟩ model (e.g. on the 9 side variables: by Lemma 2.2(b)-type normalisation
     there are few side patterns up to the residual torus action);
@@ -367,7 +375,7 @@ candidate for a Frobenius-compatible lift, is certified empty at q = 27.
   - CERTIFIED (two solvers, DRAT verified, plus CP-SAT): no ⟨ρ, φ⟩-invariant tBBB at q = 27; hence no tBBB/tABB set with automorphism group of order divisible by 9.
   - DATA: ⟨ρ⟩ UNKNOWN after 1872 s (kissat) and 1869 s (CaDiCaL); ⟨φ⟩, ⟨ρφ⟩, ⟨τ⟩ UNKNOWN.
   - q = 9: 768 tBBB sets on a triangle, all with nontrivial stabiliser (6, 2, 3); invariant counts τ 0, ρ 6, φ 8, ρφ 2; the τ ansatz is UNSAT at q = 9.
-  - Local search at q = 27 finds only S_A and S_A + B. Random starts collapse to a "full line + points" attractor (one violated line, load 28), so the near-misses are cost-function artefacts. Uninformative.
+  - Local search at q = 27 finds only S_A and S_A + B. Random starts collapse to a "full line + points" attractor (batch 2: 13 of 15 with one violated line, 12 of them a full line of load 28), so the near-misses are cost-function artefacts. Uninformative.
   - The random first-moment model is off by ≥ 2^92 at q = 9, so no prior is available.
   - Novelty: the q = 27 instance of SW 4.3 and the 54–59 window not found in the repo / literature read; may be routine for specialists.
   - ROUTE TO PROOF: no.

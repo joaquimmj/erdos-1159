@@ -1,0 +1,7 @@
+q=81 k=27 |H|=11 (random model q^2/486 = 14) alpha(H) = 21 (bound 21, OPTIMAL) = 0.259q  [0s]
+q=81 k=27 |H|=15 (random model q^2/486 = 14) alpha(H) = 20 (bound 20, OPTIMAL) = 0.247q  [0s]
+q=81 k=27 |H|=10 (random model q^2/486 = 14) alpha(H) = 22 (bound 22, OPTIMAL) = 0.272q  [0s]
+q=243 k=81 |H|=96 (random model q^2/486 = 122) alpha(H) = 54 (bound 79, FEASIBLE) = 0.222q  [30s]
+q=243 k=81 |H|=120 (random model q^2/486 = 122) alpha(H) = 51 (bound 80, FEASIBLE) = 0.210q  [30s]
+q=243 k=81 |H|=111 (random model q^2/486 = 122) alpha(H) = 52 (bound 80, FEASIBLE) = 0.214q  [30s]
+q=729 k=243 |H|=1081 (random model q^2/486 = 1094) alpha(H) = 107 (bound 243, FEASIBLE) = 0.147q  [61s]

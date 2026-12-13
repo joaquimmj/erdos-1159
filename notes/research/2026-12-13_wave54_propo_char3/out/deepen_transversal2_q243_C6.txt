@@ -1,0 +1,7 @@
+q=243 C=6: T3(F3-rational) cap 4, k_t=81, E: y^2=x^3+x |E|=244 a(O)=[0, 244, 0, 0]
+  F3-rational g: 432 maps; over-cap lines of all-E transversal: min 65, median 115, max 180 [8s]
+  F3   g: over-cap lines (all-E) 65 | greedy yield None | CP-SAT yield None bound None UNKNOWN | ess E in S' None (k = 81, yield/q = n/a) [69s]
+  F3   g: over-cap lines (all-E) 65 | greedy yield None | CP-SAT yield None bound None UNKNOWN | ess E in S' None (k = 81, yield/q = n/a) [129s]
+  F3   g: over-cap lines (all-E) 70 | greedy yield None | CP-SAT yield None bound None UNKNOWN | ess E in S' None (k = 81, yield/q = n/a) [189s]
+  F3   g: over-cap lines (all-E) 70 | greedy yield None | CP-SAT yield None bound None UNKNOWN | ess E in S' None (k = 81, yield/q = n/a) [250s]
+  rand g: over-cap lines (all-E) 99 | greedy yield None | CP-SAT yield 33 bound 57 FEASIBLE | ess E in S' 36 (k = 81, yield/q = 0.136) [310s]
