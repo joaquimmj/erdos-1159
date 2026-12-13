@@ -1,0 +1,25 @@
+{"p": 211, "d": 37, "m": 1209, "f": 1, "k": 4, "norb": 402, "cnt": {}, "best": null, "checked": 899518757, "complete": 1, "sec": 71.6}
+{"p": 211, "d": 39, "m": 1147, "f": 1, "k": 4, "norb": 383, "cnt": {}, "best": null, "checked": 796989356, "complete": 1, "sec": 44.1}
+{"p": 211, "d": 93, "m": 481, "f": 1, "k": 4, "norb": 158, "cnt": {}, "best": null, "checked": 32228, "complete": 1, "sec": 0.0}
+{"p": 211, "d": 111, "m": 403, "f": 0, "k": 4, "norb": 403, "cnt": {}, "best": null, "checked": 9226800, "complete": 1, "sec": 0.2}
+{"p": 211, "d": 111, "m": 403, "f": 1, "k": 4, "norb": 130, "cnt": {}, "best": null, "checked": 65, "complete": 1, "sec": 0.0}
+{"p": 229, "d": 97, "m": 543, "f": 1, "k": 4, "norb": 183, "cnt": {}, "best": null, "checked": 122485, "complete": 1, "sec": 0.0}
+{"p": 229, "d": 181, "m": 291, "f": 0, "k": 4, "norb": 291, "cnt": {}, "best": null, "checked": 1883904, "complete": 1, "sec": 0.1}
+{"p": 229, "d": 181, "m": 291, "f": 1, "k": 4, "norb": 60, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 229, "d": 291, "m": 181, "f": 0, "k": 4, "norb": 181, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 229, "d": 291, "m": 181, "f": 1, "k": 4, "note": "too few orbits", "norb": 1}
+{"p": 263, "d": 49, "m": 1417, "f": 1, "k": 4, "norb": 473, "cnt": {}, "best": null, "checked": 1640759296, "complete": 0, "sec": 120.2}
+{"p": 263, "d": 91, "m": 763, "f": 1, "k": 4, "norb": 254, "cnt": {}, "best": null, "checked": 2219291, "complete": 1, "sec": 0.4}
+{"p": 263, "d": 109, "m": 637, "f": 1, "k": 4, "norb": 212, "cnt": {}, "best": null, "checked": 164475, "complete": 1, "sec": 0.1}
+{"p": 281, "d": 109, "m": 727, "f": 1, "k": 4, "norb": 241, "cnt": {}, "best": null, "checked": 365255, "complete": 1, "sec": 0.1}
+{"p": 283, "d": 73, "m": 1101, "f": 1, "k": 4, "norb": 366, "cnt": {}, "best": null, "checked": 242321922, "complete": 1, "sec": 16.3}
+{"p": 283, "d": 219, "m": 367, "f": 0, "k": 4, "norb": 367, "cnt": {}, "best": null, "checked": 3438708, "complete": 1, "sec": 0.1}
+{"p": 283, "d": 219, "m": 367, "f": 1, "k": 4, "norb": 91, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 283, "d": 367, "m": 219, "f": 0, "k": 4, "norb": 219, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 283, "d": 367, "m": 219, "f": 1, "k": 4, "note": "too few orbits", "norb": 3}
+{"p": 307, "d": 129, "m": 733, "f": 1, "k": 4, "norb": 243, "cnt": {}, "best": null, "checked": 86432, "complete": 1, "sec": 0.1}
+{"p": 337, "d": 129, "m": 883, "f": 1, "k": 4, "norb": 291, "cnt": {}, "best": null, "checked": 488654, "complete": 1, "sec": 0.2}
+{"p": 359, "d": 259, "m": 499, "f": 0, "k": 4, "norb": 499, "cnt": {}, "best": null, "checked": 11416432, "complete": 1, "sec": 0.4}
+{"p": 359, "d": 259, "m": 499, "f": 1, "k": 4, "norb": 143, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 359, "d": 499, "m": 259, "f": 0, "k": 4, "norb": 259, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 359, "d": 499, "m": 259, "f": 1, "k": 4, "note": "too few orbits", "norb": 1}

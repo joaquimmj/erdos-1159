@@ -1,0 +1,1 @@
+q71_K6_dg_7_1_3_cy.txt | verify.py: OK | verify_pairs.py: PG(2,71) |S|=213 hist={1: 1281, 2: 1116, 3: 742, 4: 861, 5: 525, 6: 588} cap<=6: OK

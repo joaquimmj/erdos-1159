@@ -1,0 +1,24 @@
+|S|=213 profile classes sizes=[3, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21]
+triangle is a union of profile classes: True
+monomial maps preserving S: 21
+  perm (0, 1, 2) diag 1 1 1
+  perm (0, 1, 2) diag 20 48 1
+  perm (0, 1, 2) diag 30 20 1
+  perm (0, 1, 2) diag 32 37 1
+  perm (0, 1, 2) diag 37 30 1
+  perm (0, 1, 2) diag 45 32 1
+  perm (0, 1, 2) diag 48 45 1
+  perm (1, 2, 0) diag 1 1 1
+  perm (1, 2, 0) diag 20 48 1
+  perm (1, 2, 0) diag 30 20 1
+  perm (1, 2, 0) diag 32 37 1
+  perm (1, 2, 0) diag 37 30 1
+  perm (1, 2, 0) diag 45 32 1
+  perm (1, 2, 0) diag 48 45 1
+  perm (2, 0, 1) diag 1 1 1
+  perm (2, 0, 1) diag 20 48 1
+  perm (2, 0, 1) diag 30 20 1
+  perm (2, 0, 1) diag 32 37 1
+  perm (2, 0, 1) diag 37 30 1
+  perm (2, 0, 1) diag 45 32 1
+  perm (2, 0, 1) diag 48 45 1

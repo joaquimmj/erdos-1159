@@ -1,0 +1,1 @@
+{"q": 9, "solutions": 108, "orbits": 3, "orbit_sizes_and_stabilisers": [[128, 6, 18], [384, 2, 54], [256, 3, 36]], "|M|": 768}

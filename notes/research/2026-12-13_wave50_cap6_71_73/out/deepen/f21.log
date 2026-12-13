@@ -1,0 +1,132 @@
+# p=29 C=4 orbits=43 (3:1, 7:1, 21:41) line-orbits=43 build=0.1s budget=5.0s/seed
+SEED 1 NOSOL best=5 STAT mode=ls iters=8022016 time=5.00
+SEED 2 NOSOL best=5 STAT mode=ls iters=7038976 time=5.00
+SEED 3 NOSOL best=5 STAT mode=ls iters=7137280 time=5.00
+SEED 4 NOSOL best=5 STAT mode=ls iters=7101440 time=5.00
+SEED 5 NOSOL best=5 STAT mode=ls iters=5502976 time=5.00
+SUMMARY p=29 C=4 hits=0/5 distinct=0 budget=5.0s
+# p=43 C=4 orbits=93 (3:1, 7:3, 21:89) line-orbits=93 build=0.2s budget=5.0s/seed
+SEED 1 NOSOL best=10 STAT mode=ls iters=2327552 time=5.00
+SEED 2 NOSOL best=10 STAT mode=ls iters=2223104 time=5.00
+SEED 3 NOSOL best=10 STAT mode=ls iters=2183168 time=5.00
+SEED 4 NOSOL best=10 STAT mode=ls iters=2069504 time=5.00
+SEED 5 NOSOL best=10 STAT mode=ls iters=2054144 time=5.00
+SUMMARY p=43 C=4 hits=0/5 distinct=0 budget=5.0s
+# p=29 C=5 orbits=43 (3:1, 7:1, 21:41) line-orbits=43 build=0.1s budget=5.0s/seed
+SEED 1 SOL 0.00s size=66 norb=4 sha=1a38c893f54f0d65 file=q29_K5_F21_seed1.txt
+SEED 2 SOL 0.00s size=66 norb=4 sha=1a38c893f54f0d65 file=q29_K5_F21_seed2.txt
+SEED 3 SOL 0.00s size=66 norb=4 sha=1a38c893f54f0d65 file=q29_K5_F21_seed3.txt
+SEED 4 SOL 0.00s size=66 norb=4 sha=1a38c893f54f0d65 file=q29_K5_F21_seed4.txt
+SEED 5 SOL 0.00s size=66 norb=4 sha=1a38c893f54f0d65 file=q29_K5_F21_seed5.txt
+SUMMARY p=29 C=5 hits=5/5 distinct=1 budget=5.0s
+# p=43 C=5 orbits=93 (3:1, 7:3, 21:89) line-orbits=93 build=0.2s budget=5.0s/seed
+SEED 1 NOSOL best=3 STAT mode=ls iters=1906688 time=5.00
+SEED 2 NOSOL best=3 STAT mode=ls iters=1823744 time=5.00
+SEED 3 NOSOL best=3 STAT mode=ls iters=1830912 time=5.00
+SEED 4 NOSOL best=3 STAT mode=ls iters=1611776 time=5.01
+SEED 5 NOSOL best=3 STAT mode=ls iters=1782784 time=5.00
+SUMMARY p=43 C=5 hits=0/5 distinct=0 budget=5.0s
+# p=29 C=6 orbits=43 (3:1, 7:1, 21:41) line-orbits=43 build=0.1s budget=5.0s/seed
+SEED 1 SOL 0.00s size=87 norb=5 sha=75fd0b1719c4243c file=q29_K6_F21_seed1.txt
+SEED 2 SOL 0.00s size=108 norb=6 sha=27b73f277c9357af file=q29_K6_F21_seed2.txt
+SEED 3 SOL 0.00s size=87 norb=5 sha=5f39f8b66e9dba1a file=q29_K6_F21_seed3.txt
+SEED 4 SOL 0.00s size=87 norb=5 sha=2e552acfb1a43b62 file=q29_K6_F21_seed4.txt
+SEED 5 SOL 0.00s size=108 norb=6 sha=b21478139f70f348 file=q29_K6_F21_seed5.txt
+SUMMARY p=29 C=6 hits=5/5 distinct=5 budget=5.0s
+# p=43 C=6 orbits=93 (3:1, 7:3, 21:89) line-orbits=93 build=0.2s budget=5.0s/seed
+SEED 1 SOL 0.00s size=129 norb=7 sha=1a4edd41edf85652 file=q43_K6_F21_seed1.txt
+SEED 2 SOL 0.00s size=129 norb=7 sha=c4688938b4ed7a53 file=q43_K6_F21_seed2.txt
+SEED 3 SOL 0.00s size=129 norb=7 sha=523ca971bf9685c0 file=q43_K6_F21_seed3.txt
+SEED 4 SOL 0.00s size=129 norb=7 sha=12822c17a177c16d file=q43_K6_F21_seed4.txt
+SEED 5 SOL 0.00s size=129 norb=7 sha=e9590824c50dc97c file=q43_K6_F21_seed5.txt
+SUMMARY p=43 C=6 hits=5/5 distinct=5 budget=5.0s
+# p=71 C=6 orbits=245 (3:1, 7:1, 21:243) line-orbits=245 build=1.1s budget=20.0s/seed
+SEED 1 NOSOL best=2 STAT mode=ls iters=2237440 time=20.00
+SEED 2 NOSOL best=1 STAT mode=ls iters=2183168 time=20.00
+SEED 3 NOSOL best=2 STAT mode=ls iters=1609728 time=20.00
+SEED 4 NOSOL best=1 STAT mode=ls iters=1540096 time=20.00
+SEED 5 NOSOL best=2 STAT mode=ls iters=1884160 time=20.00
+SEED 6 NOSOL best=2 STAT mode=ls iters=1558528 time=20.01
+SEED 7 NOSOL best=2 STAT mode=ls iters=1695744 time=20.00
+SEED 8 NOSOL best=2 STAT mode=ls iters=1891328 time=20.01
+SEED 9 NOSOL best=1 STAT mode=ls iters=2187264 time=20.00
+SEED 10 NOSOL best=2 STAT mode=ls iters=2454528 time=20.01
+SUMMARY p=71 C=6 hits=0/10 distinct=0 budget=20.0s
+# p=71 C=5 orbits=245 (3:1, 7:1, 21:243) line-orbits=245 build=0.8s budget=10.0s/seed
+SEED 1 NOSOL best=13 STAT mode=ls iters=1282048 time=10.01
+SEED 2 NOSOL best=13 STAT mode=ls iters=1055744 time=10.00
+SEED 3 NOSOL best=12 STAT mode=ls iters=1324032 time=10.01
+SEED 4 NOSOL best=14 STAT mode=ls iters=1408000 time=10.00
+SEED 5 NOSOL best=13 STAT mode=ls iters=1401856 time=10.01
+SUMMARY p=71 C=5 hits=0/5 distinct=0 budget=10.0s
+# p=113 C=6 orbits=615 (3:1, 7:1, 21:613) line-orbits=615 build=2.9s budget=40.0s/seed
+SEED 1 NOSOL best=18 STAT mode=ls iters=2305024 time=40.01
+SEED 2 NOSOL best=18 STAT mode=ls iters=2371584 time=40.02
+SEED 3 NOSOL best=17 STAT mode=ls iters=2081792 time=40.00
+SEED 4 NOSOL best=17 STAT mode=ls iters=2485248 time=40.02
+SEED 5 NOSOL best=17 STAT mode=ls iters=2307072 time=40.02
+SUMMARY p=113 C=6 hits=0/5 distinct=0 budget=40.0s
+# p=113 C=7 orbits=615 (3:1, 7:1, 21:613) line-orbits=615 build=3.4s budget=10.0s/seed
+SEED 1 NOSOL best=2 STAT mode=ls iters=540672 time=10.01
+SEED 2 NOSOL best=3 STAT mode=ls iters=595968 time=10.01
+SEED 3 NOSOL best=2 STAT mode=ls iters=747520 time=10.01
+SEED 4 NOSOL best=2 STAT mode=ls iters=790528 time=10.00
+SEED 5 NOSOL best=2 STAT mode=ls iters=749568 time=10.01
+SUMMARY p=113 C=7 hits=0/5 distinct=0 budget=10.0s
+# p=127 C=6 orbits=777 (3:1, 7:3, 21:773) line-orbits=777 build=2.4s budget=40.0s/seed
+SEED 1 NOSOL best=26 STAT mode=ls iters=2484224 time=40.01
+SEED 2 NOSOL best=26 STAT mode=ls iters=2126848 time=40.01
+SEED 3 NOSOL best=25 STAT mode=ls iters=2437120 time=40.01
+SEED 4 NOSOL best=26 STAT mode=ls iters=2404352 time=40.00
+SEED 5 NOSOL best=26 STAT mode=ls iters=1991680 time=40.00
+SUMMARY p=127 C=6 hits=0/5 distinct=0 budget=40.0s
+# p=127 C=7 orbits=777 (3:1, 7:3, 21:773) line-orbits=777 build=3.9s budget=10.0s/seed
+SEED 1 NOSOL best=6 STAT mode=ls iters=391168 time=10.03
+SEED 2 NOSOL best=5 STAT mode=ls iters=446464 time=10.00
+SEED 3 NOSOL best=5 STAT mode=ls iters=404480 time=10.01
+SEED 4 NOSOL best=4 STAT mode=ls iters=443392 time=10.02
+SEED 5 NOSOL best=6 STAT mode=ls iters=379904 time=10.02
+SUMMARY p=127 C=7 hits=0/5 distinct=0 budget=10.0s
+# p=197 C=6 orbits=1859 (3:1, 7:1, 21:1857) line-orbits=1859 build=17.7s budget=30.0s/seed
+SEED 1 NOSOL best=85 STAT mode=ls iters=491520 time=30.06
+SEED 2 NOSOL best=87 STAT mode=ls iters=451584 time=30.01
+SEED 3 NOSOL best=89 STAT mode=ls iters=506880 time=30.01
+SEED 4 NOSOL best=90 STAT mode=ls iters=312320 time=30.06
+SEED 5 NOSOL best=91 STAT mode=ls iters=256000 time=30.05
+SUMMARY p=197 C=6 hits=0/5 distinct=0 budget=30.0s
+# p=197 C=7 orbits=1859 (3:1, 7:1, 21:1857) line-orbits=1859 build=28.8s budget=15.0s/seed
+SEED 1 NOSOL best=36 STAT mode=ls iters=176128 time=15.05
+SEED 2 NOSOL best=35 STAT mode=ls iters=200704 time=15.00
+SEED 3 NOSOL best=35 STAT mode=ls iters=210944 time=15.01
+SEED 4 NOSOL best=35 STAT mode=ls iters=246784 time=15.01
+SEED 5 NOSOL best=33 STAT mode=ls iters=190464 time=15.02
+SUMMARY p=197 C=7 hits=0/5 distinct=0 budget=15.0s
+# p=211 C=6 orbits=2133 (3:1, 7:3, 21:2129) line-orbits=2133 build=32.3s budget=30.0s/seed
+SEED 1 NOSOL best=106 STAT mode=ls iters=296960 time=30.05
+SEED 2 NOSOL best=103 STAT mode=ls iters=382976 time=30.07
+SEED 3 NOSOL best=105 STAT mode=ls iters=401408 time=30.07
+SEED 4 NOSOL best=107 STAT mode=ls iters=475136 time=30.03
+SEED 5 NOSOL best=107 STAT mode=ls iters=446464 time=30.07
+SUMMARY p=211 C=6 hits=0/5 distinct=0 budget=30.0s
+# p=211 C=7 orbits=2133 (3:1, 7:3, 21:2129) line-orbits=2133 build=25.0s budget=15.0s/seed
+SEED 1 NOSOL best=45 STAT mode=ls iters=154624 time=15.03
+SEED 2 NOSOL best=44 STAT mode=ls iters=156672 time=15.09
+SEED 3 NOSOL best=43 STAT mode=ls iters=125952 time=15.01
+SEED 4 NOSOL best=46 STAT mode=ls iters=141312 time=15.13
+SEED 5 NOSOL best=44 STAT mode=ls iters=198656 time=15.04
+SUMMARY p=211 C=7 hits=0/5 distinct=0 budget=15.0s
+# p=239 C=6 orbits=2733 (3:1, 7:1, 21:2731) line-orbits=2733 build=40.1s budget=30.0s/seed
+SEED 1 NOSOL best=146 STAT mode=ls iters=361472 time=30.06
+SEED 2 NOSOL best=145 STAT mode=ls iters=366592 time=30.08
+SEED 3 NOSOL best=145 STAT mode=ls iters=355328 time=30.04
+SEED 4 NOSOL best=143 STAT mode=ls iters=339968 time=30.00
+SEED 5 NOSOL best=146 STAT mode=ls iters=389120 time=30.03
+SUMMARY p=239 C=6 hits=0/5 distinct=0 budget=30.0s
+# p=239 C=7 orbits=2733 (3:1, 7:1, 21:2731) line-orbits=2733 build=23.2s budget=15.0s/seed
+SEED 1 NOSOL best=61 STAT mode=ls iters=230400 time=15.01
+SEED 2 NOSOL best=63 STAT mode=ls iters=211968 time=15.03
+SEED 3 NOSOL best=64 STAT mode=ls iters=221184 time=15.02
+SEED 4 NOSOL best=63 STAT mode=ls iters=209920 time=15.04
+SEED 5 NOSOL best=60 STAT mode=ls iters=191488 time=15.07
+SUMMARY p=239 C=7 hits=0/5 distinct=0 budget=15.0s
+Sun Dec 13 14:10:33 UTC 2026

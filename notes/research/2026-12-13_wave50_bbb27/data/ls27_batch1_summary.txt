@@ -1,0 +1,13 @@
+ls27 batch 1 (1.5e6 steps, 1 restart per run), 44 runs; per (size,start): outcomes (v = #violated lines at the end)
+(54, 'S_A+noise') ['SOL', 'SOL', 'SOL', 'SOL']
+(54, 'random') ['v=1', 'v=1', 'v=1', 'v=1']
+(55, 'S_A+noise') ['SOL', 'SOL', 'SOL', 'SOL']
+(55, 'random') ['v=1', 'v=1', 'v=1', 'v=1']
+(56, 'S_A+noise') ['v=7', 'v=7', 'v=7', 'v=7']
+(56, 'random') ['v=57', 'v=1', 'v=1', 'v=1']
+(57, 'S_A+noise') ['v=14', 'v=1', 'v=14', 'v=1']
+(57, 'random') ['v=1', 'v=1', 'v=1', 'v=1']
+(58, 'S_A+noise') ['v=20', 'v=19', 'v=20']
+(58, 'random') ['v=1', 'v=1', 'v=1']
+(59, 'S_A+noise') ['v=24', 'v=1', 'v=26']
+(59, 'random') ['v=25', 'v=1', 'v=1']

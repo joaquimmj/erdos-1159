@@ -1,0 +1,18 @@
+# q=71 C=6 nspecs=17 budgets ls=8.0x1 dfs=4.0 cp=6.0
+RESULT q=71 C=6 spec=dg:7:1:3:- nP=733 nR=733 UNKNOWN by=cpsat t=19.3
+RESULT q=71 C=6 spec=dg:10:2:3:- nP=521 nR=521 UNKNOWN by=cpsat t=18.7
+RESULT q=71 C=6 spec=dg:14:2:3:- nP=373 nR=373 UNKNOWN by=cpsat t=18.7
+RESULT q=71 C=6 spec=dg:14:2:11:- nP=373 nR=373 UNKNOWN by=cpsat t=18.7
+RESULT q=71 C=6 spec=dg:35:5:6:- nP=157 nR=157 UNKNOWN by=cpsat t=18.6
+RESULT q=71 C=6 spec=dg:35:5:6:xz:14 nP=87 nR=87 EXHAUSTED by=dfs t=8.6
+RESULT q=71 C=6 spec=dg:35:5:6:xz:28 nP=87 nR=87 EXHAUSTED by=dfs t=8.6
+RESULT q=71 C=6 spec=dg:35:5:6:xz:42 nP=87 nR=87 EXHAUSTED by=dfs t=8.6
+RESULT q=71 C=6 spec=dg:35:5:6:xz:56 nP=87 nR=87 EXHAUSTED by=dfs t=8.7
+RESULT q=71 C=6 spec=dg:35:5:2:- nP=157 nR=157 UNKNOWN by=cpsat t=18.6
+RESULT q=71 C=6 spec=dg:70:2:41:- nP=77 nR=77 EXHAUSTED by=dfs t=8.6
+RESULT q=71 C=6 spec=dg:70:2:43:- nP=77 nR=77 EXHAUSTED by=dfs t=8.5
+RESULT q=71 C=6 spec=dg:70:5:9:- nP=81 nR=81 EXHAUSTED by=dfs t=8.5
+RESULT q=71 C=6 spec=dg:70:2:13:- nP=77 nR=77 EXHAUSTED by=dfs t=8.6
+RESULT q=71 C=6 spec=dg:70:2:39:- nP=77 nR=77 EXHAUSTED by=dfs t=8.6
+RESULT q=71 C=6 spec=dg:70:5:8:- nP=81 nR=81 EXHAUSTED by=dfs t=8.6
+RESULT q=71 C=6 spec=dg:10:5:2:- nP=549 nR=549 UNKNOWN by=cpsat t=18.6

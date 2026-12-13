@@ -1,0 +1,1 @@
+{"q": 9, "nf_solutions": 108, "tBBB_sets_on_triangle": 768, "invariant_under_tau": 0, "invariant_under_rho": 6, "invariant_under_phi": 8, "invariant_under_rhophi": 2, "invariant_under_diag(-1,1,1)": 0}

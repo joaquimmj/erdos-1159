@@ -1,0 +1,48 @@
+records P_max(C): C=[4, 5, 6, 7, 8, 9, 10] P=[11, 43, 79, 197, 571, 1229, 2593]
+  (L) ln P = -0.96 + 0.895 C   (OLS se 0.033, jackknife se 0.053; LOO slopes [0.851, 0.92, 0.894, 0.895, 0.889, 0.894, 0.922])
+      => best cap ~ 1.12 ln p + 1.08;   residuals [-0.22, 0.25, -0.04, -0.02, 0.15, 0.02, -0.13]
+      successive ratios P(C+1)/P(C): [3.91, 1.84, 2.49, 2.9, 2.15, 2.11]
+  (Q) curvature c = -0.024 +- 0.018  (c > 0: super-exponential frontier)
+  (G) ln ln P = -0.78 + 1.25 ln C  (se 0.07); g = 1 is exponential frontier
+      model P(10) ~ 2954  (x/÷ 1.7 at ~2 se)
+      model P(12) ~ 17710  (x/÷ 2.0 at ~2 se)
+records P_max(C), C>=5: C=[5, 6, 7, 8, 9, 10] P=[43, 79, 197, 571, 1229, 2593]
+  (L) ln P = -0.60 + 0.851 C   (OLS se 0.029, jackknife se 0.036; LOO slopes [0.881, 0.834, 0.848, 0.847, 0.845, 0.868])
+      => best cap ~ 1.17 ln p + 0.70;   residuals [0.1, -0.14, -0.08, 0.13, 0.05, -0.06]
+      successive ratios P(C+1)/P(C): [1.84, 2.49, 2.9, 2.15, 2.11]
+  (Q) curvature c = +0.002 +- 0.023  (c > 0: super-exponential frontier)
+  (G) ln ln P = -0.47 + 1.11 ln C  (se 0.04); g = 1 is exponential frontier
+      model P(10) ~ 2745  (x/÷ 1.5 at ~2 se)
+      model P(12) ~ 15063  (x/÷ 1.7 at ~2 se)
+all-primes frontier P_all(C): C=[4, 5, 6, 7, 8] P=[11, 43, 71, 149, 347]
+  (L) ln P = -0.63 + 0.815 C   (OLS se 0.073, jackknife se 0.110; LOO slopes [0.701, 0.86, 0.815, 0.824, 0.832])
+      => best cap ~ 1.23 ln p + 0.78;   residuals [-0.23, 0.32, 0.01, -0.07, -0.03]
+      successive ratios P(C+1)/P(C): [3.91, 1.65, 2.1, 2.33]
+  (Q) curvature c = -0.057 +- 0.064  (c > 0: super-exponential frontier)
+  (G) ln ln P = -0.74 + 1.22 ln C  (se 0.14); g = 1 is exponential frontier
+      model P(10) ~ 1832  (x/÷ 2.9 at ~2 se)
+      model P(12) ~ 9343  (x/÷ 3.8 at ~2 se)
+first-moment model thresholds: C=[4, 5, 6, 7] P=[11, 31, 79, 181]
+  (L) ln P = -1.29 + 0.934 C   (OLS se 0.033, jackknife se 0.064; LOO slopes [0.882, 0.941, 0.926, 0.986])
+      => best cap ~ 1.07 ln p + 1.38;   residuals [-0.05, 0.05, 0.05, -0.05]
+      successive ratios P(C+1)/P(C): [2.82, 2.55, 2.29]
+  (Q) curvature c = -0.052 +- 0.001  (c > 0: super-exponential frontier)
+  (G) ln ln P = -1.02 + 1.39 ln C  (se 0.08); g = 1 is exponential frontier
+      model P(10) ~ 3139  (x/÷ 1.6 at ~2 se)
+      model P(12) ~ 20316  (x/÷ 1.8 at ~2 se)
+Singer k<=3 family frontier: C=[7, 8, 9, 10] P=[191, 571, 643, 2593]
+  (L) ln P = -0.27 + 0.794 C   (OLS se 0.166, jackknife se 0.167; LOO slopes [0.757, 0.832, 0.853, 0.607])
+      => best cap ~ 1.26 ln p + 0.34;   residuals [-0.04, 0.26, -0.41, 0.19]
+      successive ratios P(C+1)/P(C): [2.99, 1.13, 4.03]
+  (Q) curvature c = +0.075 +- 0.252  (c > 0: super-exponential frontier)
+  (G) ln ln P = -0.34 + 1.03 ln C  (se 0.21); g = 1 is exponential frontier
+      model P(10) ~ 2150  (x/÷ 3.5 at ~2 se)
+      model P(12) ~ 10529  (x/÷ 6.7 at ~2 se)
+records P_max(C), C<=9 (pre-wave): C=[4, 5, 6, 7, 8, 9] P=[11, 43, 79, 197, 571, 1229]
+  (L) ln P = -1.11 + 0.922 C   (OLS se 0.041, jackknife se 0.060; LOO slopes [0.868, 0.954, 0.92, 0.923, 0.911, 0.942])
+      => best cap ~ 1.09 ln p + 1.21;   residuals [-0.18, 0.26, -0.05, -0.06, 0.09, -0.07]
+      successive ratios P(C+1)/P(C): [3.91, 1.84, 2.49, 2.9, 2.15]
+  (Q) curvature c = -0.021 +- 0.030  (c > 0: super-exponential frontier)
+  (G) ln ln P = -0.85 + 1.29 ln C  (se 0.09); g = 1 is exponential frontier
+      model P(10) ~ 3308  (x/÷ 1.9 at ~2 se)
+      model P(12) ~ 20892  (x/÷ 2.2 at ~2 se)

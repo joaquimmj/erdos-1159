@@ -1,0 +1,5 @@
+# q=71 C=6 nspecs=8 budgets ls=6.0x2 dfs=3.0 cp=5.0
+RESULT q=71 C=6 spec=gl2t:8:-1 nP=649 nR=649 UNKNOWN by=cpsat t=21.6
+RESULT q=71 C=6 spec=gl2t:4:-1 nP=1297 nR=1297 UNKNOWN by=cpsat t=20.8
+RESULT q=71 C=6 spec=dg:5:0:1:- nP=1081 nR=1081 UNKNOWN by=cpsat t=20.7
+RESULT q=71 C=6 spec=dg:5:0:1:xz nP=549 nR=549 UNKNOWN by=cpsat t=20.6

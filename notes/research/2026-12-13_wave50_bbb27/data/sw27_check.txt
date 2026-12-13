@@ -1,0 +1,28 @@
+q=27: Thm 3.6 bound delta < 138; Property 3.5 verified by pigeonhole for all delta <= 97
+ u   s    F  ceil(F/28)  F a support of exactly that many lines?
+-10  44    4      1      False   
+ -9  45   16      1      False   
+ -8  46   27      1      False   
+ -7  47   37      2      False   
+ -6  48   46      2      False   
+ -5  49   54      2      True   
+ -4  50   61      3      False   
+ -3  51   67      3      False   
+ -2  52   72      3      False   
+ -1  53   76      3      False   (Theorem-27 window)
+  0  54   79      3      True   (Theorem-27 window)
+  1  55   81      3      True   (Theorem-27 window)
+  2  56   82      3      True   (Theorem-27 window)
+  3  57   82      3      True   (Theorem-27 window)
+  4  58   81      3      True   (Theorem-27 window)
+  5  59   79      3      True   (Theorem-27 window)
+  6  60   76      3      False   (Theorem-27 window)
+  7  61   72      3      False   
+  8  62   67      3      False   
+  9  63   61      3      False   
+ 10  64   54      2      True   
+ 11  65   46      2      False   
+ 12  66   37      2      False   
+ 13  67   27      1      False   
+ 14  68   16      1      False   
+ 15  69    4      1      False   

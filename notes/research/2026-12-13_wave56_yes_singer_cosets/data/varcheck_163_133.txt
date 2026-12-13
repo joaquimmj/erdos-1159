@@ -1,0 +1,5 @@
+Singer : A(h!=0) range [201,201] good T = 1164; pair-autocorr sum: all mean 603.0 sd 0.0; good mean 603.0
+shuffle1: A(h!=0) range [171,239] good T = 1065; pair-autocorr sum: all mean 603.0 sd 22.9; good mean 589.7
+shuffle2: A(h!=0) range [175,230] good T = 1101; pair-autocorr sum: all mean 603.0 sd 23.2; good mean 592.6
+shuffle3: A(h!=0) range [170,235] good T = 1137; pair-autocorr sum: all mean 603.0 sd 22.2; good mean 593.4
+shuffle4: A(h!=0) range [172,232] good T = 1002; pair-autocorr sum: all mean 603.0 sd 22.0; good mean 592.2

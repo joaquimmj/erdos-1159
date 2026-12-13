@@ -1,0 +1,1500 @@
+[
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p89_K7.txt",
+"p": 89,
+"C": 7,
+"s": 285,
+"sha": "75e218bd0afa63fc"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p71_K7.txt",
+"p": 71,
+"C": 7,
+"s": 189,
+"sha": "185656caca08e0c9"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p59_K7.txt",
+"p": 59,
+"C": 7,
+"s": 195,
+"sha": "da8d8b6b3f314d44"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p73_K7.txt",
+"p": 73,
+"C": 7,
+"s": 252,
+"sha": "79da4ce27d74399f"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p109_K7.txt",
+"p": 109,
+"C": 7,
+"s": 399,
+"sha": "a805aba639e14374"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p137_K7.txt",
+"p": 137,
+"C": 7,
+"s": 438,
+"sha": "2f513e41d7ddbebc"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p97_K7.txt",
+"p": 97,
+"C": 7,
+"s": 237,
+"sha": "dc1442cc703706c2"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p41_K5.txt",
+"p": 41,
+"C": 5,
+"s": 99,
+"sha": "4e0f21347b5240a9"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p101_K7.txt",
+"p": 101,
+"C": 7,
+"s": 327,
+"sha": "c6d818be1d4d852a"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p107_K7.txt",
+"p": 107,
+"C": 7,
+"s": 381,
+"sha": "cc5eae93b5da53da"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p113_K7.txt",
+"p": 113,
+"C": 7,
+"s": 381,
+"sha": "04e40fc68f7c837d"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p139_K7.txt",
+"p": 139,
+"C": 7,
+"s": 453,
+"sha": "85511491bd8dfdee"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p103_K7.txt",
+"p": 103,
+"C": 7,
+"s": 315,
+"sha": "658b8bba4cc5babc"
+},
+{
+"path": "notes/research/2026-12-11_sweep_p41_151/witnesses/p83_K7.txt",
+"p": 83,
+"C": 7,
+"s": 304,
+"sha": "47184bc95a652284"
+},
+{
+"path": "notes/research/2026-12-13_wave47_loweredge_decay/data/wit_p43_C8_octa_s81.txt",
+"p": 43,
+"C": 8,
+"s": 81,
+"sha": "1f7c94bcafe7a0ce"
+},
+{
+"path": "notes/research/2026-12-13_wave47_loweredge_decay/data/wit_p43_C8_octa_s89.txt",
+"p": 43,
+"C": 8,
+"s": 89,
+"sha": "5bf94bf7c5a04e7e"
+},
+{
+"path": "notes/research/2026-12-13_wave47_loweredge_decay/data/wit_p43_C7_torus-2_s89.txt",
+"p": 43,
+"C": 7,
+"s": 89,
+"sha": "81230d04727414cc"
+},
+{
+"path": "notes/research/2026-12-13_wave47_loweredge_decay/data/wit_p53_C8_octa_s105.txt",
+"p": 53,
+"C": 8,
+"s": 105,
+"sha": "56be629bb5d44a6f"
+},
+{
+"path": "notes/research/2026-12-13_wave47_loweredge_decay/data/wit_p71_C8_icosa_s147.txt",
+"p": 71,
+"C": 7,
+"s": 147,
+"sha": "80978b7d0b5a17b2"
+},
+{
+"path": "notes/research/2026-12-12_wave32_mobius_helfgott/data/cap5_PG2_37_coords.txt",
+"p": 37,
+"C": 5,
+"s": 77,
+"sha": "8f015ad94ce8c94c"
+},
+{
+"path": "notes/research/2026-12-12_wave32_mobius_helfgott/data/PG2_47_cap6_129pts.txt",
+"p": 47,
+"C": 6,
+"s": 129,
+"sha": "58aa9779ee41e75b"
+},
+{
+"path": "notes/research/2026-12-12_wave31_ultra_approx/data/ls_q23_C6_s1.txt",
+"p": 23,
+"C": 6,
+"s": 61,
+"sha": "47cd5e43295256c9"
+},
+{
+"path": "notes/research/2026-12-12_wave31_ultra_approx/data/ls_q29_C6_s1.txt",
+"p": 29,
+"C": 6,
+"s": 89,
+"sha": "60a4d99450cf27d4"
+},
+{
+"path": "notes/research/2026-12-12_wave31_ultra_approx/data/ls_q31_C6_s1.txt",
+"p": 31,
+"C": 6,
+"s": 90,
+"sha": "dc7e9d11f21717bb"
+},
+{
+"path": "notes/research/2026-12-12_wave31_ultra_approx/data/ls_q29_C6_s2.txt",
+"p": 29,
+"C": 6,
+"s": 88,
+"sha": "96bef407768496c7"
+},
+{
+"path": "notes/research/2026-12-12_wave31_ultra_approx/data/ls_q23_C6_s2.txt",
+"p": 23,
+"C": 6,
+"s": 66,
+"sha": "f6e007106a7e1547"
+},
+{
+"path": "notes/research/2026-12-12_wave31_ultra_approx/data/ls_q31_C6_s2.txt",
+"p": 31,
+"C": 6,
+"s": 92,
+"sha": "3670cacab05067ed"
+},
+{
+"path": "notes/research/2026-12-10_wave2_eK_bulk/W2-eK-growth/cap6_PG2_61_coords.txt",
+"p": 61,
+"C": 6,
+"s": 195,
+"sha": "5d239fd5f8cb3cce"
+},
+{
+"path": "notes/research/2026-12-10_wave2_eK_bulk/W2-eK-growth/cap6_PG2_53_coords.txt",
+"p": 53,
+"C": 6,
+"s": 168,
+"sha": "a58640c163d85e1b"
+},
+{
+"path": "notes/research/2026-12-13_wave47_light_pencil_c6/data/mf_23_in.txt",
+"p": 23,
+"C": 6,
+"s": 73,
+"sha": "2799ab0bd1c08439"
+},
+{
+"path": "notes/research/2026-12-13_wave47_light_pencil_c6/data/mf_23_out.txt",
+"p": 23,
+"C": 6,
+"s": 72,
+"sha": "e6b58f3dde356486"
+},
+{
+"path": "notes/research/2026-12-13_wave47_light_pencil_c6/data/ms_41_20_3.txt",
+"p": 41,
+"C": 6,
+"s": 122,
+"sha": "7bae0a0e9577758a"
+},
+{
+"path": "notes/research/2026-12-13_wave47_light_pencil_c6/data/m_23_out.txt",
+"p": 23,
+"C": 6,
+"s": 67,
+"sha": "bbdef5579eac1832"
+},
+{
+"path": "notes/research/2026-12-13_wave47_light_pencil_c6/data/m_23_in.txt",
+"p": 23,
+"C": 6,
+"s": 58,
+"sha": "cb8dfc4388a453cd"
+},
+{
+"path": "notes/research/2026-12-13_wave47_light_pencil_c6/data/ms_31_5_1.txt",
+"p": 31,
+"C": 6,
+"s": 82,
+"sha": "eac047fbff3e536c"
+},
+{
+"path": "notes/research/2026-12-13_wave47_light_pencil_c6/data/ms_37_12_5.txt",
+"p": 37,
+"C": 6,
+"s": 103,
+"sha": "2d67cc361b5efb41"
+},
+{
+"path": "notes/research/2026-12-12_wave24_kcensus/witnesses/p151_K8_kr_3.txt",
+"p": 151,
+"C": 8,
+"s": 602,
+"sha": "241860c5de4fff23"
+},
+{
+"path": "notes/research/2026-12-12_wave24_kcensus/witnesses/p157_K8_kr_3.txt",
+"p": 157,
+"C": 8,
+"s": 626,
+"sha": "12f32ab9075c7c88"
+},
+{
+"path": "notes/research/2026-12-12_wave24_kcensus/witnesses/p179_K8_kr_3.txt",
+"p": 179,
+"C": 8,
+"s": 714,
+"sha": "b2c38538cd3f5d91"
+},
+{
+"path": "notes/research/2026-12-12_wave24_kcensus/witnesses/p167_K8_kr_3.txt",
+"p": 167,
+"C": 8,
+"s": 666,
+"sha": "ef94954d4bcfbcdf"
+},
+{
+"path": "notes/research/2026-12-12_wave24_kcensus/witnesses/p193_K8_kr_3.txt",
+"p": 193,
+"C": 8,
+"s": 770,
+"sha": "cc5689a51bfd6725"
+},
+{
+"path": "notes/research/2026-12-12_wave24_kcensus/witnesses/p181_K8_kr_3.txt",
+"p": 181,
+"C": 8,
+"s": 722,
+"sha": "59051a7d9aef41cf"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p47_K6_octa.txt",
+"p": 47,
+"C": 6,
+"s": 129,
+"sha": "a25cb06c554f5970"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p47_K6_gl2_6_1.txt",
+"p": 47,
+"C": 6,
+"s": 151,
+"sha": "f0f1c7cfe5c0f8c0"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p61_K6_singer_13_1.txt",
+"p": 61,
+"C": 6,
+"s": 195,
+"sha": "34d8da485d996d58"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p53_K6_gl2_24_0.txt",
+"p": 53,
+"C": 6,
+"s": 151,
+"sha": "20e92a507a3ef940"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p47_K6_gl2_8_0.txt",
+"p": 47,
+"C": 6,
+"s": 149,
+"sha": "685fb58f017f7708"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p53_K6_singer_7_1.txt",
+"p": 53,
+"C": 6,
+"s": 154,
+"sha": "0c3eba12c227c3d2"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p59_K6_gl2_12_0.txt",
+"p": 59,
+"C": 6,
+"s": 175,
+"sha": "cdc8f214e85bf1e2"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p47_K6_gl2_12_0.txt",
+"p": 47,
+"C": 6,
+"s": 139,
+"sha": "3a1210bf48f43268"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p47_K6_singer_37_1.txt",
+"p": 47,
+"C": 6,
+"s": 148,
+"sha": "7a33a7a1591c1eab"
+},
+{
+"path": "notes/research/2026-12-13_wave47_cap6_p59_target/witnesses/p53_K6_mm_4.txt",
+"p": 53,
+"C": 6,
+"s": 211,
+"sha": "3288cd25719c37d2"
+},
+{
+"path": "notes/research/2026-12-11_wave22_B_local_invariant_search/witnesses/p131_K7_torus_5.txt",
+"p": 131,
+"C": 7,
+"s": 468,
+"sha": "fd189b9e4a55d8e0"
+},
+{
+"path": "notes/research/2026-12-11_wave22_B_local_invariant_search/witnesses/p127_K7_torus_3.txt",
+"p": 127,
+"C": 7,
+"s": 390,
+"sha": "5168dd79dc5d093b"
+},
+{
+"path": "notes/research/2026-12-10_wave15_growth_squareorder/W15-growth/wit/p43_K5_klein.txt",
+"p": 43,
+"C": 5,
+"s": 101,
+"sha": "c67952d50581a6d8"
+},
+{
+"path": "notes/research/2026-12-10_wave15_growth_squareorder/W15-growth/wit/p43_K5_octa.txt",
+"p": 43,
+"C": 5,
+"s": 101,
+"sha": "d1877e4a272037ca"
+},
+{
+"path": "notes/research/2026-12-10_wave15_growth_squareorder/W15-growth/wit/p31_K5_singer_3_1.txt",
+"p": 31,
+"C": 5,
+"s": 75,
+"sha": "56ac90676d5ea830"
+},
+{
+"path": "notes/research/2026-12-10_wave15_growth_squareorder/W15-growth/wit/p31_K5_octa.txt",
+"p": 31,
+"C": 5,
+"s": 77,
+"sha": "e202912c890cdca5"
+},
+{
+"path": "notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/final/PG2_79_cap6_301pts.txt",
+"p": 79,
+"C": 6,
+"s": 301,
+"sha": "c87a7348542c9a20"
+},
+{
+"path": "notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/final/PG2_67_cap6_217pts.txt",
+"p": 67,
+"C": 6,
+"s": 217,
+"sha": "e47325a7e5c4320f"
+},
+{
+"path": "notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/t_67_6.txt",
+"p": 67,
+"C": 6,
+"s": 217,
+"sha": "5a62f7d93c766098"
+},
+{
+"path": "notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/t_37_5.txt",
+"p": 37,
+"C": 5,
+"s": 77,
+"sha": "60a256e9a9e62e58"
+},
+{
+"path": "notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p37_K5_singer_7_1.txt",
+"p": 37,
+"C": 5,
+"s": 84,
+"sha": "53fd68da48114078"
+},
+{
+"path": "notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p61_K6_singer_13_1.txt",
+"p": 61,
+"C": 6,
+"s": 182,
+"sha": "be695ad66a9cbcaf"
+},
+{
+"path": "notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p53_K6_singer_7_1.txt",
+"p": 53,
+"C": 6,
+"s": 168,
+"sha": "daafb82b1432c5e3"
+},
+{
+"path": "notes/research/2026-12-10_wave4_upper_sweep/W4-upper-sweep/wit/p47_K6_singer_37_0.txt",
+"p": 47,
+"C": 6,
+"s": 148,
+"sha": "0f6cf9b79f97819d"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_torus-1_0_2.txt",
+"p": 23,
+"C": 5,
+"s": 60,
+"sha": "4ef65aba32652244"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_cnd-3_0_1.txt",
+"p": 23,
+"C": 5,
+"s": 60,
+"sha": "fa0598ee294f8dae"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_singer-7-0_0_3.txt",
+"p": 23,
+"C": 5,
+"s": 63,
+"sha": "49e77a780582ac24"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_nsf-4_0_5.txt",
+"p": 23,
+"C": 5,
+"s": 60,
+"sha": "6e7b3b18c5d5f57e"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_singer-7-0_0_0.txt",
+"p": 23,
+"C": 5,
+"s": 63,
+"sha": "bf6edbed601c333f"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-6_0_4.txt",
+"p": 23,
+"C": 5,
+"s": 58,
+"sha": "99ac1f2374b75f2a"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_nsf-4_0_4.txt",
+"p": 23,
+"C": 5,
+"s": 53,
+"sha": "34eaa81a1a0cadc0"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-6_0_0.txt",
+"p": 23,
+"C": 5,
+"s": 58,
+"sha": "9aca56b62bb2ee6a"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p29_singer-13-0_0_3.txt",
+"p": 29,
+"C": 5,
+"s": 78,
+"sha": "996407c973cf9e44"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-8_0_0.txt",
+"p": 23,
+"C": 5,
+"s": 61,
+"sha": "7eabfbb71027ffcc"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_singer-7-0_0_4.txt",
+"p": 23,
+"C": 5,
+"s": 63,
+"sha": "e09db1c748e69842"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-6_0_1.txt",
+"p": 23,
+"C": 5,
+"s": 64,
+"sha": "83d191695b880773"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-6_0_2.txt",
+"p": 23,
+"C": 5,
+"s": 64,
+"sha": "a820d40ab265189a"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_cnd-3_0_0.txt",
+"p": 23,
+"C": 5,
+"s": 57,
+"sha": "3398c2e8120e379d"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_cnd-3_0_2.txt",
+"p": 23,
+"C": 5,
+"s": 60,
+"sha": "78bce50e043f6e08"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_nsf-4_0_0.txt",
+"p": 23,
+"C": 5,
+"s": 61,
+"sha": "ac8ae572b7157948"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_singer-7-0_0_2.txt",
+"p": 23,
+"C": 5,
+"s": 63,
+"sha": "ac1576611c6d1281"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_singer-7-0_0_1.txt",
+"p": 23,
+"C": 5,
+"s": 63,
+"sha": "4bd5a95a2fe22ff4"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-6_0_6.txt",
+"p": 23,
+"C": 5,
+"s": 58,
+"sha": "a83cbc4c9c75494a"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_nsf-4_0_3.txt",
+"p": 23,
+"C": 5,
+"s": 61,
+"sha": "010351c77a2044cc"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p29_singer-13-0_0_0.txt",
+"p": 29,
+"C": 5,
+"s": 78,
+"sha": "9c44869e3d7ffbc4"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_nsf-4_0_1.txt",
+"p": 23,
+"C": 5,
+"s": 61,
+"sha": "a49a28a6d030df52"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-8_0_3.txt",
+"p": 23,
+"C": 5,
+"s": 69,
+"sha": "9fdf3340ab22e29d"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-8_0_5.txt",
+"p": 23,
+"C": 5,
+"s": 61,
+"sha": "5e827582ec1daf2e"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-6_0_5.txt",
+"p": 23,
+"C": 5,
+"s": 58,
+"sha": "16c9d3560abacc70"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p29_singer-13-0_0_1.txt",
+"p": 29,
+"C": 5,
+"s": 78,
+"sha": "5f2e0f78d17f97e2"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-8_0_1.txt",
+"p": 23,
+"C": 5,
+"s": 61,
+"sha": "e8f66957b518653d"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p29_singer-13-0_0_2.txt",
+"p": 29,
+"C": 5,
+"s": 78,
+"sha": "f0492465e18b979c"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_cnd-3_0_5.txt",
+"p": 23,
+"C": 5,
+"s": 57,
+"sha": "050c86c3d4090c53"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-8_0_4.txt",
+"p": 23,
+"C": 5,
+"s": 61,
+"sha": "ae40076b9012a7f8"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-6_0_3.txt",
+"p": 23,
+"C": 5,
+"s": 64,
+"sha": "c00afb2af7c39bf4"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-6_0_7.txt",
+"p": 23,
+"C": 5,
+"s": 64,
+"sha": "0f60c6466d3a7495"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_cnd-3_0_3.txt",
+"p": 23,
+"C": 5,
+"s": 60,
+"sha": "51a9974a92a812c5"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_nsf-4_0_2.txt",
+"p": 23,
+"C": 5,
+"s": 57,
+"sha": "ecf9fd3ce73b1f20"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_ns-8_0_2.txt",
+"p": 23,
+"C": 5,
+"s": 61,
+"sha": "997139c943fbe2ec"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_cnd-3_0_4.txt",
+"p": 23,
+"C": 5,
+"s": 58,
+"sha": "b94a660edc1440ab"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p29_singer-13-0_0_5.txt",
+"p": 29,
+"C": 5,
+"s": 78,
+"sha": "fbc12186d04b86ab"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_torus-1_0_0.txt",
+"p": 23,
+"C": 5,
+"s": 63,
+"sha": "7e3fb510ae29d5bc"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_torus-1_0_1.txt",
+"p": 23,
+"C": 5,
+"s": 55,
+"sha": "2d38176b9e40b70e"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p23_singer-7-0_0_5.txt",
+"p": 23,
+"C": 5,
+"s": 63,
+"sha": "75a7337477616478"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/rawg/g_p29_singer-13-0_0_4.txt",
+"p": 29,
+"C": 5,
+"s": 78,
+"sha": "09f9d4576b558c5a"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_23_cap5_s56_1.txt",
+"p": 23,
+"C": 5,
+"s": 56,
+"sha": "be6ce4926f55e238"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_29_cap5_s78_1.txt",
+"p": 29,
+"C": 5,
+"s": 78,
+"sha": "84e118831f966ccc"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_37_cap5_s93_1.txt",
+"p": 37,
+"C": 5,
+"s": 93,
+"sha": "3d8b7953902fa002"
+},
+{
+"path": "notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_23_cap5_s57_1.txt",
+"p": 23,
+"C": 5,
+"s": 57,
+"sha": "9f0aa16cf66032e0"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/icosa_p29_C6.txt",
+"p": 29,
+"C": 6,
+"s": 51,
+"sha": "8b60f90926d38c38"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/icosa_p31_C6.txt",
+"p": 31,
+"C": 6,
+"s": 71,
+"sha": "4df3db06cb5a3b35"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s120.txt",
+"p": 41,
+"C": 6,
+"s": 120,
+"sha": "3425f15f68036f39"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p29_C6_s70.txt",
+"p": 29,
+"C": 6,
+"s": 70,
+"sha": "c00e48e3b8621b20"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/icosa_p59_C7.txt",
+"p": 59,
+"C": 7,
+"s": 135,
+"sha": "0208369604561dab"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/icosa_p41_C6.txt",
+"p": 41,
+"C": 6,
+"s": 105,
+"sha": "84dcea5222887125"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s98.txt",
+"p": 37,
+"C": 6,
+"s": 98,
+"sha": "d530a1d3078f779f"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p23_C6_s51.txt",
+"p": 23,
+"C": 6,
+"s": 51,
+"sha": "b166ff3e5a9b698f"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s125.txt",
+"p": 41,
+"C": 6,
+"s": 125,
+"sha": "9f2c0029c7e33a7f"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s84.txt",
+"p": 31,
+"C": 6,
+"s": 84,
+"sha": "036af3252fad9603"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s108.txt",
+"p": 37,
+"C": 6,
+"s": 108,
+"sha": "a5414c2f6c75be2b"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s97.txt",
+"p": 37,
+"C": 6,
+"s": 97,
+"sha": "806427c26e463546"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p29_C6_s72.txt",
+"p": 29,
+"C": 6,
+"s": 72,
+"sha": "34a4a94612a91959"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s122.txt",
+"p": 41,
+"C": 6,
+"s": 122,
+"sha": "ecc3b453a0b3d668"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s78.txt",
+"p": 31,
+"C": 6,
+"s": 78,
+"sha": "f4d0559703830c22"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s96.txt",
+"p": 37,
+"C": 6,
+"s": 96,
+"sha": "c8ec5fa9ca7fa286"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p23_C6_s52.txt",
+"p": 23,
+"C": 6,
+"s": 52,
+"sha": "74c9bf1dd9764f3a"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s95.txt",
+"p": 37,
+"C": 6,
+"s": 95,
+"sha": "aff5f1a3b6e9c4e4"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s77.txt",
+"p": 31,
+"C": 6,
+"s": 77,
+"sha": "1cd1ae4bd509f0c0"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s118.txt",
+"p": 41,
+"C": 6,
+"s": 118,
+"sha": "c57a4214db9114c3"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p23_C6_s54.txt",
+"p": 23,
+"C": 6,
+"s": 54,
+"sha": "734c8a885dfa6a33"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s73.txt",
+"p": 31,
+"C": 6,
+"s": 73,
+"sha": "8062b71892e90ca5"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s79.txt",
+"p": 31,
+"C": 6,
+"s": 79,
+"sha": "1557124ee453e293"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p29_C6_s68.txt",
+"p": 29,
+"C": 6,
+"s": 68,
+"sha": "f374c6166c113f46"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s117.txt",
+"p": 41,
+"C": 6,
+"s": 117,
+"sha": "fb770c7d923c31ce"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p23_C6_s48.txt",
+"p": 23,
+"C": 6,
+"s": 48,
+"sha": "e9ee2e24ed7a0f50"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s76.txt",
+"p": 31,
+"C": 6,
+"s": 76,
+"sha": "194147d0c1b7c826"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p29_C6_s66.txt",
+"p": 29,
+"C": 6,
+"s": 66,
+"sha": "3f9d401180e8ff5c"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/icosa_p31_C7.txt",
+"p": 31,
+"C": 7,
+"s": 67,
+"sha": "525514f750a25eb5"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p29_C6_s67.txt",
+"p": 29,
+"C": 6,
+"s": 67,
+"sha": "091084a114b90c65"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s104.txt",
+"p": 37,
+"C": 6,
+"s": 104,
+"sha": "dcabd8d273d1c890"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/klein_p29_C7.txt",
+"p": 29,
+"C": 7,
+"s": 87,
+"sha": "1a362208dccd4bcd"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p43_C6_s132.txt",
+"p": 43,
+"C": 6,
+"s": 132,
+"sha": "2ced955ac9632989"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p29_C6_s69.txt",
+"p": 29,
+"C": 6,
+"s": 69,
+"sha": "8fb9d91d51a4cceb"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s74.txt",
+"p": 31,
+"C": 6,
+"s": 74,
+"sha": "bf119a86eea0f460"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s124.txt",
+"p": 41,
+"C": 6,
+"s": 124,
+"sha": "c0637fef5d0a9c4a"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p23_C6_s50.txt",
+"p": 23,
+"C": 6,
+"s": 50,
+"sha": "3aaa07618ea06d11"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s82.txt",
+"p": 31,
+"C": 6,
+"s": 82,
+"sha": "764fab2893676169"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s106.txt",
+"p": 37,
+"C": 6,
+"s": 106,
+"sha": "4b8734ccf8450160"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/hesse_p31_C8.txt",
+"p": 31,
+"C": 8,
+"s": 57,
+"sha": "a002a0d72667a524"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p23_C6_s49.txt",
+"p": 23,
+"C": 6,
+"s": 49,
+"sha": "e97d880a4accfb3a"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s75.txt",
+"p": 31,
+"C": 6,
+"s": 75,
+"sha": "cc2e21d2ba5d69e6"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s102.txt",
+"p": 37,
+"C": 6,
+"s": 102,
+"sha": "d6c25875e7186717"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s115.txt",
+"p": 41,
+"C": 6,
+"s": 115,
+"sha": "1eeb40d66e59f394"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p23_C6_s53.txt",
+"p": 23,
+"C": 6,
+"s": 53,
+"sha": "d0a52e6d699cf3da"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s80.txt",
+"p": 31,
+"C": 6,
+"s": 80,
+"sha": "fde2aea7de671af0"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/icosa_p41_C7.txt",
+"p": 41,
+"C": 7,
+"s": 75,
+"sha": "a004ba84c093a43f"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s99.txt",
+"p": 37,
+"C": 6,
+"s": 99,
+"sha": "d9a592b75ecb9f29"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s100.txt",
+"p": 37,
+"C": 6,
+"s": 100,
+"sha": "6282427b61b6deb4"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s81.txt",
+"p": 31,
+"C": 6,
+"s": 81,
+"sha": "e4c5de8534b1624b"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s105.txt",
+"p": 37,
+"C": 6,
+"s": 105,
+"sha": "120f249b3db15aa6"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s121.txt",
+"p": 41,
+"C": 6,
+"s": 121,
+"sha": "5745931a0f786d8b"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s119.txt",
+"p": 41,
+"C": 6,
+"s": 119,
+"sha": "8bc98dabb51701b3"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s101.txt",
+"p": 37,
+"C": 6,
+"s": 101,
+"sha": "a2af188f2a7f42eb"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p31_C6_s83.txt",
+"p": 31,
+"C": 6,
+"s": 83,
+"sha": "ec9382d4506e9e62"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p29_C6_s71.txt",
+"p": 29,
+"C": 6,
+"s": 71,
+"sha": "131ed1c30118f7a4"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s107.txt",
+"p": 37,
+"C": 6,
+"s": 107,
+"sha": "34cccf88dd4e0d2e"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p41_C6_s123.txt",
+"p": 41,
+"C": 6,
+"s": 123,
+"sha": "f26fac241a52311c"
+},
+{
+"path": "notes/research/2026-12-10_wave3_sporadic_bohr/W3-sporadic/coords/p37_C6_s103.txt",
+"p": 37,
+"C": 6,
+"s": 103,
+"sha": "826ecfe73eb13097"
+},
+{
+"path": "notes/research/2026-12-11_wave22_C_invariant_first_moment/witnesses/p163_K7_singer_57_1.txt",
+"p": 163,
+"C": 7,
+"s": 513,
+"sha": "dc8e1aaa4c5c00f7"
+},
+{
+"path": "notes/research/2026-12-11_wave22_C_invariant_first_moment/witnesses/p191_K7_singer_91_1.txt",
+"p": 191,
+"C": 7,
+"s": 637,
+"sha": "1e4e03a9b3e07694"
+},
+{
+"path": "notes/research/2026-12-10_wave10_status_polymult_q17/W10-status/regen/twit/torus_p149_r3_C7.txt",
+"p": 149,
+"C": 7,
+"s": 595,
+"sha": "630f845da758e85b"
+},
+{
+"path": "notes/research/2026-12-10_wave10_status_polymult_q17/W10-status/regen/twit/torus_p173_r7_C7.txt",
+"p": 173,
+"C": 7,
+"s": 691,
+"sha": "b2842a8e4dcccbfe"
+},
+{
+"path": "notes/research/2026-12-10_wave9_construct_triangle/W9-construct/twit/torus_p23_r2_C6.txt",
+"p": 23,
+"C": 6,
+"s": 90,
+"sha": "b2c06df7c1946767"
+},
+{
+"path": "notes/research/2026-12-10_wave9_construct_triangle/W9-construct/twit/torus_p197_r19_C7.txt",
+"p": 197,
+"C": 7,
+"s": 787,
+"sha": "2c2c238768c1ae9d"
+},
+{
+"path": "notes/research/2026-12-10_wave9_construct_triangle/W9-construct/twit/torus_p29_r3_C6.txt",
+"p": 29,
+"C": 6,
+"s": 86,
+"sha": "abb1e47711d3fb22"
+},
+{
+"path": "notes/research/2026-12-10_wave9_construct_triangle/W9-construct/twit/torus_p37_r11_C6.txt",
+"p": 37,
+"C": 6,
+"s": 110,
+"sha": "62119c2318d5bc7a"
+},
+{
+"path": "notes/research/2026-12-10_wave9_construct_triangle/W9-construct/twit/torus_p31_r8_C6.txt",
+"p": 31,
+"C": 6,
+"s": 92,
+"sha": "52fb72dfbba938f6"
+},
+{
+"path": "notes/research/2026-12-12_wave25_cap8_401/witnesses/p461_K8_singer_571_1.txt",
+"p": 461,
+"C": 8,
+"s": 1713,
+"sha": "83c07da238eb6ff3"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p269_K8_singer_151_1.txt",
+"p": 269,
+"C": 8,
+"s": 906,
+"sha": "3da6cf34878a98a5"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p317_K8_kr_3.txt",
+"p": 317,
+"C": 8,
+"s": 1266,
+"sha": "c01e48d166b50ba5"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p199_K8_toruscyc_6.txt",
+"p": 199,
+"C": 8,
+"s": 777,
+"sha": "5634a1cfa59bea1d"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p229_K8_singer_97_1.txt",
+"p": 229,
+"C": 8,
+"s": 873,
+"sha": "a4a432cec30b2c9f"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p311_K8_kr_3.txt",
+"p": 311,
+"C": 8,
+"s": 1242,
+"sha": "8013a632113ff3dc"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p283_K8_singer_367_1.txt",
+"p": 283,
+"C": 8,
+"s": 1101,
+"sha": "9818ff2712a4c78d"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p293_K8_krmu_m4_r9.txt",
+"p": 293,
+"C": 8,
+"s": 1171,
+"sha": "fd884539453c7a49"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p233_K8_kr_3.txt",
+"p": 233,
+"C": 8,
+"s": 930,
+"sha": "47f6e2dba8607ff2"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p263_K8_singer_91_1.txt",
+"p": 263,
+"C": 8,
+"s": 1092,
+"sha": "316136e07cc17060"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p271_K8_kr_3.txt",
+"p": 271,
+"C": 8,
+"s": 1082,
+"sha": "4545dcc4a2c2ab35"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p347_K8_kr_3.txt",
+"p": 347,
+"C": 8,
+"s": 1387,
+"sha": "e2cd66eadb4e279f"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p281_K8_singer_109_1.txt",
+"p": 281,
+"C": 8,
+"s": 981,
+"sha": "fb6d48969e94fe44"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p241_K8_toruscyc_6.txt",
+"p": 241,
+"C": 8,
+"s": 921,
+"sha": "6d47b855458ff1b7"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p283_K8_singer_73_1.txt",
+"p": 283,
+"C": 8,
+"s": 1022,
+"sha": "6fd308dbf5a3dd03"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p277_K8_kr_3.txt",
+"p": 277,
+"C": 8,
+"s": 1107,
+"sha": "7f4535979cb11c6c"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p251_K8_kr_3.txt",
+"p": 251,
+"C": 8,
+"s": 1003,
+"sha": "20402974d4d5e4ea"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p227_K8_singer_73_1.txt",
+"p": 227,
+"C": 8,
+"s": 876,
+"sha": "f29349d3a56b482f"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p353_K8_kr_3.txt",
+"p": 353,
+"C": 8,
+"s": 1411,
+"sha": "22c01fba98f9aea4"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p337_K8_singer_129_1.txt",
+"p": 337,
+"C": 8,
+"s": 1290,
+"sha": "7dc7c11487b8c6e4"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p293_K8_kr_3.txt",
+"p": 293,
+"C": 8,
+"s": 1170,
+"sha": "bd38339ad2c22ed1"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p223_K8_torus_6.txt",
+"p": 223,
+"C": 8,
+"s": 777,
+"sha": "e5f38744784fe479"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p397_K8_kr_3.txt",
+"p": 397,
+"C": 8,
+"s": 1587,
+"sha": "04ed1cf818d40995"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p239_K8_toruscyc_7.txt",
+"p": 239,
+"C": 8,
+"s": 934,
+"sha": "1ccf88a333727b19"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p307_K8_singer_129_1.txt",
+"p": 307,
+"C": 8,
+"s": 1161,
+"sha": "0bd38af1df451cab"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p257_K8_singer_61_1.txt",
+"p": 257,
+"C": 8,
+"s": 976,
+"sha": "d6f43fba22ff40ee"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p211_K8_singer_39_1.txt",
+"p": 211,
+"C": 8,
+"s": 819,
+"sha": "f22014eef415e475"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p211_K8_singer_93_1.txt",
+"p": 211,
+"C": 8,
+"s": 837,
+"sha": "3925a7418ce8390b"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p229_K8_singer_291_1.txt",
+"p": 229,
+"C": 8,
+"s": 873,
+"sha": "7570ea6e943b1220"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p211_K8_singer_111_1.txt",
+"p": 211,
+"C": 8,
+"s": 777,
+"sha": "c4893dbc666dea50"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p331_K8_kr_3.txt",
+"p": 331,
+"C": 8,
+"s": 1323,
+"sha": "3482a2a2830be54e"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p263_K8_singer_109_1.txt",
+"p": 263,
+"C": 8,
+"s": 981,
+"sha": "d196e2e6c67fa606"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p313_K8_kr_22.txt",
+"p": 313,
+"C": 8,
+"s": 1251,
+"sha": "5b5e775069cbca12"
+},
+{
+"path": "notes/research/2026-12-12_wave23_largep/witnesses/p359_K8_singer_499_1.txt",
+"p": 359,
+"C": 8,
+"s": 1497,
+"sha": "b684f229d008665a"
+},
+{
+"path": "results/lsinv/run_49002426202/p571_K8_singer_721_0.txt",
+"p": 571,
+"C": 8,
+"s": 2163,
+"sha": "6cf4ff970d13a904"
+}
+]
