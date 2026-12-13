@@ -1,0 +1,13 @@
+{"header": "q11_s0_a2-10-0-0_v0-1", "raw_cubes": 360, "cubes": 360, "base_sha": "2df72f05f5e400aa11ba8738d43caa2c9620ffa43726ba4fdb275cbe30653254"}
+{"cube": 7, "cnf_sha": "f4220882af8b5367d0980a175964d775696ce50a4e22979a06982f0e1a4146da", "solve": 300.01, "v": "UNKNOWN"}
+{"header": "q11_s0_a0-10-2-0_v0-1", "raw_cubes": 405, "cubes": 405, "base_sha": "c74d216457410263e76334ac101e59e4a2e7ad2fc990d0d2fa06cd5c3cf45cd2"}
+{"cube": 200, "cnf_sha": "b58fcc12186e2e6060bdd6268d50195d2cd6374e7258d988545048b098786521", "solve": 300.01, "v": "UNKNOWN"}
+{"summary": "q11_s0_a0-10-2-0_v0-1", "part": null, "verdict": "OPEN", "cubes_total": 405, "done": 1, "unsat_verified": 0, "unknown": 1, "wall": 300.7}
+{"header": "q11_s0_a2-10-0-0_v0-1-2", "raw_cubes": 16280, "cubes": 16280, "base_sha": "2df72f05f5e400aa11ba8738d43caa2c9620ffa43726ba4fdb275cbe30653254"}
+{"cube": 5000, "cnf_sha": "ef299c570a910b864a393e8b1c9cd06c04b5b1042e833d6ae8dffdf21a7ad832", "solve": 120.02, "v": "UNKNOWN"}
+{"cube": 12000, "cnf_sha": "01274994a792fb7d8b01176dc14830793776359d954fd75f6a742c4cf42a0465", "solve": 120.02, "v": "UNKNOWN"}
+{"summary": "q11_s0_a2-10-0-0_v0-1-2", "part": null, "verdict": "OPEN", "cubes_total": 16280, "done": 2, "unsat_verified": 0, "unknown": 2, "wall": 241.1}
+{"header": "q11_s0_a0-10-2-0_v0-1-2", "raw_cubes": 22275, "cubes": 22275, "base_sha": "c74d216457410263e76334ac101e59e4a2e7ad2fc990d0d2fa06cd5c3cf45cd2"}
+{"cube": 7000, "cnf_sha": "12cce049e4ff0be06e717412d9efd3b8027b586e4f6dc139401f24eadd6ae89d", "solve": 120.02, "v": "UNKNOWN"}
+{"cube": 15000, "cnf_sha": "af8c7e030ba52e23a865baea59462f1703171307d633b5124f3533b5ec439a61", "solve": 120.01, "v": "UNKNOWN"}
+{"summary": "q11_s0_a0-10-2-0_v0-1-2", "part": null, "verdict": "OPEN", "cubes_total": 22275, "done": 2, "unsat_verified": 0, "unknown": 2, "wall": 241.1}

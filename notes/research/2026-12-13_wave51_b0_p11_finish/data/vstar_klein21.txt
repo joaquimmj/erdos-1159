@@ -1,0 +1,5 @@
+|S| = 21, line loads {1: 84, 3: 28, 4: 21}
+V = 57/4 (14.250)  sigma = 0  a = (8, 0, 3, 1)  #points = 84
+V = 56/3 (18.667)  sigma = 1  a = (4, 0, 4, 4)  #points = 21
+V = 81/4 (20.250)  sigma = 0  a = (9, 0, 0, 3)  #points = 28
+min V over all O: 57/4

@@ -1,0 +1,5 @@
+q=5 r=5 s=9 rank C_r=16 (expected (q^2+q+2)/2=16 for q prime) | wt(u mod r)=10 u in C_r: False | x-1 in C_r: True | C(x,2) in C_r: False
+q=7 r=7 s=16 rank C_r=29 (expected (q^2+q+2)/2=29 for q prime) | wt(u mod r)=22 u in C_r: False | x-1 in C_r: True | C(x,2) in C_r: False
+q=11 r=11 s=21 rank C_r=67 (expected (q^2+q+2)/2=67 for q prime) | wt(u mod r)=28 u in C_r: False | x-1 in C_r: True | C(x,2) in C_r: False
+q=9 r=3 s=18 rank C_r=37 (expected (q^2+q+2)/2=46 for q prime) | wt(u mod r)=25 u in C_r: False | x-1 in C_r: True | C(x,2) in C_r: False
+q=27 r=3 s=54 rank C_r=217 (expected (q^2+q+2)/2=379 for q prime) | wt(u mod r)=79 u in C_r: False | x-1 in C_r: True | C(x,2) in C_r: False

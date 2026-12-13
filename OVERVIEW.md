@@ -30,6 +30,7 @@ Erdős #1159 : existe-t-il une constante C telle que tout plan projectif fini Π
 | **V\*(7) = 2** (seuil de variance de pinceau, 24 profils exclus : 21 DRAT + 3 LRAT) | `notes/research/2026-12-13_wave43_pencil_variance_ladder/`, `notes/research/2026-12-13_wave45_vstar_arithmetic/` |
 | **V\*(8) = 4** (44 profils, 4 970 cubes LRAT ; hashes dans le memo) | `notes/research/2026-12-13_wave48_v8_close/memo.md`, `out/aggregates.jsonl` |
 | PG(2,7) : pas d'ensemble de type (1,2,4) de taille 17 (DRAT) | `notes/research/2026-12-10_wave7_type124_014gen/` |
+| **B0 vide à p = 11 (LRAT)** (C = 4 ; 12/12 cubes de Lemma P, 660/660 sous-cubes UNSAT avec LRAT vérifié, preuves non stockées, sha256 seulement ; un sous-cube de chacun des cubes 1–11 recertifié par binomial + kissat + drat-trim, cube 0 en entier en W48) ; conséquences : c_B(11) = 5, U2 = U3 = ∅ à q = 11, 5/3 ≤ V\*(11) ≤ 57/4 | `notes/research/2026-12-13_wave48_b0_p11/`, `notes/research/2026-12-13_wave51_b0_p11_finish/` |
 | Forme B0 (sans tangente) : UNSAT à p = 7 (LRAT/DRAT) ; q = 7 U2, U3, B0 certifiés (VeriPB/LRAT/DRAT) | `notes/research/2026-12-12_wave34_c1_tangentfree_shapeB/`, `notes/research/2026-12-13_wave45_q7_core_extraction/` |
 | Barrières (énoncés prouvés qu'une classe de méthodes ne peut pas conclure) : Tarski–Seidenberg pour les systèmes polynomiaux en q (W19), Théorème K pour la famille K_r (W25), barrière F-énergie (W30), barrières topologiques (W40), etc. | `notes/research/BARRIERS_INDEX.md` |
 
@@ -59,7 +60,7 @@ Erdős #1159 : existe-t-il une constante C telle que tout plan projectif fini Π
 ### Ce qui n'est PAS prouvé
 - **Aucune preuve générale** dans un sens ou l'autre (ni borne O(1), ni c(PG(2,p)) → ∞).
 - Valeurs ouvertes : c(PG(2,17)), c(PG(2,19)) ∈ {4,5} ; c(PG(2,25)) ∈ {4,5} ; c(PG(2,64)) ∈ {4,5} ;
-  B0 à p = 11 non décidé (cubes 0–6 UNSAT LRAT, cube 7 partiel, 8–11 non lancés : `.../wave48_b0_p11/`).
+  V\*(11) ∈ [5/3, 57/4] (palier 5/3 ouvert : `.../wave51_b0_p11_finish/`).
 - **Étape manquante identifiée** : « charges bornées ⇒ structure à échelle intermédiaire » (bounded loads ⇒
   intermediate-scale structure), formulée dans `notes/research/2026-12-12_wave33_synthesis/memo.md` (§ inverse step S\*,
   ligne ~165) ; S\*(C) ⇔ NO_C pour p grand (reformulation, pas un progrès). Toutes les tentatives de franchir cette étape
@@ -155,7 +156,7 @@ Erdős #1159 : existe-t-il une constante C telle que tout plan projectif fini Π
 |---|---|
 | `notes/OBJECTIVE_1159.md`, `notes/RESEARCH_BRIEF_2026-12-05.md`, `notes/L03_priority_check_2026-12-06.md` | objectif, brief de recherche, contrôle de priorité |
 | `notes/research/BARRIERS_INDEX.md` | **toutes les routes tuées / barrières**, une ligne par route, renvoi au memo |
-| `notes/research/TRIED_LOG.md` | **toutes les tentatives (256 entrées, table des matières en tête, §1 constructions, §2 bornes inférieures, §3 données, §4 littérature, §5 outils, §6 pipeline PG(2,13))** ; à consulter avant toute nouvelle piste |
+| `notes/research/TRIED_LOG.md` | **toutes les tentatives (259 entrées, table des matières en tête, §1 constructions, §2 bornes inférieures, §3 données, §4 littérature, §5 outils, §6 pipeline PG(2,13))** ; à consulter avant toute nouvelle piste |
 | `notes/research/<date>_wave<n>_<sujet>/` | un répertoire par piste : `memo.md` (ligne Status/Verdict), `review.md`, `scripts/`, `out/` ou `data/`, `witnesses/` |
 
 ### `drafts/`
@@ -227,7 +228,7 @@ Source : noms des répertoires de `notes/research/`, ligne Status/Verdict de cha
 | 12-13 | 48 | `2026-12-13_wave48_*` | multi-centre (réfuté), char 3 q = 27/81, B0 p = 11 (partiel), V\*(8) | **V\*(8) = 4** |
 | 12-13 | 49 | `2026-12-13_wave49_*` | 4/4 NO-GO : p = 103 Hesse partiel forcé par le stabilisateur d'ordre 36 + coïncidence ; lemme de proportion sur une cubique ⇔ NO (moyennage d'unions) ; T1 premier normalisé au niveau nul (11/19) ; richesse cubique = contrôles symétriques (Lemma OB = Corrádi) | — |
 | 12-13 | 50 | `2026-12-13_wave50_*` | **en cours, non commité** : cap 6 à p = 71, 73 (pas encore de témoin), recensement pinceaux lourds | — |
-| 12-13 | 51 | `2026-12-13_wave51_*` | **en cours, non commité** : finir B0 à p = 11, multi-centre SA2 | — |
+| 12-13 | 51 | `2026-12-13_wave51_*` | 0/3 survivant : B0 vide à p = 11 (LRAT, c_B(11) = 5, 5/3 ≤ V\*(11) ≤ 57/4) ; LP produit de degré 2 (pas SA niveau 2) réalisable même pour q = 7 exact, 1/16 cubes VeriPB ; audit des lacunes : « détecteur car. 3 » BR-1 réfuté (quasi-triangle de pinceaux), BR-2 répète W30/W46 | **B0 vide à p = 11** |
 | 12-13 | 52 | `2026-12-13_wave52_*` | 3/3 NO-GO, aucun survivant : Ess lisse faux à q = 5^impair, C ≥ 9 (corollaire de S_A W33 + Prop O ; preuves supposant car > C non exclues), réductions Prop O / Prop F solides mais non séparantes ; N3 = 3Φ_E + Φ_H − Ω + R_gen exact mais Comp(S) = ρ₃ → 0 renommé ; 26 ensembles asymétriques p = 59..139 au niveau aléatoire/intermédiaire | 26 témoins à stabilisateur trivial |
 | 12-13 | 53 | `2026-12-13_wave53_direction_weights` | NO SEPARATION : poids de partition de l'unité dépendant de la direction résolubles ssi S bloque les droites affines (C ne joue aucun rôle), D_min monotone, dépend du repère, suit \|S\| empiriquement (pas une fonction de \|S\|) ; car. 3 pas plus bas que les premiers | — |
 
@@ -296,7 +297,7 @@ Autres collections de témoins :
 | B0, A à p = 7 ; U2, U3, B0 à q = 7 | `2026-12-12_wave34_c1_tangentfree_shapeB/`, `2026-12-13_wave45_q7_core_extraction/` |
 | V\*(7) = 2 | `2026-12-13_wave43_pencil_variance_ladder/`, `2026-12-13_wave45_vstar_arithmetic/out/` |
 | V\*(8) = 4 | `2026-12-13_wave48_v8_close/out/` (`aggregates.jsonl`), table des sha256 dans `memo.md` |
-| B0 à p = 11, cubes 0–6 (385 sous-cubes LRAT ; preuves non stockées, sha256 seulement) | `2026-12-13_wave48_b0_p11/data/` ; suite : `2026-12-13_wave51_b0_p11_finish/data/lrat_cubes_w51.jsonl` (en cours) |
+| B0 vide à p = 11 (12 cubes, 660 sous-cubes LRAT : 426 en W48, 234 en W51 ; preuves non stockées, sha256 seulement) | `2026-12-13_wave48_b0_p11/data/`, `2026-12-13_wave51_b0_p11_finish/data/` (`lrat_cubes_w51*.jsonl`, `binom_recheck_w51.jsonl`, `summary_all.txt`, `cnf_hash_check.txt`) |
 | C = 3 à q = 5..9 (VeriPB) | `2026-12-13_wave43_cp_certified_mining/` |
 
 Les vérifications de témoins utilisent `src/verify.py`, `compute/sweep/verify_pairs.py`, `compute/lsinv/verify_lines.py`.

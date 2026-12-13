@@ -1,0 +1,5 @@
+q= 9 group=frob      orbits=52 line-orbit constraints=52 C=4: OPTIMAL (0.0s) |S|=23 loads {np.int64(1): np.int64(31), np.int64(2): np.int64(16), np.int64(3): np.int64(9), np.int64(4): np.int64(35)}
+q=11 group=homology  orbits=73 line-orbit constraints=73 C=4: OPTIMAL (0.7s) |S|=21 loads {np.int64(1): np.int64(84), np.int64(3): np.int64(28), np.int64(4): np.int64(21)}
+q=23 group=homology  orbits=289 line-orbit constraints=289 C=4: UNKNOWN (150.0s)
+q=25 group=frob      orbits=341 line-orbit constraints=341 C=4: UNKNOWN (150.0s)
+done 0

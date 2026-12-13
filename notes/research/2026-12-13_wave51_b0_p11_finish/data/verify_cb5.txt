@@ -1,0 +1,2 @@
+lines 133 min load 1 max load 5 |S| = 27
+OK: B0 set at p = 11 with C = 5 (c_B(11) <= 5 confirmed)
