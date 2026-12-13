@@ -185,3 +185,12 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   with Tao's uncertainty principle and Chebotarev's minor theorem, Rédei conjecture M2, a uniform proof for C = 4,
   ultraproducts / model theory, polynomial method, recent-literature sweep, the merged curve + torus target Q\*(C),
   and the involution case of the PG(2,17) stabiliser. Directories `notes/research/2026-12-13_wave62_*/`.
+
+## 2026-12-13 23:20 UTC: novelty audit of wave 62; wave 62b and c(17) compute packaging launched
+- Audit of the ten wave-62 angles against TRIED_LOG / BARRIERS: ultraproducts and field-scale Elekes–Szabó were
+  already tried (W26-ergodic-loeb, W31-ultra-approx), Chevalley–Warning in W31-modcount, Ball–Gács in W37/W40,
+  Chebotarev in W38/W61. Those tracks must state how they differ; reviewers check repeats.
+- Wave 62b launched: 20 cross-field method combinations generated, each checked against TRIED_LOG, BARRIERS and every
+  memo; only the three best never-tried combinations are worked on (`notes/research/2026-12-13_wave62b_combo*/`).
+- The owner approved GitHub Actions compute. The PG(2,17) cap-4 involution-stabiliser cases are being packaged as
+  `compute/c17inv/` for the generic `compute` workflow (dispatch after an independent check).
