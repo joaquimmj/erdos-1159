@@ -1,0 +1,4 @@
+p103_K7_G36.txt p=103 generic36=7 of 240 (member-sets 50): pairs with >=2 orbits obs=0, random mean=0.32, P(>=obs)=1.000
+p127_K8_G36.txt p=127 generic36=11 of 380 (member-sets 62): pairs with >=2 orbits obs=0, random mean=0.70, P(>=obs)=1.000
+p139_K8_G36.txt p=139 generic36=12 of 462 (member-sets 68): pairs with >=2 orbits obs=1, random mean=0.78, P(>=obs)=0.591
+p97_K7_G36.txt p=97 generic36=7 of 210 (member-sets 48): pairs with >=2 orbits obs=1, random mean=0.34, P(>=obs)=0.313

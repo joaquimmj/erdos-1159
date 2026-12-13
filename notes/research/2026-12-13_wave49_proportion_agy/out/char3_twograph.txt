@@ -1,0 +1,4 @@
+q=9 nu=4 |S|=18 loads 1..4 |E(F_q)|=10 |A|=10  A-line profile {0: 24, 1: 46, 2: 9, 3: 12}
+   essential: in A 10/10 (tangents mean 2.60 min 1), outside A 8/8 (mean 3.00 min 3)
+q=27 nu=2 |S|=54 loads 1..4 |E(F_q)|=28 |A|=28  A-line profile {0: 234, 1: 379, 2: 27, 3: 117}
+   essential: in A 28/28 (tangents mean 8.43 min 1), outside A 26/26 (mean 9.00 min 9)

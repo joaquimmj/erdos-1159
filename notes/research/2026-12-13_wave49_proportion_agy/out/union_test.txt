@@ -1,0 +1,9 @@
+p=13 witness q13_cap5.txt C=5 |T|=29  E: Hesse t=2 |E(F_p)|=18 ; average |gT n E| = 2.85, chosen g gives 0
+  whole E            |S|=47 loads 1..8 (C+3=8)  |S n E|=18 (1.38 p)  energy(S n E)=1.000 (density 1.000) ; after pruning 12 T-points: loads 1..7, essential points of A: 14/18
+  random delta=0.50  |S|=38 loads 1..7 (C+3=8)  |S n E|=9 (0.69 p)  energy(S n E)=0.553 (density 0.500) ; after pruning 5 T-points: loads 1..6, essential points of A: 6/9
+p=103 witness p103_K7.txt C=7 |T|=315  E: Hesse t=84 |E(F_p)|=117 ; average |gT n E| = 3.44, chosen g gives 0
+  whole E            |S|=432 loads 1..10 (C+3=10)  |S n E|=117 (1.14 p)  energy(S n E)=1.000 (density 1.000) ; after pruning 27 T-points: loads 1..10, essential points of A: 75/117
+  random delta=0.39  |S|=360 loads 1..10 (C+3=10)  |S n E|=45 (0.44 p)  energy(S n E)=0.399 (density 0.385) ; after pruning 2 T-points: loads 1..10, essential points of A: 4/45
+p=73 witness p73_K7.txt C=7 |T|=252  E: Hesse t=5 |E(F_p)|=72 ; average |gT n E| = 3.36, chosen g gives 0
+  whole E            |S|=324 loads 1..10 (C+3=10)  |S n E|=72 (0.99 p)  energy(S n E)=1.000 (density 1.000) ; after pruning 53 T-points: loads 1..10, essential points of A: 54/72
+  random delta=0.50  |S|=288 loads 1..10 (C+3=10)  |S n E|=36 (0.49 p)  energy(S n E)=0.513 (density 0.500) ; after pruning 28 T-points: loads 1..10, essential points of A: 16/36

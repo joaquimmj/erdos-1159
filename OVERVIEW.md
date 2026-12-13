@@ -155,7 +155,7 @@ Erdős #1159 : existe-t-il une constante C telle que tout plan projectif fini Π
 |---|---|
 | `notes/OBJECTIVE_1159.md`, `notes/RESEARCH_BRIEF_2026-12-05.md`, `notes/L03_priority_check_2026-12-06.md` | objectif, brief de recherche, contrôle de priorité |
 | `notes/research/BARRIERS_INDEX.md` | **toutes les routes tuées / barrières**, une ligne par route, renvoi au memo |
-| `notes/research/TRIED_LOG.md` | **toutes les tentatives (248 entrées, table des matières en tête, §1 constructions, §2 bornes inférieures, §3 données, §4 littérature, §5 outils, §6 pipeline PG(2,13))** ; à consulter avant toute nouvelle piste |
+| `notes/research/TRIED_LOG.md` | **toutes les tentatives (252 entrées, table des matières en tête, §1 constructions, §2 bornes inférieures, §3 données, §4 littérature, §5 outils, §6 pipeline PG(2,13))** ; à consulter avant toute nouvelle piste |
 | `notes/research/<date>_wave<n>_<sujet>/` | un répertoire par piste : `memo.md` (ligne Status/Verdict), `review.md`, `scripts/`, `out/` ou `data/`, `witnesses/` |
 
 ### `drafts/`
@@ -225,7 +225,7 @@ Source : noms des répertoires de `notes/research/`, ligne Status/Verdict de cha
 | 12-13 | 46 | `2026-12-13_wave46_*` | incidence courbes, U⁴/U⁵ exacts, p-rang, YES hors char 3 | NO-GO |
 | 12-13 | 47 | `2026-12-13_wave47_*` | cap 6 à p = 59, C3 approfondi, bord bas, pinceau léger | **c(59) ≤ 6** ; **spectre PG(2,9)** |
 | 12-13 | 48 | `2026-12-13_wave48_*` | multi-centre (réfuté), char 3 q = 27/81, B0 p = 11 (partiel), V\*(8) | **V\*(8) = 4** |
-| 12-13 | 49 | `2026-12-13_wave49_*` | **en cours, non commité** : richesse cubique exacte, p = 103 Hesse partiel (pas un nouveau mécanisme), T1 premier normalisé (niveau nul), proportion AGY (⇔ NO) | — |
+| 12-13 | 49 | `2026-12-13_wave49_*` | 4/4 NO-GO : p = 103 Hesse partiel forcé par le stabilisateur d'ordre 36 + coïncidence ; lemme de proportion sur une cubique ⇔ NO (moyennage d'unions) ; T1 premier normalisé au niveau nul (11/19) ; richesse cubique = contrôles symétriques (Lemma OB = Corrádi) | — |
 | 12-13 | 50 | `2026-12-13_wave50_*` | **en cours, non commité** : cap 6 à p = 71, 73 (pas encore de témoin), recensement pinceaux lourds | — |
 | 12-13 | 51 | `2026-12-13_wave51_*` | **en cours, non commité** : finir B0 à p = 11, multi-centre SA2 | — |
 
@@ -279,7 +279,7 @@ Autres collections de témoins :
 - Affine AG(2,q) : `2026-12-10_wave17_abc_halfwindow_affine/W17-affine/wit/`.
 - Bord bas |S| ≈ 2p + K (scans SAT invariants, minima exacts p = 17, 19) : `2026-12-13_wave47_loweredge_decay/data/` (`gscan_all.txt`, `exact_min.txt`).
 - Ensembles (1..B) mod r : `2026-12-12_wave28_p2_pplus1/witnesses/` ; signés : `2026-12-12_wave27_r1_signed/witnesses/`.
-- p = 97..139 Hesse, cap 7/8 (vague 49, non commité) : `2026-12-13_wave49_p103_partial_hesse/out/witnesses/`.
+- p = 97..139 Hesse, cap 7/8 (vague 49) : `2026-12-13_wave49_p103_partial_hesse/out/witnesses/`.
 
 ### 4b. Résultats UNSAT certifiés et où sont les certificats
 | Résultat | Certificats / hashes |
@@ -309,7 +309,7 @@ Les vérifications de témoins utilisent `src/verify.py`, `compute/sweep/verify_
 | `docs/dossier/` | — | privé, ignoré (`.gitignore`) |
 | Grosses preuves DRAT/LRAT, CNF (`*.drat`, `*.lrat*`, `*.cnf`) | — | ignorées ; conservées sous forme de hash (logs `acceptance*.txt`, `xcc_<run>/`, `SHA256SUMS`) + scripts de régénération (`compute/*/run.sh`, `compute/pg13_final/proof_archive/regen_*.sh`) |
 | `prior_work/` | — | instantanés d'autres dépôts, ignorés (`.gitignore`, licences) ; absent de cette copie |
-| Vagues 49–51 (`notes/research/2026-12-13_wave49_*`, `wave50_*`, `wave51_*`) | — | en cours, exclues localement, pas encore commitées |
+| Vagues 50 et suivantes (`notes/research/2026-12-13_wave5*`) | — | en cours, exclues localement, poussées dès qu'elles sont enregistrées |
 
 ---
 

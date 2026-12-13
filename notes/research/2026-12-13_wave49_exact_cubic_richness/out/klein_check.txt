@@ -1,0 +1,11 @@
+p=37 PG2_37_cap5_s77_1.txt |S|=77 |G|=168 orders [(1, 1), (2, 21), (3, 56), (4, 42), (7, 48)]; degree 3: G-semi-invariant families []
+p=37 PG2_37_cap5_s77_1.txt |S|=77 |G|=168 orders [(1, 1), (2, 21), (3, 56), (4, 42), (7, 48)]; degree 4: G-semi-invariant families [{'m': 56, 'raw': 56, 'nE': 56, 'sing': 0, 'lines': 0}]
+   standard Klein quartic x^3y+y^3z+z^3x: |K(F_37)| = 38
+p=43 PG2_43_cap5_s101_1.txt |S|=101 |G|=168 orders [(1, 1), (2, 21), (3, 56), (4, 42), (7, 48)]; degree 3: G-semi-invariant families []
+p=43 PG2_43_cap5_s101_1.txt |S|=101 |G|=168 orders [(1, 1), (2, 21), (3, 56), (4, 42), (7, 48)]; degree 4: G-semi-invariant families [{'m': 80, 'raw': 80, 'nE': 80, 'sing': 0, 'lines': 0}]
+   standard Klein quartic x^3y+y^3z+z^3x: |K(F_43)| = 80
+p=71 p71_K7.txt |S|=189 |G|=168 orders [(1, 1), (2, 21), (3, 56), (4, 42), (7, 48)]; degree 3: G-semi-invariant families []
+p=71 p71_K7.txt |S|=189 |G|=168 orders [(1, 1), (2, 21), (3, 56), (4, 42), (7, 48)]; degree 4: G-semi-invariant families [{'m': 0, 'raw': 0, 'nE': 24, 'sing': 0, 'lines': 0}]
+   standard Klein quartic x^3y+y^3z+z^3x: |K(F_71)| = 24
+p=59 p59_K7.txt |S|=195 |G|=60 orders [(1, 1), (2, 15), (3, 20), (5, 24)]; degree 3: G-semi-invariant families []
+p=59 p59_K7.txt |S|=195 |G|=60 orders [(1, 1), (2, 15), (3, 20), (5, 24)]; degree 4: G-semi-invariant families [{'m': 0, 'raw': 0, 'nE': 60, 'sing': 60, 'lines': 0}]
