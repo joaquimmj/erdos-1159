@@ -1,0 +1,9 @@
+q=27 H_{1,3}: 30 representations; smallest widths [(1, 3), (2, 3), (1, 9), (8, 9), (4, 11), (7, 11)]; least TAME width (4, 11); char 3
+q=27 H_{1,5}: 30 representations; smallest widths [(1, 5), (4, 5), (1, 6), (5, 6), (2, 9), (7, 9)]; least TAME width (1, 5); char 3
+q=27 H_{2,5}: 28 representations; smallest widths [(2, 5), (3, 5), (3, 7), (4, 7), (1, 8), (7, 8)]; least TAME width (1, 8); char 3
+q=243 H_{1,3}: 260 representations; smallest widths [(1, 3), (2, 3), (1, 81), (80, 81), (7, 83), (76, 83)]; least TAME width (7, 83); char 3
+q=243 H_{1,5}: 266 representations; smallest widths [(1, 5), (4, 5), (3, 49), (46, 49), (13, 51), (38, 51)]; least TAME width (1, 5); char 3
+q=243 H_{2,5}: 262 representations; smallest widths [(2, 5), (3, 5), (1, 49), (48, 49), (9, 52), (43, 52)]; least TAME width (19, 56); char 3
+q=9 H_{1,3}: 6 representations; smallest widths [(1, 3), (2, 3), (1, 6), (5, 6), (2, 7), (5, 7)]; least TAME width (2, 7); char 3
+q=31 H_{1,3}: 22 representations; smallest widths [(1, 3), (2, 3), (3, 11), (8, 11), (4, 13), (9, 13)]; least TAME width (1, 3); char 31
+q=31 H_{1,5}: 24 representations; smallest widths [(1, 5), (4, 5), (2, 7), (5, 7), (5, 13), (8, 13)]; least TAME width (1, 5); char 31

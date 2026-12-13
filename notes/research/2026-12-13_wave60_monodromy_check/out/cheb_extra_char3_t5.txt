@@ -1,0 +1,24 @@
+(1,5) single r=5                   q=   243 (s,t)=(1,5) k=1 N=   241 TV(S_t^k)=0.0486 rand-baseline=0.0560 ratio= 0.87 fixsum=[241] (q-2=241) branch=ok incompatible=0
+(1,5) +-1 r=5                      q=   243 (s,t)=(1,5) k=2 N=   240 TV(S_t^k)=0.2836 rand-baseline=0.1537 ratio= 1.84 sgncorr=+0.000 fixsum=[241, 241] (q-2=241) branch=ok/ok incompatible=0
+(1,5) random pair r=5              q=   243 (s,t)=(1,5) k=2 N=   240 TV(S_t^k)=0.1392 rand-baseline=0.1537 ratio= 0.91 sgncorr=-0.008 fixsum=[241, 241] (q-2=241) branch=ok/ok incompatible=0
+   fixed-point covariance (+-1) r=5: -0.0004 (S_5 x S_5: 0)
+(1,5) single r=7                   q=  2187 (s,t)=(1,5) k=1 N=  2185 TV(S_t^k)=0.0139 rand-baseline=0.0217 ratio= 0.64 fixsum=[2185] (q-2=2185) branch=ok incompatible=0
+(1,5) +-1 r=7                      q=  2187 (s,t)=(1,5) k=2 N=  2184 TV(S_t^k)=0.1218 rand-baseline=0.0526 ratio= 2.31 sgncorr=+0.000 fixsum=[2185, 2185] (q-2=2185) branch=ok/ok incompatible=0
+(1,5) random pair r=7              q=  2187 (s,t)=(1,5) k=2 N=  2184 TV(S_t^k)=0.0451 rand-baseline=0.0526 ratio= 0.86 sgncorr=+0.000 fixsum=[2185, 2185] (q-2=2185) branch=ok/ok incompatible=0
+   fixed-point covariance (+-1) r=7: +0.0000 (S_5 x S_5: 0)
+(1,5) single r=8                   q=  6561 (s,t)=(1,5) k=1 N=  6559 TV(S_t^k)=0.0063 rand-baseline=0.0110 ratio= 0.57 fixsum=[6559] (q-2=6559) branch=ok incompatible=0
+(1,5) +-1 r=8                      q=  6561 (s,t)=(1,5) k=2 N=  6558 TV(S_t^k)=0.0679 rand-baseline=0.0300 ratio= 2.26 sgncorr=-0.000 fixsum=[6559, 6559] (q-2=6559) branch=ok/ok incompatible=0
+(1,5) random pair r=8              q=  6561 (s,t)=(1,5) k=2 N=  6558 TV(S_t^k)=0.0284 rand-baseline=0.0300 ratio= 0.94 sgncorr=+0.000 fixsum=[6559, 6559] (q-2=6559) branch=ok/ok incompatible=0
+   fixed-point covariance (+-1) r=8: -0.0012 (S_5 x S_5: 0)
+(1,5) single r=9                   q= 19683 (s,t)=(1,5) k=1 N= 19681 TV(S_t^k)=0.0025 rand-baseline=0.0067 ratio= 0.38 fixsum=[19681] (q-2=19681) branch=ok incompatible=0
+(1,5) +-1 r=9                      q= 19683 (s,t)=(1,5) k=2 N= 19680 TV(S_t^k)=0.0348 rand-baseline=0.0176 ratio= 1.97 sgncorr=+0.000 fixsum=[19681, 19681] (q-2=19681) branch=ok/ok incompatible=0
+(1,5) random pair r=9              q= 19683 (s,t)=(1,5) k=2 N= 19680 TV(S_t^k)=0.0135 rand-baseline=0.0176 ratio= 0.76 sgncorr=+0.000 fixsum=[19681, 19681] (q-2=19681) branch=ok/ok incompatible=0
+   fixed-point covariance (+-1) r=9: +0.0003 (S_5 x S_5: 0)
+prime (1,5) +-1                    q=   241 (s,t)=(1,5) k=2 N=   238 TV(S_t^k)=0.1582 rand-baseline=0.1521 ratio= 1.04 sgncorr=-0.008 fixsum=[239, 239] (q-2=239) branch=ok/ok incompatible=0
+   fixed-point covariance p=241: -0.0336
+prime (1,5) +-1                    q=  2203 (s,t)=(1,5) k=2 N=  2200 TV(S_t^k)=0.0657 rand-baseline=0.0535 ratio= 1.23 sgncorr=+0.000 fixsum=[2201, 2201] (q-2=2201) branch=ok/ok incompatible=0
+   fixed-point covariance p=2203: -0.0000
+prime (1,5) +-1                    q=  6563 (s,t)=(1,5) k=2 N=  6560 TV(S_t^k)=0.0265 rand-baseline=0.0300 ratio= 0.88 sgncorr=+0.000 fixsum=[6561, 6561] (q-2=6561) branch=ok/ok incompatible=0
+   fixed-point covariance p=6563: -0.0000
+prime (1,5) +-1                    q= 19681 (s,t)=(1,5) k=2 N= 19678 TV(S_t^k)=0.0157 rand-baseline=0.0177 ratio= 0.89 sgncorr=-0.000 fixsum=[19679, 19679] (q-2=19679) branch=ok/ok incompatible=0
+   fixed-point covariance p=19681: -0.0007

@@ -1,0 +1,12 @@
+C   least J (alternating)  margin   without upper M_{J-1}   without lower M_J
+4   4                      0.2      0.2                     None
+5   4                      0.05     None                    None
+6   4                      0.02     None                    None
+7   4                      0.005    None                    None
+8   6                      0.01     None                    None
+9   6                      0.001    None                    None
+10  6                      0.001    None                    None
+11  6                      0.0      None                    None
+12  8                      0.0      None                    None
+13  8                      0.0      None                    None
+14  8                      0.0      None                    None

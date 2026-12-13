@@ -1,0 +1,20 @@
+p=31   K=2 sizes=[18, 16, 16] |A|/p=0.54 |A|/p^(1-1/K)=2.99 maxload=2 D0=5 gen=5
+p=31   K=3 sizes=[36, 36, 36] |A|/p=1.16 |A|/p^(1-1/K)=3.65 maxload=3 D0=8 gen=8
+p=31   K=4 sizes=[58, 57, 54] |A|/p=1.82 |A|/p^(1-1/K)=4.29 maxload=4 D0=10 gen=10
+p=31   K=6 sizes=[101, 102, 103] |A|/p=3.29 |A|/p^(1-1/K)=5.83 maxload=6 D0=13 gen=13
+p=61   K=2 sizes=[26, 25, 28] |A|/p=0.43 |A|/p^(1-1/K)=3.37 maxload=2 D0=6 gen=6
+p=61   K=3 sizes=[57, 57, 57] |A|/p=0.93 |A|/p^(1-1/K)=3.68 maxload=3 D0=10 gen=10
+p=61   K=4 sizes=[95, 93, 94] |A|/p=1.54 |A|/p^(1-1/K)=4.31 maxload=4 D0=13 gen=13
+p=61   K=6 sizes=[174, 179, 173] |A|/p=2.87 |A|/p^(1-1/K)=5.70 maxload=6 D0=18 gen=18
+p=101  K=2 sizes=[37, 35, 36] |A|/p=0.36 |A|/p^(1-1/K)=3.58 maxload=2 D0=8 gen=8
+p=101  K=3 sizes=[81, 84, 85] |A|/p=0.83 |A|/p^(1-1/K)=3.84 maxload=3 D0=12 gen=12
+p=101  K=4 sizes=[140, 139, 139] |A|/p=1.38 |A|/p^(1-1/K)=4.37 maxload=4 D0=16 gen=16
+p=101  K=6 sizes=[265, 264, 269] |A|/p=2.63 |A|/p^(1-1/K)=5.68 maxload=6 D0=22 gen=22
+p=151  K=2 sizes=[45, 46, 46] |A|/p=0.30 |A|/p^(1-1/K)=3.72 maxload=2 
+p=151  K=3 sizes=[112, 112, 114] |A|/p=0.75 |A|/p^(1-1/K)=3.97 maxload=3 
+p=151  K=4 sizes=[189, 192, 188] |A|/p=1.26 |A|/p^(1-1/K)=4.40 maxload=4 
+p=151  K=6 sizes=[370, 371, 365] |A|/p=2.44 |A|/p^(1-1/K)=5.63 maxload=6 
+p=199  K=2 sizes=[55, 54, 54] |A|/p=0.27 |A|/p^(1-1/K)=3.85 maxload=2 
+p=199  K=3 sizes=[134, 133, 135] |A|/p=0.67 |A|/p^(1-1/K)=3.93 maxload=3 
+p=199  K=4 sizes=[232, 233, 235] |A|/p=1.17 |A|/p^(1-1/K)=4.40 maxload=4 
+p=199  K=6 sizes=[459, 465, 463] |A|/p=2.32 |A|/p^(1-1/K)=5.61 maxload=6 

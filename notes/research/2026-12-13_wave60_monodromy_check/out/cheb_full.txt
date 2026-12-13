@@ -1,0 +1,151 @@
+# Part 1: primes, random curves (Lemma M2 prediction: uniform on S_t^k)
+random kappas                      q=  1009 (s,t)=(1,2) k=1 N=  1007 TV(S_t^k)=0.0005 rand-baseline=0.0144 ratio= 0.03 fixsum=[1007] (q-2=1007) branch=ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,2) k=2 N=  1006 TV(S_t^k)=0.0010 rand-baseline=0.0236 ratio= 0.04 sgncorr=+0.000 fixsum=[1007, 1007] (q-2=1007) branch=ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,2) k=3 N=  1005 TV(S_t^k)=0.0045 rand-baseline=0.0336 ratio= 0.13 sgncorr=-0.001,-0.001,-0.003 fixsum=[1007, 1007, 1007] (q-2=1007) branch=ok/ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,3) k=1 N=  1007 TV(S_t^k)=0.0008 rand-baseline=0.0183 ratio= 0.05 fixsum=[1007] (q-2=1007) branch=ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,3) k=2 N=  1006 TV(S_t^k)=0.0131 rand-baseline=0.0367 ratio= 0.36 sgncorr=+0.000 fixsum=[1007, 1007] (q-2=1007) branch=ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,3) k=3 N=  1005 TV(S_t^k)=0.0305 rand-baseline=0.0633 ratio= 0.48 sgncorr=+0.001,-0.003,+0.001 fixsum=[1007, 1007, 1007] (q-2=1007) branch=ok/ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(2,3) k=1 N=  1007 TV(S_t^k)=0.0008 rand-baseline=0.0183 ratio= 0.05 fixsum=[1007] (q-2=1007) branch=ok incompatible=0
+random kappas                      q=  1009 (s,t)=(2,3) k=2 N=  1006 TV(S_t^k)=0.0249 rand-baseline=0.0367 ratio= 0.68 sgncorr=+0.000 fixsum=[1007, 1007] (q-2=1007) branch=ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(2,3) k=3 N=  1005 TV(S_t^k)=0.0528 rand-baseline=0.0633 ratio= 0.84 sgncorr=+0.001,-0.003,+0.001 fixsum=[1007, 1007, 1007] (q-2=1007) branch=ok/ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,4) k=1 N=  1007 TV(S_t^k)=0.0010 rand-baseline=0.0238 ratio= 0.04 fixsum=[1007] (q-2=1007) branch=ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,4) k=2 N=  1006 TV(S_t^k)=0.0523 rand-baseline=0.0558 ratio= 0.94 sgncorr=+0.000 fixsum=[1007, 1007] (q-2=1007) branch=ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,4) k=3 N=  1005 TV(S_t^k)=0.0957 rand-baseline=0.1233 ratio= 0.78 sgncorr=+0.001,+0.001,-0.003 fixsum=[1007, 1007, 1007] (q-2=1007) branch=ok/ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(3,4) k=1 N=  1007 TV(S_t^k)=0.0010 rand-baseline=0.0238 ratio= 0.04 fixsum=[1007] (q-2=1007) branch=ok incompatible=0
+random kappas                      q=  1009 (s,t)=(3,4) k=2 N=  1006 TV(S_t^k)=0.0412 rand-baseline=0.0558 ratio= 0.74 sgncorr=+0.000 fixsum=[1007, 1007] (q-2=1007) branch=ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(3,4) k=3 N=  1005 TV(S_t^k)=0.1124 rand-baseline=0.1233 ratio= 0.91 sgncorr=-0.001,-0.003,-0.001 fixsum=[1007, 1007, 1007] (q-2=1007) branch=ok/ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,5) k=1 N=  1007 TV(S_t^k)=0.0029 rand-baseline=0.0288 ratio= 0.10 fixsum=[1007] (q-2=1007) branch=ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,5) k=2 N=  1006 TV(S_t^k)=0.0686 rand-baseline=0.0766 ratio= 0.89 sgncorr=+0.000 fixsum=[1007, 1007] (q-2=1007) branch=ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(1,5) k=3 N=  1005 TV(S_t^k)=0.1915 rand-baseline=0.1964 ratio= 0.98 sgncorr=-0.003,-0.001,-0.001 fixsum=[1007, 1007, 1007] (q-2=1007) branch=ok/ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(2,5) k=1 N=  1007 TV(S_t^k)=0.0209 rand-baseline=0.0288 ratio= 0.72 fixsum=[1007] (q-2=1007) branch=ok incompatible=0
+random kappas                      q=  1009 (s,t)=(2,5) k=2 N=  1006 TV(S_t^k)=0.0865 rand-baseline=0.0766 ratio= 1.13 sgncorr=-0.002 fixsum=[1007, 1007] (q-2=1007) branch=ok/ok incompatible=0
+random kappas                      q=  1009 (s,t)=(2,5) k=3 N=  1005 TV(S_t^k)=0.1913 rand-baseline=0.1964 ratio= 0.97 sgncorr=-0.001,-0.001,-0.003 fixsum=[1007, 1007, 1007] (q-2=1007) branch=ok/ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,2) k=1 N=  3999 TV(S_t^k)=0.0001 rand-baseline=0.0061 ratio= 0.02 fixsum=[3999] (q-2=3999) branch=ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,2) k=2 N=  3998 TV(S_t^k)=0.0004 rand-baseline=0.0103 ratio= 0.04 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,2) k=3 N=  3997 TV(S_t^k)=0.0011 rand-baseline=0.0165 ratio= 0.07 sgncorr=-0.001,-0.000,-0.000 fixsum=[3999, 3999, 3999] (q-2=3999) branch=ok/ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,3) k=1 N=  3999 TV(S_t^k)=0.0003 rand-baseline=0.0090 ratio= 0.03 fixsum=[3999] (q-2=3999) branch=ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,3) k=2 N=  3998 TV(S_t^k)=0.0073 rand-baseline=0.0168 ratio= 0.44 sgncorr=+0.000 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,3) k=3 N=  3997 TV(S_t^k)=0.0159 rand-baseline=0.0298 ratio= 0.54 sgncorr=-0.000,-0.001,-0.000 fixsum=[3999, 3999, 3999] (q-2=3999) branch=ok/ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(2,3) k=1 N=  3999 TV(S_t^k)=0.0003 rand-baseline=0.0090 ratio= 0.03 fixsum=[3999] (q-2=3999) branch=ok incompatible=0
+random kappas                      q=  4001 (s,t)=(2,3) k=2 N=  3998 TV(S_t^k)=0.0081 rand-baseline=0.0168 ratio= 0.48 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(2,3) k=3 N=  3997 TV(S_t^k)=0.0129 rand-baseline=0.0298 ratio= 0.43 sgncorr=-0.001,+0.000,+0.000 fixsum=[3999, 3999, 3999] (q-2=3999) branch=ok/ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,4) k=1 N=  3999 TV(S_t^k)=0.0003 rand-baseline=0.0117 ratio= 0.03 fixsum=[3999] (q-2=3999) branch=ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,4) k=2 N=  3998 TV(S_t^k)=0.0188 rand-baseline=0.0275 ratio= 0.68 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,4) k=3 N=  3997 TV(S_t^k)=0.0589 rand-baseline=0.0610 ratio= 0.97 sgncorr=-0.000,-0.001,-0.000 fixsum=[3999, 3999, 3999] (q-2=3999) branch=ok/ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(3,4) k=1 N=  3999 TV(S_t^k)=0.0003 rand-baseline=0.0117 ratio= 0.03 fixsum=[3999] (q-2=3999) branch=ok incompatible=0
+random kappas                      q=  4001 (s,t)=(3,4) k=2 N=  3998 TV(S_t^k)=0.0198 rand-baseline=0.0275 ratio= 0.72 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(3,4) k=3 N=  3997 TV(S_t^k)=0.0578 rand-baseline=0.0610 ratio= 0.95 sgncorr=+0.000,-0.000,-0.000 fixsum=[3999, 3999, 3999] (q-2=3999) branch=ok/ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,5) k=1 N=  3999 TV(S_t^k)=0.0085 rand-baseline=0.0143 ratio= 0.59 fixsum=[3999] (q-2=3999) branch=ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,5) k=2 N=  3998 TV(S_t^k)=0.0366 rand-baseline=0.0387 ratio= 0.95 sgncorr=+0.000 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(1,5) k=3 N=  3997 TV(S_t^k)=0.0979 rand-baseline=0.0965 ratio= 1.01 sgncorr=-0.001,-0.000,-0.000 fixsum=[3999, 3999, 3999] (q-2=3999) branch=ok/ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(2,5) k=1 N=  3999 TV(S_t^k)=0.0086 rand-baseline=0.0143 ratio= 0.60 fixsum=[3999] (q-2=3999) branch=ok incompatible=0
+random kappas                      q=  4001 (s,t)=(2,5) k=2 N=  3998 TV(S_t^k)=0.0431 rand-baseline=0.0387 ratio= 1.12 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+random kappas                      q=  4001 (s,t)=(2,5) k=3 N=  3997 TV(S_t^k)=0.0930 rand-baseline=0.0965 ratio= 0.96 sgncorr=-0.000,-0.001,-0.000 fixsum=[3999, 3999, 3999] (q-2=3999) branch=ok/ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,2) k=1 N= 10005 TV(S_t^k)=0.0000 rand-baseline=0.0038 ratio= 0.01 fixsum=[10005] (q-2=10005) branch=ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,2) k=2 N= 10004 TV(S_t^k)=0.0001 rand-baseline=0.0067 ratio= 0.01 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,2) k=3 N= 10003 TV(S_t^k)=0.0029 rand-baseline=0.0101 ratio= 0.29 sgncorr=-0.000,-0.000,-0.000 fixsum=[10005, 10005, 10005] (q-2=10005) branch=ok/ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,3) k=1 N= 10005 TV(S_t^k)=0.0001 rand-baseline=0.0049 ratio= 0.02 fixsum=[10005] (q-2=10005) branch=ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,3) k=2 N= 10004 TV(S_t^k)=0.0022 rand-baseline=0.0105 ratio= 0.21 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,3) k=3 N= 10003 TV(S_t^k)=0.0125 rand-baseline=0.0193 ratio= 0.65 sgncorr=-0.000,-0.000,-0.000 fixsum=[10005, 10005, 10005] (q-2=10005) branch=ok/ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(2,3) k=1 N= 10005 TV(S_t^k)=0.0001 rand-baseline=0.0049 ratio= 0.02 fixsum=[10005] (q-2=10005) branch=ok incompatible=0
+random kappas                      q= 10007 (s,t)=(2,3) k=2 N= 10004 TV(S_t^k)=0.0054 rand-baseline=0.0105 ratio= 0.52 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(2,3) k=3 N= 10003 TV(S_t^k)=0.0100 rand-baseline=0.0193 ratio= 0.52 sgncorr=+0.000,-0.000,-0.000 fixsum=[10005, 10005, 10005] (q-2=10005) branch=ok/ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,4) k=1 N= 10005 TV(S_t^k)=0.0002 rand-baseline=0.0069 ratio= 0.03 fixsum=[10005] (q-2=10005) branch=ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,4) k=2 N= 10004 TV(S_t^k)=0.0117 rand-baseline=0.0174 ratio= 0.67 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,4) k=3 N= 10003 TV(S_t^k)=0.0346 rand-baseline=0.0379 ratio= 0.91 sgncorr=-0.000,-0.000,-0.000 fixsum=[10005, 10005, 10005] (q-2=10005) branch=ok/ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(3,4) k=1 N= 10005 TV(S_t^k)=0.0002 rand-baseline=0.0069 ratio= 0.03 fixsum=[10005] (q-2=10005) branch=ok incompatible=0
+random kappas                      q= 10007 (s,t)=(3,4) k=2 N= 10004 TV(S_t^k)=0.0169 rand-baseline=0.0174 ratio= 0.97 sgncorr=+0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(3,4) k=3 N= 10003 TV(S_t^k)=0.0357 rand-baseline=0.0379 ratio= 0.94 sgncorr=-0.000,-0.000,-0.000 fixsum=[10005, 10005, 10005] (q-2=10005) branch=ok/ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,5) k=1 N= 10005 TV(S_t^k)=0.0074 rand-baseline=0.0090 ratio= 0.82 fixsum=[10005] (q-2=10005) branch=ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,5) k=2 N= 10004 TV(S_t^k)=0.0211 rand-baseline=0.0244 ratio= 0.87 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(1,5) k=3 N= 10003 TV(S_t^k)=0.0611 rand-baseline=0.0612 ratio= 1.00 sgncorr=-0.000,-0.000,-0.000 fixsum=[10005, 10005, 10005] (q-2=10005) branch=ok/ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(2,5) k=1 N= 10005 TV(S_t^k)=0.0030 rand-baseline=0.0090 ratio= 0.34 fixsum=[10005] (q-2=10005) branch=ok incompatible=0
+random kappas                      q= 10007 (s,t)=(2,5) k=2 N= 10004 TV(S_t^k)=0.0229 rand-baseline=0.0244 ratio= 0.94 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+random kappas                      q= 10007 (s,t)=(2,5) k=3 N= 10003 TV(S_t^k)=0.0577 rand-baseline=0.0612 ratio= 0.94 sgncorr=-0.000,-0.000,-0.000 fixsum=[10005, 10005, 10005] (q-2=10005) branch=ok/ok/ok incompatible=0
+random kappas                      q= 30011 (s,t)=(1,2) k=1 N= 30009 TV(S_t^k)=0.0000 rand-baseline=0.0020 ratio= 0.01 fixsum=[30009] (q-2=30009) branch=ok incompatible=0
+random kappas                      q= 30011 (s,t)=(1,2) k=2 N= 30008 TV(S_t^k)=0.0000 rand-baseline=0.0034 ratio= 0.01 sgncorr=-0.000 fixsum=[30009, 30009] (q-2=30009) branch=ok/ok incompatible=0
+random kappas                      q= 30011 (s,t)=(1,3) k=1 N= 30009 TV(S_t^k)=0.0000 rand-baseline=0.0029 ratio= 0.01 fixsum=[30009] (q-2=30009) branch=ok incompatible=0
+random kappas                      q= 30011 (s,t)=(1,3) k=2 N= 30008 TV(S_t^k)=0.0005 rand-baseline=0.0062 ratio= 0.07 sgncorr=+0.000 fixsum=[30009, 30009] (q-2=30009) branch=ok/ok incompatible=0
+random kappas                      q= 30011 (s,t)=(2,3) k=1 N= 30009 TV(S_t^k)=0.0000 rand-baseline=0.0029 ratio= 0.01 fixsum=[30009] (q-2=30009) branch=ok incompatible=0
+random kappas                      q= 30011 (s,t)=(2,3) k=2 N= 30008 TV(S_t^k)=0.0050 rand-baseline=0.0062 ratio= 0.80 sgncorr=-0.000 fixsum=[30009, 30009] (q-2=30009) branch=ok/ok incompatible=0
+random kappas                      q= 30011 (s,t)=(1,4) k=1 N= 30009 TV(S_t^k)=0.0001 rand-baseline=0.0040 ratio= 0.01 fixsum=[30009] (q-2=30009) branch=ok incompatible=0
+random kappas                      q= 30011 (s,t)=(1,4) k=2 N= 30008 TV(S_t^k)=0.0066 rand-baseline=0.0102 ratio= 0.65 sgncorr=+0.000 fixsum=[30009, 30009] (q-2=30009) branch=ok/ok incompatible=0
+random kappas                      q= 30011 (s,t)=(3,4) k=1 N= 30009 TV(S_t^k)=0.0001 rand-baseline=0.0040 ratio= 0.01 fixsum=[30009] (q-2=30009) branch=ok incompatible=0
+random kappas                      q= 30011 (s,t)=(3,4) k=2 N= 30008 TV(S_t^k)=0.0080 rand-baseline=0.0102 ratio= 0.79 sgncorr=-0.000 fixsum=[30009, 30009] (q-2=30009) branch=ok/ok incompatible=0
+random kappas                      q= 30011 (s,t)=(1,5) k=1 N= 30009 TV(S_t^k)=0.0034 rand-baseline=0.0054 ratio= 0.62 fixsum=[30009] (q-2=30009) branch=ok incompatible=0
+random kappas                      q= 30011 (s,t)=(1,5) k=2 N= 30008 TV(S_t^k)=0.0093 rand-baseline=0.0143 ratio= 0.65 sgncorr=-0.000 fixsum=[30009, 30009] (q-2=30009) branch=ok/ok incompatible=0
+random kappas                      q= 30011 (s,t)=(2,5) k=1 N= 30009 TV(S_t^k)=0.0033 rand-baseline=0.0054 ratio= 0.61 fixsum=[30009] (q-2=30009) branch=ok incompatible=0
+random kappas                      q= 30011 (s,t)=(2,5) k=2 N= 30008 TV(S_t^k)=0.0110 rand-baseline=0.0143 ratio= 0.77 sgncorr=+0.000 fixsum=[30009, 30009] (q-2=30009) branch=ok/ok incompatible=0
+# Part 2: primes, structured pairs (kappa = +-1; ratio of order 3; s = 2 with kappa non-square)
+kappa = +1, -1                     q=  4001 (s,t)=(1,3) k=2 N=  3998 TV(S_t^k)=0.0034 rand-baseline=0.0168 ratio= 0.20 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+kappa = g, g^3 (non-squares)       q=  4001 (s,t)=(1,3) k=2 N=  3998 TV(S_t^k)=0.0051 rand-baseline=0.0168 ratio= 0.30 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+kappa = +1, -1                     q=  4001 (s,t)=(2,3) k=2 N=  3998 TV(S_t^k)=0.0034 rand-baseline=0.0168 ratio= 0.20 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+kappa = g, g^3 (non-squares)       q=  4001 (s,t)=(2,3) k=2 N=  3998 TV(S_t^k)=0.0051 rand-baseline=0.0168 ratio= 0.30 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+kappa = +1, -1                     q=  4001 (s,t)=(1,5) k=2 N=  3998 TV(S_t^k)=0.0327 rand-baseline=0.0387 ratio= 0.85 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+kappa = g, g^3 (non-squares)       q=  4001 (s,t)=(1,5) k=2 N=  3998 TV(S_t^k)=0.0317 rand-baseline=0.0387 ratio= 0.82 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+kappa = +1, -1                     q=  4001 (s,t)=(2,5) k=2 N=  3998 TV(S_t^k)=0.0386 rand-baseline=0.0387 ratio= 1.00 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+kappa = g, g^3 (non-squares)       q=  4001 (s,t)=(2,5) k=2 N=  3998 TV(S_t^k)=0.0331 rand-baseline=0.0387 ratio= 0.86 sgncorr=-0.001 fixsum=[3999, 3999] (q-2=3999) branch=ok/ok incompatible=0
+kappa = +1, -1                     q= 10007 (s,t)=(1,3) k=2 N= 10004 TV(S_t^k)=0.0019 rand-baseline=0.0105 ratio= 0.18 sgncorr=+0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+kappa = g, g^3 (non-squares)       q= 10007 (s,t)=(1,3) k=2 N= 10004 TV(S_t^k)=0.0038 rand-baseline=0.0105 ratio= 0.36 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+kappa = +1, -1                     q= 10007 (s,t)=(2,3) k=2 N= 10004 TV(S_t^k)=0.0019 rand-baseline=0.0105 ratio= 0.18 sgncorr=+0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+kappa = g, g^3 (non-squares)       q= 10007 (s,t)=(2,3) k=2 N= 10004 TV(S_t^k)=0.0038 rand-baseline=0.0105 ratio= 0.36 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+kappa = +1, -1                     q= 10007 (s,t)=(1,5) k=2 N= 10004 TV(S_t^k)=0.0248 rand-baseline=0.0244 ratio= 1.02 sgncorr=+0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+kappa = g, g^3 (non-squares)       q= 10007 (s,t)=(1,5) k=2 N= 10004 TV(S_t^k)=0.0233 rand-baseline=0.0244 ratio= 0.96 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+kappa = +1, -1                     q= 10007 (s,t)=(2,5) k=2 N= 10004 TV(S_t^k)=0.0186 rand-baseline=0.0244 ratio= 0.76 sgncorr=+0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+kappa = g, g^3 (non-squares)       q= 10007 (s,t)=(2,5) k=2 N= 10004 TV(S_t^k)=0.0214 rand-baseline=0.0244 ratio= 0.88 sgncorr=-0.000 fixsum=[10005, 10005] (q-2=10005) branch=ok/ok incompatible=0
+# Part 3: characteristic 3 (q = 3^r). (1,3): p | t, Lemma M1 hypothesis fails
+(1,3) single curve r=2             q=     9 (s,t)=(1,3) k=1 N=     8 TV(S_t^k)=0.0417 rand-baseline=0.2208 ratio= 0.19 fixsum=[7] (q-2=7) branch=ok incompatible=0
+(1,3) two-graph +-1 r=2            q=     9 (s,t)=(1,3) k=2 N=     8 TV(S_t^k)=0.5278 rand-baseline=0.4227 ratio= 1.25 sgncorr=+1.000 fixsum=[7, 7] (q-2=7) branch=ok/ok incompatible=0 TV(alt)=0.0556
+(1,3) random pair r=2              q=     9 (s,t)=(1,3) k=2 N=     8 TV(S_t^k)=0.5000 rand-baseline=0.4227 ratio= 1.18 sgncorr=-1.000 fixsum=[7, 7] (q-2=7) branch=ok/ok incompatible=0 TV(alt)=0.0833
+(1,3) single curve r=3             q=    27 (s,t)=(1,3) k=1 N=    26 TV(S_t^k)=0.0128 rand-baseline=0.1013 ratio= 0.13 fixsum=[25] (q-2=25) branch=ok incompatible=0
+(1,3) two-graph +-1 r=3            q=    27 (s,t)=(1,3) k=2 N=    26 TV(S_t^k)=0.5000 rand-baseline=0.2019 ratio= 2.48 sgncorr=-1.000 fixsum=[25, 25] (q-2=25) branch=ok/ok incompatible=0 TV(alt)=0.0256
+(1,3) random pair r=3              q=    27 (s,t)=(1,3) k=2 N=    26 TV(S_t^k)=0.5000 rand-baseline=0.2019 ratio= 2.48 sgncorr=-1.000 fixsum=[25, 25] (q-2=25) branch=ok/ok incompatible=0 TV(alt)=0.0256
+(1,3) single curve r=4             q=    81 (s,t)=(1,3) k=1 N=    80 TV(S_t^k)=0.0042 rand-baseline=0.0551 ratio= 0.08 fixsum=[79] (q-2=79) branch=ok incompatible=0
+(1,3) two-graph +-1 r=4            q=    81 (s,t)=(1,3) k=2 N=    80 TV(S_t^k)=0.5000 rand-baseline=0.1122 ratio= 4.46 sgncorr=+1.000 fixsum=[79, 79] (q-2=79) branch=ok/ok incompatible=0 TV(alt)=0.0056
+(1,3) random pair r=4              q=    81 (s,t)=(1,3) k=2 N=    80 TV(S_t^k)=0.5000 rand-baseline=0.1122 ratio= 4.46 sgncorr=-1.000 fixsum=[79, 79] (q-2=79) branch=ok/ok incompatible=0 TV(alt)=0.0083
+(1,3) single curve r=5             q=   243 (s,t)=(1,3) k=1 N=   242 TV(S_t^k)=0.0014 rand-baseline=0.0327 ratio= 0.04 fixsum=[241] (q-2=241) branch=ok incompatible=0
+(1,3) two-graph +-1 r=5            q=   243 (s,t)=(1,3) k=2 N=   242 TV(S_t^k)=0.5000 rand-baseline=0.0699 ratio= 7.16 sgncorr=-1.000 fixsum=[241, 241] (q-2=241) branch=ok/ok incompatible=0 TV(alt)=0.0028
+(1,3) random pair r=5              q=   243 (s,t)=(1,3) k=2 N=   242 TV(S_t^k)=0.5000 rand-baseline=0.0699 ratio= 7.16 sgncorr=-1.000 fixsum=[241, 241] (q-2=241) branch=ok/ok incompatible=0 TV(alt)=0.0028
+(1,3) single curve r=6             q=   729 (s,t)=(1,3) k=1 N=   728 TV(S_t^k)=0.0005 rand-baseline=0.0177 ratio= 0.03 fixsum=[727] (q-2=727) branch=ok incompatible=0
+(1,3) two-graph +-1 r=6            q=   729 (s,t)=(1,3) k=2 N=   728 TV(S_t^k)=0.5000 rand-baseline=0.0403 ratio=12.40 sgncorr=+1.000 fixsum=[727, 727] (q-2=727) branch=ok/ok incompatible=0 TV(alt)=0.0006
+(1,3) random pair r=6              q=   729 (s,t)=(1,3) k=2 N=   728 TV(S_t^k)=0.5000 rand-baseline=0.0403 ratio=12.40 sgncorr=-1.000 fixsum=[727, 727] (q-2=727) branch=ok/ok incompatible=0 TV(alt)=0.0009
+(1,3) single curve r=7             q=  2187 (s,t)=(1,3) k=1 N=  2186 TV(S_t^k)=0.0002 rand-baseline=0.0140 ratio= 0.01 fixsum=[2185] (q-2=2185) branch=ok incompatible=0
+(1,3) two-graph +-1 r=7            q=  2187 (s,t)=(1,3) k=2 N=  2186 TV(S_t^k)=0.5000 rand-baseline=0.0244 ratio=20.47 sgncorr=-1.000 fixsum=[2185, 2185] (q-2=2185) branch=ok/ok incompatible=0 TV(alt)=0.0003
+(1,3) random pair r=7              q=  2187 (s,t)=(1,3) k=2 N=  2186 TV(S_t^k)=0.5000 rand-baseline=0.0244 ratio=20.47 sgncorr=-1.000 fixsum=[2185, 2185] (q-2=2185) branch=ok/ok incompatible=0 TV(alt)=0.0003
+(1,3) single curve r=8             q=  6561 (s,t)=(1,3) k=1 N=  6560 TV(S_t^k)=0.0001 rand-baseline=0.0065 ratio= 0.01 fixsum=[6559] (q-2=6559) branch=ok incompatible=0
+(1,3) two-graph +-1 r=8            q=  6561 (s,t)=(1,3) k=2 N=  6560 TV(S_t^k)=0.5000 rand-baseline=0.0126 ratio=39.80 sgncorr=+1.000 fixsum=[6559, 6559] (q-2=6559) branch=ok/ok incompatible=0 TV(alt)=0.0001
+(1,3) random pair r=8              q=  6561 (s,t)=(1,3) k=2 N=  6560 TV(S_t^k)=0.5000 rand-baseline=0.0126 ratio=39.80 sgncorr=+1.000 fixsum=[6559, 6559] (q-2=6559) branch=ok/ok incompatible=0 TV(alt)=0.0001
+# Part 4: characteristic 3, widths with 3 not dividing s t (t-s): Lemmas M1, M2 should hold
+(1,2) +-1 r=3                      q=    27 (s,t)=(1,2) k=2 N=    24 TV(S_t^k)=0.0000 rand-baseline=0.1472 ratio= 0.00 sgncorr=+0.000 fixsum=[25, 25] (q-2=25) branch=ok/ok incompatible=0
+(1,5) +-1 r=3                      q=    27 (s,t)=(1,5) k=2 N=    24 TV(S_t^k)=0.7472 rand-baseline=0.4856 ratio= 1.54 sgncorr=+0.000 fixsum=[25, 25] (q-2=25) branch=ok/ok incompatible=0
+(2,5) +-1 r=3                      q=    27 (s,t)=(2,5) k=2 N=    26 TV(S_t^k)=0.8750 rand-baseline=0.4626 ratio= 1.89 sgncorr=+1.000 fixsum=[25, 25] (q-2=25) branch=MISMATCH Z=[] W=-1/MISMATCH Z=[] W=-1 incompatible=0
+(1,4) +-1 r=3 [3 | t-s]            q=    27 (s,t)=(1,4) k=2 N=    26 TV(S_t^k)=0.5833 rand-baseline=0.3327 ratio= 1.75 sgncorr=-1.000 fixsum=[25, 25] (q-2=25) branch=MISMATCH Z=[] W=-1/MISMATCH Z=[] W=-1 incompatible=0
+(1,4) single r=3 [3 | t-s]         q=    27 (s,t)=(1,4) k=1 N=    26 TV(S_t^k)=0.0321 rand-baseline=0.1330 ratio= 0.24 fixsum=[25] (q-2=25) branch=MISMATCH Z=[] W=-1 incompatible=0
+(1,2) +-1 r=5                      q=   243 (s,t)=(1,2) k=2 N=   240 TV(S_t^k)=0.0000 rand-baseline=0.0449 ratio= 0.00 sgncorr=+0.000 fixsum=[241, 241] (q-2=241) branch=ok/ok incompatible=0
+(1,5) +-1 r=5                      q=   243 (s,t)=(1,5) k=2 N=   240 TV(S_t^k)=0.2836 rand-baseline=0.1537 ratio= 1.84 sgncorr=+0.000 fixsum=[241, 241] (q-2=241) branch=ok/ok incompatible=0
+(2,5) +-1 r=5                      q=   243 (s,t)=(2,5) k=2 N=   242 TV(S_t^k)=0.7569 rand-baseline=0.1549 ratio= 4.89 sgncorr=+1.000 fixsum=[241, 241] (q-2=241) branch=MISMATCH Z=[] W=-1/MISMATCH Z=[] W=-1 incompatible=0
+(1,4) +-1 r=5 [3 | t-s]            q=   243 (s,t)=(1,4) k=2 N=   242 TV(S_t^k)=0.5000 rand-baseline=0.1102 ratio= 4.54 sgncorr=-1.000 fixsum=[241, 241] (q-2=241) branch=MISMATCH Z=[] W=-1/MISMATCH Z=[] W=-1 incompatible=0
+(1,4) single r=5 [3 | t-s]         q=   243 (s,t)=(1,4) k=1 N=   242 TV(S_t^k)=0.0034 rand-baseline=0.0492 ratio= 0.07 fixsum=[241] (q-2=241) branch=MISMATCH Z=[] W=-1 incompatible=0
+(1,2) +-1 r=7                      q=  2187 (s,t)=(1,2) k=2 N=  2184 TV(S_t^k)=0.0000 rand-baseline=0.0162 ratio= 0.00 sgncorr=+0.000 fixsum=[2185, 2185] (q-2=2185) branch=ok/ok incompatible=0
+(1,5) +-1 r=7                      q=  2187 (s,t)=(1,5) k=2 N=  2184 TV(S_t^k)=0.1218 rand-baseline=0.0526 ratio= 2.31 sgncorr=+0.000 fixsum=[2185, 2185] (q-2=2185) branch=ok/ok incompatible=0
+(2,5) +-1 r=7                      q=  2187 (s,t)=(2,5) k=2 N=  2186 TV(S_t^k)=0.7500 rand-baseline=0.0530 ratio=14.15 sgncorr=+1.000 fixsum=[2185, 2185] (q-2=2185) branch=MISMATCH Z=[] W=-1/MISMATCH Z=[] W=-1 incompatible=0
+(1,4) +-1 r=7 [3 | t-s]            q=  2187 (s,t)=(1,4) k=2 N=  2186 TV(S_t^k)=0.5000 rand-baseline=0.0382 ratio=13.10 sgncorr=-1.000 fixsum=[2185, 2185] (q-2=2185) branch=MISMATCH Z=[] W=-1/MISMATCH Z=[] W=-1 incompatible=0
+(1,4) single r=7 [3 | t-s]         q=  2187 (s,t)=(1,4) k=1 N=  2186 TV(S_t^k)=0.0004 rand-baseline=0.0169 ratio= 0.02 fixsum=[2185] (q-2=2185) branch=MISMATCH Z=[] W=-1 incompatible=0
+(1,2) +-1 r=8                      q=  6561 (s,t)=(1,2) k=2 N=  6558 TV(S_t^k)=0.0002 rand-baseline=0.0080 ratio= 0.03 sgncorr=-0.000 fixsum=[6559, 6559] (q-2=6559) branch=ok/ok incompatible=0
+(1,5) +-1 r=8                      q=  6561 (s,t)=(1,5) k=2 N=  6558 TV(S_t^k)=0.0679 rand-baseline=0.0300 ratio= 2.26 sgncorr=-0.000 fixsum=[6559, 6559] (q-2=6559) branch=ok/ok incompatible=0
+(2,5) +-1 r=8                      q=  6561 (s,t)=(2,5) k=2 N=  6560 TV(S_t^k)=0.7500 rand-baseline=0.0300 ratio=24.97 sgncorr=+1.000 fixsum=[6559, 6559] (q-2=6559) branch=MISMATCH Z=[] W=-1/MISMATCH Z=[] W=-1 incompatible=0
+(1,4) +-1 r=8 [3 | t-s]            q=  6561 (s,t)=(1,4) k=2 N=  6560 TV(S_t^k)=0.5000 rand-baseline=0.0215 ratio=23.24 sgncorr=+1.000 fixsum=[6559, 6559] (q-2=6559) branch=MISMATCH Z=[] W=-1/MISMATCH Z=[] W=-1 incompatible=0
+(1,4) single r=8 [3 | t-s]         q=  6561 (s,t)=(1,4) k=1 N=  6560 TV(S_t^k)=0.0001 rand-baseline=0.0088 ratio= 0.01 fixsum=[6559] (q-2=6559) branch=MISMATCH Z=[] W=-1 incompatible=0
+# Part 5: characteristic 5, (1,5) (p | t) and (1,3), (2,3) (p does not divide s t (t-s))
+(1,5) +-1 r=2 [5 | t]              q=    25 (s,t)=(1,5) k=2 N=    24 TV(S_t^k)=0.8785 rand-baseline=0.4856 ratio= 1.81 sgncorr=+1.000 fixsum=[23, 23] (q-2=23) branch=ok/ok incompatible=0
+(1,5) single r=2 [5 | t]           q=    25 (s,t)=(1,5) k=1 N=    24 TV(S_t^k)=0.4167 rand-baseline=0.1733 ratio= 2.40 fixsum=[23] (q-2=23) branch=ok incompatible=0
+(1,3) +-1 r=2                      q=    25 (s,t)=(1,3) k=2 N=    22 TV(S_t^k)=0.0682 rand-baseline=0.2227 ratio= 0.31 sgncorr=-0.091 fixsum=[23, 23] (q-2=23) branch=ok/ok incompatible=0
+(1,5) +-1 r=3 [5 | t]              q=   125 (s,t)=(1,5) k=2 N=   124 TV(S_t^k)=0.8854 rand-baseline=0.2174 ratio= 4.07 sgncorr=+1.000 fixsum=[123, 123] (q-2=123) branch=ok/ok incompatible=0
+(1,5) single r=3 [5 | t]           q=   125 (s,t)=(1,5) k=1 N=   124 TV(S_t^k)=0.4167 rand-baseline=0.0873 ratio= 4.77 fixsum=[123] (q-2=123) branch=ok incompatible=0
+(1,3) +-1 r=3                      q=   125 (s,t)=(1,3) k=2 N=   122 TV(S_t^k)=0.0829 rand-baseline=0.0945 ratio= 0.88 sgncorr=-0.016 fixsum=[123, 123] (q-2=123) branch=ok/ok incompatible=0
+(1,5) +-1 r=4 [5 | t]              q=   625 (s,t)=(1,5) k=2 N=   624 TV(S_t^k)=0.8785 rand-baseline=0.0948 ratio= 9.27 sgncorr=+1.000 fixsum=[623, 623] (q-2=623) branch=ok/ok incompatible=0
+(1,5) single r=4 [5 | t]           q=   625 (s,t)=(1,5) k=1 N=   624 TV(S_t^k)=0.4167 rand-baseline=0.0319 ratio=13.07 fixsum=[623] (q-2=623) branch=ok incompatible=0
+(1,3) +-1 r=4                      q=   625 (s,t)=(1,3) k=2 N=   622 TV(S_t^k)=0.0431 rand-baseline=0.0417 ratio= 1.03 sgncorr=-0.003 fixsum=[623, 623] (q-2=623) branch=ok/ok incompatible=0
+(1,5) +-1 r=5 [5 | t]              q=  3125 (s,t)=(1,5) k=2 N=  3124 TV(S_t^k)=0.8854 rand-baseline=0.0431 ratio=20.52 sgncorr=+1.000 fixsum=[3123, 3123] (q-2=3123) branch=ok/ok incompatible=0
+(1,5) single r=5 [5 | t]           q=  3125 (s,t)=(1,5) k=1 N=  3124 TV(S_t^k)=0.4167 rand-baseline=0.0165 ratio=25.24 fixsum=[3123] (q-2=3123) branch=ok incompatible=0
+(1,3) +-1 r=5                      q=  3125 (s,t)=(1,3) k=2 N=  3122 TV(S_t^k)=0.0105 rand-baseline=0.0202 ratio= 0.52 sgncorr=-0.001 fixsum=[3123, 3123] (q-2=3123) branch=ok/ok incompatible=0

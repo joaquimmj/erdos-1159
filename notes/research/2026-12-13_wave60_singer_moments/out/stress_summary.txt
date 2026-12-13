@@ -1,0 +1,14 @@
+pairs 226 primes 84 p range 2207 99721 lam range 0.525..5.961 full-J3 pairs 12
+range | pairs | J3 max|dev|/main (max) | J3 norm (mean, max) | J3 rms/sqrt(main) (min,max) | J4 max|dev|/main (max) | max|z3|,max|z4| | min maxL | min(maxL-k*) | max(maxL-k*)
+  1000- 10000 |  25 | 0.2048 | 1.11, 1.55 | 0.9891, 1.0008 | 0.5482 | 1.57, 3.40 | 5 | -2 | 5
+ 10000- 30000 |  57 | 0.0781 | 1.04, 1.31 | 0.9976, 1.0016 | 0.1855 | 3.71, 5.46 | 5 | -2 | 2
+ 30000-101000 | 144 | 0.0616 | 1.02, 1.32 | 0.9977, 1.0013 | 0.1211 | 2.00, 3.21 | 5 | -2 | 3
+lambda band | pairs | J3rel max | J3norm max | min maxL | median maxL
+0.5-1.0 | 59 | 0.2048 | 1.22 | 5 | 6.0
+1.0-2.0 | 59 | 0.1043 | 1.55 | 6 | 8.0
+2.0-4.0 | 62 | 0.0334 | 1.29 | 8 | 11.0
+4.0-6.0 | 46 | 0.0274 | 1.31 | 10 | 14.0
+fit log(J3 max|dev|/main) = 1.79 -0.503 log p -1.016 log lam
+fit log(J4 max|dev|/main) = 2.34 -0.488 log p -1.121 log lam
+worst J3norm pair p=7639 m=5817 lam=1.313 norm=1.554 rel=0.0726
+worst |z4| pair p=23431 m=39553 lam=0.592 z3=3.71 z4=5.46 z5=5.70 maxL=7 k*=6

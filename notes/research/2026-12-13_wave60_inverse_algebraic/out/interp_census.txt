@@ -1,0 +1,69 @@
+W19_sets_q9.json[0]                q=9    C=4 min=1 |S|=18   D0=5   gen=5   defect=[(5, 1)] conic=8 cubic=12 | random: D0=5 conic=10 cubic=13
+W19_sets_q9.json[1]                q=9    C=4 min=1 |S|=18   D0=5   gen=5   defect=[(5, 1)] conic=8 cubic=12 | random: D0=5 conic=10 cubic=13
+W19_sets_q9.json[2]                q=9    C=4 min=1 |S|=18   D0=5   gen=5   defect=[] conic=8 cubic=11 | random: D0=5 conic=9 cubic=13
+W19_sets_q9.json[3]                q=9    C=4 min=1 |S|=18   D0=5   gen=5   defect=[(5, 1)] conic=8 cubic=12 | random: D0=5 conic=9 cubic=13
+W19_sets_q9.json[4]                q=9    C=4 min=1 |S|=28   D0=6   gen=7   defect=[(6, 2)] conic=10 cubic=15 | random: D0=7 conic=12 cubic=17
+W19_sets_q9.json[5]                q=9    C=4 min=1 |S|=18   D0=5   gen=5   defect=[(5, 1)] conic=8 cubic=12 | random: D0=5 conic=11 cubic=15
+W19_sets_q27.json[0]               q=27   C=4 min=1 |S|=54   D0=6   gen=9   defect=[(6, 1)] conic=12 cubic=28 | random: D0=9 conic=12 cubic=17
+S2G(two cubics)                    q=9    C=5 min=0 |S|=18   D0=5   gen=5   defect=[(5, 1)] conic=9 cubic=13 | random: D0=5 conic=9 cubic=12
+S2G(two cubics)                    q=27   C=4 min=1 |S|=54   D0=6   gen=9   defect=[(6, 1)] conic=12 cubic=28 | random: D0=9 conic=12 cubic=16
+p101_K7.txt                        q=101  C=7 min=1 |S|=327  D0=22  gen=25  defect=[(22, 1)] conic=18 cubic=20 | random: D0=25 conic=18 cubic=24
+p103_K7.txt                        q=103  C=7 min=1 |S|=315  D0=23  gen=24  defect=[(23, 3)] conic=15 cubic=19 | random: D0=24 conic=17 cubic=23
+p41_K5.txt                         q=41   C=5 min=1 |S|=99   D0=12  gen=13  defect=[(12, 1)] conic=13 cubic=18 | random: D0=13 conic=14 cubic=19
+p59_K7.txt                         q=59   C=7 min=1 |S|=195  D0=18  gen=19  defect=[(18, 1)] conic=20 cubic=22 | random: D0=19 conic=19 cubic=21
+p71_K7.txt                         q=71   C=7 min=1 |S|=189  D0=17  gen=18  defect=[(17, 10)] conic=15 cubic=20 | random: D0=18 conic=16 cubic=22
+p73_K7.txt                         q=73   C=7 min=1 |S|=252  D0=18  gen=21  defect=[(18, 2)] conic=16 cubic=23 | random: D0=21 conic=17 cubic=21
+p83_K7.txt                         q=83   C=7 min=1 |S|=304  D0=24  gen=24  defect=[] conic=17 cubic=21 | random: D0=24 conic=20 cubic=25
+p89_K7.txt                         q=89   C=7 min=1 |S|=285  D0=20  gen=23  defect=[(20, 1)] conic=16 cubic=22 | random: D0=23 conic=19 cubic=22
+p97_K7.txt                         q=97   C=7 min=1 |S|=237  D0=17  gen=21  defect=[(17, 3)] conic=14 cubic=19 | random: D0=21 conic=15 cubic=19
+p103_C8_f0.25_r0_fb.txt            q=103  C=8 min=1 |S|=389  D0=27  gen=27  defect=[] conic=17 cubic=24 | random: D0=27 conic=18 cubic=25
+p103_C8_f0.5_r0_fb.txt             q=103  C=8 min=1 |S|=395  D0=27  gen=27  defect=[] conic=17 cubic=23 | random: D0=27 conic=20 cubic=22
+p103_C8_f1_r0.txt                  q=103  C=8 min=1 |S|=392  D0=27  gen=27  defect=[] conic=18 cubic=22 | random: D0=27 conic=21 cubic=27
+p103_C8_f1_r1.txt                  q=103  C=8 min=1 |S|=396  D0=27  gen=27  defect=[] conic=16 cubic=21 | random: D0=27 conic=22 cubic=25
+p59_C7_f0.25_r0_fb.txt             q=59   C=7 min=1 |S|=211  D0=20  gen=20  defect=[] conic=16 cubic=21 | random: D0=20 conic=19 cubic=24
+p59_C7_f0.5_r0_fb.txt              q=59   C=7 min=1 |S|=205  D0=19  gen=19  defect=[] conic=17 cubic=20 | random: D0=19 conic=18 cubic=23
+p59_C7_f1_r0.txt                   q=59   C=7 min=1 |S|=208  D0=19  gen=19  defect=[] conic=15 cubic=21 | random: D0=19 conic=20 cubic=23
+p59_C7_f1_r1.txt                   q=59   C=7 min=1 |S|=205  D0=19  gen=19  defect=[] conic=15 cubic=19 | random: D0=19 conic=17 cubic=23
+p71_C7_f0.25_r0_fb.txt             q=71   C=7 min=1 |S|=251  D0=21  gen=21  defect=[] conic=15 cubic=21 | random: D0=21 conic=21 cubic=23
+p71_C7_f0.5_r0_fb.txt              q=71   C=7 min=1 |S|=246  D0=21  gen=21  defect=[] conic=16 cubic=23 | random: D0=21 conic=20 cubic=23
+p71_C7_f1_r0.txt                   q=71   C=7 min=1 |S|=249  D0=21  gen=21  defect=[] conic=18 cubic=22 | random: D0=21 conic=19 cubic=24
+p71_C7_f1_r1.txt                   q=71   C=7 min=1 |S|=248  D0=21  gen=21  defect=[] conic=16 cubic=22 | random: D0=21 conic=20 cubic=26
+p71_C7_f1_r2.txt                   q=71   C=7 min=1 |S|=250  D0=21  gen=21  defect=[] conic=16 cubic=22 | random: D0=21 conic=19 cubic=27
+p73_C7_f0.25_r0_fb.txt             q=73   C=7 min=1 |S|=251  D0=21  gen=21  defect=[] conic=17 cubic=20 | random: D0=21 conic=19 cubic=26
+p73_C7_f0.25_r1_fb.txt             q=73   C=7 min=1 |S|=254  D0=22  gen=22  defect=[] conic=16 cubic=21 | random: D0=22 conic=21 cubic=25
+p73_C7_f1_r0.txt                   q=73   C=7 min=1 |S|=254  D0=22  gen=22  defect=[] conic=15 cubic=20 | random: D0=22 conic=19 cubic=24
+p73_C7_f1_r2.txt                   q=73   C=7 min=1 |S|=252  D0=21  gen=21  defect=[] conic=17 cubic=21 | random: D0=21 conic=20 cubic=22
+p73_C7_f1_r3.txt                   q=73   C=7 min=1 |S|=253  D0=22  gen=22  defect=[] conic=15 cubic=22 | random: D0=22 conic=19 cubic=23
+p47_K6_gl2_12_0.txt                q=47   C=6 min=1 |S|=139  D0=15  gen=16  defect=[(15, 2)] conic=15 cubic=18 | random: D0=16 conic=18 cubic=23
+p47_K6_gl2_6_1.txt                 q=47   C=6 min=1 |S|=151  D0=16  gen=16  defect=[(16, 4)] conic=24 cubic=19 | random: D0=16 conic=20 cubic=23
+p47_K6_gl2_8_0.txt                 q=47   C=6 min=1 |S|=149  D0=16  gen=16  defect=[] conic=17 cubic=21 | random: D0=16 conic=19 cubic=23
+p47_K6_octa.txt                    q=47   C=6 min=1 |S|=129  D0=15  gen=15  defect=[(15, 3)] conic=14 cubic=20 | random: D0=15 conic=17 cubic=23
+p47_K6_singer_37_1.txt             q=47   C=6 min=1 |S|=148  D0=15  gen=16  defect=[(15, 3)] conic=13 cubic=20 | random: D0=16 conic=17 cubic=27
+p53_K6_gl2_24_0.txt                q=53   C=6 min=1 |S|=151  D0=16  gen=16  defect=[(16, 5)] conic=14 cubic=19 | random: D0=16 conic=17 cubic=21
+p53_K6_mm_4.txt                    q=53   C=6 min=1 |S|=211  D0=17  gen=20  defect=[(17, 6)] conic=16 cubic=22 | random: D0=20 conic=21 cubic=25
+p53_K6_singer_7_1.txt              q=53   C=6 min=1 |S|=154  D0=17  gen=17  defect=[] conic=15 cubic=18 | random: D0=17 conic=19 cubic=22
+p59_K6_gl2_12_0.txt                q=59   C=6 min=1 |S|=175  D0=17  gen=18  defect=[(17, 2)] conic=16 cubic=20 | random: D0=18 conic=17 cubic=24
+p61_K6_singer_13_1.txt             q=61   C=6 min=1 |S|=195  D0=18  gen=19  defect=[(18, 1)] conic=15 cubic=20 | random: D0=19 conic=17 cubic=20
+q29_K5_F21_seed1.txt               q=29   C=5 min=1 |S|=66   D0=9   gen=11  defect=[(9, 1)] conic=12 cubic=17 | random: D0=11 conic=15 cubic=20
+q29_K5_F21_seed2.txt               q=29   C=5 min=1 |S|=66   D0=9   gen=11  defect=[(9, 1)] conic=12 cubic=23 | random: D0=11 conic=13 cubic=18
+q29_K5_F21_seed3.txt               q=29   C=5 min=1 |S|=66   D0=9   gen=11  defect=[(9, 1)] conic=12 cubic=23 | random: D0=11 conic=15 cubic=18
+q29_K5_F21_seed4.txt               q=29   C=5 min=1 |S|=66   D0=9   gen=11  defect=[(9, 1)] conic=12 cubic=23 | random: D0=11 conic=16 cubic=22
+q29_K5_F21_seed5.txt               q=29   C=5 min=1 |S|=66   D0=9   gen=11  defect=[(9, 1)] conic=12 cubic=17 | random: D0=11 conic=14 cubic=20
+q29_K6_F21_seed1.txt               q=29   C=6 min=1 |S|=87   D0=12  gen=12  defect=[] conic=13 cubic=21 | random: D0=12 conic=17 cubic=22
+q29_K6_F21_seed2.txt               q=29   C=6 min=1 |S|=108  D0=14  gen=14  defect=[] conic=15 cubic=22 | random: D0=14 conic=18 cubic=25
+q29_K6_F21_seed3.txt               q=29   C=6 min=1 |S|=87   D0=12  gen=12  defect=[] conic=12 cubic=19 | random: D0=12 conic=17 cubic=23
+q29_K6_F21_seed4.txt               q=29   C=6 min=1 |S|=87   D0=12  gen=12  defect=[] conic=12 cubic=18 | random: D0=12 conic=17 cubic=21
+q29_K6_F21_seed5.txt               q=29   C=6 min=1 |S|=108  D0=14  gen=14  defect=[] conic=15 cubic=20 | random: D0=14 conic=17 cubic=22
+q43_K6_F21_seed1.txt               q=43   C=6 min=1 |S|=129  D0=15  gen=15  defect=[] conic=16 cubic=21 | random: D0=15 conic=18 cubic=22
+q43_K6_F21_seed2.txt               q=43   C=6 min=1 |S|=129  D0=15  gen=15  defect=[(15, 1)] conic=14 cubic=18 | random: D0=15 conic=19 cubic=23
+q43_K6_F21_seed3.txt               q=43   C=6 min=1 |S|=129  D0=15  gen=15  defect=[] conic=14 cubic=19 | random: D0=15 conic=17 cubic=23
+q43_K6_F21_seed4.txt               q=43   C=6 min=1 |S|=129  D0=15  gen=15  defect=[] conic=15 cubic=19 | random: D0=15 conic=16 cubic=20
+q43_K6_F21_seed5.txt               q=43   C=6 min=1 |S|=129  D0=15  gen=15  defect=[] conic=13 cubic=18 | random: D0=15 conic=19 cubic=25
+p103_K7_G36.txt                    q=103  C=7 min=1 |S|=315  D0=23  gen=24  defect=[(23, 3)] conic=17 cubic=22 | random: D0=24 conic=19 cubic=22
+p97_K7_G36.txt                     q=97   C=7 min=1 |S|=303  D0=23  gen=24  defect=[(23, 9)] conic=16 cubic=21 | random: D0=24 conic=20 cubic=20
+signed_kr3_p29_C7.txt              q=29   C=11 min=2 |S|=171  D0=14  gen=18  defect=[(14, 1)] conic=21 cubic=29 | random: D0=18 conic=22 cubic=31
+signed_kr3_p41_C8.txt              q=41   C=12 min=2 |S|=283  D0=20  gen=23  defect=[(20, 1)] conic=23 cubic=34 | random: D0=23 conic=27 cubic=34
+signed_side_kr2_p29_C7.txt         q=29   C=29 min=1 |S|=114  D0=8   gen=14  defect=[(8, 2)] conic=35 cubic=57 | random: D0=14 conic=19 cubic=25
+PG2_23_cap5_56pts.txt              q=23   C=5 min=1 |S|=56   D0=10  gen=10  defect=[] conic=11 cubic=16 | random: D0=10 conic=14 cubic=19
+PG2_29_cap5_78pts.txt              q=29   C=5 min=1 |S|=78   D0=12  gen=12  defect=[] conic=13 cubic=18 | random: D0=12 conic=16 cubic=21
+PG2_5_cap4_9pts.txt                q=5    C=4 min=1 |S|=9    D0=3   gen=3   defect=[] conic=7 cubic=9 | random: D0=3 conic=7 cubic=9

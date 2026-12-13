@@ -1,0 +1,12 @@
+p=1009 e=6 conics k=[1, 5, 11]: lines with all three split = 126000 (model p^2/8 = 127008)
+  m=(1, 2, 3) sum mod e=0: |T|/N=1.0000  |T|/(p)=124.88
+  m=(1, 1, 4) sum mod e=0: |T|/N=1.0000  |T|/(p)=124.88
+  m=(2, 2, 2) sum mod e=0: |T|/N=1.0000  |T|/(p)=124.88
+  m=(1, 2, 2) sum mod e=5: |T|/N=0.0000  |T|/(p)=0.00
+  m=(1, 1, 1) sum mod e=3: |T|/N=0.0720  |T|/(p)=8.99
+  m=(1, 5, 0) sum mod e=0: |T|/N=1.0000  |T|/(p)=124.88
+  m=(2, 3, 4) sum mod e=3: |T|/N=0.0720  |T|/(p)=8.99
+  m=(3, 3, 3) sum mod e=3: |T|/N=0.0720  |T|/(p)=8.99
+  curve-1 roots exponents (1,0) [non-constant], curves 2,3 exps 3,2: |T|/N=0.0000
+  curve-1 roots exponents (1,2) [non-constant], curves 2,3 exps 3,2: |T|/N=0.0000
+  curve-1 roots exponents (2,5) [non-constant], curves 2,3 exps 3,2: |T|/N=0.0000

@@ -1,0 +1,11 @@
+C=4: j0=4 VERIFIED. pass K: 1264 cells, 3 distinct F; pass R: 1264 cells, 4 distinct F; witness at j=3: mu=2/1
+C=5: j0=4 VERIFIED. pass K: 1264 cells, 6 distinct F; pass R: 1264 cells, 6 distinct F; witness at j=3: mu=2/1
+C=6: j0=4 VERIFIED. pass K: 1264 cells, 5 distinct F; pass R: 1264 cells, 8 distinct F; witness at j=3: mu=3/1
+C=7: j0=4 VERIFIED. pass K: 1264 cells, 5 distinct F; pass R: 1264 cells, 6 distinct F; witness at j=3: mu=3/1
+C=8: j0=6 VERIFIED. pass K: 1264 cells, 6 distinct F; pass R: 1264 cells, 11 distinct F; witness at j=5: mu=10/3
+C=9: j0=6 VERIFIED. pass K: 1264 cells, 8 distinct F; pass R: 1264 cells, 12 distinct F; witness at j=5: mu=4/1
+C=10: j0=6 VERIFIED. pass K: 1264 cells, 8 distinct F; pass R: 1264 cells, 11 distinct F; witness at j=5: mu=4/1
+C=11: j0=6 VERIFIED. pass K: 1264 cells, 7 distinct F; pass R: 1264 cells, 9 distinct F; witness at j=5: mu=4/1
+C=12: j0=8 VERIFIED. pass K: 1264 cells, 11 distinct F; pass R: 1264 cells, 13 distinct F; witness at j=7: mu=9/2
+C=13: j0=8 VERIFIED. pass K: 1264 cells, 11 distinct F; pass R: 1264 cells, 15 distinct F; witness at j=7: mu=5/1
+C=14: j0=8 VERIFIED. pass K: 1264 cells, 13 distinct F; pass R: 1264 cells, 15 distinct F; witness at j=7: mu=5/1
