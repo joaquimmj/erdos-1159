@@ -1,0 +1,7 @@
+
+== Gamma_r = {(x,x^3)} and the two-graph set S_r = Gamma_r cup {(x,-x^3)} (+ one ideal point)
+  r=7 q= 2187: ||rho_Gamma||_1= 27.0000 sqrt(q/|F9 cap Fq|)= 27.0000 max|eig|=0.03704 (3^-d=0.03704) | S: s_aff=4373 loads not computed; ||rho_S||_1= 24.7486 >= bound  13.417; random  28.0735 (n=1), RMT  28.0723; ratio to sqrt(q) 0.529  [562s]
+
+real	9m23.148s
+user	8m21.648s
+sys	0m0.828s

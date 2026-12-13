@@ -1,0 +1,6 @@
+two-graph r=3          q=  27 M_1..4 =   0.93   2.07   5.64  16.80  (random   0.93   1.75   4.22  11.46; Catalan 1 2 5 14)  ||rho||_1/(q/sqrt s) = 0.752 (random 0.845)
+two-graph r=5          q= 243 M_1..4 =   0.99   2.45   7.24  22.90  (random   0.99   1.96   4.86  13.44; Catalan 1 2 5 14)  ||rho||_1/(q/sqrt s) = 0.757 (random 0.849)
+p31 witness            q=  31 M_1..4 =   0.93   1.76   4.21  11.39  (random   0.93   1.72   3.95  10.17; Catalan 1 2 5 14)  ||rho||_1/(q/sqrt s) = 0.837 (random 0.846)
+p43 witness            q=  43 M_1..4 =   0.95   1.77   4.09  10.54  (random   0.95   1.83   4.46  12.29; Catalan 1 2 5 14)  ||rho||_1/(q/sqrt s) = 0.845 (random 0.838)
+p101 witness           q= 101 M_1..4 =   0.97   1.87   4.49  12.17  (random   0.97   1.89   4.61  12.58; Catalan 1 2 5 14)  ||rho||_1/(q/sqrt s) = 0.844 (random 0.845)
+p139 witness           q= 139 M_1..4 =   0.98   1.92   4.71  12.99  (random   0.98   1.90   4.61  12.49; Catalan 1 2 5 14)  ||rho||_1/(q/sqrt s) = 0.845 (random 0.848)

@@ -1,0 +1,5 @@
+q27 two-graph      N3 =   4.080 = t0  1.001 + vertical  0.401 + rest  2.678(+-0.000) | row energy share of top-2 frequencies: mean 0.949, min 0.077
+q27 random s=54    N3 =   3.016 = t0  1.010 + vertical  0.073 + rest  1.934(+-0.000) | row energy share of top-2 frequencies: mean 0.240, min 0.146
+p31 s75            N3 =   3.000 = t0  1.002 + vertical  0.063 + rest  1.935(+-0.000) | row energy share of top-2 frequencies: mean 0.271, min 0.191
+q243 two-graph     N3 =   5.992 = t0  1.000 + vertical  0.874 + rest  4.118(+-0.001) | row energy share of top-2 frequencies: mean 0.994, min 0.008
+q243 random s=486  N3 =   3.005 = t0  1.000 + vertical  0.008 + rest  1.996(+-0.001) | row energy share of top-2 frequencies: mean 0.044, min 0.028

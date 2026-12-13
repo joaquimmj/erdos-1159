@@ -1,0 +1,8 @@
+q9 Baer subplane                   |S|=  13 loads 1..4  SGcore=13 (bound 13, OPTIMAL) T-spectrum {4: 13}  random same size: [4, 4]
+q9 Hermitian unital                |S|=  28 loads 1..4  SGcore=28 (bound 28, OPTIMAL) T-spectrum {4: 63}  random same size: [7, 10]
+q9 gamma {(x,x^3)} (not blocking)  |S|=   9 loads 0..3  SGcore=9 (bound 9, OPTIMAL) T-spectrum {3: 12}  random same size: [4, 4]
+q27 two-graph + ideal pt           |S|=  54 loads 1..4  SGcore=27 (bound 27, OPTIMAL) T-spectrum {3: 117}  random same size: [7, 6]
+p11 q11_cap4.txt                   |S|=  21 loads 1..4  SGcore=21 (bound 21, OPTIMAL) T-spectrum {3: 28, 4: 21}  random same size: [6, 6]
+p13 q13_cap5.txt                   |S|=  29 loads 1..5  SGcore=5 (bound 5, OPTIMAL) T-spectrum {5: 1}  random same size: [7, 6]
+p17 q17_cap5.txt                   |S|=  44 loads 1..5  SGcore=5 (bound 5, OPTIMAL) T-spectrum {5: 1}  random same size: [7, 9]
+p19 q19_cap5.txt                   |S|=  50 loads 1..5  SGcore=9 (bound 9, OPTIMAL) T-spectrum {3: 12}  random same size: [8, 7]

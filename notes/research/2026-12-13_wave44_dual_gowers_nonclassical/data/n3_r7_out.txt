@@ -1,0 +1,2 @@
+q=2187: |S| = 4374, affine loads range 1..4  (2s)
+q=2187 two-graph: N3 = 5.538 = t0 1.000 + vertical 0.760(+-0.000) + rest 3.778(+-0.000); rho3 = (N3/|G|)^(1/8) = 0.181  (308s for 260 shifts)

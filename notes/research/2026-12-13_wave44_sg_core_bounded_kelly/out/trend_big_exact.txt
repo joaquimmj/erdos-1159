@@ -1,0 +1,20 @@
+{'value': 6, 'proven': True, 'maxload': 6, 'log': [(7, 'INFEASIBLE', 0.3)], 'spec': {6: 1}, 'file': 'PG2_47_cap6_129pts.txt', 'p': 47, 'n': 129}
+{'value': 7, 'proven': True, 'maxload': 7, 'log': [(8, 'INFEASIBLE', 0.9)], 'spec': {7: 1}, 'file': 'p59_K7.txt', 'p': 59, 'n': 195}
+{'value': 21, 'proven': True, 'maxload': 7, 'log': [(8, 'OPTIMAL', 0.3), (22, 'INFEASIBLE', 0.3)], 'spec': {3: 28, 4: 21}, 'file': 'p71_K7.txt', 'p': 71, 'n': 189}
+{'value': 9, 'proven': False, 'maxload': 7, 'log': [(8, 'OPTIMAL', 1.8), (10, 'UNKNOWN', 10.3)], 'spec': {3: 12}, 'file': 'p73_K7.txt', 'p': 73, 'n': 252}
+{'value': 7, 'proven': False, 'maxload': 7, 'log': [(8, 'UNKNOWN', 11.4)], 'spec': {7: 1}, 'file': 'p83_K7.txt', 'p': 83, 'n': 304}
+{'value': 7, 'proven': False, 'maxload': 7, 'log': [(8, 'UNKNOWN', 11.9)], 'spec': {7: 1}, 'file': 'p89_K7.txt', 'p': 89, 'n': 285}
+{'value': 9, 'proven': True, 'maxload': 7, 'log': [(8, 'OPTIMAL', 0.6), (10, 'INFEASIBLE', 0.6)], 'spec': {3: 12}, 'file': 'p97_K7.txt', 'p': 97, 'n': 237}
+{'value': 7, 'proven': False, 'maxload': 7, 'log': [(8, 'UNKNOWN', 11.9)], 'spec': {7: 1}, 'file': 'p101_K7.txt', 'p': 101, 'n': 327}
+{'value': 18, 'proven': False, 'maxload': 7, 'log': [(8, 'OPTIMAL', 1.8), (10, 'OPTIMAL', 3.1), (19, 'UNKNOWN', 6.6)], 'spec': {3: 36, 6: 3}, 'file': 'p103_K7.txt', 'p': 103, 'n': 315}
+{'value': 7, 'proven': False, 'maxload': 7, 'log': [(8, 'UNKNOWN', 11.8)], 'spec': {7: 1}, 'file': 'p107_K7.txt', 'p': 107, 'n': 381}
+{'value': 7, 'proven': False, 'maxload': 7, 'log': [(8, 'UNKNOWN', 10.4)], 'spec': {7: 1}, 'file': 'p109_K7.txt', 'p': 109, 'n': 399}
+{'value': 12, 'proven': False, 'maxload': 7, 'log': [(8, 'OPTIMAL', 4.9), (13, 'UNKNOWN', 6.6)], 'spec': {3: 16, 4: 3}, 'file': 'p113_K7.txt', 'p': 113, 'n': 381}
+{'value': 7, 'proven': False, 'maxload': 7, 'log': [(8, 'UNKNOWN', 12.5)], 'spec': {7: 1}, 'file': 'p137_K7.txt', 'p': 137, 'n': 438}
+{'value': 7, 'proven': False, 'maxload': 7, 'log': [(8, 'UNKNOWN', 11.7)], 'spec': {7: 1}, 'file': 'p139_K7.txt', 'p': 139, 'n': 453}
+{'value': 8, 'proven': False, 'maxload': 8, 'log': [(9, 'UNKNOWN', 11.4)], 'spec': {8: 1}, 'file': 'p151_K8_kr_3.txt', 'p': 151, 'n': 602}
+{'value': 8, 'proven': False, 'maxload': 8, 'log': [(9, 'UNKNOWN', 11.3)], 'spec': {8: 1}, 'file': 'p157_K8_kr_3.txt', 'p': 157, 'n': 626}
+{'value': 8, 'proven': False, 'maxload': 8, 'log': [(9, 'UNKNOWN', 11.3)], 'spec': {8: 1}, 'file': 'p167_K8_kr_3.txt', 'p': 167, 'n': 666}
+{'value': 8, 'proven': False, 'maxload': 8, 'log': [(9, 'UNKNOWN', 11.1)], 'spec': {8: 1}, 'file': 'p179_K8_kr_3.txt', 'p': 179, 'n': 714}
+{'value': 8, 'proven': False, 'maxload': 8, 'log': [(9, 'UNKNOWN', 11.0)], 'spec': {8: 1}, 'file': 'p181_K8_kr_3.txt', 'p': 181, 'n': 722}
+{'value': 8, 'proven': False, 'maxload': 8, 'log': [(9, 'UNKNOWN', 10.9)], 'spec': {8: 1}, 'file': 'p193_K8_kr_3.txt', 'p': 193, 'n': 770}

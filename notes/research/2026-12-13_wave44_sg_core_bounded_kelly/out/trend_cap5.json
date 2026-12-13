@@ -1,0 +1,889 @@
+[
+ {
+  "file": "PG2_23_cap5_s53_1.txt",
+  "p": 23,
+  "n": 53,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s55_1.txt",
+  "p": 23,
+  "n": 55,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s56_1.txt",
+  "p": 23,
+  "n": 56,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s57_1.txt",
+  "p": 23,
+  "n": 57,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s57_2.txt",
+  "p": 23,
+  "n": 57,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s57_3.txt",
+  "p": 23,
+  "n": 57,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s57_4.txt",
+  "p": 23,
+  "n": 57,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s58_1.txt",
+  "p": 23,
+  "n": 58,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s58_2.txt",
+  "p": 23,
+  "n": 58,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s58_3.txt",
+  "p": 23,
+  "n": 58,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s58_4.txt",
+  "p": 23,
+  "n": 58,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s58_5.txt",
+  "p": 23,
+  "n": 58,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s60_1.txt",
+  "p": 23,
+  "n": 60,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s60_2.txt",
+  "p": 23,
+  "n": 60,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s60_3.txt",
+  "p": 23,
+  "n": 60,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s60_4.txt",
+  "p": 23,
+  "n": 60,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s60_5.txt",
+  "p": 23,
+  "n": 60,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s61_1.txt",
+  "p": 23,
+  "n": 61,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s61_2.txt",
+  "p": 23,
+  "n": 61,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s61_3.txt",
+  "p": 23,
+  "n": 61,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s61_4.txt",
+  "p": 23,
+  "n": 61,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s61_5.txt",
+  "p": 23,
+  "n": 61,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s61_6.txt",
+  "p": 23,
+  "n": 61,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s61_7.txt",
+  "p": 23,
+  "n": 61,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s63_1.txt",
+  "p": 23,
+  "n": 63,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s63_2.txt",
+  "p": 23,
+  "n": 63,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s63_3.txt",
+  "p": 23,
+  "n": 63,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s63_4.txt",
+  "p": 23,
+  "n": 63,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s63_5.txt",
+  "p": 23,
+  "n": 63,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s63_6.txt",
+  "p": 23,
+  "n": 63,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s64_1.txt",
+  "p": 23,
+  "n": 64,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.3
+ },
+ {
+  "file": "PG2_23_cap5_s64_2.txt",
+  "p": 23,
+  "n": 64,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_23_cap5_s64_3.txt",
+  "p": 23,
+  "n": 64,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_23_cap5_s64_4.txt",
+  "p": 23,
+  "n": 64,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.3
+ },
+ {
+  "file": "PG2_23_cap5_s69_1.txt",
+  "p": 23,
+  "n": 69,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.3
+ },
+ {
+  "file": "PG2_29_cap5_s78_1.txt",
+  "p": 29,
+  "n": 78,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.3
+ },
+ {
+  "file": "PG2_31_cap5_s75_1.txt",
+  "p": 31,
+  "n": 75,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.3
+ },
+ {
+  "file": "PG2_31_cap5_s77_1.txt",
+  "p": 31,
+  "n": 77,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.6
+ },
+ {
+  "file": "PG2_37_cap5_s77_1.txt",
+  "p": 37,
+  "n": 77,
+  "lo": 1,
+  "hi": 5,
+  "core": 21,
+  "bound": 21,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 28,
+   "4": 21
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_37_cap5_s84_1.txt",
+  "p": 37,
+  "n": 84,
+  "lo": 1,
+  "hi": 5,
+  "core": 21,
+  "bound": 21,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 28,
+   "4": 21
+  },
+  "secs": 0.2
+ },
+ {
+  "file": "PG2_37_cap5_s93_1.txt",
+  "p": 37,
+  "n": 93,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 5.2
+ },
+ {
+  "file": "PG2_43_cap5_s101_1.txt",
+  "p": 43,
+  "n": 101,
+  "lo": 1,
+  "hi": 5,
+  "core": 21,
+  "bound": 21,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 28,
+   "4": 21
+  },
+  "secs": 0.4
+ },
+ {
+  "file": "PG2_19_cap5_s33_1.txt",
+  "p": 19,
+  "n": 33,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s34_1.txt",
+  "p": 19,
+  "n": 34,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s34_2.txt",
+  "p": 19,
+  "n": 34,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s34_3.txt",
+  "p": 19,
+  "n": 34,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s35_1.txt",
+  "p": 19,
+  "n": 35,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s36_1.txt",
+  "p": 19,
+  "n": 36,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s42_1.txt",
+  "p": 19,
+  "n": 42,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s43_1.txt",
+  "p": 19,
+  "n": 43,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s43_2.txt",
+  "p": 19,
+  "n": 43,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_19_cap5_s43_3.txt",
+  "p": 19,
+  "n": 43,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s43_4.txt",
+  "p": 19,
+  "n": 43,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s43_5.txt",
+  "p": 19,
+  "n": 43,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s44_1.txt",
+  "p": 19,
+  "n": 44,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.1
+ },
+ {
+  "file": "PG2_19_cap5_s44_2.txt",
+  "p": 19,
+  "n": 44,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s44_3.txt",
+  "p": 19,
+  "n": 44,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s44_4.txt",
+  "p": 19,
+  "n": 44,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s44_5.txt",
+  "p": 19,
+  "n": 44,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s45_1.txt",
+  "p": 19,
+  "n": 45,
+  "lo": 1,
+  "hi": 5,
+  "core": 45,
+  "bound": 45,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 120,
+   "4": 45,
+   "5": 36
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s45_2.txt",
+  "p": 19,
+  "n": 45,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "PG2_19_cap5_s45_3.txt",
+  "p": 19,
+  "n": 45,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "secs": 0.0
+ },
+ {
+  "file": "p41_K5.txt",
+  "p": 41,
+  "n": 99,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "secs": 0.9
+ }
+]
