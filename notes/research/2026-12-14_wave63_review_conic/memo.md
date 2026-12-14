@@ -2,7 +2,7 @@
 
 Date 2026-12-14. Branch `dev`. Reviewer task: check each claimed theorem of four files of the
 external notes (research/alteration, fc1a5e3), read-only copy at
-`/tmp/claude-0/s/421344227245/scratchpad/ext_fc1a5e3/notes/`. Nothing in that directory was modified.
+`<scratch>/ext_fc1a5e3/notes/`. Nothing in that directory was modified.
 Literature anchor (cite in any write-up): Asgarli–Ghioca–Yip, arXiv:2510.15332, Des. Codes Cryptogr. 94 (2026) 217
 (bounded unions of bounded-degree curves never block for large q; ~c_d log q curves can).
 

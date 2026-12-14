@@ -3,7 +3,7 @@
 Date 2026-12-14. Branch `dev`. Task: check every claimed theorem of ten files of the external notes
 (research/alteration, bf806bc): `double_defects.md`, `triple_defects.md`, `square_cost.md`, `deficit.md`,
 `upper_repair.md`, `mixed_packing.md`, `mesoscopic.md`, `pencil_removal.md`, `local_tail.md`, `strata.md`.
-Read-only copy: `/tmp/claude-0/s/421344227245/scratchpad/ext_bf806bc/notes/` (nothing there was modified; the
+Read-only copy: `<scratch>/ext_bf806bc/notes/` (nothing there was modified; the
 companion `.py` files were read, not executed — they need the author's stored sets).
 Literature anchor (cite in any write-up): Asgarli–Ghioca–Yip, arXiv:2510.15332, Des. Codes Cryptogr. 94 (2026) 217.
 

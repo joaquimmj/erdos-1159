@@ -35,9 +35,9 @@ codewords in Desarguesian planes", arXiv:2411.19201 [math.CO]; v1 28 Nov 2024, v
 - Repository side: paper/paper.tex lines 343-447 (Lemma P, Lemma Delta with proof (i)-(v), the Literature
   paragraph, Theorem thm:poly).
 
-Scratch copies (not part of the repo): /tmp/claude-0/s/421344227245/scratchpad/l03/dl/paper.pdf,
-/tmp/claude-0/s/421344227245/scratchpad/l03/dl/paper.txt,
-/tmp/claude-0/s/421344227245/scratchpad/l03/recheck/v3.pdf.
+Scratch copies (not part of the repo): <scratch>/l03/dl/paper.pdf,
+<scratch>/l03/dl/paper.txt,
+<scratch>/l03/recheck/v3.pdf.
 
 ## Lemma Delta, the parts checked
 
