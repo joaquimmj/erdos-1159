@@ -261,3 +261,8 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - research/alteration avancée jusqu'à bf806bc (20 commits après fc1a5e3, non relus) : grilles (barrière abstraite, STS ≤ (p−1)/2 pour p ≡ 3 mod 4), cas central (bornes sur t₂, t₃, z₂), puis cartes affines riches et paires réciproques.
 - Point d'arrêt : le blocage donne Ω(nk) paires réciproques (optimal sur tous les corps finis, contre-exemple binaire), la borne aux premiers est n²/L^D. Il manque une amplification propre aux premiers.
 - Note de reprise : notes/research/2026-12-14_external_state/STATE.md (résumé des 20 commits, point d'arrêt, liens avec la vague 63, plan). Rien lancé : j'attends le feu vert.
+
+### 2026-12-14 — Vague 64 lancée (reprise au point d'arrêt externe bf806bc)
+- 3 relectures adversariales des notes externes après fc1a5e3 : frontière (rich_maps, reciprocal_axes, global_reciprocity, famille binaire), grilles (sts_sign, hexagon, pencil_capacity, grid_barrier, open_rows, five_dense, ratio_cycles), cas central (double_defects … strata).
+- 1 attaque : amplification propre aux premiers des paires réciproques (calcul de R_k sur les ensembles stockés, statistique sans Frobenius, usage du lemme 1).
+- Dossiers : notes/research/2026-12-14_wave64_*.
