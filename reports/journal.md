@@ -273,3 +273,7 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Frontière : rich_maps / reciprocal_axes corrects mais valables en grande caractéristique (pas la primalité). Famille binaire (1..10) vérifiée jusqu'à q = 2048.
 - Attaque « amplification » : équivalente à NO_C ; la borne inférieure Ω(nk) n'utilise pas le blocage ; données aux premiers (p ≤ 103) au niveau aléatoire. Piste arrêtée.
 - TRIED_LOG +8, BARRIERS +1, OVERVIEW ligne 64.
+
+### 2026-12-14 — Vague 65 lancée (cas général)
+- 3 pistes : (1) étendre le lemme d'interpolation à multiplicités carrées (seul outil vraiment propre aux premiers) à toute charge C et toute classe de p ; (2) NoCubic4 par le cube de Rédei, caractères cubiques, extension de sts_sign aux quasi-Steiner ; (3) stratégie générale en C par la structure des tangentes (S ↔ ensemble dual des tangentes).
+- Dossiers : notes/research/2026-12-14_wave65_*.
