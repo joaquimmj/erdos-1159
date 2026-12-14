@@ -214,3 +214,14 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   from a random set. To be recorded with wave 62.
 - Also launched: independent review of the external note `notes/cusp_trace.md` (erdos-1159-research, commit
   5277949: cap-4 sets containing the cuspidal cubic y = x³, elliptic-trace constraints). Read-only.
+
+## 2026-12-14 00:50 UTC: external note cusp_trace.md reviewed (read-only)
+- erdos-1159-research, branch research/alteration, commit 5277949, `notes/cusp_trace.md`: (1..4)-sets containing a
+  cuspidal cubic up to h points; residual orbits constrained by Frobenius traces of E_t: w² = 4m³ − 27(t − m)².
+- Three independent reviews: no wrong step. Fixes: state d ≤ N; Lenstra citation probably Prop 1.9(b), not (a);
+  the q = 27 failure is a characteristic-3 degeneration (H_t = t(z − 1)⁶), not a primality effect — bounds (1), (2)
+  hold over any F_q of characteristic ≥ 5. Budget §2 overlaps W3. Trace mechanism not found in the repo.
+- Scope: hypothesis class possibly empty (computed, uncertified: no (1..4)-set contains a whole cuspidal cubic at
+  p = 11); known prime witnesses have only 27–45 points on their best cubic. Excludes the extreme configurations
+  (one heavy orbit, random-like residual), not the √p × √p one (Paley-type clique barrier).
+- Estimates: excluding the restricted class 10–15 %; contribution to "no cap 4 at large p" ≤ 2 %; full #1159 ≈ 0 %.
