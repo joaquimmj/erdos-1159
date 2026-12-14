@@ -225,3 +225,8 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   p = 11); known prime witnesses have only 27–45 points on their best cubic. Excludes the extreme configurations
   (one heavy orbit, random-like residual), not the √p × √p one (Paley-type clique barrier).
 - Estimates: excluding the restricted class 10–15 %; contribution to "no cap 4 at large p" ≤ 2 %; full #1159 ≈ 0 %.
+
+### 2026-12-14 00:10 UTC — point d'étape
+- Calcul c17inv (run 49178988828) : 6/17 jobs terminés (succès), 12 en cours.
+- Vagues 61 et 62 : toujours en cours.
+- Prochain point dans 60 min.
