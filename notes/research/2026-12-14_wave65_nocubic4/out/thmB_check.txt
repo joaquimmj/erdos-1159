@@ -1,0 +1,16 @@
+p=7 |S_aff|=13 g=4 checked j=1..3: degree bound and leading coefficients ok=True
+p=7 |S_aff|=18 g=9 checked j=1..3: degree bound and leading coefficients ok=True
+p=11 |S_aff|=21 g=6 checked j=1..6: degree bound and leading coefficients ok=True
+p=11 |S_aff|=26 g=11 checked j=1..6: degree bound and leading coefficients ok=True
+p=13 |S_aff|=25 g=8 checked j=1..7: degree bound and leading coefficients ok=True
+p=13 |S_aff|=30 g=13 checked j=1..7: degree bound and leading coefficients ok=True
+p=17 |S_aff|=33 g=10 checked j=1..10: degree bound and leading coefficients ok=True
+p=17 |S_aff|=38 g=15 checked j=1..10: degree bound and leading coefficients ok=True
+p=19 |S_aff|=37 g=12 checked j=1..11: degree bound and leading coefficients ok=True
+p=19 |S_aff|=42 g=17 checked j=1..11: degree bound and leading coefficients ok=True
+p=23 |S_aff|=45 g=14 checked j=1..14: degree bound and leading coefficients ok=True
+p=23 |S_aff|=50 g=19 checked j=1..14: degree bound and leading coefficients ok=True
+p=29 |S_aff|=57 g=18 checked j=1..18: degree bound and leading coefficients ok=True
+p=29 |S_aff|=62 g=23 checked j=1..18: degree bound and leading coefficients ok=True
+p=31 |S_aff|=61 g=20 checked j=1..19: degree bound and leading coefficients ok=True
+p=31 |S_aff|=66 g=25 checked j=1..19: degree bound and leading coefficients ok=True

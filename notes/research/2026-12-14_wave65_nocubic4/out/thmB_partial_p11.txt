@@ -1,0 +1,10 @@
+p=11 |M|=1 status=OPTIMAL min|S_aff|=15 solver LB=15 TheoremB bound=15
+p=11 |M|=2 status=OPTIMAL min|S_aff|=15 solver LB=15 TheoremB bound=15
+p=11 |M|=3 status=OPTIMAL min|S_aff|=15 solver LB=15 TheoremB bound=15
+p=11 |M|=4 status=OPTIMAL min|S_aff|=17 solver LB=17 TheoremB bound=17
+p=11 |M|=5 status=FEASIBLE min|S_aff|=17 solver LB=11 TheoremB bound=17
+p=11 |M|=6 status=FEASIBLE min|S_aff|=18 solver LB=11 TheoremB bound=17
+p=11 |M|=7 status=FEASIBLE min|S_aff|=19 solver LB=11 TheoremB bound=19
+p=11 |M|=8 status=FEASIBLE min|S_aff|=19 solver LB=11 TheoremB bound=19
+p=11 |M|=9 status=FEASIBLE min|S_aff|=19 solver LB=11 TheoremB bound=19
+p=11 |M|=10 status=FEASIBLE min|S_aff|=21 solver LB=11 TheoremB bound=21

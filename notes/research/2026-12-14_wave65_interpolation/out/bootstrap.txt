@@ -1,0 +1,321 @@
+q7_cap4.txt                    p=  7 s=  16 a=2.286 C= 4 support=4
+     eigenvalues/p of Cov_offS(a_i): observed [0.242 0.118 0.   ]  predicted (M) [0.237 0.192 0.1  ]
+     g=tangents  : Var_offS(c_g)=     0.51  p*rho^2=     0.43  ratio=1.17  Var_S(c_g)=     0.25; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=16)
+     g=U={y>=2}  : Var_offS(c_g)=     0.51  p*rho^2=     0.43  ratio=1.17  Var_S(c_g)=     0.25; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=13)
+     g=top y=4   : Var_offS(c_g)=     0.39  p*rho^2=     0.49  ratio=0.79  Var_S(c_g)=     0.75; no applicable fold (least e over folds: e=3 at t=1, e/p=0.43, k=8)
+     g=y<=alpha  : Var_offS(c_g)=     0.18  p*rho^2=     0.27  ratio=0.68  Var_S(c_g)=     0.50; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=25)
+q11_cap4.txt                   p= 11 s=  21 a=1.909 C= 4 support=3
+     eigenvalues/p of Cov_offS(a_i): observed [0.239 0.   ]  predicted (M) [0.207 0.069]
+     g=tangents  : Var_offS(c_g)=     0.19  p*rho^2=     0.16  ratio=1.19  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=40)
+     g=U={y>=2}  : Var_offS(c_g)=     0.19  p*rho^2=     0.16  ratio=1.19  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=16)
+     g=top y=4   : Var_offS(c_g)=     0.75  p*rho^2=     0.63  ratio=1.19  Var_S(c_g)=     0.00; APPLICABLE fold t=1: e=0, k=10 < p, margin 2tk-t(p+1)+e = 8 (ok)
+     g=y<=alpha  : Var_offS(c_g)=     0.19  p*rho^2=     0.16  ratio=1.19  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=40)
+q13_cap5.txt                   p= 13 s=  29 a=2.231 C= 5 support=5
+     eigenvalues/p of Cov_offS(a_i): observed [0.313 0.129 0.074 0.   ]  predicted (M) [0.309 0.139 0.089 0.037]
+     g=tangents  : Var_offS(c_g)=     1.45  p*rho^2=     1.41  ratio=1.03  Var_S(c_g)=     1.21; no applicable fold (least e over folds: e=1 at t=1, e/p=0.08, k=59)
+     g=U={y>=2}  : Var_offS(c_g)=     1.45  p*rho^2=     1.41  ratio=1.03  Var_S(c_g)=     1.21; no applicable fold (least e over folds: e=0 at t=5, e/p=0.00, k=47)
+     g=top y=5   : Var_offS(c_g)=     0.51  p*rho^2=     0.58  ratio=0.88  Var_S(c_g)=     0.96; no applicable fold (least e over folds: e=7 at t=1, e/p=0.54, k=13)
+     g=y<=alpha  : Var_offS(c_g)=     0.62  p*rho^2=     0.65  ratio=0.95  Var_S(c_g)=     0.83; no applicable fold (least e over folds: e=0 at t=5, e/p=0.00, k=60)
+q17_cap5.txt                   p= 17 s=  44 a=2.588 C= 5 support=5
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.296  0.145  0.105 -0.   ]  predicted (M) [0.277 0.158 0.125 0.04 ]
+     g=tangents  : Var_offS(c_g)=     1.78  p*rho^2=     1.74  ratio=1.02  Var_S(c_g)=     1.54; no applicable fold (least e over folds: e=2 at t=1, e/p=0.12, k=77)
+     g=U={y>=2}  : Var_offS(c_g)=     1.78  p*rho^2=     1.74  ratio=1.02  Var_S(c_g)=     1.54; no applicable fold (least e over folds: e=0 at t=8, e/p=0.00, k=79)
+     g=top y=5   : Var_offS(c_g)=     0.87  p*rho^2=     1.02  ratio=0.85  Var_S(c_g)=     1.95; no applicable fold (least e over folds: e=2 at t=1, e/p=0.12, k=37)
+     g=y<=alpha  : Var_offS(c_g)=     0.91  p*rho^2=     0.90  ratio=1.01  Var_S(c_g)=     0.86; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=108)
+q19_cap5.txt                   p= 19 s=  50 a=2.632 C= 5 support=5
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.252  0.177  0.127 -0.   ]  predicted (M) [0.234 0.178 0.141 0.037]
+     g=tangents  : Var_offS(c_g)=     1.89  p*rho^2=     1.74  ratio=1.09  Var_S(c_g)=     0.73; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=104)
+     g=U={y>=2}  : Var_offS(c_g)=     1.89  p*rho^2=     1.74  ratio=1.09  Var_S(c_g)=     0.73; no applicable fold (least e over folds: e=0 at t=9, e/p=0.00, k=87)
+     g=top y=5   : Var_offS(c_g)=     1.21  p*rho^2=     1.25  ratio=0.97  Var_S(c_g)=     1.53; no applicable fold (least e over folds: e=2 at t=1, e/p=0.11, k=48)
+     g=y<=alpha  : Var_offS(c_g)=     1.01  p*rho^2=     1.02  ratio=0.99  Var_S(c_g)=     1.09; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=162)
+q7_cap4_k5_s16.txt             p=  7 s=  16 a=2.286 C= 4 support=4
+     eigenvalues/p of Cov_offS(a_i): observed [0.218 0.114 0.   ]  predicted (M) [0.237 0.192 0.1  ]
+     g=tangents  : Var_offS(c_g)=     0.46  p*rho^2=     0.43  ratio=1.06  Var_S(c_g)=     0.37; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=16)
+     g=U={y>=2}  : Var_offS(c_g)=     0.46  p*rho^2=     0.43  ratio=1.06  Var_S(c_g)=     0.37; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=13)
+     g=top y=4   : Var_offS(c_g)=     0.34  p*rho^2=     0.49  ratio=0.69  Var_S(c_g)=     0.88; no applicable fold (least e over folds: e=2 at t=1, e/p=0.29, k=7)
+     g=y<=alpha  : Var_offS(c_g)=     0.18  p*rho^2=     0.27  ratio=0.68  Var_S(c_g)=     0.50; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=25)
+q7_cap4_k5_s17.txt             p=  7 s=  17 a=2.429 C= 4 support=4
+     eigenvalues/p of Cov_offS(a_i): observed [0.218 0.139 0.   ]  predicted (M) [0.238 0.201 0.11 ]
+     g=tangents  : Var_offS(c_g)=     0.45  p*rho^2=     0.46  ratio=0.97  Var_S(c_g)=     0.50; no applicable fold (least e over folds: e=2 at t=1, e/p=0.29, k=15)
+     g=U={y>=2}  : Var_offS(c_g)=     0.45  p*rho^2=     0.46  ratio=0.97  Var_S(c_g)=     0.50; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=16)
+     g=top y=4   : Var_offS(c_g)=     0.40  p*rho^2=     0.50  ratio=0.81  Var_S(c_g)=     0.72; no applicable fold (least e over folds: e=1 at t=1, e/p=0.14, k=9)
+     g=y<=alpha  : Var_offS(c_g)=     0.20  p*rho^2=     0.28  ratio=0.72  Var_S(c_g)=     0.46; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=23)
+q7_cap4_k6_s19.txt             p=  7 s=  19 a=2.714 C= 4 support=4
+     eigenvalues/p of Cov_offS(a_i): observed [0.222 0.152 0.   ]  predicted (M) [0.228 0.18  0.122]
+     g=tangents  : Var_offS(c_g)=     0.42  p*rho^2=     0.43  ratio=0.98  Var_S(c_g)=     0.45; no applicable fold (least e over folds: e=3 at t=1, e/p=0.43, k=12)
+     g=U={y>=2}  : Var_offS(c_g)=     0.42  p*rho^2=     0.43  ratio=0.98  Var_S(c_g)=     0.45; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=13)
+     g=top y=4   : Var_offS(c_g)=     0.32  p*rho^2=     0.47  ratio=0.69  Var_S(c_g)=     0.76; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=15)
+     g=y<=alpha  : Var_offS(c_g)=     0.29  p*rho^2=     0.25  ratio=1.16  Var_S(c_g)=     0.17; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=18)
+q7_cap4_k6_s20.txt             p=  7 s=  20 a=2.857 C= 4 support=4
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.274  0.064 -0.   ]  predicted (M) [0.21  0.166 0.107]
+     g=tangents  : Var_offS(c_g)=     0.55  p*rho^2=     0.43  ratio=1.28  Var_S(c_g)=     0.21; no applicable fold (least e over folds: e=3 at t=1, e/p=0.43, k=10)
+     g=U={y>=2}  : Var_offS(c_g)=     0.55  p*rho^2=     0.43  ratio=1.28  Var_S(c_g)=     0.21; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=15)
+     g=top y=4   : Var_offS(c_g)=     0.24  p*rho^2=     0.34  ratio=0.69  Var_S(c_g)=     0.54; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=13)
+     g=y<=alpha  : Var_offS(c_g)=     0.20  p*rho^2=     0.20  ratio=0.98  Var_S(c_g)=     0.21; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=17)
+p31_K5_octa.txt                p= 31 s=  77 a=2.484 C= 5 support=5
+     eigenvalues/p of Cov_offS(a_i): observed [0.227 0.177 0.097 0.   ]  predicted (M) [0.227 0.183 0.094 0.023]
+     g=tangents  : Var_offS(c_g)=     2.81  p*rho^2=     2.76  ratio=1.02  Var_S(c_g)=     2.25; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=291)
+     g=U={y>=2}  : Var_offS(c_g)=     2.81  p*rho^2=     2.76  ratio=1.02  Var_S(c_g)=     2.25; no applicable fold (least e over folds: e=0 at t=15, e/p=0.00, k=144)
+     g=top y=5   : Var_offS(c_g)=     1.85  p*rho^2=     1.78  ratio=1.04  Var_S(c_g)=     0.97; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=110)
+     g=y<=alpha  : Var_offS(c_g)=     1.61  p*rho^2=     1.67  ratio=0.97  Var_S(c_g)=     2.33; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=428)
+p37_K5_singer_7_1.txt          p= 37 s=  84 a=2.270 C= 5 support=5
+     eigenvalues/p of Cov_offS(a_i): observed [0.223 0.157 0.038 0.   ]  predicted (M) [0.262 0.159 0.058 0.017]
+     g=tangents  : Var_offS(c_g)=     3.01  p*rho^2=     3.71  ratio=0.81  Var_S(c_g)=    14.69; no applicable fold (least e over folds: e=3 at t=1, e/p=0.08, k=575)
+     g=U={y>=2}  : Var_offS(c_g)=     3.01  p*rho^2=     3.71  ratio=0.81  Var_S(c_g)=    14.69; no applicable fold (least e over folds: e=0 at t=16, e/p=0.00, k=206)
+     g=top y=5   : Var_offS(c_g)=     1.10  p*rho^2=     1.67  ratio=0.66  Var_S(c_g)=    10.58; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=106)
+     g=y<=alpha  : Var_offS(c_g)=     1.83  p*rho^2=     1.81  ratio=1.01  Var_S(c_g)=     1.58; no applicable fold (least e over folds: e=0 at t=11, e/p=0.00, k=510)
+p43_K5_klein.txt               p= 43 s= 101 a=2.349 C= 5 support=5
+     eigenvalues/p of Cov_offS(a_i): observed [0.23  0.145 0.104 0.   ]  predicted (M) [0.236 0.143 0.11  0.016]
+     g=tangents  : Var_offS(c_g)=     3.91  p*rho^2=     3.92  ratio=1.00  Var_S(c_g)=     4.12; no applicable fold (least e over folds: e=0 at t=7, e/p=0.00, k=511)
+     g=U={y>=2}  : Var_offS(c_g)=     3.91  p*rho^2=     3.92  ratio=1.00  Var_S(c_g)=     4.12; no applicable fold (least e over folds: e=0 at t=22, e/p=0.00, k=135)
+     g=top y=5   : Var_offS(c_g)=     2.43  p*rho^2=     2.37  ratio=1.02  Var_S(c_g)=     1.37; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=194)
+     g=y<=alpha  : Var_offS(c_g)=     1.88  p*rho^2=     1.92  ratio=0.98  Var_S(c_g)=     2.64; no applicable fold (least e over folds: e=0 at t=12, e/p=0.00, k=656)
+p47_K6_octa.txt                p= 47 s= 129 a=2.745 C= 6 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [0.223 0.183 0.11  0.082 0.   ]  predicted (M) [0.223 0.192 0.119 0.087 0.011]
+     g=tangents  : Var_offS(c_g)=     4.73  p*rho^2=     4.66  ratio=1.02  Var_S(c_g)=     3.45; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=602)
+     g=U={y>=2}  : Var_offS(c_g)=     4.73  p*rho^2=     4.66  ratio=1.02  Var_S(c_g)=     3.45; no applicable fold (least e over folds: e=0 at t=25, e/p=0.00, k=386)
+     g=top y=6   : Var_offS(c_g)=     1.94  p*rho^2=     1.96  ratio=0.99  Var_S(c_g)=     2.38; no applicable fold (least e over folds: e=9 at t=1, e/p=0.19, k=100)
+     g=y<=alpha  : Var_offS(c_g)=     3.03  p*rho^2=     3.17  ratio=0.95  Var_S(c_g)=     5.57; no applicable fold (least e over folds: e=0 at t=8, e/p=0.00, k=752)
+p47_K6_singer_37_0.txt         p= 47 s= 148 a=3.149 C= 6 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [0.241 0.18  0.151 0.099 0.   ]  predicted (M) [0.226 0.168 0.15  0.11  0.014]
+     g=tangents  : Var_offS(c_g)=     4.83  p*rho^2=     4.51  ratio=1.07  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=303)
+     g=U={y>=2}  : Var_offS(c_g)=     4.83  p*rho^2=     4.51  ratio=1.07  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=34, e/p=0.00, k=215)
+     g=top y=6   : Var_offS(c_g)=     2.76  p*rho^2=     3.02  ratio=0.91  Var_S(c_g)=     6.75; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=145)
+     g=y<=alpha  : Var_offS(c_g)=     2.52  p*rho^2=     2.55  ratio=0.99  Var_S(c_g)=     3.00; no applicable fold (least e over folds: e=0 at t=15, e/p=0.00, k=664)
+p47_K6_singer_37_1.txt         p= 47 s= 148 a=3.149 C= 6 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [0.241 0.18  0.151 0.099 0.   ]  predicted (M) [0.226 0.168 0.15  0.11  0.014]
+     g=tangents  : Var_offS(c_g)=     4.83  p*rho^2=     4.51  ratio=1.07  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=303)
+     g=U={y>=2}  : Var_offS(c_g)=     4.83  p*rho^2=     4.51  ratio=1.07  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=34, e/p=0.00, k=215)
+     g=top y=6   : Var_offS(c_g)=     2.76  p*rho^2=     3.02  ratio=0.91  Var_S(c_g)=     6.75; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=145)
+     g=y<=alpha  : Var_offS(c_g)=     2.52  p*rho^2=     2.55  ratio=0.99  Var_S(c_g)=     3.00; no applicable fold (least e over folds: e=0 at t=15, e/p=0.00, k=664)
+p53_K6_singer_7_1.txt          p= 53 s= 168 a=3.170 C= 6 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [0.236 0.15  0.149 0.113 0.   ]  predicted (M) [0.227 0.159 0.148 0.114 0.013]
+     g=tangents  : Var_offS(c_g)=     5.30  p*rho^2=     5.06  ratio=1.05  Var_S(c_g)=     1.25; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=535)
+     g=U={y>=2}  : Var_offS(c_g)=     5.30  p*rho^2=     5.06  ratio=1.05  Var_S(c_g)=     1.25; no applicable fold (least e over folds: e=0 at t=37, e/p=0.00, k=314)
+     g=top y=6   : Var_offS(c_g)=     3.43  p*rho^2=     3.51  ratio=0.98  Var_S(c_g)=     4.69; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=290)
+     g=y<=alpha  : Var_offS(c_g)=     2.50  p*rho^2=     2.51  ratio=1.00  Var_S(c_g)=     2.69; no applicable fold (least e over folds: e=0 at t=17, e/p=0.00, k=800)
+p61_K6_singer_13_1.txt         p= 61 s= 182 a=2.984 C= 6 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [0.256 0.189 0.112 0.086 0.   ]  predicted (M) [0.246 0.189 0.111 0.088 0.01 ]
+     g=tangents  : Var_offS(c_g)=     6.14  p*rho^2=     6.02  ratio=1.02  Var_S(c_g)=     3.49; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=901)
+     g=U={y>=2}  : Var_offS(c_g)=     6.14  p*rho^2=     6.02  ratio=1.02  Var_S(c_g)=     3.49; no applicable fold (least e over folds: e=0 at t=36, e/p=0.00, k=625)
+     g=top y=6   : Var_offS(c_g)=     3.63  p*rho^2=     3.57  ratio=1.02  Var_S(c_g)=     2.39; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=346)
+     g=y<=alpha  : Var_offS(c_g)=     5.32  p*rho^2=     5.09  ratio=1.05  Var_S(c_g)=     0.49; no applicable fold (least e over folds: e=0 at t=11, e/p=0.00, k=928)
+p67_K6_singer_31_1.txt         p= 67 s= 217 a=3.239 C= 6 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.256  0.19   0.151  0.058 -0.   ]  predicted (M) [0.244 0.181 0.143 0.055 0.011]
+     g=tangents  : Var_offS(c_g)=     6.64  p*rho^2=     6.32  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=600)
+     g=U={y>=2}  : Var_offS(c_g)=     6.64  p*rho^2=     6.32  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=51, e/p=0.00, k=272)
+     g=top y=6   : Var_offS(c_g)=     5.01  p*rho^2=     4.77  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=6, e/p=0.00, k=249)
+     g=y<=alpha  : Var_offS(c_g)=     3.05  p*rho^2=     2.90  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=19, e/p=0.00, k=1114)
+p79_K6_singer_43_1.txt         p= 79 s= 301 a=3.810 C= 6 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [0.223 0.172 0.163 0.057 0.   ]  predicted (M) [0.213 0.164 0.156 0.055 0.012]
+     g=tangents  : Var_offS(c_g)=     6.16  p*rho^2=     5.87  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=888)
+     g=U={y>=2}  : Var_offS(c_g)=     6.16  p*rho^2=     5.87  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=58, e/p=0.00, k=535)
+     g=top y=6   : Var_offS(c_g)=     7.86  p*rho^2=     7.49  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=15, e/p=0.00, k=621)
+     g=y<=alpha  : Var_offS(c_g)=     3.53  p*rho^2=     3.36  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=13, e/p=0.00, k=1381)
+t_37_5.txt                     p= 37 s=  77 a=2.081 C= 5 support=5
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.246  0.133  0.013 -0.   ]  predicted (M) [0.283 0.132 0.024 0.013]
+     g=tangents  : Var_offS(c_g)=     3.55  p*rho^2=     3.89  ratio=0.91  Var_S(c_g)=     9.72; no applicable fold (least e over folds: e=0 at t=7, e/p=0.00, k=427)
+     g=U={y>=2}  : Var_offS(c_g)=     3.55  p*rho^2=     3.89  ratio=0.91  Var_S(c_g)=     9.72; no applicable fold (least e over folds: e=0 at t=16, e/p=0.00, k=129)
+     g=top y=5   : Var_offS(c_g)=     1.30  p*rho^2=     1.24  ratio=1.05  Var_S(c_g)=     0.20; no applicable fold (least e over folds: e=7 at t=1, e/p=0.19, k=166)
+     g=y<=alpha  : Var_offS(c_g)=     1.41  p*rho^2=     1.60  ratio=0.88  Var_S(c_g)=     4.96; no applicable fold (least e over folds: e=0 at t=14, e/p=0.00, k=504)
+t_67_6.txt                     p= 67 s= 217 a=3.239 C= 6 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [0.253 0.166 0.136 0.074 0.   ]  predicted (M) [0.242 0.17  0.131 0.077 0.011]
+     g=tangents  : Var_offS(c_g)=     6.64  p*rho^2=     6.32  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=600)
+     g=U={y>=2}  : Var_offS(c_g)=     6.64  p*rho^2=     6.32  ratio=1.05  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=46, e/p=0.00, k=607)
+     g=top y=6   : Var_offS(c_g)=     4.77  p*rho^2=     4.68  ratio=1.02  Var_S(c_g)=     2.82; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=357)
+     g=y<=alpha  : Var_offS(c_g)=     2.70  p*rho^2=     2.64  ratio=1.02  Var_S(c_g)=     1.35; no applicable fold (least e over folds: e=0 at t=19, e/p=0.00, k=1207)
+p101_K7.txt                    p=101 s= 327 a=3.238 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.221 0.189 0.122 0.093 0.059 0.   ]  predicted (M) [0.229 0.192 0.127 0.098 0.06  0.005]
+     g=tangents  : Var_offS(c_g)=     9.52  p*rho^2=     9.51  ratio=1.00  Var_S(c_g)=     9.19; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=1621)
+     g=U={y>=2}  : Var_offS(c_g)=     9.52  p*rho^2=     9.51  ratio=1.00  Var_S(c_g)=     9.19; no applicable fold (least e over folds: e=0 at t=76, e/p=0.00, k=905)
+     g=top y=7   : Var_offS(c_g)=     4.34  p*rho^2=     4.44  ratio=0.98  Var_S(c_g)=     7.39; no applicable fold (least e over folds: e=5 at t=1, e/p=0.05, k=690)
+     g=y<=alpha  : Var_offS(c_g)=     6.08  p*rho^2=     6.54  ratio=0.93  Var_S(c_g)=    20.49; no applicable fold (least e over folds: e=0 at t=34, e/p=0.00, k=3098)
+p103_K7.txt                    p=103 s= 315 a=3.058 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.233 0.186 0.121 0.092 0.046 0.   ]  predicted (M) [0.235 0.184 0.124 0.094 0.048 0.004]
+     g=tangents  : Var_offS(c_g)=    10.42  p*rho^2=    10.55  ratio=0.99  Var_S(c_g)=    14.59; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=2026)
+     g=U={y>=2}  : Var_offS(c_g)=    10.42  p*rho^2=    10.55  ratio=0.99  Var_S(c_g)=    14.59; no applicable fold (least e over folds: e=0 at t=71, e/p=0.00, k=1168)
+     g=top y=7   : Var_offS(c_g)=     3.19  p*rho^2=     3.34  ratio=0.96  Var_S(c_g)=     8.27; no applicable fold (least e over folds: e=9 at t=1, e/p=0.09, k=392)
+     g=y<=alpha  : Var_offS(c_g)=     5.90  p*rho^2=     5.89  ratio=1.00  Var_S(c_g)=     5.67; no applicable fold (least e over folds: e=0 at t=40, e/p=0.00, k=2834)
+p107_K7.txt                    p=107 s= 381 a=3.561 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.248 0.153 0.11  0.102 0.102 0.   ]  predicted (M) [0.24  0.148 0.106 0.099 0.099 0.005]
+     g=tangents  : Var_offS(c_g)=     7.78  p*rho^2=     7.52  ratio=1.03  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=822)
+     g=U={y>=2}  : Var_offS(c_g)=     7.78  p*rho^2=     7.52  ratio=1.03  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=90, e/p=0.00, k=784)
+     g=top y=7   : Var_offS(c_g)=     6.11  p*rho^2=     5.91  ratio=1.03  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=5, e/p=0.00, k=608)
+     g=y<=alpha  : Var_offS(c_g)=     6.24  p*rho^2=     6.04  ratio=1.03  Var_S(c_g)=     0.00; no applicable fold (least e over folds: e=0 at t=40, e/p=0.00, k=2578)
+p109_K7.txt                    p=109 s= 399 a=3.661 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.195  0.168  0.146  0.115  0.09  -0.   ]  predicted (M) [0.192 0.167 0.147 0.116 0.09  0.005]
+     g=tangents  : Var_offS(c_g)=     8.69  p*rho^2=     8.51  ratio=1.02  Var_S(c_g)=     3.32; no applicable fold (least e over folds: e=6 at t=1, e/p=0.06, k=1409)
+     g=U={y>=2}  : Var_offS(c_g)=     8.69  p*rho^2=     8.51  ratio=1.02  Var_S(c_g)=     3.32; no applicable fold (least e over folds: e=0 at t=86, e/p=0.00, k=1105)
+     g=top y=7   : Var_offS(c_g)=     6.12  p*rho^2=     6.10  ratio=1.00  Var_S(c_g)=     5.53; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=635)
+     g=y<=alpha  : Var_offS(c_g)=     7.06  p*rho^2=     7.06  ratio=1.00  Var_S(c_g)=     7.18; no applicable fold (least e over folds: e=0 at t=28, e/p=0.00, k=3143)
+p113_K7.txt                    p=113 s= 381 a=3.372 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.229 0.177 0.128 0.114 0.045 0.   ]  predicted (M) [0.224 0.181 0.131 0.118 0.048 0.004]
+     g=tangents  : Var_offS(c_g)=     9.34  p*rho^2=    10.00  ratio=0.93  Var_S(c_g)=    31.61; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=1593)
+     g=U={y>=2}  : Var_offS(c_g)=     9.34  p*rho^2=    10.00  ratio=0.93  Var_S(c_g)=    31.61; no applicable fold (least e over folds: e=0 at t=86, e/p=0.00, k=1233)
+     g=top y=7   : Var_offS(c_g)=     5.07  p*rho^2=     5.58  ratio=0.91  Var_S(c_g)=    22.33; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=808)
+     g=y<=alpha  : Var_offS(c_g)=     7.63  p*rho^2=     7.55  ratio=1.01  Var_S(c_g)=     4.66; no applicable fold (least e over folds: e=0 at t=42, e/p=0.00, k=3034)
+p137_K7.txt                    p=137 s= 438 a=3.197 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.237 0.159 0.136 0.095 0.061 0.   ]  predicted (M) [0.232 0.155 0.135 0.096 0.06  0.003]
+     g=tangents  : Var_offS(c_g)=    12.89  p*rho^2=    12.60  ratio=1.02  Var_S(c_g)=     0.25; no applicable fold (least e over folds: e=0 at t=10, e/p=0.00, k=3229)
+     g=U={y>=2}  : Var_offS(c_g)=    12.89  p*rho^2=    12.60  ratio=1.02  Var_S(c_g)=     0.25; no applicable fold (least e over folds: e=0 at t=94, e/p=0.00, k=1430)
+     g=top y=7   : Var_offS(c_g)=     4.77  p*rho^2=     4.68  ratio=1.02  Var_S(c_g)=     1.00; no applicable fold (least e over folds: e=12 at t=1, e/p=0.09, k=751)
+     g=y<=alpha  : Var_offS(c_g)=     9.91  p*rho^2=     9.69  ratio=1.02  Var_S(c_g)=     0.25; no applicable fold (least e over folds: e=0 at t=52, e/p=0.00, k=4337)
+p139_K7.txt                    p=139 s= 453 a=3.259 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.226  0.182  0.142  0.099  0.041 -0.   ]  predicted (M) [0.222 0.19  0.143 0.103 0.041 0.003]
+     g=tangents  : Var_offS(c_g)=    12.67  p*rho^2=    13.07  ratio=0.97  Var_S(c_g)=    29.90; no applicable fold (least e over folds: e=0 at t=5, e/p=0.00, k=2545)
+     g=U={y>=2}  : Var_offS(c_g)=    12.67  p*rho^2=    13.07  ratio=0.97  Var_S(c_g)=    29.90; no applicable fold (least e over folds: e=0 at t=104, e/p=0.00, k=1765)
+     g=top y=7   : Var_offS(c_g)=     6.18  p*rho^2=     6.40  ratio=0.97  Var_S(c_g)=    15.61; no applicable fold (least e over folds: e=0 at t=6, e/p=0.00, k=930)
+     g=y<=alpha  : Var_offS(c_g)=     9.26  p*rho^2=     9.52  ratio=0.97  Var_S(c_g)=    20.26; no applicable fold (least e over folds: e=0 at t=39, e/p=0.00, k=6603)
+p41_K5.txt                     p= 41 s=  99 a=2.415 C= 5 support=5
+     eigenvalues/p of Cov_offS(a_i): observed [0.271 0.157 0.071 0.   ]  predicted (M) [0.262 0.162 0.071 0.017]
+     g=tangents  : Var_offS(c_g)=     4.22  p*rho^2=     4.14  ratio=1.02  Var_S(c_g)=     2.89; no applicable fold (least e over folds: e=0 at t=6, e/p=0.00, k=426)
+     g=U={y>=2}  : Var_offS(c_g)=     4.22  p*rho^2=     4.14  ratio=1.02  Var_S(c_g)=     2.89; no applicable fold (least e over folds: e=0 at t=21, e/p=0.00, k=190)
+     g=top y=5   : Var_offS(c_g)=     1.89  p*rho^2=     2.03  ratio=0.93  Var_S(c_g)=     4.30; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=148)
+     g=y<=alpha  : Var_offS(c_g)=     2.02  p*rho^2=     2.05  ratio=0.99  Var_S(c_g)=     2.54; no applicable fold (least e over folds: e=0 at t=13, e/p=0.00, k=526)
+p59_K7.txt                     p= 59 s= 195 a=3.305 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.209 0.166 0.154 0.095 0.04  0.   ]  predicted (M) [0.203 0.177 0.165 0.103 0.052 0.008]
+     g=tangents  : Var_offS(c_g)=     5.26  p*rho^2=     5.34  ratio=0.99  Var_S(c_g)=     6.67; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=602)
+     g=U={y>=2}  : Var_offS(c_g)=     5.26  p*rho^2=     5.34  ratio=0.99  Var_S(c_g)=     6.67; no applicable fold (least e over folds: e=0 at t=42, e/p=0.00, k=343)
+     g=top y=7   : Var_offS(c_g)=     2.26  p*rho^2=     2.52  ratio=0.90  Var_S(c_g)=     7.01; no applicable fold (least e over folds: e=17 at t=1, e/p=0.29, k=198)
+     g=y<=alpha  : Var_offS(c_g)=     4.22  p*rho^2=     4.41  ratio=0.96  Var_S(c_g)=     7.69; no applicable fold (least e over folds: e=0 at t=14, e/p=0.00, k=1134)
+p71_K7.txt                     p= 71 s= 189 a=2.662 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.266  0.21   0.073  0.064  0.034 -0.   ]  predicted (M) [0.279 0.204 0.075 0.065 0.035 0.004]
+     g=tangents  : Var_offS(c_g)=     8.34  p*rho^2=     8.40  ratio=0.99  Var_S(c_g)=     9.88; no applicable fold (least e over folds: e=0 at t=6, e/p=0.00, k=918)
+     g=U={y>=2}  : Var_offS(c_g)=     8.34  p*rho^2=     8.40  ratio=0.99  Var_S(c_g)=     9.88; no applicable fold (least e over folds: e=0 at t=45, e/p=0.00, k=574)
+     g=top y=7   : Var_offS(c_g)=     1.89  p*rho^2=     1.82  ratio=1.04  Var_S(c_g)=     0.10; no applicable fold (least e over folds: e=29 at t=1, e/p=0.41, k=150)
+     g=y<=alpha  : Var_offS(c_g)=     6.27  p*rho^2=     6.27  ratio=1.00  Var_S(c_g)=     6.32; no applicable fold (least e over folds: e=0 at t=16, e/p=0.00, k=1720)
+p73_K7.txt                     p= 73 s= 252 a=3.452 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.22  0.169 0.126 0.114 0.062 0.   ]  predicted (M) [0.224 0.168 0.131 0.117 0.064 0.007]
+     g=tangents  : Var_offS(c_g)=     5.98  p*rho^2=     5.87  ratio=1.02  Var_S(c_g)=     3.58; no applicable fold (least e over folds: e=8 at t=1, e/p=0.11, k=610)
+     g=U={y>=2}  : Var_offS(c_g)=     5.98  p*rho^2=     5.87  ratio=1.02  Var_S(c_g)=     3.58; no applicable fold (least e over folds: e=0 at t=58, e/p=0.00, k=494)
+     g=top y=7   : Var_offS(c_g)=     3.68  p*rho^2=     3.73  ratio=0.99  Var_S(c_g)=     4.75; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=376)
+     g=y<=alpha  : Var_offS(c_g)=     4.74  p*rho^2=     4.71  ratio=1.01  Var_S(c_g)=     4.00; no applicable fold (least e over folds: e=0 at t=24, e/p=0.00, k=1410)
+p83_K7.txt                     p= 83 s= 304 a=3.663 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.199  0.159  0.143  0.124  0.088 -0.   ]  predicted (M) [0.196 0.155 0.139 0.129 0.094 0.007]
+     g=tangents  : Var_offS(c_g)=     7.02  p*rho^2=     6.79  ratio=1.03  Var_S(c_g)=     1.93; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=1031)
+     g=U={y>=2}  : Var_offS(c_g)=     7.02  p*rho^2=     6.79  ratio=1.03  Var_S(c_g)=     1.93; no applicable fold (least e over folds: e=0 at t=61, e/p=0.00, k=713)
+     g=top y=7   : Var_offS(c_g)=     4.21  p*rho^2=     4.44  ratio=0.95  Var_S(c_g)=     9.61; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=487)
+     g=y<=alpha  : Var_offS(c_g)=     5.26  p*rho^2=     5.48  ratio=0.96  Var_S(c_g)=    10.28; no applicable fold (least e over folds: e=0 at t=18, e/p=0.00, k=2002)
+p89_K7.txt                     p= 89 s= 285 a=3.202 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.225 0.197 0.12  0.106 0.048 0.   ]  predicted (M) [0.226 0.195 0.124 0.104 0.051 0.005]
+     g=tangents  : Var_offS(c_g)=     8.75  p*rho^2=     8.60  ratio=1.02  Var_S(c_g)=     4.44; no applicable fold (least e over folds: e=0 at t=4, e/p=0.00, k=1174)
+     g=U={y>=2}  : Var_offS(c_g)=     8.75  p*rho^2=     8.60  ratio=1.02  Var_S(c_g)=     4.44; no applicable fold (least e over folds: e=0 at t=64, e/p=0.00, k=785)
+     g=top y=7   : Var_offS(c_g)=     3.67  p*rho^2=     3.68  ratio=1.00  Var_S(c_g)=     4.09; no applicable fold (least e over folds: e=8 at t=1, e/p=0.09, k=459)
+     g=y<=alpha  : Var_offS(c_g)=     5.85  p*rho^2=     5.74  ratio=1.02  Var_S(c_g)=     2.97; no applicable fold (least e over folds: e=0 at t=35, e/p=0.00, k=1995)
+p97_K7.txt                     p= 97 s= 237 a=2.443 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.276  0.161  0.089  0.038  0.023 -0.   ]  predicted (M) [0.286 0.168 0.091 0.05  0.025 0.003]
+     g=tangents  : Var_offS(c_g)=    10.97  p*rho^2=    11.79  ratio=0.93  Var_S(c_g)=    43.89; no applicable fold (least e over folds: e=0 at t=12, e/p=0.00, k=2094)
+     g=U={y>=2}  : Var_offS(c_g)=    10.97  p*rho^2=    11.79  ratio=0.93  Var_S(c_g)=    43.89; no applicable fold (least e over folds: e=0 at t=56, e/p=0.00, k=817)
+     g=top y=7   : Var_offS(c_g)=     1.73  p*rho^2=     2.07  ratio=0.84  Var_S(c_g)=    15.14; no applicable fold (least e over folds: e=34 at t=1, e/p=0.35, k=225)
+     g=y<=alpha  : Var_offS(c_g)=     7.10  p*rho^2=     7.21  ratio=0.98  Var_S(c_g)=    11.54; no applicable fold (least e over folds: e=0 at t=22, e/p=0.00, k=3752)
+p103_K7_G36.txt                p=103 s= 315 a=3.058 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.213 0.198 0.124 0.098 0.044 0.   ]  predicted (M) [0.213 0.198 0.128 0.1   0.047 0.004]
+     g=tangents  : Var_offS(c_g)=    10.41  p*rho^2=    10.39  ratio=1.00  Var_S(c_g)=     9.80; no applicable fold (least e over folds: e=0 at t=5, e/p=0.00, k=1951)
+     g=U={y>=2}  : Var_offS(c_g)=    10.41  p*rho^2=    10.39  ratio=1.00  Var_S(c_g)=     9.80; no applicable fold (least e over folds: e=0 at t=70, e/p=0.00, k=1037)
+     g=top y=7   : Var_offS(c_g)=     2.54  p*rho^2=     2.63  ratio=0.97  Var_S(c_g)=     5.55; no applicable fold (least e over folds: e=26 at t=1, e/p=0.25, k=265)
+     g=y<=alpha  : Var_offS(c_g)=     6.24  p*rho^2=     6.18  ratio=1.01  Var_S(c_g)=     4.18; no applicable fold (least e over folds: e=0 at t=39, e/p=0.00, k=2871)
+p127_K8_G36.txt                p=127 s= 465 a=3.661 C= 8 support=8
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.194  0.164  0.146  0.123  0.076  0.036 -0.   ]  predicted (M) [0.194 0.161 0.149 0.123 0.079 0.036 0.003]
+     g=tangents  : Var_offS(c_g)=    10.32  p*rho^2=    10.21  ratio=1.01  Var_S(c_g)=     6.59; no applicable fold (least e over folds: e=0 at t=2, e/p=0.00, k=1960)
+     g=U={y>=2}  : Var_offS(c_g)=    10.32  p*rho^2=    10.21  ratio=1.01  Var_S(c_g)=     6.59; no applicable fold (least e over folds: e=0 at t=99, e/p=0.00, k=1470)
+     g=top y=8   : Var_offS(c_g)=     2.76  p*rho^2=     2.76  ratio=1.00  Var_S(c_g)=     2.74; no applicable fold (least e over folds: e=29 at t=1, e/p=0.23, k=325)
+     g=y<=alpha  : Var_offS(c_g)=     9.22  p*rho^2=     9.16  ratio=1.01  Var_S(c_g)=     6.94; no applicable fold (least e over folds: e=0 at t=35, e/p=0.00, k=3967)
+p139_K8_G36.txt                p=139 s= 513 a=3.691 C= 8 support=8
+     eigenvalues/p of Cov_offS(a_i): observed [0.182 0.171 0.153 0.118 0.08  0.033 0.   ]  predicted (M) [0.184 0.171 0.151 0.12  0.082 0.036 0.003]
+     g=tangents  : Var_offS(c_g)=    11.18  p*rho^2=    11.02  ratio=1.01  Var_S(c_g)=     5.00; no applicable fold (least e over folds: e=0 at t=1, e/p=0.00, k=2435)
+     g=U={y>=2}  : Var_offS(c_g)=    11.18  p*rho^2=    11.02  ratio=1.01  Var_S(c_g)=     5.00; no applicable fold (least e over folds: e=0 at t=110, e/p=0.00, k=1597)
+     g=top y=8   : Var_offS(c_g)=     2.71  p*rho^2=     2.89  ratio=0.94  Var_S(c_g)=     9.44; no applicable fold (least e over folds: e=25 at t=1, e/p=0.18, k=363)
+     g=y<=alpha  : Var_offS(c_g)=    10.08  p*rho^2=    10.32  ratio=0.98  Var_S(c_g)=    19.19; no applicable fold (least e over folds: e=0 at t=32, e/p=0.00, k=5278)
+p97_K7_G36.txt                 p= 97 s= 303 a=3.124 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.207 0.185 0.152 0.087 0.045 0.   ]  predicted (M) [0.206 0.186 0.16  0.094 0.047 0.004]
+     g=tangents  : Var_offS(c_g)=     9.48  p*rho^2=     9.58  ratio=0.99  Var_S(c_g)=    12.51; no applicable fold (least e over folds: e=0 at t=3, e/p=0.00, k=1797)
+     g=U={y>=2}  : Var_offS(c_g)=     9.48  p*rho^2=     9.58  ratio=0.99  Var_S(c_g)=    12.51; no applicable fold (least e over folds: e=0 at t=64, e/p=0.00, k=1211)
+     g=top y=7   : Var_offS(c_g)=     3.57  p*rho^2=     3.63  ratio=0.99  Var_S(c_g)=     5.24; no applicable fold (least e over folds: e=6 at t=1, e/p=0.06, k=449)
+     g=y<=alpha  : Var_offS(c_g)=     6.51  p*rho^2=     6.59  ratio=0.99  Var_S(c_g)=     9.20; no applicable fold (least e over folds: e=0 at t=24, e/p=0.00, k=3438)
+wit_p43_C7_octa_s89.txt        p= 43 s=  89 a=2.070 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.268 0.121 0.061 0.03  0.004 0.   ]  predicted (M) [0.278 0.139 0.072 0.032 0.006 0.003]
+     g=tangents  : Var_offS(c_g)=     4.85  p*rho^2=     4.96  ratio=0.98  Var_S(c_g)=     7.22; no applicable fold (least e over folds: e=0 at t=8, e/p=0.00, k=556)
+     g=U={y>=2}  : Var_offS(c_g)=     4.85  p*rho^2=     4.96  ratio=0.98  Var_S(c_g)=     7.22; no applicable fold (least e over folds: e=0 at t=16, e/p=0.00, k=305)
+     g=top y=7   : Var_offS(c_g)=     0.65  p*rho^2=     0.71  ratio=0.92  Var_S(c_g)=     1.93; APPLICABLE fold t=1: e=32, k=37 < p, margin 2tk-t(p+1)+e = 62 (ok)
+     g=y<=alpha  : Var_offS(c_g)=     2.23  p*rho^2=     2.59  ratio=0.86  Var_S(c_g)=     9.94; no applicable fold (least e over folds: e=0 at t=16, e/p=0.00, k=668)
+wit_p43_C8_octa_s81.txt        p= 43 s=  81 a=1.884 C= 8 support=6
+     eigenvalues/p of Cov_offS(a_i): observed [0.181 0.122 0.039 0.021 0.   ]  predicted (M) [0.191 0.149 0.042 0.03  0.003]
+     g=tangents  : Var_offS(c_g)=     3.59  p*rho^2=     3.79  ratio=0.95  Var_S(c_g)=     8.40; no applicable fold (least e over folds: e=0 at t=12, e/p=0.00, k=600)
+     g=U={y>=2}  : Var_offS(c_g)=     3.59  p*rho^2=     3.79  ratio=0.95  Var_S(c_g)=     8.40; no applicable fold (least e over folds: e=0 at t=14, e/p=0.00, k=175)
+     g=top y=8   : Var_offS(c_g)=     0.28  p*rho^2=     0.36  ratio=0.79  Var_S(c_g)=     2.07; no applicable fold (least e over folds: e=46 at t=1, e/p=1.07, k=24)
+     g=y<=alpha  : Var_offS(c_g)=     3.59  p*rho^2=     3.79  ratio=0.95  Var_S(c_g)=     8.40; no applicable fold (least e over folds: e=0 at t=12, e/p=0.00, k=600)
+wit_p43_C8_octa_s89.txt        p= 43 s=  89 a=2.070 C= 8 support=8
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.274  0.132  0.052  0.024  0.007  0.005 -0.   ]  predicted (M) [0.283 0.138 0.062 0.035 0.009 0.006 0.003]
+     g=tangents  : Var_offS(c_g)=     4.97  p*rho^2=     5.01  ratio=0.99  Var_S(c_g)=     5.79; no applicable fold (least e over folds: e=0 at t=7, e/p=0.00, k=595)
+     g=U={y>=2}  : Var_offS(c_g)=     4.97  p*rho^2=     5.01  ratio=0.99  Var_S(c_g)=     5.79; no applicable fold (least e over folds: e=0 at t=15, e/p=0.00, k=352)
+     g=top y=8   : Var_offS(c_g)=     0.16  p*rho^2=     0.19  ratio=0.87  Var_S(c_g)=     0.69; no applicable fold (least e over folds: e=55 at t=1, e/p=1.28, k=21)
+     g=y<=alpha  : Var_offS(c_g)=     2.49  p*rho^2=     2.56  ratio=0.97  Var_S(c_g)=     3.93; no applicable fold (least e over folds: e=0 at t=18, e/p=0.00, k=590)
+wit_p53_C8_octa_s105.txt       p= 53 s= 105 a=1.981 C= 8 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [ 0.27   0.069  0.033  0.03   0.009 -0.   ]  predicted (M) [0.38  0.078 0.032 0.029 0.013 0.002]
+     g=tangents  : Var_offS(c_g)=     6.36  p*rho^2=     8.03  ratio=0.79  Var_S(c_g)=    51.84; no applicable fold (least e over folds: e=0 at t=8, e/p=0.00, k=794)
+     g=U={y>=2}  : Var_offS(c_g)=     6.36  p*rho^2=     8.03  ratio=0.79  Var_S(c_g)=    51.84; no applicable fold (least e over folds: e=0 at t=25, e/p=0.00, k=320)
+     g=top y=8   : Var_offS(c_g)=     0.29  p*rho^2=     0.33  ratio=0.87  Var_S(c_g)=     1.44; no applicable fold (least e over folds: e=60 at t=1, e/p=1.13, k=28)
+     g=y<=alpha  : Var_offS(c_g)=     6.36  p*rho^2=     8.03  ratio=0.79  Var_S(c_g)=    51.84; no applicable fold (least e over folds: e=0 at t=8, e/p=0.00, k=794)
+wit_p71_C7_icosa_s147.txt      p= 71 s= 147 a=2.070 C= 7 support=7
+     eigenvalues/p of Cov_offS(a_i): observed [0.209 0.161 0.045 0.028 0.018 0.   ]  predicted (M) [0.244 0.167 0.051 0.028 0.021 0.003]
+     g=tangents  : Var_offS(c_g)=     6.69  p*rho^2=     7.79  ratio=0.86  Var_S(c_g)=    44.90; no applicable fold (least e over folds: e=0 at t=8, e/p=0.00, k=1952)
+     g=U={y>=2}  : Var_offS(c_g)=     6.69  p*rho^2=     7.79  ratio=0.86  Var_S(c_g)=    44.90; no applicable fold (least e over folds: e=0 at t=28, e/p=0.00, k=605)
+     g=top y=7   : Var_offS(c_g)=     0.80  p*rho^2=     1.00  ratio=0.80  Var_S(c_g)=     7.76; APPLICABLE fold t=1: e=45, k=70 < p, margin 2tk-t(p+1)+e = 113 (ok)
+     g=y<=alpha  : Var_offS(c_g)=     4.49  p*rho^2=     4.63  ratio=0.97  Var_S(c_g)=     9.16; no applicable fold (least e over folds: e=0 at t=26, e/p=0.00, k=1694)
+wit_0_p127.txt                 p=127 s= 622 a=4.898 C=10 support=10
+     eigenvalues/p of Cov_offS(a_i): observed [0.17  0.16  0.133 0.112 0.083 0.059 0.05  0.025 0.   ]  predicted (M) [0.169 0.159 0.134 0.112 0.084 0.06  0.05  0.026 0.003]
+     g=tangents  : Var_offS(c_g)=     4.42  p*rho^2=     4.29  ratio=1.03  Var_S(c_g)=     1.00; no applicable fold (least e over folds: e=21 at t=1, e/p=0.17, k=559)
+     g=U={y>=2}  : Var_offS(c_g)=     4.42  p*rho^2=     4.29  ratio=1.03  Var_S(c_g)=     1.00; no applicable fold (least e over folds: e=0 at t=114, e/p=0.00, k=1114)
+     g=top y=10  : Var_offS(c_g)=     2.10  p*rho^2=     2.25  ratio=0.93  Var_S(c_g)=     5.96; no applicable fold (least e over folds: e=44 at t=1, e/p=0.35, k=250)
+     g=y<=alpha  : Var_offS(c_g)=    10.52  p*rho^2=    10.57  ratio=1.00  Var_S(c_g)=    11.70; no applicable fold (least e over folds: e=0 at t=25, e/p=0.00, k=4291)
+wit_0_p211.txt                 p=211 s=1138 a=5.393 C=11 support=11
+     eigenvalues/p of Cov_offS(a_i): observed [0.167 0.147 0.129 0.104 0.088 0.065 0.043 0.037 0.018 0.   ]  predicted (M) [0.163 0.149 0.134 0.108 0.088 0.067 0.043 0.035 0.02  0.001]
+     g=tangents  : Var_offS(c_g)=     5.41  p*rho^2=     5.13  ratio=1.06  Var_S(c_g)=     1.06
+     g=U={y>=2}  : Var_offS(c_g)=     5.41  p*rho^2=     5.13  ratio=1.06  Var_S(c_g)=     1.06
+     g=top y=11  : Var_offS(c_g)=     2.72  p*rho^2=     3.03  ratio=0.90  Var_S(c_g)=     8.76
+     g=y<=alpha  : Var_offS(c_g)=    16.27  p*rho^2=    16.85  ratio=0.97  Var_S(c_g)=    18.91
+wit_0_p499.txt                 p=499 s=3045 a=6.102 C=13 support=13
+     eigenvalues/p of Cov_offS(a_i): observed [0.158 0.145 0.129 0.113 0.09  0.063 0.052 0.034 0.021 0.017 0.006 0.   ]  predicted (M) [0.155 0.145 0.128 0.108 0.09  0.064 0.053 0.036 0.021 0.017 0.006 0.   ]
+     g=tangents  : Var_offS(c_g)=     6.77  p*rho^2=     6.69  ratio=1.01  Var_S(c_g)=     1.18
+     g=U={y>=2}  : Var_offS(c_g)=     6.77  p*rho^2=     6.69  ratio=1.01  Var_S(c_g)=     1.18
+     g=top y=13  : Var_offS(c_g)=     2.21  p*rho^2=     2.33  ratio=0.95  Var_S(c_g)=    11.09
+     g=y<=alpha  : Var_offS(c_g)=    39.08  p*rho^2=    40.20  ratio=0.97  Var_S(c_g)=    44.68
+wit_4_p127.txt                 p=127 s= 618 a=4.866 C=10 support=10
+     eigenvalues/p of Cov_offS(a_i): observed [0.172 0.16  0.132 0.115 0.084 0.058 0.05  0.022 0.   ]  predicted (M) [0.171 0.159 0.131 0.115 0.086 0.059 0.05  0.023 0.003]
+     g=tangents  : Var_offS(c_g)=     4.36  p*rho^2=     4.23  ratio=1.03  Var_S(c_g)=     0.93; no applicable fold (least e over folds: e=22 at t=1, e/p=0.17, k=547)
+     g=U={y>=2}  : Var_offS(c_g)=     4.36  p*rho^2=     4.23  ratio=1.03  Var_S(c_g)=     0.93; no applicable fold (least e over folds: e=0 at t=113, e/p=0.00, k=1254)
+     g=top y=10  : Var_offS(c_g)=     1.88  p*rho^2=     1.97  ratio=0.96  Var_S(c_g)=     4.18; no applicable fold (least e over folds: e=54 at t=1, e/p=0.43, k=213)
+     g=y<=alpha  : Var_offS(c_g)=    10.49  p*rho^2=    10.49  ratio=1.00  Var_S(c_g)=    10.44; no applicable fold (least e over folds: e=0 at t=25, e/p=0.00, k=4402)
+wit_4_p211.txt                 p=211 s=1147 a=5.436 C=11 support=11
+     eigenvalues/p of Cov_offS(a_i): observed [0.164 0.145 0.133 0.107 0.088 0.068 0.043 0.033 0.025 0.   ]  predicted (M) [0.163 0.149 0.134 0.109 0.087 0.068 0.044 0.032 0.023 0.001]
+     g=tangents  : Var_offS(c_g)=     4.79  p*rho^2=     4.65  ratio=1.03  Var_S(c_g)=     0.78
+     g=U={y>=2}  : Var_offS(c_g)=     4.79  p*rho^2=     4.65  ratio=1.03  Var_S(c_g)=     0.78
+     g=top y=11  : Var_offS(c_g)=     3.90  p*rho^2=     3.42  ratio=1.14  Var_S(c_g)=     6.70
+     g=y<=alpha  : Var_offS(c_g)=    16.37  p*rho^2=    16.89  ratio=0.97  Var_S(c_g)=    19.20
+wit_4_p499.txt                 p=499 s=3093 a=6.198 C=13 support=13
+     eigenvalues/p of Cov_offS(a_i): observed [0.158 0.144 0.129 0.101 0.087 0.065 0.052 0.036 0.021 0.017 0.009 0.   ]  predicted (M) [0.155 0.144 0.129 0.107 0.091 0.065 0.051 0.037 0.022 0.016 0.009 0.   ]
+     g=tangents  : Var_offS(c_g)=     6.18  p*rho^2=     5.98  ratio=1.03  Var_S(c_g)=     0.96
+     g=U={y>=2}  : Var_offS(c_g)=     6.18  p*rho^2=     5.98  ratio=1.03  Var_S(c_g)=     0.96
+     g=top y=13  : Var_offS(c_g)=     3.24  p*rho^2=     3.26  ratio=0.99  Var_S(c_g)=     7.57
+     g=y<=alpha  : Var_offS(c_g)=    39.13  p*rho^2=    40.57  ratio=0.96  Var_S(c_g)=    44.12
+wit_6_p127.txt                 p=127 s= 531 a=4.181 C=10 support=10
+     eigenvalues/p of Cov_offS(a_i): observed [0.185 0.17  0.145 0.106 0.083 0.048 0.031 0.003 0.   ]  predicted (M) [0.185 0.17  0.145 0.106 0.083 0.05  0.033 0.004 0.001]
+     g=tangents  : Var_offS(c_g)=     7.22  p*rho^2=     7.06  ratio=1.02  Var_S(c_g)=     2.24; no applicable fold (least e over folds: e=8 at t=1, e/p=0.06, k=1114)
+     g=U={y>=2}  : Var_offS(c_g)=     7.22  p*rho^2=     7.06  ratio=1.02  Var_S(c_g)=     2.24; no applicable fold (least e over folds: e=0 at t=107, e/p=0.00, k=1435)
+     g=top y=10  : Var_offS(c_g)=     0.26  p*rho^2=     0.28  ratio=0.94  Var_S(c_g)=     0.80; no applicable fold (least e over folds: e=156 at t=1, e/p=1.23, k=65)
+     g=y<=alpha  : Var_offS(c_g)=     9.79  p*rho^2=     9.79  ratio=1.00  Var_S(c_g)=     9.68; no applicable fold (least e over folds: e=0 at t=42, e/p=0.00, k=4309)
+wit_6_p211.txt                 p=211 s=1117 a=5.294 C=11 support=11
+     eigenvalues/p of Cov_offS(a_i): observed [0.164 0.146 0.14  0.11  0.087 0.065 0.042 0.033 0.015 0.   ]  predicted (M) [0.163 0.15  0.135 0.108 0.091 0.066 0.042 0.035 0.015 0.001]
+     g=tangents  : Var_offS(c_g)=     5.05  p*rho^2=     5.14  ratio=0.98  Var_S(c_g)=     2.30
+     g=U={y>=2}  : Var_offS(c_g)=     5.05  p*rho^2=     5.14  ratio=0.98  Var_S(c_g)=     2.30
+     g=top y=11  : Var_offS(c_g)=     2.15  p*rho^2=     2.24  ratio=0.96  Var_S(c_g)=     7.16
+     g=y<=alpha  : Var_offS(c_g)=    16.20  p*rho^2=    16.37  ratio=0.99  Var_S(c_g)=    19.05
+wit_6_p499.txt                 p=499 s=3010 a=6.032 C=13 support=13
+     eigenvalues/p of Cov_offS(a_i): observed [0.158 0.142 0.127 0.11  0.088 0.061 0.052 0.033 0.02  0.017 0.005 0.   ]  predicted (M) [0.156 0.146 0.128 0.11  0.089 0.064 0.052 0.034 0.02  0.017 0.006 0.   ]
+     g=tangents  : Var_offS(c_g)=     6.63  p*rho^2=     6.61  ratio=1.00  Var_S(c_g)=     1.07
+     g=U={y>=2}  : Var_offS(c_g)=     6.63  p*rho^2=     6.61  ratio=1.00  Var_S(c_g)=     1.07
+     g=top y=13  : Var_offS(c_g)=     1.96  p*rho^2=     2.08  ratio=0.94  Var_S(c_g)=     9.28
+     g=y<=alpha  : Var_offS(c_g)=    38.41  p*rho^2=    39.78  ratio=0.97  Var_S(c_g)=    45.22
+S_A(27): q=27 s=54 loads [470  27  52 208]
+     g=tangents  : Var_offS(c_g)=0.435  Var_S(c_g)=2.283  (values off S: [2, 18, 19])
+     g=U={y>=2}  : Var_offS(c_g)=0.435  Var_S(c_g)=2.283  (values off S: [9, 10, 26])

@@ -1,0 +1,28 @@
+(a) feasible alpha (grid step 0.005).  moment window = [(C - sqrt(C^2-4C))/2, (C + sqrt(C^2-4C))/2]
+  C= 4: window [2.0000, 2.0000]  moments feasible [(2.0, 2.0)]   moments + Theorem A (all t) feasible [(2.0, 2.0)]
+  C= 5: window [1.3820, 3.6180]  moments feasible [(1.385, 3.615)]   moments + Theorem A (all t) feasible [(1.5, 3.615)]
+  C= 6: window [1.2679, 4.7321]  moments feasible [(1.27, 4.73)]   moments + Theorem A (all t) feasible [(1.5, 4.73)]
+  C= 7: window [1.2087, 5.7913]  moments feasible [(1.21, 5.79)]   moments + Theorem A (all t) feasible [(1.5, 5.79)]
+  C= 8: window [1.1716, 6.8284]  moments feasible [(1.175, 6.825)]   moments + Theorem A (all t) feasible [(1.5, 6.825)]
+  C= 9: window [1.1459, 7.8541]  moments feasible [(1.15, 7.85)]   moments + Theorem A (all t) feasible [(1.5, 7.85)]
+  C=10: window [1.1270, 8.8730]  moments feasible [(1.13, 8.87)]   moments + Theorem A (all t) feasible [(1.5, 8.87)]
+  C=11: window [1.1125, 9.8875]  moments feasible [(1.115, 9.885)]   moments + Theorem A (all t) feasible [(1.5, 9.885)]
+  C=12: window [1.1010, 10.8990]  moments feasible [(1.105, 10.895)]   moments + Theorem A (all t) feasible [(1.5, 10.895)]
+  C=13: window [1.0917, 11.9083]  moments feasible [(1.095, 11.905)]   moments + Theorem A (all t) feasible [(1.5, 11.905)]
+  C=14: window [1.0839, 12.9161]  moments feasible [(1.085, 12.915)]   moments + Theorem A (all t) feasible [(1.5, 12.915)]
+(b) alpha-ranges where Theorem A (fold t) cuts off some moment-feasible type: min_type E_t^2 < beta_t
+  C= 8 t=2: cut for alpha in [(2.44, 2.495)], max of beta_t - min E_t^2 = 0.0023
+  C= 9 t=2: cut for alpha in [(2.345, 2.495)], max of beta_t - min E_t^2 = 0.0135
+  C=10 t=2: cut for alpha in [(2.28, 2.495)], max of beta_t - min E_t^2 = 0.0256
+  C=11 t=2: cut for alpha in [(2.23, 2.495)], max of beta_t - min E_t^2 = 0.0369
+  C=11 t=3: cut for alpha in [(3.46, 3.495)], max of beta_t - min E_t^2 = 0.0012
+  C=12 t=2: cut for alpha in [(2.19, 2.495)], max of beta_t - min E_t^2 = 0.0467
+  C=12 t=3: cut for alpha in [(3.39, 3.495)], max of beta_t - min E_t^2 = 0.0081
+  C=13 t=2: cut for alpha in [(2.16, 2.495)], max of beta_t - min E_t^2 = 0.0557
+  C=13 t=3: cut for alpha in [(3.335, 3.495)], max of beta_t - min E_t^2 = 0.0165
+  C=14 t=2: cut for alpha in [(2.135, 2.495)], max of beta_t - min E_t^2 = 0.0635
+  C=14 t=3: cut for alpha in [(3.29, 3.495)], max of beta_t - min E_t^2 = 0.0265
+  C=14 t=4: cut for alpha in [(4.47, 4.495)], max of beta_t - min E_t^2 = 0.0007
+(c) finite exact scan: sizes s removed by Theorem A' (finite form, all folds t) for ALL integer types
+  C=4, primes 5 <= p < 200: moment-feasible sizes 1986, removed 2, of which in the t = 1 range s < (3p+1)/2: 2; removed with s >= (3p+1)/2: []
+  C=5, primes 5 <= p < 48: moment-feasible sizes 830, removed 52, of which in the t = 1 range s < (3p+1)/2: 52; removed with s >= (3p+1)/2: []

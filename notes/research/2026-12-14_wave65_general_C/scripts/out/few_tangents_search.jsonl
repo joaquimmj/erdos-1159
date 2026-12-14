@@ -1,0 +1,25 @@
+{"q": 7, "m": 1, "s": 10, "bound": 33, "steps": 60000, "min_positive_offN": 35, "violations": 0, "smallest_t1_seen": [41], "next_fold_found": false}
+{"q": 7, "m": 1, "s": 12, "bound": 17, "steps": 60000, "min_positive_offN": 21, "violations": 0, "smallest_t1_seen": [27, 29, 30], "next_fold_found": false}
+{"q": 7, "m": 1, "s": 13, "bound": 9, "steps": 60000, "min_positive_offN": 14, "violations": 0, "smallest_t1_seen": [20, 23, 24, 25], "next_fold_found": false}
+{"q": 7, "m": 1, "s": 15, "bound": 6, "steps": 60000, "min_positive_offN": 6, "violations": 0, "smallest_t1_seen": [6, 11, 14, 15], "next_fold_found": false}
+{"q": 7, "m": 1, "s": 17, "bound": 4, "steps": 60000, "min_positive_offN": 4, "violations": 0, "smallest_t1_seen": [4, 5, 7, 8], "next_fold_found": false}
+{"q": 7, "m": 1, "s": 18, "bound": 3, "steps": 60000, "min_positive_offN": 3, "violations": 0, "smallest_t1_seen": [3, 4, 5, 6], "next_fold_found": false}
+{"q": 7, "m": 1, "s": 19, "bound": 2, "steps": 60000, "min_positive_offN": 2, "violations": 0, "smallest_t1_seen": [2, 3, 4, 5], "next_fold_found": false}
+{"q": 9, "m": 1, "s": 21, "bound": 6, "steps": 60000, "min_positive_offN": 6, "violations": 0, "smallest_t1_seen": [6, 7, 11, 12], "next_fold_found": false}
+{"q": 9, "m": 1, "s": 22, "bound": 5, "steps": 60000, "min_positive_offN": 5, "violations": 0, "smallest_t1_seen": [5, 6, 9, 10], "next_fold_found": false}
+{"q": 9, "m": 1, "s": 24, "bound": 3, "steps": 60000, "min_positive_offN": 3, "violations": 0, "smallest_t1_seen": [3, 4, 5, 6], "next_fold_found": false}
+{"q": 11, "m": 1, "s": 20, "bound": 25, "steps": 60000, "min_positive_offN": 33, "violations": 0, "smallest_t1_seen": [43, 49, 53, 54], "next_fold_found": false}
+{"q": 11, "m": 1, "s": 27, "bound": 6, "steps": 60000, "min_positive_offN": 6, "violations": 0, "smallest_t1_seen": [6, 7, 11, 12], "next_fold_found": false}
+{"q": 11, "m": 1, "s": 29, "bound": 4, "steps": 60000, "min_positive_offN": 4, "violations": 0, "smallest_t1_seen": [4, 5, 6, 7], "next_fold_found": false}
+{"q": 11, "m": 1, "s": 30, "bound": 3, "steps": 60000, "min_positive_offN": 3, "violations": 0, "smallest_t1_seen": [3, 4, 5, 6], "next_fold_found": false}
+{"q": 8, "m": 1, "s": 20, "bound": 4, "steps": 60000, "min_positive_offN": 4, "violations": 0, "smallest_t1_seen": [4, 5, 7, 8], "next_fold_found": false}
+{"q": 7, "m": 2, "s": 21, "bound": 7, "steps": 60000, "min_positive_offN": 7, "violations": 0, "smallest_t1_seen": [18, 22, 24, 25], "next_fold_found": false}
+{"q": 7, "m": 2, "s": 23, "bound": 5, "steps": 60000, "min_positive_offN": 5, "violations": 0, "smallest_t1_seen": [12, 13, 14, 15], "next_fold_found": false}
+{"q": 7, "m": 2, "s": 25, "bound": 3, "steps": 60000, "min_positive_offN": 3, "violations": 0, "smallest_t1_seen": [6, 7, 8, 9], "next_fold_found": false}
+{"q": 7, "m": 2, "s": 26, "bound": 2, "steps": 60000, "min_positive_offN": 2, "violations": 0, "smallest_t1_seen": [3, 4, 5, 6], "next_fold_found": false}
+{"q": 9, "m": 2, "s": 30, "bound": 6, "steps": 60000, "min_positive_offN": 6, "violations": 0, "smallest_t1_seen": [15, 16, 17, 18], "next_fold_found": false}
+{"q": 5, "m": 2, "s": 16, "bound": 4, "steps": 60000, "min_positive_offN": 4, "violations": 0, "smallest_t1_seen": [9, 10, 11, 12], "next_fold_found": false}
+{"q": 5, "m": 2, "s": 18, "bound": 2, "steps": 60000, "min_positive_offN": 2, "violations": 0, "smallest_t1_seen": [3, 4, 5, 6], "next_fold_found": false}
+{"q": 5, "m": 3, "s": 22, "bound": 3, "steps": 60000, "min_positive_offN": 3, "violations": 0, "smallest_t1_seen": [7, 8, 9, 10], "next_fold_found": false}
+{"q": 7, "m": 0, "s": 9, "bound": 5, "steps": 30000, "min_positive_offN": 5, "violations": 0, "smallest_t1_seen": [0, 5, 6, 8], "next_fold_found": true}
+{"q": 7, "m": 0, "s": 12, "bound": 2, "steps": 30000, "min_positive_offN": 2, "violations": 0, "smallest_t1_seen": [0, 2, 3, 4], "next_fold_found": true}

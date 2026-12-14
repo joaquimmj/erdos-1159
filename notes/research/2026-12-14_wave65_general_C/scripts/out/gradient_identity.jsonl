@@ -1,0 +1,13 @@
+{"label": "q7_cap4", "q": 7, "s": 16, "minload": 1, "cap": 4, "t1": 23, "degrees": [{"j": 3, "identity": true, "rows": 30, "rank": 22, "corank": 1, "generic": 1}]}
+{"label": "q7_s17", "q": 7, "s": 17, "minload": 1, "cap": 4, "t1": 20, "degrees": [{"j": 2, "identity": true, "rows": 18, "rank": 15, "corank": 5, "generic": 5}]}
+{"label": "q11_cap4", "q": 11, "s": 21, "minload": 1, "cap": 4, "t1": 84, "degrees": [{"j": 10, "identity": true, "rows": 198, "rank": 83, "corank": 1, "generic": 1}, {"j": 0, "identity": true, "rows": 3, "rank": 3, "corank": 81, "generic": 81}]}
+{"label": "q13_cap5", "q": 13, "s": 29, "minload": 1, "cap": 5, "t1": 71, "degrees": [{"j": 8, "identity": true, "rows": 135, "rank": 70, "corank": 1, "generic": 1}]}
+{"label": "q17_cap5", "q": 17, "s": 44, "minload": 1, "cap": 5, "t1": 92, "degrees": [{"j": 5, "identity": true, "rows": 63, "rank": 48, "corank": 44, "generic": 44}]}
+{"label": "q19_cap5", "q": 19, "s": 50, "minload": 1, "cap": 5, "t1": 123, "degrees": [{"j": 5, "identity": true, "rows": 63, "rank": 48, "corank": 75, "generic": 75}]}
+{"label": "p31_K5", "q": 31, "s": 77, "minload": 1, "cap": 5, "t1": 384, "degrees": [{"j": 14, "identity": true, "rows": 360, "rank": 255, "corank": 129, "generic": 129}]}
+{"label": "p41_K5", "q": 41, "s": 99, "minload": 1, "cap": 5, "t1": 672, "degrees": [{"j": 22, "identity": true, "rows": 828, "rank": 566, "corank": 106, "generic": 97}]}
+{"label": "p47_cap6", "q": 47, "s": 129, "minload": 1, "cap": 6, "t1": 696, "degrees": [{"j": 10, "identity": true, "rows": 198, "rank": 143, "corank": 553, "generic": 553}]}
+{"label": "SA9", "q": 9, "s": 18, "minload": 1, "cap": 4, "t1": 50, "degrees": [{"j": 7, "identity": true, "rows": 108, "rank": 49, "corank": 1, "generic": 1}]}
+{"label": "SA27", "q": 27, "s": 54, "minload": 1, "cap": 4, "t1": 470, "degrees": [{"j": 25, "identity": true, "rows": 1053, "rank": 469, "corank": 1, "generic": 1}]}
+{"label": "rand13", "q": 13, "s": 29, "minload": 0, "cap": 6, "t1": 43, "degrees": [{"j": 8, "identity": false, "rows": 135, "rank": 43, "corank": 0, "generic": 1}]}
+{"label": "rand31", "q": 31, "s": 77, "minload": 0, "cap": 8, "t1": 198, "degrees": [{"j": 14, "identity": false, "rows": 360, "rank": 198, "corank": 0, "generic": 1}]}

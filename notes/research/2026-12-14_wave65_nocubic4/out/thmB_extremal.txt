@@ -1,0 +1,4 @@
+p=7 cap4=False status=OPTIMAL |S_aff|=11 (solver LB 11) |R|=4 max collinear in R=3 R=[(0, 5), (1, 4), (2, 4), (4, 4)]
+p=7 cap4=True status=OPTIMAL |S_aff|=11 (solver LB 11) |R|=4 max collinear in R=3 R=[(0, 5), (1, 4), (2, 4), (4, 4)]
+p=13 cap4=False status=FEASIBLE |S_aff|=23 (solver LB 13) |R|=10 max collinear in R=6 R=[(0, 6), (4, 8), (4, 11), (7, 8), (8, 8), (10, 8), (10, 11), (11, 8), (12, 8), (12, 11)]
+p=13 cap=True status=UNKNOWN

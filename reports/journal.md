@@ -280,3 +280,10 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 
 ### 2026-12-14 — dev fusionnée dans main
 - À la demande : tout le travail de dev (vagues 59–64, journal, HANDOFF, compute/c17inv, note de reprise) est fusionné dans main (b5f734a), sans conflit ; README et article de main inchangés. Chemins temporaires et noms d'outils retirés de 4 notes avant la fusion. main et dev sont alignées.
+
+### 2026-12-14 — Vague 65 terminée et enregistrée (cas général)
+- Interpolation (seul outil propre aux premiers) : forme générale démontrée (théorème G), mais pour C ≥ 5 elle n'interdit que les tailles < 3p/2 ; pour C = 4 rien dans la fenêtre. Bootstrap bloqué par une identité exacte (lemme F). Une « borne dorée » 1,618p tentée est FAUSSE (triangle projectif).
+- Tangentes : la méthode donne seulement c(p) ≥ 4 ; aucun gain en C.
+- NoCubic4 : non démontré. Théorème partiel aux premiers pour la cubique à pointe : tout ensemble bloquant la contenant a ≥ 2p−2 points (atteint à p = 7, 11, 13) ; moitié basse de la fenêtre exclue pour cette famille.
+- Note : un agent a installé python-flint (pip) dans l'environnement.
+- Enregistré dans TRIED_LOG, BARRIERS, OVERVIEW.

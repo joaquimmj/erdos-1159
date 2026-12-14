@@ -1,0 +1,32 @@
+p=11 class=['W', 1, 0] N=12 rho=9 s=21 c=-1 u=0
+   n_(i,r): {'01': 36, '10': 48, '12': 15, '13': 6, '21': 6, '22': 3, '30': 7, '31': 12}
+   identity (*): lhs=11 rhs=11 ok=True;  D=28 formula=28 ok=True
+   even R-secants: r=2: 18 (of which tangents (2,2): 3), r=4: 0; R-clean points: 0 of 9; needed for the sign argument: more than (p-1)/2 = 5 balanced
+p=11 class=['W', 1, 8] N=6 rho=15 s=21 c=-1 u=6
+   n_(i,r): {'01': 60, '03': 6, '04': 6, '10': 24, '12': 21, '13': 9, '22': 3, '30': 1, '31': 3}
+   identity (*): lhs=29 rhs=29 ok=True;  D=28 formula=28 ok=True
+   even R-secants: r=2: 24 (of which tangents (2,2): 3), r=4: 6; R-clean points: 0 of 15; needed for the sign argument: more than (p-1)/2 = 5 balanced
+p=11 class=['N', 1, 8, [3, 4]] N=6 rho=15 s=21 c=-1 u=6
+   n_(i,r): {'01': 60, '03': 10, '04': 3, '10': 24, '12': 13, '13': 14, '21': 4, '22': 2, '30': 1, '31': 2}
+   identity (*): lhs=29 rhs=29 ok=True;  D=28 formula=28 ok=True
+   even R-secants: r=2: 15 (of which tangents (2,2): 2), r=4: 3; R-clean points: 0 of 15; needed for the sign argument: more than (p-1)/2 = 5 balanced
+p=11 class=['W', 1, 9] N=8 rho=13 s=21 c=-1 u=4
+   n_(i,r): {'01': 52, '03': 6, '10': 32, '12': 16, '13': 13, '21': 2, '22': 5, '30': 4, '31': 3}
+   identity (*): lhs=15 rhs=15 ok=True;  D=28 formula=28 ok=True
+   even R-secants: r=2: 21 (of which tangents (2,2): 5), r=4: 0; R-clean points: 0 of 13; needed for the sign argument: more than (p-1)/2 = 5 balanced
+p=11 class=['W', 2, 2] N=9 rho=12 s=21 c=-1 u=3
+   n_(i,r): {'01': 48, '04': 3, '10': 36, '12': 24, '13': 6, '22': 6, '30': 4, '31': 6}
+   identity (*): lhs=11 rhs=11 ok=True;  D=28 formula=28 ok=True
+   even R-secants: r=2: 30 (of which tangents (2,2): 6), r=4: 3; R-clean points: 0 of 12; needed for the sign argument: more than (p-1)/2 = 5 balanced
+p=11 class=['W', 2, 7] N=7 rho=14 s=21 c=-1 u=5
+   n_(i,r): {'01': 56, '03': 6, '04': 3, '10': 28, '12': 17, '13': 12, '21': 4, '22': 2, '30': 1, '31': 4}
+   identity (*): lhs=21 rhs=21 ok=True;  D=28 formula=28 ok=True
+   even R-secants: r=2: 19 (of which tangents (2,2): 2), r=4: 3; R-clean points: 0 of 14; needed for the sign argument: more than (p-1)/2 = 5 balanced
+p=11 class=['W', 2, 10] N=8 rho=13 s=21 c=-1 u=4
+   n_(i,r): {'01': 52, '03': 4, '04': 2, '10': 32, '12': 18, '13': 11, '21': 4, '22': 3, '30': 2, '31': 5}
+   identity (*): lhs=15 rhs=15 ok=True;  D=28 formula=28 ok=True
+   even R-secants: r=2: 21 (of which tangents (2,2): 3), r=4: 2; R-clean points: 0 of 13; needed for the sign argument: more than (p-1)/2 = 5 balanced
+p=11 class=['node-'] N=12 rho=9 s=21 c=-1 u=0
+   n_(i,r): {'01': 36, '10': 48, '12': 15, '13': 6, '21': 6, '22': 3, '30': 7, '31': 12}
+   identity (*): lhs=11 rhs=11 ok=True;  D=28 formula=28 ok=True
+   even R-secants: r=2: 18 (of which tangents (2,2): 3), r=4: 0; R-clean points: 0 of 9; needed for the sign argument: more than (p-1)/2 = 5 balanced

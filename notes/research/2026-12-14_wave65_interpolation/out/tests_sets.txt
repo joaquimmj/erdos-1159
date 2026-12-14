@@ -1,0 +1,109 @@
+# 1. stored prime sets: Theorem A' for t = 1..C  (applicability needs e < p - max(C,t))
+q7_cap4.txt                        p=  7 s=  16 a=2.286 C= 4  t=1:e=0,ok(+10) t=2:e=6,vacuous t=3:e=12,vacuous t=4:e=18,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.43
+q11_cap4.txt                       p= 11 s=  21 a=1.909 C= 4  t=1:e=0,ok(+8) t=2:e=12,vacuous t=3:e=22,vacuous t=4:e=32,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.45
+q13_cap5.txt                       p= 13 s=  29 a=2.231 C= 5  t=1:e=0,ok(+18) t=2:e=11,vacuous t=3:e=23,vacuous t=4:e=34,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.23
+q17_cap5.txt                       p= 17 s=  44 a=2.588 C= 5  t=1:e=0,ok(+36) t=2:e=13,vacuous t=3:e=26,vacuous t=4:e=41,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.06
+q19_cap5.txt                       p= 19 s=  50 a=2.632 C= 5  t=1:e=0,ok(+42) t=2:e=15,vacuous t=3:e=29,vacuous t=4:e=45,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.05
+q7_cap4_k5_s16.txt                 p=  7 s=  16 a=2.286 C= 4  t=1:e=0,ok(+10) t=2:e=6,vacuous t=3:e=12,vacuous t=4:e=18,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.43
+q7_cap4_k5_s17.txt                 p=  7 s=  17 a=2.429 C= 4  t=1:e=0,ok(+12) t=2:e=6,vacuous t=3:e=11,vacuous t=4:e=18,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.43
+q7_cap4_k6_s19.txt                 p=  7 s=  19 a=2.714 C= 4  t=1:e=0,ok(+16) t=2:e=5,vacuous t=3:e=10,vacuous t=4:e=16,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.29
+q7_cap4_k6_s20.txt                 p=  7 s=  20 a=2.857 C= 4  t=1:e=0,ok(+18) t=2:e=5,vacuous t=3:e=10,vacuous t=4:e=15,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.29
+p31_K5_octa.txt                    p= 31 s=  77 a=2.484 C= 5  t=1:e=0,ok(+60) t=2:e=27,vacuous t=3:e=51,vacuous t=4:e=77,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.03
+p37_K5_singer_7_1.txt              p= 37 s=  84 a=2.270 C= 5  t=1:e=0,ok(+56) t=2:e=34,vacuous t=3:e=65,vacuous t=4:e=97,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.05
+p43_K5_klein.txt                   p= 43 s= 101 a=2.349 C= 5  t=1:e=0,ok(+72) t=2:e=40,vacuous t=3:e=74,vacuous t=4:e=111,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.05
+p47_K6_octa.txt                    p= 47 s= 129 a=2.745 C= 6  t=1:e=0,ok(+116) t=2:e=37,ok(+229) t=3:e=70,vacuous t=4:e=108,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.09
+p47_K6_singer_37_0.txt             p= 47 s= 148 a=3.149 C= 6  t=1:e=0,ok(+154) t=2:e=29,ok(+265) t=3:e=61,vacuous t=4:e=96,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.26
+p47_K6_singer_37_1.txt             p= 47 s= 148 a=3.149 C= 6  t=1:e=0,ok(+154) t=2:e=29,ok(+265) t=3:e=61,vacuous t=4:e=96,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.26
+p53_K6_singer_7_1.txt              p= 53 s= 168 a=3.170 C= 6  t=1:e=0,ok(+176) t=2:e=34,ok(+310) t=3:e=70,vacuous t=4:e=109,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.25
+p61_K6_singer_13_1.txt             p= 61 s= 182 a=2.984 C= 6  t=1:e=0,ok(+180) t=2:e=43,ok(+331) t=3:e=83,vacuous t=4:e=131,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.20
+p67_K6_singer_31_1.txt             p= 67 s= 217 a=3.239 C= 6  t=1:e=0,ok(+232) t=2:e=41,ok(+401) t=3:e=88,vacuous t=4:e=136,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.30
+p79_K6_singer_43_1.txt             p= 79 s= 301 a=3.810 C= 6  t=1:e=0,ok(+364) t=2:e=49,ok(+657) t=3:e=95,vacuous t=4:e=143,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.30
+t_31_5.txt                         p= 31 s=  77 a=2.484 C= 5  t=1:e=0,ok(+60) t=2:e=27,vacuous t=3:e=51,vacuous t=4:e=77,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.03
+t_37_5.txt                         p= 37 s=  77 a=2.081 C= 5  t=1:e=0,ok(+42) t=2:e=37,vacuous t=3:e=69,vacuous t=4:e=102,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.14
+t_43_5.txt                         p= 43 s= 101 a=2.349 C= 5  t=1:e=0,ok(+72) t=2:e=40,vacuous t=3:e=74,vacuous t=4:e=111,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.05
+t_67_6.txt                         p= 67 s= 217 a=3.239 C= 6  t=1:e=0,ok(+232) t=2:e=41,ok(+401) t=3:e=88,vacuous t=4:e=137,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.30
+PG2_47_cap6_129pts.txt             p= 47 s= 129 a=2.745 C= 6  t=1:e=0,ok(+116) t=2:e=37,ok(+229) t=3:e=70,vacuous t=4:e=108,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.09
+PG2_47_cap6_148pts.txt             p= 47 s= 148 a=3.149 C= 6  t=1:e=0,ok(+154) t=2:e=29,ok(+265) t=3:e=61,vacuous t=4:e=96,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.26
+PG2_67_cap6_217pts.txt             p= 67 s= 217 a=3.239 C= 6  t=1:e=0,ok(+232) t=2:e=41,ok(+401) t=3:e=88,vacuous t=4:e=136,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.30
+PG2_79_cap6_301pts.txt             p= 79 s= 301 a=3.810 C= 6  t=1:e=0,ok(+364) t=2:e=49,ok(+657) t=3:e=95,vacuous t=4:e=143,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.30
+p101_K7.txt                        p=101 s= 327 a=3.238 C= 7  t=1:e=0,ok(+350) t=2:e=58,ok(+586) t=3:e=123,vacuous t=4:e=200,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.36
+p103_K7.txt                        p=103 s= 315 a=3.058 C= 7  t=1:e=0,ok(+320) t=2:e=66,ok(+558) t=3:e=137,vacuous t=4:e=217,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.29
+p107_K7.txt                        p=107 s= 381 a=3.561 C= 7  t=1:e=0,ok(+440) t=2:e=47,ok(+687) t=3:e=113,vacuous t=4:e=193,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.50
+p109_K7.txt                        p=109 s= 399 a=3.661 C= 7  t=1:e=0,ok(+470) t=2:e=54,ok(+774) t=3:e=118,vacuous t=4:e=194,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.44
+p113_K7.txt                        p=113 s= 381 a=3.372 C= 7  t=1:e=0,ok(+422) t=2:e=62,ok(+702) t=3:e=131,vacuous t=4:e=215,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.39
+p137_K7.txt                        p=137 s= 438 a=3.197 C= 7  t=1:e=0,ok(+464) t=2:e=95,ok(+855) t=3:e=178,vacuous t=4:e=278,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.26
+p139_K7.txt                        p=139 s= 453 a=3.259 C= 7  t=1:e=0,ok(+488) t=2:e=80,ok(+820) t=3:e=169,vacuous t=4:e=273,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.37
+p41_K5.txt                         p= 41 s=  99 a=2.415 C= 5  t=1:e=0,ok(+74) t=2:e=36,vacuous t=3:e=69,vacuous t=4:e=104,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.00
+p59_K7.txt                         p= 59 s= 195 a=3.305 C= 7  t=1:e=0,ok(+212) t=2:e=37,ok(+373) t=3:e=73,vacuous t=4:e=115,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.25
+p71_K7.txt                         p= 71 s= 189 a=2.662 C= 7  t=1:e=0,ok(+164) t=2:e=51,ok(+299) t=3:e=105,vacuous t=4:e=165,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.18
+p73_K7.txt                         p= 73 s= 252 a=3.452 C= 7  t=1:e=0,ok(+284) t=2:e=36,ok(+456) t=3:e=81,vacuous t=4:e=135,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.41
+p83_K7.txt                         p= 83 s= 304 a=3.663 C= 7  t=1:e=0,ok(+358) t=2:e=48,ok(+624) t=3:e=94,vacuous t=4:e=149,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.34
+p89_K7.txt                         p= 89 s= 285 a=3.202 C= 7  t=1:e=0,ok(+302) t=2:e=55,ok(+523) t=3:e=111,vacuous t=4:e=178,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.30
+p97_K7.txt                         p= 97 s= 237 a=2.443 C= 7  t=1:e=0,ok(+182) t=2:e=80,ok(+376) t=3:e=157,vacuous t=4:e=241,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.10
+p103_K7_G36.txt                    p=103 s= 315 a=3.058 C= 7  t=1:e=0,ok(+320) t=2:e=70,ok(+578) t=3:e=138,vacuous t=4:e=217,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.25
+p127_K8_G36.txt                    p=127 s= 465 a=3.661 C= 8  t=1:e=0,ok(+548) t=2:e=66,ok(+918) t=3:e=138,vacuous t=4:e=224,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.42
+p139_K8_G36.txt                    p=139 s= 513 a=3.691 C= 8  t=1:e=0,ok(+608) t=2:e=71,ok(+1015) t=3:e=150,vacuous t=4:e=243,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.43
+p97_K7_G36.txt                     p= 97 s= 303 a=3.124 C= 7  t=1:e=0,ok(+314) t=2:e=64,ok(+560) t=3:e=127,vacuous t=4:e=200,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.27
+wit_p43_C7_octa_s89.txt            p= 43 s=  89 a=2.070 C= 7  t=1:e=0,ok(+48) t=2:e=42,vacuous t=3:e=79,vacuous t=4:e=118,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.14
+wit_p43_C7_torus-2_s89.txt         p= 43 s=  89 a=2.070 C= 7  t=1:e=0,ok(+48) t=2:e=42,vacuous t=3:e=79,vacuous t=4:e=118,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.14
+wit_p43_C8_octa_s81.txt            p= 43 s=  81 a=1.884 C= 8  t=1:e=0,ok(+32) t=2:e=47,vacuous t=3:e=84,vacuous t=4:e=124,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.28
+wit_p43_C8_octa_s89.txt            p= 43 s=  89 a=2.070 C= 8  t=1:e=0,ok(+48) t=2:e=42,vacuous t=3:e=79,vacuous t=4:e=118,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.16
+wit_p53_C8_octa_s105.txt           p= 53 s= 105 a=1.981 C= 8  t=1:e=0,ok(+50) t=2:e=49,vacuous t=3:e=98,vacuous t=4:e=148,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.08
+wit_p71_C7_icosa_s147.txt          p= 71 s= 147 a=2.070 C= 7  t=1:e=0,ok(+80) t=2:e=70,vacuous t=3:e=130,vacuous t=4:e=195,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.08
+wit_p71_C8_icosa_s147.txt          p= 71 s= 147 a=2.070 C= 7  t=1:e=0,ok(+80) t=2:e=70,vacuous t=3:e=130,vacuous t=4:e=195,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = 0.08
+wit_0_p127.txt                     p=127 s= 622 a=4.898 C=10  t=1:e=0,ok(+862) t=2:e=36,ok(+1396) t=3:e=84,ok(+1650) t=4:e=149,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.64
+wit_0_p211.txt                     p=211 s=1138 a=5.393 C=11  t=1:e=0,ok(+1642) t=2:e=50,ok(+2690) t=3:e=117,ok(+3213) t=4:e=212,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.71
+wit_0_p499.txt                     p=499 s=3045 a=6.102 C=13  t=1:e=0,ok(+4592) t=2:e=85,ok(+7613) t=3:e=209,ok(+9251) t=4:e=391,ok(+9911)  | min_t>=2 (e-(p-max(C,t)))/p = -0.80
+wit_4_p127.txt                     p=127 s= 618 a=4.866 C=10  t=1:e=0,ok(+854) t=2:e=36,ok(+1380) t=3:e=85,ok(+1633) t=4:e=150,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.64
+wit_4_p211.txt                     p=211 s=1147 a=5.436 C=11  t=1:e=0,ok(+1660) t=2:e=47,ok(+2711) t=3:e=114,ok(+3246) t=4:e=207,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.73
+wit_4_p499.txt                     p=499 s=3093 a=6.198 C=13  t=1:e=0,ok(+4688) t=2:e=80,ok(+7780) t=3:e=199,ok(+9469) t=4:e=376,ok(+10160)  | min_t>=2 (e-(p-max(C,t)))/p = -0.81
+wit_6_p127.txt                     p=127 s= 531 a=4.181 C=10  t=1:e=0,ok(+680) t=2:e=49,ok(+1097) t=3:e=109,ok(+1279) t=4:e=186,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.54
+wit_6_p211.txt                     p=211 s=1117 a=5.294 C=11  t=1:e=0,ok(+1600) t=2:e=50,ok(+2606) t=3:e=120,ok(+3108) t=4:e=217,vacuous  | min_t>=2 (e-(p-max(C,t)))/p = -0.71
+wit_6_p499.txt                     p=499 s=3010 a=6.032 C=13  t=1:e=0,ok(+4522) t=2:e=84,ok(+7468) t=3:e=210,ok(+9048) t=4:e=395,ok(+9667)  | min_t>=2 (e-(p-max(C,t)))/p = -0.81
+sets 61, non-vacuous instances with t >= 2: 50, violations: 0
+# 2. wave-64 (1..4)-sets at prime orders 5, 7, 11: Theorem A' all t
+  q=5: 200 sets, instances {'ok': 200, 'vacuous': 600, 'VIOLATED': 0}
+  q=7: 230 sets, instances {'ok': 230, 'vacuous': 690, 'VIOLATED': 0}
+  q=11: 1 sets, instances {'ok': 1, 'vacuous': 3, 'VIOLATED': 0}
+# 3. subsets S' of stored sets (greedy deletion keeping the number of missed lines small), t = 1:
+#    2|S'| + 3e >= 3p + 1 with e = isqrt(2 * missed), applicable if e < p - C
+  q7_cap4.txt                    p=  7 s= 16: applicable steps 4, least margin (margin, |S'|, missed, e) = (8, 12, 4, 2)
+  q11_cap4.txt                   p= 11 s= 21: applicable steps 6, least margin (margin, |S'|, missed, e) = (12, 20, 4, 2)
+  q13_cap5.txt                   p= 13 s= 29: applicable steps 12, least margin (margin, |S'|, missed, e) = (15, 17, 30, 7)
+  q17_cap5.txt                   p= 17 s= 44: applicable steps 24, least margin (margin, |S'|, missed, e) = (21, 23, 49, 9)
+  q19_cap5.txt                   p= 19 s= 50: applicable steps 28, least margin (margin, |S'|, missed, e) = (25, 22, 92, 13)
+  q7_cap4_k5_s16.txt             p=  7 s= 16: applicable steps 4, least margin (margin, |S'|, missed, e) = (8, 12, 4, 2)
+  q7_cap4_k5_s17.txt             p=  7 s= 17: applicable steps 5, least margin (margin, |S'|, missed, e) = (8, 15, 0, 0)
+  q7_cap4_k6_s19.txt             p=  7 s= 19: applicable steps 7, least margin (margin, |S'|, missed, e) = (8, 15, 0, 0)
+  q7_cap4_k6_s20.txt             p=  7 s= 20: applicable steps 8, least margin (margin, |S'|, missed, e) = (8, 12, 4, 2)
+  p31_K5_octa.txt                p= 31 s= 77: applicable steps 48, least margin (margin, |S'|, missed, e) = (39, 29, 336, 25)
+  p37_K5_singer_7_1.txt          p= 37 s= 84: applicable steps 51, least margin (margin, |S'|, missed, e) = (42, 77, 0, 0)
+  p43_K5_klein.txt               p= 43 s=101: applicable steps 63, least margin (margin, |S'|, missed, e) = (57, 41, 646, 35)
+  p47_K6_octa.txt                p= 47 s=129: applicable steps 87, least margin (margin, |S'|, missed, e) = (62, 42, 823, 40)
+  p47_K6_singer_37_0.txt         p= 47 s=148: applicable steps 105, least margin (margin, |S'|, missed, e) = (64, 43, 828, 40)
+  p47_K6_singer_37_1.txt         p= 47 s=148: applicable steps 105, least margin (margin, |S'|, missed, e) = (64, 43, 824, 40)
+  t_31_5.txt                     p= 31 s= 77: applicable steps 48, least margin (margin, |S'|, missed, e) = (39, 29, 336, 25)
+  t_37_5.txt                     p= 37 s= 77: applicable steps 45, least margin (margin, |S'|, missed, e) = (45, 32, 506, 31)
+  t_43_5.txt                     p= 43 s=101: applicable steps 64, least margin (margin, |S'|, missed, e) = (55, 37, 717, 37)
+  PG2_47_cap6_129pts.txt         p= 47 s=129: applicable steps 87, least margin (margin, |S'|, missed, e) = (62, 42, 834, 40)
+  PG2_47_cap6_148pts.txt         p= 47 s=148: applicable steps 105, least margin (margin, |S'|, missed, e) = (64, 43, 826, 40)
+  p41_K5.txt                     p= 41 s= 99: applicable steps 63, least margin (margin, |S'|, missed, e) = (53, 36, 643, 35)
+  wit_p43_C7_octa_s89.txt        p= 43 s= 89: applicable steps 51, least margin (margin, |S'|, missed, e) = (51, 38, 647, 35)
+  wit_p43_C7_torus-2_s89.txt     p= 43 s= 89: applicable steps 50, least margin (margin, |S'|, missed, e) = (52, 40, 609, 34)
+  wit_p43_C8_octa_s81.txt        p= 43 s= 81: applicable steps 43, least margin (margin, |S'|, missed, e) = (42, 80, 12, 4)
+  wit_p43_C8_octa_s89.txt        p= 43 s= 89: applicable steps 48, least margin (margin, |S'|, missed, e) = (54, 44, 541, 32)
+# 4. counter-models
+# 4a. Baer subplane unions (wave 64 construction), Theorem A' with q in place of p
+  q=25 k=1: s=31 loads 1..6: t=1:e=0,VIOLATED(-14) t=2:e=35,vacuous
+  q=25 k=2: s=62 loads 2..7: t=1:e=0,ok(+48) t=2:e=0,VIOLATED(-4) t=3:e=34,vacuous
+  q=25 k=3: s=93 loads 3..8: t=1:e=0,ok(+110) t=2:e=0,ok(+120) t=3:e=0,ok(+30) t=4:e=33,vacuous
+  q=49 k=1: s=57 loads 1..8: t=1:e=0,VIOLATED(-34) t=2:e=69,vacuous
+  q=49 k=2: s=114 loads 2..9: t=1:e=0,ok(+80) t=2:e=0,VIOLATED(-36) t=3:e=68,vacuous
+  q=49 k=3: s=171 loads 3..10: t=1:e=0,ok(+194) t=2:e=0,ok(+192) t=3:e=0,VIOLATED(-6) t=4:e=67,vacuous
+# 4b. char 3: S_A(27) = two cubic graphs + a point
+  q=27 s=54 loads {1: 470, 2: 27, 3: 52, 4: 208}: t=1:e=0,ok(+26) t=2:e=30,vacuous t=3:e=53,vacuous t=4:e=76,vacuous
+  D = 2,3-secants: n=79, fold t=1: least e=0, k=n+e-tq=52; char=3 so the window k < char is empty; prime-field inequality 2tk >= t(q+1)-e would read 104 >= 28: holds (e < q-t: True)
+  D = 2,3-secants: n=79, fold t=2: least e=7, k=n+e-tq=32; char=3 so the window k < char is empty; prime-field inequality 2tk >= t(q+1)-e would read 128 >= 49: holds (e < q-t: True)
+  D = 2,3-secants: n=79, fold t=3: least e=14, k=n+e-tq=12; char=3 so the window k < char is empty; prime-field inequality 2tk >= t(q+1)-e would read 72 >= 70: holds (e < q-t: True)
+# 4c. char 2: binary family of the external notes (research/alteration, bf806bc), q = 32
+  q=32 s=157 a=4.906 loads {1: 2, 2: 311, 5: 31, 6: 682, 10: 31}: t=1:e=0,ok(+217) t=2:e=2,ok(+316) t=3:e=25,vacuous t=4:e=43,vacuous t=5:e=61,vacuous t=6:e=79,vacuous t=7:e=104,vacuous t=8:e=132,vacuous t=9:e=162,vacuous t=10:e=192,vacuous

@@ -1,0 +1,8 @@
+p=7 mode=ag lines to block=12 status=OPTIMAL min|S|=11 lower bound proved by solver=11.0
+p=7 mode=pg lines to block=17 status=OPTIMAL min|S|=12 lower bound proved by solver=12.0
+p=11 mode=ag lines to block=40 status=FEASIBLE min|S|=21 lower bound proved by solver=20.0
+p=11 mode=pg lines to block=41 status=FEASIBLE min|S|=20 lower bound proved by solver=19.0
+p=13 mode=ag lines to block=48 status=FEASIBLE min|S|=23 lower bound proved by solver=21.0
+p=13 mode=pg lines to block=57 status=FEASIBLE min|S|=24 lower bound proved by solver=21.0
+
+[exited with code 0]

@@ -1,0 +1,12 @@
+p=11 eps3=-1 n=2 class- slopes=[2, 6, 7, 8, 10]
+  a=0 |S|=17 j0=2 bound=3 |M|=3 (allowed): {'UNSAT': 3, 'SAT': 3}
+  a=0 |S|=17 j0=2 bound=3 |M|=4 (excluded by Thm A): {'UNSAT': 5}
+  a=1 |S|=20 j0=2 bound=3 |M|=3 (allowed): {'SAT': 6}
+  a=1 |S|=20 j0=2 bound=3 |M|=4 (excluded by Thm A): {'UNSAT': 5}
+p=13 eps3=1 n=2 class- slopes=[2, 5, 6, 7, 8, 11]
+  a=0 |S|=19 j0=2 bound=3 |M|=3 (allowed): {'SAT': 6}
+  a=0 |S|=19 j0=2 bound=3 |M|=4 (excluded by Thm A): {'UNSAT': 6}
+  a=1 |S|=22 j0=2 bound=3 |M|=3 (allowed): {'SAT': 6}
+  a=1 |S|=22 j0=2 bound=3 |M|=4 (excluded by Thm A): {'UNSAT': 6}
+  a=2 |S|=25 j0=4 bound=6 |M|=6 (allowed): {'UNSAT': 1}
+  a=3 |S|=28 j0=4 bound=6 |M|=6 (allowed): {'UNKNOWN': 1}

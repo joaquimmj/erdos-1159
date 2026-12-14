@@ -1,0 +1,207 @@
+Lemma 2: p, r, j, a, dim{forms}, dim{Y^a | R*}, dim (Y,v)^a
+  p=3 r=1 j=1 a=1: 6 4 4  equal
+  p=3 r=1 j=2 a=1: 12 9 9  equal
+  p=3 r=1 j=3 a=1: 20 16 16  equal  (j >= p)
+  p=3 r=1 j=4 a=1: 30 25 25  equal  (j >= p)
+  p=3 r=1 j=1 a=2: 6 1 1  equal
+  p=3 r=1 j=2 a=2: 12 4 4  equal
+  p=3 r=1 j=3 a=2: 20 10 9  LARGER  (j >= p)
+  p=3 r=1 j=4 a=2: 30 18 16  LARGER  (j >= p)
+  p=3 r=2 j=1 a=1: 9 7 7  equal
+  p=3 r=2 j=2 a=1: 18 15 15  equal
+  p=3 r=2 j=3 a=1: 30 26 26  equal  (j >= p)
+  p=3 r=2 j=4 a=1: 45 40 40  equal  (j >= p)
+  p=3 r=2 j=1 a=2: 9 4 4  equal
+  p=3 r=2 j=2 a=2: 18 10 10  equal
+  p=3 r=2 j=3 a=2: 30 20 19  LARGER  (j >= p)
+  p=3 r=2 j=4 a=2: 45 33 31  LARGER  (j >= p)
+  p=3 r=3 j=1 a=1: 12 10 10  equal
+  p=3 r=3 j=2 a=1: 24 21 21  equal
+  p=3 r=3 j=3 a=1: 40 36 36  equal  (j >= p)
+  p=3 r=3 j=4 a=1: 60 55 55  equal  (j >= p)
+  p=3 r=3 j=1 a=2: 12 7 7  equal
+  p=3 r=3 j=2 a=2: 24 16 16  equal
+  p=3 r=3 j=3 a=2: 40 30 29  LARGER  (j >= p)
+  p=3 r=3 j=4 a=2: 60 48 46  LARGER  (j >= p)
+  p=5 r=1 j=1 a=1: 6 4 4  equal
+  p=5 r=1 j=2 a=1: 12 9 9  equal
+  p=5 r=1 j=3 a=1: 20 16 16  equal
+  p=5 r=1 j=4 a=1: 30 25 25  equal
+  p=5 r=1 j=5 a=1: 42 36 36  equal  (j >= p)
+  p=5 r=1 j=6 a=1: 56 49 49  equal  (j >= p)
+  p=5 r=1 j=1 a=2: 6 1 1  equal
+  p=5 r=1 j=2 a=2: 12 4 4  equal
+  p=5 r=1 j=3 a=2: 20 9 9  equal
+  p=5 r=1 j=4 a=2: 30 16 16  equal
+  p=5 r=1 j=5 a=2: 42 26 25  LARGER  (j >= p)
+  p=5 r=1 j=6 a=2: 56 38 36  LARGER  (j >= p)
+  p=5 r=1 j=1 a=3: 6 0 0  equal
+  p=5 r=1 j=2 a=3: 12 1 1  equal
+  p=5 r=1 j=3 a=3: 20 4 4  equal
+  p=5 r=1 j=4 a=3: 30 9 9  equal
+  p=5 r=1 j=5 a=3: 42 17 16  LARGER  (j >= p)
+  p=5 r=1 j=6 a=3: 56 28 25  LARGER  (j >= p)
+  p=5 r=2 j=1 a=1: 9 7 7  equal
+  p=5 r=2 j=2 a=1: 18 15 15  equal
+  p=5 r=2 j=3 a=1: 30 26 26  equal
+  p=5 r=2 j=4 a=1: 45 40 40  equal
+  p=5 r=2 j=5 a=1: 63 57 57  equal  (j >= p)
+  p=5 r=2 j=6 a=1: 84 77 77  equal  (j >= p)
+  p=5 r=2 j=1 a=2: 9 4 4  equal
+  p=5 r=2 j=2 a=2: 18 10 10  equal
+  p=5 r=2 j=3 a=2: 30 19 19  equal
+  p=5 r=2 j=4 a=2: 45 31 31  equal
+  p=5 r=2 j=5 a=2: 63 47 46  LARGER  (j >= p)
+  p=5 r=2 j=6 a=2: 84 66 64  LARGER  (j >= p)
+  p=5 r=2 j=1 a=3: 9 1 1  equal
+  p=5 r=2 j=2 a=3: 18 4 4  equal
+  p=5 r=2 j=3 a=3: 30 10 10  equal
+  p=5 r=2 j=4 a=3: 45 19 19  equal
+  p=5 r=2 j=5 a=3: 63 33 31  LARGER  (j >= p)
+  p=5 r=2 j=6 a=3: 84 51 46  LARGER  (j >= p)
+  p=5 r=3 j=1 a=1: 12 10 10  equal
+  p=5 r=3 j=2 a=1: 24 21 21  equal
+  p=5 r=3 j=3 a=1: 40 36 36  equal
+  p=5 r=3 j=4 a=1: 60 55 55  equal
+  p=5 r=3 j=5 a=1: 84 78 78  equal  (j >= p)
+  p=5 r=3 j=6 a=1: 112 105 105  equal  (j >= p)
+  p=5 r=3 j=1 a=2: 12 7 7  equal
+  p=5 r=3 j=2 a=2: 24 16 16  equal
+  p=5 r=3 j=3 a=2: 40 29 29  equal
+  p=5 r=3 j=4 a=2: 60 46 46  equal
+  p=5 r=3 j=5 a=2: 84 68 67  LARGER  (j >= p)
+  p=5 r=3 j=6 a=2: 112 94 92  LARGER  (j >= p)
+  p=5 r=3 j=1 a=3: 12 4 4  equal
+  p=5 r=3 j=2 a=3: 24 10 10  equal
+  p=5 r=3 j=3 a=3: 40 20 20  equal
+  p=5 r=3 j=4 a=3: 60 34 34  equal
+  p=5 r=3 j=5 a=3: 84 54 52  LARGER  (j >= p)
+  p=5 r=3 j=6 a=3: 112 79 74  LARGER  (j >= p)
+  p=7 r=1 j=1 a=1: 6 4 4  equal
+  p=7 r=1 j=2 a=1: 12 9 9  equal
+  p=7 r=1 j=5 a=1: 42 36 36  equal
+  p=7 r=1 j=6 a=1: 56 49 49  equal
+  p=7 r=1 j=7 a=1: 72 64 64  equal  (j >= p)
+  p=7 r=1 j=8 a=1: 90 81 81  equal  (j >= p)
+  p=7 r=1 j=1 a=2: 6 1 1  equal
+  p=7 r=1 j=2 a=2: 12 4 4  equal
+  p=7 r=1 j=5 a=2: 42 25 25  equal
+  p=7 r=1 j=6 a=2: 56 36 36  equal
+  p=7 r=1 j=7 a=2: 72 50 49  LARGER  (j >= p)
+  p=7 r=1 j=8 a=2: 90 66 64  LARGER  (j >= p)
+  p=7 r=1 j=1 a=3: 6 0 0  equal
+  p=7 r=1 j=2 a=3: 12 1 1  equal
+  p=7 r=1 j=5 a=3: 42 16 16  equal
+  p=7 r=1 j=6 a=3: 56 25 25  equal
+  p=7 r=1 j=7 a=3: 72 37 36  LARGER  (j >= p)
+  p=7 r=1 j=8 a=3: 90 52 49  LARGER  (j >= p)
+  p=7 r=2 j=1 a=1: 9 7 7  equal
+  p=7 r=2 j=2 a=1: 18 15 15  equal
+  p=7 r=2 j=5 a=1: 63 57 57  equal
+  p=7 r=2 j=6 a=1: 84 77 77  equal
+  p=7 r=2 j=7 a=1: 108 100 100  equal  (j >= p)
+  p=7 r=2 j=8 a=1: 135 126 126  equal  (j >= p)
+  p=7 r=2 j=1 a=2: 9 4 4  equal
+  p=7 r=2 j=2 a=2: 18 10 10  equal
+  p=7 r=2 j=5 a=2: 63 46 46  equal
+  p=7 r=2 j=6 a=2: 84 64 64  equal
+  p=7 r=2 j=7 a=2: 108 86 85  LARGER  (j >= p)
+  p=7 r=2 j=8 a=2: 135 111 109  LARGER  (j >= p)
+  p=7 r=2 j=1 a=3: 9 1 1  equal
+  p=7 r=2 j=2 a=3: 18 4 4  equal
+  p=7 r=2 j=5 a=3: 63 31 31  equal
+  p=7 r=2 j=6 a=3: 84 46 46  equal
+  p=7 r=2 j=7 a=3: 108 66 64  LARGER  (j >= p)
+  p=7 r=2 j=8 a=3: 135 90 85  LARGER  (j >= p)
+  p=7 r=3 j=1 a=1: 12 10 10  equal
+  p=7 r=3 j=2 a=1: 24 21 21  equal
+  p=7 r=3 j=5 a=1: 84 78 78  equal
+  p=7 r=3 j=6 a=1: 112 105 105  equal
+  p=7 r=3 j=7 a=1: 144 136 136  equal  (j >= p)
+  p=7 r=3 j=8 a=1: 180 171 171  equal  (j >= p)
+  p=7 r=3 j=1 a=2: 12 7 7  equal
+  p=7 r=3 j=2 a=2: 24 16 16  equal
+  p=7 r=3 j=5 a=2: 84 67 67  equal
+  p=7 r=3 j=6 a=2: 112 92 92  equal
+  p=7 r=3 j=7 a=2: 144 122 121  LARGER  (j >= p)
+  p=7 r=3 j=8 a=2: 180 156 154  LARGER  (j >= p)
+  p=7 r=3 j=1 a=3: 12 4 4  equal
+  p=7 r=3 j=2 a=3: 24 10 10  equal
+  p=7 r=3 j=5 a=3: 84 52 52  equal
+  p=7 r=3 j=6 a=3: 112 74 74  equal
+  p=7 r=3 j=7 a=3: 144 102 100  LARGER  (j >= p)
+  p=7 r=3 j=8 a=3: 180 135 130  LARGER  (j >= p)
+Lemma 3: random R in (Y,v)^a, order of Y in the resultant (must be >= a^2)
+  p=5 r=1 j=3 a=1: ord_Y = 2 >= 1: True; deg res = 8 <= 8
+  p=5 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=5 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=5 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=5 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=5 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=5 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=5 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=5 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=5 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=5 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=5 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=5 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=5 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=5 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=5 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=5 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=5 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=5 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=5 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=5 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 31 <= 32
+  p=5 r=4 j=4 a=3: resultant 0 (common factor), skipped
+  p=5 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=5 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=7 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=7 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=7 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=7 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=7 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=7 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=7 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=7 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=7 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=7 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=7 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=7 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=7 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=7 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=7 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=7 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=7 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=7 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=7 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=7 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=7 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=7 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=7 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=7 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=11 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=11 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=11 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=11 r=1 j=3 a=1: ord_Y = 1 >= 1: True; deg res = 8 <= 8
+  p=11 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=11 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=11 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=11 r=2 j=3 a=2: ord_Y = 4 >= 4: True; deg res = 13 <= 13
+  p=11 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=11 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=11 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=11 r=2 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 18 <= 18
+  p=11 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=11 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=11 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=11 r=3 j=4 a=2: ord_Y = 4 >= 4: True; deg res = 25 <= 25
+  p=11 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=11 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=11 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=11 r=3 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 25 <= 25
+  p=11 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=11 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=11 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+  p=11 r=4 j=4 a=3: ord_Y = 9 >= 9: True; deg res = 32 <= 32
+ALL CHECKS PASSED

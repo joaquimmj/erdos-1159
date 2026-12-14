@@ -1,0 +1,7 @@
+p=  7 s= 12 T=  4: exact T-fold off S: True; sum (y-1)^2 = 93; (2T+1)(s-1)-T = 95 (holds); (2T+3)(s-1) = 121 (holds); max load 5; excess k = s-1 = 11 >= p
+p= 11 s= 18 T=  6: exact T-fold off S: True; sum (y-1)^2 = 223; (2T+1)(s-1)-T = 215 (VIOLATED); (2T+3)(s-1) = 255 (holds); max load 7; excess k = s-1 = 17 >= p
+p= 13 s= 21 T=  7: exact T-fold off S: True; sum (y-1)^2 = 309; (2T+1)(s-1)-T = 293 (VIOLATED); (2T+3)(s-1) = 340 (holds); max load 8; excess k = s-1 = 20 >= p
+p= 19 s= 30 T= 10: exact T-fold off S: True; sum (y-1)^2 = 651; (2T+1)(s-1)-T = 599 (VIOLATED); (2T+3)(s-1) = 667 (holds); max load 11; excess k = s-1 = 29 >= p
+p= 31 s= 48 T= 16: exact T-fold off S: True; sum (y-1)^2 = 1713; (2T+1)(s-1)-T = 1535 (VIOLATED); (2T+3)(s-1) = 1645 (VIOLATED); max load 17; excess k = s-1 = 47 >= p
+p= 43 s= 66 T= 22: exact T-fold off S: True; sum (y-1)^2 = 3279; (2T+1)(s-1)-T = 2903 (VIOLATED); (2T+3)(s-1) = 3055 (VIOLATED); max load 23; excess k = s-1 = 65 >= p
+p= 61 s= 93 T= 31: exact T-fold off S: True; sum (y-1)^2 = 6573; (2T+1)(s-1)-T = 5765 (VIOLATED); (2T+3)(s-1) = 5980 (VIOLATED); max load 32; excess k = s-1 = 92 >= p

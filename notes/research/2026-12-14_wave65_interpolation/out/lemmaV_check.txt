@@ -1,0 +1,1 @@
+Lemma V verified exactly on 116 (set, weight) pairs

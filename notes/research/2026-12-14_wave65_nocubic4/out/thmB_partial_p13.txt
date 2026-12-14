@@ -1,0 +1,12 @@
+p=13 |M|=1 status=OPTIMAL min|S_aff|=17 solver LB=17 TheoremB bound=17
+p=13 |M|=2 status=OPTIMAL min|S_aff|=17 solver LB=17 TheoremB bound=17
+p=13 |M|=3 status=OPTIMAL min|S_aff|=19 solver LB=19 TheoremB bound=17
+p=13 |M|=4 status=OPTIMAL min|S_aff|=19 solver LB=19 TheoremB bound=19
+p=13 |M|=5 status=FEASIBLE min|S_aff|=20 solver LB=13 TheoremB bound=19
+p=13 |M|=6 status=FEASIBLE min|S_aff|=21 solver LB=13 TheoremB bound=19
+p=13 |M|=7 status=FEASIBLE min|S_aff|=21 solver LB=13 TheoremB bound=21
+p=13 |M|=8 status=FEASIBLE min|S_aff|=22 solver LB=13 TheoremB bound=21
+p=13 |M|=9 status=FEASIBLE min|S_aff|=23 solver LB=13 TheoremB bound=21
+p=13 |M|=10 status=FEASIBLE min|S_aff|=23 solver LB=13 TheoremB bound=23
+p=13 |M|=11 status=FEASIBLE min|S_aff|=23 solver LB=13 TheoremB bound=23
+p=13 |M|=12 status=FEASIBLE min|S_aff|=23 solver LB=13 TheoremB bound=23

@@ -1,0 +1,6 @@
+p=17 eps3=-1 n=3 class- slopes=[1, 2, 4, 8, 9, 13, 15, 16]
+  a=0 |S|=26 j0=2 bound=3 |M|=3 (allowed): {'SAT': 4}
+  a=0 |S|=26 j0=2 bound=3 |M|=4 (excluded by Thm A): {'UNSAT': 4}
+  a=1 |S|=29 j0=2 bound=3 |M|=3 (allowed): {'SAT': 4}
+  a=1 |S|=29 j0=2 bound=3 |M|=4 (excluded by Thm A): {'UNSAT': 4}
+  a=2 |S|=32 j0=4 bound=6 |M|=6 (allowed): {'UNKNOWN': 4}

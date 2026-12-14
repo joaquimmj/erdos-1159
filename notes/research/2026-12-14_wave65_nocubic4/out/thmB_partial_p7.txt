@@ -1,0 +1,6 @@
+p=7 |M|=1 status=OPTIMAL min|S_aff|=9 solver LB=9 TheoremB bound=9
+p=7 |M|=2 status=OPTIMAL min|S_aff|=9 solver LB=9 TheoremB bound=9
+p=7 |M|=3 status=OPTIMAL min|S_aff|=9 solver LB=9 TheoremB bound=9
+p=7 |M|=4 status=OPTIMAL min|S_aff|=11 solver LB=11 TheoremB bound=11
+p=7 |M|=5 status=OPTIMAL min|S_aff|=11 solver LB=11 TheoremB bound=11
+p=7 |M|=6 status=OPTIMAL min|S_aff|=11 solver LB=11 TheoremB bound=11
