@@ -230,3 +230,11 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Calcul c17inv (run 49178988828) : 6/17 jobs terminés (succès), 12 en cours.
 - Vagues 61 et 62 : toujours en cours.
 - Prochain point dans 60 min.
+
+### 2026-12-14 00:15 UTC — PAUSE demandée
+- Vague 61 (wf_fc9b1b97-a14) et vague 62 (wf_236ad095-663) arrêtées en cours de route ; reprise possible depuis le cache des workflows. Non enregistrées.
+- Processus solveurs locaux de la vague 61 (q=19) arrêtés.
+- Calcul c17inv (run 49178988828) annulé. Contrôles terminés avant l'arrêt, tous PASS :
+  inv13_00 UNSAT (certifié), nst3_11_00 SAT (vérifié), nst3_11_01 UNSAT, nst3_17_00 UNSAT, nst3_17_01 UNSAT.
+  Les 12 cas ouverts (0–11) n'ont pas abouti : aucun résultat sur c(17).
+- Rappels horaires supprimés.
