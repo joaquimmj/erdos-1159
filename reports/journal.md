@@ -277,3 +277,6 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 ### 2026-12-14 — Vague 65 lancée (cas général)
 - 3 pistes : (1) étendre le lemme d'interpolation à multiplicités carrées (seul outil vraiment propre aux premiers) à toute charge C et toute classe de p ; (2) NoCubic4 par le cube de Rédei, caractères cubiques, extension de sts_sign aux quasi-Steiner ; (3) stratégie générale en C par la structure des tangentes (S ↔ ensemble dual des tangentes).
 - Dossiers : notes/research/2026-12-14_wave65_*.
+
+### 2026-12-14 — dev fusionnée dans main
+- À la demande : tout le travail de dev (vagues 59–64, journal, HANDOFF, compute/c17inv, note de reprise) est fusionné dans main (b5f734a), sans conflit ; README et article de main inchangés. Chemins temporaires et noms d'outils retirés de 4 notes avant la fusion. main et dev sont alignées.
