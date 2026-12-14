@@ -256,3 +256,8 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Ma réduction à E_p est très probablement fausse : le recuit trouve des ensembles de cap 4, d'aspect dispersé, avec ≈ 0,17 p² triples jusqu'à p = 211. Note corrigée (§5). Le lemme 1 reste prouvé.
 - Approfondissement NoCubic4 par projections : barrière (relativisation : S_A(3^r) satisfait toutes les entrées).
 - TRIED_LOG +11, BARRIERS +4, OVERVIEW ligne 63 ; vagues 61 et 62 marquées en pause.
+
+### 2026-12-14 — État de la chaîne externe lu, reprise préparée
+- research/alteration avancée jusqu'à bf806bc (20 commits après fc1a5e3, non relus) : grilles (barrière abstraite, STS ≤ (p−1)/2 pour p ≡ 3 mod 4), cas central (bornes sur t₂, t₃, z₂), puis cartes affines riches et paires réciproques.
+- Point d'arrêt : le blocage donne Ω(nk) paires réciproques (optimal sur tous les corps finis, contre-exemple binaire), la borne aux premiers est n²/L^D. Il manque une amplification propre aux premiers.
+- Note de reprise : notes/research/2026-12-14_external_state/STATE.md (résumé des 20 commits, point d'arrêt, liens avec la vague 63, plan). Rien lancé : j'attends le feu vert.
