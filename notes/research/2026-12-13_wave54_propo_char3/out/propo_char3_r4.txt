@@ -1,0 +1,82 @@
+=== q=81  T = S_A with x^(3^1): |T|=162 loads 1..4, load profile [4322, 81, 160, 2080]; tangent degrees min 1 mean 26.68 max 27; top degrees [1, 27] with multiplicities [2, 160]
+  SSbij  (a2,a4,a6)=(0,6,0) |E|=82 O=(0:1:0)  a(O)=[0, 82, 0, 0] | k=27 images: n1=27 n0=0 n2=0 n3=0, |R|=0 | S': |S|=241 loads 1..7, |gT n E|=2, essE=29 (exactly-1: 27) = 0.333 q
+      prune rand        |Smin|= 187 loads 1..7  essE=  30  exactly-1=  26  PropO-pts exactly-1=  25  (essE/q=0.370, ex1/q=0.321)
+      prune rand        |Smin|= 187 loads 1..7  essE=  29  exactly-1=  26  PropO-pts exactly-1=  26  (essE/q=0.358, ex1/q=0.321)
+      prune rand        |Smin|= 187 loads 1..7  essE=  30  exactly-1=  26  PropO-pts exactly-1=  25  (essE/q=0.370, ex1/q=0.321)
+      prune nonE_first  |Smin|= 187 loads 1..7  essE=  30  exactly-1=  26  PropO-pts exactly-1=  25  (essE/q=0.370, ex1/q=0.321)
+      prune E_first     |Smin|= 187 loads 1..7  essE=  29  exactly-1=  26  PropO-pts exactly-1=  26  (essE/q=0.358, ex1/q=0.321)
+      prune heavy_first |Smin|= 187 loads 1..7  essE=  29  exactly-1=  26  PropO-pts exactly-1=  26  (essE/q=0.358, ex1/q=0.321)
+      [0.0s]
+  SSsq   (a2,a4,a6)=(0,1,1) |E|=64 O=best-a1  a(O)=[26, 52, 0, 4] | k=27 images: n1=21 n0=6 n2=0 n3=0, |R|=6 | S': |S|=230 loads 1..8, |gT n E|=1, essE=22 (exactly-1: 21) = 0.259 q
+      prune rand        |Smin|= 187 loads 1..7  essE=  22  exactly-1=  20  PropO-pts exactly-1=  20  (essE/q=0.272, ex1/q=0.247)
+      prune rand        |Smin|= 187 loads 1..7  essE=  22  exactly-1=  20  PropO-pts exactly-1=  20  (essE/q=0.272, ex1/q=0.247)
+      prune rand        |Smin|= 187 loads 1..7  essE=  22  exactly-1=  20  PropO-pts exactly-1=  20  (essE/q=0.272, ex1/q=0.247)
+      prune nonE_first  |Smin|= 187 loads 1..7  essE=  22  exactly-1=  20  PropO-pts exactly-1=  20  (essE/q=0.272, ex1/q=0.247)
+      prune E_first     |Smin|= 187 loads 1..7  essE=  22  exactly-1=  20  PropO-pts exactly-1=  20  (essE/q=0.272, ex1/q=0.247)
+      prune heavy_first |Smin|= 187 loads 1..7  essE=  22  exactly-1=  20  PropO-pts exactly-1=  20  (essE/q=0.272, ex1/q=0.247)
+      [0.1s]
+  ORD0   (a2,a4,a6)=(21,50,34) |E|=98 O=best-a1  a(O)=[14, 53, 0, 15] | k=27 images: n1=20 n0=2 n2=0 n3=5, |R|=2 | S': |S|=259 loads 1..8, |gT n E|=2, essE=22 (exactly-1: 20) = 0.247 q
+      prune rand        |Smin|= 188 loads 1..7  essE=  27  exactly-1=  25  PropO-pts exactly-1=  20  (essE/q=0.333, ex1/q=0.309)
+      prune rand        |Smin|= 188 loads 1..8  essE=  27  exactly-1=  25  PropO-pts exactly-1=  20  (essE/q=0.333, ex1/q=0.309)
+      prune rand        |Smin|= 188 loads 1..7  essE=  27  exactly-1=  25  PropO-pts exactly-1=  20  (essE/q=0.333, ex1/q=0.309)
+      prune nonE_first  |Smin|= 188 loads 1..8  essE=  28  exactly-1=  26  PropO-pts exactly-1=  20  (essE/q=0.346, ex1/q=0.321)
+      prune E_first     |Smin|= 188 loads 1..7  essE=  27  exactly-1=  25  PropO-pts exactly-1=  20  (essE/q=0.333, ex1/q=0.309)
+      prune heavy_first |Smin|= 188 loads 1..7  essE=  27  exactly-1=  25  PropO-pts exactly-1=  20  (essE/q=0.333, ex1/q=0.309)
+      [0.1s]
+  ORD0   (a2,a4,a6)=(21,50,34) |E|=98 O=random   a(O)=[26, 35, 0, 21] | k=27 images: n1=17 n0=6 n2=0 n3=4, |R|=6 | S': |S|=263 loads 1..9, |gT n E|=2, essE=19 (exactly-1: 17) = 0.210 q
+      prune rand        |Smin|= 188 loads 1..7  essE=  23  exactly-1=  21  PropO-pts exactly-1=  17  (essE/q=0.284, ex1/q=0.259)
+      prune rand        |Smin|= 188 loads 1..7  essE=  24  exactly-1=  22  PropO-pts exactly-1=  17  (essE/q=0.296, ex1/q=0.272)
+      prune rand        |Smin|= 188 loads 1..7  essE=  24  exactly-1=  22  PropO-pts exactly-1=  17  (essE/q=0.296, ex1/q=0.272)
+      prune nonE_first  |Smin|= 188 loads 1..7  essE=  24  exactly-1=  22  PropO-pts exactly-1=  17  (essE/q=0.296, ex1/q=0.272)
+      prune E_first     |Smin|= 188 loads 1..7  essE=  23  exactly-1=  21  PropO-pts exactly-1=  17  (essE/q=0.284, ex1/q=0.259)
+      prune heavy_first |Smin|= 188 loads 1..7  essE=  23  exactly-1=  21  PropO-pts exactly-1=  17  (essE/q=0.284, ex1/q=0.259)
+      [0.1s]
+  ORD1   (a2,a4,a6)=(60,63,0) |E|=80 O=best-a1  a(O)=[20, 53, 0, 9] | k=27 images: n1=22 n0=4 n2=0 n3=1, |R|=4 | S': |S|=244 loads 1..8, |gT n E|=1, essE=23 (exactly-1: 22) = 0.272 q
+      prune rand        |Smin|= 188 loads 1..7  essE=  24  exactly-1=  23  PropO-pts exactly-1=  22  (essE/q=0.296, ex1/q=0.284)
+      prune rand        |Smin|= 188 loads 1..7  essE=  24  exactly-1=  23  PropO-pts exactly-1=  22  (essE/q=0.296, ex1/q=0.284)
+      prune rand        |Smin|= 188 loads 1..7  essE=  24  exactly-1=  23  PropO-pts exactly-1=  22  (essE/q=0.296, ex1/q=0.284)
+      prune nonE_first  |Smin|= 201 loads 1..8  essE=  38  exactly-1=  27  PropO-pts exactly-1=  12  (essE/q=0.469, ex1/q=0.333)
+      prune E_first     |Smin|= 188 loads 1..7  essE=  24  exactly-1=  23  PropO-pts exactly-1=  22  (essE/q=0.296, ex1/q=0.284)
+      prune heavy_first |Smin|= 188 loads 1..7  essE=  24  exactly-1=  23  PropO-pts exactly-1=  22  (essE/q=0.296, ex1/q=0.284)
+      [0.1s]
+=== q=81  T = S_A with x^(3^2): |T|=162 loads 1..10, load profile [1502, 4881, 80, 0, 0, 0, 0, 0, 20, 160]; tangent degrees min 1 mean 9.27 max 61; top degrees [1, 9, 61] with multiplicities [1, 160, 1]
+  SSbij  (a2,a4,a6)=(0,6,0) |E|=82 O=(0:1:0)  a(O)=[0, 82, 0, 0] | k=61 images: n1=61 n0=0 n2=0 n3=0, |R|=0 | S': |S|=242 loads 1..13, |gT n E|=1, essE=62 (exactly-1: 61) = 0.753 q
+      prune rand        |Smin|= 224 loads 1..13  essE=  68  exactly-1=  43  PropO-pts exactly-1=  41  (essE/q=0.840, ex1/q=0.531)
+      prune rand        |Smin|= 223 loads 1..13  essE=  67  exactly-1=  49  PropO-pts exactly-1=  45  (essE/q=0.827, ex1/q=0.605)
+      prune rand        |Smin|= 226 loads 1..13  essE=  73  exactly-1=  38  PropO-pts exactly-1=  32  (essE/q=0.901, ex1/q=0.469)
+      prune nonE_first  |Smin|= 225 loads 1..13  essE=  72  exactly-1=  38  PropO-pts exactly-1=  32  (essE/q=0.889, ex1/q=0.469)
+      prune E_first     |Smin|= 222 loads 1..13  essE=  62  exactly-1=  61  PropO-pts exactly-1=  61  (essE/q=0.765, ex1/q=0.753)
+      prune heavy_first |Smin|= 221 loads 1..13  essE=  64  exactly-1=  50  PropO-pts exactly-1=  49  (essE/q=0.790, ex1/q=0.617)
+      [0.0s]
+  SSsq   (a2,a4,a6)=(0,1,1) |E|=64 O=best-a1  a(O)=[26, 52, 0, 4] | k=61 images: n1=41 n0=17 n2=0 n3=3, |R|=17 | S': |S|=241 loads 1..14, |gT n E|=1, essE=42 (exactly-1: 41) = 0.506 q
+      prune rand        |Smin|= 222 loads 1..13  essE=  47  exactly-1=  42  PropO-pts exactly-1=  37  (essE/q=0.580, ex1/q=0.519)
+      prune rand        |Smin|= 222 loads 1..13  essE=  46  exactly-1=  40  PropO-pts exactly-1=  36  (essE/q=0.568, ex1/q=0.494)
+      prune rand        |Smin|= 222 loads 1..13  essE=  45  exactly-1=  44  PropO-pts exactly-1=  41  (essE/q=0.556, ex1/q=0.543)
+      prune nonE_first  |Smin|= 222 loads 1..13  essE=  47  exactly-1=  42  PropO-pts exactly-1=  37  (essE/q=0.580, ex1/q=0.519)
+      prune E_first     |Smin|= 222 loads 1..13  essE=  45  exactly-1=  44  PropO-pts exactly-1=  41  (essE/q=0.556, ex1/q=0.543)
+      prune heavy_first |Smin|= 222 loads 1..13  essE=  46  exactly-1=  45  PropO-pts exactly-1=  41  (essE/q=0.568, ex1/q=0.556)
+      [0.1s]
+  ORD0   (a2,a4,a6)=(45,13,8) |E|=69 O=best-a1  a(O)=[21, 57, 0, 4] | k=61 images: n1=45 n0=13 n2=0 n3=3, |R|=13 | S': |S|=240 loads 1..15, |gT n E|=3, essE=48 (exactly-1: 45) = 0.556 q
+      prune rand        |Smin|= 221 loads 1..15  essE=  51  exactly-1=  39  PropO-pts exactly-1=  36  (essE/q=0.630, ex1/q=0.481)
+      prune rand        |Smin|= 220 loads 1..15  essE=  51  exactly-1=  35  PropO-pts exactly-1=  33  (essE/q=0.630, ex1/q=0.432)
+      prune rand        |Smin|= 221 loads 1..15  essE=  52  exactly-1=  40  PropO-pts exactly-1=  36  (essE/q=0.642, ex1/q=0.494)
+      prune nonE_first  |Smin|= 220 loads 1..15  essE=  53  exactly-1=  33  PropO-pts exactly-1=  30  (essE/q=0.654, ex1/q=0.407)
+      prune E_first     |Smin|= 221 loads 1..15  essE=  51  exactly-1=  39  PropO-pts exactly-1=  36  (essE/q=0.630, ex1/q=0.481)
+      prune heavy_first |Smin|= 221 loads 1..15  essE=  53  exactly-1=  37  PropO-pts exactly-1=  33  (essE/q=0.654, ex1/q=0.457)
+      [0.1s]
+  ORD0   (a2,a4,a6)=(45,13,8) |E|=69 O=random   a(O)=[39, 30, 0, 13] | k=61 images: n1=27 n0=24 n2=0 n3=10, |R|=24 | S': |S|=253 loads 1..15, |gT n E|=1, essE=28 (exactly-1: 27) = 0.333 q
+      prune rand        |Smin|= 222 loads 1..13  essE=  39  exactly-1=  35  PropO-pts exactly-1=  25  (essE/q=0.481, ex1/q=0.432)
+      prune rand        |Smin|= 221 loads 1..13  essE=  39  exactly-1=  33  PropO-pts exactly-1=  25  (essE/q=0.481, ex1/q=0.407)
+      prune rand        |Smin|= 222 loads 1..15  essE=  39  exactly-1=  37  PropO-pts exactly-1=  27  (essE/q=0.481, ex1/q=0.457)
+      prune nonE_first  |Smin|= 222 loads 1..13  essE=  42  exactly-1=  31  PropO-pts exactly-1=  21  (essE/q=0.519, ex1/q=0.383)
+      prune E_first     |Smin|= 222 loads 1..13  essE=  38  exactly-1=  37  PropO-pts exactly-1=  27  (essE/q=0.469, ex1/q=0.457)
+      prune heavy_first |Smin|= 221 loads 1..14  essE=  38  exactly-1=  32  PropO-pts exactly-1=  25  (essE/q=0.469, ex1/q=0.395)
+      [0.1s]
+  ORD1   (a2,a4,a6)=(68,56,10) |E|=92 O=best-a1  a(O)=[15, 54, 1, 12] | k=61 images: n1=44 n0=8 n2=1 n3=8, |R|=8 | S': |S|=259 loads 1..14, |gT n E|=2, essE=46 (exactly-1: 44) = 0.543 q
+      prune rand        |Smin|= 220 loads 1..14  essE=  56  exactly-1=  43  PropO-pts exactly-1=  35  (essE/q=0.691, ex1/q=0.531)
+      prune rand        |Smin|= 221 loads 1..14  essE=  57  exactly-1=  37  PropO-pts exactly-1=  31  (essE/q=0.704, ex1/q=0.457)
+      prune rand        |Smin|= 223 loads 1..14  essE=  59  exactly-1=  41  PropO-pts exactly-1=  33  (essE/q=0.728, ex1/q=0.506)
+      prune nonE_first  |Smin|= 228 loads 1..14  essE=  67  exactly-1=  43  PropO-pts exactly-1=  26  (essE/q=0.827, ex1/q=0.531)
+      prune E_first     |Smin|= 221 loads 1..14  essE=  55  exactly-1=  50  PropO-pts exactly-1=  41  (essE/q=0.679, ex1/q=0.617)
+      prune heavy_first |Smin|= 221 loads 1..14  essE=  56  exactly-1=  48  PropO-pts exactly-1=  39  (essE/q=0.691, ex1/q=0.593)
+      [0.1s]

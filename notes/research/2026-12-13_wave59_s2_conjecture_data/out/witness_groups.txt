@@ -1,0 +1,94 @@
+# p C file class detail strict_window relaxed_window
+571 8 p571_K8_singer_721_0 | Singer | Singer subgroup order 721 (d/p = 1.26) | False | False
+101 7 p101_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+103 7 p103_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+107 7 p107_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+109 7 p109_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+113 7 p113_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+137 7 p137_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+139 7 p139_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+41 5 p41_K5 | other/finite (sweep: see W25 stabilisers) | - | False | False
+59 7 p59_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+71 7 p71_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+73 7 p73_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+83 7 p83_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+89 7 p89_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+97 7 p97_K7 | other/finite (sweep: see W25 stabilisers) | - | False | False
+127 7 p127_K7_torus_3 | torus small | small torus subgroup, |H| ~ 3 (index ~ p/3) | False | False
+131 7 p131_K7_torus_5 | torus small | small torus subgroup, |H| ~ 5 (index ~ p/5) | False | False
+163 7 p163_K7_singer_57_1 | Singer | Singer subgroup order 57 (d/p = 0.35) | False | False
+191 7 p191_K7_singer_91_1 | Singer | Singer subgroup order 91 (d/p = 0.48) | False | False
+199 8 p199_K8_toruscyc_6 | torus small | small torus subgroup, |H| ~ 6 (index ~ p/6) | False | False
+211 8 p211_K8_singer_111_1 | Singer | Singer subgroup order 111 (d/p = 0.53) | False | False
+211 8 p211_K8_singer_39_1 | Singer | Singer subgroup order 39 (d/p = 0.18) | False | False
+211 8 p211_K8_singer_93_1 | Singer | Singer subgroup order 93 (d/p = 0.44) | False | False
+223 8 p223_K8_torus_6 | torus small | small torus subgroup, |H| ~ 6 (index ~ p/6) | False | False
+227 8 p227_K8_singer_73_1 | Singer | Singer subgroup order 73 (d/p = 0.32) | False | False
+229 8 p229_K8_singer_291_1 | Singer | Singer subgroup order 291 (d/p = 1.27) | False | False
+229 8 p229_K8_singer_97_1 | Singer | Singer subgroup order 97 (d/p = 0.42) | False | False
+233 8 p233_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+239 8 p239_K8_toruscyc_7 | torus small | small torus subgroup, |H| ~ 7 (index ~ p/7) | False | False
+241 8 p241_K8_toruscyc_6 | torus small | small torus subgroup, |H| ~ 6 (index ~ p/6) | False | False
+251 8 p251_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+257 8 p257_K8_singer_61_1 | Singer | Singer subgroup order 61 (d/p = 0.24) | False | False
+263 8 p263_K8_singer_109_1 | Singer | Singer subgroup order 109 (d/p = 0.41) | False | False
+263 8 p263_K8_singer_91_1 | Singer | Singer subgroup order 91 (d/p = 0.35) | False | False
+269 8 p269_K8_singer_151_1 | Singer | Singer subgroup order 151 (d/p = 0.56) | False | False
+271 8 p271_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+277 8 p277_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+281 8 p281_K8_singer_109_1 | Singer | Singer subgroup order 109 (d/p = 0.39) | False | False
+283 8 p283_K8_singer_1101_1 | Singer | Singer subgroup order 1101 (d/p = 3.89) | False | False
+283 8 p283_K8_singer_367_1 | Singer | Singer subgroup order 367 (d/p = 1.30) | False | False
+283 8 p283_K8_singer_73_1 | Singer | Singer subgroup order 73 (d/p = 0.26) | False | False
+293 8 p293_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+293 8 p293_K8_krmu_m4_r9 | torus K_r=H_{1,9} + mu_4 (label krmu) | wide (t>C) | False | False
+307 8 p307_K8_singer_129_1 | Singer | Singer subgroup order 129 (d/p = 0.42) | False | False
+311 8 p311_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+313 8 p313_K8_kr_22 | torus K_r=H_{1,22}, e=1 | wide (t>C) | False | False
+317 8 p317_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+331 8 p331_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+337 8 p337_K8_singer_129_1 | Singer | Singer subgroup order 129 (d/p = 0.38) | False | False
+347 8 p347_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+353 8 p353_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+359 8 p359_K8_singer_499_1 | Singer | Singer subgroup order 499 (d/p = 1.39) | False | False
+397 8 p397_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+151 8 p151_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+157 8 p157_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+167 8 p167_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+179 8 p179_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+181 8 p181_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+193 8 p193_K8_kr_3 | torus K_r=H_{1,3}, e=1 | narrow t<j0: AGY class (bounded degree, bounded index) | False | True
+461 8 p461_K8_singer_571_1 | Singer | Singer subgroup order 571 (d/p = 1.24) | False | False
+1229 9 p1229_K9_krmu_m4_r18 | torus K_r=H_{1,18} + mu_4 (label krmu) | wide (t>C) | False | False
+401 9 p401_K9_krmu_m4_r3 | torus K_r=H_{1,3} + mu_4 (label krmu) | narrow t<j0: AGY class | False | True
+461 9 p461_K9_krmu_m4_r7 | torus K_r=H_{1,7} + mu_4 (label krmu) | t in [j0,C], e=1: relaxed window | False | True
+677 9 p677_K9_krmu_m4_r23 | torus K_r=H_{1,23} + mu_4 (label krmu) | wide (t>C) | False | False
+733 9 p733_K9_krmu_m4_r14 | torus K_r=H_{1,14} + mu_4 (label krmu) | wide (t>C) | False | False
+797 9 p797_K9_krmu_m4_r93 | torus K_r=H_{1,93} + mu_4 (label krmu) | wide (t>C) | False | False
+499 9 p499_K9_singer_327_1_twoorbit | Singer | Singer subgroup order 327 (d/p = 0.66) | False | False
+631 9 p631_K9_singer_921_1 | Singer | Singer subgroup order 921 (d/p = 1.46) | False | False
+47 6 p47_K6_gl2_12_0 | other/finite (gl2_12_0) | - | False | False
+47 6 p47_K6_gl2_6_1 | other/finite (gl2_6_1) | - | False | False
+47 6 p47_K6_gl2_8_0 | other/finite (gl2_8_0) | - | False | False
+47 6 p47_K6_octa | other/finite (octa) | - | False | False
+47 6 p47_K6_singer_37_1 | Singer | Singer subgroup order 37 (d/p = 0.79) | False | False
+53 6 p53_K6_gl2_24_0 | other/finite (gl2_24_0) | - | False | False
+53 6 p53_K6_mm_4 | other/finite (mm_4) | - | False | False
+53 6 p53_K6_singer_7_1 | Singer | Singer subgroup order 7 (d/p = 0.13) | False | False
+59 6 p59_K6_gl2_12_0 | other/finite (gl2_12_0) | - | False | False
+61 6 p61_K6_singer_13_1 | Singer | Singer subgroup order 13 (d/p = 0.21) | False | False
+103 7 p103_K7_G36 | other/finite (G36) | - | False | False
+127 8 p127_K8_G36 | other/finite (G36) | - | False | False
+139 8 p139_K8_G36 | other/finite (G36) | - | False | False
+97 7 p97_K7_G36 | other/finite (G36) | - | False | False
+2593 10 p2593_K10_singer_11617_0_k1 | Singer | Singer subgroup order 11617 (d/p = 4.48) | False | False
+643 9 p643_K9_singer_291_1_k3 | Singer | Singer subgroup order 291 (d/p = 0.45) | False | False
+
+# counts (class, strict, relaxed)
+('Singer', False, False) 28
+('other/finite', False, False) 25
+('torus K_r=H_{1', False, True) 19
+('torus small', False, False) 6
+('torus K_r=H_{1', False, False) 6
+
+# strict window is empty below p = 65536 for C <= 7 (t=4: 4^4 <= sqrt p) and below p = 2.18e+09 for 8 <= C <= 11 (6^6)

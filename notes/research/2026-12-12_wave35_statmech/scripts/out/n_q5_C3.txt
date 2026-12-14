@@ -1,0 +1,1 @@
+# q=5 C=3 aborted=0 nodes=4043409 time=0.1

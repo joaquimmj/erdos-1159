@@ -1,0 +1,8 @@
+C=7 spec=icosa p=59 s*=None s*-2p=None log10E(2p-7,2p,2p+5)=-11.2,nan,nan
+C=7 spec=icosa p=61 s*=None s*-2p=None log10E(2p-7,2p,2p+5)=-12.1,-11.2,-10.5
+C=7 spec=icosa p=71 s*=None s*-2p=None log10E(2p-7,2p,2p+5)=-13.7,-12.7,-12.0
+C=7 spec=icosa p=79 s*=None s*-2p=None log10E(2p-7,2p,2p+5)=-16.0,nan,nan
+C=6 spec=icosa p=29 s*=None s*-2p=None log10E(2p-7,2p,2p+5)=-5.9,nan,nan
+C=6 spec=icosa p=41 s*=None s*-2p=None log10E(2p-7,2p,2p+5)=-8.0,-7.2,-6.8
+C=7 spec=icosa p=41 s*=None s*-2p=None log10E(2p-7,2p,2p+5)=-7.8,-7.0,-6.5
+C=8 spec=octa p=43 s*=108 s*-2p=22 log10E(2p-7,2p,2p+5)=-7.6,-5.9,-4.1

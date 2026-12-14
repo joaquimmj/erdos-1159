@@ -1,0 +1,33 @@
+# q=8 window=(12, 25)
+0 (0, 9, 0, 0) s=18 Vsum=0 UNKNOWN 20s sha=81cf3851f7acf70d
+1 (0, 0, 9, 0) s=19 Vsum=0 UNKNOWN 20s sha=7040e8942e1b2b6a
+0 (0, 8, 1, 0) s=19 Vsum=8/9 UNKNOWN 20s sha=22cad2b5aca43b9a
+0 (1, 8, 0, 0) s=17 Vsum=8/9 UNKNOWN 20s sha=28a892ff7c9e542a
+1 (0, 0, 8, 1) s=20 Vsum=8/9 UNKNOWN 20s sha=c98776b66f1ebf2a
+1 (0, 1, 8, 0) s=18 Vsum=8/9 UNKNOWN 20s sha=202f29f3f9060ce8
+0 (0, 7, 2, 0) s=20 Vsum=14/9 UNKNOWN 20s sha=0ec66dcd24fad465
+0 (2, 7, 0, 0) s=16 Vsum=14/9 UNKNOWN 20s sha=5d13f90e3e1269db
+1 (0, 0, 7, 2) s=21 Vsum=14/9 UNKNOWN 20s sha=7200eec93d4e5e4c
+1 (0, 2, 7, 0) s=17 Vsum=14/9 UNKNOWN 20s sha=2193f089a200e03e
+0 (0, 6, 3, 0) s=21 Vsum=2 UNKNOWN 20s sha=3f9bcba83e584237
+0 (1, 7, 1, 0) s=18 Vsum=2 UNKNOWN 20s sha=100182cb777d7231
+0 (3, 6, 0, 0) s=15 Vsum=2 UNKNOWN 20s sha=e572a0b842ecfd54
+1 (0, 0, 6, 3) s=22 Vsum=2 UNKNOWN 20s sha=81fd38d991bff75c
+1 (0, 1, 7, 1) s=19 Vsum=2 UNKNOWN 20s sha=72db8609c045a42f
+1 (0, 3, 6, 0) s=16 Vsum=2 UNKNOWN 20s sha=4655517a072ea5a6
+0 (0, 5, 4, 0) s=22 Vsum=20/9 UNKNOWN 20s sha=80d7a90c1ac42113
+1 (0, 0, 5, 4) s=23 Vsum=20/9 UNKNOWN 20s sha=2b70b113a6f7e869
+0 (1, 6, 2, 0) s=19 Vsum=26/9 UNKNOWN 20s sha=fd8b67e8f7ebcc62
+0 (2, 6, 1, 0) s=17 Vsum=26/9 UNKNOWN 20s sha=4ff8b3388324c761
+1 (0, 1, 6, 2) s=20 Vsum=26/9 UNKNOWN 20s sha=c1b948195c72d0ea
+1 (0, 2, 6, 1) s=18 Vsum=26/9 UNKNOWN 20s sha=5abeef399176f6ac
+0 (0, 8, 0, 1) s=20 Vsum=32/9 UNKNOWN 20s sha=ddfc5bf243b3ee16
+0 (1, 5, 3, 0) s=20 Vsum=32/9 UNKNOWN 20s sha=552313dd79627014
+0 (3, 5, 1, 0) s=16 Vsum=32/9 UNKNOWN 20s sha=0f3bd0e69e46f79f
+1 (0, 1, 5, 3) s=21 Vsum=32/9 UNKNOWN 20s sha=2c0116d1a912e9e9
+1 (0, 3, 5, 1) s=17 Vsum=32/9 UNKNOWN 20s sha=90268b39a479c66b
+1 (1, 0, 8, 0) s=17 Vsum=32/9 UNKNOWN 20s sha=a387a1c4f4f3a5f0
+0 (0, 7, 1, 1) s=21 Vsum=4 UNKNOWN 20s sha=8930e36282117aec
+0 (1, 4, 4, 0) s=21 Vsum=4 UNKNOWN 20s sha=45fcfa8260f123ca
+0 (2, 5, 2, 0) s=18 Vsum=4 SAT solve=0.0s |S|=18 t=[31, 12, 13, 17] checked sha=f0c97fd8266dab70
+0 (4, 4, 1, 0) s=15 Vsum=4 UNKNOWN 20s sha=e550bfd33a4dfed0

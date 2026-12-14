@@ -1,0 +1,1122 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{url}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\PG}{\mathrm{PG}}
+\newcommand{\AG}{\mathrm{AG}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Bin}{\operatorname{Bin}}
+\newcommand{\KL}{\operatorname{D}}
+
+\title{Barriers for bounded-cap blocking sets in projective planes:\\
+definability, randomness, counting, and small primes\\[4pt]
+\large Draft --- not for circulation}
+\author{Joaquim Manji Jung\\ Paris}
+\date{Draft of 10 December 2026}
+
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{abstract}
+Erd\H{o}s problem \#1159 asks whether there is an absolute constant $C$ such that every finite projective plane
+contains a set of points meeting every line in at least $1$ and at most $C$ points. For a plane $\Pi$ let $c(\Pi)$
+be the least such $C$. The problem is open; the critical case is that of the planes $\PG(2,p)$ of prime order, where
+only $4\le c(\PG(2,p))=O(\log p)$ is known. This note does \emph{not} solve the problem. It collects several
+\emph{barrier} statements, each saying that a certain class of constructions or of arguments cannot decide it, together
+with some elementary identities and a table of verified upper bounds for small primes. Specifically: (i) no family of
+sets that is first-order definable in the language of rings gives bounded-cap blocking sets in large characteristic
+(proof sketched; a direct consequence of work of Asgarli--Ghioca--Yip and Entin together with algebraic boundedness);
+(ii) a band lemma, proved in full, giving cap $\gg p^{1/6}$ for unions of boundedly many thin bands and for rank-$2$
+Bohr sets, and a sketched extension to sets cut out of $[0,p)^2$ by a fixed o-minimal family; (iii) for strongly
+Rayleigh measures with uniform line means, randomised constructions are stuck at the constant $2e$ in front of $\ln
+q$, and at $e$ after small patches (proofs sketched); and in a random linear subhypergraph of a plane every transversal
+has a line of load $\ge(e-\varepsilon)\ln q$ (proof sketched), which suggests, heuristically, that generic methods
+cannot beat $e\ln q$; (iv) the answer for $\PG(2,q)$ is equivalent to a polynomial saving in the number of uncovered
+lines for some fixed cap, which is elementary and probably folklore; (v) the cap-$4$ counting identities (folklore)
+and an arc bound: an arc contained in a cap-$4$ blocking set has at most $2n/3+O(\sqrt n)$ points; (vi) a fixed
+configuration can be blocking for at most two orders (elementary), and computational identifications of sporadic
+small-cap sets: the dual Hesse set at $p=7$ (known), Hesse flexes plus vertices at $p=13$, a set with Klein symmetry
+at $p=11$, and the reduction of the icosahedral axes at $p=19$. Several of these statements may well be known; the
+introduction lists the sources we have not been able to read.
+\end{abstract}
+
+\tableofcontents
+
+%======================================================================
+\section{Introduction}\label{sec:intro}
+
+Let $\Pi$ be a finite projective plane of order $q$, with $N=q^2+q+1$ points and $N$ lines. A set $S$ of points is
+\emph{$C$-capped blocking} if $1\le |S\cap\ell|\le C$ for every line $\ell$, and $c(\Pi)$ denotes the least $C$ for
+which such a set exists. Erd\H{o}s problem \#1159~\cite{erdos1159} asks whether $\sup_\Pi c(\Pi)<\infty$.
+
+\paragraph{What is known.} Erd\H{o}s, Silverman and Stein~\cite{ESS83} proved by a probabilistic argument that
+$c(\Pi)<\kappa\ln q$ for every $\kappa>2e$ and every plane of sufficiently large order $q$ (we take the constant as
+reported in~\cite{AGY}); a cleaner alteration gives the constant $e$, which is folklore-level, and a written version with
+a formal verification is~\cite{heinz} (not peer reviewed). For $\PG(2,q)$ with $q$ an odd prime power, Abbott and
+Liu~\cite{AL85} replace $2e$ by any constant larger than $2/\ln 2$ (as reported in~\cite{AGY}); for primes they also
+give, as reported in~\cite{BI93}, a construction with cap less than $2h(p)+3$, where $h(p)$ is the length of the longest
+run of consecutive quadratic non-residues modulo $p$. In every fixed characteristic the answer is bounded: Bruen and
+Fisher~\cite{BF74} give $c(\PG(2,3^r))=4$ for $r\ge2$, Boros~\cite{Bo88} gives $c(\PG(2,p^r))\le p+1$ for $p$ odd, and
+Ill\'es, Sz\H{o}nyi and Wettl~\cite{ISW91} give cap $5$ or $6$ in $\PG(2,2^r)$ (all three as reported
+in~\cite{Sz92s,BI93}; we have not seen~\cite{Bo88,ISW91}). A simple count shows $c(\Pi)\ge4$ for every plane of order
+$q\ge5$ (see Corollary~\ref{cor:e3} below; this is classical, cf.~\cite{BF74,BI93}). Blokhuis~\cite{Blo94} proved that
+a blocking set of $\PG(2,p)$ containing no line has at least $3(p+1)/2$ points, and Blokhuis, Brouwer and
+Wilbrink~\cite{BBW03} classified the blocking sets of that size for small $p$; see also the constructions of
+Sz\H{o}nyi~\cite{Sz92}. Earlier barrier-type results exist: Ughi~\cite{Ug88} showed that a union of a bounded number of
+conics does not block $\PG(2,q)$ for large $q$, and Asgarli, Ghioca and Yip showed that irreducible curves of low degree
+are not blocking~\cite{AGY23}. More recently they showed~\cite{AGY} that a bounded number of curves of bounded degree
+never blocks $\PG(2,q)$ for large $q$, and that $\gg\log q$ conics are needed; see also~\cite{ADGMS}, which uses the same
+monodromy toolkit. Several statements below extend the spirit of these results. Green's Problem~68~\cite{Gr68} asks
+whether a set of $\F_p^2$ meeting every line in $O(1)$ points must lie mostly on a bounded-degree curve; in his
+commentary Green says that he expects no $O(1)$-cap blocking sets to exist in $\PG(2,p)$ for large primes $p$ (we
+paraphrase from our reading notes and have not been able to re-check the wording). Alon~\cite{Alon} answered the
+analogous question for partial designs (Erd\H{o}s problem \#664) negatively, by a probabilistic construction. Kahn~\cite{Ka92}
+studied random families of lines in projective planes, a related but different random model. For prime orders, nothing
+better than $4\le c(\PG(2,p))=O(\log p)$ is known to us.
+
+\paragraph{What this note contains.} All results are barriers, reformulations, or finite data. None of them moves
+the asymptotic status of \#1159. Section~\ref{sec:prelim} fixes notation. Section~\ref{sec:ampl} records an
+elementary amplification inequality and the resulting reformulation of \#1159 for $\PG(2,q)$; this is probably
+folklore. Section~\ref{sec:defin} shows that ring-definable families (Theorem~\ref{thm:A01}, sketched) and unions of boundedly
+many thin bands (Lemma~\ref{lem:band}) cannot give bounded-cap blocking sets of $\PG(2,p)$ for large $p$, and sketches
+the extension to families cut out by a fixed o-minimal family of real sets (Proposition~\ref{thm:omin}).
+Section~\ref{sec:random} gives two quantitative statements about randomised constructions: one about a random linear
+subhypergraph of a plane (Theorem~\ref{thm:B05}), which we read heuristically as a barrier for \emph{generic} methods,
+and one for strongly Rayleigh measures (Theorems~\ref{thm:SR2} and~\ref{thm:SR3}); all three proofs are sketched.
+Section~\ref{sec:cap4} collects counting identities at small caps: the cap-$4$ size window, a defect-line refinement,
+the critical nature of the cap $4$, and a bound on arcs inside cap-$4$ blocking sets. Section~\ref{sec:sporadic}
+relates some sporadic small-cap sets to classical configurations (computationally) and proves that a fixed
+configuration blocks for at most two orders. Section~\ref{sec:table}
+lists verified upper bounds on $c(\PG(2,p))$ for primes $p\le79$, with pointers to witness files and checking
+programs. Section~\ref{sec:open} lists what remains open.
+
+\paragraph{Conventions on proofs and novelty.} Every theorem is followed either by a complete proof or by a paragraph
+explicitly labelled \emph{Proof sketch}; sketched statements should be regarded as provisional until a full write-up
+is available. Where we say that we could not find a statement in the literature, this refers to the sources listed in
+the bibliography and to searches made in December 2026. Several relevant sources were \emph{not} read, or not read in
+full, and should be read before this note is circulated: the paper of B\'eres and Ill\'es~\cite{BI93} (we know its
+content only through secondary summaries), the tables of Ill\'es--Pisinger~\cite{IP01}, \S5 of~\cite{BBW03},
+G\'acs--Sz\H{o}nyi~\cite{GS08}, Boros~\cite{Bo88}, and Alon's note~\cite{Alon} (recorded as read in our earlier notes
+but not accessible to us while this note was written). We also rely on three unreviewed online sources: the
+\texttt{plasma-ai/erdos} repository~\cite{plasma}, the computations of~\cite{quantavane}, and the manuscript~\cite{heinz};
+results taken from them are credited where they are used. Some of the elementary statements are very likely known to
+specialists, and we label them as folklore where we suspect so.
+
+\paragraph{Provenance.} Several statements were corrected relative to our earlier working notes~\cite{repo}: the
+pair-counting inequality (Proposition~\ref{prop:pairs}) now carries the factor $|T|$; the $E$ values of a $101$-point
+configuration are stated per prime (Section~\ref{sec:sporadic}); the tight-root corollary allows two orders rather than
+one; the first-moment bound (Lemma~\ref{lem:EZ}) includes a convexity step that was missing; the band lemma is stated
+with ``equals the union of'' and bands inside the box (Remark~\ref{rem:band}); and the Bohr-set results of
+Remark~\ref{rem:notcovered} replace an earlier overstated claim.
+
+%======================================================================
+\section{Notation and standard equations}\label{sec:prelim}
+
+Throughout, $\Pi$ is a projective plane of order $q$ and $N=q^2+q+1$. For a set $S$ of points write $s=|S|$,
+$x_\ell=|S\cap\ell|$ (the \emph{load} of the line $\ell$), and $t_i$ for the number of lines of load $i$. The
+\emph{cap} of $S$ is $\max_\ell x_\ell$. Lines of load $0$ are \emph{external}. Counting incidences and pairs gives
+the standard equations (classical; see e.g.~\cite{TS} for their systematic use, and~\cite{plasma} for the forms used
+below)
+\begin{equation}\label{eq:std}
+\sum_i t_i=N,\qquad \sum_i i\,t_i=s(q+1),\qquad \sum_i i(i-1)\,t_i=s(s-1).
+\end{equation}
+For a point $P$, counting the points of $S\setminus\{P\}$ on the $q+1$ lines through $P$ gives the (standard)
+\emph{pencil identity}, which, together with the moment identities above and the variance identity
+$\sum_\ell(x_\ell-\mu)^2=sq(1-s/N)$ with $\mu=s(q+1)/N$, is also recorded in~\cite{plasma}:
+\begin{equation}\label{eq:pencil}
+\sum_{\ell\ni P}x_\ell=s+q\,\mathbf 1_S(P).
+\end{equation}
+For $K\ge1$ let
+\[
+e_K(\Pi)=\min\{\#\{\ell:x_\ell=0\}\;:\;S\text{ a set of points with }x_\ell\le K\text{ for all }\ell\},
+\]
+the least number of external lines of a set of cap at most $K$. Then $e_K$ is non-increasing in $K$ and
+$c(\Pi)=\min\{K:e_K(\Pi)=0\}$.
+
+%======================================================================
+\section{Amplification and the shape of an answer}\label{sec:ampl}
+
+The statements of this section are elementary. Part~(i) of Theorem~\ref{thm:ampl} is the standard random-translate
+covering argument (Lov\'asz--Stein; see Stein~\cite{St74}), which~\cite[\S4]{AGY} also uses, and the iteration in
+part~(ii) is the scheme of Abbott--Liu and~\cite{AGY}; both parts are standard. Equivalent formulations of
+Corollary~\ref{cor:reform} very probably exist in the literature; the most likely source is G\'acs--Sz\H{o}nyi,
+\emph{Random constructions and density results}~\cite{GS08}, which we have not read. We include these statements only
+because they make precise what a positive or a negative answer would have to look like.
+
+\begin{theorem}[Amplification]\label{thm:ampl}
+Let $\Pi$ be a projective plane of order $q$ admitting a group $G$ of collineations that is transitive on lines (for
+instance $\PG(2,q)$ with $G=\PGL(3,q)$).
+\begin{enumerate}
+\item[(i)] For all $K_1,K_2\ge1$, $e_{K_1+K_2}\le\lfloor e_{K_1}e_{K_2}/N\rfloor$.
+\item[(ii)] For $m\ge1$, $e_{mK}\le e_K^m/N^{m-1}$. Consequently, if $mK<c(\Pi)$ then $e_K\ge N^{1-1/m}$, and if
+$0<e_K<N$ then $c(\Pi)\le K\bigl(\lfloor \ln N/\ln(N/e_K)\rfloor+1\bigr)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) Let $S_1$, $S_2$ have caps at most $K_1$, $K_2$ and sets $Z_1$, $Z_2$ of external lines with $|Z_i|=e_{K_i}$.
+Choose $g\in G$ uniformly at random. The set $S_1\cup gS_2$ has cap at most $K_1+K_2$, and its external lines lie in
+$Z_1\cap gZ_2$. For a fixed line $\ell$, $g^{-1}\ell$ is uniformly distributed on the lines by transitivity, so
+$\E|Z_1\cap gZ_2|=\sum_{\ell\in Z_1}\Pr(g^{-1}\ell\in Z_2)=e_{K_1}e_{K_2}/N$. Some $g$ attains at most the mean,
+and the number of external lines is an integer.
+
+(ii) The first inequality follows from (i) by induction on $m$. If $e_K<N^{1-1/m}$ then $e_{mK}<1$, so $e_{mK}=0$
+and $c(\Pi)\le mK$. For the last claim put $m=\lfloor\ln N/\ln(N/e_K)\rfloor+1$; then $m\ln(N/e_K)>\ln N$, so
+$e_{mK}\le N(e_K/N)^m<1$.
+\end{proof}
+
+\begin{corollary}[Reformulation for Desarguesian planes]\label{cor:reform}
+The following are equivalent: (a) $c(\PG(2,q))$ is bounded as $q$ runs over all prime powers; (b) there are $K\ge1$
+and $a>0$ with $e_K(\PG(2,q))\le q^{2-a}$ for all large $q$. If (b) holds then
+$c(\PG(2,q))\le K\bigl(\lfloor(2+\ln 2/\ln q)/a\rfloor+1\bigr)$ for large $q$. Contrapositively, if $q_n\to\infty$
+and $c(\PG(2,q_n))\to\infty$, then $e_K(\PG(2,q_n))\ge q_n^{2-o(1)}$ for every fixed $K$. The same holds with $q$
+restricted to primes.
+\end{corollary}
+
+\begin{proof}
+(a)$\Rightarrow$(b) is trivial with $K=\sup c$. For (b)$\Rightarrow$(a), $N/e_K\ge Nq^{a-2}\ge q^a$ and $N\le 2q^2$,
+so Theorem~\ref{thm:ampl}(ii) gives the stated bound. For the contrapositive, given $K$ choose integers $m_n\to\infty$
+with $m_nK<c(\PG(2,q_n))$; Theorem~\ref{thm:ampl}(ii) gives $e_K\ge N^{1-1/m_n}=q_n^{2-o(1)}$.
+\end{proof}
+
+\begin{remark}
+Thus a positive answer for $\PG(2,p)$ needs only one fixed cap $K$ with a polynomial saving $e_K\le p^{2-a}$, with
+no separate repair phase; a negative answer is equivalent to \emph{near-quadratic supersaturation}
+$e_K(p)\ge p^{2-o(1)}$ for every fixed $K$ along a sequence of primes. By Corollary~\ref{cor:e3} below, $e_3\ge
+(3q^2-12q-4)/12$, so quadratic supersaturation holds at cap $3$; at cap $4$ even $e_4(p)\ge1$ for all large primes
+$p$ is open. We could not find Corollary~\ref{cor:reform} stated in the sources we read, but given its elementary
+nature we regard it as folklore, and we make no novelty claim for it until~\cite{GS08} has been read.
+\end{remark}
+
+%======================================================================
+\section{Definable and order-based constructions}\label{sec:defin}
+
+\subsection{Ring-definable families}
+
+Let $\varphi(x_0,x_1,x_2;y_1,\dots,y_k)$ be a first-order formula in the language of rings. For a finite field $\F_q$
+and $a\in\F_q^k$ let $S_{q,a}\subseteq\PG(2,q)$ be the set of points having a homogeneous representative $x$ with
+$\F_q\models\varphi(x;a)$.
+
+\begin{theorem}[proof sketched]\label{thm:A01}
+For every formula $\varphi$ and every $C\ge1$ there are $p_0$ and $\delta>0$ such that the following holds for every
+finite field $\F_q$ of characteristic larger than $p_0$ and every $a\in\F_q^k$: if every line of $\PG(2,q)$ meets
+$S_{q,a}$ in at most $C$ points, then at least $\delta q^2$ lines are disjoint from $S_{q,a}$. In particular no
+uniformly definable family is a family of $C$-capped blocking sets of $\PG(2,q)$ for $q$ of large characteristic.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+\emph{Step 1 (bounded-degree curve; any characteristic).} This step is standard: it is the algebraic boundedness of
+pseudofinite fields (van den Dries~\cite{vdD89}, Chatzidakis--van den Dries--Macintyre~\cite{CDM92}). Work in an
+affine chart. If the definable set $X\subseteq\F_q^2$ has at most $C$ points on each vertical line, then $X$ is
+contained in the zero set of a nonzero polynomial $f$ of degree at most $D=D(\varphi,C)$, with $D$ independent of $q$.
+Indeed, in an ultraproduct $F$ of an arbitrary sequence of finite fields (a pseudofinite field) each $y$ with $(x,y)$
+in the corresponding definable set is algebraic over $x$ and the parameters, because the fibres are finite and in
+pseudofinite fields the model-theoretic algebraic closure is the relative field-theoretic algebraic
+closure~\cite{CDM92}. Compactness and $\aleph_1$-saturation then give a uniform bound on the degree of a polynomial
+relation, and \L o\'s's theorem transfers it to all finite fields (since the sequence of fields was arbitrary). Large
+characteristic is used only in Steps~2 and~3.
+
+\emph{Step 2 (decomposition).} Split $V(f)$ over $\F_q$ into (a) $\F_q$-rational lines, each carrying at most $C$
+points of $S$ by hypothesis; (b) $\F_q$-irreducible components that are not absolutely irreducible, which have at
+most $D^2$ rational points each by B\'ezout applied to two conjugate components; and (c) absolutely irreducible
+components of degrees $2\le d_i\le D$, which we take pairwise distinct (repeated factors of $f$ are discarded). When
+$p>D$ these components are reflexive (biduality holds in characteristic larger than the degree), and hence so is their
+union. So $S$ is contained in the union of a set $E$ of $O_D(C)$ points and the rational points of a union
+$Y=Y_1\cup\dots\cup Y_r$ ($r\le D$) of distinct reflexive absolutely irreducible curves of degrees $d_i\ge2$.
+
+\emph{Step 3 (counting skew lines).} By Entin's theorem on the monodromy of hyperplane sections~\cite{En21}, in the
+form stated for reflexive unions with uniform error in~\cite[Theorem~3.2, eq.~(3.1)]{AGY}, the number of
+$\F_q$-lines containing no $\F_q$-point of $Y$ is $(\prod_i \mathrm{D}_{d_i}+o(1))q^2$ uniformly in the $Y_i$ of
+bounded degree, where $\mathrm{D}_d$ is the proportion of fixed-point-free permutations in $S_d$ (so
+$\mathrm{D}_2=1/2$, $\mathrm{D}_3=1/3$, and $\mathrm{D}_d\ge1/3$ for all $d\ge2$). This is the density one expects
+from full symmetric monodromy; we have not compared it symbol by symbol with~\cite[eq.~(3.1)]{AGY} (our notes record
+that equation loosely as ``about $\prod_i(1/d_i)$'', which agrees for $d_i\le3$ and differs from $d_i=4$ on). The
+conclusion needs only that the density is bounded below by a positive constant depending on $D$, which holds in either
+form. Removing the $O(q)$ lines through points of $E$ leaves at least $(c_D-o(1))q^2$ lines disjoint from $S$, with
+$c_D=3^{-D}$ in the derangement form. If $Y$ is empty the conclusion is immediate.
+\end{proof}
+
+\begin{remark}
+(1) Numerically, for a conic, a cubic, a conic together with a cubic, and a conic together with two cubics, the skew
+fractions are roughly consistent with $1/2$, $1/3$, $1/6$ and $1/18$, with fluctuations of order $10^{-2}$ or more at
+these sizes: at $p=31$ they are $0.468$, $0.253$, $0.118$, $0.029$, and at $p=61$ they are $0.484$, $0.328$, $0.163$,
+$0.047$ (script and output: \path{notes/research/2026-12-09_wave1_A01_A16_E02/A01/skew.py} and
+\path{skew_output.txt} in the same directory of~\cite{repo}). The cubic fraction fluctuates strongly with $p$, so this
+is only weak evidence.
+(2) The hypothesis on the characteristic cannot simply be dropped: in every fixed characteristic bounded-cap blocking
+sets exist~\cite{BF74,Bo88,ISW91}. We have not checked whether those constructions are uniformly definable.
+(3) The theorem is a direct consequence of~\cite{AGY,En21} and algebraic boundedness~\cite{vdD89,CDM92}; Step~1 is
+known, and Step~3 is~\cite{AGY,En21}. We could not find the combined statement in the literature, but a model
+theorist may well regard it as folklore.
+(4) The step from ``bounded cap'' to ``contained in a bounded-degree curve'' uses the cap only on vertical lines.
+Combined with the Chatzidakis--van den Dries--Macintyre estimates~\cite{CDM92} (a definable set meets each line in
+either boundedly many or $\gg q$ points), the proof gives the dichotomy: for a definable family in large
+characteristic, either some line meets $S_{q,a}$ in $\gg q$ points or $\gg q^2$ lines miss it. We only sketch this.
+\end{remark}
+
+Theorem~\ref{thm:A01} says that a bounded-cap construction for $\PG(2,p)$, if one exists, must use structure that is
+not ring-definable with bounded complexity: the order of $\Z/p\Z$ (intervals, Bohr sets), a number of curves growing
+with $p$, or randomness. The next subsection treats the first of these in the simplest form.
+
+\subsection{Bands and o-minimal families}
+
+Order-based constructions have a history: the Abbott--Liu construction for primes with cap less than $2h(p)+3$ uses
+runs of non-residues, i.e.\ intervals of $\Z/p\Z$, and Sz\H{o}nyi's constructions from parabolas (as reported
+in~\cite{Sz92s}) are of a similar flavour. The results below say that a bounded number of ``thin'' order-defined pieces
+cannot give bounded cap; they do not apply to constructions whose complexity grows with $p$.
+
+Identify the affine part of $\PG(2,p)$ with $\F_p^2$ and the latter with $\{0,\dots,p-1\}^2\subseteq\Z^2$. For a set
+$S\subseteq\PG(2,p)$ write $S_{\rm aff}$ for its affine part and $S_\infty$ for its points on the line at infinity.
+
+A \emph{band} is a set
+\[
+B=\{(x,y)\in\Z^2:\ x\in I,\ f(x)<y\le g(x)\},
+\]
+where $I\subseteq\R$ is an interval and $f\le g$ are $C^1$ functions on $I$ whose derivatives have total variation at
+most $V$ on $I$.
+
+\begin{lemma}[Band lemma]\label{lem:band}
+Let $p$ be a prime, $S\subseteq\PG(2,p)$ a $C$-capped blocking set, and suppose that $S_{\rm aff}$ \emph{equals the
+union of} $M$ bands $B_1,\dots,B_M$, each contained in $[0,p)^2$, all with derivative variation at most $V$. Put
+$V^*=\max(V,1)$ and suppose $p\ge 8MV^*$. Then
+\[
+C\ \ge\ \min\Bigl\{W,\ \bigl(W/(8192M^2)\bigr)^{1/3}\Bigr\},\qquad W=\Bigl\lfloor\sqrt{p/(8MV^*)}\Bigr\rfloor .
+\]
+In particular $C\ge c\,(p/(M^5V^*))^{1/6}$ for an absolute constant $c>0$.
+\end{lemma}
+
+\begin{proof}
+We may assume $C\le p/2$. Since $S$ blocks, $|S|\ge p+1$; the line at infinity carries at most $C$ points of $S$, so
+$n:=|S_{\rm aff}|\ge p+1-C\ge p/2$. Each vertical affine line $\{x=a\}$ carries at most $C$ points of $S_{\rm aff}$.
+In particular, for every band $B_i=\{f_i(x)<y\le g_i(x)\}$ and every integer $x\in I_i$, every integer $y$ in the
+interval $(f_i(x),g_i(x)]$ gives a point $(x,y)\in B_i\subseteq S_{\rm aff}$ (here we use $B_i\subseteq[0,p)^2$, so
+that these points are not cut off by the box), so the interval contains at most $C$ integers and $g_i(x)-f_i(x)<C+1$
+at integer abscissae.
+
+\emph{Windows.} Partition $[0,p)$ into $J=\lceil p/W\rceil\le 2p/W$ windows $G_j=[jW,(j+1)W)$. Let
+$\tau=4MV^*CW/n$, and call a window \emph{bad} if some $f_i'$ or $g_i'$ has variation larger than $\tau$ on
+$G_j\cap I_i$. Since the total variation of all $2M$ boundary derivatives is at most $2MV\le 2MV^*$, there are at
+most $2MV^*/\tau$ bad windows, and they contain at most $(2MV^*/\tau)\cdot CW=n/2$ points of $S_{\rm aff}$. Hence
+some good window $G$ contains at least $n/(2J)\ge nW/(4p)\ge W/8$ points of $S_{\rm aff}$, and, as $S_{\rm aff}$ is the
+union of the bands, some band $B=B_i$ contains $n_i\ge W/(8M)$ of them.
+
+\emph{A short interval of values.} Fix $u\in G\cap I_i$ and put $\sigma=f_i'(u)$. For $x\in
+G\cap I_i$ we have $|f_i'(t)-\sigma|\le\tau$ between $u$ and $x$, and $|x-u|<W$, so $|f_i(x)-f_i(u)-\sigma(x-u)|\le\tau W$. For every
+point $(x,y)\in B\cap(G\times\R)$ we get $f_i(x)<y<f_i(x)+C+1$, hence
+\[
+y-\sigma x\ \in\ \bigl(\beta-\tau W,\ \beta+\tau W+C+1\bigr),\qquad \beta=f_i(u)-\sigma u .
+\]
+By Dirichlet's theorem, for every integer $Q\ge1$ there are integers $1\le s\le Q$ and $r$ with $|s\sigma-r|<1/Q$.
+Then $sy-rx=s(y-\sigma x)+(s\sigma-r)u+(s\sigma-r)(x-u)$ with $|x-u|<W$, so the integers $sy-rx$, for
+$(x,y)\in B\cap(G\times\R)$, lie in an interval of length less than $Q(2\tau W+C+1)+2W/Q$. They therefore take at most
+$\Delta=Q(2\tau W+C+1)+2W/Q+1$ values, and some value $c$ is taken at least $n_i/\Delta$ times.
+
+\emph{A rich line.} If $Q<p$, then $sy-rx\equiv c\pmod p$ is an affine line of $\AG(2,p)$ (as $s\not\equiv0$), and
+distinct points of $\{0,\dots,p-1\}^2$ are distinct modulo $p$. Hence $C\ge n_i/\Delta$.
+
+\emph{Parameters.} Since $n\ge p/2$ we have $\tau W\le 8MV^*CW^2/p\le C$ by the choice of $W$, so
+$\Delta\le Q(3C+1)+2W/Q+1\le 4CQ+2W/Q+1$. Take $Q=\lceil\sqrt{W/(2C)}\,\rceil$; then $Q\le\sqrt W+1<p$ and
+$\Delta\le 4\sqrt2\,\sqrt{CW}+5C$. If $5C\ge4\sqrt2\sqrt{CW}$ then $C\ge 32W/25\ge W$. Otherwise $\Delta\le
+8\sqrt2\sqrt{CW}$ and $C\ge n_i/\Delta\ge W/(64\sqrt2\,M\sqrt{CW})$, i.e.\ $C^3\ge W/(8192M^2)$. The last assertion
+follows from $W\ge\frac12\sqrt{p/(8MV^*)}$.
+\end{proof}
+
+\begin{remark}\label{rem:band}
+The proof uses only two properties of the bands: that they cover $S_{\rm aff}$, and that $g_i(x)-f_i(x)<C+1$ at integer
+abscissae. The second is automatic when each band is contained in $S_{\rm aff}$, i.e.\ when $S_{\rm aff}$ \emph{equals}
+the union of the bands and the bands lie inside the box, which is why the lemma is stated that way. Both conditions
+are needed: with ``is covered by'' instead of ``equals the union of'' and no thinness condition the statement is
+false, since a thick band may cover a sparse, well-distributed set; and if a band is only intersected with $[0,p)^2$
+it may stick out of the box (for instance $f_i=-p$, $g_i=0$ gives height $p$ but only the row $y=0$ inside), so that
+thinness fails. In both applications below the bands lie inside the box. The lemma also applies to sets covered by
+bands of vertical height less than $C+1$, for instance to integer points on graphs of functions. The explicit
+constants were re-derived twice, independently, but do not appear in our earlier notes (which had a different
+normalisation); a further check is advisable.
+\end{remark}
+
+\begin{proposition}[Order-definable sets; proof sketched]\label{thm:omin}
+Let $(Y_t)_{t\in T}$ be a definable family of subsets of $\R^2$ in an o-minimal expansion of the real field. There is
+$c>0$, depending only on the family, such that the following holds for every prime $p$, every $t\in T$, every set
+$S_\infty$ of points at infinity and every collineation $\gamma$ of $\PG(2,p)$: if
+$S=\gamma\bigl((Y_t\cap\Z^2\cap[0,p)^2)\bmod p\ \cup\ S_\infty\bigr)$ is a $C$-capped blocking set, then $C\ge c\,p^{1/6}$.
+\end{proposition}
+
+\begin{proof}[Proof sketch]
+Collineations preserve cap and blocking, so we may take $\gamma=1$. The parameter $t$ may depend on $p$; scalings such
+as $Y\mapsto pY$ are covered by passing to the definable family $(\lambda Y_t)_{\lambda>0,t\in T}$. By uniform cell
+decomposition and the monotonicity theorem, $Y_t\cap[0,p)^2$ is a union of at most $M$ cells, $M$ depending only on
+the family: points, vertical segments, graphs and bands $\{f<y<g\}$ (or with non-strict inequalities) over intervals,
+where on each interval $f,g$ are $C^1$ with monotone derivatives. Points contribute $O(M)$ points; vertical segments lie
+on at most $M$ vertical lines and contribute at most $MC$ points. A cell on which the boundary derivatives are bounded
+by a constant has derivative variation $O(1)$, and graphs are covered by bands of height $1$, so
+Remark~\ref{rem:band} applies to these cells. On \emph{steep} cells, where a boundary derivative is large, one
+exchanges the roles of $x$ and $y$ on the corresponding subintervals (the boundary functions are monotone there, hence
+invertible); each boundary splits into at most two pieces of each kind (there can be two kinks rather than one), which
+only affects constants. The cells are subsets of $[0,p)^2$, so the bands they give lie inside the box, as
+Lemma~\ref{lem:band} requires. Running the window argument of Lemma~\ref{lem:band} on the cells carrying most of the
+$\ge p/2$ affine points gives $C\ge c\,p^{1/6}$. The steep-cell bookkeeping has not been verified in detail, and cells
+with one steep and one flat boundary (which need a further subdivision) are not treated here; this is why we state
+the result as a proposition with a sketched proof.
+\end{proof}
+
+\begin{corollary}[Bohr sets of rank $2$; elementary]\label{cor:bohr2}
+Let $\gamma_1,\gamma_2\in\F_p^2$ be linearly independent, $0\le T_1,T_2<p/2$, and
+$B=\{x\in\F_p^2:\ \|\gamma_i\cdot x\|_p\le T_i,\ i=1,2\}$, where $\|u\|_p$ is the distance from (a representative of)
+$u$ to $p\Z$. If $B\cup S_\infty$ is a $C$-capped blocking set of $\PG(2,p)$ for some set $S_\infty$ of points at
+infinity, then $C\ge c\,p^{1/6}$ for an absolute constant $c>0$.
+\end{corollary}
+
+\begin{proof}
+The affine map $x\mapsto(\gamma_1\cdot x,\gamma_2\cdot x)$ is a bijection of $\F_p^2$ and extends to a collineation of
+$\PG(2,p)$ fixing the line at infinity. Its image of $B$ is $A_1\times A_2$ with
+$A_i=\{0,\dots,T_i\}\cup\{p-T_i,\dots,p-1\}$, a union of at most $4$ rectangles inside $[0,p)^2$, each of which is a
+band with constant boundary functions ($V=0$). Lemma~\ref{lem:band} with $M=4$, $V^*=1$ gives the claim.
+\end{proof}
+
+\begin{remark}[Bohr sets: further results, stated without proof]\label{rem:notcovered}
+For Bohr sets with a \emph{common} width, $B=\{x\in\F_p^2:\|\gamma_i\cdot x\|_p\le T,\ 1\le i\le r\}$ with
+$0\le T\le(p-3)/2$, our working notes~\cite{repo} (file \path{notes/research/2026-12-10_wave3_sporadic_bohr/memo.md})
+contain stronger elementary bounds, which we state here without proof; they should be regarded as provisional until
+written out. Let $S=B\cup E\cup I$ be a $C$-capped blocking set with $E$ affine, $|E|\le\varepsilon p$ ($\varepsilon<1$),
+and $I$ a set of points at infinity, and let $m$ be the number of distinct directions among the $\gamma_i$.
+(a) If $m=2$ then $C\ge\sqrt{p-|E|}$; in particular, for $T_1=T_2$ and $E=\emptyset$ this improves the exponent $1/6$
+of Corollary~\ref{cor:bohr2} to $1/2$ (Corollary~\ref{cor:bohr2} allows $T_1\neq T_2$). (b) For fixed rank $r$,
+$C\ge(1-\varepsilon)^2p^{2/(r+1)}/2140$ for $p\ge p_0(r)$. (c) If the frequencies have pairwise distinct directions
+($m=r$), then $C\ge(2-o(1))\ln p/\ln\ln p$ for every rank, so bounded cap is excluded; if in addition $T/p\ge\delta_0>0$
+then $C\ge(1-o(1))\ln p/\ln(1.5/\delta_0)$. The proofs combine Dirichlet's theorem with counting over parallel
+classes. An earlier version of these notes claimed that no sub-logarithmic regime exists for this class; that claim does
+not follow from (c) and is withdrawn.
+\end{remark}
+
+\begin{remark}[What is not covered]
+(1) Proposition~\ref{thm:omin} covers thick curves, floor graphs, strips and unions of polygons or rounded shapes in
+fixed number. Sets of the form $\{F(z)\bmod p\in I\}$ with $F$ a fixed polynomial and $|I|$ bounded are not
+o-minimal objects; they are unions of boundedly many curves, and are covered by~\cite{AGY} and
+Theorem~\ref{thm:A01} instead. \\
+(2) \emph{Open Bohr-type classes.} Remark~\ref{rem:notcovered} leaves open (a) the regime of growing rank and small
+width $T/p\to0$, where the proved lower bounds are of order $\ln p/\ln\ln p$ while the observed caps are larger, and
+(b) generalised sets $\{x:w_j\cdot x\in A_j\}$ with several frequencies in the same direction, in particular
+$m\ge3$ directions with arbitrary sets $A_j$; only $m=1$ (cap $\ge p$) and $m=2$ (cap $\ge\sqrt p$) are handled. An
+affine Bohr set of rank $\ge3$ alone may fail to block a line, but that line can be blocked by adding boundedly many
+points at infinity; for example, with $p=101$, frequencies $(63,98),(57,61),(83,49)$ and $T_i=\lfloor0.26\,p\rfloor$,
+the $1473$ affine points together with the $3$ points at infinity of the level lines form a blocking set of cap $30$
+(checked by direct enumeration). \\
+(3) Mixed constructions using both ring and order structure (for example comparing $x^2\bmod p$ with $y$) are not
+covered by either Theorem~\ref{thm:A01} or Proposition~\ref{thm:omin}. \\
+(4) Heuristic observation, not independently reproduced: in our runs no order-based or Bohr seed beat a greedy
+construction (greedy caps of about $7$--$8$ at $p=53$ and $8$--$9$ at $p=101$, depending on the run), and
+floor-parabola bands have maximum load growing like $\sqrt p$. \\
+(5) The exponent $1/6$ is certainly not optimal; for convex or curved bands a Pick-type argument should give a better
+exponent, which we have not written out. We could not find Lemma~\ref{lem:band}, Proposition~\ref{thm:omin} or the
+results of Remark~\ref{rem:notcovered} in the literature; the ingredients (Dirichlet's theorem, pigeonhole, and
+counting over parallel classes, close to standard direction-problem arguments) are elementary, so folklore versions
+may exist.
+\end{remark}
+
+%======================================================================
+\section{Random and generic constructions}\label{sec:random}
+
+\subsection{Generic methods: a random linear subhypergraph of a plane}
+
+Fix a projective plane $\Pi$ of order $q$ and $0<\rho<1$. Keep each incidence $(P,\ell)$ independently with
+probability $\rho$, and let $A_\ell$ be the set of points $P\in\ell$ whose incidence with $\ell$ was kept. The
+hypergraph $\{A_\ell\}$ is linear and has degrees, codegrees and pseudorandomness properties of the same kind as $\Pi$
+itself (up to the factor $\rho$), but it does not satisfy the plane axioms. A \emph{transversal} is a set $S$ of points
+meeting every $A_\ell$. Write $\rho'=-\ln(1-\rho)$ and $\KL(x\|\rho)=x\ln\frac x\rho+(1-x)\ln\frac{1-x}{1-\rho}$.
+
+\begin{theorem}[proof sketched]\label{thm:B05}
+For every $\varepsilon>0$ there is $\rho_0(\varepsilon)>0$ such that for every fixed $0<\rho\le\rho_0$ and all $q\ge
+q_0(\varepsilon,\rho)$, with probability at least $1-N^{-2}$ every transversal $S$ of $\{A_\ell\}$ satisfies
+$\max_\ell|S\cap A_\ell|\ge(e-\varepsilon)\ln q$.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+Put $k=\lceil(e-\varepsilon)\ln q\rceil$. Fix a set $S$ of $m$ points with plane loads $s_\ell=|S\cap\ell|$, so
+$\sum_\ell s_\ell=m(q+1)$, and let $\lambda=m(q+1)/N$. The random variables $|S\cap A_\ell|\sim\Bin(s_\ell,\rho)$
+are independent over $\ell$ because they depend on disjoint sets of incidences, so the probability that $S$ is a
+transversal with all loads below $k$ is \emph{exactly} $\prod_\ell f(s_\ell)$ with
+$f(s)=\Pr(1\le\Bin(s,\rho)\le k-1)$. Hence it is at most $\exp(-\sum_\ell h_j(s_\ell))$ for $j=1,2$, where
+$h_1(s)=-\ln(1-(1-\rho)^s)$ and $h_2(s)=-\ln\Pr(\Bin(s,\rho)\le k-1)$. The function $h_1$ is convex on $\R_{\ge0}$, and
+$h_2$ is convex on the integers because $\Pr(\Bin(s,\rho)\le k-1)$ is the survival function at $s$ of a negative
+binomial law, which is log-concave. Jensen's inequality (for $h_2$, applied to its piecewise-linear interpolation)
+gives $\sum_\ell h_j(s_\ell)\ge N\,h_j(\lambda)$ up to rounding of $\lambda$. We compare with
+$\ln\binom Nm\le m\ln(eN/m)$ in three ranges of $\lambda$; let $\eta>0$ be small.
+
+\emph{Small mean load, $\lambda\le(1-\eta)\ln q/\rho'$.} Then $h_1(\lambda)\ge(1-\rho)^\lambda\ge q^{-(1-\eta)}$, so
+$Nh_1(\lambda)\ge q^{1+\eta}$, while $m\ln(eN/m)=O(q\ln^2q)$.
+
+\emph{Critical range, $(1-\eta)\ln q/\rho'\le\lambda\le\Lambda\ln q$} with $\Lambda=\Lambda(\rho)$ a large
+constant. Use $h_2(s)\ge\Pr(\Bin(s,\rho)\ge k)\ge(s+1)^{-1}\exp(-s\,\KL(k/s\|\rho))$ (Ash's lower bound for the binomial
+tail, valid for $k/s\ge\rho$; if $k/s<\rho$ the tail is bounded below by a constant). The exponent $s\KL(k/s\|\rho)$
+decreases in $s$, so the worst case is $\lambda=(1-\eta)\ln q/\rho'$, where, writing $k=c\ln q$ with $c=e-\varepsilon$,
+it equals $(1-\eta)\ln q\cdot\KL\bigl(c\rho'/(1-\eta)\,\big\|\,\rho\bigr)/\rho'$. As $\rho\to0$,
+$\KL(x\rho'\|\rho)/\rho'\to x\ln x-x+1$, and $c\ln c-c+1<1$ exactly when $c<e$. Hence for $\eta$ and $\rho$ small
+(depending on $\varepsilon$) we get $Nh_2(\lambda)\ge q^{1+\eta'}$ for some $\eta'>0$, again beating $O(q\ln^2q)$.
+
+\emph{Large mean load, $\lambda\ge\Lambda\ln q$.} By the Chernoff bound $\Pr(\Bin(\lambda,\rho)\le k-1)\le
+e^{-\rho\lambda/8}$ once $\rho\lambda\ge2k$, so $Nh_2(\lambda)\ge(\rho\Lambda/8)N\ln q>N\ln2\ge\ln\binom Nm$.
+
+Summing $\binom Nm\max_{|S|=m}\Pr(\cdot)$ over $m\le N$ gives a total at most $N^{-2}$ for large $q$.
+\end{proof}
+
+\begin{remark}
+(1) For fixed $\rho$ the same argument suggests the constant $\kappa(\rho)=x/\rho'$, where $x>\rho$ solves
+$\KL(x\|\rho)=\rho'$; numerically $\kappa(1/2)=1/\ln2$, $\kappa(0.1)\approx2.482$, $\kappa(0.01)\approx2.695$, and
+$\kappa(\rho)\to e$ as $\rho\to0$. We have only sketched this. \\
+(2) \emph{Interpretation (informal).} A folklore alteration argument is expected to give $c(\Pi)\le(e+o(1))\ln q$
+(a written version with a formal verification is~\cite{heinz}, not peer reviewed; the peer-reviewed constant we know of
+is the $2e$ of~\cite{ESS83}), and it uses only linearity, degrees, codegrees and pseudorandom estimates. All of these
+are available, with the same parameters up to the factor $\rho$, in the hypergraph $\{A_\ell\}$, for which
+Theorem~\ref{thm:B05} shows that $e$ cannot be improved. This suggests that any method beating $e\ln q$ in a
+projective plane must use the plane axioms themselves (two points span a line, two lines meet), for instance through
+the pencil identity~\eqref{eq:pencil}. This is a heuristic statement about methods, not a theorem; the theorem itself
+concerns transversals of $\{A_\ell\}$, and only for $\rho\le\rho_0(\varepsilon)$. \\
+(3) Alon~\cite{Alon} answered the design version (Erd\H{o}s problem \#664) negatively by a probabilistic construction;
+the summary in our notes records a lower bound of the form $\gg\log n$ and no explicit constant, but we could not
+re-access the note while writing, so we cannot exclude that it contains one. With this caveat, we could not find the
+sharp constant $e$ of Theorem~\ref{thm:B05} in the literature. Kahn's work on random lines in projective
+planes~\cite{Ka92} concerns a different random model.
+\end{remark}
+
+\subsection{Strongly Rayleigh constructions}
+
+Let $R$ be a random set of points of $\Pi$, $x_\ell=|R\cap\ell|$, $s=|R|$, $m_\ell=\E x_\ell$ and
+$\bar m=N^{-1}\sum_\ell m_\ell$.
+
+The next identity is the randomised form of the deterministic variance identity $\sum_\ell(x_\ell-\mu)^2=sq(1-s/N)$
+of~\cite{plasma} (Section~\ref{sec:prelim}), with an extra term for the dispersion of the line means.
+
+\begin{lemma}[Pencil variance identity]\label{lem:SRid}
+For every probability distribution of $R$,
+\[
+\sum_\ell\bigl(\E x_\ell-\Var x_\ell\bigr)=\E s-\Var s+\frac qN(\E s)^2+\sum_\ell(m_\ell-\bar m)^2 .
+\]
+\end{lemma}
+
+\begin{proof}
+Every ordered pair of distinct points of $R$ lies on exactly one line, so $\sum_\ell x_\ell(x_\ell-1)=s(s-1)$.
+Taking expectations, $\sum_\ell\E x_\ell^2=\E s^2-\E s+\sum_\ell m_\ell$, hence
+$\sum_\ell(m_\ell-\Var x_\ell)=\E s-\E s^2+\sum_\ell m_\ell^2$. Now $\E s^2=\Var s+(\E s)^2$,
+$\sum_\ell m_\ell^2=N\bar m^2+\sum_\ell(m_\ell-\bar m)^2$ and $N\bar m=(q+1)\E s$, so
+$N\bar m^2-(\E s)^2=((q+1)^2/N-1)(\E s)^2=(q/N)(\E s)^2$.
+\end{proof}
+
+\begin{corollary}\label{cor:SR}
+Suppose the line means are uniform, $m_\ell=\bar m$ for all $\ell$. Then every point lies in $R$ with probability
+$\bar m/(q+1)$, and $\sigma_\ell:=m_\ell-\Var x_\ell$ satisfies $N^{-1}\sum_\ell\sigma_\ell\le(\bar m+\bar m^2)/(q+1)$.
+\end{corollary}
+
+\begin{proof}
+The vector $\pi$ of point probabilities satisfies $M\pi=\bar m\mathbf 1$, where $M$ is the incidence matrix; $M$ is
+invertible ($M^{\mathsf T}M=qI+J$), and the constant vector $\bar m/(q+1)\cdot\mathbf1$ is a solution. For the second
+claim use Lemma~\ref{lem:SRid}, $\Var s\ge0$ and $\E s=N\bar m/(q+1)$:
+$N^{-1}\sum\sigma_\ell\le\bar m/(q+1)+q\bar m^2/(q+1)^2$.
+\end{proof}
+
+Recall that a probability measure on subsets of a finite set is \emph{strongly Rayleigh} (SR) if its generating
+polynomial is real stable~\cite{BBL09}. Product measures, determinantal point processes and uniform random subsets of
+fixed size are SR. We use the standard tools for SR measures: closure under projection and symmetrisation, and
+negative association~\cite{BBL09}, and concentration of Lipschitz functionals~\cite{PP14}. For an SR measure, $x_\ell$ is distributed as a sum of independent Bernoulli variables with some
+parameters $p_{\ell,1},p_{\ell,2},\dots$ (projections of SR measures are SR, and the rank generating polynomial is
+real-rooted~\cite{BBL09}); then $\sigma_\ell=\sum_jp_{\ell,j}^2$. Let $Z$ be the number of external lines of $R$.
+
+\begin{lemma}[First moment of external lines]\label{lem:EZ}
+For an SR measure with uniform line means $\bar m$,
+\[
+\E Z\ \ge\ e^{-\bar m}\,N\Bigl(1-\frac{5(\bar m+\bar m^2)}{q+1}\Bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+For $0\le u\le1/2$ we have $\ln(1-u)\ge-u-u^2$. Call $\ell$ good if $\sigma_\ell\le1/4$; then all $p_{\ell,j}\le1/2$,
+so $\Pr(x_\ell=0)=\prod_j(1-p_{\ell,j})\ge e^{-\bar m-\sigma_\ell}\ge e^{-\bar m}(1-\sigma_\ell)$. At most
+$4\sum_\ell\sigma_\ell$ lines are not good. Hence $\E Z\ge e^{-\bar m}\bigl(N-5\sum_\ell\sigma_\ell\bigr)$, and
+Corollary~\ref{cor:SR} finishes the proof.
+\end{proof}
+
+(The bound $\E Z\ge e^{-\bar m}N(1-\beta)$ does \emph{not} follow from the termwise estimate
+$\Pr(x_\ell=0)\ge e^{-\bar m-\sigma_\ell}$ alone without a convexity step; the inequality $e^{-\sigma}\ge1-\sigma$ used
+above supplies it.)
+
+\begin{theorem}[proof sketched]\label{thm:SR2}
+For every $\delta>0$ there is $\gamma>0$ such that, for every SR measure on the point sets of a projective plane of order
+$q$ with uniform line means,
+\[
+\Pr\bigl(R\text{ is a }\lfloor(2e-\delta)\ln q\rfloor\text{-capped blocking set}\bigr)=O\bigl(q^{-\gamma}+\ln^2q/q\bigr).
+\]
+The constant $2e$ is sharp: product measures with $\bar m=(2+o(1))\ln q$ give $(2e+\delta)\ln q$-capped blocking sets with
+probability $1-o(1)$ (this half is the argument of~\cite{ESS83}).
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+\emph{Lower bound.} Fix $\eta>0$ small in terms of $\delta$. If $\bar m\le(2-\eta)\ln q$, Lemma~\ref{lem:EZ} gives
+$\E Z\ge q^{\eta}(1-o(1))$, and a second-moment estimate for $Z$, using negative association of SR measures for the
+decreasing events $\{R\cap\ell=\emptyset\}$ and Corollary~\ref{cor:SR} to control the lines with large $\sigma_\ell$,
+shows $\Pr(Z=0)=O(q^{-\gamma}+\ln^2q/q)$. If $\bar m\ge(2-\eta)\ln q$, then on all but $O(N\ln^2q/q)$ lines the
+Poisson-binomial law of $x_\ell$ is close to a Poisson law of mean $\bar m$, the expected number of lines with
+$x_\ell\ge(2e-\delta)\ln q$ is at least $q^{\gamma'}$ for some $\gamma'>0$ (because $\bar m\,g(c)<2\ln q$ for
+$c\bar m=(2e-\delta)\ln q$, where $g(c)=c\ln c-c+1$ and $g(e)=1$), and a second-moment estimate shows that some such
+line exists with the stated probability. We omit the details of both second-moment estimates.
+
+\emph{Sharpness.} For a product measure with $\bar m=2\ln q+\omega$, $\omega\to\infty$ slowly, $\E Z\le Ne^{-\bar m}
+(1+o(1))\to0$; by the Chernoff bound $\Pr(x_\ell\ge c\bar m)\le e^{-\bar m g(c)}$ and a union bound over the $N$ lines,
+no line has load $\ge(e+\delta')\bar m$ with probability $1-o(1)$, since $g(e+\delta')>1$.
+\end{proof}
+
+The next statement concerns modifications (``patches'') of a random set.
+
+\begin{theorem}[proof sketched]\label{thm:SR3}
+For every $\delta>0$ the following holds for SR measures with uniform line means on a plane of order $q$. With
+probability $1-o(1)$ as $q\to\infty$ there are no sets $D\subseteq R$ and $T$ of points with $|D|\le q/(600\sqrt{\ln q})$
+and $|T|\le q/12$ such that $(R\setminus D)\cup T$ is a $\lfloor(e-\delta)\ln q\rfloor$-capped blocking set. The
+sketch below does not give a rate for the $o(1)$ term; we expect, but have not checked in detail, that it depends only
+on $\delta$ and $q$ and is uniform over the class of measures, as in Theorem~\ref{thm:SR2}.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+The pattern is that of Theorem~\ref{thm:SR2}. Write $Z$ for the set of external lines of $R$. A point added in $T$
+meets at most $\max_P\#\{\ell\ni P:\ell\in Z\}$ lines of $Z$, and this maximum concentrates around
+$(q+1)\Pr(x_\ell=0)$; hence a set $T$ with $|T|\le q/12$ can block all of $Z$ only if $\Pr(x_\ell=0)\le q^{-1+o(1)}$,
+that is, only if $\bar m\ge(1-o(1))\ln q$ (by Lemma~\ref{lem:EZ}, and since deleting $D$ creates at most $|D|(q+1)$
+new candidates). When $\bar m\ge(1-o(1))\ln q$, the Poisson approximation shows that whp at least
+$q^{2-g(e-\delta)-o(1)}\ge q^{1+\eta}$ lines have load at least $(e-\delta)\ln q$, where $g(c)=c\ln c-c+1$ and
+$g(e-\delta)<1=g(e)$; a set $D$ of at most $q/(600\sqrt{\ln q})$ points meets too few of these lines to bring all
+their loads down. The threshold is $e$ rather than $2e$ because the relevant mean load is now $\ln q$ instead of
+$2\ln q$. We omit the details, in particular the concentration estimates and the choice of the constants $600$ and
+$12$.
+\end{proof}
+
+\begin{remark}[Sharpness of Theorem~\ref{thm:SR3}; sketch only]
+For product measures with $\bar m=\ln q$, the standard alteration (delete points on the overloaded lines, then add
+points to block the external lines) produces $(e+\delta)\ln q$-capped blocking sets. Deleting one point per
+overloaded line is \emph{not} enough, since some lines need about $\ln q$ deletions; the total number of deletions is
+still $q^{1-\varepsilon'}$ with high probability, because there are $q^{2-g(e+\delta)+o(1)}$ overloaded lines. We have
+not written this out. The alteration is folklore-level; a written version of a closely related bound, with a formal
+verification, is~\cite{heinz} (not peer reviewed). We also have a
+sketch, not reproduced here, of a version of Theorem~\ref{thm:SR2} allowing a small dispersion of the line means.
+\end{remark}
+
+\begin{remark}
+Lemma~\ref{lem:SRid} was checked numerically to machine precision for mixtures of arbitrary sets, Singer-invariant
+measures and random determinantal processes in $\PG(2,p)$, $p=5,7,11,13$, and in two projective planes of order $9$
+coordinatised by nearfields (we checked that they are projective planes, but not that either is non-Desarguesian). The
+proofs use only the plane axioms (no Desargues). The ingredients (real stability, Chernoff bounds for negatively
+associated variables, second moments) are standard, and the sharpness of $2e$ for product measures is the argument
+of~\cite{ESS83}. A search found no prior statement of Theorems~\ref{thm:SR2} or~\ref{thm:SR3} (or of strongly
+Rayleigh methods for blocking sets), which is not the same as saying they are new. Their message is that a
+construction beating $e\ln q$ must use positively correlated or rigidly structured pieces, or SR measures with
+non-uniform line means, or a structured modification of size $\Omega(q/\sqrt{\ln q})$.
+\end{remark}
+
+%======================================================================
+\section{Counting at small caps}\label{sec:cap4}
+
+\subsection{\texorpdfstring{The cap-$K$ identity and the critical cap}{The cap-K identity and the critical cap}}
+
+For $K\ge1$ put $\Phi_K(s)=s^2-(K(q+1)+1)s+KN$ and $\Phi=\Phi_4$, so $\Phi(s)=s^2-(4q+5)s+4N$.
+
+The identities of this subsection are folklore: for $K=3,4$ they follow at once from the standard
+equations~\eqref{eq:std} (cf.~\cite{TS}), the exact cap-$4$ identity $t_2+t_3=-\Phi(s)/2$ and the resulting window
+appear in~\cite{plasma}, and the window is in~\cite{BI93}, where it is credited to Boros.
+
+\begin{proposition}\label{prop:capK}
+Let $S$ be a set of $s$ points of a projective plane of order $q$ with all loads at most $K$. Then
+\[
+K\,t_0=\Phi_K(s)+\sum_{1<i<K}(i-1)(K-i)\,t_i,\qquad
+\min_{s\in\R}\Phi_K(s)=-\frac{K(K-4)}4q^2-\frac{K(K-1)}2q-\frac{(K-1)^2}4 .
+\]
+\end{proposition}
+
+\begin{proof}
+Since $(i-1)(K-i)=-i(i-1)+Ki-K$, the equations~\eqref{eq:std} give
+$\sum_{i=0}^K(i-1)(K-i)t_i=-s(s-1)+Ks(q+1)-KN=-\Phi_K(s)$. The term $i=0$ equals $-Kt_0$ and the terms $i=1,K$
+vanish. The minimum is $KN-(K(q+1)+1)^2/4$, which expands as stated.
+\end{proof}
+
+\begin{corollary}\label{cor:e3}
+In every projective plane of order $q$, $e_3\ge(3q^2-12q-4)/12$. In particular $c(\Pi)\ge4$ for $q\ge5$.
+\end{corollary}
+
+\begin{proof}
+For $K=3$ the sum in Proposition~\ref{prop:capK} is $t_2\ge0$, so $3t_0\ge\min\Phi_3=(3q^2-12q-4)/4$.
+\end{proof}
+
+\begin{remark}[Cap $4$ is critical]
+For $K\le3$ the minimum of $\Phi_K$ is positive of order $q^2$, so counting alone gives quadratic supersaturation
+$e_K\gg q^2$; for $K\ge5$ it is negative of order $q^2$, so counting gives nothing; $K=4$ is the borderline case, where
+$\min\Phi_4=-(24q+9)/4$ is only linear in $q$. In view of Corollary~\ref{cor:reform}, a negative answer for primes
+requires near-quadratic supersaturation at every fixed cap $K$ (in particular at $K=4$), which this identity cannot
+provide. Numerical linear-programming evidence (not certified by exact arithmetic) suggests that counting with first and
+second moments of point profiles does not provide it either. This framing is folklore; the observation that bounded caps
+force the load variance to be close to the mean, which at cap $4$ is only just achievable, is also made
+in~\cite{plasma}.
+\end{remark}
+
+\subsection{\texorpdfstring{The cap-$4$ window and defect lines}{The cap-4 window and defect lines}}
+
+Let $S$ be a $4$-capped blocking set ($t_0=0$) and $D=t_2+t_3$ its number of \emph{defect lines}. Proposition~\ref{prop:capK}
+with $K=4$ gives $2D=-\Phi(s)$, i.e.
+\begin{equation}\label{eq:window}
+8D=24q+9-(2s-4q-5)^2 .
+\end{equation}
+In particular $|2s-4q-5|\le\sqrt{24q+9}$; this window is~\cite[\'All\'it\'as~2.2]{BI93}, where it is credited to
+Boros (we know this through a secondary summary), and it is also in~\cite{plasma}.
+
+\begin{theorem}[Defect lines]\label{thm:defect}
+Let $\Pi$ be a projective plane of order $q\ge11$ with $3\nmid q$, and $S$ a $4$-capped blocking set. Then $D\ge q-1$,
+and consequently $|2s-4q-5|\le\sqrt{16q+17}$.
+\end{theorem}
+
+\begin{proof}
+For a point $P$ let $a_i(P)$ be the number of lines of load $i$ through $P$. By~\eqref{eq:pencil},
+$\sum_{\ell\ni P}(x_\ell-1)=s-q-1+q\mathbf 1_S(P)$; reducing modulo $3$ and using that all loads lie in $\{1,2,3,4\}$,
+\[
+a_2(P)+2a_3(P)\equiv s-q-1+q\,\mathbf 1_S(P)\pmod 3 .
+\]
+First, $D\ge1$: if $D=0$ then~\eqref{eq:window} makes $24q+9=3(8q+3)$ a square, so $9\mid 24q+9$ and $3\mid q$, a
+contradiction.
+
+\emph{Case $s\equiv q+1\pmod3$.} For $P\notin S$ we get $a_2+2a_3\equiv0$, so $P$ cannot lie on exactly one defect line
+(that would give $a_2+2a_3\in\{1,2\}$). Take a defect line $\ell$, with $k\in\{2,3\}$ points of $S$. Each of its
+$q+1-k\ge q-2$ points outside $S$ lies on a second defect line, and these are pairwise distinct because two distinct lines
+meet in only one point. Hence $D\ge1+(q-2)=q-1$.
+
+\emph{Case $s\not\equiv q+1\pmod3$.} For $P\notin S$, $a_2+2a_3\not\equiv0$, so every point outside $S$ lies on a
+defect line. A defect line contains at most $q-1$ points outside $S$, so $D\ge(N-s)/(q-1)$. By the window,
+$s\le(4q+5+\sqrt{24q+9})/2\le3q$ for $q\ge11$, hence $N-s\ge(q-1)^2$ and $D\ge q-1$.
+
+Finally, $8(q-1)\le8D=24q+9-(2s-4q-5)^2$ gives $(2s-4q-5)^2\le16q+17$.
+\end{proof}
+
+\begin{remark}
+The mod-$3$ form of the pencil identity is known (it appears, for instance, in earlier unreviewed online notes on the
+problem~\cite{plasma}); the refinement $D\ge q-1$ and the window $\sqrt{16q+17}$ we could not find in the literature, but we have
+not read~\cite{BI93} and Boros's work in full. For $q<11$ with $3\nmid q$, i.e.\ $q\in\{2,4,5,7,8\}$, the second case
+of the proof needs $s\le3q$, which can fail; the finitely many values of $s>3q$ allowed by~\eqref{eq:window} were
+checked by a short computation. The cases $(q,s)=(5,18)$, $(7,23)$ and $(8,25)$ are impossible, because the value of
+$D$ forced by~\eqref{eq:window} contradicts the bound of the proof: for $(5,18)$ and $(7,23)$ the window gives $D=1$,
+while the first case gives $D\ge q-1$; for $(8,25)$ the window gives $D=4$, while the second case gives
+$D\ge\lceil48/7\rceil=7$. In all other cases $D\ge q-1$ holds. The $12$-point set of $\PG(2,7)$
+of~\cite{BBW03} has $D=12$.
+\end{remark}
+
+\subsection{\texorpdfstring{Arcs inside cap-$4$ blocking sets}{Arcs inside cap-4 blocking sets}}
+
+\begin{theorem}\label{thm:arc}
+Let $\Pi$ be a projective plane of order $n$, $S$ a $4$-capped blocking set with $s=|S|$ and $D=t_2+t_3$, and $A\subseteq S$
+an arc (no three points collinear) with $a=|A|$. Then
+\[
+3a^2-(s+2)a-4D\le0,\qquad\text{hence}\qquad a\le\frac{s+2}3+\frac{4D}{s+2}\le\frac{2n}3+\frac{\sqrt{6n}}3+O(1).
+\]
+In particular, for $n\ge16$, $S$ contains no oval (no arc of $n+1$ points), hence no conic when $\Pi=\PG(2,n)$.
+\end{theorem}
+
+\begin{proof}
+Let $P\in A$. All loads lie in $\{1,\dots,4\}$, and by~\eqref{eq:pencil} (with $P\in S$),
+$a_2(P)+2a_3(P)+3a_4(P)=s-1$. The $a-1$ lines joining $P$ to the other points of $A$ are distinct and have load at least
+$2$, so $a-1\le a_2+a_3+a_4=a_2+a_3+\frac{s-1-a_2-2a_3}3$, i.e.
+\[
+3(a-1)\le s-1+2a_2(P)+a_3(P).
+\]
+Summing over $P\in A$: $\sum_{P\in A}a_2(P)=\sum_{x_\ell=2}|\ell\cap A|\le2t_2$ and similarly
+$\sum_{P\in A}a_3(P)\le2t_3$, since a line meets the arc in at most two points. Hence $3a(a-1)\le a(s-1)+4t_2+2t_3
+\le a(s-1)+4D$, which is the first inequality. Solving the quadratic and using $\sqrt{x^2+y}\le x+y/(2x)$ gives
+$a\le(s+2)/3+4D/(s+2)$. By~\eqref{eq:window}, $D\le(24n+9)/8$ and $s+2\ge(4n+9-\sqrt{24n+9})/2$, so
+$4D/(s+2)\le(24n+9)/(4n+9-\sqrt{24n+9})=6+o(1)$, while $(s+2)/3\le(4n+9+\sqrt{24n+9})/6=2n/3+\sqrt{6n}/3+O(1)$.
+
+For the last claim: when $n\ge43$ one checks $(24n+9)/(4n+9-\sqrt{24n+9})\le7$ and
+$(4n+9+\sqrt{24n+9})/6+7<n+1$, so $a\le n$. For $16\le n\le42$ we maximise, over the finitely many integers $s$
+allowed by~\eqref{eq:window}, the larger root of $3a^2-(s+2)a-4D(s)$ with $D(s)$ given by~\eqref{eq:window}; in each
+case the maximum is less than $n+1$ (it is less than $n+1$ for every $16\le n\le5000$, and at least $n+1$ for every
+$n\le15$).
+\end{proof}
+
+\begin{remark}
+The factor $2/3$ is the limit of this method. The bound is tight enough to exclude ovals but says nothing about arcs of
+size $\approx 2n/3$. We could not find Theorem~\ref{thm:arc} in the literature (searches for arcs inside sets of
+type $(1,2,3,4)$ found nothing), but we have not read~\cite{BI93} or Boros's work, and given its elementary proof it
+may exist as an exercise or a lemma. For comparison, sets meeting every line in $1$ or $n$ points are classified in
+many cases (Baer subplanes and unitals), see~\cite{TS}.
+
+A cap-$4$ blocking set $S$ in $\PG(2,p)$, $p\ge5$ prime, has at least three distinct line intersection numbers. This
+follows from the classical divisibility condition for sets of type $(m,n)$ (Tallini Scafati~\cite{TS}), which we prove
+for completeness. A single intersection number $k\ge1$ is impossible: substituting $s=kN/(p+1)$ from $kN=s(p+1)$ into
+$k(k-1)N=s(s-1)$ gives $kp=p(p+1)$, i.e.\ $k=p+1>4$. In particular $S$ is not the whole plane. Suppose the loads take exactly two values
+$1\le m<n\le4$. For a point $P$ let $a(P)$ be the number of lines of load $n$ through $P$; by~\eqref{eq:pencil},
+$(p+1)m+a(P)(n-m)=s+p\,\mathbf 1_S(P)$. Comparing a point of $S$ with a point outside $S$ gives $(n-m)\mid p$, so
+$n-m=1$ as $n-m\le3<p$. For type $(m,m+1)$ the equations~\eqref{eq:std} give $t_{m+1}=s(p+1)-mN$ and then
+$s^2-(2m(p+1)+1)s+m(m+1)N=0$, whose discriminant is $-4p^2+4p+1$, $-8p^2+16p+1$ and $-12p^2+36p+1$ for $m=1,2,3$,
+negative for $p\ge5$.
+\end{remark}
+
+%======================================================================
+\section{Fixed configurations and the sporadic examples}\label{sec:sporadic}
+
+\subsection{The tight-root principle}
+
+Proposition~\ref{prop:tight} and the quadratic in Corollary~\ref{cor:tworoots} are elementary consequences of the
+standard equations and are surely folklore. For prime orders, the finiteness of the set of possible orders also follows
+from Blokhuis's bound~\cite{Blo94}, since a fixed configuration has a fixed number of points; the only addition here
+is the explicit statement ``at most two orders, in any plane''.
+
+\begin{proposition}\label{prop:tight}
+Let $K$ be a set of $m$ points of a projective plane of order $q$ (not necessarily Desarguesian), and put
+$E=\sum_\ell(|K\cap\ell|-1)^+$. Then the number of lines missing $K$ is
+\[
+t_0(K)=q^2-(m-1)q+(E-m+1).
+\]
+In particular $K$ is blocking if and only if $q^2-(m-1)q+(E-m+1)=0$.
+\end{proposition}
+
+\begin{proof}
+By~\eqref{eq:std}, $\sum_\ell(x_\ell-1)=m(q+1)-N$. The left side equals $E-t_0$. Hence
+$t_0=E-m(q+1)+N=q^2-(m-1)q+E-m+1$.
+\end{proof}
+
+The number $E$ depends only on the linear space induced on $K$ (the family of maximal collinear subsets of size at least
+$2$). Hence:
+
+\begin{corollary}\label{cor:tworoots}
+Let $\mathcal L$ be a finite linear space on $m$ points with $E=\sum_{L\in\mathcal L}(|L|-1)$. If $K$ is a blocking set of a
+projective plane of order $q$ whose induced linear space is isomorphic to $\mathcal L$, then $q$ is a root of
+$z^2-(m-1)z+(E-m+1)$. So such blocking sets exist for at most two orders $q_1,q_2$, and then $q_1+q_2=m-1$ and
+$q_1q_2=E-m+1$.
+\end{corollary}
+
+For example, a Baer subplane $\PG(2,n)$ ($m=n^2+n+1$, $E=n^3+n^2+n$) gives the root pair $\{n,n^2\}$. The root pairs of
+the configurations discussed below are $\{4,7\}$ (V12), $\{7,13\}$ (H21), $\{9,11\}$ (Klein's $21$ points) and
+$\{11,19\}$ (I31). Note that ``reduction modulo $p$'' of a characteristic-$0$ configuration may create new collinearities
+at finitely many bad primes, which changes the induced linear space; the corollary concerns a \emph{fixed} induced
+linear space. (For instance, for the $101$-point configuration with Klein symmetry made of the orbits of sizes
+$21$, $24$ and $56$ of a $\mathrm{PSL}(2,7)$ action, whose reduction at $p=43$ is the cap-$5$ set
+\path{W3-sporadic/coords/klein_p43_C5.txt} of Table~\ref{tab:upper} with $E=2551$ and roots $\{43,57\}$, the value of
+$E$ is $3391$ at $p=127$, $3559$ at $p\in\{211,337,547\}$ and $3727$ for the primes $379\le p\le673$ checked; in each
+of these cases the quadratic has no real root. The values were computed with the script
+\path{ref_W3-sporadic_1/run/kl2.py} in the W3 directory of Table~\ref{tab:upper}.)
+
+\begin{proposition}[Pair counting]\label{prop:pairs}
+Let $S$ be a set of points of cap $C$, $T\subseteq S$, and $\mathcal R$ a set of lines such that at least a fraction
+$\theta$ of the pairs of points of $T$ lie on lines of $\mathcal R$. Then $C(C-1)\ge\theta|T|(|T|-1)/|\mathcal R|$.
+Moreover a blocking set of size $s$ and cap $C$ has at least $s(s-1)/(C(C-1))$ lines meeting it in at least two points,
+and
+\[
+C\ \ge\ \frac{s(s-1)}{s(q+1)-N}.
+\]
+\end{proposition}
+
+\begin{proof}
+Each line of $\mathcal R$ contains at most $\binom C2$ pairs of $T$, which gives the first claim. The second is the case
+$T=S$, $\theta=1$, $\mathcal R$ the set of secant lines. For the third, $\sum_\ell x_\ell(x_\ell-1)=s(s-1)$, and
+$\sum_\ell(x_\ell-1)=s(q+1)-N$ because $t_0=0$; the pair-weighted harmonic mean of the loads, $s(s-1)/\sum_\ell
+(x_\ell-1)$, is at most $C$.
+\end{proof}
+
+For $s=\kappa p$ the last bound tends to $\kappa^2/(\kappa-1)\ge4$; this is only asymptotic and drops slightly below $4$
+near $s\approx2p$ for finite $p$. The first inequality shows that a blocking set containing a ``rigid core'' $T$ of
+$\ge cp$ points whose pairs are carried by $\le\lambda|T|$ lines has cap $\gg\sqrt{\theta cp/\lambda}$. These
+statements are folklore-level counting; the last bound of Proposition~\ref{prop:pairs} is the same averaging as the
+variance identity of~\cite{plasma} recalled in Section~\ref{sec:prelim}.
+
+\subsection{Identification of the sporadic sets}
+
+The following facts were established by explicit computation (minimality and stabiliser orders by brute force over
+projective frames), each checked by at least two independent programs (see Section~\ref{sec:table} for file names);
+they are labelled as computational observations, not theorems with proofs in the text. Items (V12) and (K21) concern
+known sets; what we could not find in the literature is the description in (H21) and the reduction in (I31).
+
+\begin{enumerate}
+\item[(V12)] The $12$-point minimal blocking set of $\PG(2,7)$ of Blokhuis--Brouwer--Wilbrink~\cite{BBW03} (cap $4$,
+line spectrum $\{1^{36},2^{12},4^{9}\}$, $E=39$) is the set of $12$ vertices of the four singular triangles of the Hesse
+pencil, i.e.\ the dual Hesse configuration $(12_3,9_4)$; its stabiliser has order $216$. Its identification as a dual
+affine plane of order $3$ is in Blokhuis' ICM survey~\cite{Blo02}, so this item is known. The survey also states that
+the two sporadic examples (at $p=7$ and $p=13$) are unique and that no other examples of this kind exist in planes of
+prime order less than $37$.
+\item[(H21)] In $\PG(2,13)$, the $9$ flexes of the Hesse pencil together with the $12$ vertices above form a minimal blocking
+set of cap $5$ with spectrum $\{1^{126},2^{36},4^{9},5^{12}\}$ and stabiliser of order $216$. By the uniqueness reported
+in~\cite{BBW03,Blo02}, this is the sporadic $21$-point blocking set of $\PG(2,13)$. We could not find the description
+``Hesse flexes plus vertices'' in the literature, but we have not been able to read~\cite[\S5]{BBW03}.
+\item[(K21)] The $21$-point cap-$4$ blocking set of $\PG(2,11)$ of~\cite{IP01}, described there as Klein's
+configuration~\cite{Kl79}, is minimal and has stabiliser of order $168$, i.e.\ it has Klein symmetry
+$\mathrm{PSL}(2,7)$. We have not checked that it is the reduction modulo $11$ of a characteristic-$0$ Klein
+configuration, nor compared it point by point with Klein's.
+\item[(I31)] The $31$-point minimal cap-$6$ blocking set of $\PG(2,19)$ found in our searches (file
+\path{notes/research/2026-12-10_wave2_footprint_nondefinable_pencil/W2-footprint/code/found_p19_C6_s34_min.json}
+of~\cite{repo}, which despite its name contains $31$ points after minimisation) is projectively equivalent to the
+reduction modulo $19$ of the set I31 of $6+10+15$ rotation axes of the icosahedron (file
+\path{W3-sporadic/coords/icosa31_p19.txt} of Table~\ref{tab:upper}, built with $\varphi=5$, a root of $x^2-x-1$ modulo $19$): the collineation
+$g=\left(\begin{smallmatrix}2&3&7\\2&11&17\\12&18&7\end{smallmatrix}\right)$, acting on column vectors $x\mapsto gx$,
+maps I31 onto the found set. Its stabiliser is $A_5$, and its $15$ six-secants and $6$ five-secants are the polars of
+axes with respect to $x^2+y^2+z^2$. I31 is a minimal cap-$6$ set; it is not the best cap at $p=19$, where a cap-$5$ set
+exists (Table~\ref{tab:upper}). The $31$-point icosahedral configuration is classical over $\mathbb C$ (it goes back to
+Klein; see e.g.~\cite{Ca22} for a modern account); we could not find its reduction modulo $19$ described as a blocking
+set.
+\end{enumerate}
+
+Thus the small-cap sets V12, H21 and I31 at $p=7,13,19$ are tight reductions (in the sense of
+Proposition~\ref{prop:tight}) of characteristic-$0$ configurations with large symmetry groups, and the set K21 at
+$p=11$ has Klein symmetry $\mathrm{PSL}(2,7)$; by Corollary~\ref{cor:tworoots} none of the four induced linear spaces
+is blocking for more than two orders, so none of them extends to an infinite family. Whether inequalities of Hirzebruch type for
+complex line arrangements~\cite{Hir83}, or structure theorems such as that of Green and Tao for real sets with few ordinary
+lines~\cite{GT13}, constrain ``tight good-reduction families'' is a question we have not been able to answer.
+
+%======================================================================
+\section{Upper bounds for small primes}\label{sec:table}
+
+Table~\ref{tab:upper} lists, for each prime $p\le79$, the best upper bound on $c(\PG(2,p))$ known to us, with its
+source and, where we have one, a witness file. Where the best bound is due to others we credit it; rows marked W2, W3,
+W4 or A13 are witnesses from our own computational campaigns (local search with symmetry, orbit-SAT under small
+collineation groups, and Singer-coset searches). Witness paths are relative to the directory \path{notes/research/}
+of the repository~\cite{repo}, except those marked $^\dagger$, which are relative to \path{drafts/barriers_note/}.
+Every witness file listed was checked by enumerating all $p^2+p+1$ lines with the stand-alone checker
+\path{src/verify.py} of~\cite{repo} (command \texttt{python3 src/verify.py FILE p C}), and, for the files with
+coordinates, with at least one further independent program. Values marked ``not re-verified'' are quoted from the
+cited source. The lower bound is $c\ge4$ for $p\ge5$ (Corollary~\ref{cor:e3}); no prime $p$ with $c(\PG(2,p))\ge5$ is
+known, and $p=13$ is the smallest open case. Negative (UNSAT) search results are not listed: they were obtained without
+proof certificates and are evidence only.
+
+\begin{footnotesize}
+\setlength{\tabcolsep}{4pt}\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{>{$}r<{$} >{$}c<{$} >{$}r<{$} >{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}p{6.0cm} >{\raggedright\arraybackslash}p{3.2cm}}
+\caption{Upper bounds on $c(\PG(2,p))$ for primes $p\le79$. W3 $=$ \protect\path{2026-12-10_wave3_sporadic_bohr/},
+W2 $=$ \protect\path{2026-12-10_wave2_eK_bulk/}, W4 $=$ \protect\path{2026-12-10_wave4_upper_sweep/}; files marked
+$^\dagger$ are in \protect\path{drafts/barriers_note/witnesses/}. All files checked with
+\protect\path{src/verify.py}.}\label{tab:upper}\\
+\toprule
+p & c\le & |S| & construction & witness file & source \\
+\midrule
+\endfirsthead
+\toprule
+p & c\le & |S| & construction & witness file & source \\
+\midrule
+\endhead
+2 & 3 & 7 & & --- & exact; elementary, also computed in~\cite{quantavane} \\
+3 & 3 & 6 & & --- & exact; elementary, also computed in~\cite{quantavane} \\
+5 & 4 & 9 & & \path{PG2_5_cap4_9pts.txt}$^\dagger$ & exact (Cor.~\ref{cor:e3}); known~\cite{plasma,quantavane} \\
+7 & 4 & 12 & dual Hesse V12 & \path{W3-sporadic/coords/hesse_p7_C4.txt} & exact (Cor.~\ref{cor:e3}); known~\cite{plasma,quantavane}; set of~\cite{BBW03} \\
+11 & 4 & 21 & Klein (stab.\ 168) & \path{W3-sporadic/coords/klein_q11_repo.txt} & exact (Cor.~\ref{cor:e3}); known~\cite{IP01,plasma,quantavane} \\
+13 & 5 & 21 & Hesse H21 & \path{W3-sporadic/coords/hesse_p13_C5.txt} & known~\cite{BI93,IP01} ($30$, $24$ points); this $21$-point set is from~\cite{BBW03} \\
+17 & 5 & 33 & annealing & \path{W3-sporadic/coords/p17_C5_s33.txt} & W3 \\
+19 & 5 & 33 & order-36 Hesse subgroup & \path{W3-sporadic/coords/hesse_sub_p19_C5.txt} & W3 \\
+19 & 6 & 31 & icosahedral I31 & \path{W3-sporadic/coords/icosa31_p19.txt} & W3 (minimal cap-$6$ set; not the best cap) \\
+23 & 5 & 56 & Singer orbits & \path{PG2_23_cap5_56pts.txt}$^\dagger$ & known~\cite{plasma} ($63$ points); A13 \\
+23 & 5 & 57 & $S_4$ & \path{W3-sporadic/coords/octa_p23_C5.txt} & W3 (independent) \\
+29 & 5 & 78 & Singer orbits & \path{PG2_29_cap5_78pts.txt}$^\dagger$ & known~\cite{plasma} ($78$ points); A13 \\
+29 & 6 & 51 & $A_5$ & \path{W3-sporadic/coords/icosa_p29_C6.txt} & W3 (smaller, cap $6$) \\
+31 & 5 & 77 & $S_4$ & \path{W3-sporadic/coords/octa_p31_C5.txt} & W3; previously $c\le6$~\cite{plasma} \\
+37 & 5 & 77 & local search & \path{W2-eK-growth/cap5_PG2_37_coords.txt} & W2; previously $c\le6$~\cite{plasma} \\
+37 & 5 & 93 & Hesse group $G_{216}$ & \path{W3-sporadic/coords/hesse_p37_C5.txt} & W3 \\
+41 & 6 & 105 & $A_5$ & \path{W3-sporadic/coords/icosa_p41_C6.txt} & W3 \\
+43 & 5 & 101 & $\mathrm{PSL}(2,7)$ & \path{W3-sporadic/coords/klein_p43_C5.txt} & W3 \\
+47 & 6 & 148 & $C_{37}\rtimes C_3$ & \path{W4-upper-sweep/final/PG2_47_cap6_148pts.txt} & W4 \\
+47 & 6 & 129 & $S_4$ & \path{W4-upper-sweep/final/PG2_47_cap6_129pts.txt} & W4 \\
+53 & 6 & 168 & symmetric local search & \path{W2-eK-growth/cap6_PG2_53_coords.txt} & W2 \\
+59 & 8 & & greedy & --- & \cite{BI93}, not re-verified (see Remark~(5)) \\
+61 & 6 & 195 & symmetric local search & \path{W2-eK-growth/cap6_PG2_61_coords.txt} & W2 \\
+67 & 6 & 217 & Singer coset, index 21 & \path{W4-upper-sweep/final/PG2_67_cap6_217pts.txt} & known~\cite{plasma}; W4 \\
+71 & 8 & & greedy & --- & \cite{BI93}, not re-verified (see Remark~(5)) \\
+73 & 8 & & greedy & --- & \cite{BI93}, not re-verified (see Remark~(5)) \\
+79 & 6 & 301 & Singer coset, index 21 & \path{W4-upper-sweep/final/PG2_79_cap6_301pts.txt} & known~\cite{plasma}; W4 \\
+\bottomrule
+\end{longtable}
+\end{footnotesize}
+
+\paragraph{Remarks on the table.}
+(1) The full line spectra are as follows (load: number of lines): $p=29$, $78$ points: $\{1{:}273,2{:}208,3{:}91,
+4{:}117,5{:}182\}$; $p=31$, $77$ points: $\{1{:}384,2{:}168,3{:}192,4{:}77,
+5{:}172\}$; $p=37$, $77$ points: $\{1{:}686,2{:}336,3{:}168,4{:}21,5{:}196\}$; $p=43$: $\{1{:}812,2{:}360,3{:}252,4{:}189,
+5{:}280\}$; $p=47$, $148$ points: $\{1{:}444,2{:}555,3{:}370,4{:}333,5{:}222,6{:}333\}$; $p=47$, $129$ points:
+$\{1{:}696,2{:}432,3{:}448,4{:}255,5{:}288,6{:}138\}$. The other spectra are in the files and are reproduced by the
+checker. \\
+(2) The bounds $c\le6$ at $p=67,79$, the cap-$5$ sets at $p=23,29$, and the Singer-coset method itself are due
+to~\cite{plasma}: a union of cosets of the Singer subgroup of index $M\mid N$ is blocking iff the translates of the
+residue histogram of a Singer difference set modulo $M$ cover $\Z/M$, and its cap is the largest resulting count. We
+re-derived the method and the values at $p=67,79$ independently. The $78$-point set at $p=29$ has the same size as
+the Singer-orbit witness of~\cite{plasma}; we have not checked whether the two sets are equivalent. \\
+(3) The bounds $c\le5$ at $p=31,37,43$ and $c\le6$ at $p=47,53,61$ improve the values known to us: $c\le6$ at
+$p=31,37$ from~\cite{plasma}, and the greedy values of~\cite{BI93} as summarised in our earlier notes (we have not read
+\cite{BI93} itself). Within the Singer-coset families it tested, \cite{plasma} found by exhaustive search no cap-$5$
+set at $p=37$ (index $67$) or $p=47$ (index $61$); our sets at these primes are not of that form. \emph{We could not find
+our bounds in the literature, but we have not checked the tables of Ill\'es--Pisinger~\cite{IP01} (annealing for all
+$q\le607$), which may contain equal or better values; reading them is a prerequisite for circulating this table.} \\
+(4) These bounds come from symmetric constructions whose existence depends on the arithmetic of $p$ (for instance on the
+divisors of $p^2+p+1$ and on $p\bmod 3,5,7$). They say nothing about the asymptotic behaviour of $c(\PG(2,p))$, and
+do not distinguish between bounded growth and growth like $\log p/\log\log p$. \\
+(5) For $p=59,71,73$ we have no witness. The value $8$ is the bound ``caps between $6$ and $8$ for all primes up to
+$89$'' attributed to the greedy table of~\cite{BI93} in our earlier summaries; the individual values at these primes
+were not recorded there and may be smaller. The tables of~\cite{IP01} very probably contain better values.
+%======================================================================
+\section{What remains open}\label{sec:open}
+
+\begin{enumerate}
+\item Erd\H{o}s problem \#1159 itself, already for the planes $\PG(2,p)$, $p$ prime. Nothing in this note decides it.
+\item Whether $e_4(\PG(2,p))\ge1$ for all large primes $p$, i.e.\ whether $c(\PG(2,p))\ge5$ eventually; and, by
+Corollary~\ref{cor:reform}, whether $e_K(\PG(2,p))\ge p^{2-o(1)}$ for every fixed $K$.
+\item Bohr sets of growing rank and small width (between the proved $\ln p/\ln\ln p$ and the observed values),
+generalised Bohr-type sets with $m\ge3$ directions and arbitrary sets $A_j$ (Remark~\ref{rem:notcovered}), and
+constructions mixing ring and order structure, are not covered by the barriers of Section~\ref{sec:defin}.
+\item Randomised constructions built from positively correlated or rigidly structured pieces (for example unions of
+random collineation images of a fixed curve, which are not strongly Rayleigh), and SR measures with non-uniform line
+means, are not covered by Section~\ref{sec:random}.
+\item A structure theory for cap-$4$ blocking sets of $\PG(2,p)$ of size near $2p$. By~\eqref{eq:std}
+and~\eqref{eq:window}, all but at most $3D\le(72p+27)/8$ of the pairs of points of such a set lie on $4$-secants, so it
+is close to a collinear Steiner system $S(2,4,\approx2p)$; we know no finite-field analogue of the structure theorems
+available over the reals (such as~\cite{GT13}) that would exploit this.
+\end{enumerate}
+
+%======================================================================
+\begin{thebibliography}{99}
+
+\bibitem{erdos1159} T.~F.~Bloom, Erd\H{o}s problem \#1159, \url{https://www.erdosproblems.com/1159}.
+
+\bibitem{ADGMS} S.~Asgarli, D.~Dassarma, D.~Ghioca, C.~MacLean, A.~Stokdyk, arXiv:2610.13042 (2026).
+% TODO: title not recorded; authors as listed on the arXiv page.
+
+\bibitem{AGY23} S.~Asgarli, D.~Ghioca, C.~H.~Yip, \emph{Des.\ Codes Cryptogr.}\ 91 (2023) 3643--3669,
+arXiv:2208.13299.
+% TODO: title not recorded.
+
+\bibitem{AGY} S.~Asgarli, D.~Ghioca, C.~H.~Yip, Blocking sets from a union of plane curves, arXiv:2510.15332;
+\emph{Des.\ Codes Cryptogr.}\ 94 (2026), no.~10, Paper~217, doi:10.1007/s10623-026-01958-z.
+
+\bibitem{AL85} H.~L.~Abbott, A.~C.~Liu, \emph{Ars Combin.}\ 20 (1985) 217--220.
+% TODO: title and initials not confirmed; statements as reported in [AGY] and [BI93].
+
+\bibitem{Alon} N.~Alon, Blocking partial designs and block-compatible sequences, note,
+\url{https://web.math.princeton.edu/~nalon/PDFS/remark191.pdf}.
+% TODO: date and publication status not recorded; re-read the note (explicit constant? description of the method).
+
+\bibitem{BBL09} J.~Borcea, P.~Br\"and\'en, T.~M.~Liggett, Negative dependence and the geometry of polynomials,
+\emph{J.\ Amer.\ Math.\ Soc.}\ 22 (2009) 521--567.
+% TODO: check volume and pages against the journal.
+
+\bibitem{BBW03} A.~Blokhuis, A.~E.~Brouwer, H.~A.~Wilbrink, Blocking sets in $\PG(2,p)$ for small $p$, and partial
+spreads in $\PG(3,7)$, \emph{Adv.\ Geom.}\ 3 (2003), special issue, S245--S253, doi:10.1515/advg.2003.2003.s1.245.
+% TODO: check data against the journal; read Section 5.
+
+\bibitem{BF74} A.~A.~Bruen, J.~C.~Fisher, Blocking sets, $k$-arcs and nets of order ten, \emph{Pacific J.\ Math.}\ 53
+(1974) 73--84, doi:10.2140/pjm.1974.53.73.
+
+\bibitem{BI93} L.~B\'eres, T.~Ill\'es, Computational investigation of the covering number of finite projective planes
+with small order, \emph{Alkalmazott Matematikai Lapok} 17 (1993) 397--411 (in Hungarian).
+% TODO: not read; content known only through secondary summaries. Read before circulation.
+
+\bibitem{Blo94} A.~Blokhuis, On the size of a blocking set in $\PG(2,p)$, \emph{Combinatorica} 14 (1994) 111--114,
+doi:10.1007/BF01305953.
+% TODO: check page numbers against the journal.
+
+\bibitem{Blo02} A.~Blokhuis, Combinatorial problems in finite geometry and lacunary polynomials, \emph{Proc.\ ICM 2002},
+vol.~III, 537--545, arXiv:math/0304463.
+
+\bibitem{Bo88} E.~Boros, $\PG(2,p^s)$, $p>2$ has property $B(p+2)$, \emph{Ars Combin.}\ 25 (1988) 111--114.
+% TODO: not seen; journal data as reported via Szonyi's survey [Sz92s], title to be confirmed. "Property B(p+2)" means
+% cap < p+2 (strict inequality), i.e. cap <= p+1, consistent with the "k <= p+2" form in [AGY].
+
+\bibitem{Ca22} arXiv:2209.01499 (2022), on the icosahedral line arrangement.
+% TODO: authors and title not recorded; replace by a full reference.
+
+\bibitem{CDM92} Z.~Chatzidakis, L.~van den Dries, A.~Macintyre, Definable sets over finite fields, \emph{J.\ Reine
+Angew.\ Math.}\ 427 (1992) 107--135.
+
+\bibitem{En21} A.~Entin, Monodromy of hyperplane sections of curves and decomposition statistics over finite fields,
+\emph{Int.\ Math.\ Res.\ Not.\ IMRN} 2021, no.~14, 10409--10441, arXiv:1805.05454.
+% TODO: check which theorem of [AGY] (3.1 or 3.2) restates this result.
+
+\bibitem{ESS83} P.~Erd\H{o}s, R.~Silverman, A.~Stein, Intersection properties of families containing sets of nearly the
+same size, \emph{Ars Combin.}\ 15 (1983) 247--259.
+
+\bibitem{GS08} A.~G\'acs, T.~Sz\H{o}nyi, Random constructions and density results, \emph{Des.\ Codes Cryptogr.}\ 47
+(2008) 267--287, doi:10.1007/s10623-007-9149-3.
+% TODO: not read; read before circulation (likely prior source for Section 3).
+
+\bibitem{GT13} B.~Green, T.~Tao, On sets defining few ordinary lines, \emph{Discrete Comput.\ Geom.}\ 50 (2013)
+409--468, arXiv:1208.4714.
+% TODO: check volume and pages against the journal.
+
+\bibitem{Gr68} B.~Green, 100 open problems, Problem~68,
+\url{https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf}.
+% TODO: re-check the wording of Green's commentary before quoting it.
+
+\bibitem{heinz} \texttt{Heinz1729/erdos1159-shallow-blocking}, manuscript \emph{A universal bound for shallow blocking
+sets in finite projective planes} with a Lean formalisation, \url{https://github.com/Heinz1729/erdos1159-shallow-blocking}
+(2026), not peer reviewed.
+
+\bibitem{Hir83} F.~Hirzebruch, Arrangements of lines and algebraic surfaces, in: \emph{Arithmetic and Geometry},
+vol.~II, Progr.\ Math.\ 36, Birkh\"auser, 1983, 113--140.
+% TODO: check pages against the volume.
+
+\bibitem{IP01} T.~Ill\'es, D.~Pisinger, Upper bounds on the covering number of Galois planes with small order,
+\emph{J.\ Heuristics} 7 (2001) 59--76, doi:10.1023/A:1026517829321; also DIKU technical report 97-13 (1997).
+% TODO: journal version not opened; read the tables before circulation (they may contain better values than Table 1).
+
+\bibitem{ISW91} T.~Ill\'es, T.~Sz\H{o}nyi, F.~Wettl, Blocking sets and maximal strong representative systems in finite
+projective planes, \emph{Mitt.\ Math.\ Sem.\ Giessen} 201 (1991) 97--107.
+% TODO: not seen; check title, journal and pages.
+
+\bibitem{Ka92} J.~Kahn, On a problem of Erd\H{o}s and Lov\'asz: random lines in a projective plane, \emph{Combinatorica}
+12 (1992) 417--423.
+
+\bibitem{Kl79} F.~Klein, \"Uber die Transformation siebenter Ordnung der elliptischen Functionen, \emph{Math.\ Ann.}\ 14
+(1879) 428--471.
+% TODO: data from memory; check pages.
+
+\bibitem{PP14} R.~Pemantle, Y.~Peres, Concentration of Lipschitz functionals of determinantal and other strong Rayleigh
+measures, \emph{Combin.\ Probab.\ Comput.}\ 23 (2014) 140--160.
+% TODO: data from memory; check volume and pages.
+
+\bibitem{plasma} \texttt{plasma-ai/erdos} GitHub repository, \url{https://github.com/plasma-ai/erdos} (2026), pages on
+bounded blocking sets of projective planes (identities and Singer-orbit witnesses); not peer reviewed.
+% TODO: add exact page paths and commit.
+
+\bibitem{quantavane} A.~Canli, Computational results on Erd\H{o}s problems, Quantavane, 2026,
+\url{https://github.com/arhancanli/quantavane-erdos-results}, directory \texttt{1159}.
+
+\bibitem{repo} \texttt{erdos-1159} repository, \url{https://github.com/joaquimmj/erdos-1159}.
+% TODO: before circulation, point this to a cleaned witness-only directory (witness files + src/verify.py).
+
+\bibitem{St74} S.~K.~Stein, Two combinatorial covering theorems, \emph{J.\ Combin.\ Theory Ser.~A} 16 (1974) 391--397.
+% TODO: check pages.
+
+\bibitem{Sz92} T.~Sz\H{o}nyi, Note on the existence of large minimal blocking sets in Galois planes,
+\emph{Combinatorica} 12 (1992) 227--235, doi:10.1007/BF01204725.
+% TODO: title to be confirmed against the journal.
+
+\bibitem{Sz92s} T.~Sz\H{o}nyi, Blocking sets in finite planes and spaces, \emph{Ratio Math.}\ 5 (1992) 93--106.
+% TODO: not seen by us directly; check title and pages.
+
+\bibitem{TS} M.~Tallini Scafati, work on sets of type $(m,n)$ in finite projective planes, \emph{J.\ Geom.}\ (1987).
+% TODO: precise reference needed (known to us only through a MaRDI review: m = 1 and q = p^k(n-1) implies Baer
+% subplane or unital).
+
+\bibitem{Ug88} E.~Ughi, \emph{Geom.\ Dedicata} 26 (1988) 241--245.
+% TODO: title not recorded (union of conics does not block for large q).
+
+\bibitem{vdD89} L.~van den Dries, Dimension of definable sets, algebraic boundedness and Henselian fields, \emph{Ann.\
+Pure Appl.\ Logic} 45 (1989) 189--209.
+% TODO: check pages.
+
+\end{thebibliography}
+
+\end{document}
+

@@ -1,0 +1,26 @@
+{"name": "baer9", "q": 9, "C": 4, "s": 13, "estar": 0, "e0": 0, "estar_random": 0, "sigma_by_e": [1], "sec": 0.0}
+{"name": "unital9", "q": 9, "C": 4, "s": 28, "estar": 0, "e0": 6, "estar_random": 5, "sigma_by_e": [1], "sec": 0.1}
+{"name": "W19_q9_0", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 2], "sec": 0.0}
+{"name": "W19_q9_1", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 2], "sec": 0.0}
+{"name": "W19_q9_2", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 1], "sec": 0.0}
+{"name": "W19_q9_3", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 2], "sec": 0.0}
+{"name": "W19_q9_4", "q": 9, "C": 4, "s": 28, "estar": 4, "e0": 6, "estar_random": 5, "sigma_by_e": [0, 0, 0, 0, 2], "sec": 0.1}
+{"name": "W19_q9_5", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 2], "sec": 0.0}
+{"name": "W19_q9_6", "q": 9, "C": 4, "s": 22, "estar": 3, "e0": 3, "estar_random": 3, "sigma_by_e": [0, 0, 0, 0], "sec": 0.0}
+{"name": "W19_q9_7", "q": 9, "C": 4, "s": 28, "estar": 4, "e0": 6, "estar_random": 5, "sigma_by_e": [0, 0, 0, 0, 2], "sec": 0.1}
+{"name": "W19_q9_8", "q": 9, "C": 4, "s": 28, "estar": 4, "e0": 6, "estar_random": 5, "sigma_by_e": [0, 0, 0, 0, 2], "sec": 0.1}
+{"name": "W19_q9_9", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 2], "sec": 0.0}
+{"name": "W19_q9_10", "q": 9, "C": 4, "s": 19, "estar": 0, "e0": 2, "estar_random": 2, "sigma_by_e": [1], "sec": 0.0}
+{"name": "W19_q9_11", "q": 9, "C": 4, "s": 22, "estar": 3, "e0": 3, "estar_random": 3, "sigma_by_e": [0, 0, 0, 0], "sec": 0.0}
+{"name": "W19_q9_12", "q": 9, "C": 4, "s": 22, "estar": 3, "e0": 3, "estar_random": 3, "sigma_by_e": [0, 0, 0, 0], "sec": 0.0}
+{"name": "W19_q9_13", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 2], "sec": 0.0}
+{"name": "W19_q9_14", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 1, "sigma_by_e": [0, 2], "sec": 0.0}
+{"name": "W19_q9_15", "q": 9, "C": 4, "s": 28, "estar": 4, "e0": 6, "estar_random": 5, "sigma_by_e": [0, 0, 0, 0, 2], "sec": 0.1}
+{"name": "W19_q9_16", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 1], "sec": 0.0}
+{"name": "W19_q9_17", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 1], "sec": 0.0}
+{"name": "W19_q9_18", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 1], "sec": 0.0}
+{"name": "W19_q9_19", "q": 9, "C": 4, "s": 22, "estar": 3, "e0": 3, "estar_random": 3, "sigma_by_e": [0, 0, 0, 0], "sec": 0.0}
+{"name": "W19_q9_20", "q": 9, "C": 4, "s": 20, "estar": 2, "e0": 3, "estar_random": 3, "sigma_by_e": [0, 0, 2], "sec": 0.0}
+{"name": "W19_q9_21", "q": 9, "C": 4, "s": 22, "estar": 3, "e0": 3, "estar_random": 3, "sigma_by_e": [0, 0, 0, 0], "sec": 0.0}
+{"name": "W19_q9_22", "q": 9, "C": 4, "s": 18, "estar": 1, "e0": 2, "estar_random": 2, "sigma_by_e": [0, 2], "sec": 0.0}
+{"name": "W19_q9_23", "q": 9, "C": 4, "s": 28, "estar": 4, "e0": 6, "estar_random": 5, "sigma_by_e": [0, 0, 0, 0, 2], "sec": 0.1}

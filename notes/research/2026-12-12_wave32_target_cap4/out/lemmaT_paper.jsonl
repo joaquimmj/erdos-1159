@@ -1,0 +1,16 @@
+{"tag": "q7_cap4.txt", "q": 7, "s": 16, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "q7_cap4_k5_s17.txt", "q": 7, "s": 17, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "q7_cap4_k6_s19.txt", "q": 7, "s": 19, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "q7_cap4_k6_s20.txt", "q": 7, "s": 20, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "q11_cap4.txt", "q": 11, "s": 21, "lines": 105, "maxcube": 4, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q8[0]", "q": 8, "s": 23, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q8[2]", "q": 8, "s": 18, "lines": 17, "maxcube": 1, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q8[3]", "q": 8, "s": 18, "lines": 18, "maxcube": 1, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q8[7]", "q": 8, "s": 18, "lines": 19, "maxcube": 1, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q9[0]", "q": 9, "s": 18, "lines": 16, "maxcube": 1, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q9[4]", "q": 9, "s": 28, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q9[6]", "q": 9, "s": 22, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q9[10]", "q": 9, "s": 19, "lines": 24, "maxcube": 1, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q9[20]", "q": 9, "s": 20, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q16[0]", "q": 16, "s": 39, "lines": 0, "maxcube": 0, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}
+{"tag": "sets_q27[0]", "q": 27, "s": 54, "lines": 52, "maxcube": 1, "viol_count": 0, "viol_centres": 0, "max_over": 0, "viol_ncube": 0, "worst_ncube": null}

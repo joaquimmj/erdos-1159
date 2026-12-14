@@ -1,0 +1,2 @@
+quadratic-map configurations: rank<=7 & consistent: 270 / 300; completion recovers P_111: 267
+random 8-tuples with rank < 8: 206 / 20000 (1/p = 0.0099, observed 0.0103)

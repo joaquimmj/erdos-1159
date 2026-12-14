@@ -1,0 +1,6 @@
+# lsinv run 49002426202 job 150722107266: PARAMS chunk=11 p=293 Ks=7 budget=18000 cpus=4 verify_py_maxp=500
+# instances=78 skipped=0 RESULT lines=136
+# DONE p=293 K7=NOT_FOUND elapsed=18000s
+K=7 NOT_FOUND exhausted(74): singer:86143:1 singer:86143:0 kr:10 kr:102 kr:107 kr:11 kr:111 kr:14 kr:15 kr:18 kr:19 kr:2 kr:22 kr:23 kr:26 kr:27 kr:3 kr:30 kr:31 kr:34 kr:38 kr:42 kr:43 kr:47 kr:50 kr:51 kr:55 kr:59 kr:6 kr:62 kr:7 kr:75 kr:78 kr:79 kr:82 kr:83 kr:90 kr:94 kr:101 kr:108 kr:112 kr:12 kr:13 kr:145 kr:16 kr:17 kr:20 kr:21 kr:24 kr:25 kr:28 kr:29 kr:32 kr:33 kr:37 kr:4 kr:41 kr:44 kr:48 kr:49 kr:5 kr:52 kr:56 kr:60 kr:61 kr:76 kr:77 kr:8 kr:80 kr:81 kr:84 kr:89 kr:9 kr:93
+K=7 NOT_FOUND unresolved_timeouts(4): torus:4 toruscyc:4 octa tetra
+# VERDICT p=293 NO_WITNESS (no witness file; a failed search is not evidence)

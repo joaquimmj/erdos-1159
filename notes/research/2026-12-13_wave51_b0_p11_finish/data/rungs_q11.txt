@@ -1,0 +1,39 @@
+q=11 moment window s in [16.239, 32.761]
+V=0      sigma=0 a=(0, 12, 0, 0) s=24  partner=(1, (0, 0, 12, 0), 25) in  [B0]
+V=0      sigma=1 a=(0, 0, 12, 0) s=25  partner=(0, (0, 12, 0, 0), 24) in  [partner B0]
+V=11/12  sigma=0 a=(0, 11, 1, 0) s=25  partner=(1, (0, 0, 11, 1), 26) in  [B0]
+V=11/12  sigma=0 a=(1, 11, 0, 0) s=23  partner=(1, (0, 1, 11, 0), 24) in  [B0]
+V=11/12  sigma=1 a=(0, 0, 11, 1) s=26  partner=(0, (0, 11, 1, 0), 25) in  [partner B0]
+V=11/12  sigma=1 a=(0, 1, 11, 0) s=24  partner=(0, (1, 11, 0, 0), 23) in  [partner B0]
+V=5/3    sigma=0 a=(0, 10, 2, 0) s=26  partner=(1, (0, 0, 10, 2), 27) in
+V=5/3    sigma=0 a=(2, 10, 0, 0) s=22  partner=(1, (0, 2, 10, 0), 23) in
+V=5/3    sigma=1 a=(0, 0, 10, 2) s=27  partner=(0, (0, 10, 2, 0), 26) in
+V=5/3    sigma=1 a=(0, 2, 10, 0) s=23  partner=(0, (2, 10, 0, 0), 22) in
+V=2      sigma=0 a=(1, 10, 1, 0) s=24  partner=(1, (0, 1, 10, 1), 25) in
+V=2      sigma=1 a=(0, 1, 10, 1) s=25  partner=(0, (1, 10, 1, 0), 24) in
+V=9/4    sigma=0 a=(0, 9, 3, 0) s=27  partner=(1, (0, 0, 9, 3), 28) in
+V=9/4    sigma=0 a=(3, 9, 0, 0) s=21  partner=(1, (0, 3, 9, 0), 22) in
+V=9/4    sigma=1 a=(0, 0, 9, 3) s=28  partner=(0, (0, 9, 3, 0), 27) in
+V=9/4    sigma=1 a=(0, 3, 9, 0) s=22  partner=(0, (3, 9, 0, 0), 21) in
+V=8/3    sigma=0 a=(0, 4, 8, 0) s=32  partner=(1, (0, 0, 4, 8), 33) OUT of window
+V=8/3    sigma=0 a=(0, 8, 4, 0) s=28  partner=(1, (0, 0, 8, 4), 29) in
+V=8/3    sigma=0 a=(4, 8, 0, 0) s=20  partner=(1, (0, 4, 8, 0), 21) in
+V=8/3    sigma=1 a=(0, 0, 8, 4) s=29  partner=(0, (0, 8, 4, 0), 28) in
+V=8/3    sigma=1 a=(0, 4, 8, 0) s=21  partner=(0, (4, 8, 0, 0), 20) in
+V=8/3    sigma=1 a=(0, 8, 4, 0) s=17  partner=(0, (8, 4, 0, 0), 16) OUT of window
+V=35/12  sigma=0 a=(0, 5, 7, 0) s=31  partner=(1, (0, 0, 5, 7), 32) in
+V=35/12  sigma=0 a=(0, 7, 5, 0) s=29  partner=(1, (0, 0, 7, 5), 30) in
+V=35/12  sigma=0 a=(1, 9, 2, 0) s=25  partner=(1, (0, 1, 9, 2), 26) in
+V=35/12  sigma=0 a=(2, 9, 1, 0) s=23  partner=(1, (0, 2, 9, 1), 24) in
+V=35/12  sigma=0 a=(5, 7, 0, 0) s=19  partner=(1, (0, 5, 7, 0), 20) in
+V=35/12  sigma=0 a=(7, 5, 0, 0) s=17  partner=(1, (0, 7, 5, 0), 18) in
+V=35/12  sigma=1 a=(0, 0, 5, 7) s=32  partner=(0, (0, 5, 7, 0), 31) in
+V=35/12  sigma=1 a=(0, 0, 7, 5) s=30  partner=(0, (0, 7, 5, 0), 29) in
+V=35/12  sigma=1 a=(0, 1, 9, 2) s=26  partner=(0, (1, 9, 2, 0), 25) in
+V=35/12  sigma=1 a=(0, 2, 9, 1) s=24  partner=(0, (2, 9, 1, 0), 23) in
+V=35/12  sigma=1 a=(0, 5, 7, 0) s=20  partner=(0, (5, 7, 0, 0), 19) in
+V=35/12  sigma=1 a=(0, 7, 5, 0) s=18  partner=(0, (7, 5, 0, 0), 17) in
+V=3      sigma=0 a=(0, 6, 6, 0) s=30  partner=(1, (0, 0, 6, 6), 31) in
+V=3      sigma=0 a=(6, 6, 0, 0) s=18  partner=(1, (0, 6, 6, 0), 19) in
+V=3      sigma=1 a=(0, 0, 6, 6) s=31  partner=(0, (0, 6, 6, 0), 30) in
+V=3      sigma=1 a=(0, 6, 6, 0) s=19  partner=(0, (6, 6, 0, 0), 18) in

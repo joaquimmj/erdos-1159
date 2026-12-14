@@ -1,0 +1,30 @@
+q=  7 witness cap4           |S|=  16 loads 1.. 4 flags=   456 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=0
+q=  7 random same size       |S|=  16 loads 0.. 5 flags=   456 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=0
+q= 11 witness cap4           |S|=  21 loads 1.. 4 flags=  1596 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=1
+q= 11 random same size       |S|=  21 loads 0.. 6 flags=  1596 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=2
+q= 13 witness cap5           |S|=  29 loads 1.. 5 flags=  2562 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=1
+q= 13 random same size       |S|=  29 loads 0.. 6 flags=  2562 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=2
+q= 17 witness cap5           |S|=  44 loads 1.. 5 flags=  5526 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=6
+q= 17 random same size       |S|=  44 loads 0.. 8 flags=  5526 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=3
+q= 19 witness cap5           |S|=  50 loads 1.. 5 flags=  7620 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=7
+q= 19 random same size       |S|=  50 loads 0.. 7 flags=  7620 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=7
+q= 23 witness cap5           |S|=  55 loads 1.. 5 flags= 13272 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=9
+q= 23 random same size       |S|=  55 loads 0.. 8 flags= 13272 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=7
+q= 29 witness cap5           |S|=  78 loads 1.. 5 flags= 26130 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=14
+q= 29 random same size       |S|=  78 loads 0.. 9 flags= 26130 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=13
+q= 31 witness cap5           |S|=  77 loads 1.. 5 flags= 31776 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=13
+q= 31 random same size       |S|=  77 loads 0.. 8 flags= 31776 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=13
+q=  9 Baer subplane          |S|=  13 loads 1.. 4 flags=   910 const=  78 partial=   52 isolated_zeros=   312 LUviol=  52 LUmin=-4
+q=  9 Hermitian unital       |S|=  28 loads 1.. 4 flags=   910 const=  28 partial=  252 isolated_zeros=  1512 LUviol= 252 LUmin=-4
+q=  9 local search cap4      |S|=  20 loads 1.. 4 flags=   910 const=   0 partial=  136 isolated_zeros=   288 LUviol=   4 LUmin=-4
+q=  9 local search cap4      |S|=  22 loads 1.. 4 flags=   910 const=   0 partial=  174 isolated_zeros=   372 LUviol=   6 LUmin=-4
+q=  9 local search cap5      |S|=  30 loads 1.. 5 flags=   910 const=   0 partial=   19 isolated_zeros=    44 LUviol=   2 LUmin=-4
+q=  9 random size 22         |S|=  22 loads 0.. 6 flags=   910 const=   0 partial=   50 isolated_zeros=   104 LUviol=   4 LUmin=-2
+q=  9 random size 22         |S|=  22 loads 0.. 7 flags=   910 const=   0 partial=   72 isolated_zeros=   160 LUviol=   3 LUmin=-2
+q=  9 random size 22         |S|=  22 loads 0.. 6 flags=   910 const=   0 partial=   59 isolated_zeros=   124 LUviol=   3 LUmin=-2
+q= 27 two-graph + 1          |S|=  54 loads 1.. 4 flags= 21196 const=   0 partial=    0 isolated_zeros=     0 LUviol=   0 LUmin=0
+q= 27 local search cap6      |S|=  80 loads 1.. 6 flags= 21196 const=   0 partial= 1048 isolated_zeros=  2230 LUviol=   0 LUmin=7
+q= 27 random size 80         |S|=  80 loads 0.. 9 flags= 21196 const=   0 partial= 1045 isolated_zeros=  2230 LUviol=   0 LUmin=9
+# extra controls: python3 scripts/flagzeros.py --extra (random.Random(5); code path added after review, reproduces these two lines exactly):
+q= 27 random size 80 (seed 5) |S|=  80 loads 0.. 9 flags= 21196 const=   0 partial=  985 isolated_zeros=  2088 LUviol=   0 LUmin=9
+q= 27 random size 80 (seed 5) |S|=  80 loads 0.. 9 flags= 21196 const=   0 partial= 1110 isolated_zeros=  2392 LUviol=   0 LUmin=7

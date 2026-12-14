@@ -1,0 +1,4 @@
+q=9: x=0.1978 mu4=-8.322e-03 nu4=3.3  log|r|=-46.7  log #subplanes=8.9  log|sub*r|=-37.8
+q=27: x=0.0713 mu4=-7.418e-04 nu4=12.1  log|r|=-61.3  log #subplanes=17.7  log|sub*r|=-43.5
+q=81: x=0.0244 mu4=-8.091e-05 nu4=39.0  log|r|=-74.9  log #subplanes=26.5  log|sub*r|=-48.3
+q=243: x=0.0082 mu4=-8.999e-06 nu4=120.0  log|r|=-88.8  log #subplanes=35.3  log|sub*r|=-53.5

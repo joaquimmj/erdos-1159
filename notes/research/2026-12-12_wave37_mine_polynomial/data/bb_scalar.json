@@ -1,0 +1,118 @@
+{
+ "script": "scripts/bb_scalar.py 11,13,17,31 4,5,6,8 (M = 3p^2)",
+ "meaning": "sizes n of an affine set with <= C points per line in AG(2,p) excluded by the scalar p^2-divisibility criterion of the root-of-unity Redei polynomial",
+ "rows": [
+  {
+   "p": 11,
+   "C": 4,
+   "excluded_n_min": 35,
+   "excluded_n_max": 44,
+   "(C-1)p+1": 34
+  },
+  {
+   "p": 11,
+   "C": 5,
+   "excluded_n_min": 46,
+   "excluded_n_max": 55,
+   "(C-1)p+1": 45
+  },
+  {
+   "p": 11,
+   "C": 6,
+   "excluded_n_min": 57,
+   "excluded_n_max": 66,
+   "(C-1)p+1": 56
+  },
+  {
+   "p": 11,
+   "C": 8,
+   "excluded_n_min": 79,
+   "excluded_n_max": 88,
+   "(C-1)p+1": 78
+  },
+  {
+   "p": 13,
+   "C": 4,
+   "excluded_n_min": 41,
+   "excluded_n_max": 52,
+   "(C-1)p+1": 40
+  },
+  {
+   "p": 13,
+   "C": 5,
+   "excluded_n_min": 54,
+   "excluded_n_max": 65,
+   "(C-1)p+1": 53
+  },
+  {
+   "p": 13,
+   "C": 6,
+   "excluded_n_min": 67,
+   "excluded_n_max": 78,
+   "(C-1)p+1": 66
+  },
+  {
+   "p": 13,
+   "C": 8,
+   "excluded_n_min": 93,
+   "excluded_n_max": 104,
+   "(C-1)p+1": 92
+  },
+  {
+   "p": 17,
+   "C": 4,
+   "excluded_n_min": 53,
+   "excluded_n_max": 68,
+   "(C-1)p+1": 52
+  },
+  {
+   "p": 17,
+   "C": 5,
+   "excluded_n_min": 70,
+   "excluded_n_max": 85,
+   "(C-1)p+1": 69
+  },
+  {
+   "p": 17,
+   "C": 6,
+   "excluded_n_min": 87,
+   "excluded_n_max": 102,
+   "(C-1)p+1": 86
+  },
+  {
+   "p": 17,
+   "C": 8,
+   "excluded_n_min": 121,
+   "excluded_n_max": 136,
+   "(C-1)p+1": 120
+  },
+  {
+   "p": 31,
+   "C": 4,
+   "excluded_n_min": 95,
+   "excluded_n_max": 124,
+   "(C-1)p+1": 94
+  },
+  {
+   "p": 31,
+   "C": 5,
+   "excluded_n_min": 126,
+   "excluded_n_max": 155,
+   "(C-1)p+1": 125
+  },
+  {
+   "p": 31,
+   "C": 6,
+   "excluded_n_min": 157,
+   "excluded_n_max": 186,
+   "(C-1)p+1": 156
+  },
+  {
+   "p": 31,
+   "C": 8,
+   "excluded_n_min": 219,
+   "excluded_n_max": 248,
+   "(C-1)p+1": 218
+  }
+ ]
+}

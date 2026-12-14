@@ -1,0 +1,58 @@
+{"p": 211, "d": 93, "m": 481, "f": 1, "k": 3, "norb": 161, "cnt": {"8": 176, "9": 1849}, "best": 8, "soln_ratio": {"8:low": 159, "9:pin": 534, "9:low": 1205, "8:pin": 15, "9:high": 110, "8:high": 2}, "best_res": [[0], [2, 57, 422], [282, 339, 341]], "best_size": 651, "checked": 647583, "complete": 1, "sec": 0.0}
+{"p": 211, "d": 111, "m": 403, "f": 1, "k": 3, "norb": 134, "cnt": {"7": 1, "8": 24, "9": 1355}, "best": 7, "soln_ratio": {"8:low": 23, "9:low": 1076, "9:pin": 258, "8:pin": 1, "7:low": 1, "9:high": 21}, "best_res": [[0], [45, 132, 226], [177, 271, 358]], "best_size": 777, "checked": 275435, "complete": 1, "sec": 0.0}
+{"p": 211, "d": 403, "m": 111, "f": 0, "k": 3, "norb": 111, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 211, "d": 403, "m": 111, "f": 1, "k": 3, "norb": 3, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 227, "d": 73, "m": 709, "f": 1, "k": 3, "norb": 237, "cnt": {"7": 1, "8": 2}, "best": 7, "soln_ratio": {"7:low": 1, "8:low": 2}, "best_res": [[53, 678, 687], [190, 590, 638], [361, 412, 645]], "best_size": 657, "checked": 2178034, "complete": 1, "sec": 0.2}
+{"p": 229, "d": 97, "m": 543, "f": 1, "k": 3, "norb": 180, "cnt": {"8": 78, "9": 1429}, "best": 8, "soln_ratio": {"9:low": 1101, "9:pin": 297, "9:high": 31, "8:low": 72, "8:pin": 6}, "best_res": [[2, 83, 458], [128, 425, 533], [194, 443, 449]], "best_size": 873, "checked": 827279, "complete": 1, "sec": 0.1}
+{"p": 229, "d": 181, "m": 291, "f": 0, "k": 3, "norb": 291, "cnt": {}, "best": null, "checked": 41905, "complete": 1, "sec": 0.0}
+{"p": 229, "d": 181, "m": 291, "f": 1, "k": 3, "norb": 99, "cnt": {"9": 6}, "best": 9, "soln_ratio": {"9:low": 6}, "best_res": [[0], [6, 75, 210], [97]], "best_size": 905, "checked": 6782, "complete": 1, "sec": 0.0}
+{"p": 229, "d": 291, "m": 181, "f": 0, "k": 3, "norb": 181, "cnt": {"9": 3}, "best": 9, "soln_ratio": {"9:high": 3}, "best_res": [[0], [54], [123]], "best_size": 873, "checked": 11277, "complete": 1, "sec": 0.0}
+{"p": 229, "d": 291, "m": 181, "f": 1, "k": 3, "norb": 24, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 257, "d": 61, "m": 1087, "f": 1, "k": 3, "norb": 363, "cnt": {}, "best": null, "checked": 7823747, "complete": 1, "sec": 0.4}
+{"p": 263, "d": 91, "m": 763, "f": 1, "k": 3, "norb": 255, "cnt": {"7": 1, "8": 6, "9": 3}, "best": 7, "soln_ratio": {"8:low": 6, "9:low": 3, "7:low": 1}, "best_res": [[181, 285, 297], [275, 603, 648], [365, 541, 620]], "best_size": 819, "checked": 2657853, "complete": 1, "sec": 0.1}
+{"p": 263, "d": 109, "m": 637, "f": 1, "k": 3, "norb": 213, "cnt": {"8": 33, "9": 378}, "best": 8, "soln_ratio": {"9:pin": 111, "9:low": 241, "8:low": 29, "9:high": 26, "8:pin": 4}, "best_res": [[1, 263, 373], [134, 207, 296], [370, 418, 486]], "best_size": 981, "checked": 1494836, "complete": 1, "sec": 0.1}
+{"p": 269, "d": 151, "m": 481, "f": 1, "k": 3, "norb": 161, "cnt": {"8": 22, "9": 1127}, "best": 8, "soln_ratio": {"9:low": 1084, "8:low": 21, "9:pin": 41, "9:high": 2, "8:pin": 1}, "best_res": [[0], [2, 57, 422], [149, 158, 174]], "best_size": 1057, "checked": 501096, "complete": 1, "sec": 0.0}
+{"p": 269, "d": 481, "m": 151, "f": 0, "k": 3, "norb": 151, "cnt": {}, "best": null, "checked": 3576, "complete": 1, "sec": 0.0}
+{"p": 269, "d": 481, "m": 151, "f": 1, "k": 3, "note": "too few orbits", "norb": 1}
+{"p": 277, "d": 133, "m": 579, "f": 1, "k": 3, "norb": 195, "cnt": {"7": 8, "8": 31, "9": 2566}, "best": 7, "soln_ratio": {"8:low": 31, "9:low": 2149, "7:low": 8, "9:pin": 399, "9:high": 18}, "best_res": [[0], [145, 214, 220], [359, 365, 434]], "best_size": 931, "checked": 972891, "complete": 1, "sec": 0.0}
+{"p": 277, "d": 193, "m": 399, "f": 0, "k": 3, "norb": 399, "cnt": {}, "best": null, "checked": 79003, "complete": 1, "sec": 0.0}
+{"p": 277, "d": 193, "m": 399, "f": 1, "k": 3, "norb": 129, "cnt": {"9": 24}, "best": 9, "soln_ratio": {"9:pin": 6, "9:low": 15, "9:high": 3}, "best_res": [[0], [5, 188, 206], [22, 109, 268]], "best_size": 1351, "checked": 9871, "complete": 1, "sec": 0.0}
+{"p": 277, "d": 399, "m": 193, "f": 0, "k": 3, "norb": 193, "cnt": {"7": 15, "8": 300, "9": 3504}, "best": 7, "soln_ratio": {"9:low": 3504, "8:low": 300, "7:low": 15}, "best_res": [[0], [8], [101]], "best_size": 1197, "checked": 18336, "complete": 1, "sec": 0.0}
+{"p": 277, "d": 399, "m": 193, "f": 1, "k": 3, "norb": 54, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 281, "d": 109, "m": 727, "f": 1, "k": 3, "norb": 243, "cnt": {"7": 173, "8": 2429, "9": 3146}, "best": 7, "soln_ratio": {"9:low": 3143, "8:low": 2428, "7:low": 173, "9:pin": 3, "8:pin": 1}, "best_res": [[1, 281, 445], [84, 303, 340], [118, 166, 443]], "best_size": 981, "checked": 2356818, "complete": 1, "sec": 0.1}
+{"p": 283, "d": 73, "m": 1101, "f": 1, "k": 3, "norb": 369, "cnt": {}, "best": null, "checked": 8046549, "complete": 1, "sec": 0.3}
+{"p": 283, "d": 219, "m": 367, "f": 0, "k": 3, "norb": 367, "cnt": {}, "best": null, "checked": 66795, "complete": 1, "sec": 0.0}
+{"p": 283, "d": 219, "m": 367, "f": 1, "k": 3, "norb": 123, "cnt": {"9": 2}, "best": 9, "soln_ratio": {"9:low": 2}, "best_res": [[0], [15, 144, 208], [73, 107, 187]], "best_size": 1533, "checked": 5959, "complete": 1, "sec": 0.0}
+{"p": 283, "d": 367, "m": 219, "f": 0, "k": 3, "norb": 219, "cnt": {"8": 6, "9": 13}, "best": 8, "soln_ratio": {"9:low": 12, "8:low": 6, "9:high": 1}, "best_res": [[0], [14], [34]], "best_size": 1101, "checked": 23653, "complete": 1, "sec": 0.0}
+{"p": 283, "d": 367, "m": 219, "f": 1, "k": 3, "norb": 45, "cnt": {"9": 1}, "best": 9, "soln_ratio": {"9:high": 1}, "best_res": [[0], [73], [146]], "best_size": 1101, "checked": 1, "complete": 1, "sec": 0.0}
+{"p": 307, "d": 129, "m": 733, "f": 1, "k": 3, "norb": 245, "cnt": {"8": 84, "9": 756}, "best": 8, "soln_ratio": {"9:pin": 110, "9:low": 639, "8:low": 81, "9:high": 7, "8:pin": 3}, "best_res": [[1, 307, 425], [109, 146, 478], [175, 216, 342]], "best_size": 1161, "checked": 2337249, "complete": 1, "sec": 0.1}
+{"p": 313, "d": 181, "m": 543, "f": 1, "k": 3, "norb": 180, "cnt": {"8": 9, "9": 264}, "best": 8, "soln_ratio": {"9:low": 225, "9:pin": 39, "8:pin": 3, "8:low": 6}, "best_res": [[0], [7, 19, 517], [241, 346, 499]], "best_size": 1267, "checked": 518541, "complete": 1, "sec": 0.0}
+{"p": 313, "d": 543, "m": 181, "f": 0, "k": 3, "norb": 181, "cnt": {}, "best": null, "checked": 2685, "complete": 1, "sec": 0.0}
+{"p": 313, "d": 543, "m": 181, "f": 1, "k": 3, "note": "too few orbits", "norb": 1}
+{"p": 337, "d": 129, "m": 883, "f": 1, "k": 3, "norb": 294, "cnt": {"9": 8}, "best": 9, "soln_ratio": {"9:high": 1, "9:pin": 2, "9:low": 5}, "best_res": [[2, 207, 674], [122, 265, 496], [254, 682, 830]], "best_size": 1161, "checked": 3796166, "complete": 1, "sec": 0.1}
+{"p": 347, "d": 91, "m": 1327, "f": 1, "k": 3, "norb": 443, "cnt": {}, "best": null, "checked": 14234371, "complete": 1, "sec": 0.5}
+{"p": 359, "d": 259, "m": 499, "f": 0, "k": 3, "norb": 499, "cnt": {}, "best": null, "checked": 123753, "complete": 1, "sec": 0.0}
+{"p": 359, "d": 259, "m": 499, "f": 1, "k": 3, "norb": 165, "cnt": {"9": 3}, "best": 9, "soln_ratio": {"9:pin": 1, "9:low": 2}, "best_res": [[0], [11, 32, 456], [29, 39, 431]], "best_size": 1813, "checked": 11586, "complete": 1, "sec": 0.0}
+{"p": 359, "d": 499, "m": 259, "f": 0, "k": 3, "norb": 259, "cnt": {"8": 3, "9": 264}, "best": 8, "soln_ratio": {"9:low": 246, "8:low": 3, "9:pin": 18}, "best_res": [[0], [2], [59]], "best_size": 1497, "checked": 26214, "complete": 1, "sec": 0.0}
+{"p": 359, "d": 499, "m": 259, "f": 1, "k": 3, "norb": 24, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 373, "d": 91, "m": 1533, "f": 1, "k": 3, "norb": 513, "cnt": {}, "best": null, "checked": 21859164, "complete": 1, "sec": 0.8}
+{"p": 373, "d": 147, "m": 949, "f": 1, "k": 3, "norb": 317, "cnt": {"7": 1, "8": 1, "9": 22}, "best": 7, "soln_ratio": {"9:low": 16, "9:high": 1, "9:pin": 5, "8:low": 1, "7:low": 1}, "best_res": [[92, 152, 705], [184, 304, 461], [244, 797, 857]], "best_size": 1323, "checked": 4906682, "complete": 1, "sec": 0.2}
+{"p": 373, "d": 219, "m": 637, "f": 1, "k": 3, "norb": 145, "cnt": {}, "best": null, "checked": 24150, "complete": 1, "sec": 0.0}
+{"p": 373, "d": 273, "m": 511, "f": 0, "k": 3, "norb": 511, "cnt": {}, "best": null, "checked": 129795, "complete": 1, "sec": 0.0}
+{"p": 373, "d": 273, "m": 511, "f": 1, "k": 3, "norb": 167, "cnt": {"9": 6}, "best": 9, "soln_ratio": {"9:low": 6}, "best_res": [[0], [24, 222, 265], [178, 369, 475]], "best_size": 1911, "checked": 12045, "complete": 1, "sec": 0.0}
+{"p": 373, "d": 511, "m": 273, "f": 0, "k": 3, "norb": 273, "cnt": {"8": 3, "9": 30}, "best": 8, "soln_ratio": {"9:pin": 18, "9:low": 12, "8:low": 3}, "best_res": [[0], [61], [155]], "best_size": 1533, "checked": 36856, "complete": 1, "sec": 0.0}
+{"p": 373, "d": 511, "m": 273, "f": 1, "k": 3, "norb": 54, "cnt": {}, "best": null, "checked": 1, "complete": 1, "sec": 0.0}
+{"p": 373, "d": 637, "m": 219, "f": 0, "k": 3, "norb": 219, "cnt": {"9": 3}, "best": 9, "soln_ratio": {"9:low": 3}, "best_res": [[0], [16], [71]], "best_size": 1911, "checked": 13888, "complete": 1, "sec": 0.0}
+{"p": 373, "d": 637, "m": 219, "f": 1, "k": 3, "norb": 3, "cnt": {}, "best": null, "checked": 1, "complete": 1, "sec": 0.0}
+{"p": 379, "d": 183, "m": 787, "f": 1, "k": 3, "norb": 263, "cnt": {"8": 63, "9": 12170}, "best": 8, "soln_ratio": {"8:low": 63, "9:low": 12056, "9:pin": 114}, "best_res": [[0], [70, 158, 559], [319, 490, 765]], "best_size": 1281, "checked": 2653647, "complete": 1, "sec": 0.1}
+{"p": 397, "d": 93, "m": 1699, "f": 1, "k": 3, "norb": 567, "cnt": {}, "best": null, "checked": 30041562, "complete": 1, "sec": 1.1}
+{"p": 431, "d": 397, "m": 469, "f": 0, "k": 3, "norb": 469, "cnt": {}, "best": null, "checked": 107877, "complete": 1, "sec": 0.0}
+{"p": 431, "d": 397, "m": 469, "f": 1, "k": 3, "norb": 132, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 431, "d": 469, "m": 397, "f": 0, "k": 3, "norb": 397, "cnt": {}, "best": null, "checked": 74655, "complete": 1, "sec": 0.0}
+{"p": 431, "d": 469, "m": 397, "f": 1, "k": 3, "norb": 89, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}
+{"p": 433, "d": 111, "m": 1693, "f": 1, "k": 3, "norb": 565, "cnt": {}, "best": null, "checked": 29700574, "complete": 1, "sec": 1.1}
+{"p": 439, "d": 201, "m": 961, "f": 1, "k": 3, "norb": 321, "cnt": {"8": 631, "9": 29768}, "best": 8, "soln_ratio": {"9:low": 29759, "8:low": 631, "9:pin": 9}, "best_res": [[1, 439, 521], [2, 81, 878], [104, 368, 489]], "best_size": 1809, "checked": 5287596, "complete": 1, "sec": 0.2}
+{"p": 461, "d": 373, "m": 571, "f": 0, "k": 3, "norb": 571, "cnt": {}, "best": null, "checked": 162165, "complete": 1, "sec": 0.0}
+{"p": 461, "d": 373, "m": 571, "f": 1, "k": 3, "norb": 190, "cnt": {}, "best": null, "checked": 15756, "complete": 1, "sec": 0.0}
+{"p": 461, "d": 571, "m": 373, "f": 0, "k": 3, "norb": 373, "cnt": {"8": 12, "9": 33}, "best": 8, "soln_ratio": {"9:low": 33, "8:low": 12}, "best_res": [[0], [5], [72]], "best_size": 1713, "checked": 69006, "complete": 1, "sec": 0.0}
+{"p": 461, "d": 571, "m": 373, "f": 1, "k": 3, "norb": 113, "cnt": {}, "best": null, "checked": 0, "complete": 1, "sec": 0.0}

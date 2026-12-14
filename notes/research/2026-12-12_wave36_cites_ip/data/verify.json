@@ -1,0 +1,2373 @@
+{
+ "zbmath": {
+  "0967.90082": {
+   "zbl": "0967.90082",
+   "title": "Upper bounds on the covering number of Galois-planes with small order",
+   "year": "2001",
+   "authors": [
+    "Illés, T.",
+    "Pisinger, D."
+   ],
+   "source": "J. Heuristics 7, No. 1, 59-76 (2001).",
+   "keywords": [
+    "Galois-plane",
+    "blocking sets",
+    "0-1 programming",
+    "simulated annealing",
+    "covering number of finite projective planes",
+    "integer linear programming"
+   ],
+   "doi": [
+    "10.1023/A:1026517829321"
+   ],
+   "review": [
+    null
+   ],
+   "review_text": [
+    "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+   ],
+   "states": [
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  },
+  "0908.90185": {
+   "zbl": "0908.90185",
+   "title": "Computational investigation of the covering number of finite projective planes with small order",
+   "year": "1993",
+   "authors": [
+    "Béres, László",
+    "Illés, Tibor"
+   ],
+   "source": "Alkalmazott Mat. Lapok 17, No. 3-4, 397-411 (1993).",
+   "keywords": [
+    "finite projective plane",
+    "blocking set",
+    "0-1 programming"
+   ],
+   "doi": [],
+   "review": [
+    "Tibor Csendes"
+   ],
+   "review_text": [
+    "The paper deals with P. Erdős' problem related to the covering number of blocking sets of finite projective planes. An integer linear programming (ILP) formulation of Erdős' problem is introduced for projective planes of given orders. Considering the complexity of exact solution methods for integer programming problems and the available computational capacity, a greedy algorithm for the constructed ILP is presented and implemented. The computational results and the comparison with the known theoretical results are presented."
+   ],
+   "states": [
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  },
+  "0521.05004": {
+   "zbl": "0521.05004",
+   "title": "Intersection properties of families containing sets of nearly the same size",
+   "year": "1983",
+   "authors": [
+    "Erdős, Paul",
+    "Silverman, R.",
+    "Stein, A."
+   ],
+   "source": "Ars Comb. 15, 247-259 (1983).",
+   "keywords": [
+    "families of finite sets",
+    "projective plane",
+    "binomial distribution"
+   ],
+   "doi": [],
+   "review": [
+    "Daniel Kleitman"
+   ],
+   "review_text": [
+    "This paper addresses the question: one wants to choose a set \\(S\\) of points in a projective plane of order \\(n\\) such that every line contains at least one point of \\(S\\), and such that no line has more than \\(x\\) members of S. How small can \\(x\\) be: It is shown that \\(x\\) can be chosen of the order \\(c\\log n\\). One can argue as follows: if one chooses every point with probability P at random, the distribution of the number of points on any line obeys a binomial distribution and can be explicitly evaluated. If p is chosen such that the probability of obtaining either 0 or \\(x\\) or more points on a line is less than \\(\\left(\\frac{1}{n^2+n+1}\\right)\\) or \\(\\left(\\frac{1}{n^2+n+1}\\right)^{-1}\\), then there is a finite probability that no line in the plane falls to intersect the chosen points in at least one, but x or fewer, points. This paper contains detailed computations showing that this occurs for \\(x=c\\log n\\) and appropriate \\(c\\). It also contains discussion of a less efficient constructive example."
+   ],
+   "states": [
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  },
+  "0597.05017": {
+   "zbl": "0597.05017",
+   "title": "Property B(s) and projective planes",
+   "year": "1985",
+   "authors": [
+    "Abbott, H. L.",
+    "Liu, A."
+   ],
+   "source": "Ars Comb. 20, 217-220 (1985).",
+   "keywords": [
+    "family of sets",
+    "projective plane"
+   ],
+   "doi": [],
+   "review": [
+    "Jean Porte"
+   ],
+   "review_text": [
+    "A family of sets is said to have property B(s) if there exists a set S such that \\(0<| F\\cap S| <s\\) for every F belonging to the family. \\textit{P. Erdős, R. Silverman} and \\textit{A. Stein} [Ars Comb. 15, 247-259 (1983; Zbl 0521.05004)] proved that if there is a constant \\(c>2e\\) and n is sufficiently large, the family of lines in a projective plane of order n has property B(c log n). The author proves that for the planes over a finite field of odd order the condition for c may be replaced by \\(c>2/\\log 2\\). In the case of PG(2,p) another result of Erdős et al. is also improved and could be much more improved if the generalized Riemann hypothesis were true."
+   ],
+   "states": [
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  },
+  "0646.51015": {
+   "zbl": "0646.51015",
+   "title": "\\(PG(2,p^ 3)\\), \\(p>2\\) has property \\(B(p+2)\\)",
+   "year": "1988",
+   "authors": [
+    "Boros, Endre"
+   ],
+   "source": "Ars Comb. 25, 111-113 (1988).",
+   "keywords": [
+    "pappian projective plane",
+    "blocking set"
+   ],
+   "doi": [],
+   "review": [
+    null
+   ],
+   "review_text": [
+    "Generalizing a result of \\textit{A. Bruen} and \\textit{J. C. Fisher} [Pac. J. Math. 53, 73-84 (1974; Zbl 0295.50030)], the author shows that for every odd prime p, the pappian projective plane of order \\(p^ e\\) contains a blocking set S of size \\(2p^ e\\) having no more than \\(p+1\\) points on a line. S consists of the two curves \\(y=x^ p\\) and \\(y=tx^ p\\) together with the point at infinity of the y-axis, where the norm of t is distinct from 0 and 1."
+   ],
+   "states": [
+    [
+     "s",
+     "item with single author"
+    ],
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  },
+  "0741.51013": {
+   "zbl": "0741.51013",
+   "title": "Blocking sets and maximal strong representative systems in finite projective planes",
+   "year": "1991",
+   "authors": [
+    "Illés, Tibor",
+    "Szönyi, Tamás",
+    "Wettl, Ferenc"
+   ],
+   "source": "Mitt. Math. Semin. Gießen 201, 97-107 (1991).",
+   "keywords": [
+    "strong representative systems",
+    "blocking sets",
+    "projective plane",
+    "Hermitian curve"
+   ],
+   "doi": [],
+   "review": [
+    "W. E. Cherowitzo"
+   ],
+   "review_text": [
+    "A strong representative system (SRS) is a set of flags of a finite projective plane, \n\\[\nB=\\{(P_ 1,r_ 1),(P_ 2,r_ 2),\\dots,(P_ k,r_ k)\\},\n\\]\n with the property that \\(P_ i\\in r_ j\\) iff \\(i=j\\). \\(B\\) is maximal if it is maximal with respect to inclusion as a set of flags. Maximal SRS's are a proper generalization of minimal blocking sets. It is shown that in a projective plane of order \\(q\\), \\(q+1\\leq| B|\\leq q^{3/2}+1\\) (and the bounds are sharp in the Desarguesian case). Some constructions of maximal SRS's are given.\n\n\nThe paper also contains constructions of minimal blocking sets in \\(\\text{PG}(2,q^ 2)\\) by modifying a Hermitian curve, and in \\(\\text{PG}(2,q)\\), for even \\(q\\), by selecting three conics in a pencil of conics."
+   ],
+   "states": [
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  },
+  "0776.68114": {
+   "zbl": "0776.68114",
+   "title": "An algorithm for constructing blocking sets for projective planes",
+   "year": "1992",
+   "authors": [
+    "Silverman, Ruth",
+    "Stein, Alan H."
+   ],
+   "source": "Int. J. Comput. Geom. Appl. 2, No. 4, 437-442 (1992).",
+   "keywords": [
+    "family of lines",
+    "blocking set",
+    "projective plane"
+   ],
+   "doi": [
+    "10.1142/S021819599200024X"
+   ],
+   "review": [
+    null
+   ],
+   "review_text": [
+    "The authors develop an algorithm of complexity \\(O(n^ 3)\\) for constructing a blocking set for a projective plane of order \\(n\\)."
+   ],
+   "states": [],
+   "n_refs": 0,
+   "refs": []
+  },
+  "1032.51011": {
+   "zbl": "1032.51011",
+   "title": "On the spectrum of minimal blocking sets in \\(\\text{PG}(2,q)\\)",
+   "year": "2003",
+   "authors": [
+    "Szőnyi, Tamás",
+    "Gács, András",
+    "Weiner, Zsuzsa"
+   ],
+   "source": "J. Geom. 76, No. 1-2, 256-281 (2003).",
+   "keywords": [
+    "blocking sets",
+    "spectrum",
+    "minimal non-trivial blocking sets"
+   ],
+   "doi": [
+    "10.1007/s00022-003-1702-2"
+   ],
+   "review": [
+    "Leo Storme"
+   ],
+   "review_text": [
+    "A blocking set \\(B\\) in PG\\((2,q)\\) is a set of points intersecting every line in at least one point. A blocking set \\(B\\) is called trivial when it contains a line and it is called minimal when none of its proper subsets still is a blocking set. \n\n\nThis article gives a survey on the spectrum of minimal non-trivial blocking sets in PG\\((2,q)\\). This is the problem of determining the integers \\(k\\) for which minimal blocking sets of size \\(k\\) in PG\\((2,q)\\) exist. \n\n\nThe authors have collected the results according to the intervals: (1) \\(k <3(q+1)/2\\) corresponding to the sizes of small minimal blocking sets, (2) \\(3(q+1)/2 \\leq k \\leq 2q-1\\), (3) \\(k>2q-1\\), and (4) large values of \\(k\\). In the final subsection, minimal non-trivial blocking sets in planes of small order are discussed. \n\n\nRegarding the different cases, there is hope that small minimal non-trivial blocking sets can be characterized. Regarding (2), there seems to be some structure in the minimal non-trivial blocking sets of these sizes, particularly when \\(k\\) is only slightly larger than \\(3(q+1)/2\\). There are in case (3) many blocking sets of size between \\(2q-1\\) and \\(3q-3\\), but no examples of minimal non-trivial blocking sets of size \\(cq\\) are known, where \\(c\\) is a constant larger than 3. There are several constructions giving minimal blocking sets of size \\(cq \\log q\\). Very few constructions give larger blocking sets; a new construction is presented in this article. \n\n\nIn the second section, two general construction methods for minimal blocking sets are discussed. They can be used to construct blocking sets of cardinalities belonging to distinct intervals mentioned above."
+   ],
+   "states": [
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  },
+  "1185.51011": {
+   "zbl": "1185.51011",
+   "title": "Random constructions and density results",
+   "year": "2008",
+   "authors": [
+    "Gács, András",
+    "Szőnyi, Tamás"
+   ],
+   "source": "Des. Codes Cryptography 47, No. 1-3, 267-287 (2008).",
+   "keywords": [
+    "probabilistic method",
+    "random construction",
+    "blocking set",
+    "partial spread"
+   ],
+   "doi": [
+    "10.1007/s10623-007-9149-3"
+   ],
+   "review": [
+    "Basri Çelik"
+   ],
+   "review_text": [
+    "In this study authors outline a construction method which has been used for minimal blocking sets in \\(PG(2, q)\\) and maximal partial line spreads in \\(PG(n, q)\\) and which must have a lot of more applications. They also give a survey on what is known about the spectrum of sizes of maximal partial line spreads in \\(PG(n, q)\\). At the end they list some more elaborate random techniques used in finite geometry."
+   ],
+   "states": [
+    [
+     "r",
+     "item has references"
+    ],
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 91,
+   "refs": [
+    "Abatangelo V. (1983). A class of complete ((q + 8)/3)-arcs in PG(2, q), with q = 2 h and h 6 even. Ars Combin. 16, 103--111",
+    "Abbott H.L., Liu A. (1985). Property of B(s) and projective planes. Ars Combin. 20, 217--220",
+    "Ajtai M., Komlós J., Szemerédi E. (1981). A dense infinite Sidon sequence. Eur. J. Comb. 2, 1--11",
+    "Alon N., Spencer J. (1992). The probabilistic method. Wiley, New York",
+    "Alon N., Bollobás B., Kim J.H., Vu V.H.: Personal communication by V. H. Vu, see the preprint at: http://www.math.ucsd.edu/vanvu/papers/probmethod/ABKV.pdf .",
+    "Babai L., Gál A., Wigderson A. (1999). Superpolynomial lower bounds for monotone span programs. Combinatorica 19, 301--319",
+    "Barát J., Marcugini S., Pambianco F., Szonyi T. (2005). Note on disjoint blocking sets in Galois planes. J. Comb. Designs 14, 149--158",
+    "Bartocci U. (1983). Dense k-sets in Galois planes. Boll. Unione Mat. Ital., VI. Ser. D, Algebra Geom. 2(1): 71--77",
+    "Béres T., Illés T.: Computational investigation of the covering number of finite projective planes with small order (in Hungarian). Alk. Mat. Lapok 17, 397--411 (1993/1997).",
+    "Beutelspacher A. (1980). Blocking sets and partial spreads in finite projective spaces. Geom. Dedicata 9, 425--449",
+    "Blokhuis A. (1994). On the size of a blocking set in PG(2, p). Combinatorica 14, 273--276",
+    "Blokhuis A.: Blocking sets in Desarguesian planes. In: Paul Erdos is Eighty, vol. 2. Miklós D., Sós V.T., Szonyi T. (eds.) Bolyai Soc. Math. Studies, 2, Bolyai Society, Budapest, 133--155 (1996).",
+    "Blokhuis A., Metsch K. (1993). On the size of a maximal partial spread. Des. Codes Cryptogr. 3, 187--191",
+    "Blokhuis A., Metsch K. (1993). Large minimal blocking sets, strong representative systems and partial unitals. In: De Clerck F. et al. (eds) Finite Geometries. Cambridge University Press, Cambridge, pp. 37--52",
+    "Bollobás B., Thomason A. (1981). Graphs which contain all small graphs. Eur. J. Comb. 2, 13--15",
+    "Boros E. (1988). PG(2, p s ), p > 2 has property B(p + 2). Ars Comb. 25, 111--114",
+    "Boros E., Szonyi T., Tichler K. (2005). On defining sets for projective planes. Discrete Math. 303, 17--31",
+    "Bruen A.A. (1970). Baer subplanes and blocking sets. Bull. Am. Math. Soc. 76, 342--344",
+    "Bruen A.A. (1971). Blocking sets in finite projective planes. SIAM J. Appl. Math. 21, 380--392",
+    "Bruen A.A. (1972). Spreads and a conjecture of Bruck and Bose. J. Algebra 23, 519--537",
+    "Bruen A.A. (1971). Partial spreads and replaceable nets. Can. J. Math. 23, 381--391",
+    "Bruen A.A., Fisher J.C. (1974). Blocking sets and complete arcs. Pac. J. Math. 53, 73--84",
+    "Bruen A.A., Thas J.A. (1977). Blocking sets. Geom. Dedicata 6, 193--203",
+    "Bruen A.A., Rotschild B.L. (1982). Lower bounds on blocking sets. Pac. J. Math. 118, 303--311",
+    "Cameron P.J., Van Lint J.H.: Designs, Graphs, Codes and Their Links. Cambridge University Press (1991).",
+    "Dembowski P.: Finite Geometries. Springer, Berlin (1968 and 1997).",
+    "Drake D.A., Kitto C. (1994). Small blocking sets of Hermitian designs. J. Combin. Theory Ser. A 65, 322--329",
+    "Eisfeld J., Storme L., Sziklai P. (2005). On the spectrum of the sizes of maximal partial line spreads in PG(2n, q), n 3. Des. Codes Cryptogr. 36, 101--110",
+    "Erdos P. (1963). On a problem in graph theory. Math. Gazette 47, 220--223",
+    "Erdos P., Lovász L.: Problems and results on 3-chromatic hypergraphs and some related questions. In: Infinite and Finite Sets (Colloq., Keszthely, 1973; dedicated to P. Erdos on his 60th birthday), vol. II, vol. 10, pp. 609--627, Colloq. Math. Soc. J'anos Bolyai. North-Holland, Amsterdam (1975).",
+    "Erdos P., Silverman R., Stein A. (1983). Intersection properties of families of sets of nearly the same size. Ars Combin. 15, 247--259",
+    "Erdos P., Spencer J. Probabilistic Methods in Combinatorics. Akad. Kiadó, Academic Press, Budapest, New York (1974).",
+    "Fancsali Sz., Sziklai P. (2007). About maximal partial 2-spreads in PG(3 m - 1,q). Innovations in Incidence Geometry 4, 70--80",
+    "Frankl P., Rödl V. (1985). Near perfect covers in graphs and hypergraphs. Eur. J. Comb. 6, 317--326",
+    "Füredi Z. (1988). Matchings and covers in hypergraphs. Graphs Combin. 4, 115--206",
+    "Füredi Z., Pach J.: Traces of finite sets, extremal problems and geometric applications. In: Extremal Problems in Combinatorics. Visegrád, Hungary (1991). Bolyai Society Math. Studies 3, 251--282.",
+    "Gács A., Szonyi T. (2003). On maximal partial spreads in PG(n, q). Des. Codes Cryptogr. 29, 123--129",
+    "Glynn D.G. (1982). A lower bound for maximal partial spreads in PG(3,q). Ars Combin. 13, 39--40",
+    "Govaerts P., Heden O., Storme L.: On the spectrum of sizes of maximal partial spreads in PG(3, q), q even, (manuscript).",
+    "Govaerts P., Storme L. (2003). On a particular class of minihypers and its applications. I: the result for general q. Des. Codes Cryptogr. 28, 51--63",
+    "Graham R.L., Spencer J. (1971). A constructive solution to a tournament problem. Can. Math. Bull. 14, 45--48",
+    "Gray K. (1990). On the minimum number of blocks defining a design. Bull. Austral. Math. Soc. 41, 97--112",
+    "Haussler D., Welzl E. (1987). -nets and simple range queries. Discrete Comput. Geom. 2, 127--151",
+    "Heden O. (1993). Maximal partial spreads and the modular n-queen problem. Discrete Math. 120, 75--91",
+    "Heden O. (1995). Maximal partial spreads and the modular n-queen problem II. Discrete Math. 142, 97--106",
+    "Heden O. (2002). Maximal partial spreads and the modular n-queen problem III. Discrete Math. 243, 135--150",
+    "Heden O. (2001). A maximal partial spreads of size 45 in PG(3, 7). Des. Codes Cryptogr. 22, 331--334",
+    "Hirschfeld J.W.P.: Projective Geometries Over Finite Fields. Clarendon Press, Oxford, 1979, 2nd edn, 1998.",
+    "Hirschfeld J.W.P.: Finite Projective Spaces of Three Dimensions. Oxford University Press (1985).",
+    "Hirschfeld J.W.P., Thas J.A.: General Galois Geometries. Oxford University Press (1991).",
+    "Hirschfeld J.W.P., Storme L. (2001). The packing problem in statistics, coding theory and finite projective spaces. In: Blokhuis A., J.W.P. Hirschfeld, Jungnickel D., Thas J.A. (eds) Finite Geometries. Developments of Mathematics, Kluwer, pp. 201--246",
+    "Hirschfeld J.W.P., Szonyi T. (1991). Constructions of large arcs and blocking sets in finite planes. Eur. J. Comb. 12, 499--511",
+    "Illés T., Pisinger D. (2000). Upper bounds on the covering number of Galois-planes with small order. J. Heuristics 7, 59--76",
+    "Illés T., Szonyi T., Wettl F. (1991). Blocking sets and maximal strong representative systems in finite projective planes. Mitt. Math. Sem. Giessen 201, 97--107",
+    "Innamorati S., Maturo A. (1991). On irreducible blocking sets in projective planes. Ratio Math. 2, 151--155",
+    "Janson S.: On concentration of probability. In: Bollobás B. (eds.) Contemporary Combinatorics, vol. 10, pp. 289--301. Bolyai Society Mathematical Studies (2002).",
+    "Jungnickel D., Storme L. (2003). A note on maximal partial spreads with deficiency q + 1, q even. J. Combin. Theory Ser. A 102, 443--446",
+    "Kahn J. (1992). On a problem of Erdos and Lovász: random lines in a projective plane. Combinatorica 12, 417--423",
+    "Kahn J. (1994). On a problem of Erdos and Lovász II, n(r) = O(r). J. Am. Math. Soc 7, 125--143",
+    "Kim J.H., Vu V.H. (2003). Small complete arcs in projective planes. Combinatorica 23, 311--363",
+    "Kim J.H., Vu V.H. (2000). Concentration of multivariate polynomials and its applications. Combinatorica 20, 417--434",
+    "Kiss Gy., Marcugini S., Pambianco F. (2005). On blocking sets of inversive planes. J. Combin. Designs 13, 268--275",
+    "Komlós J., Pach J., Woeginger G. (1992). Almost tight bounds for -nets. Discrete Comput. Geom. 7, 163--173",
+    "Korchmáros G. (1983). New examples of complete k-arcs in PG(2,q). Eur. J. Comb. 4, 329--334",
+    "Kovács S.J. (1992). Small saturated sets in finite projective planes. Rend. Mat. (Roma) 12, 157--164",
+    "Lovász L. (1975). On the ratio of optimal integral and fractional covers. Discrete Math. 13, 383--390",
+    "Lunardon G. (1999). Normal spreads, Geom. Dedicata 75, 245--261",
+    "Lunardon G., Polverino O.: Linear blocking sets: a survey. In: Jungnickel D. (eds.) Finite Fields and Applications, pp. 356--362. Springer (2001).",
+    "Mazzocca F., Polverino O. (2006). Blocking sets in PG(2,q n ) from cones of PG(2n,q). J. Algebraic Combin. 24, 61--81",
+    "Mazzocca F., Polverino O., Storme L. (2007). Blocking sets in PG(r, q n ). Des. Codes Cryptogr. 44, 97--113",
+    "Metsch K., Storme L. (2002). On a particular class of minihypers and its applications: II. Improvements for q square. J. Com. Theory Ser. A 97, 269--393",
+    "Mengyán Cs. (2007). On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q). Des. Codes Cryptogr. 45, 259--267",
+    "Polito P., Polverino O. (1998). On small blocking sets. Combinatorica 18, 133--137",
+    "Polverino O., Szonyi T., Weiner Zs. (1999). Blocking sets in Galois planes of square order. Acta Sci. Math. (Szeged) 65, 737--748",
+    "Rédei L. (1970). Lückenhafte Polynome über endlichen Körpern. Akadémiai Kiadó and Birkhäuser Verlag, Budapest Basel",
+    "Rödl V. (1985). On a packing and covering problem. Eur. J. Comb. 5, 69--78",
+    "Sziklai P. (2001). A lemma on the randomness of d-th powers in GF(q). d|q 1, Bull. Belg. Math. Soc. 8, 95--98",
+    "Sziklai P., On small blocking sets and their linearity. J. Comb. Theory. Ser. A (to appear).",
+    "Szonyi T. (1985). Small complete arcs in Galois planes. Geom. Dedicata 18, 161--172",
+    "Szonyi T. (1992). Blocking sets in finite planes and spaces. Ratio Math. 5, 93--106",
+    "Szonyi T. (1992). Note on the existence of large minimal blocking sets in Galois planes. Combinatorica 12, 227--235",
+    "Szonyi T. (1997). Blocking sets in Desarguesian affine and projective planes. Finite Fields Appl. 3, 187--202",
+    "Szonyi T. (1997). Some applications of algebraic curves in finite geometry and combinatorics. In: Bailey R.A. (eds) Surveys in Combinatorics. Cambridge University Press, Cambridge, pp. 198--236",
+    "Szonyi, T. (1992). Small complete arcs in André planes of square order. Graphs Comb. 8, 81--89",
+    "Szonyi T., Cossidente A., Gács A., Mengyán Cs., Siciliano A., Weiner Zs. (2005). On large minimal blocking sets in PG(2, q). J. Combin. Des. 13, 25--41",
+    "Szonyi T., Gács A., Weiner Zs. (2003). On the spectrum of minimal blocking sets in PG(2,q). J. Geom. 76, 256--281",
+    "Szonyi T., Weiner Zs.: On large minimal blocking sets (preprint).",
+    "Thomason A. (1987). Random Graphs, Strongly Regular Graphs and Pseudo-random graphs. In: Whitehead C. (eds) Surveys in Combinatorics 1987. Cambridge University Press, Cambridge, pp. 173--195",
+    "Ughi E. (1987). Saturated configurations of points in projective Galois spaces. Eur. J. Comb. 8, 325--334",
+    "Ughi E. (1988). On (k, n)-fold blocking sets which can be obtained as a union of conics. Geom. Dedicata 26, 241--246",
+    "Vu V.H. (2002). Concentration of non-Lipschitz functions and applications. Random Struct. Alg. 20, 262--316"
+   ]
+  },
+  "0728.51009": {
+   "zbl": "0728.51009",
+   "title": "Legitimate colorings of projective planes",
+   "year": "1989",
+   "authors": [
+    "Alon, N.",
+    "Füredi, Z."
+   ],
+   "source": "Graphs Comb. 5, No. 2, 96-106 (1989).",
+   "keywords": [
+    "finite projective plane",
+    "coloring of points in k colors",
+    "minimal k"
+   ],
+   "doi": [],
+   "review": [
+    "Johannes André"
+   ],
+   "review_text": [
+    "Bei einer K-Färbung (k\\(\\in {\\mathbb{N}})\\) einer endlichen projektiven Ebene wird jedem ihrer Punkte eine von k Farben zugeordnet derart, daß auf je zwei verschiedenen Geraden niemals dieselbe Anzahl von Punkten gleicher Farbe liegt. Mit \\(\\chi ({\\mathbb{P}}_ n)\\) wird das minimale k einer solchen k-Färbung für eine Ebene der Ordnung n bezeichnet. Verf. zeigen mit tiefliegenden kombinatorischen Methoden, daß \\(5\\leq \\chi ({\\mathbb{P}}_ n)\\leq 8\\) für hinreichend große n gilt."
+   ],
+   "states": [
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  },
+  "0948.51009": {
+   "zbl": "0948.51009",
+   "title": "Blocking sets of type \\((1,k)\\) in a finite projective plane",
+   "year": "2000",
+   "authors": [
+    "Biliotti, Mauro",
+    "Francot, Eliana"
+   ],
+   "source": "Geom. Dedicata 79, No. 2, 121-141 (2000).",
+   "keywords": [
+    "blocking set",
+    "set of type \\((1,k)\\)"
+   ],
+   "doi": [
+    "10.1023/A:1005169032357"
+   ],
+   "review": [
+    "Jörg Eisfeld"
+   ],
+   "review_text": [
+    "In a finite projective plane \\(\\Pi\\) of order \\(n\\), a set \\(\\mathcal B\\) is called of type \\((1,k)\\), if any line intersects \\(\\mathcal B\\) in 1 or \\(k\\) points. \\textit{G. Tallini} [J. Geom. 29, 191-199 (1987; Zbl 0618.51004)] gave strong conditions on the values of \\(n\\) and \\(|\\mathcal B|\\) in dependence of \\(k\\). \n\n\nThe authors give several numerical results on Tallini's parameters. In particular, they give restrictions on the case \\(|{\\mathcal B}|=y^m\\), \\(m\\geq 2\\). Furthermore, they consider sets of type \\((1,k)\\) which are conserved by a ``large'' collineation group \\(G\\) of \\(\\Pi\\). A classification is given in the case where \\(G\\) is transitive on the \\(k\\)-secants of \\(\\mathcal B\\) and contains a nontrivial perspectivity, and in the case where \\(G\\) acts flag-transitively on \\(\\mathcal B\\)."
+   ],
+   "states": [],
+   "n_refs": 0,
+   "refs": []
+  },
+  "0482.05005": {
+   "zbl": "0482.05005",
+   "title": "Generalizations of property B",
+   "year": "1979",
+   "authors": [
+    "Levinson, H.",
+    "Silverman, Ruth"
+   ],
+   "source": "Combinatorial mathematics, 2nd int. Conf., New York 1978, Ann. New York Acad. Sci. 319, 349-353 (1979).",
+   "keywords": [
+    "combinatorial enumeration",
+    "property Bk"
+   ],
+   "doi": [],
+   "review": [],
+   "review_text": [],
+   "states": [
+    [
+     "c",
+     "is cited"
+    ]
+   ],
+   "n_refs": 0,
+   "refs": []
+  }
+ },
+ "crossref": {
+  "10.1023/A:1026517829321": {
+   "title": [
+    "Upper Bounds on the Covering Number of Galois-Planes with Small Order"
+   ],
+   "authors": [
+    "T. Illés",
+    "D. Pisinger"
+   ],
+   "year": 2001,
+   "container": [
+    "Journal of Heuristics"
+   ],
+   "volume": "7",
+   "page": "59-76",
+   "is_ref_by": 1,
+   "n_refs": 17,
+   "has_abstract": false,
+   "refs": [
+    "Abbott, H.L. and A. Liu. (1985). “Property B(s) and Projective Planes.” Ars Combinatoria 20, 217–220.",
+    "Béres, L. and T. Illés. (1993). “Kis rendü projektív sÞkok metszésszámának számítógépes vizsgálata.” Alkalmazott Matematikai Lapok 17, 397–411. (In Hungarian. English Title: Computational Investigation of the Covering Number of Finite Projective Planes with Small Order).",
+    "Boros, E. (1988). “PG (2, q), p > 2 has Property B (p + 2).” Ars Combinatoria 25, 111–114.",
+    "Bruen, A.A. (1970). “Baer Subplanes and Blocking Sets.” Bull. Amer. Math. Soc. 76, 342–344.",
+    "Bruen, A.A. and J.A. Thas. (1977). “Blocking Sets.” Geom. Dedicata 6, 193–203.",
+    "Bruen, A.A. and J.C. Fischer. (1974). “Blocking Sets and Complete k-Arcs.” Pacific Journal of Math. 53, 73–84.",
+    "Burgess, D. (1957). “The Distribution of Quadratic Residues and Non-Residues.” Mathematica 4, 106–112.",
+    "CPLEX Manual Version 2.1., CPLEX Optimization, Inc., 1993.",
+    "Dowsland, K.A. (1995). “Simulated Annealing.” In C.R. Reeves (ed.), Modern Heuristic Techniques for Combinatorial Problems. London, UK: Mc-Graw Hill, pp. 20–69.",
+    "Erdös, P., R. Silvermann, and A. Stein. (1983). “Intersection Properties of Families Containing Sets of Nearly the Same Size.” Ars Combinatoria 15, 247–259.",
+    "Hirschfeld, J.W.P. (1979). Projective Geometries over Finite Fields. Oxford: Oxford University Press.",
+    "Illés T., T. Szönyi, and F. Wettl. (1991). “Blocking Sets and Maximal Strong Representative Systems in Finite Projective Planes.” Mitt. Math. Sem. Giessen 201, 97–107.",
+    "Kárteszi, F. (1974). Introduction to Finite Geometries. Budapest: Akadémiai Kiadó.",
+    "Metropolis, N. A.W. Rosenbluth, M.N. Rosenbluth, A.H. Teller, and E. Teller (1953). “Equation of State Calculation by Fast Computing Machines.” J. of Chem. Phys. 21, 1087–1091.",
+    "Moorhouse, E. Private communication, 1996.",
+    "Szönyi, T. (1992a). “Note on the Existence of Large Minimal Blocking Sets in Galois Planes.” Combinatorica 12, 227–235.",
+    "Szönyi, T. (1992b). “Blocking Sets in Finite Planes and Spaces.” Ratio Mathematica 5, 93–106."
+   ]
+  },
+  "10.1007/s00022-003-1702-2": {
+   "title": [
+    "On the spectrum of minimal blocking sets in PG$(2,q)$"
+   ],
+   "authors": [
+    "Tamás Szőnyi",
+    "András Gács",
+    "Zsuzsa Weiner"
+   ],
+   "year": 2003,
+   "container": [
+    "Journal of Geometry"
+   ],
+   "volume": "76",
+   "page": "256-281",
+   "is_ref_by": 23,
+   "n_refs": 0,
+   "has_abstract": false,
+   "refs": []
+  },
+  "10.1007/s10623-007-9149-3": {
+   "title": [
+    "Random constructions and density results"
+   ],
+   "authors": [
+    "András Gács",
+    "Tamás Szőnyi"
+   ],
+   "year": 2007,
+   "container": [
+    "Designs, Codes and Cryptography"
+   ],
+   "volume": "47",
+   "page": "267-287",
+   "is_ref_by": 13,
+   "n_refs": 91,
+   "has_abstract": false,
+   "refs": [
+    "Abatangelo V. (1983). A class of complete ((q  +  8)/3)-arcs in PG(2, q), with q  =  2 h and h  ≥  6 even. Ars Combin. 16, 103–111",
+    "Abbott H.L., Liu A. (1985). Property of B(s) and projective planes. Ars Combin. 20, 217–220",
+    "Ajtai M., Komlós J., Szemerédi E. (1981). A dense infinite Sidon sequence. Eur. J. Comb. 2, 1–11",
+    "Alon N., Spencer J. (1992). The probabilistic method. Wiley, New York",
+    "Alon N., Bollobás B., Kim J.H., Vu V.H.: Personal communication by V. H. Vu, see the preprint at: http://www.math.ucsd.edu/vanvu/papers/probmethod/ABKV.pdf .",
+    "Babai L., Gál A., Wigderson A. (1999). Superpolynomial lower bounds for monotone span programs. Combinatorica 19, 301–319",
+    "Barát J., Marcugini S., Pambianco F., Szőnyi T. (2005). Note on disjoint blocking sets in Galois planes. J. Comb. Designs 14, 149–158",
+    "Bartocci U. (1983). Dense k-sets in Galois planes. Boll. Unione Mat. Ital., VI. Ser. D, Algebra Geom. 2(1): 71–77",
+    "Béres T., Illés T.: Computational investigation of the covering number of finite projective planes with small order (in Hungarian). Alk. Mat. Lapok 17, 397–411 (1993/1997).",
+    "Beutelspacher A. (1980). Blocking sets and partial spreads in finite projective spaces. Geom. Dedicata 9, 425–449",
+    "Blokhuis A. (1994). On the size of a blocking set in PG(2, p). Combinatorica 14, 273–276",
+    "Blokhuis A.: Blocking sets in Desarguesian planes. In: Paul Erdős is Eighty, vol. 2. Miklós D., Sós V.T., Szőnyi T. (eds.) Bolyai Soc. Math. Studies, 2, Bolyai Society, Budapest, 133–155 (1996).",
+    "Blokhuis A., Metsch K. (1993). On the size of a maximal partial spread. Des. Codes Cryptogr. 3, 187–191",
+    "Blokhuis A., Metsch K. (1993). Large minimal blocking sets, strong representative systems and partial unitals. In: De Clerck F. et al. (eds) Finite Geometries. Cambridge University Press, Cambridge, pp. 37–52",
+    "Bollobás B., Thomason A. (1981). Graphs which contain all small graphs. Eur. J. Comb. 2, 13–15",
+    "Boros E. (1988). PG(2, p s ), p  >  2 has property B(p  +  2). Ars Comb. 25, 111–114",
+    "Boros E., Szőnyi T., Tichler K. (2005). On defining sets for projective planes. Discrete Math. 303, 17–31",
+    "Bruen A.A. (1970). Baer subplanes and blocking sets. Bull. Am. Math. Soc. 76, 342–344",
+    "Bruen A.A. (1971). Blocking sets in finite projective planes. SIAM J. Appl. Math. 21, 380–392",
+    "Bruen A.A. (1972). Spreads and a conjecture of Bruck and Bose. J. Algebra 23, 519–537",
+    "Bruen A.A. (1971). Partial spreads and replaceable nets. Can. J. Math. 23, 381–391",
+    "Bruen A.A., Fisher J.C. (1974). Blocking sets and complete arcs. Pac. J. Math. 53, 73–84",
+    "Bruen A.A., Thas J.A. (1977). Blocking sets. Geom. Dedicata 6, 193–203",
+    "Bruen A.A., Rotschild B.L. (1982). Lower bounds on blocking sets. Pac. J. Math. 118, 303–311",
+    "Cameron P.J., Van Lint J.H.: Designs, Graphs, Codes and Their Links. Cambridge University Press (1991).",
+    "Dembowski P.: Finite Geometries. Springer, Berlin (1968 and 1997).",
+    "Drake D.A., Kitto C. (1994). Small blocking sets of Hermitian designs. J. Combin. Theory Ser. A 65, 322–329",
+    "Eisfeld J., Storme L., Sziklai P. (2005). On the spectrum of the sizes of maximal partial line spreads in PG(2n, q), n  ≥  3. Des. Codes Cryptogr. 36, 101–110",
+    "Erdős P. (1963). On a problem in graph theory. Math. Gazette 47, 220–223",
+    "Erdős P., Lovász L.: Problems and results on 3-chromatic hypergraphs and some related questions. In: Infinite and Finite Sets (Colloq., Keszthely, 1973; dedicated to P. Erdős on his 60th birthday), vol. II, vol. 10, pp. 609–627, Colloq. Math. Soc. J’anos Bolyai. North-Holland, Amsterdam (1975).",
+    "Erdős P., Silverman R., Stein A. (1983). Intersection properties of families of sets of nearly the same size. Ars Combin. 15, 247–259",
+    "Erdős P., Spencer J. Probabilistic Methods in Combinatorics. Akad. Kiadó, Academic Press, Budapest, New York (1974).",
+    "Fancsali Sz., Sziklai P. (2007). About maximal partial 2-spreads in PG(3 m - 1,q). Innovations in Incidence Geometry 4, 70–80",
+    "Frankl P., Rödl V. (1985). Near perfect covers in graphs and hypergraphs. Eur. J. Comb. 6, 317–326",
+    "Füredi Z. (1988). Matchings and covers in hypergraphs. Graphs Combin. 4, 115–206",
+    "Füredi Z., Pach J.: Traces of finite sets, extremal problems and geometric applications. In: Extremal Problems in Combinatorics. Visegrád, Hungary (1991). Bolyai Society Math. Studies 3, 251–282.",
+    "Gács A., Szőnyi T. (2003). On maximal partial spreads in PG(n, q). Des. Codes Cryptogr. 29, 123–129",
+    "Glynn D.G. (1982). A lower bound for maximal partial spreads in PG(3,q). Ars Combin. 13, 39–40",
+    "Govaerts P., Heden O., Storme L.: On the spectrum of sizes of maximal partial spreads in PG(3, q), q even, (manuscript).",
+    "Govaerts P., Storme L. (2003). On a particular class of minihypers and its applications. I: the result for general q. Des. Codes Cryptogr. 28, 51–63",
+    "Graham R.L., Spencer J. (1971). A constructive solution to a tournament problem. Can. Math. Bull. 14, 45–48",
+    "Gray K. (1990). On the minimum number of blocks defining a design. Bull. Austral. Math. Soc. 41, 97–112",
+    "Haussler D., Welzl E. (1987). ɛ-nets and simple range queries. Discrete Comput. Geom. 2, 127–151",
+    "Heden O. (1993). Maximal partial spreads and the modular n-queen problem. Discrete Math. 120, 75–91",
+    "Heden O. (1995). Maximal partial spreads and the modular n-queen problem II. Discrete Math. 142, 97–106",
+    "Heden O. (2002). Maximal partial spreads and the modular n-queen problem III. Discrete Math. 243, 135–150",
+    "Heden O. (2001). A maximal partial spreads of size 45 in PG(3, 7). Des. Codes Cryptogr. 22, 331–334",
+    "Hirschfeld J.W.P.: Projective Geometries Over Finite Fields. Clarendon Press, Oxford, 1979, 2nd edn, 1998.",
+    "Hirschfeld J.W.P.: Finite Projective Spaces of Three Dimensions. Oxford University Press (1985).",
+    "Hirschfeld J.W.P., Thas J.A.: General Galois Geometries. Oxford University Press (1991).",
+    "Hirschfeld J.W.P., Storme L. (2001). The packing problem in statistics, coding theory and finite projective spaces. In: Blokhuis A., J.W.P. Hirschfeld, Jungnickel D., Thas J.A. (eds) Finite Geometries. Developments of Mathematics, Kluwer, pp. 201–246",
+    "Hirschfeld J.W.P., Szőnyi T. (1991). Constructions of large arcs and blocking sets in finite planes. Eur. J. Comb. 12, 499–511",
+    "Illés T., Pisinger D. (2000). Upper bounds on the covering number of Galois-planes with small order. J. Heuristics 7, 59–76",
+    "Illés T., Szőnyi T., Wettl F. (1991). Blocking sets and maximal strong representative systems in finite projective planes. Mitt. Math. Sem. Giessen 201, 97–107",
+    "Innamorati S., Maturo A. (1991). On irreducible blocking sets in projective planes. Ratio Math. 2, 151–155",
+    "Janson S.: On concentration of probability. In: Bollobás B. (eds.) Contemporary Combinatorics, vol. 10, pp. 289–301. Bolyai Society Mathematical Studies (2002).",
+    "Jungnickel D., Storme L. (2003). A note on maximal partial spreads with deficiency q  +  1, q even. J. Combin. Theory Ser. A 102, 443–446",
+    "Kahn J. (1992). On a problem of Erdős and Lovász: random lines in a projective plane. Combinatorica 12, 417–423",
+    "Kahn J. (1994). On a problem of Erdős and Lovász II, n(r)  =  O(r). J. Am. Math. Soc 7, 125–143",
+    "Kim J.H., Vu V.H. (2003). Small complete arcs in projective planes. Combinatorica 23, 311–363",
+    "Kim J.H., Vu V.H. (2000). Concentration of multivariate polynomials and its applications. Combinatorica 20, 417–434",
+    "Kiss Gy., Marcugini S., Pambianco F. (2005). On blocking sets of inversive planes. J. Combin. Designs 13, 268–275",
+    "Komlós J., Pach J., Woeginger G. (1992). Almost tight bounds for ɛ-nets. Discrete Comput. Geom. 7, 163–173",
+    "Korchmáros G. (1983). New examples of complete k-arcs in PG(2,q). Eur. J. Comb. 4, 329–334",
+    "Kovács S.J. (1992). Small saturated sets in finite projective planes. Rend. Mat. (Roma) 12, 157–164",
+    "Lovász L. (1975). On the ratio of optimal integral and fractional covers. Discrete Math. 13, 383–390",
+    "Lunardon G. (1999). Normal spreads, Geom. Dedicata 75, 245–261",
+    "Lunardon G., Polverino O.: Linear blocking sets: a survey. In: Jungnickel D. (eds.) Finite Fields and Applications, pp. 356–362. Springer (2001).",
+    "Mazzocca F., Polverino O. (2006). Blocking sets in PG(2,q n ) from cones of PG(2n,q). J. Algebraic Combin. 24, 61–81",
+    "Mazzocca F., Polverino O., Storme L. (2007). Blocking sets in PG(r, q n ). Des. Codes Cryptogr. 44, 97–113",
+    "Metsch K., Storme L. (2002). On a particular class of minihypers and its applications: II. Improvements for q square. J. Com. Theory Ser. A 97, 269–393",
+    "Mengyán Cs. (2007). On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q). Des. Codes Cryptogr. 45, 259–267",
+    "Polito P., Polverino O. (1998). On small blocking sets. Combinatorica 18, 133–137",
+    "Polverino O., Szőnyi T., Weiner Zs. (1999). Blocking sets in Galois planes of square order. Acta Sci. Math. (Szeged) 65, 737–748",
+    "Rédei L. (1970). Lückenhafte Polynome über endlichen Körpern. Akadémiai Kiadó and Birkhäuser Verlag, Budapest Basel",
+    "Rödl V. (1985). On a packing and covering problem. Eur. J. Comb. 5, 69–78",
+    "Sziklai P. (2001). A lemma on the randomness of d-th powers in GF(q). d|q − 1, Bull. Belg. Math. Soc. 8, 95–98",
+    "Sziklai P., On small blocking sets and their linearity. J. Comb. Theory. Ser. A (to appear).",
+    "Szőnyi T. (1985). Small complete arcs in Galois planes. Geom. Dedicata 18, 161–172",
+    "Szőnyi T. (1992). Blocking sets in finite planes and spaces. Ratio Math. 5, 93–106",
+    "Szőnyi T. (1992). Note on the existence of large minimal blocking sets in Galois planes. Combinatorica 12, 227–235",
+    "Szőnyi T. (1997). Blocking sets in Desarguesian affine and projective planes. Finite Fields Appl. 3, 187–202",
+    "Szőnyi T. (1997). Some applications of algebraic curves in finite geometry and combinatorics. In: Bailey R.A. (eds) Surveys in Combinatorics. Cambridge University Press, Cambridge, pp. 198–236",
+    "Szőnyi, T. (1992). Small complete arcs in André planes of square order. Graphs Comb. 8, 81–89",
+    "Szőnyi T., Cossidente A., Gács A., Mengyán Cs., Siciliano A., Weiner Zs. (2005). On large minimal blocking sets in PG(2, q). J. Combin. Des. 13, 25–41",
+    "Szőnyi T., Gács A., Weiner Zs. (2003). On the spectrum of minimal blocking sets in PG(2,q). J. Geom. 76, 256–281",
+    "Szőnyi T., Weiner Zs.: On large minimal blocking sets (preprint).",
+    "Thomason A. (1987). Random Graphs, Strongly Regular Graphs and Pseudo-random graphs. In: Whitehead C. (eds) Surveys in Combinatorics 1987. Cambridge University Press, Cambridge, pp. 173–195",
+    "Ughi E. (1987). Saturated configurations of points in projective Galois spaces. Eur. J. Comb. 8, 325–334",
+    "Ughi E. (1988). On (k, n)-fold blocking sets which can be obtained as a union of conics. Geom. Dedicata 26, 241–246",
+    "Vu V.H. (2002). Concentration of non-Lipschitz functions and applications. Random Struct. Alg. 20, 262–316"
+   ]
+  },
+  "10.1007/BF01788662": {
+   "title": [
+    "Legitimate colorings of projective planes"
+   ],
+   "authors": [
+    "N. Alon",
+    "Z. Füredi"
+   ],
+   "year": 1989,
+   "container": [
+    "Graphs and Combinatorics"
+   ],
+   "volume": "5",
+   "page": "95-106",
+   "is_ref_by": 3,
+   "n_refs": 6,
+   "has_abstract": false,
+   "refs": [
+    "Alon, N.: Eigenvalues, geometric expanders, sorting in rounds and Ramsey theory. Combinatorica6, 207–219 (1986)",
+    "Bollobás, B.: Random Graphs. London: Academic Press 1985",
+    "Csima, J., Füredi, Z.: Colouring finite incidence structures. Graphs and Combinatorics2, 339–346 (1986)",
+    "Erdös, P., Lovász, L.: Problems and results on 3-chromatic hypergraphs and some related questions. In: Infinite and Finite sets (A. Hajnal et al. eds.) pp. 609–628. Amsterdam: North Holland 1975",
+    "Erdös, P., Silverman, R., Stein, A.: Intersection properties of families containing sets of nearly the same size. Ars Comb.15, 247–253 (1983)",
+    "Graham, R.L., Rothschild, B.L., Spencer, J.H.: Ramsey Theory. pp. 79–80. New York: Wiley-Interscience, 1980"
+   ]
+  },
+  "10.1023/A:1005169032357": {
+   "title": [
+    "Blocking Sets of Type (1, k) in a Finite Projective Plane"
+   ],
+   "authors": [
+    "Mauro Biliotti",
+    "Eliana Francot"
+   ],
+   "year": 2000,
+   "container": [
+    "Geometriae Dedicata"
+   ],
+   "volume": "79",
+   "page": "121-141",
+   "is_ref_by": 0,
+   "n_refs": 31,
+   "has_abstract": false,
+   "refs": [
+    "Baker, A.: Transcendental Number Theory, Cambridge Univ. Press, Cambridge, 1975.",
+    "Batten, L. M.: Blocking sets with flag transitive collineation groups, Arch. Math.\n56 (1991), 412–416.",
+    "Biliotti, M. and Korchmaros, G.: Collineation groups preserving a unital of a projective plane of odd order, J. Algebra\n122 (1989), 130–149.",
+    "Biliotti, M. and Korchmaros, G.: Blocking sets which are preserved by transitive collineation groups, Forum Math.\n4 (1992), 567–591.",
+    "Bruen, A. A.: Blocking sets in finite projective planes, SIAMJ. Appl. Math.\n21 (1971), 380–392.",
+    "Buekenhout, F., Delandtsheer, A. and Doyen, J. F.: Finite linear spaces with flag-transitive groups, J. Combin. Theory Ser. A\n49 (1988), 268–293.",
+    "Buekenhout, F., Delandtsheer, A., Doyen, J., Kleidman, P., Liebeck, M. W. and Saxl, J.: Linear spaces with flag-transitive automorphism groups, Geom. Dedicata\n36 (1990), 89–94.",
+    "Camina, A. R. and Gagen, T. M.: Block transitive automorphism groups of designs, J. Algebra\n86 (1984), 549–554.",
+    "Delandtsheer, A. and Doyen, J. F.: Most block-transitive t-designs are point-primitive, Geom. Dedicata\n29 (1989), 307–310.",
+    "Dembowski, P.: Finite Geometries, Springer-Verlag, Berlin, 1968.",
+    "Grüning, K.: Das kleinste Ree-Unital, Arch. Math.\n46 (1996), 473–480.",
+    "Hering, C.: On the structure of finite collineation groups of projective planes, Abh. Math. Sem. Univ. Hamburg\n49 (1979), 155–182.",
+    "Hering, C. and Walker, M.: Perspectivities in irreducible collineation groups of projective planes, II, J. Statist. Plann. Inference\n3 (1979), 151–177.",
+    "Hirschfeld, J. W. P.: Projective Geometries over Finite Fields, Clarendon Press, Oxford, 1979.",
+    "Kantor, W. M.: On unitary polarities of finite projective planes, Canad. J. Math.\n23 (1971), 1060–1077.",
+    "Kantor, W. M.: Primitive permutation groups of odd degree, and an application to finite projective planes, J. Algebra\n106 (1987), 15–45.",
+    "Le Maohua, Z.: A note on the integer solutions of hyperelliptic equations, Colloq. Math.\n68 (1995), 171–177.",
+    "Lüneburg, H.: Characterizations of the generalized Hughes planes, Canad. J. Math.\n28 (1976), 376–402.",
+    "Masser, D.W.: Polynomial bounds for Diophantine equations, Amer. Math. Monthly\n93 (1986), 486–488.",
+    "Mordell, L. J.: Diophantine Equations, Academic Press, London-New York, 1969.",
+    "Mostowski, A. and Stark, M.: Introduction to Higher Algebra, Pergamon Press, Oxford, 1964.",
+    "Nagell, T.: Contributions to the theory of a category of Diophantine equations of the second degree with two unknowns, Nova Acta Regiae Soc. Sc. Upsaliensis (4) 16, No. 2, 1954.",
+    "Nagell, T.: Introduction to Number Theory, Chelsea Publ. Co., New York, 1964.",
+    "Parshin, A. N. and Shafarevich, I. R.: Number Theory II (Encyclopaedia of Mathematical Sciences vol. 62), Springer-Verlag, Berlin, 1992.",
+    "Ribenboim, P.: Catalan's Conjecture, Academic Press, Boston, 1994.",
+    "Silverman, J. H.: The Arithmetic of Elliptic Curves, Grad. Texts in Math. 106, Springer-Verlag, Berlin, 1986.",
+    "Sprindzuk, V. G.: Classical Diophantine Equations, Lecture Notes in Math. 1559, Springer-Verlag, Berlin, 1993.",
+    "Tallini, G.: Some new results on sets of type (m,n) in projective planes, J. Geom.\n29 (1987), 191–199.",
+    "Tallini Scafati, M.: {k; n}-archi in un piano grafico finito, con particolare riguardo a quelli con due caratteri, I + III, Rend. Accad. Naz. Lincei\n40 (1966), 812–818; 1020–1025.",
+    "Tijdeman, R. and Shorey, T. N.: Exponential Diophantine Equations, Cambridge University Press, Cambridge, 1986.",
+    "Voutier, P. M.: An upper bound for the size of integral solutions to Y\nm = f (X). J. Number Theory\n53 (1995), 247–271."
+   ]
+  },
+  "10.1002/jcd.21527": {
+   "title": [
+    "Dominating Sets in Projective Planes"
+   ],
+   "authors": [
+    "Tamás Héger",
+    "Zoltán Lóránt Nagy"
+   ],
+   "year": 2016,
+   "container": [
+    "Journal of Combinatorial Designs"
+   ],
+   "volume": "25",
+   "page": "293-309",
+   "is_ref_by": 2,
+   "n_refs": 22,
+   "has_abstract": true,
+   "refs": [
+    "10.1006/ffta.1996.9999",
+    null,
+    "10.1007/BF01235360",
+    "10.1007/BF01305953",
+    null,
+    "10.1007/s00022-011-0080-4",
+    "10.1007/s10801-009-0204-1",
+    "10.1112/S0024610799007875",
+    "10.1016/0097-3165(78)90013-4",
+    "10.1090/S0002-9904-1970-12470-3",
+    "10.1007/BF00181460",
+    "Blocking and double blocking sets in finite planes",
+    "A t (mod p) result on weighted multiple ‐blocking sets in PG",
+    null,
+    "10.1016/j.disc.2012.11.031",
+    "F.Goldberg R.Deepak andM.Rogers Domination in designs. arXiv preprint arXiv:1405.3436 (2014).",
+    null,
+    "10.1016/0097-3165(77)90001-2",
+    "Z. L.Nagy On the number ofk‐dominating independent sets. (2015).",
+    "10.1006/ffta.1996.0176",
+    "10.1007/s10623-011-9495-z",
+    "10.1007/s10801-013-0487-0"
+   ]
+  },
+  "10.26493/2590-9770.1803.58a": {
+   "title": [
+    "Nonuniform lines on finite projective planes"
+   ],
+   "authors": [
+    "Ádám Markó"
+   ],
+   "year": 2025,
+   "container": [
+    "The Art of Discrete and Applied Mathematics"
+   ],
+   "volume": "9",
+   "page": "#P1.08",
+   "is_ref_by": 0,
+   "n_refs": 0,
+   "has_abstract": false,
+   "refs": []
+  },
+  "10.1007/s00022-023-00702-5": {
+   "title": [
+    "Classification of minimal blocking sets in PG(2,9)"
+   ],
+   "authors": [
+    "Arne Botteldoorn",
+    "Kris Coolsaet",
+    "Veerle Fack"
+   ],
+   "year": 2023,
+   "container": [
+    "Journal of Geometry"
+   ],
+   "volume": "115",
+   "page": null,
+   "is_ref_by": 3,
+   "n_refs": 30,
+   "has_abstract": false,
+   "refs": [
+    "Abarzúa, N., Pomareda, R., Vega, O.: Feet in orthogonal Buekenhout–Metz unitals. Adv. Geom. 18(2), 229–236 (2018). https://doi.org/10.48550/arXiv.1604.06137",
+    "Bartoli, D.: On the structure of semiovals of small size. J. Combin. Des. 22, 525–536 (2014)",
+    "Bloom, D.M.: The subgroups of PSL(3, q) for odd q. Trans. Am. Math. Soc. 127(1), 150–178 (1967)",
+    "Bruen, A., Silverman, R.: Arcs and blocking sets II. Eur. J. Combin. 8, 351–356 (1987)",
+    "Bruen, A., Mazzocca, F., Polverino, O.: Blocking sets, linear groups and transversal designs. Quad. Mat. (2010). https://doi.org/10.4399/97888548357195",
+    "Buekenhout, F.: Existence of unitals in finite translation planes of order$${q}^{2}$$with a kernel of order q. Geom. Dedicata 5, 189–194 (1976)",
+    "Cherowitzo, W., Holder, L.D.: Blocking sets of index three. arXiv:1206.0317 (2012)",
+    "Coolsaet, K., Botteldoorn, A., Fack, V.: Classification of minimal blocking sets in small desarguesian projective planes. J. Combin. Des. 30, 561–580 (2022)",
+    "Dover, J.M.: A lower bound on blocking semiovals. Eur. J. Combin. 21, 571–577 (2000)",
+    "Dover, J.M., Mellinger, K.E., Wantz, K.L.: Blocking semiovals containing conics. Adv. Geom. 13, 29–40 (2013)",
+    "Dover, J.M., Mellinger, K.E., Wantz, K.L.: A minimum blocking semioval in PG(2,9). J. Geom. 107, 119–123 (2016)",
+    "Hirschfeld, J.: Projective Geometries over Finite Fields. Oxford Mathematical Monographs, 2nd edn Clarendon Press, Oxford (1998)",
+    "Hirschfeld, J., Korchmáros, G., Torres, F.: Algebraic Curves over a Finite Field. Princeton Series in Applied Mathematics. Princeton University Press, Princeton (2008)",
+    "Illés, T., Szönyi, T., Wettl, F.: Blocking sets and maximal strong representative systems in finite projective planes. Mitt. Math. Semin. Gießen 201, 97–107 (1991)",
+    "Innamorati, S.: The non-existence of certain large minimal blocking sets. Mitt. Math. Semin. Gießen (1998). https://doi.org/10.1080/09720529.1998.10697861",
+    "Kestenband, B.C.: Unital intersections in finite projective planes. Geom. Dedicata 11, 107–117 (1981)",
+    "McKay, B.D.: Isomorph-free exhaustive generation. J. Algorithms 26(2), 306–324 (1998) issn: 0196-6774.",
+    "McKay, B.D., Piperno, A.: Practical graph isomorphism, II. J. Symb. Comput. 60, 94–112 (2013)",
+    "Mengyán, C.: On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q). Des. Codes Cryptogr. 45(2), 259–267 (2007). https://doi.org/10.1007/s10623-007-9118-x",
+    "Metz, R.: On a class of unitals. Geom. Dedicata 8, 125–126 (1979)",
+    "O’Nan, M.E.: Automorphisms of unitary block designs. J. Algebra 20, 495–511 (1972)",
+    "Pambianco, F., Storme, L.: Minimal blocking sets in PG(2,9). Ars Combin. 89, 223–234 (2008)",
+    "Polster, B., Maldeghem, H.V.: Some constructions of small generalized polygons. J. Combin. Theory Ser. A 96, 162–179 (2001)",
+    "Ranson, B., Dover, J.: Blocking semiovals in PG(2,7) and beyond. Eur. J. Combin. 24, 183–193 (2003)",
+    "Sherman, B.: Enclosed (k, n)-arcs. J. Geom. 43, 166–177 (1992)",
+    "Sherman, B.: Minimal blocking sets in finite planes. J. Geom. 43, 178–187 (1992)",
+    "Sticker, H.: Classification of arcs in small desarguesian projective planes. Ph.D. dissertation, Ghent University (2012)",
+    "Suetake, C.: Two families of blocking semiovals. Eur. J. Combin. 21, 973–980 (2000)",
+    "Szönyi, T.: Note on the existence of large minimal blocking sets in Galois planes. Combinatorica 12, 227–235 (1992)",
+    "Tits, J.: Sur la trialité et certains groupes qui s’en déduisent. Publ. Math. Inst. Hautes Études Sci. 2, 13–60 (1959)"
+   ]
+  },
+  "10.1002/jcd.21995": {
+   "title": [
+    "Classification of Minimal Blocking Sets in PG(2,11) With a Nontrivial Automorphism Group"
+   ],
+   "authors": [
+    "A. Botteldoorn",
+    "K. Coolsaet",
+    "V. Fack"
+   ],
+   "year": 2025,
+   "container": [
+    "Journal of Combinatorial Designs"
+   ],
+   "volume": "33",
+   "page": "388-398",
+   "is_ref_by": 2,
+   "n_refs": 13,
+   "has_abstract": true,
+   "refs": [
+    "10.1007/s00022-023-00702-5",
+    null,
+    "B. D.McKay “Isomorph‐Free Exhaustive Generation ”Journal of Algorithms26(1998) no.2306–324 ISSN: 0196‐6774.",
+    "10.1201/9781420010541",
+    "10.1093/oso/9780198502951.001.0001",
+    "10.1002/jcd.21842",
+    "10.1007/s00022-023-00686-2",
+    "10.1002/jcd.20017",
+    "The Subgroups of PSL(3, q) for Odd q",
+    "A. R.Sadeh “The Classification ofk‐Arcs and Cubic Surfaces With Twenty‐Seven Lines Over the Field of Eleven Elements” (PhD thesis University of Sussex 1984).",
+    "10.1016/S0195-6698(02)00147-6",
+    "10.1002/jcd.21383",
+    "10.1515/advgeom-2012-0025"
+   ]
+  },
+  "10.1007/BF01864160": {
+   "title": [
+    "Matchings and covers in hypergraphs"
+   ],
+   "authors": [
+    "Zoltán Füredi"
+   ],
+   "year": 1988,
+   "container": [
+    "Graphs and Combinatorics"
+   ],
+   "volume": "4",
+   "page": "115-206",
+   "is_ref_by": 130,
+   "n_refs": 274,
+   "has_abstract": false,
+   "refs": [
+    "Abbott, H.L., Hanson, D., Liu, A.C.: An extremal problem in graph theory. Q. J. Math. Oxford (2),31, 1–7 (1980)",
+    "Abbott, H.L., Hanson, D., Liu, A.C.: An extremal problem in hypergraph theory. II. J. Aust. Math. Soc. (A)31, 129–135 (1981)",
+    "Abbott, H.L., Hanson, D., Sauer, N.: Intersection theorems for systems of sets. J. Comb. Theory (A)12, 381–389 (1972)",
+    "Abbott, H.L., Katchalski M., Liu, A.C.: An extremal problem in hypergraph theory. In: Discrete Math. Analysis and Comb. Comp. (Conference Proceedings, School of Computer Science, Univ. New Brunswick, Fredericton 1980), pp. 74–82",
+    "Abbott, H.L., Katchalski M., Liu, A.C.: An extremal problem in graph theory. II. J. Aust. Math. Soc. (A)29, 417–424 (1980)",
+    "Abbott, H.L., Liu, A.: PropertyB(s) and projective planes. Ars Comb.20, 217–220 (1985)",
+    "Aigner, M., Erdös P., Grieser, D.: On the representing number of intersecting families. Arch. Math.49, 114–118 (1987)",
+    "Aharoni, R.: Fractional matchings and covers in infinite hypergraphs, Combinatorica5, 181–184 (1985)",
+    "Aharoni, R., Erdös, P., Linial, N.: Dual integer linear programs and the relationship between their optima. Proc. 17th ACM Symp. on Theory of Comput. p. 113 and 476–483 (1985)",
+    "Ajtai, M., Komlós, J., Rödl V., Szemerédi, E.: On coverings of random graphs. Comment. Math. Univ. Carolinae23, 193–198 (1982)",
+    "Alles, P.: Induced cycles in Kneser graphs.",
+    "Alon, N.: An extremal problem for sets with applications to graph theory. J. Comb. Theory (A)40, 82–89 (1985)",
+    "Alon N., Füredi, Z.: On the kernel of intersecting families. Graphs and Combinatorics3, 91–94 (1987)",
+    "Alon, N., Kalai, G.: A simple proof of the upper bound theorem. Europ. J. Comb.6, 211–214 (1985)",
+    "Alspach, B., Ollmann, L.T., Reid, K.B.: Mutually disjoint families of 0–1 sequences. Discrete Math.12, 205–209 (1975)",
+    "Andrásfai, B.: On critical graphs. Théorie des Graphes. Rome ICC, Dunod 9–19 (1967)",
+    "Andrásfai, B.: Remarks on a paper of Gerencsér and Gyárfás. Ann. Univ. Sci. Eötvös, Budapest13, 103–107 (1970)",
+    "Bagemihl, F.: A conjecture concerning neighboring tetrahedra. Amer. Math. Mon.63, 328–329 (1956)",
+    "Balinski, M. L.: Establishing the matching polytope. J. Comb. Theory (B)13, 1–13 (1972)",
+    "Balinski M.L., Spielberg, K.: Methods for integer programming: algebraic, combinatorial and enumerative. In: Progress in operations research, vol. III, Relationship between operations research and the computer. pp. 195–292. New York: Wiley, 1969",
+    "Bang, C., Sharp, H., Winkler, P.: On coverings of a finite set: depth and subcovers. Period. Math. Hung.15, 51–60 (1984)",
+    "Bassalygo L.A., Zinovèv, V.A.: Some simple corrolaries from coding theory for combinatorial problems of packings and coverings (Russian). Mat. Zametki34, 291–295 (1983)",
+    "Baston, V.J.D.: Some properties of Polyhedra in Euclidean Space. Oxford: Pergamon Press, 1965",
+    "Beck, J.: On 3-chromatic hypergraphs. Discrete Math.24, 127–137 (1978)",
+    "Berge, C.: Sur certains hypergraphes generalisant les graphes bipartites. Comb. Th. and its Appl., Proc. Colloq. Math. Soc. J. Bolyai4, 119–133 (1970)",
+    "Berge, C.: Graphs and Hypergraphs. Amsterdam: North-Holland Publ. 1973",
+    "Berge, C.: Balanced hypergraphs and some applications to graph theory, In: A Survey of Combinatorial Theory (J.N. Srivastava ed.), pp. 15–23 Amsterdam: North-Holland 1973",
+    "Berge, C.: Regularisable graphs I and II. Discrete Math.23, 85–89 and 91–95 (1978)",
+    "Berge, C.: Packing problems and hypergraph theory: a survey. Ann. Discrete Math.4, 3–37 (1979)",
+    "Berge, C., LasVergnas, M.: Sur un theoreme du type König pour hypergraphes. In: Proc. Int. Conf. on Combin. Math., New York 1970, pp. 32–40",
+    "Berge, C., Simonovits, M.: The coloring numbers of the direct product of two hypergraphs. In: Hypergraph Seminar (Proc. First Working Seminar, Columbus, Ohio, 1972, C. Berge and D.K. Ray-Chaudhuri eds.) Lecture Notes in Math.411, pp. 21–33. Berlin: Springer-Verlag 1974",
+    "Bermond, J.-C., Bollobás, B., Diameters of graphs: A survey, in “Proc. 12th S.-E. Conf. on Combin., Graph Th. and Comput.”, Baton Rouge 1981. Congr. Numerantium32, 3–27 (1981)",
+    "Bermond J.-C., Bond J.: Combinatorial designs and hypergraphs of diameter one. In: Proc. First China-USA Conf. on Graph Theory, 1986",
+    "Bermond, J.-C., Bond, J., Peyrat, C.: Interconnection network with each node on two buses. Parallel algorithms and architectures (Luminy 1986), pp. 155–167. Amsterdam-New York: North-Holland (1986)",
+    "Bermond, J.-C., Bond, J., Paoli, M., Peyrat, C.: Graphs and interconnection networks: diameter and vulnerability. In: Surveys in Combinatorics (London Math. Soc. Lecture Notes 82), edited by E.K. Lloyd, pp. 1–30. Cambridge 1983",
+    "Bermond, J.-C., Bond, J., Saclé, J.F.: Large hypergraphs of diameter 1. In: Graph Theory and Combinatorics (Cambridge, 1983). pp. 19–28. London-New York: Academic Press 1984",
+    "Bermond, J.-C., Delorme, C., Fahri, G.: Large graphs with given degree and diameter. II. J. Comb. Theory (B)36, 32–48 (1984)",
+    "Bermond, J.-C., Delorme, C., Fahri, G.: Large graphs with given degree and diameter. III, in Proc. Colloq. Cambridge 1981. Ann. Discrete Math.13, 23–31 (1982)",
+    "Beutelspacher, A.: Blocking sets and partial spreads in finite projective spaces. Geom. Dedicata9, 425–449 (1980)",
+    "Bierbrauer, J.: Ramsey numbers for the path with three edges. Europ. J. Comb.7, 205–206 (1986)",
+    "Bierbrauer, J., Brandis, A.: On generalized Ramsey numbers for trees. Combinatorica5, 95–107 (1985)",
+    "Bierbrauer J., Gyárfás, A.: On (n, k)-colorings of complete graphs.",
+    "Blokhuis, A.: More on maximal intersecting families of finite sets. J. Comb. Theory (A)44, 299–303 (1987)",
+    "Bollobás, B.: On generalized graphs. Acta Math. Acad. Sci. Hung.16, 447–452 (1965)",
+    "Bollobás, B.: On a conjecture of Erdös, Hajnal and Moon. Amer. Math. Mon.74, 178–179 (1967)",
+    "Bollobás, B.: Weaklyk-saturated graphs. In: Beiträge zur Graphentheorie (H. Sachs, H.-J. Voss and H. Walter, eds.), pp. 25–31. Leipzig: Teubner 1968",
+    "Bollobás, B.: Graphs with given diameter and maximal valency and with a minimal number of edges. In: Combinatorial Math. and its Appl. (Proc. Conf. Oxford 1969, D.J. Welsh, ed.), pp. 25–37. London: Academic Press 1971",
+    "Bollobás, B.: Extremal problems in graph theory. J. Graph Theory1, 117–123 (1977)",
+    "Bollobás, B.: Disjoint triples in a 3-graph with given maximal degree. Q. J. Math. Oxford (2)28, 81–85 (1977)",
+    "Bollobás, B.: Extremal Graph Theory. London: Academic Press 1978",
+    "Bollobás, B.: Combinatorics. Cambridge: Cambridge Univ. Press 1986",
+    "Bollobás, B., Duchet, P.: Helly families of maximal size. J. Comb. Theory (A)26, 197–200 (1979)",
+    "Bollobás, B., Duchet, P.: On Helly-families of maximal size. J. Comb. Theory (B)35, 290–296 (1983)",
+    "Bollobás, B., Eldridge, S.E.: Maximal matchings in graphs with given minimal and maximal degrees. Math. Proc. Cambridge Phil. Soc.79, 221–234 (1976)",
+    "Bondy, J.A., Murty, U.S.R.: Extremal graphs of diameter 2 with prescribed minimum degree. Studia Sci. Math. Hungar.7, 239–241 (1972)",
+    "Boros, E., Füredi, Z., Kahn, J.: Maximal intersecting families and affine regular polygons inPG(2,q). J. Comb. Theory (A) (in print)",
+    "Brace, A., Daykin, D.E., Cover theorems for finite sets I–III. Bull. Austral. Math. Soc.5, 197–202 (1971),6, 19–24 (1972),6, 417–433 (1972)",
+    "Brouwer, A.E.: On the size of a maximum transversal in a Steiner triple system. Canad. J. Math.33, 1202–1204 (1981)",
+    "Brouwer A.E., Schrijver, A.: The blocking number of an affine space. J. Comb. Theory (A)24, 251–253 (1978)",
+    "Bruen, A.: Baer subplanes and blocking sets. Bull. Amer. Math. Soc.76, 342–344 (1970)",
+    "Bruen, A.: Blocking sets in finite projective planes. SIAM J. Appl. Math.21, 380–392 (1971)",
+    "Bruen, A., Fisher, J.C.: Blocking sets,k-arcs and nets of order ten. Advances in Math.10, 317–320 (1973)",
+    "Bruen A.A., de Resmini, M.J.: Blocking sets in affine planes. In: Combinatorics '81 (Rome, 1981), North-Holland Math. Stud. 78, pp. 169–175. Amsterdam-New York: North-Holland 1983",
+    "Bruen A.A., Rothschild, B.L.: Lower bounds on blocking sets. Pacific J. Math.118, 303–311 (1985)",
+    "Bruggesser, H., Mani, P.: Shellable decompositions of cells and spheres. Math. Scand.29, 197–205 (1971)",
+    "Burr, S.A., Grünbaum, B., Sloane, N.J.A.: The orchard problem. Geometriae Dedicata2, 397–424 (1974)",
+    "Calczynska-Karlowicz, M.: Theorem on families of finite sets. Bull. Acad. Polon. Sci. Ser. Math. Astr. Phys.12, 87–89 (1964)",
+    "Calderbank, A.R.: Symmetric designs as the solution of an extremal problem in combinatorial set theory. Europ. J. Comb. (to appear)",
+    "Chung, F.R.K.: Diameters of communication networks. Proc. Symposia in Appl. Math. AMS34, 1–18 (1986)",
+    "Chung, F.R.K., Füredi, Z., Garey, M.R., Graham, R.L.: On the fractional covering number of hypergraphs. SIAM J. on Discrete Math. 1 (1988) (in print)",
+    "Chvátal, V.: Edmonds polytopes and hierarchy of combinatorial problems. Discrete Math.4, 305–337 (1973)",
+    "Chvátal, V., Hanson, D.: Degrees and matchings. J. Comb. Theory (B)20, 128–138 (1976)",
+    "Colbourn, C.J., Colbourn, M.J.: The chromatic index of cyclic Steiner 2-designs. Internat. J. Math. Sci.5, 823–825 (1982)",
+    "Collins, K.L., Shor, P.W., Stembridge, J.R.: A lower bound for 0, 1, * tournament codes. Discrete Math.63, 15–19 (1987)",
+    "Csima, J.: Stochastic functions on hypergraphs. Combinatorial Theory and its Application. In: Proc. Colloq. Math. Soc. J. Bolyai 4. Amsterdam: North-Holland 1970, pp. 247–255",
+    "Danzer, L., Grünbaum, B., Klee, V.: Helly's theorem and its relatives. In: Proc. Symp. in Pure Math. 7, pp. 101–180. Providence, R.I.: Amer. Math. Soc. 1963",
+    "Daykin, D.E.: Problem E 2654. Amer. Math. Monthly84, 386 (1977), Minimum subcover of a cover of a finite set (Solution of Problem E 2654). ibid85, 766 (1978)",
+    "Daykin, D.E., Frankl, P.: Sets of finite sets satisfying union conditions. Mathematika (London)29, 128–134 (1982)",
+    "Delorme C., Fahri, G.: Large graphs with given degree and diameter. I, IEEE Trans. Comput.33, 857–860 (1984)",
+    "Deza, M., Frankl, P.: A Helly type theorem for hypersurfaces, J. Comb. Theory (A)45, 27–30 (1987)",
+    "Dow, S.J., Drake, D.A., Füredi, Z., Larson, J.A.: A lower bound for the cardinality of a maximal family of mutually intersecting sets of equal size. Proc. 16-th S-E Conf., Congressus Numerantium48, 47–48 (1985)",
+    "Drake, D.A.: Maximal (k + 1)-cliques, that carry maximalk-cliques. In: Finite Geometries (Winnipeg, Manitoba, 1984) Lecture Notes in Pure and Appl. Math. 103, pp. 107–116. New York: Dekker 1985",
+    "Drake, D.A.: Blocking sets in block designs. J. Comb. Theory (A)40, 459–462 (1985)",
+    "Drake, D.A.: Embedding maximal cliques of sets in maximal cliques of bigger sets. Discrete Math.58, 229–242 (1986)",
+    "Drake, D.A., Sane, S.S.: Maximal intersecting families of finite sets andn-uniform Hjelmslev planes. Proc. Amer. Math. Soc.86, 358–362 (1982)",
+    "Duke, R.A., Erdös, P.: A problem on complements and disjoint edges in a hypergraph. Proc. 11th Southeastern Conf. Combin., Graph Th. and Computing (Boca Raton, Fla., 1980). Congressus Numerantium28, 369–375 (1980)",
+    "Eckhoff, J.: An upper bound theorem for families of convex sets. Geometriae Dedicata19, 217–227 (1985)",
+    "Edmonds. J.: Paths, trees, and flowers. Canad. J. Math.17, 449–467 (1965)",
+    "Edmonds, J.: Maximum matching and a polyhedron with 0, 1-vertices. J. Res. Nat. Bur. Standards Sect. B69B, 125–130 (1965)",
+    "Edmonds, J., Giles, R.: A min-max relation for submodular functions on graphs. Ann. Discrete Math.1, 185–204 (1977)",
+    "Edmonds, J., Pulleyblank, W.: Facets of 1-matching polyhedra. In: Hypergraph Seminar (Proc. First Working Seminar, Columbus, Ohio, 1972, edited by C. Berge, D.K. Ray-Chaudhuri). Lecture Notes in Math. 411, pp. 214–242. Berlin: Springer 1974",
+    "Ehrenfeucht, A., Mycielski, J.: Interpolation of functions over a measure space and conjectures about memory. J. Approximation Theory9, 218–236 (1973)",
+    "Erdös, P.: On a combinatorial problem II. Acta Math. Hung.15, 445–447 (1964)",
+    "Erdös, P.: A problem of independentr-tuples. Ann. Univ. Budapest8, 93–95 (1965)",
+    "Erdös, P.: Problems and results in combinatorial analysis. In: Theorie Combinatorie (Roma, 1973). Acad. Naz. Lincei, Rome, 1976, vol. II, pp. 3–17",
+    "Erdös, P.: Problems and results in graph theory and combinatorial analysis. In: Proc. Fifth British Combin. Conf. (1975, Aberdeen), edited by C.St.J.A. Nash-Williams et al. Congressus Numerantium 15. pp. 169–192. Winnipeg: Utilitas Math. 1976",
+    "Erdös, P.: On the combinatorial problems I would most like to see solved. Combinatorica1, 25–42 (1981)",
+    "Erdös, P., Frankl, P., Füredi, Z.: Families of finite sets in which no set is covered by the union of two others. J. Comb. Theory (A)33, 158–166 (1982)",
+    "Erdös, P., Frankl P., Füredi, Z.: Families of finite sets in which no set is covered by the union ofr others. Israel J. Math.51, 79–89 (1985)",
+    "Erdös P., Gallai, T.: On the maximal number of vertices representing the edges of a graph. MTA Mat. Kutató Int. Közl. Budapest6, 181–203 (1961)",
+    "Erdös, P., Graham, R.L.: On partition theorems for finite graphs. In: Infinite and finite sets (Proc. Colloq. Math. Soc. J. Bolyai 10, Keszthely, Hungary, 1973), edited by A. Hajnal, et al. pp. 515–527. Amsterdam: North-Holland 1975",
+    "Erdös, P., Hajnal, A.: On a property of families of sets. Acta Math. Hung.12, 87–123 (1961)",
+    "Erdös, P., Hajnal, A.: On chromatic graphs (Hungarian, English summary). Mat. Lapok18, 1–4 (1967)",
+    "Erdös, P., Hajnal, A., Moon, J.W.: A problem in graph theory. Amer. Math. Monthly71, 1107–1110 (1964)",
+    "Erdös, P., Hanani, H.: On a limit theorem in combinatorial analysis. Publ. Math. Debrecen10, 10–13 (1963)",
+    "Erdös, P., Kleitman, D.J.: Extremal problems among subsets of a set. Discrete Math.8, 281–294 (1974) (see also Proc. 2nd Chapel Hill Conf., Univ. North Carolina, August 1970, pp. 146–170)",
+    "Erdös, P., Ko, C., Rado, R.: Intersection theorems for systems of finite sets. Quart. J. Math. Oxford (2)12, 313–320 (1961)",
+    "Erdös, P., Lovász, L.: Problems and results on 3-chromatic hypergraphs and some related questions. In: Infinite and Finite Sets (Proc. Colloq. Math. Soc. J. Bolyai 10, Keszthely, Hungary, 1973), edited by A. Hajnal et al. pp. 609–627. Amsterdam: North-Holland 1975",
+    "Erdös, P., Rado, R., Intersection theorems for systems of sets. J. London Math. Soc.35, 85–90 (1960)",
+    "Erdös, P., Rényi, A.: On a problem in the theory of graphs (in Hungarian). Magyar Tud. Akad. Mat. Kutató Int. Közl.7/A, 623–641 (1963)",
+    "Erdös, P., Rényi, A., Sós, V. T.: On a problem of graph theory. Studia Sci. Math. Hungar.1, 215–235 (1966)",
+    "Lo Faro, G.: Partial parallel classes in Steiner systemS(2, 3, 19). J. Inform. Optim. Sci.6, 133–136 (1985)",
+    "Fort, M.K., Jr., Hedlund, G.A.: Minimal coverings of pairs by triples. Pacific J. Math.8, 709–719 (1958)",
+    "Frankl, P.: On intersecting families of finite sets, J. Comb. Theory (A)24, 146–161 (1978)",
+    "Frankl, P.: On intersecting families of finite sets, Bull. Austral. Math. Soc.21, 363–372 (1980)",
+    "Frankl, P.: An extremal problem for two families of sets. Europ. J. Comb.3, 125–127 (1982)",
+    "Frankl, P.: Asymptotic solution of a locally Turán problem. Studia Sci. Math. Hungar.19, 253–257 (1987)",
+    "Frankl, P.: The shifting technique in extremal set theory. Combinatorial Surveys 1987, edited by C. Whitehead, pp. 81–110. Cambridge Univ. Press 1987",
+    "Frankl, P.: Erdös-Ko-Rado theorem with conditions on the maximal degree. J. Comb. Theory (A)46, 252–263 (1987)",
+    "Frankl, P., Füredi, Z.: Disjointr-tuples in anr-graph with given maximum degree. Quart. J. Math. Oxford (2)34, 423–426 (1983)",
+    "Frankl, P., Füredi, Z.: Finite projective spaces and intersecting hypergraphs. Combinatorica6, 335–354 (1986)",
+    "Frankl, P., Füredi, Z.: Non-trivial intersecting families. J. Comb. Theory (A)41, 150–153 (1986)",
+    "Frankl, P., Füredi, Z.: Colored packing of sets in combinatorial design theory. Annals of Discrete Math.34, 165–178 (1987)",
+    "Frankl, P., Pach, J.: On disjointly representable sets. Combinatorica4, 39–45 (1984)",
+    "Frankl, P., Rödl, V.: Near perfect coverings in graphs and hypergraphs. Europ. J. Comb.6, 317–326 (1985)",
+    "Frankl, P., Stečkin, B.S.: In: Combinatorial Analysis, Problems and Exercises (in Russian). Problem 6.41. Moscow: Nauka 1982",
+    "Fulkerson, D.R.: Blocking and anti-blocking pairs of polyhedra. Math. Progr.1, 168–194 (1971)",
+    "Füredi, Z.: On maximal intersecting families of finite sets. J. Comb. Theory (A)28, 282–289 (1980)",
+    "Füredi, Z.: Erdös-Ko-Rado type theorems with upper bounds on the maximum degree. In: Algebraic Methods in Graph Theory (Szeged, Hungary, 1978), Proc. Colloq. Math. Soc. J. Bolyai. 25, edited by L. Lovász et al. pp. 177–207. Amsterdam: North-Holland 1981",
+    "Füredi, Z.: Maximum degree and fractional matchings in uniform hypergraphs. Combinatorica1, 155–162 (1981)",
+    "Füredi, Z.: An intersection problem with 6 extremes. Acta. Math. Hungar.42, 177–187 (1983)",
+    "Füredi, Z.: Geometrical solution of an intersection problem for two hypergraphs. Europ. J. Comb.5, 133–136 (1984)",
+    "Füredi, Z.:t-expansive andt-wise intersecting hypergraphs. Graphs and Combinatorics2, 67–80 (1986)",
+    "Füredi, Z.: Onr-graphs andr-multihypergraphs with given maximum degree. J. Austral Math. Soc. A (submitted)",
+    "Füredi, Z.: Covering pairs byq 2 + q + 1 sets. J. Comb. Theory (A) (submitted)",
+    "Füredi, Z.: Covering the complete graph by partitions. Discrete Math. (submitted)",
+    "Füredi, Z.: Kahn, J., Seymour, P.: On the fractional matching polytope of hypergraphs. (prepared)",
+    "Füredi, Z., Palásti, I.: Arrangements of lines with a large number of triangles. Proc. Amer. Math. Soc.92, 561–566 (1984)",
+    "Füredi, Z., Tuza, Zs.: Hypergraphs without a large star. Discrete Math.55, 317–321 (1985)",
+    "Gale, D.: Neighborly and cyclic polytopes. In: Proc. Sympos. Pure Math. VII (Seattle, 1961), pp. 225–232. Providence, RI: Amer. Math. Soc. 1963",
+    "Gallai, T.: Neuer Beweis eines Tutteschen Satzes. MTA Mat. Kut. Int. Közl.8, 135–139 (1963)",
+    "Gerencsér, L., Gyárfás, A.: On Ramsey-type problems. Ann. Univ. Sci. Eötvös, Budapest10, 167–170 (1967)",
+    "Gomory, R.: An algorithm for integer solutions of linear programs. In: Recent Advances in Math. Prog., pp. 269–302. New York: McGraw-Hill 1963",
+    "Graham, R.L.: Private communication",
+    "Grünbaum, B.: Convex Polytopes. London: Wiley-Interscience 1967",
+    "Griggs, J.R., Stahl, J., Trotter, W.T., Jr.: A Sperner theorem on unrelated chains of subsets. J. Comb. Theory (A)36, 124–127 (1984)",
+    "Gyárfás, A. Partition covers and blocking sets in hypergraphs (in Hungarian). MTA SZTAKI Tanulmányok 71. Budapest 1977",
+    "Gyárfás, A., Lehel, J., Tuza, Zs.: Upper bound on the order ofτ-critical hypergraphs. J. Comb. Theory (B)33, 161–165 (1982)",
+    "Haemers, W.: Eigenvalue methods. Math. Centre Tracts106, 15–38 (1979)",
+    "Hajnal, A.: A theorem onk-saturated graphs. Canad. J. Math.17, 720–724 (1965)",
+    "Hansen, P., Lorea, M.: Le nombre de transversalité du plan affine á 49 sommets. In: Analyse appliquée et informatique, edited by J.-C. Bermond, R. Cori, pp. 201–209. Bordeaux 1975",
+    "Hanson, D., Toft, B.: On the maximum number of vertices inn-uniform cliques. Ars Combinatoria16A, 205–216 (1983)",
+    "Halberstam H., Roth, K.F.: Sequences. London: Oxford 1966",
+    "Hartman, A., Mills W.H., Mullin, R.C.: Covering triples by quadruples, an asymptotic solution. J. Comb. Theory (A)41, 117–138 (1986)",
+    "Hemmeter, J., Hong, Y.: Sparse matchings in the Johnson GraphJ(n, k)",
+    "Hilton, A.J.W., Milner, E.C.: Some intersection theorems for systems of finite sets. Quart. J. Math. Oxford (2)18, 369–384 (1967)",
+    "Hirschfeld, J.W.P.: Projective Geometry over Finite Fields. Oxford: Clarendon Press 1979",
+    "Hoffman, A.J.: A generalization of max flow-min cut. Math. Progr.6, 352–359 (1974)",
+    "Jaeger, F., Payan, C.: Nombre maximal d'arétes d'un hypergraphe critique de rangh. C.R. Acad. Sci. Paris273, 221–223 (1971)",
+    "Jamison, R.E.: Covering finite fields with cosets of subspaces. J. Comb. Theory (A)22, 253–266 (1977)",
+    "Jungnickel, D., Leclerc, M.: Blocking sets in (r, λ)-designs. Ars Combinatoria22, 211–219 (1986)",
+    "Kalai, G.: Intersection patterns of convex sets. Israel J. Math.48, 161–174 (1984)",
+    "Katona, G.O.H.: Solution of a problem of Ehrenfeucht and Mycielski. J. Comb. Theory (A)17, 265–266 (1974)",
+    "Katona, G., Szemerédi, E.: On a problem of graph theory. Studia Sci. Math. Hungar.2, 23–28 (1967)",
+    "Kelly, D., Trotter, W.T., Jr.: Dimension theory for ordered sets. In: Ordered Sets (Banff, Alberta, 1981). NATO Advanced Study Inst. Ser. C 83, pp. 171–211. Dordrecht-Boston: Reidel 1982",
+    "Kitto, C.: A bound for blocking sets of maximal type in finite projective planes.",
+    "Kleitman, D. (Peck, G.W.), Paoli, M., Trotter, W.T., Jr., West, D.B.: The maximum number of edges in regular 2K 2-free graphs (manuscript)",
+    "Kuzyurin, N.N.: One limit theorem about (n, k, l)-coverings. Discrete Math. and its Appl. to Math. Cybernetics, III (Rostock, 1981), Rostock. Math. Kolloq.21, 59–62 (1982)",
+    "Laskas, R., Sherk, F.A.: Generating sets in finite projective planes. In: Finite Geometries, edited by C. Baker, L.M. Batten (Proc. Conf. Finite Geometries. Winnipeg, 1984 Lecture Notes in Pure and Appl. Math. 103, pp. 183–198. M. Dekker Publ. Co., 1985",
+    "Lehel, J.:τ-critical hypergraphs and the Helly-property. Ann. Discrete Math.17, 413–418 (1982)",
+    "Lehel, J.: Multitransversals inτ-critical hypergraphs. In: Finite and Infinite Sets (Proc. Colloq. Math. Soc. J. Bolyai 37, Eger, Hungary, 1981), pp. 567–576. Amsterdam: North-Holland 1984",
+    "van Lint, J.H.: {0, 1, *} distance problems in combinatorics. In: Surveys in Combinatorics, edited by I. Anderson. London Math Soc. Lecture Notes 103, pp. 113–135. Cambridge Univ. Press 1985",
+    "Lorentz, G.G.: On a problem in additive number theory. Proc. Amer. Math. Soc.5, 838–841 (1954)",
+    "Lovász, L.: Normal hypergraphs and the perfect graph conjecture. Discrete Math.2, 253–267 (1972)",
+    "Lovász, L.: Minimax theorems for hypergraphs. In: Hypergraph Seminar. Lecture Notes in Math. 411, pp. 111–126. Berlin: Springer 1974",
+    "Lovász, L.: On the ratio of optimal integral and fractional covers. Discrete Math.13, 383–390 (1975)",
+    "Lovász, L.: On minimax theorems of combinatorics (Doctoral thesis, in Hungarian). Mathematikai Lapok26, 209–264 (1975)",
+    "Lovász, L.: 2-matchings and 2-covers of hypergraphs. Acta Math. Hungar.26, 433–444 (1975)",
+    "Lovász, L.: On two minimax theorems in graph theory. J. Comb. Theory (B)21, 96–103 (1976)",
+    "Lovász, L.: Covers, packings and some heuristic algorithms. In: Proc. 5th British Comb. Conf., Congressus Numerantium 15, Utilitas Math., Winnipeg, 1976, pp. 417–429",
+    "Lovász, L.: Flats in matroids and geometric graphs. In: Combinatorial Surveys (Proc. 6th British Combin. Conf.) edited by P.J. Cameron, pp. 45–86. New York: Academic Press 1977",
+    "Lovász, L.: Certain duality principles in integer programming. Ann. Discrete Math.1, 363–374 (1977)",
+    "Lovász, L.: Some finite basis theorems in graph theory. In: Combinatorics (Proc. Fifth Hungarian Colloq., Keszthely 1976). Proc. Colloq. Math. Soc. J. Bolyai 18, pp. 717–729. Amsterdam: North-Holland 1978",
+    "Lovász, L.: Graph theory and integer programming. Discrete Optimization (Proc. Adv. Res. Inst. Discrete Optimization and Systems Appl., Banff, Alberta, 1977). Annals of Discrete Math.4, 141–158 (1979)",
+    "Lovász, L.: Topological and algebraic methods in graph theory. In: Graph Theory and Related Topics (Proc. of Tutte Conf., Waterloo, 1977), edited by J.A. Bondy and U.S.R. Murty, pp. 1–15. New York: Academic Press 1979",
+    "Lovász, L.: Combinatorial Problems and Exercises. Budapest: Akadémiai Kiadó, Budapest/Amsterdam: North-Holland 1979",
+    "Lovász, L.: On the Shannon capacity of a graph. IEEE Trans. Inform. Theory25, 1–7 (1979)",
+    "Lovász, L.: Plummer, M.D.: Matching Theory. Annals of Discrete Math.29, Amsterdam: North-Holland (1986)",
+    "Jia Xi Lu: On large sets of disjoint Steiner triple systems I, II and III. J. Comb. Theory (A)34, 140–146, 147–155, 156–182 (1983)",
+    "Marcus, M.: Finite Dimensional Multilinear Algebra. New York: Dekker 1975",
+    "McEliece, R.J., Posner, E.C.: Hide and seek, data storage, and entropy. Amer. Statist.42, 1706–1716 (1971)",
+    "McMullen, P.: The maximum numbers of faces of a convex polytope. Mathematika17, 179–184 (1970)",
+    "Meyer, J.-C.: Quelques problémes concernant les cliques des hypergraphesh-complets etq-partih-complets. In: Hypergraph Seminar (held in Columbus, Ohio, 1972), edited by C. Berge et al. Lecture Notes in Math. 411, pp. 127–139. New York-Berlin: Springer 1974",
+    "Meyer, J.-C.: 23rd unsolved problem. In: Hypergraph Seminar (held in Columbus, Ohio, 1972), edited by C. Berge et al. Lecture Notes in Math. 411, pp. 285–286. New York-Berlin: Springer 1974",
+    "Mills, W.H.: On the covering of pairs by quadruples, I. J. Comb. Theory (A)13, 55–78 (1972)",
+    "Mills, W.H.: On the covering of pairs by quadruples, II. J. Comb. Theory (A)15, 138–166 (1973)",
+    "Mills, W.H.: Covering designs I: covering by a small number of subsets. Ars Combinatoria8, 199–315 (1979)",
+    "Mills, W.H.: A covering of pairs by quintuples. Ars Combinatoria18, 21–31 (1984)",
+    "Mills W.H., Mullin, R.C.: Covering pairs by quintuples: the casev ≡ 3 (mod 4). (prepared)",
+    "Motzkin, T.S.: Comonotone curves and polyhedra, Abstr. 111. Bull. Amer. Math. Soc.63, 35 (1957)",
+    "Motzkin, T.S., Straus, E.G.: Maxima for graphs and a new proof of a theorem of Turán. Canad. J. Math.17, 533–540 (1965)",
+    "Mouyart, A.F., Sterboul, F.: Decomposition of the complete hypergraph into delta-systems, I. J. Comb. Theory (A)40, 290–304 (1985)",
+    "Mouyart, A.F., Sterboul, F.: Decomposition of the complete hypergraph into delta-systems, II. J. Comb. Theory (A)41, 139–149 (1986)",
+    "Mulder, H.M.: The number of edges in ak-Helly hypergraph (Proc. Colloq. Marseille-Luminy, 1981, edited by C. Berge et al.) Annals of Discrete Math.17, 497–501 (1983)",
+    "Nemhauser, G.L., Trotter, L.E., Jr.: Properties of vertex packing and independence system polyhedra. Math. Progr.6, 48–61 (1974)",
+    "Pach, J., Surányi, L.: On graphs of diameter 2. Ars Combinatoria11, 61–78 (1981)",
+    "Pach, J., Surányi, L.: Graphs of diameter 2 and linear programming. In: Algebraic Methods in Graph Theory, edited by L. Lovász et al. (Proc. Colloq. Math. Soc. J. Bolyai, 25, Szeged, Hungary 1978), pp. 599–629. Amsterdam: North-Holland 1981",
+    "Pelikán, J.: Properties of balanced incomplete block designs. In: Combinatorial Theory and its Appl, Colloq. Math. Soc. J. Bolyai 4 (Balatonfüred, Hungary 1969), pp. 869–889. Amsterdam: North-Holland 1970",
+    "Perles, M.A. (written by Zaks, J.): At most 2 d+1 neighborly simplices inE d. In: Proc. Colloq. on Convexity, Israel, March 1981, edited by M. Rosenfeld et al. Annals of Discrete Math.20, 253–254 (1984)",
+    "Petruska, Gy., Szemerédi, E.: On a combinatorial problem 1. Studia Sci. Math. Hungar.7, 363–374 (1972)",
+    "Pin, J.-E.: On two combinatorial problems arising from automata theory. In: Proc. Colloq. Marseille-Luminy, 1981, edited by C. Berge et al. Annals of Discrete Math.17, 535–548 (1983)",
+    "Pippenger, N., Spencer, J.: Asymptotic packing and edgecoloring of near regular hypergraphs (prepared)",
+    "Plummer, M.D.: On a family of line-critical graphs. Monatsh. Math.71, 40–48 (1967)",
+    "De Resmini, M.J.: On blocking sets in symmetric BIBD's withλ ≥ 2. J. Geometry18, 194–198 (1982)",
+    "De Resmini, M.J.: On 2-blocking sets in projective planes. In: Proc. 10th British Comb. Conf. Glasgow, 1985. Ars Combinatoria20B, 59–69 (1985)",
+    "De Resmini, M.J.: On 3-blocking sets in projective planes. In: Combinatorial Design Theory. Annals of Discrete Math.34 (1987)",
+    "Rödl, V.: On a packing and covering problem. Europ. J. Comb.6, 69–78 (1985)",
+    "Rosenfeld, M.: On a problem of C.E. Shannon in graph theory. Proc. Amer. Math. Soc.18, 315–319 (1967)",
+    "Roudneff, J.-P.: Private communication (1986)",
+    "Ryser, H.J.: An extension of a theorem of deBruijn and Erdös on combinatorial designs. J. Algebra10, 246–261 (1968)",
+    "Sane, S.S.: An extremal property of the 4-(23, 7, 1) design. In: Proc. 16th S.-E. Conf. Combin., Graph Th, and Comp. Boca Raton, Fla 1985. Congressus Numerantium49, 191–193 (1985)",
+    "Sauer, N.: The largest number of edges of a graph such that not more thang intersect at a point and not more thann are independent. In: Combinatorial Math. and Appl. (Proc. Conf. Oxford 1969), edited by D.J. Welsh, pp. 253–257. London: Academic Press 1971",
+    "Schönheim, J.: On coverings. Pacific J. Math.14, 1405–1411 (1964)",
+    "Schrijver, A., Seymour, P.D.: Solution of two fractional packing problems of Lovász. Discrete Math.26, 177–184 (1979)",
+    "Shiloach, Y., Vishkin, U., Zaks, S.: Golden ratios in a pairs covering problem. Discrete Math.41, 57–65 (1982)",
+    "Sperner, E.: Ein Satz über Untermengen einer endlichen Menge. Math. Z.27, 544–548 (1928)",
+    "Spencer, J.: Coloringn-sets red and blue. J. Comb. Theory (A)30, 112–113 (1981)",
+    "Spencer, J.: Asymptotically good coverings. Pacific J. Math.118, 575–586 (1985)",
+    "Stein, S.K.: Two combinatorial covering theorems. J. Comb. Theory (A)16, 391–397 (1974)",
+    "Surányi, L.: On line critical graphs. In: Infinite and Finite Sets, edited by A. Hajnal et al. (Proc. Colloq. Math. Soc. J. Bolyai 10, Keszthely, Hungary 1973), pp. 1411–1444. Amsterdam: North-Holland 1975",
+    "Surányi, L.: Largeα-critical graphs with small deficiency (On line-critical graphs II). Studia Sci. Math. Hungar.10, 397–412 (1975)",
+    "Szemerédi, E., Tuza, Zs.: Upper bound for transversals of tripartite hypergraphs. Period. Math. Hungar.13, 321–323 (1982)",
+    "Tarján, T.: Complexity of lattice-configurations. Studia Sci. Math. Hungar.10, 203–211 (1975)",
+    "Todorov, D.T.: Some coverings derived from finite planes. In: Finite and Infinite Sets (Proc. Colloq. Math. Soc. J. Bolyai 37, Eger, Hungary 1981) pp. 697–710. Amsterdam: North-Holland 1984",
+    "Todorov, D.T.: On the covering of pairs by 13 blocks. C.R. Acad. Bulgare Sci.38, 691–694 (1985)",
+    "Tutte, W.T.: The 1-factors of oriented graphs. Proc. Amer. Math. Soc.4, 922–931 (1953)",
+    "Tuza, Zs.: Some special cases of Ryser's conjecture (preprint 1978)",
+    "Tuza, Zs.: Ryser's conjecture on transversals ofr-partite hypergraphs. Ars Combin.16B, 201–209 (1983)",
+    "Tuza, Zs.: Helly-type hypergraphs and Sperner families. Europ. J. Comb.5, 185–187 (1984)",
+    "Tuza, Zs.: Critical hypergraphs and intersecting set-pair systems. J. Comb. Theory (B)39, 134–145 (1985)",
+    "Tuza, Zs.: Inequalities for two-set systems with prescribed intersections. Graphs and Combinatorics3, 75–80 (1987)",
+    "Vrto, I., Znám, Š.: Minimal graphs of diameter two and given maximal degree. Studia Sci. Math. Hungar.17 (1982), 283–290 (1985)",
+    "Wessel, W.: Über eine Klasse paarer Graphen, I.: Beweis einer Vermutung von Erdös, Hajnal, und Moon. Wiss. Z. Tech. Hochsch. Ilmenau12, 253–256 (1966)",
+    "Wettl, F.: On the nuclei of a pointset of a finite projective plane. Journal of Geometry30, 157–163 (1987)",
+    "Wilson, R.M.: An existence theory for pairwise balanced designs I–III. J. Comb. Theory (A)13, 220–273 (1972),18, 71–79 (1975)",
+    "Wilson, R.M.: Decomposition of complete graphs into subgraphs isomorphic to a given graph. In: Proc. 5th British Comb. Conf., Aberdeen, 1975. Congressus Numerantium XV, pp. 647–659. Winnipeg: Utilitas Math. 1976",
+    "Zaks, J.: Bounds of neighborly families of convex polytopes. Geometriae Dedicata8, 279–296 (1979)",
+    "Zaks, J.: Neighborly families of 2 d d-simplices inE d. Geometriae Dedicata11, 505–507 (1981)",
+    "Zaks, J.: No nine neighborly tetrahedra exists. In: Lecture on 1986 Summer Research Conf. on Discrete and Comput. Geometry, Santa Cruz, Calif., July 1986 Discrete Math. (to appear)",
+    "Zaks, J.: Neighborly families of congruent convex polytopes. Amer. Math. Monthly94, 151–155 (1987)",
+    "Znám, S.: Minimal graphs of diameter two. Studia Sci. Math. Hungar.19, 187–191 (1987)",
+    "Aharoni, R.: Matchings inn-partiten-graphs. Graphs and Combinatorics1, 303–304 (1985)",
+    "Bierbrauer, J.: On the weight distribution in binary codes generated by projective planes. Quart. J. Math. Oxford (2)33, 275–279 (1982)",
+    "Boros, E.: Blocking sets on Galois planes with small line intersection. Ars Combinatoria (to appear)",
+    "Chung, F.R.K., Gyárfás, A., Trotter, W.T., Jr., Tuza, Zs.: The maximum number of edges in 2K 2-free graphs of bounded degree. (manuscript)",
+    "Erdös, P., Rothschild, B., Szemerédi, E.: see in [95] or in [114]",
+    "Erdös, P., Silverman, R., Stein, A.: Intersection properties of families containing sets of nearly the same size. Ars Combinatoria15, 247–259 (1983)",
+    "Fernandez de la Vega, W.: Sur la cardinalite maximum des couplages d'hypergraphes aleatories uniformes. Discrete Math.40, 315–318 (1982)",
+    "Finkelstein, L., Kleitman, D., Leighton, T.: Applying the classification theorem for finite simple groups to minimize pin count in uniform permutation architectures. (manuscript)",
+    "Garey, M.R., Johnson, D.S.: Computers and intractability: a guide to the theory of NP-completness. San Francisco, CA: Freeman (1979)",
+    "Geréb, M.: private communication",
+    "Hochbaum, D.S.: On the fractional solution to the set covering problem. SIAM J. Alg. Disc. Math.4, 221–222 (1983)",
+    "Ivaniec, H., Pintz, J.: Primes in short intervals. Monatsh. Math.98, 115–143 (1984)",
+    "Kahn, J., Seymour, P.: private communication",
+    "Lamken, E.R., Mills, W.H., Mullin, R.C., Vanstone, S.A.: Covering of pairs by quintuples. J. Combinatorial Theory (A)44, 49–68 (1987)",
+    "Lamken, E.R., Mullin, R.C., Vanstone, S.A.: Some non-existence results on twisted planes related to minimum covers. Congr. Numerantium48, 265–275 (1985)",
+    "Razborov, A.A.: Lower bounds on the monotone complexity of some Boolean functions. (Russian) Dokl. Akad. Nauk. USSR281, 798–801 (1985)",
+    "Rogers, M.J., Stanton, R.G.: Packing and covering by triples. Ars Combinatoria13, 61–69 (1982)",
+    "Tazawa, S., Yamamoto, S.: Hyperclaw decomposition of complete hypergraphs. Annals of Discrete Math.6, 385–391 (1980)",
+    "Tuza, Zs.: Conjecture in “Finite and Infinite Sets” (Proc. Colloq. Math. Soc. J. Bolyai 37, Eger, Hungary, 1981) p. 888. Amsterdam: North-Holland (1984)",
+    "Tuza, Zs.: Intersection properties and extremal problems for set systems. In Irregularities of Partitions (Sós, V.T., ed.) (Proc. Colloq. Math. Soc. J. Bolyai, Sopron, Hungary, 1986) (to appear)",
+    "Tuza, Zs.: A conjecture on triangles of graphs. (manuscript)",
+    "Tuza, Zs.: On the order of vertex sets meeting all edges of a 3-partite hypergraph. Ars Combinatoria (to appear)",
+    "Tuza, Zs.: Maximum number of vertices inτ-critical hypergraphs. (manuscript)"
+   ]
+  },
+  "10.1002/9781118032497.ch15": {
+   "title": [
+    "Hypergraphs"
+   ],
+   "authors": [],
+   "year": 1994,
+   "container": [
+    "Graph Coloring Problems"
+   ],
+   "volume": null,
+   "page": "231-250",
+   "is_ref_by": 0,
+   "n_refs": 99,
+   "has_abstract": false,
+   "refs": [
+    "10.4153/CMB-1969-107-x",
+    "On property B(s)",
+    "10.1016/0012-365X(81)90213-2",
+    "Property B(s) and projective planes",
+    "10.1007/BF02579298",
+    "On property B(4) of families of sets",
+    "Abstract",
+    "10.1007/BF01788685",
+    null,
+    "10.1016/0012-365X(78)90191-7",
+    "10.1016/0097-3165(81)90001-7",
+    "10.1016/0097-3165(82)90042-5",
+    null,
+    null,
+    "BergeC.On two conjectures to generalize Vizing's theorem. In: M. Gionfriddo editor Le Matematiche volume XLV pages15–23 1990.",
+    null,
+    "Equipartite colorings in graphs and hypergraphs",
+    null,
+    "Zur Theorie der trigonometrische Reihen",
+    "PG(2, p s ), p > 2, has property B(p + 2)",
+    "10.2140/pjm.1974.53.73",
+    "Theorem on families of finite sets",
+    "10.4153/CMB-1969-040-1",
+    null,
+    "10.1016/0166-218X(82)90068-3",
+    "10.1137/0603023",
+    "Nonisomorphic Steiner quadruple systems",
+    "10.1016/0097-3165(91)90083-S",
+    "10.1016/0097-3165(91)90009-6",
+    "On a combinatorial problem",
+    "10.1007/BF01897152",
+    null,
+    "10.1007/BF02066676",
+    null,
+    "10.1016/0097-3165(81)90040-6",
+    "10.1090/S0002-9904-1956-10036-0",
+    "10.1016/0097-3165(73)90005-8",
+    "Intersection properties of families containing sets of nearly the same size",
+    "10.1016/0097-3165(89)90011-3",
+    "On constructing hypergraphs without property B",
+    null,
+    "10.1017/CBO9780511983917.015",
+    "GardnerM.Ticktacktoe. In:The Scientific American Book of Mathematical Puzzles and Diversions pages37–46. Simon and Schuster 1959. Republished asHexaflexagons and Other Mathematical Diversions(with a new afterword and a new bibliography) The University of Chicago Press 1988.",
+    "10.1016/0012-365X(93)90161-L",
+    "GionfriddoM. S.Milici andZ.Tuza.Blocking sets in SQS(2v). To appear inCombin. Probab. Comput.",
+    "10.1016/0012-365X(94)90086-8",
+    "10.1007/BF01700692",
+    "Ramsey's theorem for n‐parameter sets",
+    null,
+    null,
+    "10.1016/0097-3165(81)90050-9",
+    "10.1090/S0002-9904-1970-12601-5",
+    "Regularity and positional games",
+    null,
+    "10.4153/CJM-1960-013-3",
+    "On the maximum number of vertices in n‐uniform cliques",
+    "10.2307/2152722",
+    null,
+    "10.2307/2006985",
+    "On a problem in combinations",
+    "LoeblM.andJ.Nešetřil.Fast and slow growing. In: A.D. Keedwell editor Surveys in Combinatorics: Proc. 13th British Combinatorial Conference pages119–160. Cambridge University Press 1991.",
+    "LovászL.Problem 2. In: M. Fiedler editor Recent Advances in Graph Theory Proc. Symposium Prague June 1974 page541. Academia Praha 1975.",
+    "10.1016/0012-365X(92)90708-N",
+    "10.1007/978-1-4939-9063-4",
+    "On a property of families of sets",
+    "10.2307/2305982",
+    "10.1007/978-3-642-72905-8_16",
+    null,
+    "10.2307/2689613",
+    "10.1090/S0002-9904-1975-13795-5",
+    "10.2307/2689645",
+    "10.1016/0097-3165(79)90102-X",
+    "10.1016/0012-365X(91)90448-B",
+    "10.1007/BF02579160",
+    "Steiner triple systems with minimum independence number",
+    "10.1016/S0195-6698(80)80009-6",
+    "10.1007/978-3-642-46908-4_84",
+    null,
+    "Steiner triple systems and their chromatic number",
+    "On coloring manifolds",
+    "SarkariaK.S.A four color theorem for manifolds of dimension ≥ 3.Abstracts Amer. Math. Soc 1982.",
+    "Addendum to “On coloring manifolds”",
+    "10.1090/S0002-9947-1983-0690049-0",
+    "10.1016/0097-3165(87)90076-8",
+    "10.1112/jlms/s2-8.4.681",
+    "10.1093/qmath/25.1.303",
+    "10.1016/0095-8956(87)90061-X",
+    "10.1090/S0894-0347-1988-0929498-X",
+    "10.1016/0097-3165(81)90045-5",
+    "10.1016/0012-365X(83)90169-3",
+    null,
+    "10.1016/0097-3165(81)90031-5",
+    "10.1016/S0195-6698(85)80025-1",
+    "10.1016/0024-3795(86)90179-5",
+    "The even cycle problem for directed graphs",
+    null,
+    "10.1016/0095-8956(85)90043-7",
+    "TuzaZ.Inequalities for minimal covering sets in set systems of given rank. To appear inDiscrete Math.",
+    "Beweis einer Baudetschen Vermutung"
+   ]
+  },
+  "10.1006/ffta.1996.0176": {
+   "title": [
+    "Blocking Sets in Desarguesian Affine and Projective Planes"
+   ],
+   "authors": [
+    "Tamás Szőnyi"
+   ],
+   "year": 1997,
+   "container": [
+    "Finite Fields and Their Applications"
+   ],
+   "volume": "3",
+   "page": "187-202",
+   "is_ref_by": 62,
+   "n_refs": 26,
+   "has_abstract": false,
+   "refs": [
+    "On the size of double blocking sets in PG(2,q",
+    "On the size of a blocking set in PG(2,p",
+    "A. Blokhuis, Blocking sets in Desarguesian planes, Combinatorics: Paul Erdős is Eighty, 2, 133, 155, Bolyai Soc. Math. Stud.",
+    "On multiple nuclei and a conjecture of Lunelli and Sce",
+    "Blocking sets in Desarguesian projective planes",
+    "The number of directions determined by a functionf",
+    "Blocking sets of almost Rédei type",
+    "A. Blokhuis, L. Storme, T. Szőnyi, 1995, Multiple blocking sets and Baer-subplanes",
+    "The blocking number of an affine space",
+    "Blocking sets in translation planes",
+    "Baer subplanes and blocking sets",
+    "Blocking sets in finite projective planes",
+    "Polynomial multiplicities over finite fields and affine intersection sets",
+    "Arcs and blocking sets II",
+    "Blocking sets",
+    "Matchings and covers in hypergraphs",
+    null,
+    "Covering finite fields with cosets of subspaces",
+    "Remarks on a theorem of Rédei",
+    "On minimum blocking coalitions in small projective plane games",
+    null,
+    "Introduction to Galois geometries",
+    "kq",
+    "On the number of directions determined by a pointset of an affine Galois plane",
+    "Projective geometry over a finite field",
+    null
+   ]
+  },
+  "10.13140/rg.2.2.10886.73283": null
+ },
+ "openalex": {
+  "10.1023/A:1026517829321": {
+   "id": "W2130964243",
+   "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+   "year": 2001,
+   "authors": [
+    "Tibor Illés",
+    "David Pisinger"
+   ],
+   "cited_by_count": 2,
+   "abstract": null,
+   "citers": [
+    [
+     "On the spectrum of minimal blocking sets in PG$(2,q)$",
+     2003,
+     "https://doi.org/10.1007/s00022-003-1702-2"
+    ],
+    [
+     "Random constructions and density results",
+     2007,
+     "https://doi.org/10.1007/s10623-007-9149-3"
+    ]
+   ]
+  },
+  "10.1007/s00022-003-1702-2": {
+   "id": "W158588660",
+   "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+   "year": 2003,
+   "authors": [
+    "Tamás Szőnyi",
+    "András Gács",
+    "Zsuzsa Weiner"
+   ],
+   "cited_by_count": 37,
+   "abstract": null,
+   "citers": [
+    [
+     "Linear sets in finite projective spaces",
+     2009,
+     "https://doi.org/10.1016/j.disc.2009.04.007"
+    ],
+    [
+     "Large point-line matchings and small Nikodym sets",
+     2026,
+     "https://doi.org/10.48550/arxiv.2601.19879"
+    ],
+    [
+     "Constructing permutations of finite fields via linear translators",
+     2010,
+     "https://doi.org/10.1016/j.jcta.2010.08.005"
+    ],
+    [
+     "Random constructions and density results",
+     2007,
+     "https://doi.org/10.1007/s10623-007-9149-3"
+    ],
+    [
+     "On the code generated by the incidence matrix of points and hyperplanes in PG(n,q) and its dual",
+     2008,
+     "https://doi.org/10.1007/s10623-008-9203-9"
+    ],
+    [
+     "On q-analogues and stability theorems",
+     2011,
+     "https://doi.org/10.1007/s00022-011-0080-4"
+    ],
+    [
+     "The 2‐Blocking Number and the Upper Chromatic Number of PG(2,q)",
+     2013,
+     "https://doi.org/10.1002/jcd.21347"
+    ],
+    [
+     "On large minimal blocking sets in PG(2, q)",
+     2004,
+     "https://doi.org/10.1002/jcd.20017"
+    ],
+    [
+     "On multiple blocking sets in Galois planes",
+     2007,
+     "https://doi.org/10.1515/advgeom.2007.003"
+    ],
+    [
+     "A survey on semiovals",
+     2008,
+     "https://doi.org/10.55016/ojs/cdm.v3i1.61964"
+    ],
+    [
+     "Small point sets of PG(n,q) intersecting each k-space in 1 modulo points",
+     2005,
+     "https://doi.org/10.2140/iig.2005.1.171"
+    ],
+    [
+     "Maximal partial ovoids and maximal partial spreads in hermitian generalized quadrangles",
+     2007,
+     "https://doi.org/10.1002/jcd.20146"
+    ],
+    [
+     "Codes arising from incidence matrices of points and hyperplanes in PG(n,q)",
+     2018,
+     "https://doi.org/10.1016/j.jcta.2018.03.013"
+    ],
+    [
+     "Blocking and Double Blocking Sets in Finite Planes",
+     2016,
+     "https://doi.org/10.37236/5717"
+    ],
+    [
+     "On the smallest maximal partial ovoids and spreads of the generalized quadrangles W(q) and Q(4,q)",
+     2006,
+     "https://doi.org/10.1016/j.ejc.2006.11.001"
+    ],
+    [
+     "Blocking sets in PG(2, qn) from cones of PG(2n, q)",
+     2006,
+     "https://doi.org/10.1007/s10801-006-9102-y"
+    ],
+    [
+     "Double blocking sets of size 3q−1 in PG(2,q)",
+     2019,
+     "https://doi.org/10.1016/j.ejc.2019.01.004"
+    ],
+    [
+     "On the stability of small blocking sets",
+     2013,
+     "https://doi.org/10.1007/s10801-013-0487-0"
+    ],
+    [
+     "A stability theorem for lines in Galois planes of prime order",
+     2011,
+     "https://doi.org/10.1007/s10623-011-9495-z"
+    ],
+    [
+     "How to use Redei polynomials in higher dimensional spaces",
+     2006,
+     null
+    ],
+    [
+     "Note on disjoint blocking sets in Galois planes",
+     2005,
+     "https://doi.org/10.1002/jcd.20073"
+    ],
+    [
+     "Unique reducibility of multiple blocking sets",
+     2012,
+     "https://doi.org/10.1007/s00022-012-0138-y"
+    ],
+    [
+     "The Use of Blocking Sets in Galois Geometries and in Related Research Areas",
+     2011,
+     "https://doi.org/10.1007/978-1-4614-0709-6_15"
+    ],
+    [
+     "On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q)",
+     2007,
+     "https://doi.org/10.1007/s10623-007-9118-x"
+    ],
+    [
+     "Tangency sets in PG(3, q)",
+     2007,
+     "https://doi.org/10.1002/jcd.20174"
+    ],
+    [
+     "Minimal blocking sets in PG(2,q) arising from a generalized construction of Megyesi",
+     2008,
+     "https://doi.org/10.2140/iig.2008.6.211"
+    ],
+    [
+     "Search algorithms for substructures in generalized quadrangles",
+     2006,
+     null
+    ],
+    [
+     "Blocking sets in the complement of hyperplane arrangements in projective space",
+     2009,
+     "https://doi.org/10.1080/09720529.2009.10698221"
+    ],
+    [
+     "Power Sum Polynomials in a Discrete Tomography Perspective",
+     2021,
+     "https://doi.org/10.1007/978-3-030-76657-3_23"
+    ],
+    [
+     "Blocking Sets of Index Three",
+     2012,
+     "https://doi.org/10.48550/arxiv.1206.0317"
+    ],
+    [
+     "Threshold functions for incidence properties in finite vector spaces",
+     2023,
+     "https://doi.org/10.1016/j.ffa.2022.102149"
+    ],
+    [
+     "Large blocking sets in PG(2,q2)",
+     2023,
+     "https://doi.org/10.1016/j.ffa.2022.102152"
+    ],
+    [
+     "On the stability of Baer subplanes",
+     2021,
+     "https://doi.org/10.1016/j.ejc.2021.103314"
+    ],
+    [
+     "Introducció als polinomis de Rédei",
+     2006,
+     null
+    ],
+    [
+     "Perspective on complexity measures targeting read-once branching programs",
+     2024,
+     "https://doi.org/10.1016/j.ic.2024.105230"
+    ],
+    [
+     "Almost All Transverse-Free Plane Curves Are Trivially Transverse-Free",
+     2025,
+     "https://doi.org/10.48550/arxiv.2502.00549"
+    ]
+   ]
+  },
+  "10.1007/s10623-007-9149-3": {
+   "id": "W2074069969",
+   "title": "Random constructions and density results",
+   "year": 2007,
+   "authors": [
+    "András Gács",
+    "Tamás Szőnyi"
+   ],
+   "cited_by_count": 26,
+   "abstract": null,
+   "citers": [
+    [
+     "Short Minimal Codes and Covering Codes via Strong Blocking Sets in Projective Spaces",
+     2021,
+     "https://doi.org/10.1109/tit.2021.3123730"
+    ],
+    [
+     "On coupon colorings of graphs",
+     2015,
+     "https://doi.org/10.1016/j.dam.2015.04.026"
+    ],
+    [
+     "New upper bounds on the smallest size of a complete arc in a finite Desarguesian projective plane",
+     2013,
+     "https://doi.org/10.1007/s00022-013-0154-6"
+    ],
+    [
+     "Upper bounds on the smallest size of a complete arc in a finite Desarguesian projective plane based on computer search",
+     2015,
+     "https://doi.org/10.1007/s00022-015-0277-z"
+    ],
+    [
+     "Upper bounds on the smallest size of a complete arc in PG(2, q) under a certain probabilistic conjecture",
+     2014,
+     "https://doi.org/10.1134/s0032946014040036"
+    ],
+    [
+     "New types of estimates for the smallest size of complete arcs in a finite Desarguesian projective plane",
+     2014,
+     "https://doi.org/10.1007/s00022-014-0224-4"
+    ],
+    [
+     "On the spectrum of the sizes of semiovals in PG (2,q) , q odd",
+     2009,
+     "https://doi.org/10.1016/j.disc.2009.07.024"
+    ],
+    [
+     "Multiple coverings of the farthest-off points with small density from projective geometry",
+     2015,
+     "https://doi.org/10.3934/amc.2015.9.63"
+    ],
+    [
+     "Tables, bounds and graphics of sizes of complete arcs in the plane $\\mathrm{PG}(2,q)$ for all $q\\le321007$ and sporadic $q$ in $[323761\\ldots430007]$ obtained by an algorithm with fixed order of points (FOP)",
+     2014,
+     "https://doi.org/10.48550/arxiv.1404.0469"
+    ],
+    [
+     "New upper bounds on the smallest size of a saturating set in a projective plane",
+     2016,
+     "https://doi.org/10.1109/red.2016.7779320"
+    ],
+    [
+     "Tables, bounds and graphics of the smallest known sizes of complete arcs in the plane $\\mathrm{PG}(2,q)$ for all $q\\le160001$ and sporadic $q$ in the interval $[160801\\ldots 430007]$",
+     2013,
+     "https://doi.org/10.48550/arxiv.1312.2155"
+    ],
+    [
+     "On upper bounds on the smallest size of a saturating set in a projective plane",
+     2015,
+     "https://doi.org/10.48550/arxiv.1505.01426"
+    ],
+    [
+     "Tables of sizes of random complete arcs in the plane $PG(2,q)$",
+     2014,
+     "https://doi.org/10.48550/arxiv.1405.5862"
+    ],
+    [
+     "Partition dimension of projective planes",
+     2017,
+     "https://doi.org/10.1016/j.ejc.2017.05.002"
+    ],
+    [
+     "Maximal partial line spreads of non-singular quadrics",
+     2013,
+     "https://doi.org/10.1007/s10623-012-9788-x"
+    ],
+    [
+     "Tables of sizes of small complete arcs in the plane PG(2,q), q 360007",
+     2013,
+     null
+    ],
+    [
+     "On the spectrum of sizes of semiovals contained in the Hermitian curve",
+     2015,
+     "https://doi.org/10.1016/j.ejc.2015.10.005"
+    ],
+    [
+     "A new class of maximal partial spreads in PG(4,q)",
+     2010,
+     "https://doi.org/10.48550/arxiv.1011.5642"
+    ],
+    [
+     "Tables of sizes of small complete arcs in the plane PG(2,q), q 190027, obtained by an algorithm with fixed order of points (FOP)",
+     2014,
+     null
+    ],
+    [
+     "Upper bounds on the smallest size of a saturating set in projective planes and spaces of even dimension",
+     2017,
+     "https://doi.org/10.48550/arxiv.1702.07939"
+    ],
+    [
+     "On the metric dimension of incidence graph of Möbius planes",
+     2022,
+     "https://doi.org/10.48550/arxiv.2012.07629"
+    ],
+    [
+     "Graphs and finite geometries",
+     2020,
+     "https://doi.org/10.15476/elte.2019.110"
+    ],
+    [
+     "Blocking sets from a union of plane curves",
+     2026,
+     "https://doi.org/10.1007/s10623-026-01958-z"
+    ],
+    [
+     "Maximal Independent Sets in Set Systems",
+     2026,
+     "https://doi.org/10.48550/arxiv.2611.20167"
+    ],
+    [
+     "Véges geometria = Finite geometry",
+     2007,
+     null
+    ]
+   ]
+  },
+  "10.1007/BF01788662": {
+   "id": "W2046223482",
+   "title": "Legitimate colorings of projective planes",
+   "year": 1989,
+   "authors": [
+    "Noga Alon",
+    "Zoltán Füredi"
+   ],
+   "cited_by_count": 7,
+   "abstract": null,
+   "citers": [
+    [
+     "Two-coloring the points of a projective plane",
+     2026,
+     "https://doi.org/10.48550/arxiv.2610.41357"
+    ],
+    [
+     "Balanced intersection size distributions in finite geometries and vector spaces",
+     2026,
+     "https://doi.org/10.48550/arxiv.2605.23644"
+    ],
+    [
+     "An asymptotic version of the Burris--Schelp conjecture for regular graphs of fixed degree",
+     2026,
+     "https://doi.org/10.48550/arxiv.2611.40105"
+    ],
+    [
+     "Coin-Flipping Games Immune against Linear-Sized Coalitions",
+     1993,
+     "https://doi.org/10.1137/0222030"
+    ],
+    [
+     "Coin-flipping games immune against linear-sized coalitions",
+     2002,
+     "https://doi.org/10.1109/fscs.1990.89523"
+    ],
+    [
+     "Progressions in Sequences of Nearly Consecutive Integers",
+     1998,
+     "https://doi.org/10.1006/jcta.1998.2886"
+    ],
+    [
+     "Compressão de Entropia e Colorações Legítimas em Planos Projetivos",
+     2017,
+     "https://doi.org/10.13140/rg.2.2.10886.73283"
+    ]
+   ]
+  },
+  "10.1023/A:1005169032357": {
+   "id": "W63120575",
+   "title": "Blocking Sets of Type (1, k) in a Finite Projective Plane",
+   "year": 2000,
+   "authors": [
+    "Mauro Biliotti",
+    "Eliana Francot"
+   ],
+   "cited_by_count": 1,
+   "abstract": null,
+   "citers": [
+    [
+     "New constructions of strongly regular graphs",
+     2007,
+     "https://doi.org/10.25675/3.022716"
+    ]
+   ]
+  },
+  "10.1002/jcd.21527": {
+   "id": "W2296268700",
+   "title": "Dominating Sets in Projective Planes",
+   "year": 2016,
+   "authors": [
+    "Tamás Héger",
+    "Zoltán Lóránt Nagy"
+   ],
+   "cited_by_count": 4,
+   "abstract": "We describe small dominating sets of the incidence graphs of finite projective planes by establishing a stability result that shows that dominating sets are strongly related to blocking and covering sets. Our main result states that if a dominating set in a projective plane of order is smaller than (i.e., twice the size of a Baer subplane), then it contains either all but possibly one points of a line or all but possibly one lines through a point. Furthermore, we completely characterize dominating sets of size at most . In Desarguesian planes, we could rely on strong stability results on blocking sets to show that if a dominating set is sufficiently smaller than 3q, then it consists of the union of a blocking set and a covering set apart from a few points and lines.",
+   "citers": [
+    [
+     "Incidence‐free sets and edge domination in incidence graphs",
+     2023,
+     "https://doi.org/10.1002/jcd.21925"
+    ],
+    [
+     "Domination number of incidence graphs of block designs",
+     2019,
+     "https://doi.org/10.1016/j.amc.2019.124600"
+    ],
+    [
+     "Dominating sets in finite generalized quadrangles",
+     2020,
+     "https://doi.org/10.26493/1855-3974.2106.423"
+    ],
+    [
+     "New results on identifying codes in generalized quadrangles",
+     2026,
+     "https://doi.org/10.48550/arxiv.2612.06483"
+    ]
+   ]
+  },
+  "10.26493/2590-9770.1803.58a": {
+   "id": "W4408232951",
+   "title": "Nonuniform lines on finite projective planes",
+   "year": 2025,
+   "authors": [
+    "Ádám Markó"
+   ],
+   "cited_by_count": 2,
+   "abstract": "We consider the stability version of the following problem, originally posed by Erdős: colour the points of a projective plane of order q, q odd, with two colours. What is the minimum number of nonuniform lines, that is the lines on which the number of points of the two colours are not the same. It is easy to show that the number of nonuniform lines is at least q+1 and there is a trivial colouring with q+1 nonuniform lines. Our main result is that the number of nonuniform lines is at least 13/8 * q or we have the trivial colouring.",
+   "citers": [
+    [
+     "Two-coloring the points of a projective plane",
+     2026,
+     "https://doi.org/10.48550/arxiv.2610.41357"
+    ],
+    [
+     "On the Q-polynomial property of bipartite graphs with a uniform structure",
+     2025,
+     null
+    ]
+   ]
+  },
+  "10.1007/s00022-023-00702-5": {
+   "id": "W4389995691",
+   "title": "Classification of minimal blocking sets in PG(2,9)",
+   "year": 2023,
+   "authors": [
+    "Arne Botteldoorn",
+    "Kris Coolsaet",
+    "Veerle Fack"
+   ],
+   "cited_by_count": 5,
+   "abstract": "A full classification (up to equivalence) of all minimal blocking sets in PG(2, 9) was obtained by computer. The resulting numbers of minimal blocking sets are tabulated according to size of the set and order of the automorphism group. For the minimal blocking sets with the larger automorphism groups explicit (geometric) descriptions are given. Some of these results can also be generalised to Desarguesian projective planes of higher order. We also give a complete list of all blocking semiovals in PG(2, 9) (up to equivalence). Mathematics Subject Classification (2020). 51E21, 51-04.",
+   "citers": [
+    [
+     "Classification of Minimal Blocking Sets in PG(2,11) With a Nontrivial Automorphism Group",
+     2025,
+     "https://doi.org/10.1002/jcd.21995"
+    ],
+    [
+     "Critical Problem for a q-analogue of polymatroids",
+     2024,
+     "https://doi.org/10.1016/j.disc.2024.113924"
+    ],
+    [
+     "Generalizing blocking semiovals in finite projective planes",
+     2025,
+     "https://doi.org/10.1016/j.ffa.2025.102688"
+    ],
+    [
+     "Minimal Blocking Sets Arising from Joining Some of the Smallest Singer Orbits",
+     2026,
+     "https://doi.org/10.3390/math14071137"
+    ],
+    [
+     "A Griesmer Linear Code [225,3,210]₁₆ from a (48,2)-Blocking Set in PG(2,16)",
+     2026,
+     "https://doi.org/10.64943/ljacs.2026.010226"
+    ]
+   ]
+  },
+  "10.1002/jcd.21995": {
+   "id": "W4411831281",
+   "title": "Classification of Minimal Blocking Sets in PG(2,11) With a Nontrivial Automorphism Group",
+   "year": 2025,
+   "authors": [
+    "Arne Botteldoorn",
+    "Kris Coolsaet",
+    "Veerle Fack"
+   ],
+   "cited_by_count": 2,
+   "abstract": "We obtain, by computer, a full classification up to equivalence of all minimal blocking sets with a nontrivial automorphism group in the Desarguesian projective plane of order 11. We list the resulting numbers of sets according to their size and the order of their automorphism group. For the minimal blocking sets with the larger automorphism groups, explicit descriptions are given. We also give a list of all blocking semiovals among the results. In contrast to similar work on the planes of smaller order, only those blocking sets were generated that have an automorphism group of size , as the number of minimal blocking sets with a trivial group is estimated to be infeasibly large. New algorithms had to be devised to obtain these results because simply generating all sets and filtering out those with a nontrivial automorphism group was totally impractical.",
+   "citers": [
+    [
+     "Minimal Blocking Sets Arising from Joining Some of the Smallest Singer Orbits",
+     2026,
+     "https://doi.org/10.3390/math14071137"
+    ],
+    [
+     "The odd and even sets of $$\\textrm{PG}(2,8)$$, up to equivalence",
+     2026,
+     "https://doi.org/10.1007/s10623-026-01918-7"
+    ]
+   ]
+  },
+  "10.1007/BF01864160": {
+   "id": "W2005616548",
+   "title": "Matchings and covers in hypergraphs",
+   "year": 1988,
+   "authors": [
+    "Zoltán Füredi"
+   ],
+   "cited_by_count": 199,
+   "abstract": null,
+   "citers": null
+  },
+  "10.1002/9781118032497.ch15": {
+   "id": "W4237818372",
+   "title": "Hypergraphs",
+   "year": 1994,
+   "authors": [
+    "Tommy R. Jensen",
+    "Bjarne Toft"
+   ],
+   "cited_by_count": 0,
+   "abstract": "This chapter contains sections titled: Erdodblac;s' Property B Property B(s) Finite Projective Planes Steiner Triple Systems Steiner Quadruple Systems Minimum-Weight 3-Chromatic Hypergraphs Positional Games Tic-Tac-Toe Square Hypergraphs Size of 3-Chromatic Uniform Cliques Monochromatic Sum-Sets Arithmetic Progressions Unprovability The Direct Product of Hypergraphs Maximal Complete Subgraphs in Perfect Graphs Coloring Triangulable Manifolds Berge's Conjecture on Edge-Coloring",
+   "citers": []
+  },
+  "10.1006/ffta.1996.0176": {
+   "id": "W2154186200",
+   "title": "Blocking Sets in Desarguesian Affine and Projective Planes",
+   "year": 1997,
+   "authors": [
+    "Tamás Szőnyi"
+   ],
+   "cited_by_count": 104,
+   "abstract": null,
+   "citers": null
+  },
+  "10.13140/rg.2.2.10886.73283": {
+   "id": "W2766860801",
+   "title": "Compressão de Entropia e Colorações Legítimas em Planos Projetivos",
+   "year": 2017,
+   "authors": [
+    "Rodrigo Bissacot",
+    "Luís Doin"
+   ],
+   "cited_by_count": 3,
+   "abstract": "We prove that the entropy compression method systematized by L. Esperet and A. Parreau can be applied to any problem formulated in the variable version of the Lovasz Local Lemma. As an application, we prove the existence of legitimate colorings for projective planes with small orders, which extends results of N. Alon and Z. Fured. In fact, we allow different numbers of colors, proving that projective planes of any order can be legitimate colored with 42 colors.",
+   "citers": [
+    [
+     "A General Framework for Hypergraph Coloring",
+     2022,
+     "https://doi.org/10.1137/21m1421015"
+    ],
+    [
+     "Beyond the Lovász Local Lemma: Point to Set Correlations and Their Algorithmic Applications",
+     2019,
+     "https://doi.org/10.1109/focs.2019.00049"
+    ],
+    [
+     "Stochastic Local Search and the Lovasz Local Lemma",
+     2019,
+     null
+    ]
+   ]
+  }
+ },
+ "s2": {
+  "10.1023/A:1026517829321": {
+   "paperId": "cbd46eb21873be82a136093da1da2968643af8de",
+   "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+   "year": 2001,
+   "citationCount": 2,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1023/A:1026517829321?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1023/A:1026517829321, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "authors": [
+    {
+     "authorId": "1880710",
+     "name": "T. Illés"
+    },
+    {
+     "authorId": "2185743",
+     "name": "David Pisinger"
+    }
+   ],
+   "abstract": null,
+   "citers": [
+    [
+     "Random constructions and density results",
+     2008
+    ],
+    [
+     "On the spectrum of minimal blocking sets in PG$(2,q)$",
+     2003
+    ]
+   ]
+  },
+  "10.1007/s00022-003-1702-2": {
+   "paperId": "e179060d34dfd9c93060bcdb2c882c58fb77c76d",
+   "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+   "year": 2003,
+   "citationCount": 43,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S00022-003-1702-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S00022-003-1702-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "authors": [
+    {
+     "authorId": "2191971",
+     "name": "T. Szonyi"
+    },
+    {
+     "authorId": "2612044",
+     "name": "András Gács"
+    },
+    {
+     "authorId": "35139202",
+     "name": "Zsuzsa Weiner"
+    }
+   ],
+   "abstract": null,
+   "citers": [
+    [
+     "Large point-line matchings and small Nikodym sets",
+     2026
+    ],
+    [
+     "Almost All Transverse-Free Plane Curves Are Trivially Transverse-Free",
+     2025
+    ],
+    [
+     "Perspective on complexity measures targetting read-once branching programs",
+     2023
+    ],
+    [
+     "Large blocking sets in PG(2,q2)",
+     2023
+    ],
+    [
+     "Threshold functions for incidence properties in finite vector spaces",
+     2022
+    ],
+    [
+     "Power Sum Polynomials in a Discrete Tomography Perspective",
+     2021
+    ],
+    [
+     "Double blocking sets of size 3q-1 in PG(2, q)",
+     2018
+    ],
+    [
+     "Codes arising from incidence matrices of points and hyperplanes in PG(n, q)",
+     2016
+    ],
+    [
+     "Blocking and Double Blocking Sets in Finite Planes",
+     2016
+    ],
+    [
+     "On the stability of small blocking sets",
+     2014
+    ],
+    [
+     "The 2‐Blocking Number and the Upper Chromatic Number of PG(2,q)",
+     2013
+    ],
+    [
+     "Unique reducibility of multiple blocking sets",
+     2012
+    ],
+    [
+     "Unique reducibility of multiple blocking sets",
+     2012
+    ],
+    [
+     "Blocking Sets of Index Three",
+     2012
+    ],
+    [
+     "On q-analogues and stability theorems",
+     2011
+    ],
+    [
+     "A stability theorem for lines in Galois planes of prime order",
+     2011
+    ],
+    [
+     "Linear sets in finite projective spaces",
+     2010
+    ],
+    [
+     "Small point sets of PG(n, q3) intersecting each k-subspace in 1 mod q points",
+     2010
+    ],
+    [
+     "Constructing permutations of finite fields via linear translators",
+     2009
+    ],
+    [
+     "Tangency sets in PG(3, q)",
+     2008
+    ],
+    [
+     "On the code generated by the incidence matrix of points and hyperplanes in PG(n,q) and its dual",
+     2008
+    ],
+    [
+     "Random constructions and density results",
+     2008
+    ],
+    [
+     "Maximal partial ovoids and maximal partial spreads in hermitian generalized quadrangles",
+     2008
+    ],
+    [
+     "Blocking sets in the complement of hyperplane arrangements in projective space",
+     2008
+    ],
+    [
+     "A survey on semiovals",
+     2008
+    ],
+    [
+     "On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q)",
+     2007
+    ],
+    [
+     "On the smallest maximal partial ovoids and spreads of the generalized quadrangles W(q) and Q(4, q)",
+     2007
+    ],
+    [
+     "On multiple blocking sets in Galois planes",
+     2007
+    ],
+    [
+     "Blocking sets in PG(2, qn) from cones of PG(2n, q)",
+     2006
+    ],
+    [
+     "Note on disjoint blocking sets in Galois planes",
+     2006
+    ],
+    [
+     "On large minimal blocking sets in PG(2,q)",
+     2005
+    ],
+    [
+     "On the stability of Baer subplanes",
+     2021
+    ],
+    [
+     "Fe b 20 19 Double blocking sets of size 3 q − 1 in PG ( 2 , q )",
+     2019
+    ],
+    [
+     "BLOCKING SETS IN FINITE PROJECTIVE SPACES by Nóra Viola Maloschikné Harrach",
+     2013
+    ],
+    [
+     "The Use of Blocking Sets in Galois Geometries and in Related Research Areas",
+     2012
+    ],
+    [
+     "Innovations in Incidence Geometry",
+     2009
+    ],
+    [
+     "Minimal blocking sets in PG(2,q) arising from ageneralized construction of Megyesi",
+     2008
+    ],
+    [
+     "KONSTRUKCIÓS MÓDSZEREK A VÉGES PROJEKTÍV GEOMETRIÁBAN Doktori disszertáció",
+     2008
+    ],
+    [
+     "Csaba Mengyán Constructional Methods in Finite Projective Geometry Phd Thesis",
+     2008
+    ],
+    [
+     "How to use Redei polynomials in higher dimensional spaces",
+     2006
+    ],
+    [
+     "Introducció als polinomis de Rédei",
+     2006
+    ],
+    [
+     "Search algorithms for substructures in generalized quadrangles",
+     2006
+    ],
+    [
+     "Innovations in Incidence Geometry",
+     null
+    ]
+   ]
+  },
+  "10.1007/s10623-007-9149-3": {
+   "paperId": "4ea942643e4c0483ff1305828497f6ed92777bd4",
+   "title": "Random constructions and density results",
+   "year": 2008,
+   "citationCount": 27,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10623-007-9149-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10623-007-9149-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "authors": [
+    {
+     "authorId": "2612044",
+     "name": "András Gács"
+    },
+    {
+     "authorId": "2191971",
+     "name": "T. Szonyi"
+    }
+   ],
+   "abstract": null,
+   "citers": [
+    [
+     "Blocking sets from a union of plane curves",
+     2025
+    ],
+    [
+     "Short Minimal Codes and Covering Codes via Strong Blocking Sets in Projective Spaces",
+     2021
+    ],
+    [
+     "On the metric dimension of incidence graphs of Möbius planes",
+     2020
+    ],
+    [
+     "Upper bounds on the smallest size of a saturating set in projective planes and spaces of even dimension",
+     2017
+    ],
+    [
+     "Partition dimension of projective planes",
+     2016
+    ],
+    [
+     "Upper bounds on the smallest size of a complete arc in a finite Desarguesian projective plane based on computer search",
+     2015
+    ],
+    [
+     "On the spectrum of sizes of semiovals contained in the Hermitian curve",
+     2015
+    ],
+    [
+     "On upper bounds on the smallest size of a saturating set in a projective plane",
+     2015
+    ],
+    [
+     "On upper bounds on the smallest size of a saturating set in a projective plane",
+     2015
+    ],
+    [
+     "New types of estimates for the smallest size of complete arcs in a finite Desarguesian projective plane",
+     2015
+    ],
+    [
+     "Multiple coverings of the farthest-off points with small density from projective geometry",
+     2015
+    ],
+    [
+     "Upper bounds on the smallest size of a complete arc in PG(2, q) under a certain probabilistic conjecture",
+     2014
+    ],
+    [
+     "Maximal partial line spreads of non-singular quadrics",
+     2014
+    ],
+    [
+     "Tables of sizes of random complete arcs in the plane PG(2,q)",
+     2014
+    ],
+    [
+     "New types of estimates for the smallest size of complete arcs in a finite Desarguesian projective plane",
+     2014
+    ],
+    [
+     "On coupon colorings of graphs",
+     2014
+    ],
+    [
+     "Tables of sizes of small complete arcs in the plane PG(2,q), q 190027, obtained by an algorithm with fixed order of points (FOP)",
+     2014
+    ],
+    [
+     "Tables, bounds and graphics of sizes of complete arcs in the plane $\\mathrm{PG}(2,q)$ for all $q\\le321007$ and sporadic $q$ in $[323761\\ldots430007]$ obtained by an algorithm with fixed order of points (FOP)",
+     2014
+    ],
+    [
+     "Tables of sizes of small complete arcs in the plane PG(2,q), q 360007",
+     2013
+    ],
+    [
+     "New upper bounds on the smallest size of a complete arc in a finite Desarguesian projective plane",
+     2013
+    ],
+    [
+     "Maximal partial line spreads of non-singular quadrics",
+     2013
+    ],
+    [
+     "A new class of maximal partial spreads in PG(4,q)",
+     2010
+    ],
+    [
+     "On the spectrum of the sizes of semiovals in PG(2, q), q odd",
+     2010
+    ],
+    [
+     "Graphs and finite geometries",
+     2019
+    ],
+    [
+     "A Collection of MTA – ELTE GAC manuscripts",
+     2017
+    ],
+    [
+     "KONSTRUKCIÓS MÓDSZEREK A VÉGES PROJEKTÍV GEOMETRIÁBAN Doktori disszertáció",
+     2008
+    ],
+    [
+     "Csaba Mengyán Constructional Methods in Finite Projective Geometry Phd Thesis",
+     2008
+    ]
+   ]
+  }
+ },
+ "zenodo": {
+  "10.5281/zenodo.24803087": {
+   "id": "W7242439482",
+   "title": "Block-Design Erdős Problem #664 Has Deletion-Robust Bounds for Spread Translation Planes: The Block-Design Variant of Erdős Problem #664: Bounded Blocking After Deletions in Translation Planes",
+   "year": 2026,
+   "authors": [
+    "Yi Yu"
+   ],
+   "cited_by_count": 0,
+   "abstract": "In a translation plane from a d-dimensional spread over 𝔽(p^h), of order q=p^(hd), deleting ≤q^(2−ε) points leaves a surviving set meeting each residual line 1 to K(p,d,ε,δ,η) times if the line at infinity retains a point, every other line retains ≥ηq^(1−ε+δ) points, 0<δ≤ε<1, and 0<η≤1. The block-design variant of Erd\\H{o}s Problem \\#664 asks for blocking sets with a uniform upper bound on their intersection with each block. We prove a deletion-robust bound for translation planes arising from arbitrary spreads of \\(d\\)-dimensional subspaces over \\(\\mathbb F_{p^h}\\). In a plane of order \\(q=p^{hd}\\), one may delete up to \\(q^{2-\\varepsilon}\\) points, provided the line at infinity retains a point and each other line retains at least \\(\\eta q^{1-\\varepsilon+\\delta}\\) points, where \\(0<\\delta\\le\\varepsilon<1\\) and \\(0<\\eta\\le1\\). There is then a set of surviving points meeting every residual line between \\(1\\) and \\(K(p,d,\\varepsilon,\\delta,\\eta)\\) times. The bound is independent of \\(h\\), the spread, and the deletion pattern. The full block-design problem remains open, as does the universal constant bound for unrestricted projective planes. Status (author's statement): written proof, not formalized, no human peer review. [production notes omitted]",
+   "citers": []
+  },
+  "10.5281/zenodo.24803080": {
+   "id": "W7242442280",
+   "title": "Erdős Problem 664 Has a Uniform Bound for Certain Punctured Translation Plane Completions: The Block-Design Variant of Erdős Problem 664: Bounded Intersections in Punctured Translation Planes",
+   "year": 2026,
+   "authors": [
+    "Yi Yu"
+   ],
+   "cited_by_count": 0,
+   "abstract": "For projective completions of affine translation planes of order q=sʳᵈ with kernel containing GF(sʳ) and spread dimension d over it, deleting ≤q^(2−ε) points while retaining ≥ηq^(1−γ) per line leaves a subset meeting every residual line between 1 and K times, where K=K(s,d,ε,γ,η), 0≤γ<ε<1, and 0<η≤1. The block-design variant of Erd\\H{o}s Problem 664 asks whether a design on \\(n\\) points, with exactly one block through each pair and all block sizes greater than \\(c\\sqrt n\\), has a set meeting every block between \\(1\\) and \\(K(c)\\) times. We prove a bound for projective completions of affine translation planes of order \\(q=s^{rd}\\) whose kernel contains \\(\\mathbb F_{s^r}\\), with spread dimension \\(d\\) over that field. After deleting at most \\(q^{2-\\varepsilon}\\) points, provided each line retains at least \\(\\eta q^{1-\\gamma}\\) points, there is a set of surviving points meeting each residual line between \\(1\\) and \\(K\\) times. Here \\(0\\le\\gamma<\\varepsilon<1\\), \\(0<\\eta\\le1\\), and \\(K\\) depends only on \\(s,d,\\varepsilon,\\gamma,\\eta\\), not on \\(r\\) or on the plane. The full block-design problem remains open. Status (author's statement): written proof, not formalized, no human peer review. [production notes omitted]",
+   "citers": []
+  },
+  "10.5281/zenodo.24732985": {
+   "id": "W7241970510",
+   "title": "Erdős Problem 664's Block-Design Conclusion Holds for Certain Punctured Projective André Planes: Erdős Problem 664, Block-Design Variant: Bounded Intersections in Punctured André Planes",
+   "year": 2026,
+   "authors": [
+    "Yi Yu"
+   ],
+   "cited_by_count": 0,
+   "abstract": "If deleting at most q^(2−ε) points from a projective André plane of order q=s^(rd) with arbitrary norm-dependent twisting leaves at least ηq points on every line, a subset of the remaining points meets each line at least once and at most C(s,d,ε,η) times. The block-design variant of Erd\\H{o}s Problem 664 asks whether, for each fixed \\(c>0\\), every \\(n\\)-point design in which each pair lies in exactly one block and every block has size greater than \\(c\\sqrt n\\) admits a set meeting every block at least once and at most a constant number of times depending only on \\(c\\). We prove the conclusion for the projective Andr\\'e planes specified below, of order \\(q=s^{rd}\\) with arbitrary norm-dependent twisting, after deletion of at most \\(q^{2-\\varepsilon}\\) points provided each line retains at least \\(\\eta q\\) points. The bound is uniform in \\(r\\), the twist, and the deletion set, but depends on \\(s,d,\\varepsilon,\\eta\\). The full problem remains open. Status (author's statement): written proof, not formalized, no human peer review. [production notes omitted]",
+   "citers": []
+  },
+  "10.5281/zenodo.24762576": {
+   "id": "W7242289619",
+   "title": "Partial Results on Erdős Problems, Part V: 99 Special Cases and Bounds (Problems 1056–1209)",
+   "year": 2026,
+   "authors": [
+    "Yi Yu"
+   ],
+   "cited_by_count": 0,
+   "abstract": "[abstract shortened in this file] Collects partial results from 99 short notes on 31 entries (problems 1056-1209) of the Erdos problems collection; unrefereed; the full problems remain open.",
+   "citers": []
+  },
+  "10.5281/zenodo.24887307": {
+   "id": "W7246837058",
+   "title": "The largest 9-arc in the projective plane of order eleven",
+   "year": 2026,
+   "authors": [
+    "Shuo Zhang"
+   ],
+   "cited_by_count": 0,
+   "abstract": "We prove that every triple blocking set in PG(2,11) has at least 44 points. Equivalently, the largest set of points in PG(2,11) with at most nine points on each line has size 89, that is, m9(2,11) = 89; Ball's table of bounds had left the value open between 89 and 90. A local polynomial attached to a pencil of lines has three vanishing coefficients. These identities, combined with counts of affine point pairs in each direction, rule out a 43-point triple blocking set. An explicit 44-point example attains the bound (the 89-point lower bound for arcs is due to Hill and Mason). It follows that there is no linear [90,3,81]11 code. Verification scope: the proof is a written proof; there is no Lean formalization. Supplementary Python scripts check the explicit construction and the finite arithmetic used in the case analysis. Ibrahim and Kasm (2019) state that 4q is optimal for all q ≥ 5, but we found no argument there excluding a 43-point triple blocking set in order 11; a prepublication search found no earlier public proof of this exclusion. The upload contains the paper (PDF and LaTeX source) and an archive of the source repository.",
+   "citers": []
+  },
+  "10.5281/zenodo.24931440": {
+   "id": "W7247659048",
+   "title": "Partitioning planes of odd order into ⌊q/2⌋ blocking sets",
+   "year": 2026,
+   "authors": [
+    "XunDi Bai"
+   ],
+   "cited_by_count": 1,
+   "abstract": "By a theorem of Jamison and Brouwer–Schrijver, a blocking set of the affine plane AG(2,q) has at least 2q−1 points, so AG(2,q) is the union of at most ⌊q/2⌋ pairwise disjoint blocking sets. We show that this bound is attained for every odd prime power q. The construction uses a conic C, a point O of C and an internal point P: the secants through P pair up the points of C, and each pair {A,B} yields one part, made of A, B, the internal points of the lines OA and OB, and points of the secant AB; every part has exactly 2q−1 points before the remaining (3q−1)/2 points are distributed. As a consequence, PG(2,q) can be partitioned into ⌊q/2⌋ blocking sets for every odd q, which proves Kriesell's conjecture for all odd orders. Together with the known results for square orders, the conjecture is now open only for q = 22h+1 ≥ 128, and its affine version only for q = 22h+1 ≥ 32. Both partition theorems have been verified formally in Lean 4 with Mathlib. Files: kriesell_odd_q.pdf is the paper. kriesell_odd_q_code.zip: programs that build and check the partitions, explicit colourings for q = 29, …, 61, the Lean 4 formalisation, and the LaTeX source (see README.md). kriesell_odd_q_SHA256SUMS.txt: checksums.",
+   "citers": [
+    [
+     "Covering arrays from line-polychromatic colourings of affine planes",
+     2026,
+     "https://doi.org/10.5281/zenodo.23787050"
+    ]
+   ]
+  },
+  "10.5281/zenodo.24917172": {
+   "id": "W7247790949",
+   "title": "Partitioning the affine plane of square order into ⌊q/2⌋ blocking sets",
+   "year": 2026,
+   "authors": [
+    "XunDi Bai"
+   ],
+   "cited_by_count": 1,
+   "abstract": "A blocking set of the affine plane AG(2,q) is a set of points meeting every line. By the theorem of Jamison and Brouwer–Schrijver such a set has at least 2q−1 points, so AG(2,q) is the union of at most ⌊q/2⌋ pairwise disjoint blocking sets. We prove that this bound is attained for every square q. Each blocking set consists of the affine part of a Baer subplane tangent to the line at infinity together with one point on each of its affine tangent lines through the point of tangency; the added points are chosen by a matching, whose existence we derive from the expander mixing lemma for the point–line incidence graph of PG(2,q) and the Sidon property of a Singer difference set. For q ≥ 64 the proof is computer-free. We also give explicit partitions for all q ≤ 27, including q = 23, by short certificates. Since an affine partition extends to a projective one, Kriesell's conjecture that PG(2,q) can be partitioned into ⌊q/2⌋ blocking sets holds for every q ≤ 27. Adding projective partitions for q = 29, 31, 32, 37, obtained from subgroups of a Singer cycle, we find that it holds for every q ≤ 37; it was previously known for q ≤ 8 and for square q. The smallest open orders for the affine problem are 29, 31 and 32. Files: blocking_partition.pdf is the paper. supplement.zip holds the data and the checking programs: the partitions of AG(2,q) for q = 4, 5, 7, 8, 9, 11, 13, 16, 17, 19, 23, 25, 27, 49 with the certificates of Table 1; the construction of Section 3 for the 17 squares 9 ≤ q ≤ 1024; the partitions of PG(2,q) of Section 6 (q = 11, 13, 19, 29, 31, 32, 37); three independent checkers for AG(2,q), two for PG(2,q), the numerical check for Theorem 4.3, and the LaTeX source (see its README.md). SHA256SUMS.txt lists the checksums.",
+   "citers": [
+    [
+     "Covering arrays from line-polychromatic colourings of affine planes",
+     2026,
+     "https://doi.org/10.5281/zenodo.23787050"
+    ]
+   ]
+  }
+ }
+}

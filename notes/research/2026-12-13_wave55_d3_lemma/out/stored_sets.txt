@@ -1,0 +1,10 @@
+# name q path (relative to the scripts/ directory)
+PG2_5_cap4_9pts 5 ../../../../drafts/barriers_note/witnesses/PG2_5_cap4_9pts.txt
+q7_cap4 7 ../../../../results/q7_cap4.txt
+q7_k6_s20 7 ../../../../results/test_sets/q7_cap4_k6_s20.txt
+q7_k5_s16 7 ../../../../results/test_sets/q7_cap4_k5_s16.txt
+q7_k5_s17 7 ../../../../results/test_sets/q7_cap4_k5_s17.txt
+q7_k6_s19 7 ../../../../results/test_sets/q7_cap4_k6_s19.txt
+S_A(9) 9 S_A
+q11_Klein 11 ../../../../results/q11_cap4.txt
+S_A(27) 27 S_A

@@ -1,0 +1,26 @@
+# hc_singer RESULT lines (abridged), seed 1 unless stated.  kf = forced tangents at point 0.
+# --- lane q = 13^2 = 169, C = 9 = p - 4 (and C = 8), prime controls 167, 173 (10 s each) ---
+q=167 K=8 kf=0/17/34/51/85: best_uncovered 87/85/89/100/190 (no (1..8)-set found, any kf)
+q=169 K=8 kf=0/17/34/51/85: best_uncovered 99/99/94/108/188
+q=173 K=8 kf=0/17/34/51/85: best_uncovered 113/119/120/129/186
+q=167 K=9 kf=0  FOUND size=724 tangents=2061 kmax=10 (0.060q)
+q=167 K=9 kf=17 FOUND size=723 k0=20 (0.120q);  kf=34 FOUND 718 k0=34 (0.204q);  kf=51 FOUND 709 k0=52 (0.311q);  kf=85 FOUND 664 k0=85 (0.509q)
+q=169 K=9 kf=0  FOUND size=730 tangents=2140 kmax=9 (0.053q)
+q=169 K=9 kf=17 FOUND size=724 k0=17 (0.101q);  kf=34 FOUND 726 k0=34 (0.201q);  kf=51 FOUND 724 k0=51 (0.302q);  kf=85 FOUND 676 k0=85 (0.503q)
+q=173 K=9 kf=0  FOUND size=744 tangents=2264 kmax=9 (0.052q)
+q=173 K=9 kf=17 FOUND size=749 k0=19 (0.110q);  kf=34 FOUND 734 k0=35 (0.202q);  kf=51 FOUND 735 k0=51 (0.295q);  kf=85 FOUND 706 k0=85 (0.491q)
+q=169 K=9 kf=85 seeds 2,3,4: FOUND sizes 676, 675, 678, k0 = 85
+q=169/167/173 K=9 kf=119: best_uncovered 1151/1269/948 ; kf=135: 3988/4324/3380 (see kf_limit.txt; column bound, memo F5)
+# --- q = 11^2 = 121, C = 8 (p > C, but C = p-3: one above the lane), controls 113, 127 ---
+q=113 K=8 kf=0 FOUND size=440 kmax=9 (0.080q); kf=12 FOUND k0=14; kf=24 FOUND k0=26; kf=36 FOUND k0=36 (0.319q); kf=61 best_uncovered=31
+q=121 K=8 kf=0 FOUND size=468 kmax=10 (0.083q); kf=12 FOUND k0=13; kf=24 FOUND k0=26; kf=36 FOUND k0=36 (0.298q); kf=61 best_uncovered=18 (seeds 2-4: 15,14,15)
+q=127 K=8 kf=0 FOUND size=488 kmax=10 (0.079q); kf=12 FOUND k0=15; kf=24 FOUND k0=25; kf=36 FOUND k0=36 (0.283q); kf=61 best_uncovered=12
+q=121 K=7: best_uncovered 175 (15 s); q=127 K=7: 228; q=121 K=4,5,6: 3869, 1963, 804 (unconstrained LS frontier at q ~ 120 is C = 8)
+# --- forced essential Fermat-cubic points (cubic_prep.py + hc, 20 s): m points of x^3+y^3+z^3 each with a forced tangent ---
+q=169 K=9: m=17 (0.101q), 51 (0.302q), 85 (0.503q), 119 (0.704q; prep saturates at 120): all FOUND, all m essential
+q=167 K=9: m=17, 51, 84, 117 (0.701q): all FOUND ;  q=173 K=9: m=18, 52, 87: all FOUND
+q=121 K=8: m=13, 37, 61 (0.504q): all FOUND ;  q=113 K=8: 12, 34, 57 ;  q=127 K=8: 13, 39, 64: all FOUND
+# --- p^3 (see run1331.txt, run343.txt) ---
+q=1331 K=12/11/10/7 (60 s): best_uncovered 1348/7103/20620/197937 ; ls_light K=13 (60 s): 1145 (greedy) -> no (1..13)-set
+q=2197 K=9 (60 s): best_uncovered 212955 (of 4829007 lines)
+q=343 K=9: 507 uncovered ; K=10 FOUND (kmax 0.029q) ; K=10 kf=35 FOUND k0=37 (0.108q) ; kf=103 FOUND k0=104 (0.303q) ; kf=172: 27 uncovered ; K=11 kf=35 FOUND

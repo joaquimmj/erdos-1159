@@ -1,0 +1,13 @@
+twograph	q=9	s=18	sum_l3=102.6	fourier=102.6	PoissonNK=180.0	B3=1041	overshoot=10.1	q/K^1.5=3.2	gram_qI+J=True
+random	q=9	s=22	sum_l3=101.3	fourier=101.3	PoissonNK=220.0	B3=1321	overshoot=13.0	q/K^1.5=2.4	gram_qI+J=True
+twograph	q=27	s=54	sum_l3=1256.7	fourier=1256.7	PoissonNK=1512.0	B3=3.453e+04	overshoot=27.5	q/K^1.5=9.6	gram_qI+J=True
+random	q=27	s=68	sum_l3=1261.7	fourier=1261.7	PoissonNK=1904.0	B3=4.726e+04	overshoot=37.5	q/K^1.5=6.8	gram_qI+J=True
+random	q=13	s=32	sum_l3=288.1	fourier=288.1	PoissonNK=448.0	B3=4580	overshoot=15.9	q/K^1.5=3.4	gram_qI+J=True
+witness	q=31	s=75	sum_l3=2189.7	fourier=2189.7	PoissonNK=2400.0	B3=7.058e+04	overshoot=32.2	q/K^1.5=8.3	gram_qI+J=True
+random	q=31	s=78	sum_l3=1562.5	fourier=1562.5	PoissonNK=2496.0	B3=7.094e+04	overshoot=45.4	q/K^1.5=7.8	gram_qI+J=True
+witness	q=59	s=208	sum_l3=7089.1	fourier=7089.1	PoissonNK=12480.0	B3=8.477e+05	overshoot=119.6	q/K^1.5=8.9	gram_qI+J=True
+random	q=59	s=148	sum_l3=7554.9	fourier=7554.9	PoissonNK=8880.0	B3=5.289e+05	overshoot=70.0	q/K^1.5=14.9	gram_qI+J=True
+witness	q=71	s=249	sum_l3=10733.4	fourier=10733.4	PoissonNK=17928.0	B3=1.529e+06	overshoot=142.5	q/K^1.5=10.8	gram_qI+J=True
+random	q=71	s=178	sum_l3=10982.6	fourier=10982.6	PoissonNK=12816.0	B3=9.411e+05	overshoot=85.7	q/K^1.5=17.9	gram_qI+J=True
+witness	q=101	s=327	sum_l3=36168.7	fourier=36168.7	PoissonNK=33354.0	B3=3.959e+06	overshoot=109.5	q/K^1.5=17.3	gram_qI+J=True
+random	q=101	s=252	sum_l3=23728.4	fourier=23728.4	PoissonNK=25704.0	B3=2.71e+06	overshoot=114.2	q/K^1.5=25.6	gram_qI+J=True

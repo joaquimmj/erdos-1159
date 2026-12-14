@@ -1,0 +1,60 @@
+p=7 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=7 d=3 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a1=
+p=7 d=4 #f=7 max_bij=2 #(bij>=2)=1 hist: 0:6 2:1 example a2..a2=0 
+p=7 d=5 #f=49 max_bij=1 #(bij>=2)=0 hist: 0:34 1:15 example a2..a3=0 0 
+p=7 d=6 #f=343 max_bij=0 #(bij>=2)=0 hist: 0:343 example a2..a4=0 0 0 
+p=11 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=11 d=3 #f=1 max_bij=1 #(bij>=2)=0 hist: 1:1 example a2..a1=
+p=11 d=4 #f=11 max_bij=0 #(bij>=2)=0 hist: 0:11 example a2..a2=0 
+p=11 d=5 #f=121 max_bij=0 #(bij>=2)=0 hist: 0:121 example a2..a3=0 0 
+p=11 d=6 #f=1331 max_bij=4 #(bij>=2)=1 hist: 0:1310 1:20 4:1 example a2..a4=0 0 0 
+p=13 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=13 d=3 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a1=
+p=13 d=4 #f=13 max_bij=0 #(bij>=2)=0 hist: 0:13 example a2..a2=0 
+p=13 d=5 #f=169 max_bij=2 #(bij>=2)=6 hist: 0:156 1:7 2:6 example a2..a3=0 2 
+p=13 d=6 #f=2197 max_bij=0 #(bij>=2)=0 hist: 0:2197 example a2..a4=0 0 0 
+p=17 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=17 d=3 #f=1 max_bij=1 #(bij>=2)=0 hist: 1:1 example a2..a1=
+p=17 d=4 #f=17 max_bij=0 #(bij>=2)=0 hist: 0:17 example a2..a2=0 
+p=17 d=5 #f=289 max_bij=1 #(bij>=2)=0 hist: 0:272 1:17 example a2..a3=0 0 
+p=17 d=6 #f=4913 max_bij=0 #(bij>=2)=0 hist: 0:4913 example a2..a4=0 0 0 
+p=19 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=19 d=3 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a1=
+p=19 d=4 #f=19 max_bij=0 #(bij>=2)=0 hist: 0:19 example a2..a2=0 
+p=19 d=5 #f=361 max_bij=1 #(bij>=2)=0 hist: 0:360 1:1 example a2..a3=0 0 
+p=19 d=6 #f=6859 max_bij=0 #(bij>=2)=0 hist: 0:6859 example a2..a4=0 0 0 
+p=23 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=23 d=3 #f=1 max_bij=1 #(bij>=2)=0 hist: 1:1 example a2..a1=
+p=23 d=4 #f=23 max_bij=0 #(bij>=2)=0 hist: 0:23 example a2..a2=0 
+p=23 d=5 #f=529 max_bij=1 #(bij>=2)=0 hist: 0:506 1:23 example a2..a3=0 0 
+p=23 d=6 #f=12167 max_bij=0 #(bij>=2)=0 hist: 0:12167 example a2..a4=0 0 0 
+p=29 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=29 d=3 #f=1 max_bij=1 #(bij>=2)=0 hist: 1:1 example a2..a1=
+p=29 d=4 #f=29 max_bij=0 #(bij>=2)=0 hist: 0:29 example a2..a2=0 
+p=29 d=5 #f=841 max_bij=1 #(bij>=2)=0 hist: 0:840 1:1 example a2..a3=0 0 
+p=29 d=6 #f=24389 max_bij=0 #(bij>=2)=0 hist: 0:24389 example a2..a4=0 0 0 
+p=31 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=31 d=3 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a1=
+p=31 d=4 #f=31 max_bij=0 #(bij>=2)=0 hist: 0:31 example a2..a2=0 
+p=31 d=5 #f=961 max_bij=0 #(bij>=2)=0 hist: 0:961 example a2..a3=0 0 
+p=31 d=6 #f=29791 max_bij=0 #(bij>=2)=0 hist: 0:29791 example a2..a4=0 0 0 
+p=37 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=37 d=3 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a1=
+p=37 d=4 #f=37 max_bij=0 #(bij>=2)=0 hist: 0:37 example a2..a2=0 
+p=37 d=5 #f=1369 max_bij=1 #(bij>=2)=0 hist: 0:1332 1:37 example a2..a3=0 0 
+p=37 d=6 #f=50653 max_bij=0 #(bij>=2)=0 hist: 0:50653 example a2..a4=0 0 0 
+p=41 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=41 d=3 #f=1 max_bij=1 #(bij>=2)=0 hist: 1:1 example a2..a1=
+p=41 d=4 #f=41 max_bij=0 #(bij>=2)=0 hist: 0:41 example a2..a2=0 
+p=41 d=5 #f=1681 max_bij=0 #(bij>=2)=0 hist: 0:1681 example a2..a3=0 0 
+p=41 d=6 #f=68921 max_bij=0 #(bij>=2)=0 hist: 0:68921 example a2..a4=0 0 0 
+p=43 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=43 d=3 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a1=
+p=43 d=4 #f=43 max_bij=0 #(bij>=2)=0 hist: 0:43 example a2..a2=0 
+p=43 d=5 #f=1849 max_bij=1 #(bij>=2)=0 hist: 0:1806 1:43 example a2..a3=0 0 
+p=43 d=6 #f=79507 max_bij=0 #(bij>=2)=0 hist: 0:79507 example a2..a4=0 0 0 
+p=47 d=2 #f=1 max_bij=0 #(bij>=2)=0 hist: 0:1 example a2..a0=
+p=47 d=3 #f=1 max_bij=1 #(bij>=2)=0 hist: 1:1 example a2..a1=
+p=47 d=4 #f=47 max_bij=0 #(bij>=2)=0 hist: 0:47 example a2..a2=0 
+p=47 d=5 #f=2209 max_bij=1 #(bij>=2)=0 hist: 0:2162 1:47 example a2..a3=0 0 
+p=47 d=6 #f=103823 max_bij=0 #(bij>=2)=0 hist: 0:103823 example a2..a4=0 0 0 

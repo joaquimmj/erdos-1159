@@ -1,0 +1,56 @@
+== controls: row-hyperplane functions g_e(m,b) = 1[Tr(m^e b) = 0] on F_27^2 ==
+e=  1 wt3(e)=1 F3-degree of Tr(m^e b) = 2:  N2=1.484  N3=104.950  N4~41.339   (|G| = 729)
+e=  3 wt3(e)=1 F3-degree of Tr(m^e b) = 2:  N2=1.484  N3=104.950  N4~39.338   (|G| = 729)
+e=  2 wt3(e)=2 F3-degree of Tr(m^e b) = 3:  N2=1.484  N3=4.203  N4~11.605   (|G| = 729)
+e=  4 wt3(e)=2 F3-degree of Tr(m^e b) = 3:  N2=1.484  N3=4.203  N4~12.108   (|G| = 729)
+e=  5 wt3(e)=3 F3-degree of Tr(m^e b) = 4:  N2=1.484  N3=4.203  N4~12.851   (|G| = 729)
+e= 13 wt3(e)=3 F3-degree of Tr(m^e b) = 4:  N2=293.137  N3=237.099  N4~402.891   (|G| = 729)
+e=  7 wt3(e)=3 F3-degree of Tr(m^e b) = 4:  N2=1.484  N3=4.203  N4~6.565   (|G| = 729)
+e= 17 wt3(e)=5 F3-degree of Tr(m^e b) = 6:  N2=1.484  N3=4.203  N4~11.645   (|G| = 729)
+two-graph exponent: beta_m = (+-m)^e, e = -3(q+1)/4 mod (q-1); wt3(e) by r:
+  r=3:wt=3  r=5:wt=5  r=7:wt=7  r=9:wt=9  r=11:wt=11  r=13:wt=13  r=15:wt=15  r=17:wt=17  r=19:wt=19  r=21:wt=21
+[controls: 7s]
+== q = 9 ==
+q9 Baer PG(2,3)                s=  13 var= 0.89 nu_c=  9 nu_t=  8 | N2=  10.125 (rnd  2.787+-0.501)  N3=  51.891 (rnd  2.996+-0.072)  N4=30447.791 (rnd 16.513+-10.568) | N3 - (3+nu_c+3nu_t) = +15.891
+q9 Hermitian unital            s=  28 var= 1.88 nu_c=  1 nu_t=  0 | N2=   1.543 (rnd  1.807+-0.147)  N3=   9.093 (rnd  2.930+-0.053)  N4=   6.268 (rnd  8.019+-2.601) | N3 - (3+nu_c+3nu_t) = +5.093
+[q9: 2s]
+== random sets invariant under one involution (s ~ 2.5p, loads unconstrained) ==
+p=31 (x,y)->(x,-y)   centre V_inf (vertical pt)     N2=3.138 N3=4.012 nu_c=1 nu_t=0 ; N2=3.287 N3=3.995 nu_c=1 nu_t=0
+p=31 (x,y)->(-x,y)   centre horizontal pt           N2=1.999 N3=2.999 nu_c=0 nu_t=0 ; N2=2.467 N3=3.002 nu_c=0 nu_t=0
+p=31 (x,y)->(-x,-y)  centre origin, axis l_inf      N2=2.075 N3=3.005 nu_c=0 nu_t=0 ; N2=2.971 N3=3.041 nu_c=0 nu_t=0
+p=31 (x,y)->(x,-y+x+1) centre V_inf, other axis     N2=3.885 N3=4.028 nu_c=1 nu_t=0 ; N2=4.460 N3=4.013 nu_c=1 nu_t=0
+p=43 (x,y)->(x,-y)   centre V_inf (vertical pt)     N2=4.161 N3=4.015 nu_c=1 nu_t=0 ; N2=3.746 N3=4.026 nu_c=1 nu_t=0
+p=43 (x,y)->(-x,y)   centre horizontal pt           N2=2.378 N3=3.009 nu_c=0 nu_t=0 ; N2=2.253 N3=3.016 nu_c=0 nu_t=0
+p=43 (x,y)->(-x,-y)  centre origin, axis l_inf      N2=2.028 N3=3.011 nu_c=0 nu_t=0 ; N2=2.335 N3=3.009 nu_c=0 nu_t=0
+p=43 (x,y)->(x,-y+x+1) centre V_inf, other axis     N2=3.586 N3=4.012 nu_c=1 nu_t=0 ; N2=4.493 N3=4.030 nu_c=1 nu_t=0
+[symrand: 2s]
+== prime witnesses (exact N3; nrand = 3) ==
+p11 q11_cap4.txt [1..4]        s=  21 var= 1.39 nu_c=  1 nu_t=  0 | N2=   3.052 (rnd  2.148+-0.232)  N3=   4.255 (rnd  2.998+-0.061) | N3 - (3+nu_c+3nu_t) = +0.255
+p13 q13_cap5.txt [1..5]        s=  29 var= 1.70 nu_c=  0 nu_t=  0 | N2=   2.217 (rnd  2.144+-0.032)  N3=   2.946 (rnd  2.944+-0.010) | N3 - (3+nu_c+3nu_t) = -0.054
+p17 PG2_17_cap5_s33_1.tx [1..5] s=  33 var= 1.68 nu_c=  0 nu_t=  0 | N2=   1.769 (rnd  1.924+-0.137)  N3=   2.992 (rnd  2.990+-0.030) | N3 - (3+nu_c+3nu_t) = -0.008
+p17 PG2_17_cap5_s53_1.tx [1..5] s=  53 var= 2.44 nu_c=  0 nu_t=  0 | N2=   2.414 (rnd  2.292+-0.102)  N3=   2.987 (rnd  2.992+-0.002) | N3 - (3+nu_c+3nu_t) = -0.013
+p19 PG2_19_cap5_s33_1.tx [1..5] s=  33 var= 1.43 nu_c=  0 nu_t=  0 | N2=   2.864 (rnd  2.483+-0.080)  N3=   3.151 (rnd  3.015+-0.011) | N3 - (3+nu_c+3nu_t) = +0.151
+p19 PG2_19_cap5_s56_1.tx [1..5] s=  56 var= 2.39 nu_c=  0 nu_t=  0 | N2=   1.954 (rnd  2.214+-0.201)  N3=   2.997 (rnd  2.995+-0.002) | N3 - (3+nu_c+3nu_t) = -0.003
+p23 PG2_23_cap5_s53_1.tx [1..5] s=  53 var= 2.00 nu_c=  0 nu_t=  0 | N2=   1.999 (rnd  2.221+-0.183)  N3=   2.995 (rnd  3.015+-0.006) | N3 - (3+nu_c+3nu_t) = -0.005
+p23 PG2_23_cap5_s69_1.tx [1..5] s=  69 var= 2.50 nu_c=  0 nu_t=  0 | N2=   2.086 (rnd  2.149+-0.116)  N3=   2.983 (rnd  2.993+-0.006) | N3 - (3+nu_c+3nu_t) = -0.017
+p29 PG2_29_cap5_s78_1.tx [1..5] s=  78 var= 2.39 nu_c=  0 nu_t=  0 | N2=   2.217 (rnd  2.434+-0.170)  N3=   2.995 (rnd  3.006+-0.002) | N3 - (3+nu_c+3nu_t) = -0.005
+p31 PG2_31_cap5_s75_1.tx [1..5] s=  75 var= 2.18 nu_c=  0 nu_t=  0 | N2=   2.233 (rnd  2.103+-0.067)  N3=   3.000 (rnd  3.006+-0.007) | N3 - (3+nu_c+3nu_t) = +0.000
+p31 PG2_31_cap5_s77_1.tx [1..5] s=  77 var= 2.21 nu_c=  1 nu_t=  0 | N2=   2.469 (rnd  2.230+-0.154)  N3=   4.091 (rnd  3.007+-0.005) | N3 - (3+nu_c+3nu_t) = +0.091
+p37 PG2_37_cap5_s77_1.tx [1..5] s=  77 var= 1.92 nu_c=  0 nu_t=  0 | N2=   2.157 (rnd  2.688+-0.145)  N3=   3.003 (rnd  3.012+-0.003) | N3 - (3+nu_c+3nu_t) = +0.003
+p37 PG2_37_cap5_s84_1.tx [1..5] s=  84 var= 2.07 nu_c=  0 nu_t=  0 | N2=   2.474 (rnd  2.261+-0.106)  N3=   3.018 (rnd  3.008+-0.003) | N3 - (3+nu_c+3nu_t) = +0.018
+p37 PG2_37_cap5_s93_1.tx [1..5] s=  93 var= 2.28 nu_c=  0 nu_t=  0 | N2=   2.027 (rnd  2.250+-0.096)  N3=   3.083 (rnd  3.006+-0.003) | N3 - (3+nu_c+3nu_t) = +0.083
+p43 PG2_43_cap5_s101_1.t [1..5] s= 101 var= 2.15 nu_c=  0 nu_t=  0 | N2=   2.256 (rnd  2.456+-0.176)  N3=   3.012 (rnd  3.005+-0.003) | N3 - (3+nu_c+3nu_t) = +0.012
+p41 p41_K5.txt [1..5]          s=  99 var= 2.16 nu_c=  1 nu_t=  0 | N2=   3.741 (rnd  2.243+-0.160)  N3=   4.137 (rnd  3.006+-0.003) | N3 - (3+nu_c+3nu_t) = +0.137
+p59 p59_K7.txt [1..7]          s= 195 var= 3.03 nu_c=  1 nu_t=  0 | N2=   3.146 (rnd  2.246+-0.138)  N3=   4.013 (rnd  3.003+-0.001) | N3 - (3+nu_c+3nu_t) = +0.013
+[primes: 7s]
+== controls at q = 243: g_e = 1[Tr(m^e b) = 0], sampled N3 (1500 shifts) and N4 (1500 pairs) ==
+e=  1 wt3=1 degree 2: N2=1.498 N3=7503.089+-0.037 N4~2329.938  (33s)
+e=  2 wt3=2 degree 3: N2=1.498 N3=3.843+-0.107 N4~479.088  (31s)
+e= 59 wt3=5 degree 6: N2=1.498 N3=5.672+-0.279 N4~43.396  (33s)
+[controls243: 97s]
+== two-graph family (1..4)-sets, q = 27 (exact N3) and q = 243 (sampled N3) ==
+q27 two-graph                  s=  54 var= 1.82 nu_c=  1 nu_t=  0 | N2=   1.585 (rnd  2.231+-0.199)  N3=   4.080 (rnd  3.021+-0.008)  N4=   8.643 (rnd  6.571+-2.854) | N3 - (3+nu_c+3nu_t) = +0.080
+q243 two-graph s=486 var=1.979 nu_c=1 nu_t=0: N2=1.509 N3=6.056+-0.277 N4~3.929  (44s)
+q243 random  #0: N2=2.660 N3=3.003+-0.001 N4~32.192
+q243 random  #1: N2=2.533 N3=3.004+-0.001 N4~2.006
+[twograph: 146s]

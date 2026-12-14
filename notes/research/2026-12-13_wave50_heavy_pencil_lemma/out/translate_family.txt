@@ -1,0 +1,8 @@
+q=9 nu=4 ideal=(1:0:0)  T: C=8 min load=1 s=33 (4q-3=33)  min_V h4=3 (out 3, in 5)  floor (q-6)/5 -> 1  min h4/q=0.333  B=True
+   TG: {'label': 'TG q=9', 'q': 9, 'C': 4, 's': 18, 'ess': 18, 'thmB': True, 'thmA': True, 'band': True, 'proj': True, 'min_slackB': 0, 'n_h4le3': 2, 'min_u': 2}
+q=27 nu=2 ideal=(1:0:0)  T: C=8 min load=1 s=105 (4q-3=105)  min_V h4=8 (out 8, in 18)  floor (q-6)/5 -> 5  min h4/q=0.296  B=True
+   TG: {'label': 'TG q=27', 'q': 27, 'C': 4, 's': 54, 'ess': 54, 'thmB': True, 'thmA': True, 'band': True, 'proj': True, 'min_slackB': 0, 'n_h4le3': 2, 'min_u': 2}
+q=81 nu=3 ideal=(1:0:0)  T: C=8 min load=1 s=321 (4q-3=321)  min_V h4=27 (out 27, in 53)  floor (q-6)/5 -> 15  min h4/q=0.333  B=True
+   TG: {'label': 'TG q=81', 'q': 81, 'C': 4, 's': 162, 'ess': 162, 'thmB': True, 'thmA': True, 'band': True, 'proj': True, 'min_slackB': 0, 'n_h4le3': 2, 'min_u': 2}
+q=243 nu=2 ideal=(1:0:0)  T: C=8 min load=1 s=969 (4q-3=969)  min_V h4=80 (out 80, in 161)  floor (q-6)/5 -> 48  min h4/q=0.329  B=True
+   TG: {'label': 'TG q=243', 'q': 243, 'C': 4, 's': 486, 'ess': 486, 'thmB': True, 'thmA': True, 'band': True, 'proj': True, 'min_slackB': 0, 'n_h4le3': 2, 'min_u': 2}

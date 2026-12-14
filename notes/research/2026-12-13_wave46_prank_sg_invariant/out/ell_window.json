@@ -1,0 +1,8306 @@
+[
+{
+"file": "PG2_11_cap5_s21_1.txt",
+"p": 11,
+"n": 21,
+"k": 3,
+"lines": 31,
+"rankQ": 21,
+"defects": {
+"2": 5
+}
+},
+{
+"file": "PG2_11_cap5_s21_1.txt",
+"p": 11,
+"n": 21,
+"k": 5,
+"lines": 6,
+"rankQ": 6,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_11_cap5_s33_1.txt",
+"p": 11,
+"n": 33,
+"k": 3,
+"lines": 80,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_11_cap5_s33_1.txt",
+"p": 11,
+"n": 33,
+"k": 5,
+"lines": 25,
+"rankQ": 25,
+"defects": {
+"61": 1
+}
+},
+{
+"file": "PG2_13_cap5_s21_1.txt",
+"p": 13,
+"n": 21,
+"k": 3,
+"lines": 21,
+"rankQ": 21,
+"defects": {
+"2": 3,
+"3": 8
+}
+},
+{
+"file": "PG2_13_cap5_s21_1.txt",
+"p": 13,
+"n": 21,
+"k": 5,
+"lines": 12,
+"rankQ": 12,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s22_1.txt",
+"p": 13,
+"n": 22,
+"k": 3,
+"lines": 25,
+"rankQ": 22,
+"defects": {
+"2": 2,
+"3": 4,
+"41": 1
+}
+},
+{
+"file": "PG2_13_cap5_s22_1.txt",
+"p": 13,
+"n": 22,
+"k": 5,
+"lines": 13,
+"rankQ": 13,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s23_1.txt",
+"p": 13,
+"n": 23,
+"k": 3,
+"lines": 30,
+"rankQ": 23,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s23_1.txt",
+"p": 13,
+"n": 23,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s23_2.txt",
+"p": 13,
+"n": 23,
+"k": 3,
+"lines": 28,
+"rankQ": 23,
+"defects": {
+"3": 1
+}
+},
+{
+"file": "PG2_13_cap5_s23_2.txt",
+"p": 13,
+"n": 23,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s23_3.txt",
+"p": 13,
+"n": 23,
+"k": 3,
+"lines": 28,
+"rankQ": 23,
+"defects": {
+"2": 1,
+"3": 1
+}
+},
+{
+"file": "PG2_13_cap5_s23_3.txt",
+"p": 13,
+"n": 23,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s23_4.txt",
+"p": 13,
+"n": 23,
+"k": 3,
+"lines": 30,
+"rankQ": 23,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s23_4.txt",
+"p": 13,
+"n": 23,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s24_1.txt",
+"p": 13,
+"n": 24,
+"k": 3,
+"lines": 57,
+"rankQ": 24,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s24_1.txt",
+"p": 13,
+"n": 24,
+"k": 5,
+"lines": 6,
+"rankQ": 6,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_13_cap5_s24_2.txt",
+"p": 13,
+"n": 24,
+"k": 3,
+"lines": 34,
+"rankQ": 24,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s24_2.txt",
+"p": 13,
+"n": 24,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s24_3.txt",
+"p": 13,
+"n": 24,
+"k": 3,
+"lines": 40,
+"rankQ": 24,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s24_3.txt",
+"p": 13,
+"n": 24,
+"k": 5,
+"lines": 11,
+"rankQ": 11,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s24_4.txt",
+"p": 13,
+"n": 24,
+"k": 3,
+"lines": 32,
+"rankQ": 24,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s24_4.txt",
+"p": 13,
+"n": 24,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s24_5.txt",
+"p": 13,
+"n": 24,
+"k": 3,
+"lines": 32,
+"rankQ": 24,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s24_5.txt",
+"p": 13,
+"n": 24,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s25_1.txt",
+"p": 13,
+"n": 25,
+"k": 3,
+"lines": 46,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_1.txt",
+"p": 13,
+"n": 25,
+"k": 5,
+"lines": 13,
+"rankQ": 13,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_2.txt",
+"p": 13,
+"n": 25,
+"k": 3,
+"lines": 43,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_2.txt",
+"p": 13,
+"n": 25,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_13_cap5_s25_3.txt",
+"p": 13,
+"n": 25,
+"k": 3,
+"lines": 41,
+"rankQ": 25,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_13_cap5_s25_3.txt",
+"p": 13,
+"n": 25,
+"k": 5,
+"lines": 12,
+"rankQ": 12,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_13_cap5_s25_4.txt",
+"p": 13,
+"n": 25,
+"k": 3,
+"lines": 33,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_4.txt",
+"p": 13,
+"n": 25,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_13_cap5_s25_5.txt",
+"p": 13,
+"n": 25,
+"k": 3,
+"lines": 43,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_5.txt",
+"p": 13,
+"n": 25,
+"k": 5,
+"lines": 12,
+"rankQ": 12,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_6.txt",
+"p": 13,
+"n": 25,
+"k": 3,
+"lines": 46,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_6.txt",
+"p": 13,
+"n": 25,
+"k": 5,
+"lines": 13,
+"rankQ": 13,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_7.txt",
+"p": 13,
+"n": 25,
+"k": 3,
+"lines": 41,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s25_7.txt",
+"p": 13,
+"n": 25,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_1.txt",
+"p": 13,
+"n": 26,
+"k": 3,
+"lines": 52,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_1.txt",
+"p": 13,
+"n": 26,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_13_cap5_s26_2.txt",
+"p": 13,
+"n": 26,
+"k": 3,
+"lines": 51,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_2.txt",
+"p": 13,
+"n": 26,
+"k": 5,
+"lines": 9,
+"rankQ": 9,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_3.txt",
+"p": 13,
+"n": 26,
+"k": 3,
+"lines": 48,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_3.txt",
+"p": 13,
+"n": 26,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_4.txt",
+"p": 13,
+"n": 26,
+"k": 3,
+"lines": 43,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_4.txt",
+"p": 13,
+"n": 26,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_5.txt",
+"p": 13,
+"n": 26,
+"k": 3,
+"lines": 50,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_5.txt",
+"p": 13,
+"n": 26,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_6.txt",
+"p": 13,
+"n": 26,
+"k": 3,
+"lines": 48,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_6.txt",
+"p": 13,
+"n": 26,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_7.txt",
+"p": 13,
+"n": 26,
+"k": 3,
+"lines": 46,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_7.txt",
+"p": 13,
+"n": 26,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_8.txt",
+"p": 13,
+"n": 26,
+"k": 3,
+"lines": 46,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s26_8.txt",
+"p": 13,
+"n": 26,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_1.txt",
+"p": 13,
+"n": 27,
+"k": 3,
+"lines": 57,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_1.txt",
+"p": 13,
+"n": 27,
+"k": 5,
+"lines": 13,
+"rankQ": 13,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_2.txt",
+"p": 13,
+"n": 27,
+"k": 3,
+"lines": 56,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_2.txt",
+"p": 13,
+"n": 27,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_3.txt",
+"p": 13,
+"n": 27,
+"k": 3,
+"lines": 54,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_3.txt",
+"p": 13,
+"n": 27,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_4.txt",
+"p": 13,
+"n": 27,
+"k": 3,
+"lines": 54,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_4.txt",
+"p": 13,
+"n": 27,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_5.txt",
+"p": 13,
+"n": 27,
+"k": 3,
+"lines": 58,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_5.txt",
+"p": 13,
+"n": 27,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_6.txt",
+"p": 13,
+"n": 27,
+"k": 3,
+"lines": 51,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_6.txt",
+"p": 13,
+"n": 27,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_7.txt",
+"p": 13,
+"n": 27,
+"k": 3,
+"lines": 50,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_7.txt",
+"p": 13,
+"n": 27,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_8.txt",
+"p": 13,
+"n": 27,
+"k": 3,
+"lines": 52,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s27_8.txt",
+"p": 13,
+"n": 27,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_1.txt",
+"p": 13,
+"n": 28,
+"k": 3,
+"lines": 59,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_1.txt",
+"p": 13,
+"n": 28,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_2.txt",
+"p": 13,
+"n": 28,
+"k": 3,
+"lines": 59,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_2.txt",
+"p": 13,
+"n": 28,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_3.txt",
+"p": 13,
+"n": 28,
+"k": 3,
+"lines": 63,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_3.txt",
+"p": 13,
+"n": 28,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_4.txt",
+"p": 13,
+"n": 28,
+"k": 3,
+"lines": 61,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_4.txt",
+"p": 13,
+"n": 28,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_5.txt",
+"p": 13,
+"n": 28,
+"k": 3,
+"lines": 62,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_5.txt",
+"p": 13,
+"n": 28,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_6.txt",
+"p": 13,
+"n": 28,
+"k": 3,
+"lines": 59,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_6.txt",
+"p": 13,
+"n": 28,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_7.txt",
+"p": 13,
+"n": 28,
+"k": 3,
+"lines": 62,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_7.txt",
+"p": 13,
+"n": 28,
+"k": 5,
+"lines": 13,
+"rankQ": 13,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_8.txt",
+"p": 13,
+"n": 28,
+"k": 3,
+"lines": 54,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s28_8.txt",
+"p": 13,
+"n": 28,
+"k": 5,
+"lines": 17,
+"rankQ": 17,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_1.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 58,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_1.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 19,
+"rankQ": 19,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_2.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 64,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_2.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 17,
+"rankQ": 17,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_3.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 66,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_3.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_4.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 64,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_4.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_5.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 63,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_5.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_6.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 70,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_6.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_7.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 63,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_7.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_8.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 61,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_8.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_9.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 59,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s29_9.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 16,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_1.txt",
+"p": 13,
+"n": 30,
+"k": 3,
+"lines": 71,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_1.txt",
+"p": 13,
+"n": 30,
+"k": 5,
+"lines": 15,
+"rankQ": 15,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_2.txt",
+"p": 13,
+"n": 30,
+"k": 3,
+"lines": 71,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_2.txt",
+"p": 13,
+"n": 30,
+"k": 5,
+"lines": 17,
+"rankQ": 17,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_3.txt",
+"p": 13,
+"n": 30,
+"k": 3,
+"lines": 71,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_3.txt",
+"p": 13,
+"n": 30,
+"k": 5,
+"lines": 19,
+"rankQ": 19,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_4.txt",
+"p": 13,
+"n": 30,
+"k": 3,
+"lines": 68,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_4.txt",
+"p": 13,
+"n": 30,
+"k": 5,
+"lines": 18,
+"rankQ": 18,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_5.txt",
+"p": 13,
+"n": 30,
+"k": 3,
+"lines": 69,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_5.txt",
+"p": 13,
+"n": 30,
+"k": 5,
+"lines": 19,
+"rankQ": 19,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_6.txt",
+"p": 13,
+"n": 30,
+"k": 3,
+"lines": 67,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_6.txt",
+"p": 13,
+"n": 30,
+"k": 5,
+"lines": 19,
+"rankQ": 19,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_7.txt",
+"p": 13,
+"n": 30,
+"k": 3,
+"lines": 68,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_7.txt",
+"p": 13,
+"n": 30,
+"k": 5,
+"lines": 18,
+"rankQ": 18,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_8.txt",
+"p": 13,
+"n": 30,
+"k": 3,
+"lines": 66,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s30_8.txt",
+"p": 13,
+"n": 30,
+"k": 5,
+"lines": 14,
+"rankQ": 14,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_1.txt",
+"p": 13,
+"n": 31,
+"k": 3,
+"lines": 76,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_1.txt",
+"p": 13,
+"n": 31,
+"k": 5,
+"lines": 20,
+"rankQ": 20,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_2.txt",
+"p": 13,
+"n": 31,
+"k": 3,
+"lines": 75,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_2.txt",
+"p": 13,
+"n": 31,
+"k": 5,
+"lines": 19,
+"rankQ": 19,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_3.txt",
+"p": 13,
+"n": 31,
+"k": 3,
+"lines": 68,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_3.txt",
+"p": 13,
+"n": 31,
+"k": 5,
+"lines": 22,
+"rankQ": 22,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_4.txt",
+"p": 13,
+"n": 31,
+"k": 3,
+"lines": 74,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_4.txt",
+"p": 13,
+"n": 31,
+"k": 5,
+"lines": 20,
+"rankQ": 20,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_5.txt",
+"p": 13,
+"n": 31,
+"k": 3,
+"lines": 71,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_5.txt",
+"p": 13,
+"n": 31,
+"k": 5,
+"lines": 21,
+"rankQ": 21,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_6.txt",
+"p": 13,
+"n": 31,
+"k": 3,
+"lines": 68,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_6.txt",
+"p": 13,
+"n": 31,
+"k": 5,
+"lines": 20,
+"rankQ": 20,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_7.txt",
+"p": 13,
+"n": 31,
+"k": 3,
+"lines": 78,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_7.txt",
+"p": 13,
+"n": 31,
+"k": 5,
+"lines": 18,
+"rankQ": 18,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_8.txt",
+"p": 13,
+"n": 31,
+"k": 3,
+"lines": 71,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s31_8.txt",
+"p": 13,
+"n": 31,
+"k": 5,
+"lines": 19,
+"rankQ": 19,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_1.txt",
+"p": 13,
+"n": 32,
+"k": 3,
+"lines": 78,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_1.txt",
+"p": 13,
+"n": 32,
+"k": 5,
+"lines": 21,
+"rankQ": 21,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_2.txt",
+"p": 13,
+"n": 32,
+"k": 3,
+"lines": 80,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_2.txt",
+"p": 13,
+"n": 32,
+"k": 5,
+"lines": 21,
+"rankQ": 21,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_3.txt",
+"p": 13,
+"n": 32,
+"k": 3,
+"lines": 76,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_3.txt",
+"p": 13,
+"n": 32,
+"k": 5,
+"lines": 23,
+"rankQ": 23,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_4.txt",
+"p": 13,
+"n": 32,
+"k": 3,
+"lines": 74,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_4.txt",
+"p": 13,
+"n": 32,
+"k": 5,
+"lines": 25,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_5.txt",
+"p": 13,
+"n": 32,
+"k": 3,
+"lines": 76,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_5.txt",
+"p": 13,
+"n": 32,
+"k": 5,
+"lines": 23,
+"rankQ": 23,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_6.txt",
+"p": 13,
+"n": 32,
+"k": 3,
+"lines": 77,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_6.txt",
+"p": 13,
+"n": 32,
+"k": 5,
+"lines": 24,
+"rankQ": 24,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_7.txt",
+"p": 13,
+"n": 32,
+"k": 3,
+"lines": 75,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_7.txt",
+"p": 13,
+"n": 32,
+"k": 5,
+"lines": 22,
+"rankQ": 22,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_8.txt",
+"p": 13,
+"n": 32,
+"k": 3,
+"lines": 78,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s32_8.txt",
+"p": 13,
+"n": 32,
+"k": 5,
+"lines": 19,
+"rankQ": 19,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_1.txt",
+"p": 13,
+"n": 33,
+"k": 3,
+"lines": 79,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_1.txt",
+"p": 13,
+"n": 33,
+"k": 5,
+"lines": 24,
+"rankQ": 24,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_2.txt",
+"p": 13,
+"n": 33,
+"k": 3,
+"lines": 78,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_2.txt",
+"p": 13,
+"n": 33,
+"k": 5,
+"lines": 25,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_3.txt",
+"p": 13,
+"n": 33,
+"k": 3,
+"lines": 85,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_3.txt",
+"p": 13,
+"n": 33,
+"k": 5,
+"lines": 22,
+"rankQ": 22,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_4.txt",
+"p": 13,
+"n": 33,
+"k": 3,
+"lines": 81,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_4.txt",
+"p": 13,
+"n": 33,
+"k": 5,
+"lines": 26,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_5.txt",
+"p": 13,
+"n": 33,
+"k": 3,
+"lines": 78,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_5.txt",
+"p": 13,
+"n": 33,
+"k": 5,
+"lines": 23,
+"rankQ": 23,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_6.txt",
+"p": 13,
+"n": 33,
+"k": 3,
+"lines": 86,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_6.txt",
+"p": 13,
+"n": 33,
+"k": 5,
+"lines": 23,
+"rankQ": 23,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_7.txt",
+"p": 13,
+"n": 33,
+"k": 3,
+"lines": 86,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_7.txt",
+"p": 13,
+"n": 33,
+"k": 5,
+"lines": 21,
+"rankQ": 21,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_8.txt",
+"p": 13,
+"n": 33,
+"k": 3,
+"lines": 78,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s33_8.txt",
+"p": 13,
+"n": 33,
+"k": 5,
+"lines": 23,
+"rankQ": 23,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_1.txt",
+"p": 13,
+"n": 34,
+"k": 3,
+"lines": 85,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_1.txt",
+"p": 13,
+"n": 34,
+"k": 5,
+"lines": 27,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_2.txt",
+"p": 13,
+"n": 34,
+"k": 3,
+"lines": 83,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_2.txt",
+"p": 13,
+"n": 34,
+"k": 5,
+"lines": 25,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_3.txt",
+"p": 13,
+"n": 34,
+"k": 3,
+"lines": 84,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_3.txt",
+"p": 13,
+"n": 34,
+"k": 5,
+"lines": 28,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_4.txt",
+"p": 13,
+"n": 34,
+"k": 3,
+"lines": 95,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_4.txt",
+"p": 13,
+"n": 34,
+"k": 5,
+"lines": 25,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_5.txt",
+"p": 13,
+"n": 34,
+"k": 3,
+"lines": 86,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_5.txt",
+"p": 13,
+"n": 34,
+"k": 5,
+"lines": 24,
+"rankQ": 24,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_6.txt",
+"p": 13,
+"n": 34,
+"k": 3,
+"lines": 86,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_6.txt",
+"p": 13,
+"n": 34,
+"k": 5,
+"lines": 26,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_7.txt",
+"p": 13,
+"n": 34,
+"k": 3,
+"lines": 86,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_7.txt",
+"p": 13,
+"n": 34,
+"k": 5,
+"lines": 26,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_8.txt",
+"p": 13,
+"n": 34,
+"k": 3,
+"lines": 86,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s34_8.txt",
+"p": 13,
+"n": 34,
+"k": 5,
+"lines": 26,
+"rankQ": 26,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_1.txt",
+"p": 13,
+"n": 35,
+"k": 3,
+"lines": 86,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_1.txt",
+"p": 13,
+"n": 35,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_2.txt",
+"p": 13,
+"n": 35,
+"k": 3,
+"lines": 86,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_2.txt",
+"p": 13,
+"n": 35,
+"k": 5,
+"lines": 32,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_3.txt",
+"p": 13,
+"n": 35,
+"k": 3,
+"lines": 92,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_3.txt",
+"p": 13,
+"n": 35,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_4.txt",
+"p": 13,
+"n": 35,
+"k": 3,
+"lines": 87,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_4.txt",
+"p": 13,
+"n": 35,
+"k": 5,
+"lines": 29,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_5.txt",
+"p": 13,
+"n": 35,
+"k": 3,
+"lines": 89,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_5.txt",
+"p": 13,
+"n": 35,
+"k": 5,
+"lines": 29,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_6.txt",
+"p": 13,
+"n": 35,
+"k": 3,
+"lines": 92,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_6.txt",
+"p": 13,
+"n": 35,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s35_7.txt",
+"p": 13,
+"n": 35,
+"k": 3,
+"lines": 89,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_7.txt",
+"p": 13,
+"n": 35,
+"k": 5,
+"lines": 29,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_8.txt",
+"p": 13,
+"n": 35,
+"k": 3,
+"lines": 90,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s35_8.txt",
+"p": 13,
+"n": 35,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_1.txt",
+"p": 13,
+"n": 36,
+"k": 3,
+"lines": 95,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_1.txt",
+"p": 13,
+"n": 36,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_2.txt",
+"p": 13,
+"n": 36,
+"k": 3,
+"lines": 93,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_2.txt",
+"p": 13,
+"n": 36,
+"k": 5,
+"lines": 32,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_3.txt",
+"p": 13,
+"n": 36,
+"k": 3,
+"lines": 93,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_3.txt",
+"p": 13,
+"n": 36,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_4.txt",
+"p": 13,
+"n": 36,
+"k": 3,
+"lines": 92,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_4.txt",
+"p": 13,
+"n": 36,
+"k": 5,
+"lines": 33,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_5.txt",
+"p": 13,
+"n": 36,
+"k": 3,
+"lines": 97,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_5.txt",
+"p": 13,
+"n": 36,
+"k": 5,
+"lines": 34,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_6.txt",
+"p": 13,
+"n": 36,
+"k": 3,
+"lines": 96,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_6.txt",
+"p": 13,
+"n": 36,
+"k": 5,
+"lines": 31,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_7.txt",
+"p": 13,
+"n": 36,
+"k": 3,
+"lines": 94,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_7.txt",
+"p": 13,
+"n": 36,
+"k": 5,
+"lines": 33,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_8.txt",
+"p": 13,
+"n": 36,
+"k": 3,
+"lines": 98,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s36_8.txt",
+"p": 13,
+"n": 36,
+"k": 5,
+"lines": 31,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_1.txt",
+"p": 13,
+"n": 37,
+"k": 3,
+"lines": 102,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_1.txt",
+"p": 13,
+"n": 37,
+"k": 5,
+"lines": 33,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_2.txt",
+"p": 13,
+"n": 37,
+"k": 3,
+"lines": 96,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_2.txt",
+"p": 13,
+"n": 37,
+"k": 5,
+"lines": 37,
+"rankQ": 37,
+"defects": {
+"2": 2,
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s37_3.txt",
+"p": 13,
+"n": 37,
+"k": 3,
+"lines": 98,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_3.txt",
+"p": 13,
+"n": 37,
+"k": 5,
+"lines": 33,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_4.txt",
+"p": 13,
+"n": 37,
+"k": 3,
+"lines": 104,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_4.txt",
+"p": 13,
+"n": 37,
+"k": 5,
+"lines": 37,
+"rankQ": 37,
+"defects": {
+"3": 1,
+"5": 1,
+"7": 1,
+"43": 1
+}
+},
+{
+"file": "PG2_13_cap5_s37_5.txt",
+"p": 13,
+"n": 37,
+"k": 3,
+"lines": 104,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_5.txt",
+"p": 13,
+"n": 37,
+"k": 5,
+"lines": 29,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_6.txt",
+"p": 13,
+"n": 37,
+"k": 3,
+"lines": 95,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_6.txt",
+"p": 13,
+"n": 37,
+"k": 5,
+"lines": 34,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_7.txt",
+"p": 13,
+"n": 37,
+"k": 3,
+"lines": 98,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_7.txt",
+"p": 13,
+"n": 37,
+"k": 5,
+"lines": 33,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_8.txt",
+"p": 13,
+"n": 37,
+"k": 3,
+"lines": 99,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s37_8.txt",
+"p": 13,
+"n": 37,
+"k": 5,
+"lines": 34,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_1.txt",
+"p": 13,
+"n": 38,
+"k": 3,
+"lines": 101,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_1.txt",
+"p": 13,
+"n": 38,
+"k": 5,
+"lines": 41,
+"rankQ": 38,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s38_2.txt",
+"p": 13,
+"n": 38,
+"k": 3,
+"lines": 103,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_2.txt",
+"p": 13,
+"n": 38,
+"k": 5,
+"lines": 37,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_3.txt",
+"p": 13,
+"n": 38,
+"k": 3,
+"lines": 103,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_3.txt",
+"p": 13,
+"n": 38,
+"k": 5,
+"lines": 37,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_4.txt",
+"p": 13,
+"n": 38,
+"k": 3,
+"lines": 104,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_4.txt",
+"p": 13,
+"n": 38,
+"k": 5,
+"lines": 38,
+"rankQ": 38,
+"defects": {
+"2": 2,
+"5": 1,
+"7": 1,
+"19": 1
+}
+},
+{
+"file": "PG2_13_cap5_s38_5.txt",
+"p": 13,
+"n": 38,
+"k": 3,
+"lines": 105,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_5.txt",
+"p": 13,
+"n": 38,
+"k": 5,
+"lines": 37,
+"rankQ": 37,
+"defects": {
+"2": 1,
+"3": 1
+}
+},
+{
+"file": "PG2_13_cap5_s38_6.txt",
+"p": 13,
+"n": 38,
+"k": 3,
+"lines": 105,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_6.txt",
+"p": 13,
+"n": 38,
+"k": 5,
+"lines": 37,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_7.txt",
+"p": 13,
+"n": 38,
+"k": 3,
+"lines": 101,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_7.txt",
+"p": 13,
+"n": 38,
+"k": 5,
+"lines": 39,
+"rankQ": 38,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s38_8.txt",
+"p": 13,
+"n": 38,
+"k": 3,
+"lines": 102,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s38_8.txt",
+"p": 13,
+"n": 38,
+"k": 5,
+"lines": 40,
+"rankQ": 38,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s39_1.txt",
+"p": 13,
+"n": 39,
+"k": 3,
+"lines": 105,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s39_1.txt",
+"p": 13,
+"n": 39,
+"k": 5,
+"lines": 43,
+"rankQ": 39,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s39_2.txt",
+"p": 13,
+"n": 39,
+"k": 3,
+"lines": 109,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s39_2.txt",
+"p": 13,
+"n": 39,
+"k": 5,
+"lines": 41,
+"rankQ": 39,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s39_3.txt",
+"p": 13,
+"n": 39,
+"k": 3,
+"lines": 106,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s39_3.txt",
+"p": 13,
+"n": 39,
+"k": 5,
+"lines": 42,
+"rankQ": 39,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s39_4.txt",
+"p": 13,
+"n": 39,
+"k": 3,
+"lines": 104,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s39_4.txt",
+"p": 13,
+"n": 39,
+"k": 5,
+"lines": 42,
+"rankQ": 39,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s39_5.txt",
+"p": 13,
+"n": 39,
+"k": 3,
+"lines": 108,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s39_5.txt",
+"p": 13,
+"n": 39,
+"k": 5,
+"lines": 44,
+"rankQ": 39,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s39_6.txt",
+"p": 13,
+"n": 39,
+"k": 3,
+"lines": 106,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s39_6.txt",
+"p": 13,
+"n": 39,
+"k": 5,
+"lines": 44,
+"rankQ": 39,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s39_7.txt",
+"p": 13,
+"n": 39,
+"k": 3,
+"lines": 108,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s39_7.txt",
+"p": 13,
+"n": 39,
+"k": 5,
+"lines": 40,
+"rankQ": 39,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s39_8.txt",
+"p": 13,
+"n": 39,
+"k": 3,
+"lines": 103,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s39_8.txt",
+"p": 13,
+"n": 39,
+"k": 5,
+"lines": 45,
+"rankQ": 39,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s40_1.txt",
+"p": 13,
+"n": 40,
+"k": 3,
+"lines": 113,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s40_1.txt",
+"p": 13,
+"n": 40,
+"k": 5,
+"lines": 46,
+"rankQ": 40,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s40_2.txt",
+"p": 13,
+"n": 40,
+"k": 3,
+"lines": 110,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s40_2.txt",
+"p": 13,
+"n": 40,
+"k": 5,
+"lines": 49,
+"rankQ": 40,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s40_3.txt",
+"p": 13,
+"n": 40,
+"k": 3,
+"lines": 111,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s40_3.txt",
+"p": 13,
+"n": 40,
+"k": 5,
+"lines": 44,
+"rankQ": 40,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s40_4.txt",
+"p": 13,
+"n": 40,
+"k": 3,
+"lines": 111,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s40_4.txt",
+"p": 13,
+"n": 40,
+"k": 5,
+"lines": 46,
+"rankQ": 40,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s40_5.txt",
+"p": 13,
+"n": 40,
+"k": 3,
+"lines": 110,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s40_5.txt",
+"p": 13,
+"n": 40,
+"k": 5,
+"lines": 47,
+"rankQ": 40,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s40_6.txt",
+"p": 13,
+"n": 40,
+"k": 3,
+"lines": 108,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s40_6.txt",
+"p": 13,
+"n": 40,
+"k": 5,
+"lines": 47,
+"rankQ": 40,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s40_7.txt",
+"p": 13,
+"n": 40,
+"k": 3,
+"lines": 109,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s40_7.txt",
+"p": 13,
+"n": 40,
+"k": 5,
+"lines": 46,
+"rankQ": 40,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s40_8.txt",
+"p": 13,
+"n": 40,
+"k": 3,
+"lines": 108,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s40_8.txt",
+"p": 13,
+"n": 40,
+"k": 5,
+"lines": 45,
+"rankQ": 40,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s41_1.txt",
+"p": 13,
+"n": 41,
+"k": 3,
+"lines": 115,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s41_1.txt",
+"p": 13,
+"n": 41,
+"k": 5,
+"lines": 50,
+"rankQ": 41,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s41_2.txt",
+"p": 13,
+"n": 41,
+"k": 3,
+"lines": 111,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s41_2.txt",
+"p": 13,
+"n": 41,
+"k": 5,
+"lines": 52,
+"rankQ": 41,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s41_3.txt",
+"p": 13,
+"n": 41,
+"k": 3,
+"lines": 109,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s41_3.txt",
+"p": 13,
+"n": 41,
+"k": 5,
+"lines": 50,
+"rankQ": 41,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s41_4.txt",
+"p": 13,
+"n": 41,
+"k": 3,
+"lines": 107,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s41_4.txt",
+"p": 13,
+"n": 41,
+"k": 5,
+"lines": 50,
+"rankQ": 41,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s41_5.txt",
+"p": 13,
+"n": 41,
+"k": 3,
+"lines": 108,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s41_5.txt",
+"p": 13,
+"n": 41,
+"k": 5,
+"lines": 55,
+"rankQ": 41,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s41_6.txt",
+"p": 13,
+"n": 41,
+"k": 3,
+"lines": 112,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s41_6.txt",
+"p": 13,
+"n": 41,
+"k": 5,
+"lines": 53,
+"rankQ": 41,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s41_7.txt",
+"p": 13,
+"n": 41,
+"k": 3,
+"lines": 112,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s41_7.txt",
+"p": 13,
+"n": 41,
+"k": 5,
+"lines": 49,
+"rankQ": 41,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s41_8.txt",
+"p": 13,
+"n": 41,
+"k": 3,
+"lines": 114,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s41_8.txt",
+"p": 13,
+"n": 41,
+"k": 5,
+"lines": 53,
+"rankQ": 41,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s42_1.txt",
+"p": 13,
+"n": 42,
+"k": 3,
+"lines": 118,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s42_1.txt",
+"p": 13,
+"n": 42,
+"k": 5,
+"lines": 52,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s42_2.txt",
+"p": 13,
+"n": 42,
+"k": 3,
+"lines": 115,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s42_2.txt",
+"p": 13,
+"n": 42,
+"k": 5,
+"lines": 57,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s42_3.txt",
+"p": 13,
+"n": 42,
+"k": 3,
+"lines": 113,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s42_3.txt",
+"p": 13,
+"n": 42,
+"k": 5,
+"lines": 53,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s42_4.txt",
+"p": 13,
+"n": 42,
+"k": 3,
+"lines": 115,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s42_4.txt",
+"p": 13,
+"n": 42,
+"k": 5,
+"lines": 53,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s42_5.txt",
+"p": 13,
+"n": 42,
+"k": 3,
+"lines": 118,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s42_5.txt",
+"p": 13,
+"n": 42,
+"k": 5,
+"lines": 54,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s42_6.txt",
+"p": 13,
+"n": 42,
+"k": 3,
+"lines": 118,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s42_6.txt",
+"p": 13,
+"n": 42,
+"k": 5,
+"lines": 56,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s42_7.txt",
+"p": 13,
+"n": 42,
+"k": 3,
+"lines": 117,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s42_7.txt",
+"p": 13,
+"n": 42,
+"k": 5,
+"lines": 53,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s42_8.txt",
+"p": 13,
+"n": 42,
+"k": 3,
+"lines": 119,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s42_8.txt",
+"p": 13,
+"n": 42,
+"k": 5,
+"lines": 55,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s43_1.txt",
+"p": 13,
+"n": 43,
+"k": 3,
+"lines": 120,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s43_1.txt",
+"p": 13,
+"n": 43,
+"k": 5,
+"lines": 60,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s43_2.txt",
+"p": 13,
+"n": 43,
+"k": 3,
+"lines": 118,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s43_2.txt",
+"p": 13,
+"n": 43,
+"k": 5,
+"lines": 60,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s43_3.txt",
+"p": 13,
+"n": 43,
+"k": 3,
+"lines": 123,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s43_3.txt",
+"p": 13,
+"n": 43,
+"k": 5,
+"lines": 57,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s43_4.txt",
+"p": 13,
+"n": 43,
+"k": 3,
+"lines": 117,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s43_4.txt",
+"p": 13,
+"n": 43,
+"k": 5,
+"lines": 59,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s43_5.txt",
+"p": 13,
+"n": 43,
+"k": 3,
+"lines": 117,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s43_5.txt",
+"p": 13,
+"n": 43,
+"k": 5,
+"lines": 61,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s43_6.txt",
+"p": 13,
+"n": 43,
+"k": 3,
+"lines": 118,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s43_6.txt",
+"p": 13,
+"n": 43,
+"k": 5,
+"lines": 60,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s43_7.txt",
+"p": 13,
+"n": 43,
+"k": 3,
+"lines": 121,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s43_7.txt",
+"p": 13,
+"n": 43,
+"k": 5,
+"lines": 57,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s43_8.txt",
+"p": 13,
+"n": 43,
+"k": 3,
+"lines": 116,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s43_8.txt",
+"p": 13,
+"n": 43,
+"k": 5,
+"lines": 64,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s44_1.txt",
+"p": 13,
+"n": 44,
+"k": 3,
+"lines": 123,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s44_1.txt",
+"p": 13,
+"n": 44,
+"k": 5,
+"lines": 58,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s44_2.txt",
+"p": 13,
+"n": 44,
+"k": 3,
+"lines": 121,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s44_2.txt",
+"p": 13,
+"n": 44,
+"k": 5,
+"lines": 64,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s44_3.txt",
+"p": 13,
+"n": 44,
+"k": 3,
+"lines": 126,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s44_3.txt",
+"p": 13,
+"n": 44,
+"k": 5,
+"lines": 65,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s44_4.txt",
+"p": 13,
+"n": 44,
+"k": 3,
+"lines": 126,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s44_4.txt",
+"p": 13,
+"n": 44,
+"k": 5,
+"lines": 63,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s44_5.txt",
+"p": 13,
+"n": 44,
+"k": 3,
+"lines": 126,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s44_5.txt",
+"p": 13,
+"n": 44,
+"k": 5,
+"lines": 63,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s44_6.txt",
+"p": 13,
+"n": 44,
+"k": 3,
+"lines": 121,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s44_6.txt",
+"p": 13,
+"n": 44,
+"k": 5,
+"lines": 64,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s44_7.txt",
+"p": 13,
+"n": 44,
+"k": 3,
+"lines": 121,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s44_7.txt",
+"p": 13,
+"n": 44,
+"k": 5,
+"lines": 64,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s44_8.txt",
+"p": 13,
+"n": 44,
+"k": 3,
+"lines": 124,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s44_8.txt",
+"p": 13,
+"n": 44,
+"k": 5,
+"lines": 65,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s45_1.txt",
+"p": 13,
+"n": 45,
+"k": 3,
+"lines": 129,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s45_1.txt",
+"p": 13,
+"n": 45,
+"k": 5,
+"lines": 64,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s45_2.txt",
+"p": 13,
+"n": 45,
+"k": 3,
+"lines": 126,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s45_2.txt",
+"p": 13,
+"n": 45,
+"k": 5,
+"lines": 69,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s45_3.txt",
+"p": 13,
+"n": 45,
+"k": 3,
+"lines": 124,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s45_3.txt",
+"p": 13,
+"n": 45,
+"k": 5,
+"lines": 69,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s45_4.txt",
+"p": 13,
+"n": 45,
+"k": 3,
+"lines": 123,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s45_4.txt",
+"p": 13,
+"n": 45,
+"k": 5,
+"lines": 72,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s45_5.txt",
+"p": 13,
+"n": 45,
+"k": 3,
+"lines": 131,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s45_5.txt",
+"p": 13,
+"n": 45,
+"k": 5,
+"lines": 68,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s45_6.txt",
+"p": 13,
+"n": 45,
+"k": 3,
+"lines": 127,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s45_6.txt",
+"p": 13,
+"n": 45,
+"k": 5,
+"lines": 72,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s45_7.txt",
+"p": 13,
+"n": 45,
+"k": 3,
+"lines": 128,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s45_7.txt",
+"p": 13,
+"n": 45,
+"k": 5,
+"lines": 69,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_13_cap5_s45_8.txt",
+"p": 13,
+"n": 45,
+"k": 3,
+"lines": 125,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_13_cap5_s45_8.txt",
+"p": 13,
+"n": 45,
+"k": 5,
+"lines": 68,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s33_1.txt",
+"p": 17,
+"n": 33,
+"k": 3,
+"lines": 73,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s33_1.txt",
+"p": 17,
+"n": 33,
+"k": 5,
+"lines": 26,
+"rankQ": 26,
+"defects": {
+"2": 3,
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s33_2.txt",
+"p": 17,
+"n": 33,
+"k": 3,
+"lines": 64,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s33_2.txt",
+"p": 17,
+"n": 33,
+"k": 5,
+"lines": 27,
+"rankQ": 27,
+"defects": {
+"2": 3,
+"5": 3
+}
+},
+{
+"file": "PG2_17_cap5_s33_3.txt",
+"p": 17,
+"n": 33,
+"k": 3,
+"lines": 88,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s33_3.txt",
+"p": 17,
+"n": 33,
+"k": 5,
+"lines": 27,
+"rankQ": 27,
+"defects": {
+"2": 3,
+"5": 3
+}
+},
+{
+"file": "PG2_17_cap5_s33_4.txt",
+"p": 17,
+"n": 33,
+"k": 3,
+"lines": 73,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s33_4.txt",
+"p": 17,
+"n": 33,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_17_cap5_s33_5.txt",
+"p": 17,
+"n": 33,
+"k": 3,
+"lines": 73,
+"rankQ": 33,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s33_5.txt",
+"p": 17,
+"n": 33,
+"k": 5,
+"lines": 24,
+"rankQ": 24,
+"defects": {
+"2": 2
+}
+},
+{
+"file": "PG2_17_cap5_s34_1.txt",
+"p": 17,
+"n": 34,
+"k": 3,
+"lines": 77,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s34_1.txt",
+"p": 17,
+"n": 34,
+"k": 5,
+"lines": 31,
+"rankQ": 31,
+"defects": {
+"2": 3
+}
+},
+{
+"file": "PG2_17_cap5_s34_2.txt",
+"p": 17,
+"n": 34,
+"k": 3,
+"lines": 87,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s34_2.txt",
+"p": 17,
+"n": 34,
+"k": 5,
+"lines": 25,
+"rankQ": 25,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_17_cap5_s35_1.txt",
+"p": 17,
+"n": 35,
+"k": 3,
+"lines": 82,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s35_1.txt",
+"p": 17,
+"n": 35,
+"k": 5,
+"lines": 26,
+"rankQ": 26,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_17_cap5_s35_2.txt",
+"p": 17,
+"n": 35,
+"k": 3,
+"lines": 91,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s35_2.txt",
+"p": 17,
+"n": 35,
+"k": 5,
+"lines": 25,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_1.txt",
+"p": 17,
+"n": 36,
+"k": 3,
+"lines": 90,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_1.txt",
+"p": 17,
+"n": 36,
+"k": 5,
+"lines": 27,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_2.txt",
+"p": 17,
+"n": 36,
+"k": 3,
+"lines": 96,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_2.txt",
+"p": 17,
+"n": 36,
+"k": 5,
+"lines": 25,
+"rankQ": 25,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_3.txt",
+"p": 17,
+"n": 36,
+"k": 3,
+"lines": 98,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_3.txt",
+"p": 17,
+"n": 36,
+"k": 5,
+"lines": 27,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_4.txt",
+"p": 17,
+"n": 36,
+"k": 3,
+"lines": 93,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_4.txt",
+"p": 17,
+"n": 36,
+"k": 5,
+"lines": 28,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_5.txt",
+"p": 17,
+"n": 36,
+"k": 3,
+"lines": 99,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_5.txt",
+"p": 17,
+"n": 36,
+"k": 5,
+"lines": 28,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_6.txt",
+"p": 17,
+"n": 36,
+"k": 3,
+"lines": 98,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s36_6.txt",
+"p": 17,
+"n": 36,
+"k": 5,
+"lines": 27,
+"rankQ": 27,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_17_cap5_s37_1.txt",
+"p": 17,
+"n": 37,
+"k": 3,
+"lines": 97,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_1.txt",
+"p": 17,
+"n": 37,
+"k": 5,
+"lines": 34,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_2.txt",
+"p": 17,
+"n": 37,
+"k": 3,
+"lines": 103,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_2.txt",
+"p": 17,
+"n": 37,
+"k": 5,
+"lines": 28,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_3.txt",
+"p": 17,
+"n": 37,
+"k": 3,
+"lines": 95,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_3.txt",
+"p": 17,
+"n": 37,
+"k": 5,
+"lines": 28,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_4.txt",
+"p": 17,
+"n": 37,
+"k": 3,
+"lines": 96,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_4.txt",
+"p": 17,
+"n": 37,
+"k": 5,
+"lines": 29,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_5.txt",
+"p": 17,
+"n": 37,
+"k": 3,
+"lines": 96,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_5.txt",
+"p": 17,
+"n": 37,
+"k": 5,
+"lines": 27,
+"rankQ": 27,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_6.txt",
+"p": 17,
+"n": 37,
+"k": 3,
+"lines": 99,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s37_6.txt",
+"p": 17,
+"n": 37,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_1.txt",
+"p": 17,
+"n": 38,
+"k": 3,
+"lines": 109,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_1.txt",
+"p": 17,
+"n": 38,
+"k": 5,
+"lines": 31,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_2.txt",
+"p": 17,
+"n": 38,
+"k": 3,
+"lines": 104,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_2.txt",
+"p": 17,
+"n": 38,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_3.txt",
+"p": 17,
+"n": 38,
+"k": 3,
+"lines": 98,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_3.txt",
+"p": 17,
+"n": 38,
+"k": 5,
+"lines": 32,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_4.txt",
+"p": 17,
+"n": 38,
+"k": 3,
+"lines": 110,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_4.txt",
+"p": 17,
+"n": 38,
+"k": 5,
+"lines": 28,
+"rankQ": 28,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_5.txt",
+"p": 17,
+"n": 38,
+"k": 3,
+"lines": 108,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_5.txt",
+"p": 17,
+"n": 38,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_6.txt",
+"p": 17,
+"n": 38,
+"k": 3,
+"lines": 109,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s38_6.txt",
+"p": 17,
+"n": 38,
+"k": 5,
+"lines": 31,
+"rankQ": 31,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_1.txt",
+"p": 17,
+"n": 39,
+"k": 3,
+"lines": 116,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_1.txt",
+"p": 17,
+"n": 39,
+"k": 5,
+"lines": 32,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_2.txt",
+"p": 17,
+"n": 39,
+"k": 3,
+"lines": 118,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_2.txt",
+"p": 17,
+"n": 39,
+"k": 5,
+"lines": 34,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_3.txt",
+"p": 17,
+"n": 39,
+"k": 3,
+"lines": 116,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_3.txt",
+"p": 17,
+"n": 39,
+"k": 5,
+"lines": 34,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_4.txt",
+"p": 17,
+"n": 39,
+"k": 3,
+"lines": 114,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_4.txt",
+"p": 17,
+"n": 39,
+"k": 5,
+"lines": 32,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_5.txt",
+"p": 17,
+"n": 39,
+"k": 3,
+"lines": 112,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_5.txt",
+"p": 17,
+"n": 39,
+"k": 5,
+"lines": 38,
+"rankQ": 38,
+"defects": {
+"2": 1,
+"3": 1
+}
+},
+{
+"file": "PG2_17_cap5_s39_6.txt",
+"p": 17,
+"n": 39,
+"k": 3,
+"lines": 106,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s39_6.txt",
+"p": 17,
+"n": 39,
+"k": 5,
+"lines": 38,
+"rankQ": 38,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s40_1.txt",
+"p": 17,
+"n": 40,
+"k": 3,
+"lines": 124,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_1.txt",
+"p": 17,
+"n": 40,
+"k": 5,
+"lines": 37,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_2.txt",
+"p": 17,
+"n": 40,
+"k": 3,
+"lines": 115,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_2.txt",
+"p": 17,
+"n": 40,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_3.txt",
+"p": 17,
+"n": 40,
+"k": 3,
+"lines": 116,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_3.txt",
+"p": 17,
+"n": 40,
+"k": 5,
+"lines": 35,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_4.txt",
+"p": 17,
+"n": 40,
+"k": 3,
+"lines": 117,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_4.txt",
+"p": 17,
+"n": 40,
+"k": 5,
+"lines": 32,
+"rankQ": 32,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_5.txt",
+"p": 17,
+"n": 40,
+"k": 3,
+"lines": 117,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_5.txt",
+"p": 17,
+"n": 40,
+"k": 5,
+"lines": 30,
+"rankQ": 30,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_6.txt",
+"p": 17,
+"n": 40,
+"k": 3,
+"lines": 112,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s40_6.txt",
+"p": 17,
+"n": 40,
+"k": 5,
+"lines": 41,
+"rankQ": 40,
+"defects": {
+"3": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s41_1.txt",
+"p": 17,
+"n": 41,
+"k": 3,
+"lines": 125,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_1.txt",
+"p": 17,
+"n": 41,
+"k": 5,
+"lines": 34,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_2.txt",
+"p": 17,
+"n": 41,
+"k": 3,
+"lines": 120,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_2.txt",
+"p": 17,
+"n": 41,
+"k": 5,
+"lines": 39,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_3.txt",
+"p": 17,
+"n": 41,
+"k": 3,
+"lines": 130,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_3.txt",
+"p": 17,
+"n": 41,
+"k": 5,
+"lines": 35,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_4.txt",
+"p": 17,
+"n": 41,
+"k": 3,
+"lines": 124,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_4.txt",
+"p": 17,
+"n": 41,
+"k": 5,
+"lines": 39,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_5.txt",
+"p": 17,
+"n": 41,
+"k": 3,
+"lines": 119,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_5.txt",
+"p": 17,
+"n": 41,
+"k": 5,
+"lines": 38,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_6.txt",
+"p": 17,
+"n": 41,
+"k": 3,
+"lines": 122,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s41_6.txt",
+"p": 17,
+"n": 41,
+"k": 5,
+"lines": 37,
+"rankQ": 37,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s42_1.txt",
+"p": 17,
+"n": 42,
+"k": 3,
+"lines": 130,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s42_1.txt",
+"p": 17,
+"n": 42,
+"k": 5,
+"lines": 40,
+"rankQ": 40,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_17_cap5_s42_2.txt",
+"p": 17,
+"n": 42,
+"k": 3,
+"lines": 128,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s42_2.txt",
+"p": 17,
+"n": 42,
+"k": 5,
+"lines": 42,
+"rankQ": 42,
+"defects": {
+"5": 2,
+"13": 1,
+"23": 1,
+"29": 1,
+"97": 1
+}
+},
+{
+"file": "PG2_17_cap5_s42_3.txt",
+"p": 17,
+"n": 42,
+"k": 3,
+"lines": 127,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s42_3.txt",
+"p": 17,
+"n": 42,
+"k": 5,
+"lines": 43,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s42_4.txt",
+"p": 17,
+"n": 42,
+"k": 3,
+"lines": 124,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s42_4.txt",
+"p": 17,
+"n": 42,
+"k": 5,
+"lines": 46,
+"rankQ": 42,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s42_5.txt",
+"p": 17,
+"n": 42,
+"k": 3,
+"lines": 128,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s42_5.txt",
+"p": 17,
+"n": 42,
+"k": 5,
+"lines": 40,
+"rankQ": 40,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_17_cap5_s42_6.txt",
+"p": 17,
+"n": 42,
+"k": 3,
+"lines": 130,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s42_6.txt",
+"p": 17,
+"n": 42,
+"k": 5,
+"lines": 40,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s43_1.txt",
+"p": 17,
+"n": 43,
+"k": 3,
+"lines": 133,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s43_1.txt",
+"p": 17,
+"n": 43,
+"k": 5,
+"lines": 47,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s43_2.txt",
+"p": 17,
+"n": 43,
+"k": 3,
+"lines": 138,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s43_2.txt",
+"p": 17,
+"n": 43,
+"k": 5,
+"lines": 40,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s43_3.txt",
+"p": 17,
+"n": 43,
+"k": 3,
+"lines": 129,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s43_3.txt",
+"p": 17,
+"n": 43,
+"k": 5,
+"lines": 43,
+"rankQ": 43,
+"defects": {
+"3": 1,
+"5": 1,
+"23": 1,
+"47": 1
+}
+},
+{
+"file": "PG2_17_cap5_s43_4.txt",
+"p": 17,
+"n": 43,
+"k": 3,
+"lines": 137,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s43_4.txt",
+"p": 17,
+"n": 43,
+"k": 5,
+"lines": 43,
+"rankQ": 43,
+"defects": {
+"2": 2,
+"3": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s43_5.txt",
+"p": 17,
+"n": 43,
+"k": 3,
+"lines": 131,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s43_5.txt",
+"p": 17,
+"n": 43,
+"k": 5,
+"lines": 43,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s43_6.txt",
+"p": 17,
+"n": 43,
+"k": 3,
+"lines": 135,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s43_6.txt",
+"p": 17,
+"n": 43,
+"k": 5,
+"lines": 47,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s44_1.txt",
+"p": 17,
+"n": 44,
+"k": 3,
+"lines": 131,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s44_1.txt",
+"p": 17,
+"n": 44,
+"k": 5,
+"lines": 52,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s44_2.txt",
+"p": 17,
+"n": 44,
+"k": 3,
+"lines": 139,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s44_2.txt",
+"p": 17,
+"n": 44,
+"k": 5,
+"lines": 48,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s44_3.txt",
+"p": 17,
+"n": 44,
+"k": 3,
+"lines": 141,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s44_3.txt",
+"p": 17,
+"n": 44,
+"k": 5,
+"lines": 48,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s44_4.txt",
+"p": 17,
+"n": 44,
+"k": 3,
+"lines": 140,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s44_4.txt",
+"p": 17,
+"n": 44,
+"k": 5,
+"lines": 51,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s44_5.txt",
+"p": 17,
+"n": 44,
+"k": 3,
+"lines": 140,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s44_5.txt",
+"p": 17,
+"n": 44,
+"k": 5,
+"lines": 47,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s44_6.txt",
+"p": 17,
+"n": 44,
+"k": 3,
+"lines": 139,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s44_6.txt",
+"p": 17,
+"n": 44,
+"k": 5,
+"lines": 46,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s44_7.txt",
+"p": 17,
+"n": 44,
+"k": 3,
+"lines": 139,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s44_7.txt",
+"p": 17,
+"n": 44,
+"k": 5,
+"lines": 42,
+"rankQ": 42,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_17_cap5_s45_1.txt",
+"p": 17,
+"n": 45,
+"k": 3,
+"lines": 153,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s45_1.txt",
+"p": 17,
+"n": 45,
+"k": 5,
+"lines": 52,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s45_2.txt",
+"p": 17,
+"n": 45,
+"k": 3,
+"lines": 148,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s45_2.txt",
+"p": 17,
+"n": 45,
+"k": 5,
+"lines": 51,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s45_3.txt",
+"p": 17,
+"n": 45,
+"k": 3,
+"lines": 144,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s45_3.txt",
+"p": 17,
+"n": 45,
+"k": 5,
+"lines": 49,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s45_4.txt",
+"p": 17,
+"n": 45,
+"k": 3,
+"lines": 147,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s45_4.txt",
+"p": 17,
+"n": 45,
+"k": 5,
+"lines": 52,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s45_5.txt",
+"p": 17,
+"n": 45,
+"k": 3,
+"lines": 147,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s45_5.txt",
+"p": 17,
+"n": 45,
+"k": 5,
+"lines": 50,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s45_6.txt",
+"p": 17,
+"n": 45,
+"k": 3,
+"lines": 144,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s45_6.txt",
+"p": 17,
+"n": 45,
+"k": 5,
+"lines": 49,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s46_1.txt",
+"p": 17,
+"n": 46,
+"k": 3,
+"lines": 148,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s46_1.txt",
+"p": 17,
+"n": 46,
+"k": 5,
+"lines": 52,
+"rankQ": 46,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s46_2.txt",
+"p": 17,
+"n": 46,
+"k": 3,
+"lines": 150,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s46_2.txt",
+"p": 17,
+"n": 46,
+"k": 5,
+"lines": 58,
+"rankQ": 46,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s46_3.txt",
+"p": 17,
+"n": 46,
+"k": 3,
+"lines": 148,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s46_3.txt",
+"p": 17,
+"n": 46,
+"k": 5,
+"lines": 56,
+"rankQ": 46,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s46_4.txt",
+"p": 17,
+"n": 46,
+"k": 3,
+"lines": 152,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s46_4.txt",
+"p": 17,
+"n": 46,
+"k": 5,
+"lines": 52,
+"rankQ": 46,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s46_5.txt",
+"p": 17,
+"n": 46,
+"k": 3,
+"lines": 156,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s46_5.txt",
+"p": 17,
+"n": 46,
+"k": 5,
+"lines": 52,
+"rankQ": 46,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s46_6.txt",
+"p": 17,
+"n": 46,
+"k": 3,
+"lines": 146,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s46_6.txt",
+"p": 17,
+"n": 46,
+"k": 5,
+"lines": 56,
+"rankQ": 46,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s47_1.txt",
+"p": 17,
+"n": 47,
+"k": 3,
+"lines": 155,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s47_1.txt",
+"p": 17,
+"n": 47,
+"k": 5,
+"lines": 57,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s47_2.txt",
+"p": 17,
+"n": 47,
+"k": 3,
+"lines": 156,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s47_2.txt",
+"p": 17,
+"n": 47,
+"k": 5,
+"lines": 58,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s47_3.txt",
+"p": 17,
+"n": 47,
+"k": 3,
+"lines": 160,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s47_3.txt",
+"p": 17,
+"n": 47,
+"k": 5,
+"lines": 54,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s47_4.txt",
+"p": 17,
+"n": 47,
+"k": 3,
+"lines": 156,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s47_4.txt",
+"p": 17,
+"n": 47,
+"k": 5,
+"lines": 58,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s47_5.txt",
+"p": 17,
+"n": 47,
+"k": 3,
+"lines": 155,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s47_5.txt",
+"p": 17,
+"n": 47,
+"k": 5,
+"lines": 61,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s47_6.txt",
+"p": 17,
+"n": 47,
+"k": 3,
+"lines": 161,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s47_6.txt",
+"p": 17,
+"n": 47,
+"k": 5,
+"lines": 53,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s48_1.txt",
+"p": 17,
+"n": 48,
+"k": 3,
+"lines": 155,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s48_1.txt",
+"p": 17,
+"n": 48,
+"k": 5,
+"lines": 66,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s48_2.txt",
+"p": 17,
+"n": 48,
+"k": 3,
+"lines": 156,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s48_2.txt",
+"p": 17,
+"n": 48,
+"k": 5,
+"lines": 63,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s48_3.txt",
+"p": 17,
+"n": 48,
+"k": 3,
+"lines": 161,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s48_3.txt",
+"p": 17,
+"n": 48,
+"k": 5,
+"lines": 60,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s48_4.txt",
+"p": 17,
+"n": 48,
+"k": 3,
+"lines": 165,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s48_4.txt",
+"p": 17,
+"n": 48,
+"k": 5,
+"lines": 62,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s48_5.txt",
+"p": 17,
+"n": 48,
+"k": 3,
+"lines": 163,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s48_5.txt",
+"p": 17,
+"n": 48,
+"k": 5,
+"lines": 64,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s48_6.txt",
+"p": 17,
+"n": 48,
+"k": 3,
+"lines": 161,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s48_6.txt",
+"p": 17,
+"n": 48,
+"k": 5,
+"lines": 60,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s49_1.txt",
+"p": 17,
+"n": 49,
+"k": 3,
+"lines": 168,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s49_1.txt",
+"p": 17,
+"n": 49,
+"k": 5,
+"lines": 67,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s49_2.txt",
+"p": 17,
+"n": 49,
+"k": 3,
+"lines": 165,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s49_2.txt",
+"p": 17,
+"n": 49,
+"k": 5,
+"lines": 68,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s49_3.txt",
+"p": 17,
+"n": 49,
+"k": 3,
+"lines": 161,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s49_3.txt",
+"p": 17,
+"n": 49,
+"k": 5,
+"lines": 68,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s49_4.txt",
+"p": 17,
+"n": 49,
+"k": 3,
+"lines": 164,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s49_4.txt",
+"p": 17,
+"n": 49,
+"k": 5,
+"lines": 59,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s49_5.txt",
+"p": 17,
+"n": 49,
+"k": 3,
+"lines": 165,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s49_5.txt",
+"p": 17,
+"n": 49,
+"k": 5,
+"lines": 64,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s49_6.txt",
+"p": 17,
+"n": 49,
+"k": 3,
+"lines": 167,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s49_6.txt",
+"p": 17,
+"n": 49,
+"k": 5,
+"lines": 66,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s50_1.txt",
+"p": 17,
+"n": 50,
+"k": 3,
+"lines": 170,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s50_1.txt",
+"p": 17,
+"n": 50,
+"k": 5,
+"lines": 74,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s50_2.txt",
+"p": 17,
+"n": 50,
+"k": 3,
+"lines": 171,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s50_2.txt",
+"p": 17,
+"n": 50,
+"k": 5,
+"lines": 73,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s50_3.txt",
+"p": 17,
+"n": 50,
+"k": 3,
+"lines": 171,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s50_3.txt",
+"p": 17,
+"n": 50,
+"k": 5,
+"lines": 71,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s50_4.txt",
+"p": 17,
+"n": 50,
+"k": 3,
+"lines": 163,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s50_4.txt",
+"p": 17,
+"n": 50,
+"k": 5,
+"lines": 75,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s50_5.txt",
+"p": 17,
+"n": 50,
+"k": 3,
+"lines": 178,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s50_5.txt",
+"p": 17,
+"n": 50,
+"k": 5,
+"lines": 70,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s50_6.txt",
+"p": 17,
+"n": 50,
+"k": 3,
+"lines": 167,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s50_6.txt",
+"p": 17,
+"n": 50,
+"k": 5,
+"lines": 75,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s51_1.txt",
+"p": 17,
+"n": 51,
+"k": 3,
+"lines": 176,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s51_1.txt",
+"p": 17,
+"n": 51,
+"k": 5,
+"lines": 72,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s51_2.txt",
+"p": 17,
+"n": 51,
+"k": 3,
+"lines": 171,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s51_2.txt",
+"p": 17,
+"n": 51,
+"k": 5,
+"lines": 77,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s51_3.txt",
+"p": 17,
+"n": 51,
+"k": 3,
+"lines": 169,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s51_3.txt",
+"p": 17,
+"n": 51,
+"k": 5,
+"lines": 79,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s51_4.txt",
+"p": 17,
+"n": 51,
+"k": 3,
+"lines": 177,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s51_4.txt",
+"p": 17,
+"n": 51,
+"k": 5,
+"lines": 81,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s51_5.txt",
+"p": 17,
+"n": 51,
+"k": 3,
+"lines": 179,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s51_5.txt",
+"p": 17,
+"n": 51,
+"k": 5,
+"lines": 75,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s51_6.txt",
+"p": 17,
+"n": 51,
+"k": 3,
+"lines": 172,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s51_6.txt",
+"p": 17,
+"n": 51,
+"k": 5,
+"lines": 80,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s51_7.txt",
+"p": 17,
+"n": 51,
+"k": 3,
+"lines": 177,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s51_7.txt",
+"p": 17,
+"n": 51,
+"k": 5,
+"lines": 79,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s52_1.txt",
+"p": 17,
+"n": 52,
+"k": 3,
+"lines": 186,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s52_1.txt",
+"p": 17,
+"n": 52,
+"k": 5,
+"lines": 81,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s52_2.txt",
+"p": 17,
+"n": 52,
+"k": 3,
+"lines": 182,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s52_2.txt",
+"p": 17,
+"n": 52,
+"k": 5,
+"lines": 85,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s52_3.txt",
+"p": 17,
+"n": 52,
+"k": 3,
+"lines": 185,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s52_3.txt",
+"p": 17,
+"n": 52,
+"k": 5,
+"lines": 82,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s52_4.txt",
+"p": 17,
+"n": 52,
+"k": 3,
+"lines": 179,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s52_4.txt",
+"p": 17,
+"n": 52,
+"k": 5,
+"lines": 82,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s52_5.txt",
+"p": 17,
+"n": 52,
+"k": 3,
+"lines": 184,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s52_5.txt",
+"p": 17,
+"n": 52,
+"k": 5,
+"lines": 81,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s52_6.txt",
+"p": 17,
+"n": 52,
+"k": 3,
+"lines": 187,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s52_6.txt",
+"p": 17,
+"n": 52,
+"k": 5,
+"lines": 78,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s53_1.txt",
+"p": 17,
+"n": 53,
+"k": 3,
+"lines": 184,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s53_1.txt",
+"p": 17,
+"n": 53,
+"k": 5,
+"lines": 89,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s53_2.txt",
+"p": 17,
+"n": 53,
+"k": 3,
+"lines": 189,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s53_2.txt",
+"p": 17,
+"n": 53,
+"k": 5,
+"lines": 86,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s53_3.txt",
+"p": 17,
+"n": 53,
+"k": 3,
+"lines": 177,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s53_3.txt",
+"p": 17,
+"n": 53,
+"k": 5,
+"lines": 90,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s53_4.txt",
+"p": 17,
+"n": 53,
+"k": 3,
+"lines": 181,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s53_4.txt",
+"p": 17,
+"n": 53,
+"k": 5,
+"lines": 88,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s53_5.txt",
+"p": 17,
+"n": 53,
+"k": 3,
+"lines": 183,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s53_5.txt",
+"p": 17,
+"n": 53,
+"k": 5,
+"lines": 88,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_17_cap5_s53_6.txt",
+"p": 17,
+"n": 53,
+"k": 3,
+"lines": 187,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_17_cap5_s53_6.txt",
+"p": 17,
+"n": 53,
+"k": 5,
+"lines": 86,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s33_1.txt",
+"p": 19,
+"n": 33,
+"k": 3,
+"lines": 75,
+"rankQ": 33,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_19_cap5_s33_1.txt",
+"p": 19,
+"n": 33,
+"k": 5,
+"lines": 24,
+"rankQ": 23,
+"defects": {
+"2": 2,
+"3": 3
+}
+},
+{
+"file": "PG2_19_cap5_s34_1.txt",
+"p": 19,
+"n": 34,
+"k": 3,
+"lines": 75,
+"rankQ": 34,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_19_cap5_s34_1.txt",
+"p": 19,
+"n": 34,
+"k": 5,
+"lines": 27,
+"rankQ": 26,
+"defects": {
+"2": 2,
+"3": 3
+}
+},
+{
+"file": "PG2_19_cap5_s34_2.txt",
+"p": 19,
+"n": 34,
+"k": 3,
+"lines": 78,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s34_2.txt",
+"p": 19,
+"n": 34,
+"k": 5,
+"lines": 26,
+"rankQ": 25,
+"defects": {
+"2": 2,
+"3": 3
+}
+},
+{
+"file": "PG2_19_cap5_s34_3.txt",
+"p": 19,
+"n": 34,
+"k": 3,
+"lines": 79,
+"rankQ": 34,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s34_3.txt",
+"p": 19,
+"n": 34,
+"k": 5,
+"lines": 25,
+"rankQ": 24,
+"defects": {
+"2": 2,
+"3": 3
+}
+},
+{
+"file": "PG2_19_cap5_s35_1.txt",
+"p": 19,
+"n": 35,
+"k": 3,
+"lines": 83,
+"rankQ": 35,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s35_1.txt",
+"p": 19,
+"n": 35,
+"k": 5,
+"lines": 29,
+"rankQ": 28,
+"defects": {
+"2": 2,
+"3": 3
+}
+},
+{
+"file": "PG2_19_cap5_s36_1.txt",
+"p": 19,
+"n": 36,
+"k": 3,
+"lines": 84,
+"rankQ": 36,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s36_1.txt",
+"p": 19,
+"n": 36,
+"k": 5,
+"lines": 31,
+"rankQ": 30,
+"defects": {
+"2": 2,
+"3": 3
+}
+},
+{
+"file": "PG2_19_cap5_s42_1.txt",
+"p": 19,
+"n": 42,
+"k": 3,
+"lines": 124,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s42_1.txt",
+"p": 19,
+"n": 42,
+"k": 5,
+"lines": 38,
+"rankQ": 38,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_1.txt",
+"p": 19,
+"n": 43,
+"k": 3,
+"lines": 136,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_1.txt",
+"p": 19,
+"n": 43,
+"k": 5,
+"lines": 42,
+"rankQ": 42,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_2.txt",
+"p": 19,
+"n": 43,
+"k": 3,
+"lines": 128,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_2.txt",
+"p": 19,
+"n": 43,
+"k": 5,
+"lines": 44,
+"rankQ": 43,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s43_3.txt",
+"p": 19,
+"n": 43,
+"k": 3,
+"lines": 135,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_3.txt",
+"p": 19,
+"n": 43,
+"k": 5,
+"lines": 39,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_4.txt",
+"p": 19,
+"n": 43,
+"k": 3,
+"lines": 143,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_4.txt",
+"p": 19,
+"n": 43,
+"k": 5,
+"lines": 39,
+"rankQ": 39,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_5.txt",
+"p": 19,
+"n": 43,
+"k": 3,
+"lines": 129,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s43_5.txt",
+"p": 19,
+"n": 43,
+"k": 5,
+"lines": 41,
+"rankQ": 41,
+"defects": {
+"2": 1,
+"3": 1
+}
+},
+{
+"file": "PG2_19_cap5_s44_1.txt",
+"p": 19,
+"n": 44,
+"k": 3,
+"lines": 135,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s44_1.txt",
+"p": 19,
+"n": 44,
+"k": 5,
+"lines": 44,
+"rankQ": 44,
+"defects": {
+"2": 2,
+"3": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s44_2.txt",
+"p": 19,
+"n": 44,
+"k": 3,
+"lines": 133,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s44_2.txt",
+"p": 19,
+"n": 44,
+"k": 5,
+"lines": 44,
+"rankQ": 44,
+"defects": {
+"2": 1,
+"3": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s44_3.txt",
+"p": 19,
+"n": 44,
+"k": 3,
+"lines": 143,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s44_3.txt",
+"p": 19,
+"n": 44,
+"k": 5,
+"lines": 40,
+"rankQ": 40,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s44_4.txt",
+"p": 19,
+"n": 44,
+"k": 3,
+"lines": 138,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s44_4.txt",
+"p": 19,
+"n": 44,
+"k": 5,
+"lines": 45,
+"rankQ": 44,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s44_5.txt",
+"p": 19,
+"n": 44,
+"k": 3,
+"lines": 144,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s44_5.txt",
+"p": 19,
+"n": 44,
+"k": 5,
+"lines": 41,
+"rankQ": 41,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s45_1.txt",
+"p": 19,
+"n": 45,
+"k": 3,
+"lines": 201,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s45_1.txt",
+"p": 19,
+"n": 45,
+"k": 5,
+"lines": 36,
+"rankQ": 27,
+"defects": {
+"2": 2
+}
+},
+{
+"file": "PG2_19_cap5_s45_2.txt",
+"p": 19,
+"n": 45,
+"k": 3,
+"lines": 144,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s45_2.txt",
+"p": 19,
+"n": 45,
+"k": 5,
+"lines": 51,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s45_3.txt",
+"p": 19,
+"n": 45,
+"k": 3,
+"lines": 152,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s45_3.txt",
+"p": 19,
+"n": 45,
+"k": 5,
+"lines": 47,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s45_4.txt",
+"p": 19,
+"n": 45,
+"k": 3,
+"lines": 144,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s45_4.txt",
+"p": 19,
+"n": 45,
+"k": 5,
+"lines": 47,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s45_5.txt",
+"p": 19,
+"n": 45,
+"k": 3,
+"lines": 154,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s45_5.txt",
+"p": 19,
+"n": 45,
+"k": 5,
+"lines": 43,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s45_6.txt",
+"p": 19,
+"n": 45,
+"k": 3,
+"lines": 143,
+"rankQ": 45,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s45_6.txt",
+"p": 19,
+"n": 45,
+"k": 5,
+"lines": 46,
+"rankQ": 45,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s46_1.txt",
+"p": 19,
+"n": 46,
+"k": 3,
+"lines": 150,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s46_1.txt",
+"p": 19,
+"n": 46,
+"k": 5,
+"lines": 50,
+"rankQ": 46,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s46_2.txt",
+"p": 19,
+"n": 46,
+"k": 3,
+"lines": 156,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s46_2.txt",
+"p": 19,
+"n": 46,
+"k": 5,
+"lines": 48,
+"rankQ": 46,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s46_3.txt",
+"p": 19,
+"n": 46,
+"k": 3,
+"lines": 153,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s46_3.txt",
+"p": 19,
+"n": 46,
+"k": 5,
+"lines": 51,
+"rankQ": 46,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s46_4.txt",
+"p": 19,
+"n": 46,
+"k": 3,
+"lines": 149,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s46_4.txt",
+"p": 19,
+"n": 46,
+"k": 5,
+"lines": 49,
+"rankQ": 46,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s46_5.txt",
+"p": 19,
+"n": 46,
+"k": 3,
+"lines": 165,
+"rankQ": 46,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s46_5.txt",
+"p": 19,
+"n": 46,
+"k": 5,
+"lines": 43,
+"rankQ": 43,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s47_1.txt",
+"p": 19,
+"n": 47,
+"k": 3,
+"lines": 156,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s47_1.txt",
+"p": 19,
+"n": 47,
+"k": 5,
+"lines": 48,
+"rankQ": 47,
+"defects": {
+"3": 1,
+"5": 1,
+"19": 1
+}
+},
+{
+"file": "PG2_19_cap5_s47_2.txt",
+"p": 19,
+"n": 47,
+"k": 3,
+"lines": 158,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s47_2.txt",
+"p": 19,
+"n": 47,
+"k": 5,
+"lines": 52,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s47_3.txt",
+"p": 19,
+"n": 47,
+"k": 3,
+"lines": 160,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s47_3.txt",
+"p": 19,
+"n": 47,
+"k": 5,
+"lines": 46,
+"rankQ": 46,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s47_4.txt",
+"p": 19,
+"n": 47,
+"k": 3,
+"lines": 162,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s47_4.txt",
+"p": 19,
+"n": 47,
+"k": 5,
+"lines": 50,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s47_5.txt",
+"p": 19,
+"n": 47,
+"k": 3,
+"lines": 160,
+"rankQ": 47,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s47_5.txt",
+"p": 19,
+"n": 47,
+"k": 5,
+"lines": 48,
+"rankQ": 47,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s48_1.txt",
+"p": 19,
+"n": 48,
+"k": 3,
+"lines": 166,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s48_1.txt",
+"p": 19,
+"n": 48,
+"k": 5,
+"lines": 55,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s48_2.txt",
+"p": 19,
+"n": 48,
+"k": 3,
+"lines": 172,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s48_2.txt",
+"p": 19,
+"n": 48,
+"k": 5,
+"lines": 51,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s48_3.txt",
+"p": 19,
+"n": 48,
+"k": 3,
+"lines": 161,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s48_3.txt",
+"p": 19,
+"n": 48,
+"k": 5,
+"lines": 58,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s48_4.txt",
+"p": 19,
+"n": 48,
+"k": 3,
+"lines": 175,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s48_4.txt",
+"p": 19,
+"n": 48,
+"k": 5,
+"lines": 54,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s48_5.txt",
+"p": 19,
+"n": 48,
+"k": 3,
+"lines": 168,
+"rankQ": 48,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s48_5.txt",
+"p": 19,
+"n": 48,
+"k": 5,
+"lines": 57,
+"rankQ": 48,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s49_1.txt",
+"p": 19,
+"n": 49,
+"k": 3,
+"lines": 162,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s49_1.txt",
+"p": 19,
+"n": 49,
+"k": 5,
+"lines": 69,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s49_2.txt",
+"p": 19,
+"n": 49,
+"k": 3,
+"lines": 172,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s49_2.txt",
+"p": 19,
+"n": 49,
+"k": 5,
+"lines": 57,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s49_3.txt",
+"p": 19,
+"n": 49,
+"k": 3,
+"lines": 171,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s49_3.txt",
+"p": 19,
+"n": 49,
+"k": 5,
+"lines": 60,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s49_4.txt",
+"p": 19,
+"n": 49,
+"k": 3,
+"lines": 167,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s49_4.txt",
+"p": 19,
+"n": 49,
+"k": 5,
+"lines": 58,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s49_5.txt",
+"p": 19,
+"n": 49,
+"k": 3,
+"lines": 180,
+"rankQ": 49,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s49_5.txt",
+"p": 19,
+"n": 49,
+"k": 5,
+"lines": 59,
+"rankQ": 49,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s50_1.txt",
+"p": 19,
+"n": 50,
+"k": 3,
+"lines": 181,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s50_1.txt",
+"p": 19,
+"n": 50,
+"k": 5,
+"lines": 65,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s50_2.txt",
+"p": 19,
+"n": 50,
+"k": 3,
+"lines": 175,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s50_2.txt",
+"p": 19,
+"n": 50,
+"k": 5,
+"lines": 61,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s50_3.txt",
+"p": 19,
+"n": 50,
+"k": 3,
+"lines": 181,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s50_3.txt",
+"p": 19,
+"n": 50,
+"k": 5,
+"lines": 65,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s50_4.txt",
+"p": 19,
+"n": 50,
+"k": 3,
+"lines": 168,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s50_4.txt",
+"p": 19,
+"n": 50,
+"k": 5,
+"lines": 70,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s50_5.txt",
+"p": 19,
+"n": 50,
+"k": 3,
+"lines": 176,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s50_5.txt",
+"p": 19,
+"n": 50,
+"k": 5,
+"lines": 62,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s50_6.txt",
+"p": 19,
+"n": 50,
+"k": 3,
+"lines": 181,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s50_6.txt",
+"p": 19,
+"n": 50,
+"k": 5,
+"lines": 61,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s51_1.txt",
+"p": 19,
+"n": 51,
+"k": 3,
+"lines": 179,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s51_1.txt",
+"p": 19,
+"n": 51,
+"k": 5,
+"lines": 71,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s51_2.txt",
+"p": 19,
+"n": 51,
+"k": 3,
+"lines": 192,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s51_2.txt",
+"p": 19,
+"n": 51,
+"k": 5,
+"lines": 68,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s51_3.txt",
+"p": 19,
+"n": 51,
+"k": 3,
+"lines": 181,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s51_3.txt",
+"p": 19,
+"n": 51,
+"k": 5,
+"lines": 71,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s51_4.txt",
+"p": 19,
+"n": 51,
+"k": 3,
+"lines": 181,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s51_4.txt",
+"p": 19,
+"n": 51,
+"k": 5,
+"lines": 69,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s51_5.txt",
+"p": 19,
+"n": 51,
+"k": 3,
+"lines": 183,
+"rankQ": 51,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s51_5.txt",
+"p": 19,
+"n": 51,
+"k": 5,
+"lines": 65,
+"rankQ": 51,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s52_1.txt",
+"p": 19,
+"n": 52,
+"k": 3,
+"lines": 190,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s52_1.txt",
+"p": 19,
+"n": 52,
+"k": 5,
+"lines": 69,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s52_2.txt",
+"p": 19,
+"n": 52,
+"k": 3,
+"lines": 197,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s52_2.txt",
+"p": 19,
+"n": 52,
+"k": 5,
+"lines": 70,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s52_3.txt",
+"p": 19,
+"n": 52,
+"k": 3,
+"lines": 195,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s52_3.txt",
+"p": 19,
+"n": 52,
+"k": 5,
+"lines": 72,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s52_4.txt",
+"p": 19,
+"n": 52,
+"k": 3,
+"lines": 189,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s52_4.txt",
+"p": 19,
+"n": 52,
+"k": 5,
+"lines": 72,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s52_5.txt",
+"p": 19,
+"n": 52,
+"k": 3,
+"lines": 185,
+"rankQ": 52,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s52_5.txt",
+"p": 19,
+"n": 52,
+"k": 5,
+"lines": 76,
+"rankQ": 52,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s53_1.txt",
+"p": 19,
+"n": 53,
+"k": 3,
+"lines": 204,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s53_1.txt",
+"p": 19,
+"n": 53,
+"k": 5,
+"lines": 77,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s53_2.txt",
+"p": 19,
+"n": 53,
+"k": 3,
+"lines": 187,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s53_2.txt",
+"p": 19,
+"n": 53,
+"k": 5,
+"lines": 80,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s53_3.txt",
+"p": 19,
+"n": 53,
+"k": 3,
+"lines": 194,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s53_3.txt",
+"p": 19,
+"n": 53,
+"k": 5,
+"lines": 77,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s53_4.txt",
+"p": 19,
+"n": 53,
+"k": 3,
+"lines": 189,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s53_4.txt",
+"p": 19,
+"n": 53,
+"k": 5,
+"lines": 80,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s53_5.txt",
+"p": 19,
+"n": 53,
+"k": 3,
+"lines": 183,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s53_5.txt",
+"p": 19,
+"n": 53,
+"k": 5,
+"lines": 80,
+"rankQ": 53,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s54_1.txt",
+"p": 19,
+"n": 54,
+"k": 3,
+"lines": 201,
+"rankQ": 54,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s54_1.txt",
+"p": 19,
+"n": 54,
+"k": 5,
+"lines": 81,
+"rankQ": 54,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s54_2.txt",
+"p": 19,
+"n": 54,
+"k": 3,
+"lines": 197,
+"rankQ": 54,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s54_2.txt",
+"p": 19,
+"n": 54,
+"k": 5,
+"lines": 85,
+"rankQ": 54,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s54_3.txt",
+"p": 19,
+"n": 54,
+"k": 3,
+"lines": 194,
+"rankQ": 54,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s54_3.txt",
+"p": 19,
+"n": 54,
+"k": 5,
+"lines": 82,
+"rankQ": 54,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s54_4.txt",
+"p": 19,
+"n": 54,
+"k": 3,
+"lines": 197,
+"rankQ": 54,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s54_4.txt",
+"p": 19,
+"n": 54,
+"k": 5,
+"lines": 83,
+"rankQ": 54,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s54_5.txt",
+"p": 19,
+"n": 54,
+"k": 3,
+"lines": 196,
+"rankQ": 54,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s54_5.txt",
+"p": 19,
+"n": 54,
+"k": 5,
+"lines": 82,
+"rankQ": 54,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s55_1.txt",
+"p": 19,
+"n": 55,
+"k": 3,
+"lines": 206,
+"rankQ": 55,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s55_1.txt",
+"p": 19,
+"n": 55,
+"k": 5,
+"lines": 86,
+"rankQ": 55,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s55_2.txt",
+"p": 19,
+"n": 55,
+"k": 3,
+"lines": 203,
+"rankQ": 55,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s55_2.txt",
+"p": 19,
+"n": 55,
+"k": 5,
+"lines": 89,
+"rankQ": 55,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s55_3.txt",
+"p": 19,
+"n": 55,
+"k": 3,
+"lines": 210,
+"rankQ": 55,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s55_3.txt",
+"p": 19,
+"n": 55,
+"k": 5,
+"lines": 84,
+"rankQ": 55,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s55_4.txt",
+"p": 19,
+"n": 55,
+"k": 3,
+"lines": 207,
+"rankQ": 55,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s55_4.txt",
+"p": 19,
+"n": 55,
+"k": 5,
+"lines": 85,
+"rankQ": 55,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s55_5.txt",
+"p": 19,
+"n": 55,
+"k": 3,
+"lines": 209,
+"rankQ": 55,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s55_5.txt",
+"p": 19,
+"n": 55,
+"k": 5,
+"lines": 89,
+"rankQ": 55,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s56_1.txt",
+"p": 19,
+"n": 56,
+"k": 3,
+"lines": 209,
+"rankQ": 56,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s56_1.txt",
+"p": 19,
+"n": 56,
+"k": 5,
+"lines": 94,
+"rankQ": 56,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s56_2.txt",
+"p": 19,
+"n": 56,
+"k": 3,
+"lines": 211,
+"rankQ": 56,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s56_2.txt",
+"p": 19,
+"n": 56,
+"k": 5,
+"lines": 94,
+"rankQ": 56,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s56_3.txt",
+"p": 19,
+"n": 56,
+"k": 3,
+"lines": 210,
+"rankQ": 56,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s56_3.txt",
+"p": 19,
+"n": 56,
+"k": 5,
+"lines": 99,
+"rankQ": 56,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_19_cap5_s56_4.txt",
+"p": 19,
+"n": 56,
+"k": 3,
+"lines": 209,
+"rankQ": 56,
+"defects": {}
+},
+{
+"file": "PG2_19_cap5_s56_4.txt",
+"p": 19,
+"n": 56,
+"k": 5,
+"lines": 94,
+"rankQ": 56,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s53_1.txt",
+"p": 23,
+"n": 53,
+"k": 3,
+"lines": 237,
+"rankQ": 53,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s53_1.txt",
+"p": 23,
+"n": 53,
+"k": 5,
+"lines": 60,
+"rankQ": 53,
+"defects": {
+"2": 6,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s55_1.txt",
+"p": 23,
+"n": 55,
+"k": 3,
+"lines": 214,
+"rankQ": 55,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s55_1.txt",
+"p": 23,
+"n": 55,
+"k": 5,
+"lines": 66,
+"rankQ": 54,
+"defects": {
+"2": 2,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s56_1.txt",
+"p": 23,
+"n": 56,
+"k": 3,
+"lines": 224,
+"rankQ": 56,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s56_1.txt",
+"p": 23,
+"n": 56,
+"k": 5,
+"lines": 77,
+"rankQ": 56,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s57_1.txt",
+"p": 23,
+"n": 57,
+"k": 3,
+"lines": 235,
+"rankQ": 57,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s57_1.txt",
+"p": 23,
+"n": 57,
+"k": 5,
+"lines": 108,
+"rankQ": 57,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s57_2.txt",
+"p": 23,
+"n": 57,
+"k": 3,
+"lines": 250,
+"rankQ": 57,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s57_2.txt",
+"p": 23,
+"n": 57,
+"k": 5,
+"lines": 75,
+"rankQ": 57,
+"defects": {
+"2": 3,
+"5": 1,
+"29": 1
+}
+},
+{
+"file": "PG2_23_cap5_s57_3.txt",
+"p": 23,
+"n": 57,
+"k": 3,
+"lines": 247,
+"rankQ": 57,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s57_3.txt",
+"p": 23,
+"n": 57,
+"k": 5,
+"lines": 78,
+"rankQ": 57,
+"defects": {
+"2": 2,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s57_4.txt",
+"p": 23,
+"n": 57,
+"k": 3,
+"lines": 243,
+"rankQ": 57,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s57_4.txt",
+"p": 23,
+"n": 57,
+"k": 5,
+"lines": 84,
+"rankQ": 57,
+"defects": {
+"2": 1,
+"3": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s58_1.txt",
+"p": 23,
+"n": 58,
+"k": 3,
+"lines": 247,
+"rankQ": 58,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s58_1.txt",
+"p": 23,
+"n": 58,
+"k": 5,
+"lines": 81,
+"rankQ": 58,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s58_2.txt",
+"p": 23,
+"n": 58,
+"k": 3,
+"lines": 253,
+"rankQ": 58,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s58_2.txt",
+"p": 23,
+"n": 58,
+"k": 5,
+"lines": 81,
+"rankQ": 58,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s58_3.txt",
+"p": 23,
+"n": 58,
+"k": 3,
+"lines": 247,
+"rankQ": 58,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s58_3.txt",
+"p": 23,
+"n": 58,
+"k": 5,
+"lines": 81,
+"rankQ": 58,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s58_4.txt",
+"p": 23,
+"n": 58,
+"k": 3,
+"lines": 259,
+"rankQ": 58,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s58_4.txt",
+"p": 23,
+"n": 58,
+"k": 5,
+"lines": 81,
+"rankQ": 58,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s58_5.txt",
+"p": 23,
+"n": 58,
+"k": 3,
+"lines": 247,
+"rankQ": 58,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s58_5.txt",
+"p": 23,
+"n": 58,
+"k": 5,
+"lines": 87,
+"rankQ": 58,
+"defects": {
+"2": 2,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s60_1.txt",
+"p": 23,
+"n": 60,
+"k": 3,
+"lines": 247,
+"rankQ": 60,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s60_1.txt",
+"p": 23,
+"n": 60,
+"k": 5,
+"lines": 96,
+"rankQ": 60,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s60_2.txt",
+"p": 23,
+"n": 60,
+"k": 3,
+"lines": 280,
+"rankQ": 60,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s60_2.txt",
+"p": 23,
+"n": 60,
+"k": 5,
+"lines": 87,
+"rankQ": 60,
+"defects": {
+"2": 2,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s60_3.txt",
+"p": 23,
+"n": 60,
+"k": 3,
+"lines": 241,
+"rankQ": 60,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s60_3.txt",
+"p": 23,
+"n": 60,
+"k": 5,
+"lines": 104,
+"rankQ": 60,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s60_4.txt",
+"p": 23,
+"n": 60,
+"k": 3,
+"lines": 253,
+"rankQ": 60,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s60_4.txt",
+"p": 23,
+"n": 60,
+"k": 5,
+"lines": 102,
+"rankQ": 60,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s60_5.txt",
+"p": 23,
+"n": 60,
+"k": 3,
+"lines": 247,
+"rankQ": 60,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s60_5.txt",
+"p": 23,
+"n": 60,
+"k": 5,
+"lines": 96,
+"rankQ": 60,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s61_1.txt",
+"p": 23,
+"n": 61,
+"k": 3,
+"lines": 269,
+"rankQ": 61,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s61_1.txt",
+"p": 23,
+"n": 61,
+"k": 5,
+"lines": 96,
+"rankQ": 61,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s61_2.txt",
+"p": 23,
+"n": 61,
+"k": 3,
+"lines": 257,
+"rankQ": 61,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s61_2.txt",
+"p": 23,
+"n": 61,
+"k": 5,
+"lines": 116,
+"rankQ": 61,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s61_3.txt",
+"p": 23,
+"n": 61,
+"k": 3,
+"lines": 261,
+"rankQ": 61,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s61_3.txt",
+"p": 23,
+"n": 61,
+"k": 5,
+"lines": 112,
+"rankQ": 61,
+"defects": {
+"2": 2,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s61_4.txt",
+"p": 23,
+"n": 61,
+"k": 3,
+"lines": 257,
+"rankQ": 61,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s61_4.txt",
+"p": 23,
+"n": 61,
+"k": 5,
+"lines": 100,
+"rankQ": 61,
+"defects": {
+"2": 2,
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s61_5.txt",
+"p": 23,
+"n": 61,
+"k": 3,
+"lines": 265,
+"rankQ": 61,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s61_5.txt",
+"p": 23,
+"n": 61,
+"k": 5,
+"lines": 108,
+"rankQ": 61,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s61_6.txt",
+"p": 23,
+"n": 61,
+"k": 3,
+"lines": 281,
+"rankQ": 61,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s61_6.txt",
+"p": 23,
+"n": 61,
+"k": 5,
+"lines": 108,
+"rankQ": 61,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s61_7.txt",
+"p": 23,
+"n": 61,
+"k": 3,
+"lines": 257,
+"rankQ": 61,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s61_7.txt",
+"p": 23,
+"n": 61,
+"k": 5,
+"lines": 100,
+"rankQ": 61,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s63_1.txt",
+"p": 23,
+"n": 63,
+"k": 3,
+"lines": 287,
+"rankQ": 63,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s63_1.txt",
+"p": 23,
+"n": 63,
+"k": 5,
+"lines": 105,
+"rankQ": 63,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s63_2.txt",
+"p": 23,
+"n": 63,
+"k": 3,
+"lines": 280,
+"rankQ": 63,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s63_2.txt",
+"p": 23,
+"n": 63,
+"k": 5,
+"lines": 112,
+"rankQ": 63,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s63_3.txt",
+"p": 23,
+"n": 63,
+"k": 3,
+"lines": 287,
+"rankQ": 63,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s63_3.txt",
+"p": 23,
+"n": 63,
+"k": 5,
+"lines": 105,
+"rankQ": 63,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s63_4.txt",
+"p": 23,
+"n": 63,
+"k": 3,
+"lines": 238,
+"rankQ": 63,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s63_4.txt",
+"p": 23,
+"n": 63,
+"k": 5,
+"lines": 126,
+"rankQ": 63,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s63_5.txt",
+"p": 23,
+"n": 63,
+"k": 3,
+"lines": 268,
+"rankQ": 63,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s63_5.txt",
+"p": 23,
+"n": 63,
+"k": 5,
+"lines": 114,
+"rankQ": 63,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s63_6.txt",
+"p": 23,
+"n": 63,
+"k": 3,
+"lines": 259,
+"rankQ": 63,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s63_6.txt",
+"p": 23,
+"n": 63,
+"k": 5,
+"lines": 147,
+"rankQ": 63,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s64_1.txt",
+"p": 23,
+"n": 64,
+"k": 3,
+"lines": 271,
+"rankQ": 64,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s64_1.txt",
+"p": 23,
+"n": 64,
+"k": 5,
+"lines": 120,
+"rankQ": 64,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s64_2.txt",
+"p": 23,
+"n": 64,
+"k": 3,
+"lines": 277,
+"rankQ": 64,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s64_2.txt",
+"p": 23,
+"n": 64,
+"k": 5,
+"lines": 120,
+"rankQ": 64,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s64_3.txt",
+"p": 23,
+"n": 64,
+"k": 3,
+"lines": 277,
+"rankQ": 64,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s64_3.txt",
+"p": 23,
+"n": 64,
+"k": 5,
+"lines": 120,
+"rankQ": 64,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s64_4.txt",
+"p": 23,
+"n": 64,
+"k": 3,
+"lines": 277,
+"rankQ": 64,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s64_4.txt",
+"p": 23,
+"n": 64,
+"k": 5,
+"lines": 114,
+"rankQ": 64,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_23_cap5_s69_1.txt",
+"p": 23,
+"n": 69,
+"k": 3,
+"lines": 305,
+"rankQ": 69,
+"defects": {}
+},
+{
+"file": "PG2_23_cap5_s69_1.txt",
+"p": 23,
+"n": 69,
+"k": 5,
+"lines": 160,
+"rankQ": 69,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_29_cap5_s78_1.txt",
+"p": 29,
+"n": 78,
+"k": 3,
+"lines": 390,
+"rankQ": 78,
+"defects": {}
+},
+{
+"file": "PG2_29_cap5_s78_1.txt",
+"p": 29,
+"n": 78,
+"k": 5,
+"lines": 182,
+"rankQ": 78,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_31_cap5_s75_1.txt",
+"p": 31,
+"n": 75,
+"k": 3,
+"lines": 396,
+"rankQ": 75,
+"defects": {}
+},
+{
+"file": "PG2_31_cap5_s75_1.txt",
+"p": 31,
+"n": 75,
+"k": 5,
+"lines": 180,
+"rankQ": 75,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "PG2_31_cap5_s77_1.txt",
+"p": 31,
+"n": 77,
+"k": 3,
+"lines": 441,
+"rankQ": 77,
+"defects": {}
+},
+{
+"file": "PG2_31_cap5_s77_1.txt",
+"p": 31,
+"n": 77,
+"k": 5,
+"lines": 172,
+"rankQ": 77,
+"defects": {
+"2": 1,
+"5": 1
+}
+},
+{
+"file": "PG2_37_cap5_s77_1.txt",
+"p": 37,
+"n": 77,
+"k": 3,
+"lines": 385,
+"rankQ": 77,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_37_cap5_s77_1.txt",
+"p": 37,
+"n": 77,
+"k": 5,
+"lines": 196,
+"rankQ": 77,
+"defects": {
+"2": 1,
+"5": 1,
+"11": 3
+}
+},
+{
+"file": "PG2_37_cap5_s84_1.txt",
+"p": 37,
+"n": 84,
+"k": 3,
+"lines": 490,
+"rankQ": 84,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_37_cap5_s84_1.txt",
+"p": 37,
+"n": 84,
+"k": 5,
+"lines": 217,
+"rankQ": 84,
+"defects": {
+"2": 1,
+"5": 1,
+"11": 3
+}
+},
+{
+"file": "PG2_37_cap5_s93_1.txt",
+"p": 37,
+"n": 93,
+"k": 3,
+"lines": 597,
+"rankQ": 93,
+"defects": {}
+},
+{
+"file": "PG2_37_cap5_s93_1.txt",
+"p": 37,
+"n": 93,
+"k": 5,
+"lines": 192,
+"rankQ": 93,
+"defects": {
+"2": 4,
+"5": 1,
+"7": 2
+}
+},
+{
+"file": "PG2_43_cap5_s101_1.txt",
+"p": 43,
+"n": 101,
+"k": 3,
+"lines": 721,
+"rankQ": 101,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "PG2_43_cap5_s101_1.txt",
+"p": 43,
+"n": 101,
+"k": 5,
+"lines": 280,
+"rankQ": 101,
+"defects": {
+"2": 8,
+"5": 1,
+"7": 3
+}
+},
+{
+"file": "q7_cap4.txt",
+"p": 7,
+"n": 16,
+"k": 3,
+"lines": 25,
+"rankQ": 16,
+"defects": {}
+},
+{
+"file": "q7_cap4.txt",
+"p": 7,
+"n": 16,
+"k": 4,
+"lines": 12,
+"rankQ": 12,
+"defects": {
+"2": 1
+}
+},
+{
+"file": "q11_cap4.txt",
+"p": 11,
+"n": 21,
+"k": 3,
+"lines": 49,
+"rankQ": 21,
+"defects": {}
+},
+{
+"file": "q11_cap4.txt",
+"p": 11,
+"n": 21,
+"k": 4,
+"lines": 21,
+"rankQ": 21,
+"defects": {
+"2": 9
+}
+},
+{
+"file": "q13_cap5.txt",
+"p": 13,
+"n": 29,
+"k": 3,
+"lines": 58,
+"rankQ": 29,
+"defects": {}
+},
+{
+"file": "q13_cap5.txt",
+"p": 13,
+"n": 29,
+"k": 5,
+"lines": 19,
+"rankQ": 19,
+"defects": {}
+},
+{
+"file": "q17_cap5.txt",
+"p": 17,
+"n": 44,
+"k": 3,
+"lines": 131,
+"rankQ": 44,
+"defects": {}
+},
+{
+"file": "q17_cap5.txt",
+"p": 17,
+"n": 44,
+"k": 5,
+"lines": 52,
+"rankQ": 44,
+"defects": {
+"5": 1
+}
+},
+{
+"file": "q19_cap5.txt",
+"p": 19,
+"n": 50,
+"k": 3,
+"lines": 181,
+"rankQ": 50,
+"defects": {}
+},
+{
+"file": "q19_cap5.txt",
+"p": 19,
+"n": 50,
+"k": 5,
+"lines": 65,
+"rankQ": 50,
+"defects": {
+"5": 1
+}
+}
+]

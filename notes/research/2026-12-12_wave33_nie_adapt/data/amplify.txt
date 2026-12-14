@@ -1,0 +1,4 @@
+p=13 C=5 m=1 |S|=29 |O_i cap S|=[0] |U|=14  => >= 2^14 (1..7)-sets; max load over 200 random T: 7; with T=U: 7
+p=13 C=5 m=2 |S|=29 |O_i cap S|=[0, 0] |U|=28  => >= 2^28 (1..9)-sets; max load over 200 random T: 9; with T=U: 9
+p=17 C=5 m=1 |S|=44 |O_i cap S|=[0] |U|=18  => >= 2^18 (1..7)-sets; max load over 200 random T: 7; with T=U: 7
+p=17 C=5 m=2 |S|=44 |O_i cap S|=[0, 0] |U|=34  => >= 2^34 (1..9)-sets; max load over 200 random T: 9; with T=U: 9

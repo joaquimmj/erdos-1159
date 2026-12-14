@@ -1,0 +1,22 @@
+q=25 k=2 aff bestcap=6 count=12 example a2=1 u2=5 a3=1 u3=11
+q=25 k=3 aff bestcap=6 count=6 example a2=6 u2=0 a3=9 u3=0
+q=25 k=4 aff bestcap>6
+q=25 k=5 aff bestcap=6 count=450 example a2=1 u2=0 a3=2 u3=0
+q=25 k=6 aff bestcap>6
+q=25 k=7 aff bestcap>6
+q=25 k=8 aff bestcap>6
+q=25 k=9 aff bestcap>6
+q=25 k=10 aff bestcap>6
+q=25 k=11 aff bestcap=6 count=30 example a2=5 u2=0 a3=13 u3=0
+q=25 k=12 aff bestcap>6
+q=25 k=13 aff bestcap>6
+q=25 k=14 aff bestcap=6 count=30 example a2=5 u2=0 a3=13 u3=0
+q=25 k=15 aff bestcap>6
+q=25 k=16 aff bestcap>6
+q=25 k=17 aff bestcap>6
+q=25 k=18 aff bestcap>6
+q=25 k=19 aff bestcap>6
+q=25 k=20 aff bestcap=6 count=54 example a2=1 u2=0 a3=1 u3=5
+q=25 k=21 aff bestcap>6
+q=25 k=22 aff bestcap=6 count=6 example a2=6 u2=0 a3=9 u3=0
+q=25 k=23 aff bestcap>6

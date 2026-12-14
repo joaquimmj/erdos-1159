@@ -1,0 +1,55 @@
+# Adversarial review: W42-cofactor-fibres
+
+Reviewer: independent reviewer, 2026-12-13. Budget: 1 core, nice 19, about 15 CPU-minutes. Reviewer code is outside the repo, in a session scratchpad: own prime-field arithmetic, charts, pencils, Newton power sums, divided-difference interpolation, exact alignment DFS, and a PGL(3,11) frame search. For q = 9 and 27 it reuses the field tables of `wave30_closure/scripts/pg.py` only to load the index-based sets, and checks the field axioms on them exhaustively first. No repo file other than this review was written, and nothing was committed.
+
+## Verdict summary
+
+| Claim | Verdict | Notes |
+|---|---|---|
+| Theorem R(a) | **VERIFIED** (hand) | The pole argument (pole order ≥ kt−(k−1) ≥ 1) and the k-th-root-of-unity normalisation are both correct. Note that W_Φ(X,m) = Φ₀(X,m)/Φ(X,m), with Φ₀ the Rédei quotient (see K). |
+| Theorem R(b) | **VERIFIED** (hand + own data) | Implicit hypothesis: d_m + k·u_m = D on M'. State it. Own test: about 7400 random (line, M', cofactor) trials on q7_cap4, Klein and q13_cap5, with u ≤ 2 and both divisor-type and random non-split U. Direct level-wise alignment agreed with the τ_j criterion in 7400/7400 cases. In all 1098 aligned cases (487 of them with D ≥ 1), τ_j was polynomial for every j ≤ p−2. |
+| Theorem R(c) | **VERIFIED** (hand) | "The only invariant is g" is an interpretive remark about what A2* sees. It is not a theorem, so label it as a remark. |
+| Theorem F | **VERIFIED** (hand + data) | Own concurrency constructions (g = 1, all C-secants through a point Q): 1009 aligned out of 1009. All of these have \|M'\| ≤ D+2, so they only weakly test the theorem. |
+| Theorem K | **TRUE, but classical and stated too narrowly** | Λ(X,Y) is monic in X, and the quotient Q of Λ by X^q − X (division in F_q[Y][X]) has total degree e. On every direction with all n_m(c) ≥ 1, Λ(X,m) = (X^q−X)N_m, so Q(X,m) = N_m. Hence Φ₀ = Λ div (X^q − X). This holds over **every F_q**, not only for prime p, and needs no Newton argument. The divisibility of the Rédei polynomial by X^q − X is standard (Blokhuis survey math/0304463; Ball–Lavrauw). Own checks gave 0 failures on all lines of q7_cap4, Klein and q13_cap5, on 130 random uncapped sets at p = 7, 11, 13, on 546 q = 9 witness lines, on 60 q = 27 witness lines, and on 49 random sets over F_9 and F_27. |
+| Cor N | **VERIFIED, with a caveat** | For g < 0 the denominator σ̄ + (k−1)g can be ≤ 0. Then A2* (which needs ā > h) gives no bound at all, so there is still no contradiction. Say this explicitly. |
+| Prop B | **VERIFIED** | This is W40's ā − h = e − ρ̄ − (k−1)ū rewritten with u = f − g: ā − h = σ̄ + (k−1)g. The identity e − ρ − (k−1)f = σ had 0 failures on every Klein line (own code). It holds only where ā > h and \|M'\| > h; say so. |
+| Lemma G | **VERIFIED, constant slightly off** | (√(1+8x)−1)/(4x) is 0.6861 at x = 1/3, but 0.6845 at x = 1/3+1/(3p) for p = 101, and 0.6829 at x = 1/3+2/(3p) (e = p+2, s = 2p+3). So "g ≥ 0.686 f̄ for x ≤ 1/3+1/(3p)" is false as written. Also, the hypothesis "e ≥ p+1" has no upper bound, while the constant needs e = p+O(1). |
+| Lemma T | **VERIFIED** (hand + brute force) | 0 violations at (p,k) = (7,3), (11,4), (13,3). In char 3 with k = 3, s_i drops out of level i, as the memo says. |
+| Sharpened Prop E | **VERIFIED** (implication); counts HEURISTIC | The arithmetic is correct: 131544 vs 1117. |
+| Prop O | **VERIFIED in the uniform-E model** | The s3 "crude" quantity is −(Prop O exponent) − log_p C(N,M), i.e. it includes the union over M'. The §5 table header "rigorous exponent (Prop O) > 0" has the sign inverted. |
+| Overdetermination "proved on the Φ side", Θ(p²) margins | **OVERSTATED** | The uniform-E model treats E_m as a uniform monic polynomial of degree d_m, i.e. d_m independent p-ary values. A real E_m splits over F_p with multiplicities ≤ k−1, and so does s2's own null model (redrawn intercepts). A split E_m carries only log_p(multinomial) ≈ p·H(x)/ln p p-ary digits: about 190 at p = 1009 with x₂ = x₃ = 0.3, against d ≈ 900. So the Θ(p²) margins and the 96–98% are statements about a model that over-counts entropy by a factor ≈ d·ln p/(pH). They do not transfer to the split null model, where at best Θ(p²/log p) is possible and nothing is proved. The memo already says "not about S". It must also say "not about the split null model". |
+| Klein facts | **VERIFIED** (own code) | Stabiliser order 168. Line orbits (21, w=4), (28, w=3), (84, w=1); off-S orbits 28 and 84. Profiles per class are as in the table. On 84/84 tangents, the f = 3 directions are exactly the 28-orbit points. Own search, u ≤ 1: g = 0 gives 8 / 9 / 4 (w = 1/3/4); g ≥ 1 gives 3–4 against own null 3–4. This matches the memo. |
+| "B(0) … all above 2p" | **FALSE as worded** | The w = 4 value is 22.0 = 2p. Write "≥ 2p", or better, "≥ p (Cor N)". |
+| Theorem K admissibility at the centre | **INCOMPLETE** | e ≤ p−2 ⟺ s ≤ 2p−2+w. At C = 4 every line has w ≤ 4, so at s = 2p+2 the condition fails on all lines with w ≤ 3 (not only w = 1, 2), and at s ≥ 2p+3 it fails on every line. |
+| Prime-field search data (§6) | **REPRODUCED** where tested | Klein (all 133 lines): see above. q9_set0 and q9_set10 maxima per g match the memo exactly (nulls agree within randomness). |
+| Char-3 control numbers (§6, §0 row D, TRIED_LOG draft) | **WRONG (script bug)** | `s2_search.py` line 203 computes B(g) with `p = F.p` (the characteristic, 3) instead of q. The correct A2* uses \|A\| = q+e, so B(g) = (e−2g)(q+2g)/(σ̄+2g). Recomputed from `data/s2_search_char3.jsonl`: the formal bound is exceeded in **170/844** records, not 582/844. **None** of these is at g = 0; they are at (q9_set10, g=2) 66, (q9_set6, g=3) 55, (q9_set20, g=2) 36, (q27, g=7) 6, (q9_set0, g=2) 3, (q27, g=6) 3, (q9_set10, g=3) 1. Correct smallest B per g: q27 g = 5..8 is 25.3 / 20.5 / 16.5 / 14.3 (memo: 8.9 / 7.9 / 6.8 / 6.3; 20.5 at g = 6 matches W40's "24 > 20.5"). q9_set0 g = 0..2 is 16.9 / 7.6 / 4.3; q9_set6 g = 1..3 is 11.0 / 7.2 / 6.0; q9_set10 g = 0..3 is 13.5 / 7.3 / 4.3 / 5.0; q9_set20 g = 0..3 is 12.6 / 7.9 / 5.6 / 5.0. The qualitative conclusion survives: q27 g = 7 gives 27 > 16.5, which I reproduced as 27/27 (and 26/26) with own code on w = 1 lines. |
+| Char-3 g = 0 rows as "char-3 structure" | **MISATTRIBUTED** | q9 g = 0 maxima (7/4, 6/3, 6/3) are Theorem K, which holds over F_9 (own check). They are not a characteristic-3 phenomenon, and by Cor N they never exceed B(0). |
+| Novelty / repeat | **Not a repeat** | This executes the W40-defect-ilp untried variant "Cofactor alignment as fibres of a rational function: parameter count; explain Klein via PSL(2,7)". However: (i) Theorem K is classical (Rédei quotient). (ii) R(a)'s "fibres of a rational function" is W40 review R2's statement made precise. (iii) The memo omits W43-structured-alignment (already committed), which covers symmetry-forced alignment including Klein (line-stabiliser orbits ≤ 7 at p = 43, null-level alignment) and lists "cofactors u ≥ 2" as untried. |
+| Labels | **Collisions** | "Theorem K" is W25-Kr-theoremK / W28 K*. "Theorem R" is W12-kahn. "Theorem F" is W30-sumproduct. "Lemma G" is W30-incidence. "Prop B" is used in several entries. In the barrier row and TRIED_LOG entry, prefix them (W42-R, W42-F, W42-K, W42-B, W42-G, W42-O), or rename K to "Rédei-quotient lemma". |
+| Hygiene | **Minor inconsistencies** | The number of sets in the Φ₀ check is given as "twelve prime sets (535 lines)" in §3, "10 prime sets" in the TRIED_LOG draft, and 13 in the lead summary. "u ≤ 2 at p = 7, 11, 13" (§0 row D) disagrees with "≤ 2 at p = 7; Klein 30 lines, arc28 20 lines" elsewhere. Nothing is staged or committed; the directory is untracked via .git/info/exclude (fine). |
+
+## REQUIRED edits
+
+1. **Char-3 bug.** Fix `s2_search.py` line 203 to use q, not `F.p`, and re-run or patch the char-3 summary. Then:
+   - replace "582/844" with "170/844, all at g ≥ 2" in §0 row D, §6, the barrier row and the TRIED_LOG draft;
+   - replace the "smallest formal B(g)" column of the char-3 table with the corrected values above.
+2. **Theorem K.** Give the one-line proof Φ₀ = Λ div (X^q − X), valid over every F_q, and cite it as the classical Rédei divisibility (Blokhuis math/0304463). Drop the novelty claim for K. Remove the prime restriction. Re-attribute the q = 9 g = 0 above-null maxima to Theorem K, not to characteristic 3.
+3. **Overdetermination wording.** In the lead summary, §0 row O, §5 "Answer to the lens question", the barrier row and TRIED_LOG, write: "first-moment bound in the uniform-E model only; this model over-counts the entropy of split E_m (≈ pH/ln p p-ary digits per direction against d_m), so the Θ(p²) margins and the 96–98% transfer neither to the split (intercept-redraw) null model nor to S". Avoid the bare word "Proved". Fix the inverted table header ("Prop O exponent < 0, union over M' included").
+4. **Theorem K admissibility at the centre.** Replace "fails on the w = 1, 2 lines and holds only on lines with w ≥ 4 or so" with: "at s = 2p+2 it holds only on 4-lines (w = 4); at s ≥ 2p+3 on no line".
+5. **Klein.** Change "All are > 2p" to "all ≥ 2p (w = 4: 22.0 = 2p), hence ≥ p as Cor N requires".
+6. **Lemma G constant.** State it as g/f̄ > (√(1+8x)−1)/(4x), which is ≥ 0.686 for x ≤ 1/3 and ≥ 0.682 for x ≤ 1/3+2/(3p), p ≥ 101. Restrict the hypothesis to e ∈ {p+1, p+2} (or e = p+O(1)). Adjust "ū ≤ 0.314 f̄" accordingly (≤ 0.318 f̄).
+7. **Cor N / Prop B.** Add the side conditions: A2* applies only when ā > h, i.e. σ̄ + (k−1)g > 0, and \|M'\| > h. For g < 0 with σ̄ + (k−1)g ≤ 0, A2* gives no bound.
+8. **R(b).** State the hypothesis d_m + k·u_m = D on M'. Mark "the only invariant is g" as a remark.
+9. **Cross-references and labels.**
+   - Add W43-structured-alignment to the inputs and compare with it in the Klein section.
+   - Add "(later: W42-cofactor-fibres)" to the W40-defect-ilp untried variant in TRIED_LOG at commit time.
+   - Prefix the colliding labels (W42-R, W42-F, W42-K, W42-B, W42-G, W42-O) in the barrier row and TRIED_LOG entry.
+10. **Hygiene.** Make the set and line counts consistent across §0, §3, §6, the TRIED_LOG draft and the summary (number of sets in the Φ₀ check; which sets were run at u ≤ 2).
+
+Optional: note that W_Φ = Φ₀/Φ, which makes Theorem R(a) a statement about one ratio of two weighted-degree polynomials.
+
+## GO / NO-GO
+
+GO for archiving as a barrier and refinement row of the W40 Lemma-T barrier, after the required edits. The mathematics (R, F, B, G, T, E′, O-in-model) holds. Theorem K is true but classical. The one material numerical error (char-3 B computed with p = 3) does not change the conclusion. NO-GO as a route: nothing found forces g ≈ f alignment at primes, and the Klein anomaly is fully explained by the trivial g = 0 component.
+
+SURVIVES AS ROUTE TO PROOF: no — the cofactor alignment needed by A2* reduces to fibre degree g ≥ 0.68 f̄ (the W40 dual-curve statement), the only observed prime-field alignment (Klein) is the classical Rédei-quotient component g = 0, which A2* cannot use, and the overdetermination is shown only in a uniform model that over-counts entropy.

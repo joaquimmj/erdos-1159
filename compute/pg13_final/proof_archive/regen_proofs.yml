@@ -1,0 +1,141 @@
+name: regen-proofs
+# DRAFT (not installed): regenerate the DRAT/LRAT proofs of the PG(2,13) paper, check each with every checker, compress,
+# and upload them as artifacts with sha256 manifests (compute/pg13_final/proof_archive/README.md).  To install, copy
+# this file to .github/workflows/regen_proofs.yml.  One job = one chunk of one family:
+#   bash compute/pg13_final/proof_archive/regen_chunk.sh <family> <chunk> <chunks> out
+# Families (items.py --count): T3 (1,711 frames), B627 (3,346 cubes), B739 (18,480), B826 (6,600), B825C (7,680
+# cube-and-conquer leaves) + B825P (30 covers), B825 (6,600, cross-check only), BLX928 (1,016,400 leaves),
+# BLX1031 (435,600 leaves), C (575,148 route-C items) or C:<k>-<s> (one route-C case).
+# Tools are built at pinned commits (drat-trim and CaDiCaL by compute/xcc/tools.sh, which also checks the source
+# hashes of the two LRAT checkers; kissat at KISSAT_PIN).  An item is kept only with verdict OK (regen_item.sh).
+# The job log ends with the summary line of regen_chunk.sh; the artifact holds manifest.tsv, SHA256SUMS, tools.txt and
+# (keep=1) proofs/*.zst.  Artifacts expire after retention_days; download them before that (gh run download).
+on:
+  workflow_dispatch:
+    inputs:
+      family:
+        description: "T3 | B627 | B739 | B826 | B825C | B825P | B825 | BLX928 | BLX1031 | C | C:<k>-<s>"
+        required: true
+      chunks:
+        description: "number of chunks of the family (items j with j % chunks == chunk)"
+        default: "20"
+      only:
+        description: "chunks to run in this dispatch: empty = all (at most 256), or a list/ranges like 0-255,300"
+        default: ""
+      store:
+        description: "DRAT families: keep drat | lrat | both"
+        default: "drat"
+      keep:
+        description: "1 = upload the compressed proofs, 0 = manifests only (hash-only regeneration)"
+        default: "1"
+      zl:
+        description: "zstd level of the kept files"
+        default: "19"
+      par:
+        description: "items in parallel per job (runner has 4 vCPUs; a route-C item uses up to 4 processes)"
+        default: "3"
+      retention_days:
+        description: "artifact retention (days)"
+        default: "30"
+
+env:
+  KISSAT_PIN: 8af8e56f174b778aef3aa45af9f739b2a5f492c2    # kissat 4.0.4
+  CADICAL_BUILD_PIN: e4d9bd93af444c6575a908a24da2c4130cb2a1c7  # CaDiCaL 3.1.0 (also the lrat-trim pin)
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json
+          n = int("${{ inputs.chunks }}")
+          sel = []
+          for t in "${{ inputs.only }}".replace(" ", "").split(","):
+              if not t: continue
+              a, _, b = t.partition("-"); sel += range(int(a), int(b or a) + 1)
+          sel = [c for c in (sel or range(n)) if c < n]
+          assert 0 < len(sel) <= 256, "a dispatch runs at most 256 chunks: use 'only'"
+          print("matrix=" + json.dumps({"chunk": sel}))
+          EOF
+
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h .
+      - name: Build pinned tools
+        run: |
+          sudo apt-get install -y zstd > /dev/null
+          export XB=$PWD/xb TOOLS=
+          source compute/xcc/tools.sh | tee tools_build.txt
+          test -x $XB/xccl -a -x $XB/lrat-check-strict -a -x $XB/lrat-trim
+          (cd $XB/drat-trim-src && test "$(git rev-parse HEAD)" = 2e3b2dc0ecf938addbd779d42877b6ed69d9a985 \
+             && gcc -std=gnu99 -O2 -o drat-trim drat-trim.c)
+          (cd $XB/cadical-src && test "$(git rev-parse HEAD)" = $CADICAL_BUILD_PIN && ./configure > /dev/null && make -j4 > /dev/null)
+          git clone -q https://github.com/arminbiere/kissat.git $XB/kissat-src
+          (cd $XB/kissat-src && git checkout -q $KISSAT_PIN && ./configure > /dev/null && make -j4 > /dev/null)
+          mkdir -p bin
+          ln -s $XB/xccl $XB/lrat-check-strict $XB/lrat-trim $XB/drat-trim-src/drat-trim \
+                $XB/cadical-src/build/cadical $XB/kissat-src/build/kissat bin/
+          for t in bin/*; do echo "BIN $(basename $t) $(sha256sum $(readlink -f $t) | cut -c1-16)"; done | tee -a tools_build.txt
+      - name: Regenerate, check, compress
+        run: |
+          set -o pipefail
+          export BIN=$PWD/bin STORE=${{ inputs.store }} KEEP=${{ inputs.keep }} ZL=${{ inputs.zl }} PAR=${{ inputs.par }}
+          export BUDGET=17500 TMPDIR=$RUNNER_TEMP LZL=$([ "${{ inputs.store }}" = drat ] && echo 1 || echo ${{ inputs.zl }})
+          bash compute/pg13_final/proof_archive/regen_chunk.sh "${{ inputs.family }}" ${{ matrix.chunk }} ${{ inputs.chunks }} out 2>&1 | tail -5
+          cp tools_build.txt out/*/
+          d=$(ls -d out/*/); awk -F'\t' 'NR>1 && $NF!="OK"' $d/manifest.tsv | head -20
+          du -sh out
+          mkdir -p meta && for d in out/*/; do mkdir -p meta/$(basename $d) && cp $d/{manifest.tsv,SHA256SUMS,tools.txt,tools_build.txt} meta/$(basename $d)/; done
+      - id: nm
+        if: always()
+        run: echo "tag=$(echo '${{ inputs.family }}' | tr ':' '_')-${{ matrix.chunk }}of${{ inputs.chunks }}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: proofs-${{ steps.nm.outputs.tag }}
+          path: out/
+          compression-level: 0
+          retention-days: ${{ inputs.retention_days }}
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: meta-${{ steps.nm.outputs.tag }}
+          path: meta/
+          retention-days: ${{ inputs.retention_days }}
+
+  manifest:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: meta-*
+          path: all
+      - name: Merge manifests (proof files are not re-uploaded)
+        run: |
+          mkdir -p m
+          head -1 $(ls all/*/*/manifest.tsv | head -1) > m/manifest.tsv
+          for f in all/*/*/manifest.tsv; do tail -n +2 $f; done | sort >> m/manifest.tsv
+          for d in all/*/*/; do (cd $d && sed "s|  |  $(basename $d)/|" SHA256SUMS); done > m/SHA256SUMS.all
+          awk -F'\t' 'NR>1{n++; if ($NF=="OK") ok++} END{print "items", n, "OK", ok}' m/manifest.tsv | tee m/summary.txt
+          awk '{print $1}' m/SHA256SUMS.all | wc -l | sed 's/^/hashed files /' | tee -a m/summary.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: manifest-${{ github.run_id }}
+          path: m/

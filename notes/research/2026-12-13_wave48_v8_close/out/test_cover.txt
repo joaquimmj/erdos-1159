@@ -1,0 +1,6 @@
+q=4 sigma=0 a=(0, 5, 0, 0) verts=[0, 1, 2] raw_cubes=18 reps=18 models_checked=60 bad=0 exhaustive
+q=4 sigma=1 a=(0, 0, 5, 0) verts=[0, 1] raw_cubes=3 reps=2 models_checked=60 bad=0 exhaustive
+q=5 sigma=0 a=(0, 6, 0, 0) verts=[0, 1] raw_cubes=4 reps=4 models_checked=160 bad=0 exhaustive
+q=9 sigma=0 a=(0, 10, 0, 0) verts=[0, 1] raw_cubes=8 reps=5 models_checked=300 bad=0 capped
+q=8 sigma=0 a=(2, 5, 2, 0) verts=[0, 1] raw_cubes=1890 reps=630 models_checked=100 bad=0 capped
+q=8 sigma=1 a=(0, 2, 5, 2) verts=[0, 1] raw_cubes=1890 reps=630 models_checked=100 bad=0 capped

@@ -1,0 +1,4 @@
+p=13 |A|=39  E direct=15631.0  pencil formula=15631.0
+p=31 |A|=93  E direct=92049.0  pencil formula=92049.0
+p=101 |A|=303  E direct=995479.0  pencil formula=995479.0
+GF(27): G = {(x,x^3)} additively closed: True; max points of G on a non-vertical line: 3; E(G) = |G|^3 = 19683

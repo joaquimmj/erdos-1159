@@ -1,0 +1,2 @@
+p53 window [159,174] 0 3 10000: BEST p=53 C=6 viol=13 size=160 it=7275520 t=120.0
+p61 window [183,201] 0 3 10000: BEST p=61 C=6 viol=40 size=184 it=5191680 t=120.0

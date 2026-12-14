@@ -1,0 +1,5 @@
+{"cube": 0, "cnf_sha": "5211cf97537ef1eb981264565775c288527ca388b69e90d137cc20f465f6a062", "solve": 30.81, "v": "UNSAT", "lrat": "VERIFIED", "check": 3.4, "proof_sha": "1dd7101fa18abbe7dba6baead9ad7ca13ea10eb402fc3bdd247db665c3591d5f", "proof_mb": 131.2}
+{"cube": 1, "cnf_sha": "f50471eff7a3b6b915a3a768e166e4f4bc28102a231d48fe09c51606d42f933e", "solve": 28.49, "v": "UNSAT", "lrat": "VERIFIED", "check": 2.53, "proof_sha": "df69d5147d5c6bf17bca9e3b71eb353e09c01bfe217bc6fe5dc0ba03853717c0", "proof_mb": 124.0}
+{"cube": 2, "cnf_sha": "710b1b871dab7644a37099490687f61007a02d8c4c76a663ac50a1673cc95537", "solve": 22.59, "v": "UNSAT", "lrat": "VERIFIED", "check": 2.42, "proof_sha": "db55130fd49a7da48c331a460535466ed1e1a4ba185b017f0ed80d166e17e811", "proof_mb": 105.8}
+{"cube": 3, "cnf_sha": "a1a2d6fb35a8da430556b67b8fbed0a1454ebe84afed5e96c2760a785321a7f9", "solve": 30.18, "v": "UNSAT", "lrat": "VERIFIED", "check": 2.43, "proof_sha": "ed44b236606ce1d4ce370e78903e09fc763533cabb9815d024beafebaf23824c", "proof_mb": 135.9}
+{"summary": "q8_s0_a3-5-1-0", "verdict": "BUDGET", "cubes": 8, "unsat_verified": 4, "unknown": 0, "wall": 123.0, "agg_sha": null}

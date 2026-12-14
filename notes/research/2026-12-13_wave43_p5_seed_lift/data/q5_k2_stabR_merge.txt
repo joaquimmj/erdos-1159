@@ -1,0 +1,3 @@
+k=2 orbit 0 size 12 G-stab 1 -> orbits reached by moving column c to ell_inf: [0, 0, 1, 1, 1]
+k=2 orbit 1 size 12 G-stab 1 -> orbits reached by moving column c to ell_inf: [1, 1, 0, 0, 0]
+reviewer witness is k=2 orbit 0

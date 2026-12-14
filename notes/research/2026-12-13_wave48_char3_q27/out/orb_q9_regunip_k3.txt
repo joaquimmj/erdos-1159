@@ -1,0 +1,1 @@
+RESULT q=9 map=regunip k=3 nsol=0 complete=True

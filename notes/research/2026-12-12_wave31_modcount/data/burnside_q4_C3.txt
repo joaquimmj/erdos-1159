@@ -1,0 +1,24 @@
+q=4 C=3 |PGL|=60480 N=640  factor(N)={2: 7, 5: 1}
+  ord   1 |cl|      1 cycles {1: 21} Fix 640  
+  ord   2 |cl|    315 cycles {1: 5, 2: 8} Fix 32  N-Fix mod 2 = 0 OK
+  ord   3 |cl|   2240 cycles {1: 3, 3: 6} Fix 10  N-Fix mod 3 = 0 OK
+  ord   3 |cl|    960 cycles {3: 7} Fix 7  N-Fix mod 3 = 0 OK
+  ord   3 |cl|    960 cycles {3: 7} Fix 7  N-Fix mod 3 = 0 OK
+  ord   3 |cl|    336 cycles {1: 6, 3: 5} Fix 10  N-Fix mod 3 = 0 OK
+  ord   3 |cl|    336 cycles {1: 6, 3: 5} Fix 10  N-Fix mod 3 = 0 OK
+  ord   4 |cl|   3780 cycles {1: 1, 2: 2, 4: 4} Fix 8  N-Fix mod 2 = 0 OK
+  ord   5 |cl|   4032 cycles {1: 1, 5: 4} Fix 0  N-Fix mod 5 = 0 OK
+  ord   5 |cl|   4032 cycles {1: 1, 5: 4} Fix 0  N-Fix mod 5 = 0 OK
+  ord   6 |cl|   5040 cycles {1: 2, 2: 2, 3: 1, 6: 2} Fix 2  
+  ord   6 |cl|   5040 cycles {1: 2, 2: 2, 3: 1, 6: 2} Fix 2  
+  ord   7 |cl|   2880 cycles {7: 3} Fix 3  N-Fix mod 7 = 0 OK
+  ord   7 |cl|   2880 cycles {7: 3} Fix 3  N-Fix mod 7 = 0 OK
+  ord  15 |cl|   4032 cycles {1: 1, 5: 1, 15: 1} Fix 0  
+  ord  15 |cl|   4032 cycles {1: 1, 5: 1, 15: 1} Fix 0  
+  ord  15 |cl|   4032 cycles {1: 1, 5: 1, 15: 1} Fix 0  
+  ord  15 |cl|   4032 cycles {1: 1, 5: 1, 15: 1} Fix 0  
+  ord  21 |cl|   2880 cycles {21: 1} Fix 0  
+  ord  21 |cl|   2880 cycles {21: 1} Fix 0  
+  ord  21 |cl|   2880 cycles {21: 1} Fix 0  
+  ord  21 |cl|   2880 cycles {21: 1} Fix 0  
+  #orbits = 120960/60480 = 2.0  integral=True  congruence failures=0

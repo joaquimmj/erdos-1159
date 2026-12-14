@@ -1,0 +1,3 @@
+p19_C6_s30_m4 vars=69525 clauses=352285 UNKNOWN solve=150s
+p19_C6_s30_m5 vars=73727 clauses=359929 UNKNOWN solve=150s
+p19_C6_s30_m6 vars=77165 clauses=366045 UNKNOWN solve=151s

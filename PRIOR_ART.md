@@ -289,6 +289,70 @@ Wording unchanged: "not found in the sources we searched", never "new" or "first
 
 ## 2026-12-10: Nie 2026 (found by the wave-13 rigidity lead)
 
-- J. Nie, "Block Designs with Large Transversal–Block Intersections", arXiv:2609.07736 (Sept 2026), Theorem 1.2: for a uniformly random half R of the points of PG(2,q), whp every transversal of {ℓ∩R} meets some block in ≥ log n/(100 log log n) points. This settles the Er81 design version of #664 negatively (blocks of size > 0.6√n) and the cap form of Alon's random-deletion conjecture at ρ = 1/2. Method: containers for k-arcs plus Janson.
+- J. Nie, "Block Designs with Large Transversal–Block Intersections", arXiv:2609.07736 (Sept 2026), Theorem 1.2: for a uniformly random half R of the points of PG(2,q), whp every transversal of {ℓ∩R} meets some block in ≥ log n/(100 log log n) points. This settles the Er81 design version of #664 negatively (blocks of size > 0.6√n) and the cap form of Alon's random-deletion conjecture at ρ = 1/2. It does **not** settle the size form: Nie §4 quotes Alon's Conjecture 4.7 (*Problems and Results in Extremal Combinatorics V*; whp every transversal B of R has |B|/q ≥ f(q) → ∞, maybe f = Ω(log q)) and states "This conjecture remains open" (TeX source re-read in wave 30, W30-lit-typeset). The wave-1 E02 memo states Alon's Conj. 3.2 (remark191) in this size form, τ(R_{1/2})/q → ∞, so Conj. 3.2 in that form is open too. Precise form of Thm 1.2 (Nie's k-arcs have < k points per line): for k = ⌈log q/(40 log log q)⌉, whp no k-arc of R is a transversal. Method: containers for k-arcs plus Janson.
 - Consequence for the dossier: 01 §1 ("Er81 design version: open"), E01/E02 and the wave-12 memo framing ("needs a rigidity bound") are out of date. #1159 itself (full planes) is not affected.
 - Wave 13 memo (notes/research/2026-12-10_wave13_rigid_kestenband): an any-plane / small-deletion variant (Theorem B) that is a routine corollary of Nie's method; not claimed as new.
+
+## 2026-12-12: waves 36–37 (citation graph of Illés–Pisinger, keyword sweep)
+
+Sources: `notes/research/2026-12-12_wave36_cites_ip/` and `notes/research/2026-12-12_wave36_keyword_sweep/` (both
+independently checked, check.md; nothing status-changing). Reading status: [rev] = zbMATH review, [abs] = abstract,
+[meta] = metadata only.
+- **Boros 1988, *PG(2,p^s), p>2 has property B(p+2)*, Ars Combin. 25, 111–113 (zbMATH; citing papers give 111–114),
+  Zbl 0646.51015** [rev]: **confirmed**. For odd p, PG(2,p^e) has a 2p^e-point blocking set with ≤ p+1 points per line
+  ({y = x^p} ∪ {y = t x^p} ∪ point at infinity of the y-axis, N(t) ∉ {0,1}), so c(PG(2,p^e)) ≤ p+1. Supersedes the
+  "[reported]" status in the seventh pass.
+- **Abbott–Liu, property B(s)** [rev]: Ars Combin. 20 (1985) 217–220, Zbl 0597.05017 (review: c > 2/log 2 "for the
+  planes over a finite field of odd order"; the "q = p^k, k odd" wording above is from BI93, unresolved without the
+  paper); general property B(s): Ars Combin. 7 (1979) 255–260; Discrete Math. 37 (1981) 135–141; Combinatorica 7 (1987)
+  215–219; Ars Combin. 26 (1988) 59–68 (m(n,4) ≤ 33; ≤ 29 for n ≥ 48); also Can. Math. Bull. 23 (1980) 429–435
+  (property B).
+- **Botteldoorn–Coolsaet–Fack** [abs/rev]: PG(2,9), complete classification of minimal blocking sets (15,429,238 up to
+  PΓL), J. Geom. 115 (2024) paper 4, doi 10.1007/s00022-023-00702-5; PG(2,11), all minimal blocking sets with
+  nontrivial automorphism group, J. Combin. Des. 33 (2025) 388–398, doi 10.1002/jcd.21995. No line caps stated; the data
+  would give c for q ≤ 9 and a symmetric-set cross-check at q = 11.
+- **Biliotti–Francot** [rev]: *Parameters for sets of type (m,n) in projective planes of prime power order*, JCTA 86
+  (1999) 395–400, doi 10.1006/jcta.1998.2935, Zbl 0935.51005 (finitely many non-standard (m,n,q) for fixed m; list for
+  m ≤ 1000); *Blocking sets of type (1,k) in a finite projective plane*, Geom. Dedicata 79 (2000) 121–141,
+  doi 10.1023/A:1005169032357, Zbl 0948.51009. With Tallini, J. Geom. 29 (1987) 191–199 (primary source for wave-33
+  Prop. C).
+- **Batten–Dover** [abs+rev]: *Blocking semiovals of type (1,m+1,n+1)*, SIAM J. Discrete Math. 14 (2001) 446–457,
+  doi 10.1137/S0895480100338002, Zbl 1004.51013 (the triangle when q²+q+1 is prime or 3·prime; almost all q ≤ 1024).
+- Illés–Pisinger 2001 (J. Heuristics 7, 59–76): still unreadable; exactly 2 citers (Szőnyi–Gács–Weiner 2003,
+  Gács–Szőnyi 2008). No paper found states c(PG(2,13)) ≥ 5 ("not found in the sources searched").
+- **Watch list (citation only; unrefereed Zenodo deposits by Yi Yu, 2026, not read in full):**
+  doi 10.5281/zenodo.24803087 (translation planes from d-dim spreads, block-design variant of #664; abstract says the
+  universal bound for unrestricted planes remains open); doi 10.5281/zenodo.24803080 (punctured completions of
+  translation planes); doi 10.5281/zenodo.24732985 (punctured André planes); doi 10.5281/zenodo.24762576 (*Partial
+  results on Erdős problems, Part V (1056–1209)*; whether #1159 is covered is unknown).
+
+## 2026-12-13: wave 41 (open-access hunt; forward citations of Boros 1988)
+
+Sources: `notes/research/2026-12-12_wave41_oa_hunt/` and `notes/research/2026-12-12_wave41_forward_boros/` (both
+independently checked, check.md; nothing status-changing). Citations only; no new full text was read for the c(Π)
+papers.
+- **Blokhuis, *Blocking sets in projective and affine planes*, notes for the intensive course, Ghent, April 14–24,
+  1998, 19 pp. (cage.ugent.be/geometry/notes/intensive1998/blo.ps)** [read outside the repo, not stored]: survey of
+  blocking-set sizes, Rédei type, the spectrum, and complements of t-fold blocking sets as (n,k)-arcs. "Erdős" occurs
+  only in a reference title; no Erdős–Silverman–Stein, no "covering number"; cites Illés–Szőnyi–Wettl 1991 only for
+  PG(2,9) spectrum constructions and strong representative systems. Weak negative evidence on the 1998 status of the
+  question.
+- **CiteSeerX record 10.1.1.11.6355** [meta]: listed by OpenAlex as a submitted-version location of Illés–Pisinger 2001
+  (J. Heuristics 7, 59–76). Plausibly the DIKU technical report 97-13, but UNVERIFIED (no title or report number in the
+  record; host not reachable from here). The most promising route to the IP01 table.
+
+## 2026-12-13: waves 42–44 (related Sylvester–Gallai literature)
+
+Citations only (titles and abstracts checked on arXiv; full texts not read or stored). Related to the (x, x^p) /
+linearised Sylvester–Gallai families met in the wave-44 SG-core lead and the characteristic-3 cubic sets of wave 42;
+neither paper addresses bounded-load blocking sets or c(Π).
+- **X. Roulleau, *The cuspidal cubic and line arrangements with only triple points*, arXiv:2412.19334**: line
+  arrangements with only triple points attached to the cuspidal cubic in small characteristic; relevant as a
+  characteristic-p source of Sylvester–Gallai-free configurations of the (x, x^p) type.
+- **L. Kühne, T. Szemberg, H. Tutaj-Gasińska, *Line arrangements with many triple points*, arXiv:2401.14766**:
+  arrangements with many triple points, including finite-field examples; relevant as a comparison family for
+  SG-free / triple-point-rich sets in positive characteristic.
+
+## 2026-12-13: wave 55 (exact small-q values used by the W55-D3 review)
+
+- **M. Braun, arXiv:1808.02702, Table 1** [table consulted]: exact m_r(2,q) (largest (n,r)-arcs) for q ≤ 9, hence exact t-fold blocking numbers m₃(5, 7, 8, 9) = 20, 28, 31, 36 by complementation; these force every D3 / σ₃ verdict at q ≤ 9 (W55-D3 review); see also the Part II row above.

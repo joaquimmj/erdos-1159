@@ -1,0 +1,405 @@
+{
+ "27_3": {
+  "q": 27,
+  "t": 3,
+  "centres": 400,
+  "lines": 11200,
+  "P_split1": 0.14330357142857142,
+  "P_split2": 0.14330357142857142,
+  "P_empty1": 0.3223214285714286,
+  "P_empty2": 0.3223214285714286,
+  "P_split_both": 0.0,
+  "pred_split_both": 0.027777777777777776,
+  "P_empty_both": 0.0016964285714285714,
+  "pred_empty_both": 0.1111111111111111,
+  "P_split_both_over_product": 0.0,
+  "P_empty_both_over_product": 0.016328910919959173,
+  "cubic_gap": {
+   "a": 27,
+   "rho": 27,
+   "alpha": 1.0,
+   "nL": 117,
+   "q2_over_6": 121.5,
+   "sum_kr": 312.0,
+   "a_rho_over_2": 364.5,
+   "mean_k": 3.0,
+   "mean_kk1": 6.0,
+   "mean_r": 0.8888888888888888,
+   "mean_kr": 2.6666666666666665,
+   "mean_r4y": 0.0,
+   "pred_r4y": 0.0
+  },
+  "L_lines_through_R_centres": {
+   "min": 0,
+   "max": 4,
+   "mean": 3.8518518518518516,
+   "pred": 4.5
+  },
+  "cubic_joint": {
+   "a1": 27,
+   "a2": 27,
+   "M": 54,
+   "bound_2p_over_3": 18.0,
+   "lhs1": 78732,
+   "p52": 3787.995116153135,
+   "offX1_on_X2": 26
+  },
+  "cusp_orbits": {
+   "n_orbits": 1,
+   "max_nt": 26,
+   "sqrt_q": 5.196152422706632
+  }
+ },
+ "81_3": {
+  "q": 81,
+  "t": 3,
+  "centres": 400,
+  "lines": 32800,
+  "P_split1": 0.15908536585365854,
+  "P_split2": 0.15826219512195122,
+  "P_empty1": 0.3303658536585366,
+  "P_empty2": 0.32871951219512197,
+  "P_split_both": 0.0,
+  "pred_split_both": 0.027777777777777776,
+  "P_empty_both": 0.00027439024390243905,
+  "pred_empty_both": 0.1111111111111111,
+  "P_split_both_over_product": 0.0,
+  "P_empty_both_over_product": 0.0025266671226992694,
+  "cubic_gap": {
+   "a": 81,
+   "rho": 81,
+   "alpha": 1.0,
+   "nL": 1080,
+   "q2_over_6": 1093.5,
+   "sum_kr": 3120.0,
+   "a_rho_over_2": 3280.5,
+   "mean_k": 3.0,
+   "mean_kk1": 6.0,
+   "mean_r": 0.9629629629629629,
+   "mean_kr": 2.888888888888889,
+   "mean_r4y": 0.0,
+   "pred_r4y": 0.0
+  },
+  "L_lines_through_R_centres": {
+   "min": 0,
+   "max": 13,
+   "mean": 12.839506172839506,
+   "pred": 13.5
+  },
+  "cubic_joint": {
+   "a1": 81,
+   "a2": 81,
+   "M": 162,
+   "bound_2p_over_3": 54.0,
+   "lhs1": 2125764,
+   "p52": 59049.0,
+   "offX1_on_X2": 80
+  },
+  "cusp_orbits": {
+   "n_orbits": 1,
+   "max_nt": 80,
+   "sqrt_q": 9.0
+  }
+ },
+ "243_3": {
+  "q": 243,
+  "t": 3,
+  "centres": 400,
+  "lines": 97600,
+  "P_split1": 0.16311475409836065,
+  "P_split2": 0.16477459016393442,
+  "P_empty1": 0.330327868852459,
+  "P_empty2": 0.33364754098360655,
+  "P_split_both": 0.0,
+  "pred_split_both": 0.027777777777777776,
+  "P_empty_both": 2.0491803278688525e-05,
+  "pred_empty_both": 0.1111111111111111,
+  "P_split_both_over_product": 0.0,
+  "P_empty_both_over_product": 0.00018592895745975932,
+  "cubic_gap": {
+   "a": 243,
+   "rho": 243,
+   "alpha": 1.0,
+   "nL": 9801,
+   "q2_over_6": 9841.5,
+   "sum_kr": 29040.0,
+   "a_rho_over_2": 29524.5,
+   "mean_k": 3.0,
+   "mean_kk1": 6.0,
+   "mean_r": 0.9876543209876543,
+   "mean_kr": 2.962962962962963,
+   "mean_r4y": 0.0,
+   "pred_r4y": 0.0
+  },
+  "L_lines_through_R_centres": {
+   "min": 0,
+   "max": 40,
+   "mean": 39.8,
+   "pred": 40.5
+  },
+  "cubic_joint": {
+   "a1": 243,
+   "a2": 243,
+   "M": 486,
+   "bound_2p_over_3": 162.0,
+   "lhs1": 57395628,
+   "p52": 920482.8132252117,
+   "offX1_on_X2": 242
+  },
+  "cusp_orbits": {
+   "n_orbits": 1,
+   "max_nt": 242,
+   "sqrt_q": 15.588457268119896
+  }
+ },
+ "243_9": {
+  "q": 243,
+  "t": 9,
+  "centres": 400,
+  "lines": 97600,
+  "P_split1": 0.16311475409836065,
+  "P_split2": 0.16477459016393442,
+  "P_empty1": 0.330327868852459,
+  "P_empty2": 0.33364754098360655,
+  "P_split_both": 0.0,
+  "pred_split_both": 0.027777777777777776,
+  "P_empty_both": 2.0491803278688525e-05,
+  "pred_empty_both": 0.1111111111111111,
+  "P_split_both_over_product": 0.0,
+  "P_empty_both_over_product": 0.00018592895745975932,
+  "cubic_gap": {
+   "a": 243,
+   "rho": 243,
+   "alpha": 1.0,
+   "nL": 9801,
+   "q2_over_6": 9841.5,
+   "sum_kr": 29040.0,
+   "a_rho_over_2": 29524.5,
+   "mean_k": 3.0,
+   "mean_kk1": 6.0,
+   "mean_r": 0.9876543209876543,
+   "mean_kr": 2.962962962962963,
+   "mean_r4y": 0.0,
+   "pred_r4y": 0.0
+  },
+  "L_lines_through_R_centres": {
+   "min": 0,
+   "max": 40,
+   "mean": 39.8,
+   "pred": 40.5
+  },
+  "cubic_joint": {
+   "a1": 243,
+   "a2": 243,
+   "M": 486,
+   "bound_2p_over_3": 162.0,
+   "lhs1": 57395628,
+   "p52": 920482.8132252117,
+   "offX1_on_X2": 242
+  }
+ },
+ "29_3": {
+  "q": 29,
+  "t": 3,
+  "centres": 400,
+  "lines": 12000,
+  "P_split1": 0.138,
+  "P_split2": 0.13258333333333333,
+  "P_empty1": 0.33625,
+  "P_empty2": 0.332,
+  "P_split_both": 0.0,
+  "pred_split_both": 0.027777777777777776,
+  "P_empty_both": 0.13708333333333333,
+  "pred_empty_both": 0.1111111111111111,
+  "P_split_both_over_product": 0.0,
+  "P_empty_both_over_product": 1.2279601678087817,
+  "cubic_gap": {
+   "a": 29,
+   "rho": 29,
+   "alpha": 1.0,
+   "nL": 126,
+   "q2_over_6": 140.16666666666666,
+   "sum_kr": 168.0,
+   "a_rho_over_2": 420.5,
+   "mean_k": 3.0,
+   "mean_kk1": 6.0,
+   "mean_r": 0.4444444444444444,
+   "mean_kr": 1.3333333333333333,
+   "mean_r4y": 0.0,
+   "pred_r4y": 0.0
+  },
+  "L_lines_through_R_centres": {
+   "min": 0,
+   "max": 2,
+   "mean": 1.9310344827586208,
+   "pred": 4.833333333333333
+  },
+  "cubic_joint": {
+   "a1": 29,
+   "a2": 29,
+   "M": 58,
+   "bound_2p_over_3": 19.333333333333332,
+   "lhs1": 97556,
+   "p52": 4528.923602800118,
+   "offX1_on_X2": 28
+  },
+  "cusp_orbits": {
+   "n_orbits": 1,
+   "max_nt": 28,
+   "sqrt_q": 5.385164807134504
+  }
+ },
+ "31_3": {
+  "q": 31,
+  "t": 3,
+  "centres": 400,
+  "lines": 12800,
+  "P_split1": 0.1353125,
+  "P_split2": 0.13609375,
+  "P_empty1": 0.330703125,
+  "P_empty2": 0.3334375,
+  "P_split_both": 0.025546875,
+  "pred_split_both": 0.027777777777777776,
+  "P_empty_both": 0.106953125,
+  "pred_empty_both": 0.1111111111111111,
+  "P_split_both_over_product": 1.3872722017908325,
+  "P_empty_both_over_product": 0.969930773316542,
+  "cubic_gap": {
+   "a": 31,
+   "rho": 31,
+   "alpha": 1.0,
+   "nL": 145,
+   "q2_over_6": 160.16666666666666,
+   "sum_kr": 450.0,
+   "a_rho_over_2": 480.5,
+   "mean_k": 3.0,
+   "mean_kk1": 6.0,
+   "mean_r": 1.0344827586206897,
+   "mean_kr": 3.103448275862069,
+   "mean_r4y": -1.2413793103448276,
+   "pred_r4y": 0.0
+  },
+  "L_lines_through_R_centres": {
+   "min": 0,
+   "max": 5,
+   "mean": 4.838709677419355,
+   "pred": 5.166666666666667
+  },
+  "cubic_joint": {
+   "a1": 31,
+   "a2": 31,
+   "M": 62,
+   "bound_2p_over_3": 20.666666666666668,
+   "lhs1": 119164,
+   "p52": 5350.621552679651,
+   "offX1_on_X2": 30
+  },
+  "cusp_orbits": {
+   "n_orbits": 1,
+   "max_nt": 30,
+   "sqrt_q": 5.5677643628300215
+  }
+ },
+ "37_3": {
+  "q": 37,
+  "t": 3,
+  "centres": 400,
+  "lines": 15200,
+  "P_split1": 0.14078947368421052,
+  "P_split2": 0.14105263157894737,
+  "P_empty1": 0.3343421052631579,
+  "P_empty2": 0.33263157894736844,
+  "P_split_both": 0.02243421052631579,
+  "pred_split_both": 0.027777777777777776,
+  "P_empty_both": 0.09118421052631578,
+  "pred_empty_both": 0.1111111111111111,
+  "P_split_both_over_product": 1.1296903333798298,
+  "P_empty_both_over_product": 0.8199079401611047,
+  "cubic_gap": {
+   "a": 37,
+   "rho": 37,
+   "alpha": 1.0,
+   "nL": 210,
+   "q2_over_6": 228.16666666666666,
+   "sum_kr": 540.0,
+   "a_rho_over_2": 684.5,
+   "mean_k": 3.0,
+   "mean_kk1": 6.0,
+   "mean_r": 0.8571428571428571,
+   "mean_kr": 2.5714285714285716,
+   "mean_r4y": -1.3714285714285714,
+   "pred_r4y": 0.0
+  },
+  "L_lines_through_R_centres": {
+   "min": 0,
+   "max": 5,
+   "mean": 4.864864864864865,
+   "pred": 6.166666666666667
+  },
+  "cubic_joint": {
+   "a1": 37,
+   "a2": 37,
+   "M": 74,
+   "bound_2p_over_3": 24.666666666666668,
+   "lhs1": 202612,
+   "p52": 8327.301903978263,
+   "offX1_on_X2": 36
+  },
+  "cusp_orbits": {
+   "n_orbits": 1,
+   "max_nt": 36,
+   "sqrt_q": 6.082762530298219
+  }
+ },
+ "61_3": {
+  "q": 61,
+  "t": 3,
+  "centres": 400,
+  "lines": 24800,
+  "P_split1": 0.15080645161290324,
+  "P_split2": 0.1519758064516129,
+  "P_empty1": 0.33407258064516127,
+  "P_empty2": 0.3354435483870968,
+  "P_split_both": 0.0,
+  "pred_split_both": 0.027777777777777776,
+  "P_empty_both": 0.15314516129032257,
+  "pred_empty_both": 0.1111111111111111,
+  "P_split_both_over_product": 0.0,
+  "P_empty_both_over_product": 1.3666049963208897,
+  "cubic_gap": {
+   "a": 61,
+   "rho": 61,
+   "alpha": 1.0,
+   "nL": 590,
+   "q2_over_6": 620.1666666666666,
+   "sum_kr": 1440.0,
+   "a_rho_over_2": 1860.5,
+   "mean_k": 3.0,
+   "mean_kk1": 6.0,
+   "mean_r": 0.8135593220338984,
+   "mean_kr": 2.440677966101695,
+   "mean_r4y": -0.2033898305084746,
+   "pred_r4y": 0.0
+  },
+  "L_lines_through_R_centres": {
+   "min": 0,
+   "max": 8,
+   "mean": 7.868852459016393,
+   "pred": 10.166666666666666
+  },
+  "cubic_joint": {
+   "a1": 61,
+   "a2": 61,
+   "M": 122,
+   "bound_2p_over_3": 40.666666666666664,
+   "lhs1": 907924,
+   "p52": 29061.93904404866,
+   "offX1_on_X2": 60
+  },
+  "cusp_orbits": {
+   "n_orbits": 1,
+   "max_nt": 60,
+   "sqrt_q": 7.810249675906654
+  }
+ }
+}

@@ -1,0 +1,1 @@
+Swan formula checked for 27 coprime pairs (s,t), t<=9: mismatches = 0

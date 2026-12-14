@@ -1,0 +1,73 @@
+p=101 (p mod 3 = 2) C=7 |T|=327 k_max=14 (0.139p)  p101_K7.txt
+  bij    a(O)=[0, 102, 0, 0] n1=14 n0=0 |R|=0 | S' cap 10 (C+3) ex1=14 (0.139p) | minimal: rand cap 10 ess 47 ex1 23 (0.23p); E_first cap 9 ess 18 ex1 11 (0.11p); nonE_first cap 10 ess 66 ex1 28 (0.28p)
+  centre search: 6 curves x 1500 centres; min a0 = 17 (Chebotarev ~ (p+1)/3 = 34); centres with a0<=3: none; best a1 overall 68 (a0 24)
+  rep    a(O)=[24, 68, 2, 8] n1=13 n0=1 |R|=1 | S' cap 11 (C+4) ex1=13 (0.129p) | minimal: rand cap 10 ess 45 ex1 21 (0.21p); E_first cap 9 ess 15 ex1 10 (0.10p); nonE_first cap 10 ess 71 ex1 33 (0.33p)
+  [1s]
+p=103 (p mod 3 = 1) C=7 |T|=315 k_max=24 (0.233p)  p103_K7.txt
+  centre search: 6 curves x 1500 centres; min a0 = 20 (Chebotarev ~ (p+1)/3 = 35); centres with a0<=3: none; best a1 overall 69 (a0 20)
+  rep    a(O)=[20, 69, 0, 15] n1=19 n0=4 |R|=4 | S' cap 10 (C+3) ex1=19 (0.184p) | minimal: rand cap 10 ess 40 ex1 24 (0.23p); E_first cap 9 ess 23 ex1 20 (0.19p); nonE_first cap 10 ess 89 ex1 46 (0.45p)
+  [1s]
+p=103 (p mod 3 = 1) C=7 |T|=315 k_max=22 (0.214p)  p103_K7_G36.txt
+  centre search: 6 curves x 1500 centres; min a0 = 21 (Chebotarev ~ (p+1)/3 = 35); centres with a0<=3: none; best a1 overall 69 (a0 26)
+  rep    a(O)=[26, 69, 0, 9] n1=17 n0=4 |R|=4 | S' cap 11 (C+4) ex1=17 (0.165p) | minimal: rand cap 10 ess 33 ex1 27 (0.26p); E_first cap 10 ess 23 ex1 18 (0.17p); nonE_first cap 11 ess 65 ex1 42 (0.41p)
+  [0s]
+p=113 (p mod 3 = 2) C=7 |T|=381 k_max=28 (0.248p)  p113_K7.txt
+  bij    a(O)=[0, 114, 0, 0] n1=28 n0=0 |R|=0 | S' cap 10 (C+3) ex1=30 (0.265p) | minimal: rand cap 10 ess 74 ex1 32 (0.28p); E_first cap 10 ess 31 ex1 28 (0.25p); nonE_first cap 10 ess 94 ex1 33 (0.29p)
+  centre search: 6 curves x 1500 centres; min a0 = 21 (Chebotarev ~ (p+1)/3 = 38); centres with a0<=3: none; best a1 overall 75 (a0 23)
+  rep    a(O)=[23, 75, 0, 16] n1=23 n0=2 |R|=2 | S' cap 11 (C+4) ex1=24 (0.212p) | minimal: rand cap 10 ess 71 ex1 36 (0.32p); E_first cap 10 ess 35 ex1 23 (0.20p); nonE_first cap 10 ess 105 ex1 38 (0.34p)
+  [1s]
+p=127 (p mod 3 = 1) C=7 |T|=390 k_max=30 (0.236p)  p127_K7_torus_3.txt
+  centre search: 6 curves x 1500 centres; min a0 = 27 (Chebotarev ~ (p+1)/3 = 43); centres with a0<=3: none; best a1 overall 83 (a0 27)
+  rep    a(O)=[27, 83, 1, 17] n1=23 n0=5 |R|=5 | S' cap 11 (C+4) ex1=23 (0.181p) | minimal: rand cap 11 ess 40 ex1 30 (0.24p); E_first cap 9 ess 29 ex1 25 (0.20p); nonE_first cap 11 ess 74 ex1 52 (0.41p)
+  [1s]
+p=127 (p mod 3 = 1) C=8 |T|=465 k_max=18 (0.142p)  p127_K8_G36.txt
+  centre search: 6 curves x 1500 centres; min a0 = 28 (Chebotarev ~ (p+1)/3 = 43); centres with a0<=3: none; best a1 overall 83 (a0 29)
+  rep    a(O)=[29, 83, 2, 14] n1=14 n0=3 |R|=3 | S' cap 11 (C+3) ex1=14 (0.110p) | minimal: rand cap 11 ess 64 ex1 25 (0.20p); E_first cap 9 ess 15 ex1 14 (0.11p); nonE_first cap 11 ess 105 ex1 34 (0.27p)
+  [1s]
+p=131 (p mod 3 = 2) C=7 |T|=468 k_max=35 (0.267p)  p131_K7_torus_5.txt
+  bij    a(O)=[0, 132, 0, 0] n1=35 n0=0 |R|=0 | S' cap 10 (C+3) ex1=35 (0.267p) | minimal: rand cap 10 ess 80 ex1 51 (0.39p); E_first cap 10 ess 36 ex1 25 (0.19p); nonE_first cap 10 ess 107 ex1 30 (0.23p)
+  centre search: 6 curves x 1500 centres; min a0 = 25 (Chebotarev ~ (p+1)/3 = 44); centres with a0<=3: none; best a1 overall 86 (a0 31)
+  rep    a(O)=[31, 86, 0, 15] n1=27 n0=5 |R|=5 | S' cap 11 (C+4) ex1=30 (0.229p) | minimal: rand cap 10 ess 64 ex1 35 (0.27p); E_first cap 10 ess 38 ex1 25 (0.19p); nonE_first cap 11 ess 104 ex1 41 (0.31p)
+  [1s]
+p=139 (p mod 3 = 1) C=7 |T|=453 k_max=36 (0.259p)  p139_K7.txt
+  centre search: 6 curves x 1500 centres; min a0 = 29 (Chebotarev ~ (p+1)/3 = 47); centres with a0<=3: none; best a1 overall 88 (a0 32)
+  rep    a(O)=[32, 88, 0, 20] n1=24 n0=8 |R|=8 | S' cap 11 (C+4) ex1=25 (0.180p) | minimal: rand cap 11 ess 73 ex1 43 (0.31p); E_first cap 10 ess 33 ex1 24 (0.17p); nonE_first cap 11 ess 103 ex1 49 (0.35p)
+  [1s]
+p=193 (p mod 3 = 1) C=8 |T|=770 k_max=65 (0.337p)  p193_K8_kr_3.txt
+  centre search: 6 curves x 1500 centres; min a0 = 45 (Chebotarev ~ (p+1)/3 = 65); centres with a0<=3: none; best a1 overall 122 (a0 46)
+  rep    a(O)=[46, 122, 0, 26] n1=48 n0=11 |R|=11 | S' cap 12 (C+4) ex1=50 (0.259p) | minimal: rand cap 11 ess 131 ex1 44 (0.23p); E_first cap 12 ess 60 ex1 45 (0.23p); nonE_first cap 12 ess 169 ex1 52 (0.27p)
+  [1s]
+p=199 (p mod 3 = 1) C=8 |T|=777 k_max=72 (0.362p)  p199_K8_toruscyc_6.txt
+  centre search: 6 curves x 1500 centres; min a0 = 43 (Chebotarev ~ (p+1)/3 = 67); centres with a0<=3: none; best a1 overall 124 (a0 45)
+  rep    a(O)=[45, 124, 1, 30] n1=51 n0=13 |R|=13 | S' cap 13 (C+5) ex1=52 (0.261p) | minimal: rand cap 12 ess 114 ex1 48 (0.24p); E_first cap 11 ess 64 ex1 44 (0.22p); nonE_first cap 12 ess 179 ex1 61 (0.31p)
+  [1s]
+p=223 (p mod 3 = 1) C=8 |T|=777 k_max=96 (0.430p)  p223_K8_torus_6.txt
+  centre search: 6 curves x 1500 centres; min a0 = 55 (Chebotarev ~ (p+1)/3 = 75); centres with a0<=3: none; best a1 overall 136 (a0 61)
+  rep    a(O)=[61, 136, 1, 26] n1=65 n0=22 |R|=22 | S' cap 13 (C+5) ex1=66 (0.296p) | minimal: rand cap 12 ess 94 ex1 68 (0.30p); E_first cap 11 ess 78 ex1 74 (0.33p); nonE_first cap 12 ess 139 ex1 85 (0.38p)
+  [1s]
+p=239 (p mod 3 = 2) C=8 |T|=934 k_max=105 (0.439p)  p239_K8_toruscyc_7.txt
+  bij    a(O)=[0, 240, 0, 0] n1=105 n0=0 |R|=0 | S' cap 11 (C+3) ex1=105 (0.439p) | minimal: rand cap 11 ess 147 ex1 77 (0.32p); E_first cap 11 ess 107 ex1 89 (0.37p); nonE_first cap 11 ess 201 ex1 89 (0.37p)
+  centre search: 6 curves x 1500 centres; min a0 = 58 (Chebotarev ~ (p+1)/3 = 80); centres with a0<=3: none; best a1 overall 145 (a0 62)
+  rep    a(O)=[62, 145, 0, 33] n1=68 n0=28 |R|=28 | S' cap 13 (C+5) ex1=69 (0.289p) | minimal: rand cap 12 ess 151 ex1 74 (0.31p); E_first cap 12 ess 81 ex1 66 (0.28p); nonE_first cap 12 ess 197 ex1 90 (0.38p)
+  [1s]
+p=241 (p mod 3 = 1) C=8 |T|=921 k_max=90 (0.373p)  p241_K8_toruscyc_6.txt
+  centre search: 6 curves x 1500 centres; min a0 = 55 (Chebotarev ~ (p+1)/3 = 81); centres with a0<=3: none; best a1 overall 146 (a0 65)
+  rep    a(O)=[65, 146, 1, 30] n1=61 n0=19 |R|=19 | S' cap 13 (C+5) ex1=61 (0.253p) | minimal: rand cap 12 ess 103 ex1 58 (0.24p); E_first cap 12 ess 76 ex1 58 (0.24p); nonE_first cap 13 ess 164 ex1 77 (0.32p)
+  [1s]
+p=271 (p mod 3 = 1) C=8 |T|=1082 k_max=91 (0.336p)  p271_K8_kr_3.txt
+  centre search: 6 curves x 1500 centres; min a0 = 69 (Chebotarev ~ (p+1)/3 = 91); centres with a0<=3: none; best a1 overall 163 (a0 77)
+  rep    a(O)=[77, 163, 1, 31] n1=60 n0=21 |R|=21 | S' cap 13 (C+5) ex1=60 (0.221p) | minimal: rand cap 13 ess 144 ex1 79 (0.29p); E_first cap 12 ess 73 ex1 64 (0.24p); nonE_first cap 13 ess 193 ex1 78 (0.29p)
+  [1s]
+p=277 (p mod 3 = 1) C=8 |T|=1107 k_max=92 (0.332p)  p277_K8_kr_3.txt
+  centre search: 6 curves x 1500 centres; min a0 = 67 (Chebotarev ~ (p+1)/3 = 93); centres with a0<=3: none; best a1 overall 167 (a0 73)
+  rep    a(O)=[73, 167, 1, 37] n1=60 n0=21 |R|=21 | S' cap 12 (C+4) ex1=60 (0.217p) | minimal: rand cap 12 ess 121 ex1 72 (0.26p); E_first cap 11 ess 74 ex1 68 (0.25p); nonE_first cap 12 ess 216 ex1 94 (0.34p)
+  [1s]
+p=397 (p mod 3 = 1) C=8 |T|=1587 k_max=132 (0.332p)  p397_K8_kr_3.txt
+  centre search: 6 curves x 1500 centres; min a0 = 97 (Chebotarev ~ (p+1)/3 = 133); centres with a0<=3: none; best a1 overall 236 (a0 97)
+  rep    a(O)=[97, 236, 0, 65] n1=91 n0=23 |R|=23 | S' cap 13 (C+5) ex1=91 (0.229p) | minimal: rand cap 12 ess 174 ex1 119 (0.30p); E_first cap 12 ess 113 ex1 109 (0.27p); nonE_first cap 12 ess 293 ex1 154 (0.39p)
+  [1s]
+p=401 (p mod 3 = 2) C=9 |T|=1603 k_max=200 (0.499p)  p401_K9_krmu_m4_r3.txt
+  bij    a(O)=[0, 402, 0, 0] n1=200 n0=0 |R|=0 | S' cap 12 (C+3) ex1=200 (0.499p) | minimal: rand cap 12 ess 235 ex1 175 (0.44p); E_first cap 12 ess 207 ex1 200 (0.50p); nonE_first cap 12 ess 276 ex1 174 (0.43p)
+  centre search: 6 curves x 1500 centres; min a0 = 112 (Chebotarev ~ (p+1)/3 = 134); centres with a0<=3: none; best a1 overall 232 (a0 116)
+  rep    a(O)=[116, 232, 1, 53] n1=125 n0=55 |R|=55 | S' cap 14 (C+5) ex1=125 (0.312p) | minimal: rand cap 13 ess 208 ex1 140 (0.35p); E_first cap 13 ess 148 ex1 145 (0.36p); nonE_first cap 13 ess 282 ex1 135 (0.34p)
+  [2s]

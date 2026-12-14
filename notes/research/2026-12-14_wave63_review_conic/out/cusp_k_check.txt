@@ -1,0 +1,4 @@
+p=101 rows=50 cols=99 k=p^(2/3)=21: max|K_tt-1/2|*sqrt(p)=2.22 max|K_tu|*sqrt(p)=1.99  random: min lambda_min over 20 subsets x all psi = 0.070  greedy-adversarial (7 psi, sampled pool) lambda_min = 0.007
+p=211 rows=104 cols=209 k=p^(2/3)=35: max|K_tt-1/2|*sqrt(p)=2.46 max|K_tu|*sqrt(p)=1.86  random: min lambda_min over 20 subsets x all psi = 0.099  greedy-adversarial (7 psi, sampled pool) lambda_min = 0.015
+p=401 rows=200 cols=399 k=p^(2/3)=54: max|K_tt-1/2|*sqrt(p)=2.79 max|K_tu|*sqrt(p)=2.40  random: min lambda_min over 20 subsets x all psi = 0.141  greedy-adversarial (7 psi, sampled pool) lambda_min = 0.036
+p=809 rows=404 cols=807 k=p^(2/3)=86: max|K_tt-1/2|*sqrt(p)=2.86 max|K_tu|*sqrt(p)=2.14  random: min lambda_min over 20 subsets x all psi = 0.174  greedy-adversarial (7 psi, sampled pool) lambda_min = 0.053

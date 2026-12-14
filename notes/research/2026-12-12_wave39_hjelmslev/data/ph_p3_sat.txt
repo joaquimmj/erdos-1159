@@ -1,0 +1,2 @@
+PH(2,Z/p^2) p=3 C=3: UNSAT  t=18.9s
+PH(2,F_p[eps]) p=3 C=3: UNSAT  t=19.8s

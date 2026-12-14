@@ -1,0 +1,1421 @@
+{
+ "Boros88": {
+  "query": "PG(2,p^s), p>2 has property B(p+2)",
+  "match": null,
+  "citations": []
+ },
+ "AL85": {
+  "query": "Property B(s) and projective planes",
+  "match": null,
+  "citations": []
+ },
+ "AL81_PropB_II": {
+  "query": "On property B(s), II",
+  "match": {
+   "paperId": "0063e69300bfeaee787dc2992d39b4f80afb8b00",
+   "externalIds": {
+    "DBLP": "journals/dm/AbbottL81",
+    "MAG": "1980155286",
+    "DOI": "10.1016/0012-365X(81)90213-2",
+    "CorpusId": 32360599
+   },
+   "title": "On property B(s), II",
+   "venue": "Discrete Mathematics",
+   "year": 1981,
+   "authors": [
+    {
+     "authorId": "145480061",
+     "name": "H. L. Abbott"
+    },
+    {
+     "authorId": "2148925039",
+     "name": "Andrew Chiang-Fung Liu"
+    }
+   ],
+   "matchScore": 146.2014
+  },
+  "citations": [
+   {
+    "paperId": "6697590b3a9ff0d71f0178415a10610c60d77e14",
+    "externalIds": {
+     "MAG": "2229612222",
+     "DOI": "10.1090/STML/073",
+     "CorpusId": 123807145
+    },
+    "title": "Ramsey Theory on the Integers: Second Edition",
+    "venue": "",
+    "year": 2014,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1090/STML/073?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1090/STML/073, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "80622430",
+      "name": "Bruce M. Landman"
+     },
+     {
+      "authorId": "40148636",
+      "name": "Aaron Robertson"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "85c7cc15bc81c920cfd0f618ceca083713003efb",
+    "externalIds": {
+     "MAG": "345637930",
+     "DOI": "10.5860/choice.32-6283",
+     "CorpusId": 118910784
+    },
+    "title": "Graph Coloring Problems",
+    "venue": "",
+    "year": 1994,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5860/choice.32-6283?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5860/choice.32-6283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145416938",
+      "name": "Tommy R. Jensen"
+     },
+     {
+      "authorId": "3098441",
+      "name": "B. Toft"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "39113fbeda1c6abfbd6c7956afa7d39e199a473f",
+    "externalIds": {
+     "MAG": "2296168133",
+     "DBLP": "journals/combinatorica/AbbottL87",
+     "DOI": "10.1007/BF02579298",
+     "CorpusId": 20334362
+    },
+    "title": "On a problem of Erdős concerning property B",
+    "venue": "Comb.",
+    "year": 1987,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF02579298?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF02579298, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145480061",
+      "name": "H. L. Abbott"
+     },
+     {
+      "authorId": "2148925039",
+      "name": "Andrew Chiang-Fung Liu"
+     }
+    ],
+    "abstract": null
+   }
+  ]
+ },
+ "AL79_PropB": {
+  "query": "On property B(s)",
+  "match": {
+   "paperId": "0063e69300bfeaee787dc2992d39b4f80afb8b00",
+   "externalIds": {
+    "DBLP": "journals/dm/AbbottL81",
+    "MAG": "1980155286",
+    "DOI": "10.1016/0012-365X(81)90213-2",
+    "CorpusId": 32360599
+   },
+   "title": "On property B(s), II",
+   "venue": "Discrete Mathematics",
+   "year": 1981,
+   "authors": [
+    {
+     "authorId": "145480061",
+     "name": "H. L. Abbott"
+    },
+    {
+     "authorId": "2148925039",
+     "name": "Andrew Chiang-Fung Liu"
+    }
+   ],
+   "matchScore": 104.83415
+  },
+  "citations": [
+   {
+    "paperId": "6697590b3a9ff0d71f0178415a10610c60d77e14",
+    "externalIds": {
+     "MAG": "2229612222",
+     "DOI": "10.1090/STML/073",
+     "CorpusId": 123807145
+    },
+    "title": "Ramsey Theory on the Integers: Second Edition",
+    "venue": "",
+    "year": 2014,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1090/STML/073?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1090/STML/073, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "80622430",
+      "name": "Bruce M. Landman"
+     },
+     {
+      "authorId": "40148636",
+      "name": "Aaron Robertson"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "85c7cc15bc81c920cfd0f618ceca083713003efb",
+    "externalIds": {
+     "MAG": "345637930",
+     "DOI": "10.5860/choice.32-6283",
+     "CorpusId": 118910784
+    },
+    "title": "Graph Coloring Problems",
+    "venue": "",
+    "year": 1994,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5860/choice.32-6283?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5860/choice.32-6283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145416938",
+      "name": "Tommy R. Jensen"
+     },
+     {
+      "authorId": "3098441",
+      "name": "B. Toft"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "39113fbeda1c6abfbd6c7956afa7d39e199a473f",
+    "externalIds": {
+     "MAG": "2296168133",
+     "DBLP": "journals/combinatorica/AbbottL87",
+     "DOI": "10.1007/BF02579298",
+     "CorpusId": 20334362
+    },
+    "title": "On a problem of Erdős concerning property B",
+    "venue": "Comb.",
+    "year": 1987,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF02579298?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF02579298, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145480061",
+      "name": "H. L. Abbott"
+     },
+     {
+      "authorId": "2148925039",
+      "name": "Andrew Chiang-Fung Liu"
+     }
+    ],
+    "abstract": null
+   }
+  ]
+ },
+ "AL87_Combinatorica": {
+  "query": "On a problem of Erdős concerning property B",
+  "match": {
+   "paperId": "39113fbeda1c6abfbd6c7956afa7d39e199a473f",
+   "externalIds": {
+    "MAG": "2296168133",
+    "DBLP": "journals/combinatorica/AbbottL87",
+    "DOI": "10.1007/BF02579298",
+    "CorpusId": 20334362
+   },
+   "title": "On a problem of Erdős concerning property B",
+   "venue": "Comb.",
+   "year": 1987,
+   "authors": [
+    {
+     "authorId": "145480061",
+     "name": "H. L. Abbott"
+    },
+    {
+     "authorId": "2148925039",
+     "name": "Andrew Chiang-Fung Liu"
+    }
+   ],
+   "matchScore": 203.8534
+  },
+  "citations": [
+   {
+    "paperId": "85c7cc15bc81c920cfd0f618ceca083713003efb",
+    "externalIds": {
+     "MAG": "345637930",
+     "DOI": "10.5860/choice.32-6283",
+     "CorpusId": 118910784
+    },
+    "title": "Graph Coloring Problems",
+    "venue": "",
+    "year": 1994,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5860/choice.32-6283?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5860/choice.32-6283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145416938",
+      "name": "Tommy R. Jensen"
+     },
+     {
+      "authorId": "3098441",
+      "name": "B. Toft"
+     }
+    ],
+    "abstract": null
+   }
+  ]
+ },
+ "ESS83": {
+  "query": "Intersection properties of families containing sets of nearly the same size",
+  "match": {
+   "paperId": "9b953d49e668bbed12df0ec51bb88821a6787e4e",
+   "externalIds": {
+    "MAG": "2101258583",
+    "CorpusId": 8252543
+   },
+   "title": "INTERSECTION PROPERTIES OF FAMILIES CONTAINING SETS OF NEARLY THE SAME SIZE",
+   "venue": "",
+   "year": 1983,
+   "authors": [
+    {
+     "authorId": "7887775",
+     "name": "P. Erdös"
+    },
+    {
+     "authorId": "2542343187",
+     "name": "R. Silverman"
+    },
+    {
+     "authorId": "145868005",
+     "name": "A. Stein"
+    }
+   ],
+   "matchScore": 273.94684
+  },
+  "citations": [
+   {
+    "paperId": "513b7a508e29e430b7c964d2604778e7680d3d65",
+    "externalIds": {
+     "DBLP": "journals/dcc/AsgarliGY26",
+     "ArXiv": "2510.15332",
+     "DOI": "10.1007/s10623-026-01958-z",
+     "CorpusId": 282203436
+    },
+    "title": "Blocking sets from a union of plane curves",
+    "venue": "Designs, Codes and Cryptography",
+    "year": 2025,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/s10623-026-01958-z.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.15332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "88637875",
+      "name": "Shamil Asgarli"
+     },
+     {
+      "authorId": "3199337",
+      "name": "D. Ghioca"
+     },
+     {
+      "authorId": "1606776446",
+      "name": "Chi-Hoi Yip"
+     }
+    ],
+    "abstract": "Motivated by a question of Erdős on blocking sets in a projective plane that intersect every line only a few times, several authors have used unions of algebraic curves to construct such sets in P2(Fq)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\mathbb {P}^2(\\mathbb {F}_q)$$\\end{document}. In this paper, we provide new constructions of blocking sets in P2(Fq)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\mathbb {P}^2(\\mathbb {F}_q)$$\\end{document} from unions of geometrically irreducible curves of a fixed degree d. We also establish lower bounds on the number of such curves required to form a blocking set. Our proofs combine tools from arithmetic geometry and combinatorics."
+   },
+   {
+    "paperId": "4ea942643e4c0483ff1305828497f6ed92777bd4",
+    "externalIds": {
+     "MAG": "2074069969",
+     "DBLP": "journals/dcc/GacsS08",
+     "DOI": "10.1007/s10623-007-9149-3",
+     "CorpusId": 5895910
+    },
+    "title": "Random constructions and density results",
+    "venue": "Des. Codes Cryptogr.",
+    "year": 2008,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10623-007-9149-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10623-007-9149-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2612044",
+      "name": "András Gács"
+     },
+     {
+      "authorId": "2191971",
+      "name": "T. Szonyi"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "85c7cc15bc81c920cfd0f618ceca083713003efb",
+    "externalIds": {
+     "MAG": "345637930",
+     "DOI": "10.5860/choice.32-6283",
+     "CorpusId": 118910784
+    },
+    "title": "Graph Coloring Problems",
+    "venue": "",
+    "year": 1994,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5860/choice.32-6283?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5860/choice.32-6283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "145416938",
+      "name": "Tommy R. Jensen"
+     },
+     {
+      "authorId": "3098441",
+      "name": "B. Toft"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "b70251eeefcd6ca5ce2854cdef600b74d3fbd316",
+    "externalIds": {
+     "MAG": "2005616548",
+     "DBLP": "journals/gc/Furedi88",
+     "DOI": "10.1007/BF01864160",
+     "CorpusId": 42392377
+    },
+    "title": "Matchings and covers in hypergraphs",
+    "venue": "Graphs Comb.",
+    "year": 1988,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF01864160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF01864160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1733276",
+      "name": "Z. Füredi"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "cbd46eb21873be82a136093da1da2968643af8de",
+    "externalIds": {
+     "MAG": "2130964243",
+     "DBLP": "journals/heuristics/IllesP01",
+     "DOI": "10.1023/A:1026517829321",
+     "CorpusId": 5479404
+    },
+    "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+    "venue": "J. Heuristics",
+    "year": 2001,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1023/A:1026517829321?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1023/A:1026517829321, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1880710",
+      "name": "T. Illés"
+     },
+     {
+      "authorId": "2185743",
+      "name": "David Pisinger"
+     }
+    ],
+    "abstract": null
+   }
+  ]
+ },
+ "ISW91": {
+  "query": "Blocking sets and maximal strong representative systems in finite projective planes",
+  "match": {
+   "paperId": "1e32eb07ad23b4928d9b226a5eef1e5a077febfd",
+   "externalIds": {
+    "MAG": "2605050281",
+    "CorpusId": 126293573
+   },
+   "title": "Blocking sets and maximal strong representative systems in finite projective planes",
+   "venue": "",
+   "year": 1991,
+   "authors": [
+    {
+     "authorId": "1880710",
+     "name": "T. Illés"
+    },
+    {
+     "authorId": "2191971",
+     "name": "T. Szonyi"
+    },
+    {
+     "authorId": "3060032",
+     "name": "F. Wettl"
+    }
+   ],
+   "matchScore": 285.39966
+  },
+  "citations": [
+   {
+    "paperId": "513b7a508e29e430b7c964d2604778e7680d3d65",
+    "externalIds": {
+     "DBLP": "journals/dcc/AsgarliGY26",
+     "ArXiv": "2510.15332",
+     "DOI": "10.1007/s10623-026-01958-z",
+     "CorpusId": 282203436
+    },
+    "title": "Blocking sets from a union of plane curves",
+    "venue": "Designs, Codes and Cryptography",
+    "year": 2025,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/s10623-026-01958-z.pdf",
+     "status": "HYBRID",
+     "license": "CCBY",
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.15332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "88637875",
+      "name": "Shamil Asgarli"
+     },
+     {
+      "authorId": "3199337",
+      "name": "D. Ghioca"
+     },
+     {
+      "authorId": "1606776446",
+      "name": "Chi-Hoi Yip"
+     }
+    ],
+    "abstract": "Motivated by a question of Erdős on blocking sets in a projective plane that intersect every line only a few times, several authors have used unions of algebraic curves to construct such sets in P2(Fq)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\mathbb {P}^2(\\mathbb {F}_q)$$\\end{document}. In this paper, we provide new constructions of blocking sets in P2(Fq)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\mathbb {P}^2(\\mathbb {F}_q)$$\\end{document} from unions of geometrically irreducible curves of a fixed degree d. We also establish lower bounds on the number of such curves required to form a blocking set. Our proofs combine tools from arithmetic geometry and combinatorics."
+   },
+   {
+    "paperId": "514bb5d01e76e7f76d3b44d215faf54a5db1e0fc",
+    "externalIds": {
+     "DOI": "10.1007/s00022-023-00702-5",
+     "CorpusId": 266446520
+    },
+    "title": "Classification of minimal blocking sets in PG(2,9)",
+    "venue": "Journal of Geometry",
+    "year": 2023,
+    "openAccessPdf": {
+     "url": "https://biblio.ugent.be/publication/01HM8PDYAQ2716GZ55X740R0M1/file/01HRC3BDJ96B24KF9DXDSVFQ89.pdf",
+     "status": "GREEN",
+     "license": "other-oa",
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00022-023-00702-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00022-023-00702-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2161204307",
+      "name": "A. Botteldoorn"
+     },
+     {
+      "authorId": "2968332",
+      "name": "K. Coolsaet"
+     },
+     {
+      "authorId": "2829390",
+      "name": "V. Fack"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "4212ca0bf4bd1dffd14bb42ab348f093cc0392ea",
+    "externalIds": {
+     "ArXiv": "1611.09637",
+     "MAG": "2950015019",
+     "DBLP": "journals/ejc/BlazsikN17",
+     "DOI": "10.1016/j.ejc.2017.05.002",
+     "CorpusId": 9982694
+    },
+    "title": "Partition dimension of projective planes",
+    "venue": "European journal of combinatorics (Print)",
+    "year": 2016,
+    "openAccessPdf": {
+     "url": "https://www.sciencedirect.com/science/article/pii/S0195669817300604/pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1611.09637, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2504806",
+      "name": "Z. Blázsik"
+     },
+     {
+      "authorId": "3148126",
+      "name": "Z. Nagy"
+     }
+    ],
+    "abstract": "Abstract We determine the partition dimension of the incidence graph G ( Π q ) of the projective plane Π q up to a constant factor 2 as ( 2 + o ( 1 ) ) log 2 q ≤ pd ( G ( Π q ) ) ≤ ( 4 + o ( 1 ) ) log 2 q ."
+   },
+   {
+    "paperId": "3e009a83cc884f9360c711637224cf822952b488",
+    "externalIds": {
+     "MAG": "2573632767",
+     "CorpusId": 15158822
+    },
+    "title": "Bounds for complete arcs in finite projective planes",
+    "venue": "",
+    "year": 2016,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "102928988",
+      "name": "E. V. D. Pichanick"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "066f92db9828d2672a759ef14f765e5098b5990d",
+    "externalIds": {
+     "MAG": "2019273286",
+     "DBLP": "journals/ffa/BlokhuisBJKRSSV15",
+     "DOI": "10.1016/j.ffa.2015.02.004",
+     "CorpusId": 12349458
+    },
+    "title": "Blocking sets of the classical unital",
+    "venue": "Finite Fields Their Appl.",
+    "year": 2015,
+    "openAccessPdf": {
+     "url": "https://www.sciencedirect.com/science/article/pii/S1071579715000179/pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ffa.2015.02.004?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ffa.2015.02.004, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "12278872",
+      "name": "A. Blokhuis"
+     },
+     {
+      "authorId": "34867263",
+      "name": "A. Brouwer"
+     },
+     {
+      "authorId": "1680206",
+      "name": "D. Jungnickel"
+     },
+     {
+      "authorId": "2337900",
+      "name": "Vedran Krčadinac"
+     },
+     {
+      "authorId": "35155352",
+      "name": "S. Rottey"
+     },
+     {
+      "authorId": "2320003",
+      "name": "L. Storme"
+     },
+     {
+      "authorId": "2191971",
+      "name": "T. Szonyi"
+     },
+     {
+      "authorId": "2540411",
+      "name": "P. Vandendriessche"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "507fbe73a7afa337662f3afca645651b2b78e441",
+    "externalIds": {
+     "DBLP": "journals/gc/BiroHPT16",
+     "ArXiv": "1402.5113",
+     "MAG": "2951645240",
+     "DOI": "10.1007/s00373-015-1624-4",
+     "CorpusId": 8113128
+    },
+    "title": "Forcing Posets with Large Dimension to Contain Large Standard Examples",
+    "venue": "Graphs and Combinatorics",
+    "year": 2014,
+    "openAccessPdf": {
+     "url": "https://arxiv.org/pdf/1402.5113",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1402.5113, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3158495",
+      "name": "Csaba Biró"
+     },
+     {
+      "authorId": "1716909",
+      "name": "P. Hamburger"
+     },
+     {
+      "authorId": "2951206",
+      "name": "A. Pór"
+     },
+     {
+      "authorId": "1713984",
+      "name": "W. T. Trotter"
+     }
+    ],
+    "abstract": "The dimension of a poset P, denoted dim(P)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\dim (P)$$\\end{document}, is the least positive integer d for which P is the intersection of d linear extensions of P. The maximum dimension of a poset P with |P|≤2n+1\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$|P|\\le 2n+1$$\\end{document} is n, provided n≥2\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$n\\ge 2$$\\end{document}, and this inequality is tight when P contains the standard example Sn\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$S_n$$\\end{document}. However, there are posets with large dimension that do not contain the standard example S2\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$S_2$$\\end{document}. Moreover, for each fixed d≥2\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$d\\ge 2$$\\end{document}, if P is a poset with |P|≤2n+1\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$|P|\\le 2n+1$$\\end{document} and P does not contain the standard example Sd\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$S_d$$\\end{document}, then dim(P)=o(n)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\dim (P)=o(n)$$\\end{document}. Also, for large n, there is a poset P with |P|=2n\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$|P|=2n$$\\end{document} and dim(P)≥(1-o(1))n\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\dim (P)\\ge (1-o(1))n$$\\end{document} such that the largest d so that P contains the standard example Sd\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$S_d$$\\end{document} is o(n). In this paper, we will show that for every integer c≥1\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$c\\ge 1$$\\end{document}, there is an integer f(c)=O(c2)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$f(c)=O(c^2)$$\\end{document} so that for large enough n, if P is a poset with |P|≤2n+1\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$|P|\\le 2n+1$$\\end{document} and dim(P)≥n-c\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\dim (P)\\ge n-c$$\\end{document}, then P contains a standard example Sd\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$S_d$$\\end{document} with d≥n-f(c)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$d\\ge n-f(c)$$\\end{document}. From below, we show that f(c)=Ω(c4/3)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$f(c)={\\varOmega }(c^{4/3})$$\\end{document}. On the other hand, we also prove an analogous result for fractional dimension, and in this setting f(c) is linear in c. Here the result is best possible up to the value of the multiplicative constant."
+   },
+   {
+    "paperId": "332c0fc7ae9f85233d82009dd0ff67adcb154ed5",
+    "externalIds": {
+     "MAG": "1999055900",
+     "DBLP": "journals/dcc/HonoldK13",
+     "DOI": "10.1007/s10623-012-9653-y",
+     "CorpusId": 41326660
+    },
+    "title": "The existence of maximal (q2, 2)-arcs in projective Hjelmslev planes over chain rings of length 2 and odd prime characteristic",
+    "venue": "Des. Codes Cryptogr.",
+    "year": 2013,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10623-012-9653-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10623-012-9653-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3104255",
+      "name": "T. Honold"
+     },
+     {
+      "authorId": "1931984",
+      "name": "Michael Kiermaier"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "caa327705e22c92735607d0b3686c0125ecfc05a",
+    "externalIds": {
+     "DOI": "10.1007/s10623-012-9653-y",
+     "CorpusId": 254417726
+    },
+    "title": "The existence of maximal (q2, 2)-arcs in projective Hjelmslev planes over chain rings of length 2 and odd prime characteristic",
+    "venue": "Designs, Codes and Cryptography",
+    "year": 2012,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10623-012-9653-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10623-012-9653-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3104255",
+      "name": "T. Honold"
+     },
+     {
+      "authorId": "1931984",
+      "name": "Michael Kiermaier"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "61a293a12b319fdaf2e7a8422daf8280355ef8e1",
+    "externalIds": {
+     "DOI": "10.1007/s11425-011-4296-4",
+     "CorpusId": 255155135
+    },
+    "title": "The maximal size of 6- and 7-arcs in projective Hjelmslev planes over chain rings of order 9",
+    "venue": "Science China Mathematics",
+    "year": 2011,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11425-011-4296-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11425-011-4296-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3104255",
+      "name": "T. Honold"
+     },
+     {
+      "authorId": "1931984",
+      "name": "Michael Kiermaier"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "7fcc8468281f94eecfb6cffce4cd0f0dbcd2c393",
+    "externalIds": {
+     "MAG": "2074998958",
+     "CorpusId": 122583318
+    },
+    "title": "Current Research Topics on Galois Geometry",
+    "venue": "",
+    "year": 2011,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2320003",
+      "name": "L. Storme"
+     },
+     {
+      "authorId": "2486626551",
+      "name": "J. De Beule"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "59b7cefa27ace9781fbf8b75b432e5b7a2f99d1d",
+    "externalIds": {
+     "MAG": "2057605936",
+     "DOI": "10.1002/jcd.20174",
+     "CorpusId": 121503135
+    },
+    "title": "Tangency sets in PG(3, q)",
+    "venue": "",
+    "year": 2008,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/jcd.20174?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/jcd.20174, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1805330",
+      "name": "K. Metsch"
+     },
+     {
+      "authorId": "2320003",
+      "name": "L. Storme"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "4ea942643e4c0483ff1305828497f6ed92777bd4",
+    "externalIds": {
+     "MAG": "2074069969",
+     "DBLP": "journals/dcc/GacsS08",
+     "DOI": "10.1007/s10623-007-9149-3",
+     "CorpusId": 5895910
+    },
+    "title": "Random constructions and density results",
+    "venue": "Des. Codes Cryptogr.",
+    "year": 2008,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10623-007-9149-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10623-007-9149-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2612044",
+      "name": "András Gács"
+     },
+     {
+      "authorId": "2191971",
+      "name": "T. Szonyi"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "7d4444f598173f0980ec619de393af588ba2f354",
+    "externalIds": {
+     "MAG": "2306105571",
+     "DBLP": "journals/cdm/Mengyan08",
+     "DOI": "10.11575/cdm.v3i1.61981",
+     "CorpusId": 17814760
+    },
+    "title": "Partitioning the flags of PG(2, q) into strong representative systems",
+    "venue": "Contributions Discret. Math.",
+    "year": 2008,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.11575/cdm.v3i1.61981?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.11575/cdm.v3i1.61981, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2627549",
+      "name": "Csaba Mengyán"
+     }
+    ],
+    "abstract": "In this paper we show a natural extension of the idea used by Ill\\'es, Sz\\H{o}nyi and Wettl \\cite{swi} which proved that the flags of PG(2,q) can be partitioned into (q−1)√q+3q strong representative systems for q an odd square. From a generalization of the Buekenhout construction of unitals \\cite{kozoscikk} their idea can be applied for any non-prime qh to yield that q2h−1+2qh strong representative systems partition the flags of PG(2,qh). In this way we also give a solution to a question of Gy\\'arf\\'as \\cite{FSGT} about the strong chromatic index of the bipartite graph corresponding to PG(2,q), for q non-prime."
+   },
+   {
+    "paperId": "e3f8cdf546fe3d04de754ef20755a888284084d4",
+    "externalIds": {
+     "DBLP": "journals/dcc/Mengyan07",
+     "MAG": "2003519002",
+     "DOI": "10.1007/s10623-007-9118-x",
+     "CorpusId": 34614093
+    },
+    "title": "On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q)",
+    "venue": "Des. Codes Cryptogr.",
+    "year": 2007,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10623-007-9118-x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10623-007-9118-x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2627549",
+      "name": "Csaba Mengyán"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "a14a77d7d6144892764f7d49ec46df029128ff95",
+    "externalIds": {
+     "MAG": "1975454870",
+     "DOI": "10.1007/S10801-006-9102-Y",
+     "CorpusId": 39459491
+    },
+    "title": "Blocking sets in PG(2, qn) from cones of PG(2n, q)",
+    "venue": "",
+    "year": 2006,
+    "openAccessPdf": {
+     "url": "https://link.springer.com/content/pdf/10.1007/s10801-006-9102-y.pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S10801-006-9102-Y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S10801-006-9102-Y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2001072",
+      "name": "F. Mazzocca"
+     },
+     {
+      "authorId": "2761600",
+      "name": "O. Polverino"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "e179060d34dfd9c93060bcdb2c882c58fb77c76d",
+    "externalIds": {
+     "MAG": "158588660",
+     "DOI": "10.1007/S00022-003-1702-2",
+     "CorpusId": 117454080
+    },
+    "title": "On the spectrum of minimal blocking sets in PG$(2,q)$",
+    "venue": "",
+    "year": 2003,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S00022-003-1702-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S00022-003-1702-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2191971",
+      "name": "T. Szonyi"
+     },
+     {
+      "authorId": "2612044",
+      "name": "András Gács"
+     },
+     {
+      "authorId": "35139202",
+      "name": "Zsuzsa Weiner"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "06bbc01a576aedfc998e8cad6d277546c2448dbc",
+    "externalIds": {
+     "MAG": "2741766169",
+     "CorpusId": 6641685
+    },
+    "title": "Cooperative Games, Finite Geometries and Hyperstructures",
+    "venue": "",
+    "year": 2003,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2079112592",
+      "name": "A. Maturo"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "fa10067b9c59254826c55cf27792b6d70c86f54f",
+    "externalIds": {
+     "MAG": "2777033211",
+     "CorpusId": 54026644
+    },
+    "title": "ON DAVIDSON'S PROBLEM IN THE COLLECTIVE RISK THEORY",
+    "venue": "",
+    "year": 2003,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "143906607",
+      "name": "Elena Cardona"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "9ce2787f9553d0bb02d791f52f9a496ed601bc7a",
+    "externalIds": {
+     "MAG": "1971239950",
+     "DOI": "10.1080/09720529.2002.10697938",
+     "CorpusId": 120788380
+    },
+    "title": "Rédei blocking sets with two Rédei lines and quasigroups",
+    "venue": "",
+    "year": 2002,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/09720529.2002.10697938?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/09720529.2002.10697938, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2079112592",
+      "name": "A. Maturo"
+     },
+     {
+      "authorId": "34933337",
+      "name": "Mauro Zannetti"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "6abbf806fa3aa29ee0ac92d9c9ed2fa1d691f7ac",
+    "externalIds": {
+     "MAG": "2070377429",
+     "DBLP": "journals/dm/InnamoratiM99",
+     "DOI": "10.1016/S0012-365X(99)00082-5",
+     "CorpusId": 28368138
+    },
+    "title": "The spectrum of minimal blocking sets",
+    "venue": "Discrete Mathematics",
+    "year": 1999,
+    "openAccessPdf": {
+     "url": "https://www.sciencedirect.com/science/article/pii/S0012365X99000825/pdf",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0012-365X(99)00082-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0012-365X(99)00082-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2056443",
+      "name": "S. Innamorati"
+     },
+     {
+      "authorId": "2079112592",
+      "name": "A. Maturo"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "4e8d010c7705b058a74ce7797df76b9816d63204",
+    "externalIds": {
+     "DBLP": "journals/jct/BruenD99",
+     "MAG": "2026105234",
+     "DOI": "10.1006/jcta.1998.2900",
+     "CorpusId": 206569602
+    },
+    "title": "The Return of the Baer Subplane",
+    "venue": "Journal of Combinatorial Theory",
+    "year": 1999,
+    "openAccessPdf": {
+     "url": "https://doi.org/10.1006/jcta.1998.2900",
+     "status": "BRONZE",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1006/jcta.1998.2900?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1006/jcta.1998.2900, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1708007",
+      "name": "A. Bruen"
+     },
+     {
+      "authorId": "2947266",
+      "name": "Keldon Drudge"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "091e0152fa515f2effe7a7134043d9c308ecd0c2",
+    "externalIds": {
+     "MAG": "1542032822",
+     "DBLP": "journals/dcc/Ball98",
+     "DOI": "10.1023/A:1008333507040",
+     "CorpusId": 36330654
+    },
+    "title": "Partial Unitals and Related Structures in Desarguesian Planes",
+    "venue": "Des. Codes Cryptogr.",
+    "year": 1998,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1023/A:1008333507040?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1023/A:1008333507040, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "152775279",
+      "name": "S. Ball"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "b07b71ce92dabf31a40cda4bd99890aa74cc3148",
+    "externalIds": {
+     "MAG": "3120277083",
+     "DOI": "10.15476/ELTE.2019.110",
+     "CorpusId": 231835428
+    },
+    "title": "Graphs and finite geometries",
+    "venue": "",
+    "year": 2019,
+    "openAccessPdf": {
+     "url": "https://edit.elte.hu/xmlui/bitstream/10831/50815/1/blazsik_zoltan_tezis.pdf",
+     "status": "GREEN",
+     "license": null,
+     "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.15476/ELTE.2019.110?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.15476/ELTE.2019.110, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "2504806",
+      "name": "Z. Blázsik"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "868cdf25b2fb66e2d141372c1c3cf65c9f59a9a3",
+    "externalIds": {
+     "CorpusId": 160004101
+    },
+    "title": "A Collection of MTA – ELTE GAC manuscripts",
+    "venue": "",
+    "year": 2017,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2186860",
+      "name": "János Barát"
+     },
+     {
+      "authorId": "3148126",
+      "name": "Z. Nagy"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "dad1edbf81946758e4ebc30fb751cbeb49fc25d8",
+    "externalIds": {
+     "CorpusId": 54613968
+    },
+    "title": "A Collection of MTA – ELTE GAC manuscripts",
+    "venue": "",
+    "year": 2017,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2191971",
+      "name": "T. Szonyi"
+     },
+     {
+      "authorId": "35139202",
+      "name": "Zsuzsa Weiner"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "46d2bd2f32364db58665d73dd319c3453eb98528",
+    "externalIds": {
+     "MAG": "2262114384",
+     "CorpusId": 124124191
+    },
+    "title": "Blocking sets of the Hermitian unital",
+    "venue": "",
+    "year": 2015,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "12278872",
+      "name": "A. Blokhuis"
+     },
+     {
+      "authorId": "34867263",
+      "name": "A. Brouwer"
+     },
+     {
+      "authorId": "1680206",
+      "name": "D. Jungnickel"
+     },
+     {
+      "authorId": "2337900",
+      "name": "Vedran Krčadinac"
+     },
+     {
+      "authorId": "35155352",
+      "name": "S. Rottey"
+     },
+     {
+      "authorId": "2320003",
+      "name": "L. Storme"
+     },
+     {
+      "authorId": "2191971",
+      "name": "T. Szonyi"
+     },
+     {
+      "authorId": "2540411",
+      "name": "P. Vandendriessche"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "3423c9836c3682eb841d429f23832fcac7a42c26",
+    "externalIds": {
+     "MAG": "2332522922",
+     "CorpusId": 125006750
+    },
+    "title": "Intertwined results on linear codes and Galois geometries",
+    "venue": "",
+    "year": 2014,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2540411",
+      "name": "P. Vandendriessche"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "f9364234f4652dd35cc53d221fb2a5f58effb630",
+    "externalIds": {
+     "MAG": "2395397691",
+     "CorpusId": 123834329
+    },
+    "title": "The maximal size of 6-and 7-arcs in projective Hjelmslev planes over chain rings of order 9 Dedicated to Professor Feng Keqin on the Occasion of his 70th Birthday",
+    "venue": "",
+    "year": 2012,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "119691577",
+      "name": "Honold Thomas"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "5747f414eed187d6e70b3209d091dd00e21a5648",
+    "externalIds": {
+     "MAG": "2036474471",
+     "DOI": "10.1007/S11425-011-4296-4",
+     "CorpusId": 121022699
+    },
+    "title": "The maximal size of 6- and 7-arcs in projective Hjelmslev planes over chain rings of order 9",
+    "venue": "",
+    "year": 2012,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S11425-011-4296-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S11425-011-4296-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "3104255",
+      "name": "T. Honold"
+     },
+     {
+      "authorId": "1931984",
+      "name": "Michael Kiermaier"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "99a899c79e2bc5ae59aef25c2225f0840c82f4ea",
+    "externalIds": {
+     "CorpusId": 50105131
+    },
+    "title": "Csaba Mengyán Constructional Methods in Finite Projective Geometry Phd Thesis",
+    "venue": "",
+    "year": 2008,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "2191971",
+      "name": "T. Szonyi"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "7e7d51457259a4b087cce5f8c1301611da5350c4",
+    "externalIds": {
+     "MAG": "2186223809",
+     "CorpusId": 124493546
+    },
+    "title": "KONSTRUKCIÓS MÓDSZEREK A VÉGES PROJEKTÍV GEOMETRIÁBAN Doktori disszertáció",
+    "venue": "",
+    "year": 2008,
+    "openAccessPdf": {
+     "url": "",
+     "status": null,
+     "license": null
+    },
+    "authors": [
+     {
+      "authorId": "103606153",
+      "name": "M. Csaba"
+     }
+    ],
+    "abstract": null
+   },
+   {
+    "paperId": "cbd46eb21873be82a136093da1da2968643af8de",
+    "externalIds": {
+     "MAG": "2130964243",
+     "DBLP": "journals/heuristics/IllesP01",
+     "DOI": "10.1023/A:1026517829321",
+     "CorpusId": 5479404
+    },
+    "title": "Upper Bounds on the Covering Number of Galois-Planes with Small Order",
+    "venue": "J. Heuristics",
+    "year": 2001,
+    "openAccessPdf": {
+     "url": "",
+     "status": "CLOSED",
+     "license": null,
+     "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1023/A:1026517829321?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1023/A:1026517829321, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+     {
+      "authorId": "1880710",
+      "name": "T. Illés"
+     },
+     {
+      "authorId": "2185743",
+      "name": "David Pisinger"
+     }
+    ],
+    "abstract": null
+   }
+  ]
+ },
+ "AF89": {
+  "query": "DOI:10.1007/BF01788662",
+  "match": {
+   "error": "Paper with id DOI:10.1007/BF01788662 not found"
+  },
+  "citations": []
+ },
+ "BD17": {
+  "query": "Compressão de Entropia e Colorações Legítimas em Planos Projetivos",
+  "match": null,
+  "citations": []
+ },
+ "SS92": {
+  "query": "A blocking set algorithm",
+  "match": null,
+  "citations": []
+ }
+}

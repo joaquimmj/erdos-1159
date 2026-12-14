@@ -1,0 +1,8 @@
+q=729 T3 |T|=1458 cap 4, t with k=243 tangents (q/3=243)
+  SSbij |E|=730 a(O)=[0, 730, 0, 0] G=1 [157s]
+     all-E transversal: lines over cap, C=5: [7655] ; C=6: [1074]
+     C=6: yield per g (value/bound/status)  ; best yield None (0.000q), ess E in S' None
+
+real	2m46.717s
+user	1m25.120s
+sys	0m0.321s

@@ -1,0 +1,1 @@
+p=151 s=602 points off the coordinate triangle by c = y z^2/x^3: [150, 150, 150, 150] (classes=4), on triangle: 2

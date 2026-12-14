@@ -1,0 +1,22 @@
+% Proposed replacement for item (2) of Section~\ref{ssec:ver-limits} (sec_09_verification.tex) and for the
+% corresponding item of the list in sec_08_main.tex.  NOT applied.  Fill in the record identifiers and the final sizes
+% (marked XXX) once the archive exists; drop the sentence about stored files for any family that was not stored.
+\item \emph{Proofs: stored, or regenerable and bound by hash.} The DRAT and LRAT proofs were checked on the runners
+  of a continuous-integration service as they were produced (route~C streams each proof to both LRAT checkers; in the
+  DRAT routes each proof file was deleted after checking). They have since been regenerated with the pinned tools of
+  Appendix~\ref{app:repro} (CaDiCaL~3.1.0, kissat~4.0.4, \texttt{xccl}~1.3, \texttt{drat-trim} at commit
+  \texttt{2e3b2dc}, \texttt{lrat-check} (patched) and \texttt{lrat-trim}~0.2.1): the solvers are deterministic, and
+  regenerated proofs have the hashes logged in the original runs (checked on items of the frame reduction, of
+  $6$-$27$ with $t_4=39$ and of $7$-$24$ with $t_4=39$, on all $30$ covers of $8$-$25$, and, for route~C, on the
+  lemma counts of the cases run with \texttt{xccl}~1.3). Each regenerated DRAT proof is converted by
+  \texttt{drat-trim -L} into an LRAT proof, which is accepted by both LRAT checkers, except for the kissat proofs of
+  $7$-$24$ ($t_4=39$) and $8$-$26$, whose cores contain RAT steps and which are accepted by \texttt{drat-trim} only.
+  The proofs of the frame reduction (Lemma~\ref{lem:t3frame}), of $6$-$27$ with $t_4=39$ and of $8$-$25$ are stored,
+  compressed, in the archive~\cite{zenodo} (XXX\,GB; per-file sha256 in its manifests). The proofs of the larger
+  routes (route~C, about $55$\,TB compressed; $9$-$28$ and $10$-$31$, about $2.4$\,TB; $7$-$24$ and $8$-$26$,
+  about $220$\,GB, unless stored in XXX) are not stored: the archive contains, for every item, the hash of its CNF,
+  the hash of its proof and the verdicts of the checkers, together with a workflow that regenerates and re-checks any
+  chunk of items. For route~C, the cases $7$-$25$, $8$-$27$, $9$-$29$ (logged with \texttt{xccl}~1.0) and
+  $10$-$32$, $11$-$34$ (\texttt{xccl}~1.2) give, with \texttt{xccl}~1.3, proofs different from (and shorter than) the
+  logged ones; their regenerated proofs are new refutations, checked by both LRAT checkers. The integrity of the
+  original job logs is still assumed (\ref{A:logs}) for every item whose proof has not been regenerated.

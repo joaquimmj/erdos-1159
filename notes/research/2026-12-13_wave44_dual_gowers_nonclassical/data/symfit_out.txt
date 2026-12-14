@@ -1,0 +1,15 @@
+q9 Baer          N3=  51.891  N3(reflection form)=  51.891  P3=  36.070  N3-P3=+15.820  max c_t=1.000 max|tau_t|=1.000
+q9 unital        N3=   9.093  N3(reflection form)=   9.093  P3=   4.019  N3-P3=+5.074  max c_t=1.000 max|tau_t|=0.112
+q27 two-graph    N3=   4.080  N3(reflection form)=   4.080  P3=   4.003  N3-P3=+0.077  max c_t=1.000 max|tau_t|=0.043
+p11 cap4         N3=   4.255  N3(reflection form)=   4.255  P3=   4.303  N3-P3=-0.049  max c_t=1.000 max|tau_t|=0.244
+p13 cap5         N3=   2.946  N3(reflection form)=   2.946  P3=   3.143  N3-P3=-0.197  max c_t=0.278 max|tau_t|=0.187
+p17 s33          N3=   2.992  N3(reflection form)=   2.992  P3=   3.046  N3-P3=-0.054  max c_t=0.230 max|tau_t|=0.126
+p19 s33          N3=   3.151  N3(reflection form)=   3.151  P3=   3.188  N3-P3=-0.037  max c_t=0.227 max|tau_t|=0.264
+p23 s69          N3=   2.983  N3(reflection form)=   2.983  P3=   3.049  N3-P3=-0.066  max c_t=0.233 max|tau_t|=0.181
+p31 s75          N3=   3.000  N3(reflection form)=   3.000  P3=   3.028  N3-P3=-0.028  max c_t=0.158 max|tau_t|=0.113
+p31 s77          N3=   4.091  N3(reflection form)=   4.091  P3=   4.030  N3-P3=+0.062  max c_t=1.000 max|tau_t|=0.141
+p37 s84          N3=   3.018  N3(reflection form)=   3.018  P3=   3.028  N3-P3=-0.009  max c_t=0.177 max|tau_t|=0.112
+p37 s93          N3=   3.083  N3(reflection form)=   3.083  P3=   3.013  N3-P3=+0.070  max c_t=0.089 max|tau_t|=0.065
+p43 s101         N3=   3.012  N3(reflection form)=     nan  P3=   3.014  N3-P3=-0.001  max c_t=0.102 max|tau_t|=0.060
+p41 K5           N3=   4.137  N3(reflection form)=     nan  P3=   4.048  N3-P3=+0.089  max c_t=1.000 max|tau_t|=0.108
+p59 K7           N3=   4.013  N3(reflection form)=     nan  P3=   4.017  N3-P3=-0.004  max c_t=1.000 max|tau_t|=0.089

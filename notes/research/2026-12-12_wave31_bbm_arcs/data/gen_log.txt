@@ -1,0 +1,7 @@
+q=13 C=5: 32 words
+q=17 C=5: 45 words
+q=19 C=5: 48 words
+q=23 C=5: 1 words
+q=27 C=4: 1 words
+q=25 C=5: 1 words
+q=37 C=6: 110 words

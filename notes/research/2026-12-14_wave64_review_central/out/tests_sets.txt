@@ -1,0 +1,124 @@
+== cap-4 sets ==
+TA (deficit Thm A finite form) counts  (q, field, t, status): n
+   (4, 'nonprime', 1, 'ok') 25
+   (4, 'nonprime', 1, 'vacuous') 175
+   (4, 'nonprime', 2, 'vacuous') 200
+   (4, 'nonprime', 3, 'vacuous') 200
+   (4, 'nonprime', 4, 'vacuous') 200
+   (4, 'nonprime', 5, 'vacuous') 175
+   (5, 'prime', 1, 'ok') 200
+   (5, 'prime', 2, 'vacuous') 200
+   (5, 'prime', 3, 'vacuous') 200
+   (5, 'prime', 4, 'vacuous') 200
+   (5, 'prime', 5, 'vacuous') 200
+   (7, 'prime', 1, 'ok') 230
+   (7, 'prime', 2, 'vacuous') 230
+   (7, 'prime', 3, 'vacuous') 230
+   (7, 'prime', 4, 'vacuous') 230
+   (7, 'prime', 5, 'vacuous') 230
+   (8, 'nonprime', 1, 'ok') 125
+   (8, 'nonprime', 2, 'vacuous') 125
+   (8, 'nonprime', 3, 'vacuous') 125
+   (8, 'nonprime', 4, 'vacuous') 125
+   (8, 'nonprime', 5, 'vacuous') 125
+   (9, 'nonprime', 1, 'VIOLATED') 15
+   (9, 'nonprime', 1, 'ok') 65
+   (9, 'nonprime', 2, 'vacuous') 80
+   (9, 'nonprime', 3, 'vacuous') 80
+   (9, 'nonprime', 4, 'vacuous') 80
+   (9, 'nonprime', 5, 'vacuous') 80
+   (11, 'prime', 1, 'ok') 1
+   (11, 'prime', 2, 'vacuous') 1
+   (11, 'prime', 3, 'vacuous') 1
+   (11, 'prime', 4, 'vacuous') 1
+   (11, 'prime', 5, 'vacuous') 1
+
+per (q, c = s-q-1 mod 3, s): n | D | t2 range | t3 range | z0 range | z1 range | z2 range | max N | max two-pencil sum
+   (11, 0, 21) 1 | D 28 | t2 0..0 | t3 28..28 | z0 28..28 | z1 0..0 | z2 0..0 | maxN 4..4 | pair 8..8
+   (4, 0, 11) 25 | D 13 | t2 4..10 | t3 3..9 | z0 0..0 | z1 0..0 | z2 0..4 | maxN 4..5 | pair 8..10
+   (4, 0, 14) 25 | D 7 | t2 7..7 | t3 0..0 | z0 0..0 | z1 0..0 | z2 0..0 | maxN 3..3 | pair 6..6
+   (4, 0, 8) 25 | D 10 | t2 4..7 | t3 3..6 | z0 1..2 | z1 0..0 | z2 6..12 | maxN 4..4 | pair 7..8
+   (4, 1, 12) 25 | D 12 | t2 3..6 | t3 6..9 | z0 0..0 | z1 0..1 | z2 0..3 | maxN 4..5 | pair 8..10
+   (4, 1, 9) 25 | D 12 | t2 6..9 | t3 3..6 | z0 0..0 | z1 2..3 | z2 0..3 | maxN 4..5 | pair 8..10
+   (4, 2, 10) 25 | D 13 | t2 6..9 | t3 4..7 | z0 0..0 | z1 0..1 | z2 2..4 | maxN 4..5 | pair 8..9
+   (4, 2, 13) 25 | D 10 | t2 3..6 | t3 4..7 | z0 0..0 | z1 0..1 | z2 0..3 | maxN 4..4 | pair 7..8
+   (4, 2, 7) 25 | D 7 | t2 0..0 | t3 7..7 | z0 0..0 | z1 14..14 | z2 0..0 | maxN 3..3 | pair 6..6
+   (5, 0, 12) 25 | D 16 | t2 6..12 | t3 4..10 | z0 0..1 | z1 0..0 | z2 6..9 | maxN 5..6 | pair 10..11
+   (5, 0, 15) 25 | D 13 | t2 3..12 | t3 1..10 | z0 0..1 | z1 0..0 | z2 0..10 | maxN 4..5 | pair 8..10
+   (5, 0, 9) 25 | D 10 | t2 6..6 | t3 4..4 | z0 6..6 | z1 0..0 | z2 12..12 | maxN 3..3 | pair 6..6
+   (5, 1, 10) 25 | D 13 | t2 6..9 | t3 4..7 | z0 0..0 | z1 6..8 | z2 1..6 | maxN 4..6 | pair 8..10
+   (5, 1, 13) 25 | D 16 | t2 3..12 | t3 4..13 | z0 0..0 | z1 0..3 | z2 0..9 | maxN 5..6 | pair 9..11
+   (5, 1, 16) 25 | D 10 | t2 0..0 | t3 10..10 | z0 0..0 | z1 0..0 | z2 15..15 | maxN 3..3 | pair 6..6
+   (5, 2, 11) 25 | D 15 | t2 7..10 | t3 5..8 | z0 0..0 | z1 1..4 | z2 4..9 | maxN 5..6 | pair 9..11
+   (5, 2, 14) 25 | D 15 | t2 4..10 | t3 5..11 | z0 0..0 | z1 0..3 | z2 0..6 | maxN 5..6 | pair 9..11
+   (7, 0, 14) 25 | D 19 | t2 13..13 | t3 6..6 | z0 3..3 | z1 0..0 | z2 18..21 | maxN 7..7 | pair 12..14
+   (7, 0, 17) 26 | D 22 | t2 7..16 | t3 6..15 | z0 1..3 | z1 0..0 | z2 9..19 | maxN 5..7 | pair 10..13
+   (7, 0, 20) 26 | D 16 | t2 10..10 | t3 6..6 | z0 3..6 | z1 0..0 | z2 12..21 | maxN 4..6 | pair 8..12
+   (7, 1, 12) 25 | D 12 | t2 12..12 | t3 0..0 | z0 0..0 | z1 36..36 | z2 0..0 | maxN 4..4 | pair 8..8
+   (7, 1, 15) 25 | D 21 | t2 6..15 | t3 6..15 | z0 0..0 | z1 6..12 | z2 0..18 | maxN 5..6 | pair 10..12
+   (7, 1, 18) 25 | D 21 | t2 6..18 | t3 3..15 | z0 0..0 | z1 3..9 | z2 0..13 | maxN 5..7 | pair 10..13
+   (7, 2, 13) 25 | D 16 | t2 12..12 | t3 4..4 | z0 0..0 | z1 12..12 | z2 24..24 | maxN 4..8 | pair 8..12
+   (7, 2, 16) 27 | D 22 | t2 9..18 | t3 4..13 | z0 0..0 | z1 0..9 | z2 3..19 | maxN 5..7 | pair 10..13
+   (7, 2, 19) 26 | D 19 | t2 6..12 | t3 7..13 | z0 0..0 | z1 5..11 | z2 3..15 | maxN 5..7 | pair 10..13
+   (8, 0, 18) 25 | D 25 | t2 12..18 | t3 7..13 | z0 2..4 | z1 0..0 | z2 12..24 | maxN 5..7 | pair 10..13
+   (8, 0, 24) 25 | D 10 | t2 3..3 | t3 7..7 | z0 21..21 | z1 0..0 | z2 21..21 | maxN 3..3 | pair 6..6
+   (8, 1, 19) 25 | D 25 | t2 9..18 | t3 7..16 | z0 0..0 | z1 6..11 | z2 1..17 | maxN 6..7 | pair 12..13
+   (8, 2, 20) 25 | D 24 | t2 13..13 | t3 11..11 | z0 0..0 | z1 8..8 | z2 12..12 | maxN 6..6 | pair 12..12
+   (8, 2, 23) 25 | D 15 | t2 1..1 | t3 14..14 | z0 0..0 | z1 35..35 | z2 0..0 | maxN 7..7 | pair 11..11
+   (9, 'char3', 13) 15 | D 0 | t2 0..0 | t3 0..0 | z0 78..78 | z1 0..0 | z2 0..0 | maxN 0..0 | pair 0..0
+   (9, 'char3', 18) 10 | D 25 | t2 9..9 | t3 16..16 | z0 0..0 | z1 16..16 | z2 8..8 | maxN 9..9 | pair 18..18
+   (9, 'char3', 19) 5 | D 27 | t2 3..3 | t3 24..24 | z0 0..0 | z1 0..0 | z2 24..24 | maxN 10..10 | pair 20..20
+   (9, 'char3', 22) 25 | D 27 | t2 24..27 | t3 0..3 | z0 0..3 | z1 0..0 | z2 0..15 | maxN 9..10 | pair 18..20
+   (9, 'char3', 23) 25 | D 25 | t2 16..16 | t3 9..9 | z0 0..0 | z1 10..10 | z2 5..5 | maxN 9..9 | pair 18..18
+
+class C (c = 0): DD = Fourier bound of double_defects sec.1, LT = local_tail sec.2 line inequality
+   (11, 0, 21) n 1 DD all ok: True | z range 28 28 | min slack 4q t1 - z T^2: 1428 | min slack 4qz - sum zL^2: 476 | LT min slack: 18 | 18Z-6 = Hsum/q^2 range: -5.55..-5.55
+   (4, 0, 11) n 25 DD all ok: True | z range 0 0 | min slack 4q t1 - z T^2: 32 | min slack 4qz - sum zL^2: 0 | LT min slack: 0 | 18Z-6 = Hsum/q^2 range: -4.38..-1.38
+   (4, 0, 14) n 25 DD all ok: True | z range 0 0 | min slack 4q t1 - z T^2: 0 | min slack 4qz - sum zL^2: 0 | LT min slack: 0 | 18Z-6 = Hsum/q^2 range: -22.75..-22.75
+   (4, 0, 8) n 25 DD all ok: True | z range 1 2 | min slack 4q t1 - z T^2: 112 | min slack 4qz - sum zL^2: 12 | LT min slack: 12 | 18Z-6 = Hsum/q^2 range: -8.88..-2.88
+   (5, 0, 12) n 25 DD all ok: True | z range 0 1 | min slack 4q t1 - z T^2: 160 | min slack 4qz - sum zL^2: 0 | LT min slack: 0 | 18Z-6 = Hsum/q^2 range: -2.40..0.24
+   (5, 0, 15) n 25 DD all ok: True | z range 0 1 | min slack 4q t1 - z T^2: 51 | min slack 4qz - sum zL^2: 0 | LT min slack: 0 | 18Z-6 = Hsum/q^2 range: -9.60..-6.72
+   (5, 0, 9) n 25 DD all ok: True | z range 6 6 | min slack 4q t1 - z T^2: 210 | min slack 4qz - sum zL^2: 66 | LT min slack: 42 | 18Z-6 = Hsum/q^2 range: -12.24..-12.24
+   (7, 0, 14) n 25 DD all ok: True | z range 3 3 | min slack 4q t1 - z T^2: 676 | min slack 4qz - sum zL^2: 66 | LT min slack: 0 | 18Z-6 = Hsum/q^2 range: -3.63..-2.53
+   (7, 0, 17) n 26 DD all ok: True | z range 1 3 | min slack 4q t1 - z T^2: 429 | min slack 4qz - sum zL^2: 23 | LT min slack: 0 | 18Z-6 = Hsum/q^2 range: -2.65..0.65
+   (7, 0, 20) n 26 DD all ok: True | z range 3 6 | min slack 4q t1 - z T^2: 296 | min slack 4qz - sum zL^2: 66 | LT min slack: 0 | 18Z-6 = Hsum/q^2 range: -11.35..-8.04
+   (8, 0, 18) n 25 DD all ok: True | z range 2 4 | min slack 4q t1 - z T^2: 784 | min slack 4qz - sum zL^2: 50 | LT min slack: 0 | 18Z-6 = Hsum/q^2 range: -1.69..0.47
+   (8, 0, 24) n 25 DD all ok: True | z range 21 21 | min slack 4q t1 - z T^2: 336 | min slack 4qz - sum zL^2: 336 | LT min slack: 54 | 18Z-6 = Hsum/q^2 range: -21.00..-21.00
+   (9, 'char3', 13) n 15 DD all ok: n/a (3|q) | z range 91 91 | min slack 4q t1 - z T^2: -4563 | min slack 4qz - sum zL^2: -4524 | LT min slack: None | 18Z-6 = Hsum/q^2 range: -40.44..-40.44
+   (9, 'char3', 19) n 5 DD all ok: n/a (3|q) | z range 0 0 | min slack 4q t1 - z T^2: 1728 | min slack 4qz - sum zL^2: 0 | LT min slack: 42 | 18Z-6 = Hsum/q^2 range: 3.33..3.33
+   (9, 'char3', 22) n 25 DD all ok: n/a (3|q) | z range 0 7 | min slack 4q t1 - z T^2: 828 | min slack 4qz - sum zL^2: 0 | LT min slack: 22 | 18Z-6 = Hsum/q^2 range: 1.33..1.56
+
+central data vs the asymptotic constants (NOT tests: the o(.) terms are not explicit)
+   (4, 0, 11) D 13 min(t2,t3) min over sets 3  q/2=2.0 3q/4=3.00 | (6 z0+z2)/q^2 min 0.000 (1/18=0.056) | (3 z1+z2)/q^2 min 0.000 | z2/q^2 range 0.000..0.250 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.625..0.875) | max pair/q 2.50 (claim 1.903)
+   (4, 0, 8) D 10 min(t2,t3) min over sets 3  q/2=2.0 3q/4=3.00 | (6 z0+z2)/q^2 min 1.125 (1/18=0.056) | (3 z1+z2)/q^2 min 0.375 | z2/q^2 range 0.375..0.750 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.438..0.500) | max pair/q 2.00 (claim 1.903)
+   (4, 1, 12) D 12 min(t2,t3) min over sets 3  q/2=2.0 3q/4=3.00 | (6 z0+z2)/q^2 min 0.000 (1/18=0.056) | (3 z1+z2)/q^2 min 0.062 | z2/q^2 range 0.000..0.188 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.562..0.750) | max pair/q 2.50 (claim 1.903)
+   (4, 1, 9) D 12 min(t2,t3) min over sets 3  q/2=2.0 3q/4=3.00 | (6 z0+z2)/q^2 min 0.000 (1/18=0.056) | (3 z1+z2)/q^2 min 0.500 | z2/q^2 range 0.000..0.188 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.562..0.750) | max pair/q 2.50 (claim 1.903)
+   (4, 2, 10) D 13 min(t2,t3) min over sets 4  q/2=2.0 3q/4=3.00 | (6 z0+z2)/q^2 min 0.125 (1/18=0.056) | (3 z1+z2)/q^2 min 0.188 | z2/q^2 range 0.125..0.250 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.750..0.875) | max pair/q 2.25 (claim 1.903)
+   (4, 2, 13) D 10 min(t2,t3) min over sets 3  q/2=2.0 3q/4=3.00 | (6 z0+z2)/q^2 min 0.000 (1/18=0.056) | (3 z1+z2)/q^2 min 0.188 | z2/q^2 range 0.000..0.188 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.438..0.500) | max pair/q 2.00 (claim 1.903)
+   (5, 0, 12) D 16 min(t2,t3) min over sets 4  q/2=2.5 3q/4=3.75 | (6 z0+z2)/q^2 min 0.240 (1/18=0.056) | (3 z1+z2)/q^2 min 0.240 | z2/q^2 range 0.240..0.360 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.640..0.840) | max pair/q 2.20 (claim 1.903)
+   (5, 0, 15) D 13 min(t2,t3) min over sets 1  q/2=2.5 3q/4=3.75 | (6 z0+z2)/q^2 min 0.240 (1/18=0.056) | (3 z1+z2)/q^2 min 0.000 | z2/q^2 range 0.000..0.400 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.160..0.560) | max pair/q 2.00 (claim 1.903)
+   (5, 1, 10) D 13 min(t2,t3) min over sets 4  q/2=2.5 3q/4=3.75 | (6 z0+z2)/q^2 min 0.040 (1/18=0.056) | (3 z1+z2)/q^2 min 0.960 | z2/q^2 range 0.040..0.240 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.480..0.560) | max pair/q 2.00 (claim 1.903)
+   (5, 1, 13) D 16 min(t2,t3) min over sets 3  q/2=2.5 3q/4=3.75 | (6 z0+z2)/q^2 min 0.000 (1/18=0.056) | (3 z1+z2)/q^2 min 0.080 | z2/q^2 range 0.000..0.360 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.520..0.840) | max pair/q 2.20 (claim 1.903)
+   (5, 2, 11) D 15 min(t2,t3) min over sets 5  q/2=2.5 3q/4=3.75 | (6 z0+z2)/q^2 min 0.160 (1/18=0.056) | (3 z1+z2)/q^2 min 0.480 | z2/q^2 range 0.160..0.360 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.667..0.747) | max pair/q 2.20 (claim 1.903)
+   (5, 2, 14) D 15 min(t2,t3) min over sets 4  q/2=2.5 3q/4=3.75 | (6 z0+z2)/q^2 min 0.000 (1/18=0.056) | (3 z1+z2)/q^2 min 0.240 | z2/q^2 range 0.000..0.240 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.587..0.747) | max pair/q 2.20 (claim 1.903)
+   (7, 0, 14) D 19 min(t2,t3) min over sets 6  q/2=3.5 3q/4=5.25 | (6 z0+z2)/q^2 min 0.735 (1/18=0.056) | (3 z1+z2)/q^2 min 0.367 | z2/q^2 range 0.367..0.429 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.531..0.531) | max pair/q 2.00 (claim 1.903)
+   (7, 0, 17) D 22 min(t2,t3) min over sets 6  q/2=3.5 3q/4=5.25 | (6 z0+z2)/q^2 min 0.429 (1/18=0.056) | (3 z1+z2)/q^2 min 0.184 | z2/q^2 range 0.184..0.388 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.653..0.816) | max pair/q 1.86 (claim 1.903)
+   (7, 1, 15) D 21 min(t2,t3) min over sets 6  q/2=3.5 3q/4=5.25 | (6 z0+z2)/q^2 min 0.000 (1/18=0.056) | (3 z1+z2)/q^2 min 0.551 | z2/q^2 range 0.000..0.367 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.612..0.735) | max pair/q 1.71 (claim 1.903)
+   (7, 1, 18) D 21 min(t2,t3) min over sets 3  q/2=3.5 3q/4=5.25 | (6 z0+z2)/q^2 min 0.000 (1/18=0.056) | (3 z1+z2)/q^2 min 0.408 | z2/q^2 range 0.000..0.265 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.367..0.735) | max pair/q 1.86 (claim 1.903)
+   (7, 2, 16) D 22 min(t2,t3) min over sets 4  q/2=3.5 3q/4=5.25 | (6 z0+z2)/q^2 min 0.061 (1/18=0.056) | (3 z1+z2)/q^2 min 0.388 | z2/q^2 range 0.061..0.388 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.490..0.816) | max pair/q 1.86 (claim 1.903)
+   (7, 2, 19) D 19 min(t2,t3) min over sets 6  q/2=3.5 3q/4=5.25 | (6 z0+z2)/q^2 min 0.061 (1/18=0.056) | (3 z1+z2)/q^2 min 0.531 | z2/q^2 range 0.061..0.306 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.531..0.612) | max pair/q 1.86 (claim 1.903)
+   (8, 0, 18) D 25 min(t2,t3) min over sets 7  q/2=4.0 3q/4=6.00 | (6 z0+z2)/q^2 min 0.547 (1/18=0.056) | (3 z1+z2)/q^2 min 0.188 | z2/q^2 range 0.188..0.375 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.656..0.812) | max pair/q 1.62 (claim 1.903)
+   (8, 1, 19) D 25 min(t2,t3) min over sets 7  q/2=4.0 3q/4=6.00 | (6 z0+z2)/q^2 min 0.016 (1/18=0.056) | (3 z1+z2)/q^2 min 0.500 | z2/q^2 range 0.016..0.266 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.656..0.781) | max pair/q 1.62 (claim 1.903)
+   (8, 2, 20) D 24 min(t2,t3) min over sets 11  q/2=4.0 3q/4=6.00 | (6 z0+z2)/q^2 min 0.188 (1/18=0.056) | (3 z1+z2)/q^2 min 0.562 | z2/q^2 range 0.188..0.188 (9/128=0.070, 149/576=0.259, 0.2713; upper ab/3 in 0.745..0.745) | max pair/q 1.50 (claim 1.903)
+
+== cap-5 witnesses (deficit Theorem A (2),(3)) ==
+   q13_cap5.txt s 29 alpha 2.231 t_i [0, 71, 54, 24, 15, 19] TA: [(1, 0, 'ok'), (2, 11, 'vacuous'), (3, 23, 'vacuous'), (4, 34, 'vacuous'), (5, 47, 'vacuous'), (6, 60, 'vacuous')] | t1/q^2 = 0.420 vs (8/25)(5/2-alpha)_+^2 = 0.0232
+   q13_cap5_illes_pisinger24.txt s 24 alpha 1.846 t_i [0, 117, 9, 33, 18, 6] TA: [(1, 0, 'ok'), (2, 15, 'vacuous'), (3, 26, 'vacuous'), (4, 39, 'vacuous'), (5, 51, 'vacuous'), (6, 64, 'vacuous')] | t1/q^2 = 0.692 vs (8/25)(5/2-alpha)_+^2 = 0.1368
+   q17_cap5.txt s 44 alpha 2.588 t_i [0, 92, 84, 44, 35, 52] TA: [(1, 0, 'ok'), (2, 13, 'vacuous'), (3, 26, 'vacuous'), (4, 41, 'vacuous'), (5, 56, 'vacuous'), (6, 72, 'vacuous')] | t1/q^2 = 0.318 vs (8/25)(5/2-alpha)_+^2 = 0.0000
+   q19_cap5.txt s 50 alpha 2.632 t_i [0, 123, 77, 66, 50, 65] TA: [(1, 0, 'ok'), (2, 15, 'vacuous'), (3, 29, 'vacuous'), (4, 45, 'vacuous'), (5, 62, 'vacuous'), (6, 80, 'vacuous')] | t1/q^2 = 0.341 vs (8/25)(5/2-alpha)_+^2 = 0.0000
+
+== q = 9 Baer subplane control for TA at t = 1 (primality) ==
+   [(1, 0, 'VIOLATED'), (2, 12, 'vacuous')]
+
+FAILURES:
+   ('TA', 9, 'nonprime') 16 [('q9#16', 13, 1, 0), ('q9#17', 13, 1, 0), ('q9#42', 13, 1, 0), ('q9#43', 13, 1, 0)]

@@ -1,0 +1,24 @@
+Pre-registration (written before any statistic below was computed; wave 54 tangent census)
+
+Data: every distinct stored valid prime witness (scripts/inventory_all.py; exact duplicates collapsed by
+content hash).  For each set T: M = minimal subset by pruning in one fixed random order (seed 5454).
+Per-point tangent degree k_t = #{lines L through t with |L n X| = 1}, X = T or M.
+
+Primary responses (on M, since points of T \ M have k = 0 by definition):
+  y_min = min_t k_t,  y_10 = 10th percentile (numpy 'lower'),  y_med = median.
+Primary aggregation: one value per prime = MINIMUM over the distinct sets stored at that prime
+  (the most favourable witness for "bounded tangent degree").  Secondary: per-prime median over sets;
+  raw stored sets T restricted to essential points (k >= 1).
+Models (least squares, unweighted, one point per prime):
+  M0: y = a;   M1: y = a + b log p;   M2: y = a + b sqrt p.
+Selection rule: leave-one-prime-out RMSE (LOO).  The winner is the model of smallest LOO-RMSE, except
+  that a growth model (M1/M2) is declared only if (i) its LOO-RMSE is at least 10% below M0's and
+  (ii) its slope b > 0 with a prime-block bootstrap 95% interval (2000 resamples) excluding 0.
+  Otherwise "no detectable growth" (M0).  M1 vs M2: declared distinguished only if the LOO-RMSE ratio
+  differs from 1 by >= 5%; otherwise "growing, rate undetermined".
+Sensitivity (reported, not used for the verdict): p >= 50 only; Singer-orbit sets only.
+Verdict mapping:
+  "U2 generic among witnesses at primes" := primary y_10 selects M1 or M2.
+  "Prop F_K would cover the witnesses" := for K <= 8 the exact maximum K-free set (ILP) of the best
+     witness at prime p is >= p/20 at a majority of primes p >= 100 (Prop F needs |I| = Theta(p)).
+Sun Dec 13 12:30:56 UTC 2026

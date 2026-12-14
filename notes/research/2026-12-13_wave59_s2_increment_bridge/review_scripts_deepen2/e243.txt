@@ -1,0 +1,38 @@
+diag s=1 t=2 e=1 |H|=242 E=0.0123 bound=0.0124 
+diag s=1 t=2 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=1 t=3 e=1 |H|=242 E=1.0000 bound=1.0000 
+diag s=1 t=3 e=2 |H|=121 E=1.0000 bound=1.0000 
+diag s=2 t=3 e=1 |H|=242 E=0.0123 bound=0.0124 
+diag s=2 t=3 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=1 t=4 e=1 |H|=242 E=0.0123 bound=0.0124 
+diag s=1 t=4 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=3 t=4 e=1 |H|=242 E=0.0123 bound=0.0124 
+diag s=3 t=4 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=1 t=5 e=1 |H|=242 E=0.0123 bound=0.0206 
+diag s=1 t=5 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=2 t=5 e=1 |H|=242 E=0.0123 bound=0.0124 
+diag s=2 t=5 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=3 t=5 e=1 |H|=242 E=0.0123 bound=0.0206 
+diag s=3 t=5 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=4 t=5 e=1 |H|=242 E=0.0123 bound=0.0124 
+diag s=4 t=5 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=1 t=6 e=1 |H|=242 E=0.0123 bound=0.0124 
+diag s=1 t=6 e=2 |H|=121 E=0.0123 bound=0.0206 
+diag s=5 t=6 e=1 |H|=242 E=0.0123 bound=0.0124 
+diag s=5 t=6 e=2 |H|=121 E=0.0123 bound=0.0206 
+conj s=1 t=7 e=1 E=0.0122
+conj s=1 t=7 e=1 E=0.0117
+conj s=1 t=5 e=1 E=0.0118
+conj s=3 t=4 e=2 E=0.0165
+conj s=3 t=4 e=2 E=0.0188
+conj s=1 t=3 e=1 E=0.0123
+conj s=3 t=4 e=2 E=0.0170
+conj s=1 t=3 e=1 E=0.0126
+conj s=1 t=3 e=1 E=0.0123
+conj s=1 t=7 e=1 E=0.0117
+conj s=1 t=3 e=1 E=0.0121
+conj s=1 t=4 e=1 E=0.0121
+conj s=2 t=5 e=1 E=0.0120
+conj s=3 t=4 e=2 E=0.0148
+conj s=1 t=5 e=1 E=0.0120
+conj s=3 t=4 e=2 E=0.0158

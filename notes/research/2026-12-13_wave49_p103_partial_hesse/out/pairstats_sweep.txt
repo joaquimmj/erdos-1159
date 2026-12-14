@@ -1,0 +1,2 @@
+p103_K7.txt p=103 generic36=7 of 240 (member-sets 50): pairs with >=2 orbits obs=1, random mean=0.32, P(>=obs)=0.299
+p73_K7.txt p=73 generic36=6 of 110 (member-sets 36): pairs with >=2 orbits obs=1, random mean=0.29, P(>=obs)=0.275

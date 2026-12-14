@@ -1,0 +1,16 @@
+m 3 d 108871 d/q 190.67 maxL 201 BD 192 (q+d)/(q+1) 191.33 Thm B degree >= 190.5
+m 7 d 46659 d/q 81.71 maxL 91 BD 83 (q+d)/(q+1) 82.57 Thm B degree >= 124.7
+m 21 d 15553 d/q 27.24 maxL 34 BD 29 (q+d)/(q+1) 28.19 Thm B degree >= 72.0
+m 103 d 3171 d/q 5.55 maxL 11 BD 7 (q+d)/(q+1) 6.54 Thm B degree >= 32.5
+m 151 d 2163 d/q 3.79 maxL 8 BD 6 (q+d)/(q+1) 4.78 Thm B degree >= 26.9
+m 309 d 1057 d/q 1.85 maxL 6 BD 5 (q+d)/(q+1) 2.85 Thm B degree >= 18.8
+m 453 d 721 d/q 1.26 maxL 5 BD 5 (q+d)/(q+1) 2.26 Thm B degree >= 15.5
+m 721 d 453 d/q 0.79 maxL 5 BD 5 (q+d)/(q+1) 1.79 Thm B degree >= 12.3
+m 1057 d 309 d/q 0.54 maxL 3 BD 5 (q+d)/(q+1) 1.54 Thm B degree >= 10.1
+m 2163 d 151 d/q 0.26 maxL 4 BD 5 (q+d)/(q+1) 1.26 Thm B degree >= 7.1
+m 3171 d 103 d/q 0.18 maxL 3 BD 4 (q+d)/(q+1) 1.18 Thm B degree >= 5.9
+m 15553 d 21 d/q 0.04 maxL 2 BD 4 (q+d)/(q+1) 1.03 Thm B degree >= 2.6
+m 46659 d 7 d/q 0.01 maxL 2 BD 4 (q+d)/(q+1) 1.01 Thm B degree >= 1.5
+m 108871 d 3 d/q 0.01 maxL 2 BD 4 (q+d)/(q+1) 1.00 Thm B degree >= 1.0
+L histogram m=453: [(0, 135), (1, 152), (2, 93), (3, 61), (4, 9), (5, 3)]
+a cap-8 3-coset union in this model: (86, 271, 8)

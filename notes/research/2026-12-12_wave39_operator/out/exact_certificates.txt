@@ -1,0 +1,18 @@
+q=9
+exact: entries >= 0: True, normalisation+marginals: True, |S| = 41/2
+Galois-average witness (s=41/2): exact symmetric True, exact PSD True (zero block ok)
+q=11
+exact: entries >= 0: True, normalisation+marginals: True, |S| = 49/2
+Galois-average witness (s=49/2): exact symmetric True, exact PSD True (zero block ok)
+q=13
+exact: entries >= 0: True, normalisation+marginals: True, |S| = 57/2
+Galois-average witness (s=57/2): exact symmetric True, exact PSD True (zero block ok)
+q=17
+exact: entries >= 0: True, normalisation+marginals: True, |S| = 73/2
+Galois-average witness (s=73/2): exact symmetric True, exact PSD True (zero block ok)
+q=19
+exact: entries >= 0: True, normalisation+marginals: True, |S| = 81/2
+Galois-average witness (s=81/2): exact symmetric True, exact PSD True (zero block ok)
+q=13
+exact: entries >= 0: True, normalisation+marginals: True, |S| = 57/2
+Galois-average witness (s=57/2): exact symmetric True, exact PSD True (zero block ok)

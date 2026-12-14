@@ -1,0 +1,5 @@
+line types (s, t0..t4) of all distinct found sets at q = 27:
+(54, (np.int64(0), np.int64(470), np.int64(27), np.int64(52), np.int64(208))) 68
+(55, (np.int64(0), np.int64(468), np.int64(3), np.int64(78), np.int64(208))) 62
+55-sets: line types after deleting a non-essential point:
+((np.int64(0), np.int64(470), np.int64(27), np.int64(52), np.int64(208)),) 62

@@ -1,0 +1,5 @@
+71 8 146 icosa nP 105 ['s UNSATISFIABLE'] 5s
+43 8 80 octa nP 97 ['s UNSATISFIABLE'] 4s
+43 7 88 octa nP 97 ['s UNSATISFIABLE'] 7s
+71 7 147 icosa nP 105 ['s SATISFIABLE'] 4s
+29 6 50 icosa nP 23 ['s UNSATISFIABLE'] 0s

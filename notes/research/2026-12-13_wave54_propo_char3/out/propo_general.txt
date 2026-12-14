@@ -1,0 +1,51 @@
+=== q=25 S_A (Q=5): |T|=50 cap 6, k_max=13 (formula 1+(q-1)(Q-3)/(Q-1) = 13)
+  E: y^2=x^3+8 x+10 |E|=29  mean a1/(q+1)=0.496 max a1=20 | O best-a1 a=[3, 20, 0, 3]: n1=12 n0=1 n3=0 |R|=1, S' loads 1..9, essE=12 exactly-1=12 (0.480 q; k a1/(q+1)=10.0)
+      prune rand        |Smin|=  62 loads 1..8  essE=  16  exactly-1=   9  PropO-pts exactly-1=   8
+      prune E_first     |Smin|=  62 loads 1..8  essE=  12  exactly-1=  12  PropO-pts exactly-1=  12
+      prune nonE_first  |Smin|=  65 loads 1..8  essE=  23  exactly-1=   7  PropO-pts exactly-1=   2
+  E: y^2=x^3+8 x+10 |E|=29  mean a1/(q+1)=0.496 max a1=20 | O random  a=[10, 9, 1, 6]: n1=5 n0=4 n3=3 |R|=4, S' loads 1..9, essE=6 exactly-1=5 (0.200 q; k a1/(q+1)=4.5)
+      prune rand        |Smin|=  66 loads 1..9  essE=  19  exactly-1=  13  PropO-pts exactly-1=   3
+      prune E_first     |Smin|=  61 loads 1..9  essE=  11  exactly-1=   7  PropO-pts exactly-1=   3
+      prune nonE_first  |Smin|=  64 loads 1..9  essE=  24  exactly-1=  11  PropO-pts exactly-1=   1
+  E: y^2=x^3+5 x+3 |E|=28  mean a1/(q+1)=0.501 max a1=19 | O best-a1 a=[4, 19, 0, 3]: n1=12 n0=1 n3=0 |R|=1, S' loads 1..9, essE=14 exactly-1=12 (0.480 q; k a1/(q+1)=9.5)
+      prune rand        |Smin|=  62 loads 1..8  essE=  16  exactly-1=  11  PropO-pts exactly-1=  10
+      prune E_first     |Smin|=  62 loads 1..8  essE=  14  exactly-1=  12  PropO-pts exactly-1=  12
+      prune nonE_first  |Smin|=  65 loads 1..9  essE=  21  exactly-1=  13  PropO-pts exactly-1=  10
+  E: y^2=x^3+5 x+3 |E|=28  mean a1/(q+1)=0.501 max a1=19 | O random  a=[7, 13, 3, 3]: n1=9 n0=2 n3=0 |R|=2, S' loads 1..10, essE=11 exactly-1=9 (0.360 q; k a1/(q+1)=6.5)
+      prune rand        |Smin|=  62 loads 1..9  essE=  19  exactly-1=   5  PropO-pts exactly-1=   2
+      prune E_first     |Smin|=  62 loads 1..9  essE=  13  exactly-1=  11  PropO-pts exactly-1=   9
+      prune nonE_first  |Smin|=  63 loads 1..10  essE=  23  exactly-1=  10  PropO-pts exactly-1=   3
+=== q=49 S_A (Q=7): |T|=98 cap 8, k_max=33 (formula 1+(q-1)(Q-3)/(Q-1) = 33)
+  E: y^2=x^3+22 x+20 |E|=55  mean a1/(q+1)=0.493 max a1=33 | O best-a1 a=[9, 33, 2, 6]: n1=24 n0=5 n3=4 |R|=5, S' loads 1..12, essE=29 exactly-1=25 (0.510 q; k a1/(q+1)=21.8)
+      prune rand        |Smin|= 130 loads 1..11  essE=  35  exactly-1=  22  PropO-pts exactly-1=  18
+      prune E_first     |Smin|= 130 loads 1..11  essE=  33  exactly-1=  28  PropO-pts exactly-1=  24
+      prune nonE_first  |Smin|= 133 loads 1..11  essE=  43  exactly-1=  21  PropO-pts exactly-1=  13
+  E: y^2=x^3+22 x+20 |E|=55  mean a1/(q+1)=0.493 max a1=33 | O random  a=[16, 23, 1, 10]: n1=19 n0=6 n3=8 |R|=6, S' loads 1..11, essE=20 exactly-1=20 (0.408 q; k a1/(q+1)=15.2)
+      prune rand        |Smin|= 130 loads 1..11  essE=  30  exactly-1=  22  PropO-pts exactly-1=  13
+      prune E_first     |Smin|= 130 loads 1..11  essE=  28  exactly-1=  27  PropO-pts exactly-1=  19
+      prune nonE_first  |Smin|= 133 loads 1..11  essE=  40  exactly-1=  17  PropO-pts exactly-1=   7
+  E: y^2=x^3+40 x+17 |E|=55  mean a1/(q+1)=0.483 max a1=32 | O best-a1 a=[10, 32, 1, 7]: n1=25 n0=7 n3=1 |R|=7, S' loads 1..12, essE=27 exactly-1=26 (0.531 q; k a1/(q+1)=21.1)
+      prune rand        |Smin|= 131 loads 1..12  essE=  36  exactly-1=  13  PropO-pts exactly-1=   9
+      prune E_first     |Smin|= 129 loads 1..11  essE=  28  exactly-1=  21  PropO-pts exactly-1=  20
+      prune nonE_first  |Smin|= 136 loads 1..11  essE=  45  exactly-1=  15  PropO-pts exactly-1=   4
+  E: y^2=x^3+40 x+17 |E|=55  mean a1/(q+1)=0.483 max a1=32 | O random  a=[17, 22, 0, 11]: n1=18 n0=9 n3=6 |R|=9, S' loads 1..12, essE=20 exactly-1=18 (0.367 q; k a1/(q+1)=14.5)
+      prune rand        |Smin|= 128 loads 1..11  essE=  26  exactly-1=  15  PropO-pts exactly-1=  12
+      prune E_first     |Smin|= 128 loads 1..11  essE=  26  exactly-1=  16  PropO-pts exactly-1=  13
+      prune nonE_first  |Smin|= 134 loads 1..11  essE=  36  exactly-1=  21  PropO-pts exactly-1=  10
+=== q=625 S_A (Q=5): |T|=1250 cap 6, k_max=313 (formula 1+(q-1)(Q-3)/(Q-1) = 313)
+  E: y^2=x^3+411 x+503 |E|=588  mean a1/(q+1)=0.501 max a1=347 | O best-a1 a=[198, 347, 2, 79]: n1=190 n0=85 n3=38 |R|=85, S' loads 1..11, essE=191 exactly-1=190 (0.304 q; k a1/(q+1)=173.5)
+      prune rand        |Smin|=1562 loads 1..11  essE= 229  exactly-1= 228  PropO-pts exactly-1= 190
+      prune E_first     |Smin|=1562 loads 1..11  essE= 229  exactly-1= 228  PropO-pts exactly-1= 190
+      prune nonE_first  |Smin|=1563 loads 1..11  essE= 231  exactly-1= 230  PropO-pts exactly-1= 190
+  E: y^2=x^3+411 x+503 |E|=588  mean a1/(q+1)=0.501 max a1=347 | O random  a=[235, 292, 1, 98]: n1=159 n0=105 n3=48 |R|=105, S' loads 1..11, essE=161 exactly-1=159 (0.254 q; k a1/(q+1)=146.0)
+      prune rand        |Smin|=1562 loads 1..11  essE= 210  exactly-1= 208  PropO-pts exactly-1= 159
+      prune E_first     |Smin|=1562 loads 1..11  essE= 210  exactly-1= 208  PropO-pts exactly-1= 159
+      prune nonE_first  |Smin|=1562 loads 1..11  essE= 211  exactly-1= 209  PropO-pts exactly-1= 159
+  E: y^2=x^3+109 x+308 |E|=615  mean a1/(q+1)=0.499 max a1=345 | O best-a1 a=[190, 345, 3, 88]: n1=184 n0=90 n3=37 |R|=90, S' loads 1..11, essE=185 exactly-1=184 (0.294 q; k a1/(q+1)=172.5)
+      prune rand        |Smin|=1562 loads 1..11  essE= 224  exactly-1= 223  PropO-pts exactly-1= 184
+      prune E_first     |Smin|=1562 loads 1..11  essE= 224  exactly-1= 223  PropO-pts exactly-1= 184
+      prune nonE_first  |Smin|=1562 loads 1..11  essE= 224  exactly-1= 223  PropO-pts exactly-1= 184
+  E: y^2=x^3+109 x+308 |E|=615  mean a1/(q+1)=0.499 max a1=345 | O random  a=[231, 285, 0, 110]: n1=158 n0=108 n3=47 |R|=108, S' loads 1..11, essE=159 exactly-1=158 (0.253 q; k a1/(q+1)=142.5)
+      prune rand        |Smin|=1562 loads 1..11  essE= 206  exactly-1= 205  PropO-pts exactly-1= 158
+      prune E_first     |Smin|=1562 loads 1..11  essE= 206  exactly-1= 205  PropO-pts exactly-1= 158
+      prune nonE_first  |Smin|=1562 loads 1..11  essE= 206  exactly-1= 205  PropO-pts exactly-1= 158

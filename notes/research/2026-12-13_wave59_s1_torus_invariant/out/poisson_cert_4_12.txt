@@ -1,0 +1,39 @@
+C=4  j=2  not excluded (root 2.00000000000)
+C=4  j=3  not excluded (root 2.00000000000)
+C=4  j0=4  certified (exact); facets=6; sampled margin eta=9.984e-02
+C=5  j=2  not excluded (interval (1.3819660, 3.6180340))
+C=5  j=3  not excluded (interval (2.0000000, 2.6506292))
+C=5  j0=4  certified (exact); facets=5; sampled margin eta=7.265e-02
+C=6  j=2  not excluded (interval (1.2679492, 4.7320508))
+C=6  j=3  not excluded (interval (2.0000000, 3.5183923))
+C=6  j0=4  certified (exact); facets=9; sampled margin eta=3.505e-02
+C=7  j=2  not excluded (interval (1.2087122, 5.7912878))
+C=7  j=3  not excluded (interval (2.0000000, 4.2879098))
+C=7  j0=4  certified (exact); facets=14; sampled margin eta=1.286e-02
+C=8  j=2  not excluded (interval (1.1715729, 6.8284271))
+C=8  j=3  not excluded (interval (2.0000000, 5.1071476))
+C=8  j=4  not excluded (interval (2.6258168, 4.0000000))
+C=8  j=5  not excluded (interval (3.1171350, 3.3733452))
+C=8  j0=6  certified (exact); facets=16; sampled margin eta=3.170e-02
+C=9  j=2  not excluded (interval (1.1458980, 7.8541020))
+C=9  j=3  not excluded (interval (2.0000000, 6.0000000))
+C=9  j=4  not excluded (interval (2.4370561, 4.8404889))
+C=9  j=5  not excluded (interval (3.1171350, 4.0999897))
+C=9  j0=6  certified (exact); facets=30; sampled margin eta=1.813e-02
+C=10  j=2  not excluded (interval (1.1270167, 8.8729834))
+C=10  j=3  not excluded (interval (2.0000000, 6.7852936))
+C=10  j=4  not excluded (interval (2.3470447, 5.7764634))
+C=10  j=5  not excluded (interval (3.1171350, 4.8308289))
+C=10  j0=6  certified (exact); facets=50; sampled margin eta=6.869e-03
+C=11  j=2  not excluded (interval (1.1125178, 9.8874822))
+C=11  j=3  not excluded (interval (2.0000000, 7.6317770))
+C=11  j=4  not excluded (interval (2.2906355, 6.6429355))
+C=11  j=5  not excluded (interval (3.1171350, 5.5192994))
+C=11  j0=6  certified (exact); facets=77; sampled margin eta=3.863e-04
+C=12  j=2  not excluded (interval (1.1010205, 10.898979))
+C=12  j=3  not excluded (interval (2.0000000, 8.5222836))
+C=12  j=4  not excluded (interval (2.2510964, 7.4936260))
+C=12  j=5  not excluded (interval (3.1171350, 6.3489681))
+C=12  j=6  not excluded (interval (3.6680193, 5.2614004))
+C=12  j=7  not excluded (interval (4.1437709, 4.6859699))
+C=12  j0=8  certified (exact); facets=105; sampled margin eta=8.140e-03

@@ -1,0 +1,23 @@
+# q=9 C=4 nspecs=22 budgets ls=3.0x1 dfs=3.0 cp=3.0
+RESULT q=9 C=4 spec=dg:2:0:1:- nP=51 nR=51 SOL by=ls/seed1 t=0.0 size=19 file=q9_K4_dg_2_0_1_n.txt
+RESULT q=9 C=4 spec=dg:2:0:1:xz nP=31 nR=31 SOL by=ls/seed1 t=0.0 size=21 file=q9_K4_dg_2_0_1_xz.txt
+RESULT q=9 C=4 spec=dg:2:0:1:xz:4 nP=27 nR=27 SOL by=ls/seed1 t=0.0 size=18 file=q9_K4_dg_2_0_1_xz_4.txt
+RESULT q=9 C=4 spec=dg:4:0:1:- nP=31 nR=31 SOL by=ls/seed1 t=0.0 size=28 file=q9_K4_dg_4_0_1_n.txt
+RESULT q=9 C=4 spec=dg:4:0:1:xz nP=19 nR=19 SOL by=ls/seed1 t=0.0 size=28 file=q9_K4_dg_4_0_1_xz.txt
+RESULT q=9 C=4 spec=dg:4:0:1:xz:2 nP=17 nR=17 SOL by=ls/seed1 t=0.0 size=28 file=q9_K4_dg_4_0_1_xz_2.txt
+RESULT q=9 C=4 spec=dg:4:0:1:xz:4 nP=19 nR=19 DUP_OF dg:4:0:1:xz
+RESULT q=9 C=4 spec=dg:4:0:1:xz:6 nP=17 nR=17 DUP_OF dg:4:0:1:xz:2
+RESULT q=9 C=4 spec=dg:4:2:1:- nP=27 nR=27 DUP_OF dg:2:0:1:xz:4
+RESULT q=9 C=4 spec=dg:4:2:1:xz nP=19 nR=19 SOL by=ls/seed1 t=0.0 size=21 file=q9_K4_dg_4_2_1_xz.txt
+RESULT q=9 C=4 spec=dg:4:2:1:xz:4 nP=15 nR=15 SOL by=ls/seed1 t=0.0 size=20 file=q9_K4_dg_4_2_1_xz_4.txt
+RESULT q=9 C=4 spec=dg:8:2:1:- nP=15 nR=15 EXHAUSTED by=dfs t=3.0
+RESULT q=9 C=4 spec=dg:8:2:1:xz nP=13 nR=13 EXHAUSTED by=dfs t=3.0
+RESULT q=9 C=4 spec=dg:8:2:1:xz:4 nP=9 nR=9 EXHAUSTED by=dfs t=3.0
+RESULT q=9 C=4 spec=dg:8:2:3:- nP=15 nR=15 SOL by=ls/seed1 t=0.0 size=13 file=q9_K4_dg_8_2_3_n.txt
+RESULT q=9 C=4 spec=dg:8:2:3:xz nP=11 nR=11 SOL by=ls/seed1 t=0.0 size=13 file=q9_K4_dg_8_2_3_xz.txt
+RESULT q=9 C=4 spec=dg:8:2:3:xz:4 nP=11 nR=11 DUP_OF dg:8:2:3:xz
+RESULT q=9 C=4 spec=dg:8:4:1:- nP=17 nR=17 DUP_OF dg:4:0:1:xz:2
+RESULT q=9 C=4 spec=dg:8:4:1:xz nP=11 nR=11 SOL by=ls/seed1 t=0.0 size=28 file=q9_K4_dg_8_4_1_xz.txt
+RESULT q=9 C=4 spec=dg:8:4:1:xz:2 nP=11 nR=11 DUP_OF dg:8:4:1:xz
+RESULT q=9 C=4 spec=dg:8:4:1:xz:4 nP=11 nR=11 DUP_OF dg:8:4:1:xz
+RESULT q=9 C=4 spec=dg:8:4:1:xz:6 nP=11 nR=11 DUP_OF dg:8:4:1:xz

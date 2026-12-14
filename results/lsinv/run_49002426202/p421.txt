@@ -1,0 +1,9 @@
+# lsinv run 49002426202 job 150722107277: PARAMS chunk=21 p=421 Ks=7,8 budget=18000 cpus=4 verify_py_maxp=500
+# instances=99 skipped=1 RESULT lines=565
+# SKIP p=421 spec=singer:3:0 est_orbits=59221 > maxorb
+# DONE p=421 K7=NOT_FOUND K8=NOT_FOUND elapsed=18000s
+K=7 NOT_FOUND exhausted(83): singer:177663:1 singer:177663:0 singer:59221:1 singer:59221:0 kr:107 kr:2 kr:23 kr:38 kr:47 kr:59 kr:62 kr:83 kr:118 kr:123 kr:137 kr:142 kr:159 kr:17 kr:178 kr:202 kr:207 kr:209 kr:27 kr:3 kr:32 kr:34 kr:39 kr:44 kr:53 kr:58 kr:68 kr:82 kr:87 kr:89 kr:94 kr:114 kr:117 kr:124 kr:129 kr:138 kr:139 kr:146 kr:153 kr:172 kr:177 kr:18 kr:184 kr:19 kr:206 kr:208 kr:26 kr:33 kr:4 kr:52 kr:54 kr:67 kr:69 kr:79 kr:86 kr:88 kr:9 kr:93 kr:95 kr:116 kr:119 kr:125 kr:134 kr:185 kr:203 kr:5 kr:65 kr:115 kr:186 kr:55 kr:6 kr:66 kr:77 kr:8 kr:92 kr:162 kr:7 kr:78 torus:7
+K=7 NOT_FOUND unresolved_timeouts(16): hesse torus:6 klein torus:5 toruscyc:7 toruscyc:6 torus:4 toruscyc:5 icosa torus:3 toruscyc:4 hesse_sub toruscyc:3 octa tetra singer:3:1
+K=8 NOT_FOUND exhausted(79): singer:177663:1 singer:177663:0 singer:59221:1 singer:59221:0 kr:107 kr:23 kr:38 kr:47 kr:59 kr:62 kr:83 kr:118 kr:123 kr:137 kr:142 kr:159 kr:17 kr:178 kr:202 kr:207 kr:209 kr:27 kr:3 kr:32 kr:34 kr:39 kr:44 kr:53 kr:58 kr:68 kr:82 kr:87 kr:89 kr:114 kr:117 kr:124 kr:129 kr:138 kr:139 kr:146 kr:153 kr:172 kr:177 kr:18 kr:184 kr:19 kr:208 kr:26 kr:33 kr:4 kr:52 kr:54 kr:67 kr:69 kr:79 kr:86 kr:88 kr:9 kr:93 kr:95 kr:116 kr:119 kr:125 kr:134 kr:185 kr:203 kr:5 kr:65 kr:115 kr:186 kr:55 kr:6 kr:66 kr:77 kr:8 kr:92 kr:162 kr:7 kr:78
+K=8 NOT_FOUND unresolved_timeouts(20): kr:2 kr:94 kr:206 torus:7 hesse torus:6 klein torus:5 toruscyc:7 toruscyc:6 torus:4 toruscyc:5 icosa torus:3 toruscyc:4 hesse_sub toruscyc:3 octa tetra singer:3:1
+# VERDICT p=421 NO_WITNESS (no witness file; a failed search is not evidence)

@@ -1,0 +1,2 @@
+RESULT Kcore=6 p=109 K=7 group=G36 nPorb=363 nLorb=363 core=180 (orbits 6) core_empty_lines=2145 remainder: UNKNOWN empty_lines=2145 cand=11811 t=197
+RESULT Kcore=6 p=127 K=7 group=G36 nPorb=485 nLorb=485 core=0 (orbits 0) core_empty_lines=-1 NO_CORE

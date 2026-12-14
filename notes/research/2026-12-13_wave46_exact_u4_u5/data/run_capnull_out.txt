@@ -1,0 +1,26 @@
+== cap-matched null (random greedy (0..C)-sets, C = witness max load, same size) ==
+p11 q11_cap4.txt C=4   N3 =     4.255 | random n=20: mean    2.978 sd    0.073 median    2.988 range [2.87, 3.14] | z = +17.60  robust z = +22.44  z(log) = +14.75  #random >= witness: 0/20
+p11 q11_cap4.txt C=4   N4 =     5.572 | random n=20: mean    4.817 sd    0.229 median    4.800 range [4.43, 5.20] | z =  +3.30  robust z =  +2.36  z(log) =  +3.07  #random >= witness: 0/20
+p11 q11_cap4.txt C=4   N5 =   183.264 | random n=20: mean  140.597 sd   51.856 median  149.928 range [58.60, 208.40] | z =  +0.82  robust z =  +0.49  z(log) =  +0.80  #random >= witness: 6/20
+   (2s)
+p13 q13_cap5.txt C=5   N3 =     2.946 | random n=20: mean    3.004 sd    0.054 median    2.994 range [2.91, 3.14] | z =  -1.07  robust z =  -1.49  z(log) =  -1.08  #random >= witness: 18/20
+p13 q13_cap5.txt C=5   N4 =     5.415 | random n=20: mean    5.140 sd    0.288 median    5.233 range [4.64, 5.66] | z =  +0.96  robust z =  +0.53  z(log) =  +0.95  #random >= witness: 3/20
+p13 q13_cap5.txt C=5   N5 =  1382.991 | random n=20: mean  484.365 sd  252.082 median  420.329 range [190.03, 1006.23] | z =  +3.56  robust z =  +3.88  z(log) =  +2.26  #random >= witness: 0/20
+   (11s)
+p17 PG2_17_cap5_s33_ C=5 N3 =     2.992 | random n=20: mean    2.995 sd    0.021 median    2.994 range [2.95, 3.04] | z =  -0.12  robust z =  -0.10  z(log) =  -0.12  #random >= witness: 10/20
+p17 PG2_17_cap5_s33_ C=5 N4 =     6.714 | random n=20: mean    4.941 sd    0.238 median    4.983 range [4.55, 5.29] | z =  +7.44  robust z =  +6.59  z(log) =  +6.33  #random >= witness: 0/20
+p17 PG2_17_cap5_s33_ C=5 N5 =  8151.912 | random n=8: mean 1288.895 sd  281.078 median 1362.147 range [613.43, 1465.32] | z = +24.42  robust z = +64.62  z(log) =  +6.43  #random >= witness: 0/8
+   (56s)
+p19 PG2_19_cap5_s33_ C=5 N3 =     3.151 | random n=20: mean    3.007 sd    0.024 median    3.008 range [2.96, 3.05] | z =  +5.91  robust z =  +5.25  z(log) =  +5.77  #random >= witness: 0/20
+p19 PG2_19_cap5_s33_ C=5 N4 =    15.061 | random n=20: mean    5.132 sd    0.309 median    5.148 range [4.66, 5.83] | z = +32.16  robust z = +36.97  z(log) = +18.10  #random >= witness: 0/20
+p19 PG2_19_cap5_s33_ C=5 N5 = 356726.804 | random n=8: mean 9382.760 sd 6346.795 median 8753.182 range [2260.94, 20952.15] | z = +54.73  robust z = +51.90  z(log) =  +4.79  #random >= witness: 0/8
+   (136s)
+== q = 27 two-graph vs cap-matched null (C = 4) ==
+q27 two-graph C=4      N3 =     4.080 | random n=20: mean    3.014 sd    0.013 median    3.015 range [2.99, 3.05] | z = +79.33  robust z = +96.67  z(log) = +68.00  #random >= witness: 0/20
+q27 two-graph C=4      N4 =     8.467 | random n=20: mean    4.065 sd    0.005 median    4.065 range [4.06, 4.07] | z = +825.43  robust z = +631.19  z(log) = +559.25  #random >= witness: 0/20
+q27 two-graph C=4      N5 =     8.573 | random n=3: mean    8.016 sd    0.177 median    8.069 range [7.82, 8.16] | z =  +3.16  robust z =  +3.74  z(log) =  +3.05  #random >= witness: 0/3
+   (144s)
+== cap-matched null at p = 31 (10 sets; greedy saturates below size 69 at p = 23) ==
+p31 PG2_31_cap5_s75_ C=5 N3 =     3.000 | random n=10: mean    3.001 sd    0.010 median    2.999 range [2.99, 3.02] | z =  -0.07  robust z =  +0.08  z(log) =  -0.07  #random >= witness: 4/10
+p31 PG2_31_cap5_s75_ C=5 N4 =     4.081 | random n=10: mean    4.092 sd    0.015 median    4.092 range [4.07, 4.12] | z =  -0.72  robust z =  -0.71  z(log) =  -0.72  #random >= witness: 7/10
+   (79s)

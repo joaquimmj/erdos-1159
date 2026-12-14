@@ -1,0 +1,4 @@
+p=19 s=50 a=+12 F:cap5 try 0 maxload=5 hist=[0, 123, 77, 66, 50, 65] t=10 r=17 |U|in[211,215] sec2=False -> INFEASIBLE
+p=19 s=41 try 0: no F of this size
+p=19 s=41 try 1: no F of this size
+p=17 s=44 a=+10 F:cap5 try 0 maxload=5 hist=[0, 92, 84, 44, 35, 52] t=9 r=15 |U|in[170,177] sec2=False -> INFEASIBLE

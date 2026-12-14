@@ -1,0 +1,50 @@
+% Proposed text for sec_07_cases.tex (proof of Proposition prop:A724, paragraph "t_4=38"), and for the
+% "Status of route A" items (i)-(iii). Material: compute/pg13_final/c724_t38/ (README.md, SHA256SUMS).
+% Replaces the paragraph that excludes the survivor by Lemma P(P1); no new lemma is used.
+
+\emph{$t_4=38$.} Here $t=(115,21,9,38)$. We do not need the tree. For a point $P$ put
+$f(P)=v_1(P)\bigl(v_1(P)-1-2v_2(P)-5v_3(P)\bigr)$. By the equations (E2),
+\[
+  \sum_P f(P)=t_1(t_1-1)-2t_1t_2-5t_1t_3=115\cdot114-2\cdot115\cdot21-5\cdot115\cdot9=3{,}105 .
+\]
+Let $v=v(P)$. If $P\in S$, then $v_1+v_2+v_3+v_4=14$ and $v_2+2v_3+3v_4=23$, so
+$f(P)=\tfrac83\,v_1\,(2-v_2-2v_3)$; here $v_2+2v_3\ge2$, since $v_2+2v_3\in\{0,1\}$ would give $3v_4\in\{23,22\}$.
+Hence $f(P)\le0$. If $P\notin S$, then $v_2+2v_3+3v_4=10$ and $f(P)=\tfrac13\,v_1\,(29-8v_2-16v_3)$, which is
+positive only if $v_2+2v_3\le3$; with $v_2+2v_3\equiv10\equiv1\pmod 3$ this leaves $(v_2,v_3)=(1,0)$, $v_4=3$,
+$v_1=10$, i.e.\ the triple type $\tau_{\mathrm{tr}}=(10,1,0,3)$, with $f=70$. Therefore
+\[
+  70\,x_{\tau_{\mathrm{tr}}}\ \ge\ 3{,}105,\qquad x_{\tau_{\mathrm{tr}}}\ge45>42=2t_2,
+\]
+which contradicts Lemma~\ref{lem:l2T}(a) with $T=2$. So $t_4=38$ is impossible. The argument does not use $k$, the
+tree, level two, or Lemma~\ref{lem:P}.
+\emph{[proof in the paper $+$ exact certificate]} The same inequality is a level-one Farkas certificate: the
+multipliers $2,-2,-5$ on the three equations $\sum_P\binom{v_1(P)}{2}=\binom{t_1}{2}$, $\sum_Pv_1v_2=t_1t_2$,
+$\sum_Pv_1v_3=t_1t_3$ give $\max_{\mathcal B_2}w\cdot x=70\cdot42=2{,}940<3{,}105$ on the root box $\mathcal B_2$
+(rule (B1) with $x_{\tau_{\mathrm{tr}}}\le2t_2$). The file \path{compute/pg13_final/c724_t38/certs/T2int_p13_k7_s24_t38.json}
+(sha256 \texttt{71cc5e0676bfe1df}) holds it. The verifier \path{verify_l2bbTg.py} with \texttt{TMAX=2} prints
+\texttt{0 integer level-1 type vectors} and \texttt{CASE IMPOSSIBLE (k,s,t4) = (7, 24, 38)}, and so does an independent
+stdlib checker (\path{check_farkas_T2.py}, exact rational arithmetic on the plain root box, no propagation).
+The generator \path{l2bbTg.py} (\texttt{TMAX=2 T4BOX=1}) finds a different certificate of the same kind by itself:
+its tree is a single Farkas leaf (\path{certs/T2_p13_k7_s24_t38.json}, sha256 \texttt{e5c609e18f839b9d}, accepted by
+both checkers).
+
+\emph{Two further derivations, not used.} (1) With $T=3$ the tree of Table~\ref{tab:A724} was regenerated: same
+certificate hash \texttt{2e0924568cdcf968}, $81{,}823$ nodes, $2{,}820$ vectors, $2{,}819$ certified and one survivor,
+which is the vector displayed in earlier versions; every one of the $2{,}820$ vectors has $62$ or $63$ triple points
+($488$ and $2{,}332$ vectors), so all of them violate $x_{\tau_{\mathrm{tr}}}\le2t_2=42$. The file is now archived
+(\path{certs/T3_p13_k7_s24_t38.json.gz}). (2) With $T=3$ and Lemma~\ref{lem:P}(P1) imposed as a restriction of the
+$S$-types to $v_1\ge2p+1-s=3$ ($28$ of the $40$ types remain), the tree has $47$ nodes and $7$ vectors, all with
+level-two certificates; the verifier \path{verify_l2bbT4bb.py} (the verifier of \path{compute/c724_l2box} plus this
+restriction) prints \texttt{7 level-2 certificates verified exactly, 0 not certified} and
+\texttt{CASE IMPOSSIBLE (k,s,t4) = (7, 24, 38)} (certificate sha256 \texttt{88a5259e11ebb5d9}).
+
+% Replacement for item (iii) of "Status of route A":
+% (iii) The case 7-24 with t4 = 38 is excluded by the written argument above (equations (E2) and Lemma l2T(a) with
+% T = 2), which is also an exact level-one certificate checked by two programs; the survivor of the T = 3 tree is no
+% longer needed.
+
+% Remark (optional, for Remark rem:A724T2): the same inequality, 70 x_tr >= t1(t1-1-2t2-5t3), excludes every spectrum
+% of s = 24 with t4 in {38,39,40,41} under T = 2, for every k: (t,R,ceil(R/70),2t2) = ((115,21,9,38),3105,45,42),
+% ((114,24,6,39),3990,57,48), ((113,27,3,40),4859,70,54), ((112,30,0,41),5712,82,60).  For 7-24, the generator with
+% TMAX=2 T4BOX=1 also gives a root-level certificate for t4 in {32,...,37,39,40} (and a 4-vector tree for t4 = 31);
+% verify_l2bbTg.py with TMAX=2 accepts all nine files (compute/pg13_final/c724_t38/side/).

@@ -1,0 +1,5 @@
+p=7 |S|=21 loads hist=[0, 0, 36, 0, 9, 12] blocking=True  rich hist=[0, 0, 0, 0, 9, 12] ob_zero=True dimH1=20
+p=13 |S|=21 loads hist=[0, 126, 36, 0, 9, 12] blocking=True  rich hist=[0, 0, 0, 0, 9, 12] ob_zero=True dimH1=20
+p=19 |S|=21 loads hist=[72, 252, 36, 0, 9, 12] blocking=False  rich hist=[0, 0, 0, 0, 9, 12] ob_zero=True dimH1=20
+p=31 |S|=21 loads hist=[432, 504, 36, 0, 9, 12] blocking=False  rich hist=[0, 0, 0, 0, 9, 12] ob_zero=True dimH1=20
+p=37 |S|=21 loads hist=[720, 630, 36, 0, 9, 12] blocking=False  rich hist=[0, 0, 0, 0, 9, 12] ob_zero=True dimH1=20

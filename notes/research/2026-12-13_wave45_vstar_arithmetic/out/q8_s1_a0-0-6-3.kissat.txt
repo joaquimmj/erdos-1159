@@ -1,0 +1,1 @@
+{'q': 8, 'sigma': 1, 'a': (0, 0, 6, 3), 's': 22, 'cnf_sha': '81fd38d991bff75cd8a534812f21390569b63cda0d7623e9b0b7bf6d4d4e897e', 'solve': 60.007354974746704, 'tag': 'q8_s1_a0-0-6-3', 'verdict': 'UNKNOWN'}

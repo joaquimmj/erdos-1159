@@ -1,0 +1,2 @@
+{"q": 7, "centres": [49], "d": 2, "k": 1, "exact_lines": 8, "far_lines": 49, "vars": 1429, "rows": 4320, "opb": "d30ea52ef087de83", "sec": 146.45, "status": "SATISFIABLE", "model_ok": true, "info": {"s": 16, "far_bad": 1, "far_bad_loads": [0], "far_hist": {"0": 1, "1": 16, "2": 16, "4": 16}}}
+{"q": 7, "centres": [49], "d": 3, "k": 1, "exact_lines": 8, "far_lines": 49, "vars": 4173, "rows": 15352, "opb": "5e6301ca66509aa4", "sec": 180.11, "status": "TIMEOUT"}

@@ -1,0 +1,61 @@
+q=8: sizes [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  q=8 s=12: budget exhausted (UNKNOWN)
+  q=8 s=12: 0 sets
+  q=8 s=13: budget exhausted (UNKNOWN)
+  q=8 s=13: 0 sets
+  q=8 s=14: budget exhausted (UNKNOWN)
+  q=8 s=14: 0 sets
+  q=8 s=15: budget exhausted (UNKNOWN)
+  q=8 s=15: 0 sets
+  q=8 s=16: budget exhausted (UNKNOWN)
+  q=8 s=16: 0 sets
+  q=8 s=17: budget exhausted (UNKNOWN)
+  q=8 s=17: 0 sets
+  q=8 s=18: 25 sets
+  q=8 s=19: 25 sets
+  q=8 s=20: 25 sets
+  q=8 s=21: budget exhausted (UNKNOWN)
+  q=8 s=21: 0 sets
+  q=8 s=22: budget exhausted (UNKNOWN)
+  q=8 s=22: 0 sets
+  q=8 s=23: 25 sets
+  q=8 s=24: 25 sets
+  q=8 s=25: budget exhausted (UNKNOWN)
+  q=8 s=25: 0 sets
+q=9: sizes [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]
+  q=9 s=13: budget exhausted (UNKNOWN)
+  q=9 s=13: 19 sets
+  q=9 s=14: budget exhausted (UNKNOWN)
+  q=9 s=14: 0 sets
+  q=9 s=15: budget exhausted (UNKNOWN)
+  q=9 s=15: 0 sets
+  q=9 s=16: budget exhausted (UNKNOWN)
+  q=9 s=16: 0 sets
+  q=9 s=17: budget exhausted (UNKNOWN)
+  q=9 s=17: 0 sets
+  q=9 s=18: budget exhausted (UNKNOWN)
+  q=9 s=18: 3 sets
+  q=9 s=19: budget exhausted (UNKNOWN)
+  q=9 s=19: 1 sets
+  q=9 s=20: budget exhausted (UNKNOWN)
+  q=9 s=20: 1 sets
+  q=9 s=21: budget exhausted (UNKNOWN)
+  q=9 s=21: 0 sets
+  q=9 s=22: 25 sets
+  q=9 s=23: 25 sets
+  q=9 s=24: budget exhausted (UNKNOWN)
+  q=9 s=24: 0 sets
+  q=9 s=25: budget exhausted (UNKNOWN)
+  q=9 s=25: 0 sets
+  q=9 s=26: budget exhausted (UNKNOWN)
+  q=9 s=26: 0 sets
+  q=9 s=27: budget exhausted (UNKNOWN)
+  q=9 s=27: 0 sets
+  q=9 s=28: budget exhausted (UNKNOWN)
+  q=9 s=28: 1 sets
+
+SUMMARY (q, class): #sets, min D, #Z nonempty, tests, failures
+(8, 'A') 50 Dmin 15 Zne 0 E6 0 E7 50 E8 0 e_hist {} ok {} {}
+(8, 'B') 25 Dmin 25 Zne 13 E6 0 E7 12 E8 0 e_hist {} ok {} {}
+(8, 'C') 50 Dmin 10 Zne 50 E6 25 E7 0 E8 0 e_hist {} ok {} {}
+(9, 'char3') 75 Dmin 0 Zne 25 E6 0 E7 0 E8 0 e_hist {} FAIL {'(control) char3: Z not inside S': [(13, 0, 0, 0, 91), (13, 0, 0, 0, 91), (13, 0, 0, 0, 91)]} {'(control) char3: Z not inside S': 25}

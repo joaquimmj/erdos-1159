@@ -1,0 +1,4 @@
+U2 3-subsets UNSAT 0 of 56
+U3 3-subsets UNSAT 0 of 56
+U2 relax UB->5 all 49 lines (with units): SAT lines [] 69 s
+U3 relax UB->5 all 49 lines (with units): SAT lines [] 63 s

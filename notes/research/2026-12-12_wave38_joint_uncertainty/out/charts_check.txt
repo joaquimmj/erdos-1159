@@ -1,0 +1,12 @@
+p= 23 witness  standard: gap 0.546 eps-frac 0.631 | random charts: gap 0.469 0.525 0.524 0.566 | eps-frac 0.636 0.646 0.638 0.629
+p= 23 random   standard: gap 0.485 eps-frac 0.644 | random charts: gap 0.577 0.526 0.520 0.557 | eps-frac 0.614 0.652 0.634 0.633
+p= 29 witness  standard: gap 0.529 eps-frac 0.630 | random charts: gap 0.577 0.545 0.485 0.609 | eps-frac 0.612 0.624 0.642 0.602
+p= 29 random   standard: gap 0.581 eps-frac 0.599 | random charts: gap 0.525 0.490 0.545 0.526 | eps-frac 0.631 0.635 0.621 0.626
+p= 31 witness  standard: gap 1.214 eps-frac 0.473 | random charts: gap 0.539 0.563 0.600 0.600 | eps-frac 0.630 0.621 0.605 0.605
+p= 31 random   standard: gap 0.511 eps-frac 0.631 | random charts: gap 0.511 0.553 0.483 0.581 | eps-frac 0.629 0.619 0.636 0.608
+p= 41 witness  standard: gap 1.268 eps-frac 0.490 | random charts: gap 0.516 0.575 0.554 0.545 | eps-frac 0.630 0.608 0.617 0.615
+p= 41 random   standard: gap 0.540 eps-frac 0.623 | random charts: gap 0.493 0.544 0.553 0.582 | eps-frac 0.630 0.615 0.614 0.596
+p= 59 witness  standard: gap 1.286 eps-frac 0.459 | random charts: gap 0.578 0.569 0.575 0.566 | eps-frac 0.599 0.604 0.603 0.603
+p= 59 random   standard: gap 0.552 eps-frac 0.606 | random charts: gap 0.547 0.548 0.556 0.528 | eps-frac 0.612 0.608 0.606 0.618
+p=101 witness  standard: gap 1.297 eps-frac 0.445 | random charts: gap 0.551 0.581 0.582 0.536 | eps-frac 0.600 0.594 0.591 0.606
+p=101 random   standard: gap 0.577 eps-frac 0.594 | random charts: gap 0.565 0.564 0.586 0.579 | eps-frac 0.599 0.598 0.592 0.594

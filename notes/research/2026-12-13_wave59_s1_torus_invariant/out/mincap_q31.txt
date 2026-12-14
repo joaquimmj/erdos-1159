@@ -1,0 +1,27 @@
+q=31 m=6 exps={0,0,1} homology=(6, 1, 1) orbits=193 result=<=8  [4:LemmaP 5:LemmaP 6:INFEASIBLE 7:UNKNOWN 8:OPTIMAL] 8.8s
+q=31 m=6 exps={0,1,2} homology=(1, 2, 1) orbits=173 result=<=6  [4:UNKNOWN 5:UNKNOWN 6:OPTIMAL] 16.3s
+q=31 m=6 exps={0,1,3} homology=(1, 3, 2) orbits=183 result=<=6  [4:UNKNOWN 5:UNKNOWN 6:OPTIMAL] 16.5s
+q=31 m=10 exps={0,0,1} homology=(10, 1, 1) orbits=129 result=>=10  [LemmaP] 0.0s
+q=31 m=10 exps={0,1,2} homology=(1, 2, 1) orbits=105 result=<=6  [4:INFEASIBLE 5:UNKNOWN 6:OPTIMAL] 13.4s
+q=31 m=10 exps={0,1,3} homology=(1, 1, 2) orbits=105 result=<=6  [4:INFEASIBLE 5:UNKNOWN 6:OPTIMAL] 14.3s
+q=31 m=10 exps={0,1,5} homology=(1, 5, 2) orbits=117 result=C=6  [4:LemmaP 5:INFEASIBLE 6:OPTIMAL] 0.1s
+q=31 m=15 exps={0,0,1} homology=(15, 1, 1) orbits=97 result=>=15  [LemmaP] 0.0s
+q=31 m=15 exps={0,1,2} homology=(1, 1, 1) orbits=69 result=C=6  [4:INFEASIBLE 5:INFEASIBLE 6:OPTIMAL] 4.2s
+q=31 m=15 exps={0,1,3} homology=(1, 3, 1) orbits=73 result=C=6  [4:INFEASIBLE 5:INFEASIBLE 6:OPTIMAL] 0.1s
+q=31 m=15 exps={0,1,4} homology=(1, 1, 3) orbits=73 result=C=6  [4:INFEASIBLE 5:INFEASIBLE 6:OPTIMAL] 0.1s
+q=31 m=15 exps={0,1,5} homology=(1, 5, 1) orbits=77 result=C=6  [4:LemmaP 5:INFEASIBLE 6:OPTIMAL] 0.1s
+q=31 m=15 exps={0,1,6} homology=(1, 3, 5) orbits=81 result=C=6  [4:LemmaP 5:INFEASIBLE 6:OPTIMAL] 0.1s
+q=31 m=30 exps={0,0,1} homology=(30, 1, 1) orbits=65 result=>=30  [LemmaP] 0.0s
+q=31 m=30 exps={0,1,2} homology=(1, 2, 1) orbits=37 result=C=8  [4:INFEASIBLE 5:INFEASIBLE 6:INFEASIBLE 7:INFEASIBLE 8:OPTIMAL] 0.1s
+q=31 m=30 exps={0,1,3} homology=(1, 3, 2) orbits=39 result=C=7  [4:INFEASIBLE 5:INFEASIBLE 6:INFEASIBLE 7:OPTIMAL] 0.0s
+q=31 m=30 exps={0,1,4} homology=(1, 2, 3) orbits=39 result=C=6  [4:INFEASIBLE 5:INFEASIBLE 6:OPTIMAL] 0.0s
+q=31 m=30 exps={0,1,5} homology=(1, 5, 2) orbits=41 result=C=6  [4:LemmaP 5:INFEASIBLE 6:OPTIMAL] 0.0s
+q=31 m=30 exps={0,1,6} homology=(1, 6, 5) orbits=45 result=C=7  [4:LemmaP 5:LemmaP 6:INFEASIBLE 7:OPTIMAL] 0.0s
+q=31 m=30 exps={0,1,7} homology=(1, 1, 6) orbits=41 result=C=7  [4:LemmaP 5:LemmaP 6:INFEASIBLE 7:OPTIMAL] 0.0s
+q=31 m=30 exps={0,1,8} homology=(1, 2, 1) orbits=37 result=C=6  [4:INFEASIBLE 5:INFEASIBLE 6:OPTIMAL] 0.0s
+q=31 m=30 exps={0,1,9} homology=(1, 3, 2) orbits=39 result=C=7  [4:INFEASIBLE 5:INFEASIBLE 6:INFEASIBLE 7:OPTIMAL] 0.0s
+q=31 m=30 exps={0,1,10} homology=(1, 10, 3) orbits=47 result=>=10  [LemmaP] 0.0s
+q=31 m=30 exps={0,1,11} homology=(1, 1, 10) orbits=45 result=>=10  [LemmaP] 0.0s
+q=31 m=30 exps={0,1,12} homology=(1, 6, 1) orbits=41 result=C=7  [4:LemmaP 5:LemmaP 6:INFEASIBLE 7:OPTIMAL] 0.0s
+q=31 m=30 exps={0,1,15} homology=(1, 15, 2) orbits=51 result=>=15  [LemmaP] 0.0s
+q=31 m=30 exps={0,2,5} homology=(2, 5, 3) orbits=43 result=C=7  [4:LemmaP 5:INFEASIBLE 6:INFEASIBLE 7:OPTIMAL] 0.0s

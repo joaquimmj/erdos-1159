@@ -1,0 +1,3 @@
+q=27: 40 random g, S' has 10..28 lines of load 7 (min..max); minimal-set caps over 160 prunings: {np.int64(6): np.int64(53), np.int64(7): np.int64(107)}; best: cap 6 via rand, |Smin|=62, essE=13, exactly-1=10, #top lines=15
+q=81: 25 random g, S' has 215..315 lines of load 7 (min..max); minimal-set caps over 100 prunings: {np.int64(7): np.int64(100)}; best: cap 7 via rand, |Smin|=188, essE=31, exactly-1=29, #top lines=17
+q=243: 6 random g, S' has 2934..3145 lines of load 7 (min..max); minimal-set caps over 24 prunings: {np.int64(7): np.int64(24)}; best: cap 7 via rand, |Smin|=566, essE=87, exactly-1=83, #top lines=116

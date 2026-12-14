@@ -1,0 +1,5 @@
+drafts           q= 5 s=  9 a= -1 t=[18, 6, 4, 3] D=10 formula=10.0 3q+1=16 caseA=False max_w=3 frac(w>=5)=0.000 w-hist=[6, 0, 15, 10] | ctrl max_w med=4 ctrl frac(w>=5)=0.007 | t1+t2 mod q=4
+q7_cap4          q= 7 s= 16 a=  2 t=[23, 9, 13, 12] D=22 formula=22.0 3q+1=22 caseA=True max_w=6 frac(w>=5)=0.158 w-hist=[0, 9, 7, 21, 11, 8, 1] | ctrl max_w med=6 ctrl frac(w>=5)=0.136 | t1+t2 mod q=4
+q11_cap4(Klein)  q=11 s= 21 a= -1 t=[84, 0, 28, 21] D=28 formula=28.0 3q+1=34 caseA=False max_w=4 frac(w>=5)=0.000 w-hist=[28, 0, 0, 84, 21] | ctrl max_w med=6 ctrl frac(w>=5)=0.078 | t1+t2 mod q=7
+S_A(9)           q= 9 s= 18 a=  0 t=[50, 9, 16, 16] D=25 formula=25.0 3q+1=28 caseA=True max_w=9 frac(w>=5)=0.033 w-hist=[0, 16, 8, 64, 0, 0, 0, 0, 1, 2] | ctrl max_w med=6 ctrl frac(w>=5)=0.098 | t1+t2 mod q=5
+S_A(27)          q=27 s= 54 a=  0 t=[470, 27, 52, 208] D=79 formula=79.0 3q+1=82 caseA=True max_w=27 frac(w>=5)=0.004 w-hist=[0, 52, 26, 676, 0, 0, 0, 0, 0, 0, 0, 0]... | ctrl max_w med=9 ctrl frac(w>=5)=0.159 | t1+t2 mod q=11

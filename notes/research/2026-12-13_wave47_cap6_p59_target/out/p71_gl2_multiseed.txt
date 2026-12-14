@@ -1,0 +1,16 @@
+RESULT p=71 K=6 spec=gl2:8:0 nP=649 nR=649 NOSOL by=ls t=45.1
+RESULT p=71 K=6 spec=gl2:8:1 nP=361 nR=361 NOSOL by=ls t=45.1
+RESULT p=71 K=6 spec=gl2:9:0 nP=569 nR=569 TRIVIAL_UNSAT by=ls t=0.1
+RESULT p=71 K=6 spec=gl2:9:1 nP=321 nR=321 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=71 K=6 spec=gl2:12:0 nP=433 nR=433 NOSOL by=ls t=45.1
+RESULT p=71 K=6 spec=gl2:12:1 nP=253 nR=253 NOSOL by=ls t=45.1
+RESULT p=71 K=6 spec=gl2:15:0 nP=361 nR=361 NOSOL by=ls t=45.0
+RESULT p=71 K=6 spec=gl2:15:1 nP=189 nR=189 NOSOL by=ls t=45.0
+RESULT p=71 K=6 spec=gl2:16:0 nP=325 nR=325 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=71 K=6 spec=gl2:16:1 nP=181 nR=181 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=71 K=6 spec=gl2:18:0 nP=289 nR=289 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=71 K=6 spec=gl2:18:1 nP=181 nR=181 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=71 K=6 spec=gl2:24:0 nP=217 nR=217 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=71 K=6 spec=gl2:24:1 nP=145 nR=145 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=71 K=6 spec=gl2:36:0 nP=145 nR=145 TRIVIAL_UNSAT by=ls t=0.0
+RESULT p=71 K=6 spec=gl2:36:1 nP=109 nR=109 TRIVIAL_UNSAT by=ls t=0.0

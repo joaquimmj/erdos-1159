@@ -1,0 +1,16 @@
+p=5 k=13 (2p+3=13) maxload=4 external_lines=1
+p=7 k=17 (2p+3=17) maxload=4 external_lines=9
+p=11 k=25 (2p+3=25) maxload=4 external_lines=25
+p=13 k=29 (2p+3=29) maxload=4 external_lines=29
+p=17 k=37 (2p+3=37) maxload=4 external_lines=55
+p=19 k=41 (2p+3=41) maxload=4 external_lines=81
+p=23 k=49 (2p+3=49) maxload=4 external_lines=121
+p=29 k=61 (2p+3=61) maxload=4 external_lines=181
+p=31 k=65 (2p+3=65) maxload=4 external_lines=225
+p=37 k=77 (2p+3=77) maxload=4 external_lines=305
+p=41 k=85 (2p+3=85) maxload=4 external_lines=379
+p=43 k=89 (2p+3=89) maxload=4 external_lines=441
+p=47 k=97 (2p+3=97) maxload=4 external_lines=529
+p=53 k=109 (2p+3=109) maxload=4 external_lines=649
+p=59 k=121 (2p+3=121) maxload=4 external_lines=841
+p=61 k=125 (2p+3=125) maxload=4 external_lines=869

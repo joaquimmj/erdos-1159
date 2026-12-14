@@ -1,0 +1,1 @@
+validation q=27 two-graph: |S| 54 loads 1 4 e(z=0) 0.2917

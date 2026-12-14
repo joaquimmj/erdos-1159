@@ -1,0 +1,19 @@
+# q=73 C=6 nspecs=18 budgets ls=12.0x2 dfs=0.0 cp=0.0
+RESULT q=73 C=6 spec=dg:12:2:1:xz:36 nP=231 nR=231 NOSOL by=ls t=24.5
+RESULT q=73 C=6 spec=dg:12:4:5:xz:18 nP=237 nR=237 NOSOL by=ls t=24.7
+RESULT q=73 C=6 spec=dg:12:4:5:xz:54 nP=237 nR=237 NOSOL by=ls t=24.5
+RESULT q=73 C=6 spec=dg:18:2:1:xz nP=191 nR=191 NOSOL by=ls t=24.6
+RESULT q=73 C=6 spec=dg:18:2:1:xz:36 nP=155 nR=155 NOSOL by=ls t=24.5
+RESULT q=73 C=6 spec=dg:24:2:1:- nP=231 nR=231 NOSOL by=ls t=24.4
+RESULT q=73 C=6 spec=dg:24:2:1:xz nP=153 nR=153 NOSOL by=ls t=24.6
+RESULT q=73 C=6 spec=dg:24:2:7:- nP=231 nR=231 NOSOL by=ls t=24.4
+RESULT q=73 C=6 spec=dg:24:3:1:- nP=237 nR=237 NOSOL by=ls t=24.4
+RESULT q=73 C=6 spec=dg:24:3:5:- nP=237 nR=237 NOSOL by=ls t=24.5
+RESULT q=73 C=6 spec=dg:24:4:1:- nP=243 nR=243 NOSOL by=ls t=24.4
+RESULT q=73 C=6 spec=dg:24:4:5:- nP=237 nR=237 NOSOL by=ls t=24.5
+RESULT q=73 C=6 spec=dg:36:2:1:- nP=155 nR=155 NOSOL by=ls t=24.5
+RESULT q=73 C=6 spec=dg:36:2:7:- nP=155 nR=155 NOSOL by=ls t=24.4
+RESULT q=73 C=6 spec=dg:36:3:1:- nP=159 nR=159 NOSOL by=ls t=24.4
+RESULT q=73 C=6 spec=dg:36:3:5:- nP=159 nR=159 NOSOL by=ls t=24.4
+RESULT q=73 C=6 spec=dg:36:4:11:- nP=159 nR=159 NOSOL by=ls t=24.4
+RESULT q=73 C=6 spec=dg:36:4:5:- nP=159 nR=159 NOSOL by=ls t=24.5

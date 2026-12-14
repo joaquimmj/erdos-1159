@@ -1,0 +1,10 @@
+RESULT p=61 K=7 group=G36 nPorb=123 nLorb=123 core=195 (orbits 8) core_empty_lines=0 remainder: no empty lines |S|=195 final_loads=[1,7] OK t=1
+RESULT p=67 K=7 group=G36 nPorb=145 nLorb=145 core=243 (orbits 9) core_empty_lines=0 remainder: no empty lines |S|=243 final_loads=[1,7] OK t=1
+RESULT p=73 K=7 group=G36 nPorb=171 nLorb=171 core=252 (orbits 10) core_empty_lines=0 remainder: no empty lines |S|=252 final_loads=[1,7] OK t=1
+RESULT p=79 K=7 group=G36 nPorb=197 nLorb=197 core=243 (orbits 9) core_empty_lines=0 remainder: no empty lines |S|=243 final_loads=[1,7] OK t=1
+RESULT p=97 K=7 group=G36 nPorb=291 nLorb=291 core=303 (orbits 11) core_empty_lines=0 remainder: no empty lines |S|=303 final_loads=[1,7] OK t=26
+RESULT p=103 K=7 group=G36 nPorb=325 nLorb=325 core=315 (orbits 11) core_empty_lines=0 remainder: no empty lines |S|=315 final_loads=[1,7] OK t=69
+RESULT p=109 K=7 group=G36 nPorb=363 nLorb=363 core=387 (orbits 13) core_empty_lines=36 remainder: INFEASIBLE empty_lines=36 cand=3447 t=156
+RESULT p=127 K=7 group=G36 nPorb=485 nLorb=485 core=405 (orbits 13) core_empty_lines=288 remainder: INFEASIBLE empty_lines=288 cand=14532 t=166
+RESULT p=139 K=7 group=G36 nPorb=577 nLorb=577 core=0 (orbits 0) core_empty_lines=-1 NO_CORE
+RESULT p=151 K=7 group=G36 nPorb=677 nLorb=677 core=0 (orbits 0) core_empty_lines=-1 NO_CORE

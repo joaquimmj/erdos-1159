@@ -1,0 +1,8 @@
+q=  9 affine graph |G|=  9 spectrum(lines with >=2 pts)={3: 12} all-line loads={1: 54, 3: 12, 0: 25}
+q= 27 affine graph |G|= 27 spectrum(lines with >=2 pts)={3: 117} all-line loads={1: 405, 3: 117, 0: 235}
+        projective Phi |Phi|= 13 spectrum={4: 13} all-line loads={0: 432, 1: 312, 4: 13}
+q= 25 affine graph |G|= 25 spectrum(lines with >=2 pts)={5: 30} all-line loads={1: 500, 5: 30, 0: 121}
+q=  8 affine graph |G|=  8 spectrum(lines with >=2 pts)={2: 28} all-line loads={1: 16, 2: 28, 0: 29}
+        projective Phi |Phi|=  7 spectrum={3: 7} all-line loads={0: 24, 1: 42, 3: 7}
+q=  3 affine graph |G|=  3 spectrum(lines with >=2 pts)={3: 1} all-line loads={1: 9, 3: 1, 0: 3}
+q=  7 affine graph |G|=  7 spectrum(lines with >=2 pts)={7: 1} all-line loads={1: 49, 7: 1, 0: 7}

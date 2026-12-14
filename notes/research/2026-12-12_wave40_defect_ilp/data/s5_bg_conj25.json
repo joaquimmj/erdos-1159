@@ -1,0 +1,23 @@
+{
+ "q27_x3": {
+  "I": 10,
+  "hyp": {
+   "3": false,
+   "4": true,
+   "5": true,
+   "6": true,
+   "7": true,
+   "8": false
+  },
+  "min_curve_degree": 3,
+  "line_spectrum": {
+   "0": 234,
+   "1": 405,
+   "3": 117
+  }
+ },
+ "primes": {
+  "tested_pairs": 39,
+  "violations": []
+ }
+}

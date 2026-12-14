@@ -1,0 +1,56 @@
+# Adversarial review of deepen.md (W46-exact-u4-u5 deepening)
+
+Reviewer setup: 1 core, nice 19, about 15 CPU-min. All code is my own and lives in the reviewer scratchpad, not in the repo:
+- a separate GF(p^r) built from log tables, with its own primitive-polynomial search;
+- a numpy FFT Gowers engine on F_p^{2r};
+- an independent level-set moment counter;
+- an exact d = 3 cube-event counter that uses the scaling symmetry.
+
+None of the lead's scripts were imported. The only repo file written is this one.
+
+## 1. Per-claim verdicts
+
+| # | Claim (deepen §) | Verdict | How checked |
+|---|---|---|---|
+| 1 | Lemma 2' (cube event with amplitude, equality) | **CONFIRMED** | Re-derived. Averaging over b and the b-components gives the full Δ_k M = 0 and the face sums ω_i = 1. Together these are E_i at m and at m + k_i. The 1_A product factors out. |
+| 2 | Lemma 3.1 (ramification independence under (R)) | **CONFIRMED** | Re-derived. For j ≥ 2, regularity plus Hensel puts all δ roots in F̄_q[[x]], because the leading coefficient is a unit and the roots are simple mod x. (R1) excludes a power-series root at j = 1, and a root with a pole lies outside F̄_q[[x]] as well. Needs c_1 ≠ 0, which the lemma assumes. |
+| 3 | Lemma 3.2 (zero count via the pole divisor of the norm N) | **CONFIRMED** | N ∈ K is symmetric in each root set and nonzero. Specialisation at regular m₀ is valid because N's expansion at m₀ is a polynomial in power series. The pole bound per place is ≤ δ^t·Σ_j π_P(s_j). Shift-invariance of Σ_P π_P holds, and ∞ is fixed. Fractional h (= 1/2 for the two-graph) is harmless. |
+| 4 | Lemma 3.3 (degenerate cubes) | **CONFIRMED** | (i) is immediate. (ii): for p odd, H_μ = H_λ with μ, λ ∈ {−1,0,1}^j forces μ = ±λ, so classes have size ≤ 2, and the explicit η is a singleton. A paired class has coefficient 0 or ±2, and ±2 ≠ 0 for p odd. (iii) is correct. |
+| 5 | Theorem B upper bound, d = 2 and d ≥ 3, with K'_d formula | **CONFIRMED** | Each case re-derived. (a,b): E_1 ∧ E_2 ⇒ F(m) = F(m+k_1) = F(m+k_2), giving Σ N³/q³ ≤ max N²/q². (c): k''_{−i} is generic, and only λ' with λ'_1 ≠ 0 constrain k_2, so the probability is ≤ h/q. (d): codimension 2. Constants recomputed: K'_3 = 273 and K'_4 = 263 182 for the two-graph; K'_3 = 7 and K'_4 = 40 for the triple. |
+| 6 | Theorem B lower bound C(d,2)(1 − 2^{d−2}ε)/q² − O(q^{−3}) | **CONFIRMED** | Two zero directions make every face difference vanish. Consistency check: exact q²‖g‖_{U³}⁸ = 5.45 ≥ 3 at q = 243. |
+| 7 | Corollary B1 | **CONFIRMED** | Triangle inequality, with ‖1_H‖_{U^d}^{2^d} = q^{−(d+1)}. |
+| 8 | §4.1 two-graph model u⁴μ² − 1 (δ = 4, h = 1/2, (R) at 0); decomposition f = g + ḡ + 1/q − 1[b=0]; v formula | **CONFIRMED** | M²m³ = χ checked in code at q = 27, 243, 2187. The v formula gives 1.81893 at q = 27, equal to the FFT value. |
+| 9 | Analytic ρ bounds (ρ₃ ≤ 0.246, ρ₄ ≤ 0.929 at 3⁹; 0.141/0.697 at 3¹¹; 0.081/0.526 at 3¹³) | **CONFIRMED** (arithmetic) | Recomputed. Note: at 3⁵ the uncapped ρ₄ value is 1.69; the lead caps it at 1.55. Both are vacuous, so this is harmless. |
+| 10 | Prop 4.3 (moment bound T3 + 2T2/q, and T3' + T2'/q) | **CONFIRMED** | Re-derived. The k₃k₄ ≠ 0 bound needs no hyperplane condition, since it is an exact moment. |
+| 11 | Moment numbers | **CONFIRMED independently** at q = 27, 243, 2187 | Variants A/B, as q²·bound: d = 3: 2.9259/2.7106, 6.7622/6.7376, 5.4689/5.4662. d = 4: 730.00/462.20, 20.6657/20.2103, 21.1730/21.1153. All agree to every printed digit. |
+| 12 | Moment numbers at q = 3⁹, 3¹¹ (21.02, 21.00; 5.65, 5.69) and the derived ρ₄ ≤ 0.529, 0.394, ρ₃ ≤ 0.153, 0.087, ρ₄(2187) ≤ 0.719 | **PLAUSIBLE** (numbers); **CONFIRMED** (arithmetic from them) | Not recomputed. The same method matches at three smaller q, and the trend is smooth (≈ 11q + 2·5q). |
+| 13 | "Every bound sits above memo.md's exact values" | **CONFIRMED** | My exact cube count gives q²‖g_A‖_{U³}⁸ = 5.450744 at q = 243 (memo.md: 5.451) and 2.925926 at q = 27, where it equals the bound. For variant B: 5.426138 and 2.710562. |
+| 14 | §3.5 phase checks (trace triple U² 0.9375/0.969/0.984; U³ 5.80/6.39/6.69) | **CONFIRMED independently** | Exact FFT matches to all digits. |
+| 15 | "K'_3 = 7 is asymptotically sharp" | **PLAUSIBLE, not proved** | The data fit 7 − ≈20/q (deficits 1.20, 0.61, 0.31). The supporting argument is labelled "heuristically". The TRIED_LOG draft calls it SOLID, which should say "numerical/heuristic". |
+| 16 | §5.1 S_A row structure, Kummer model β^{Q−1}μ = ν_j, (R), decomposition f = Σ phases − (1[b=0] − 1/q) | **CONFIRMED** | Re-derived: kernel size Q, adjoint L*(β) = (νβ)^{1/Q} − mβ, the origin is a double point, and E h = 2 − 1/q. |
+| 17 | Family numbers: two-graph q = 27 (ρ₃ 0.5230, ρ₄ 0.757); S_A Q = 5 q = 25 (0.5212, 0.8506); triple q = 16 (0.6377, 0.8835), q = 32 (0.5436); unital Q = 3 (2.66667, 36.5185), Q = 5 (8.192); Baer Q = 3 (0.399939, 110.737; ρ₄ 1.4235), Q = 5 (0.722043) | **CONFIRMED independently** | Point sets were built from scratch and loads were taken over all q² + q + 1 lines; every set is blocking with the stated load range. The FFT values match to all printed digits. |
+| 18 | S_A Q = 3, q = 81: ρ₃ = 0.393 | **CONFIRMED up to a ν-dependence that the doc does not state** | ‖f‖_{U³}⁸ depends on the choice of non-square ν. For 5 values of ν I get 0.0078464, 0.0080100 and 0.0080404 (ρ₃ = 0.3918–0.3930); the lead has 0.0081002 (0.3934). ν is chosen as the "first non-power" in a field-representation-dependent way. The table should say "ν-dependent; range". This does not affect any conclusion. Extra check: S_A(Q = 9, q = 81) has loads 1..10 and ρ₃ = 0.411. |
+| 19 | q = 9, 27 counterexample checks | **CONFIRMED** | At q = 9, S_A(3, ν) (r = 2) is a (1..4) blocking set with ρ₃ = 0.668 and ρ₄ = 0.837. The q = 27 two-graph is in row 17. The lead's E7 note (a = 8 at q = 9 is outside Lemma 1) is correct. |
+| 20 | Prop 5.1 (Baer: ρ₃ → 1, ρ_d → ∞ for d ≥ 4) | **CONFIRMED** | Load 1 + Q·1_H re-derived. The cube-in-affine-subspace bound (≤ 2^D) is standard, and the exponent count is checked. |
+| 21 | Prop 5.2 (unital) | **CONFIRMED** | (a): substituting x = z + m^Q gives N(z) = N(m) + Tr(b), re-derived by hand. ⟨f, ψ_Q(λφ)⟩ = −1, and \|⟨f, χ⟩\| ≤ ‖f‖_{U³} for an F_p-quadratic phase χ, so ‖f‖_{U³} ≥ 1. (b): the Gram expansion of N(m + Σω_i k_i) was re-derived. (c): the bound ‖f‖^{2^d} ≥ \|G\|^{−(d−2)}(E f^{2^{d−2}})⁴ follows from the h = 0 slice and the zero Fourier mode. ρ₅ ≥ (1 − 1/Q)^{1/2} and ρ₆^{64} ≥ (Q−1)^{32}/Q^{20} are recomputed. Note: ρ₆ → ∞ is a trivial L^∞-versus-L² effect of the growing cap. The doc says so. |
+| 22 | §3.6 "for bounded-degree algebraic M the dividing line is (R)"; "fixed-order Gowers norms are blind to bounded algebraic degree only in that case" | **OVERSTATED** | (R) is shown sufficient, not necessary. The doc's own pairwise-Kummer remark gives uniform phases outside (R). Example (p odd): M² = 1/(m(m−1)). Its singular points 0 and 1 lie in one F_q-orbit, so (R2) fails at both. Yet R(m+s)/R(m) is a non-square for every s ≠ 0, so Lemma 3.1 still holds and the Theorem B proof goes through. Replace "dividing line" with "a sufficient condition; polynomial and Artin–Schreier M show some ramification is necessary". |
+| 23 | §3.6 pairwise Kummer condition suffices for Lemma 3.1 | **CONFIRMED** (with standard Kummer independence) | The radicals are pairwise distinct mod K*, and none lies in K (this is implied by the condition), so they are linearly independent over K together with 1. |
+| 24 | §5.4 characteristic split: "By W33, additive families force a line with ≥ p points, so they cannot exist for p ≥ C"; TRIED_LOG: "uniform bounded-cap families exist **exactly** in characteristics p ≤ C − 1" | **PARTLY WRONG / OVERCLAIMED** | (a) A line with ≥ p points gives only p ≤ C, not p ≤ C − 1. The p + 1 step exists in W33 only for additive two-graph sets (review R4) and for blocking F_p-linear sets (Lemma D). Cite that step instead. (b) "Exactly" is unproved. Theorem B also covers non-additive rational/Kummer phases, and nothing excludes a (1..C)-set in characteristic p ≥ C whose dual load is a bounded sum of (R)-phases. The correct statement is "all *known* such families have p ≤ C − 1". §0 item 1 says this correctly; §5.4's "solid" label and the TRIED_LOG wording must be downgraded. The conclusion "char ≥ C T1 is untouched" stands. |
+| 25 | Family table coverage ("every bounded-cap YES family in the repo") | **PLAUSIBLE** | Checked against W33 (constructions A and B, Prop E) and the brief: ISzW / PG(2, p^r) 2q-point sets are S_A-type. The prime witnesses are isolated sets, not families. I found no other infinite bounded-cap family in the repo. |
+| 26 | E1–E7 applied | **CONFIRMED** | Checked against review.md: E1 in §0/§1, E2 in §1/§3.6, E3 in §1, E4 literature, E5, E6, E7 are all present. |
+| 27 | Literature (E4) | **CONFIRMED** | Via the arXiv API: 2006.01941 is Li–Meidl–Polujan–Pott–Riera–Stănică, "Vanishing flats" (the attribution correction is right). 2309.04219 is Garg–Hasan–Riera–Stănică; 2310.18568 is Man–Li–Xiang–Zeng; 2409.11693 is Zhou–Du–Qiao–Yuan. All are second-order zero differential spectra papers, as stated. Boukerrou et al. ToSC 2020 was not re-fetched. |
+| 28 | Novelty of Theorem B | **PLAUSIBLE** | It is an FKM-style "ramified ⇒ Gowers-uniform" statement over F_q² for hyperplane phases. I did not find it, but I did no exhaustive search, and the method is elementary. The lead's own labelling ("not found in literature read") is appropriate. |
+| 29 | ROUTE TO PROOF: no | **AGREE** | Theorems A and B constrain only the YES side. They give no lever at primes or in characteristic ≥ C. |
+
+## 2. Required edits (minor; none affects the main theorems)
+
+- **D1 (§3.6).** Replace "the dividing line is (R)" and "blind … only in that case" with "(R), or pairwise Kummer independence of shifts, is a sufficient condition". Give the M² = 1/(m(m−1)) example as uniform-but-not-(R).
+- **D2 (§5.4 and TRIED_LOG).** Change "exist exactly in characteristics p ≤ C − 1" to "all known such families have p ≤ C − 1". Replace the "≥ p points" justification with W33's p + 1 step (additive two-graph sets, R4; blocking F_p-linear sets, Lemma D). Downgrade the §5.4 label from "solid" to "solid for the listed families; observation otherwise".
+- **D3 (§3.5 and TRIED_LOG).** Mark "K'_3 = 7 asymptotically sharp" as numerical/heuristic.
+- **D4 (§5.3 table, S_A Q = 3 q = 81).** Note that ρ₃ depends on ν (0.392–0.393 across ν) and say which ν was used.
+
+## 3. Verdict
+
+Theorem B and its lemmas are correct; I re-derived every step. The sharper constants and the moment bounds reproduce exactly where I recomputed them (q = 27, 243, 2187), and every family number I checked matches to all printed digits. Two claims are overstated, and both are easy to fix (D1, D2): (R) as the "dividing line", and the "exactly p ≤ C − 1" characteristic split. Neither changes the conclusion. The document correctly presents itself as a YES-side barrier.
+
+SURVIVES AS ROUTE TO PROOF: no — Theorem B (verified) is a YES-side barrier. It shows that every known bounded-cap YES family is fixed-order Gowers-uniform, and it supplies no prime or characteristic ≥ C lever. A NO proof still needs the missing "bounded loads ⇒ structure" step.

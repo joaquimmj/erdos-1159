@@ -1,0 +1,15 @@
+p=101: per-line mismatches 0 (3 conics)
+  k=1 skew=5050 2^-k N=5151.5 ThmC_LB=4390.0
+  k=2 skew=2453 2^-k N=2575.8 ThmC_LB=723.5
+  k=3 skew=1224 2^-k N=1287.9 ThmC_LB=-1870.3
+  k=4 skew=599 2^-k N=643.9 ThmC_LB=-3978.2
+p=103: per-line mismatches 0 (3 conics)
+  k=1 skew=5253 2^-k N=5356.5 ThmC_LB=4574.8
+  k=2 skew=2550 2^-k N=2678.2 ThmC_LB=776.6
+  k=3 skew=1265 2^-k N=1339.1 ThmC_LB=-1903.2
+  k=4 skew=598 2^-k N=669.6 ThmC_LB=-4075.3
+p=151: per-line mismatches 0 (3 conics)
+  k=1 skew=11325 2^-k N=11476.5 ThmC_LB=10169.7
+  k=2 skew=5587 2^-k N=5738.2 ThmC_LB=2547.9
+  k=3 skew=2763 2^-k N=2869.1 ThmC_LB=-2568.9
+  k=4 skew=1314 2^-k N=1434.6 ThmC_LB=-6508.5

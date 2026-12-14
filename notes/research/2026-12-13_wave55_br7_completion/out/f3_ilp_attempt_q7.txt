@@ -1,0 +1,7 @@
+# delta_SW = min_k delta_k (exact unless [lb,ub]); cb = counting bound min_k ceil(#{n_L != k mod r}/(q+1))
+q7_cap4        q= 7 r=7 |S|= 16  W=[6,57](k=1,cb=5)  NT=3(k=3,cb=3)  RW=[7,34](k=1,cb=4)  DM=[7,57](k=1,cb=5)  DM-L1=0  183s
+Traceback (most recent call last):
+  File "scripts/f3_szonyi_weiner.py", line 65, in <module>
+    (b, bd), k = best
+    ^^^^^^^^^^
+TypeError: cannot unpack non-iterable NoneType object

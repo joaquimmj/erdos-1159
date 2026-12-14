@@ -1,0 +1,7 @@
+q=5 deg_g=3 tested=612 found=0
+q=7 deg_g=3 tested=2412 found=0
+q=8 deg_g=3 tested=4137 found=0
+U2 q=9 f=(0, 0, 0, 1) g=(2, 4, 0, 2) I(slopes)=(6, 8)
+q=9 deg_g=3 tested=8864 found=24
+q=11 deg_g=3 tested=14880 found=0
+q=16 deg_g=3 tested=66645 found=0

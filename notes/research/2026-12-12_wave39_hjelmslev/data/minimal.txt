@@ -1,0 +1,30 @@
+Baer PG(2,9)                                  minimal sizes [8, 8, 8] ; best: |M|=8 rich=8 eqs=8 excess=0 hist=[0, 0, 0, 8]  t=0s
+A(3,2,1) q=9                                  minimal sizes [12, 11, 11] ; best: |M|=11 rich=14 eqs=15 excess=1 hist=[0, 0, 0, 13, 1]  t=0s
+A(3,3,1) q=27                                 minimal sizes [17, 8, 8] ; best: |M|=8 rich=8 eqs=8 excess=0 hist=[0, 0, 0, 8]  t=2s
+random n=18 q=9 seed0                         minimal sizes [13, 13, 12] ; best: |M|=12 rich=12 eqs=15 excess=-1 hist=[0, 0, 0, 9, 3]  t=0s
+random n=54 q=27 seed0                        minimal sizes [19, 19, 21] ; best: |M|=19 rich=29 eqs=31 excess=1 hist=[0, 0, 0, 27, 2]  t=2s
+random n=18 q=9 seed1                         minimal sizes [14, 12, 14] ; best: |M|=12 rich=14 eqs=16 excess=0 hist=[0, 0, 0, 12, 2]  t=0s
+random n=54 q=27 seed1                        minimal sizes [21, 20, 18] ; best: |M|=18 rich=27 eqs=29 excess=1 hist=[0, 0, 0, 25, 2]  t=3s
+random n=18 q=9 seed2                         minimal sizes [13, 14, 14] ; best: |M|=13 rich=14 eqs=19 excess=1 hist=[0, 0, 0, 10, 3, 1]  t=0s
+random n=54 q=27 seed2                        minimal sizes [20, 18, 20] ; best: |M|=18 rich=26 eqs=27 excess=-1 hist=[0, 0, 0, 25, 1]  t=3s
+witness p=13 n=29 q13_cap5.txt                minimal sizes [13, 15, 13] ; best: |M|=13 rich=16 eqs=18 excess=0 hist=[0, 0, 0, 14, 2]  t=0s
+random p=13 n=29 seed0                        minimal sizes [14, 14, 15] ; best: |M|=14 rich=19 eqs=20 excess=0 hist=[0, 0, 0, 18, 1]  t=0s
+random p=13 n=29 seed1                        minimal sizes [16, 14, 15] ; best: |M|=14 rich=19 eqs=20 excess=0 hist=[0, 0, 0, 18, 1]  t=0s
+witness p=11 n=33 PG2_11_cap5_s33_1.txt       minimal sizes [14, 12, 14] ; best: |M|=12 rich=14 eqs=15 excess=-1 hist=[0, 0, 0, 13, 1]  t=0s
+random p=11 n=33 seed0                        minimal sizes [13, 14, 13] ; best: |M|=13 rich=18 eqs=19 excess=1 hist=[0, 0, 0, 17, 1]  t=1s
+random p=11 n=33 seed1                        minimal sizes [15, 13, 14] ; best: |M|=13 rich=16 eqs=18 excess=0 hist=[0, 0, 0, 14, 2]  t=1s
+witness p=17 n=51 torus_p17_r3_C5.txt         minimal sizes [16, 16, 17] ; best: |M|=16 rich=20 eqs=25 excess=1 hist=[0, 0, 0, 15, 5]  t=1s
+random p=17 n=51 seed0                        minimal sizes [15, 14, 17] ; best: |M|=14 rich=17 eqs=21 excess=1 hist=[0, 0, 0, 13, 4]  t=1s
+random p=17 n=51 seed1                        minimal sizes [18, 17, 18] ; best: |M|=17 rich=24 eqs=27 excess=1 hist=[0, 0, 0, 21, 3]  t=1s
+witness p=23 n=56 p23_K5_draft.txt            minimal sizes [19, 18, 16] ; best: |M|=16 rich=23 eqs=25 excess=1 hist=[0, 0, 0, 21, 2]  t=1s
+random p=23 n=56 seed0                        minimal sizes [20, 19, 20] ; best: |M|=19 rich=28 eqs=31 excess=1 hist=[0, 0, 0, 25, 3]  t=1s
+random p=23 n=56 seed1                        minimal sizes [18, 16, 19] ; best: |M|=16 rich=23 eqs=25 excess=1 hist=[0, 0, 0, 22, 0, 1]  t=1s
+witness p=31 n=77 p31_K5_octa.txt             minimal sizes [19, 18, 18] ; best: |M|=18 rich=24 eqs=29 excess=1 hist=[0, 0, 0, 19, 5]  t=1s
+random p=31 n=77 seed0                        minimal sizes [20, 22, 20] ; best: |M|=20 rich=30 eqs=33 excess=1 hist=[0, 0, 0, 27, 3]  t=2s
+random p=31 n=77 seed1                        minimal sizes [21, 22, 18] ; best: |M|=18 rich=28 eqs=29 excess=1 hist=[0, 0, 0, 27, 1]  t=2s
+witness p=41 n=99 p41_K5.txt                  minimal sizes [24, 23, 22] ; best: |M|=22 rich=32 eqs=37 excess=1 hist=[0, 0, 0, 27, 5]  t=2s
+random p=41 n=99 seed0                        minimal sizes [23, 26, 26] ; best: |M|=23 rich=34 eqs=39 excess=1 hist=[0, 0, 0, 30, 3, 1]  t=2s
+random p=41 n=99 seed1                        minimal sizes [23, 27, 23] ; best: |M|=23 rich=36 eqs=39 excess=1 hist=[0, 0, 0, 33, 3]  t=2s
+witness p=61 n=195 p61_K6_w2.txt              minimal sizes [27, 27, 29] ; best: |M|=27 rich=37 eqs=47 excess=1 hist=[0, 0, 0, 31, 3, 2, 1]  t=7s
+random p=61 n=195 seed0                       minimal sizes [29, 22, 27] ; best: |M|=22 rich=28 eqs=37 excess=1 hist=[0, 0, 0, 20, 7, 1]  t=7s
+random p=61 n=195 seed1                       minimal sizes [27, 24, 26] ; best: |M|=24 rich=39 eqs=41 excess=1 hist=[0, 0, 0, 37, 2]  t=11s

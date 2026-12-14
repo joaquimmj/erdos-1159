@@ -1,0 +1,135 @@
+Fermat (smooth) q mod 3 = 2              q=  5 |X|=  6 covering=  4 bijective=  4 near-bijective(miss<=1,one>=q)=  4 min miss=0 mean miss/(q+1)=0.240
+cuspidal yz2=x3 minus cusp               q=  5 |X|=  5 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  6 min miss=1 mean miss/(q+1)=0.346
+random smooth cubic #1                   q=  5 |X|=  3 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.536
+random smooth cubic #2                   q=  5 |X|=  9 covering=  6 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=0 mean miss/(q+1)=0.136
+random smooth cubic #3                   q=  5 |X|=  6 covering=  4 bijective=  4 near-bijective(miss<=1,one>=q)=  4 min miss=0 mean miss/(q+1)=0.240
+
+Fermat (smooth) q mod 3 = 1              q=  7 |X|=  9 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=1 mean miss/(q+1)=0.188
+cuspidal yz2=x3 minus cusp               q=  7 |X|=  7 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  3 min miss=1 mean miss/(q+1)=0.340
+random smooth cubic #1                   q=  7 |X|= 10 covering=  3 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=0 mean miss/(q+1)=0.213
+random smooth cubic #2                   q=  7 |X|=  8 covering=  1 bijective=  1 near-bijective(miss<=1,one>=q)=  1 min miss=0 mean miss/(q+1)=0.286
+random smooth cubic #3                   q=  7 |X|= 12 covering=  3 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=0 mean miss/(q+1)=0.200
+
+Fermat (smooth) q mod 3 = 2              q= 11 |X|= 12 covering=  3 bijective=  3 near-bijective(miss<=1,one>=q)=  3 min miss=0 mean miss/(q+1)=0.298
+cuspidal yz2=x3 minus cusp               q= 11 |X|= 11 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.336
+random smooth cubic #1                   q= 11 |X|=  6 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.567
+random smooth cubic #2                   q= 11 |X|= 12 covering=  1 bijective=  1 near-bijective(miss<=1,one>=q)=  1 min miss=0 mean miss/(q+1)=0.306
+random smooth cubic #3                   q= 11 |X|= 16 covering=  2 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=0 mean miss/(q+1)=0.222
+
+Fermat (smooth) q mod 3 = 1              q= 13 |X|=  9 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=5 mean miss/(q+1)=0.466
+cuspidal yz2=x3 minus cusp               q= 13 |X|= 13 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=1 mean miss/(q+1)=0.335
+random smooth cubic #1                   q= 13 |X|= 12 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=2 mean miss/(q+1)=0.363
+random smooth cubic #2                   q= 13 |X|= 11 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.401
+random smooth cubic #3                   q= 13 |X|= 12 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.368
+
+Fermat (smooth) q mod 3 = 2              q= 17 |X|= 18 covering=  3 bijective=  3 near-bijective(miss<=1,one>=q)=  3 min miss=0 mean miss/(q+1)=0.311
+cuspidal yz2=x3 minus cusp               q= 17 |X|= 17 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 17 |X|= 20 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=2 mean miss/(q+1)=0.279
+random smooth cubic #2                   q= 17 |X|= 18 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.315
+random smooth cubic #3                   q= 17 |X|= 23 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=1 mean miss/(q+1)=0.243
+
+Fermat (smooth) q mod 3 = 1              q= 19 |X|= 27 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.229
+cuspidal yz2=x3 minus cusp               q= 19 |X|= 19 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 19 |X|= 13 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=7 mean miss/(q+1)=0.481
+random smooth cubic #2                   q= 19 |X|= 16 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=5 mean miss/(q+1)=0.400
+random smooth cubic #3                   q= 19 |X|= 24 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=2 mean miss/(q+1)=0.261
+
+Fermat (smooth) q mod 3 = 2              q= 23 |X|= 24 covering=  3 bijective=  3 near-bijective(miss<=1,one>=q)=  3 min miss=0 mean miss/(q+1)=0.318
+cuspidal yz2=x3 minus cusp               q= 23 |X|= 23 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 23 |X|= 27 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.281
+random smooth cubic #2                   q= 23 |X|= 27 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.279
+random smooth cubic #3                   q= 23 |X|= 21 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.367
+
+Fermat (smooth) q mod 3 = 2              q= 29 |X|= 30 covering=  3 bijective=  3 near-bijective(miss<=1,one>=q)=  3 min miss=0 mean miss/(q+1)=0.321
+cuspidal yz2=x3 minus cusp               q= 29 |X|= 29 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 29 |X|= 36 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.267
+random smooth cubic #2                   q= 29 |X|= 36 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=2 mean miss/(q+1)=0.267
+random smooth cubic #3                   q= 29 |X|= 35 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.274
+
+Fermat (smooth) q mod 3 = 1              q= 31 |X|= 36 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.282
+cuspidal yz2=x3 minus cusp               q= 31 |X|= 31 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 31 |X|= 28 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.371
+random smooth cubic #2                   q= 31 |X|= 32 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.323
+random smooth cubic #3                   q= 31 |X|= 27 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=7 mean miss/(q+1)=0.384
+
+Fermat (smooth) q mod 3 = 1              q= 37 |X|= 27 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=13 mean miss/(q+1)=0.450
+cuspidal yz2=x3 minus cusp               q= 37 |X|= 37 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 37 |X|= 34 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=8 mean miss/(q+1)=0.364
+random smooth cubic #2                   q= 37 |X|= 40 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.307
+random smooth cubic #3                   q= 37 |X|= 39 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.316
+
+Fermat (smooth) q mod 3 = 2              q= 41 |X|= 42 covering=  3 bijective=  3 near-bijective(miss<=1,one>=q)=  3 min miss=0 mean miss/(q+1)=0.325
+cuspidal yz2=x3 minus cusp               q= 41 |X|= 41 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 41 |X|= 46 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.296
+random smooth cubic #2                   q= 41 |X|= 33 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=11 mean miss/(q+1)=0.414
+random smooth cubic #3                   q= 41 |X|= 40 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=8 mean miss/(q+1)=0.342
+
+Fermat (smooth) q mod 3 = 1              q= 43 |X|= 36 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=12 mean miss/(q+1)=0.397
+cuspidal yz2=x3 minus cusp               q= 43 |X|= 43 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 43 |X|= 34 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=12 mean miss/(q+1)=0.421
+random smooth cubic #2                   q= 43 |X|= 55 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=5 mean miss/(q+1)=0.262
+random smooth cubic #3                   q= 43 |X|= 42 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=9 mean miss/(q+1)=0.342
+
+Fermat (smooth) q mod 3 = 2              q= 47 |X|= 48 covering=  3 bijective=  3 near-bijective(miss<=1,one>=q)=  3 min miss=0 mean miss/(q+1)=0.326
+cuspidal yz2=x3 minus cusp               q= 47 |X|= 47 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.333
+random smooth cubic #1                   q= 47 |X|= 42 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=11 mean miss/(q+1)=0.374
+random smooth cubic #2                   q= 47 |X|= 46 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=10 mean miss/(q+1)=0.341
+random smooth cubic #3                   q= 47 |X|= 36 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=14 mean miss/(q+1)=0.433
+
+Fermat (smooth) q mod 3 = 2              q= 53 |X|= 54 covering=  3 bijective=  3 near-bijective(miss<=1,one>=q)=  3 min miss=0 mean miss/(q+1)=0.327
+cuspidal yz2=x3 minus cusp               q= 53 |X|= 53 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.333
+random smooth cubic #1                   q= 53 |X|= 44 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=14 mean miss/(q+1)=0.402
+random smooth cubic #2                   q= 53 |X|= 54 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=10 mean miss/(q+1)=0.327
+random smooth cubic #3                   q= 53 |X|= 51 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=11 mean miss/(q+1)=0.347
+
+Fermat (smooth) q mod 3 = 2              q= 59 |X|= 60 covering=  3 bijective=  3 near-bijective(miss<=1,one>=q)=  3 min miss=0 mean miss/(q+1)=0.327
+cuspidal yz2=x3 minus cusp               q= 59 |X|= 59 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.333
+random smooth cubic #1                   q= 59 |X|= 56 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=13 mean miss/(q+1)=0.352
+random smooth cubic #2                   q= 59 |X|= 46 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=17 mean miss/(q+1)=0.425
+random smooth cubic #3                   q= 59 |X|= 70 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=9 mean miss/(q+1)=0.281
+
+Fermat (smooth) q mod 3 = 1              q= 61 |X|= 63 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=15 mean miss/(q+1)=0.322
+cuspidal yz2=x3 minus cusp               q= 61 |X|= 61 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=1 mean miss/(q+1)=0.333
+random smooth cubic #1                   q= 61 |X|= 52 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=15 mean miss/(q+1)=0.391
+random smooth cubic #2                   q= 61 |X|= 69 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=11 mean miss/(q+1)=0.294
+random smooth cubic #3                   q= 61 |X|= 52 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=16 mean miss/(q+1)=0.391
+
+cuspidal yz2=x3 minus cusp               q=  9 |X|=  9 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  6 min miss=1 mean miss/(q+1)=0.305
+random smooth cubic #1                   q=  9 |X|=  9 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  3 min miss=1 mean miss/(q+1)=0.329
+random smooth cubic #2                   q=  9 |X|= 10 covering=  1 bijective=  1 near-bijective(miss<=1,one>=q)=  1 min miss=0 mean miss/(q+1)=0.296
+random smooth cubic #3                   q=  9 |X|= 14 covering=  2 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=0 mean miss/(q+1)=0.208
+
+cuspidal yz2=x3 minus cusp               q= 27 |X|= 27 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)= 15 min miss=1 mean miss/(q+1)=0.322
+random smooth cubic #1                   q= 27 |X|= 30 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=5 mean miss/(q+1)=0.297
+random smooth cubic #2                   q= 27 |X|= 32 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.279
+random smooth cubic #3                   q= 27 |X|= 26 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=5 mean miss/(q+1)=0.347
+
+cuspidal yz2=x3 minus cusp               q= 81 |X|= 81 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)= 42 min miss=1 mean miss/(q+1)=0.329
+random smooth cubic #1                   q= 81 |X|= 66 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=24 mean miss/(q+1)=0.408
+random smooth cubic #2                   q= 81 |X|= 92 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=15 mean miss/(q+1)=0.293
+random smooth cubic #3                   q= 81 |X|= 75 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=22 mean miss/(q+1)=0.361
+
+Fermat (smooth) q mod 3 = 2              q=  8 |X|=  9 covering=  4 bijective=  4 near-bijective(miss<=1,one>=q)=  4 min miss=0 mean miss/(q+1)=0.281
+cuspidal yz2=x3 minus cusp               q=  8 |X|=  8 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.338
+random smooth cubic #1                   q=  8 |X|= 12 covering=  4 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=0 mean miss/(q+1)=0.197
+random smooth cubic #2                   q=  8 |X|= 13 covering=  2 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=0 mean miss/(q+1)=0.200
+random smooth cubic #3                   q=  8 |X|=  8 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.338
+
+Fermat (smooth) q mod 3 = 2              q= 32 |X|= 33 covering=  4 bijective=  4 near-bijective(miss<=1,one>=q)=  4 min miss=0 mean miss/(q+1)=0.322
+cuspidal yz2=x3 minus cusp               q= 32 |X|= 32 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  2 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 32 |X|= 32 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.334
+random smooth cubic #2                   q= 32 |X|= 32 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=6 mean miss/(q+1)=0.334
+random smooth cubic #3                   q= 32 |X|= 22 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=11 mean miss/(q+1)=0.475
+
+Fermat (smooth) q mod 3 = 1              q= 25 |X|= 36 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=4 mean miss/(q+1)=0.234
+cuspidal yz2=x3 minus cusp               q= 25 |X|= 25 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=1 mean miss/(q+1)=0.334
+random smooth cubic #1                   q= 25 |X|= 30 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.275
+random smooth cubic #2                   q= 25 |X|= 32 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=2 mean miss/(q+1)=0.258
+random smooth cubic #3                   q= 25 |X|= 29 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.285
+
+Fermat (smooth) q mod 3 = 1              q= 49 |X|= 63 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=3 mean miss/(q+1)=0.260
+cuspidal yz2=x3 minus cusp               q= 49 |X|= 49 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  1 min miss=1 mean miss/(q+1)=0.333
+random smooth cubic #1                   q= 49 |X|= 52 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=9 mean miss/(q+1)=0.313
+random smooth cubic #2                   q= 49 |X|= 52 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=8 mean miss/(q+1)=0.313
+random smooth cubic #3                   q= 49 |X|= 55 covering=  0 bijective=  0 near-bijective(miss<=1,one>=q)=  0 min miss=7 mean miss/(q+1)=0.296
+

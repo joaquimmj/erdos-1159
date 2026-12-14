@@ -1,0 +1,193 @@
+{"q": 17, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.0, "flips": 504.0, "res": "SOLVED", "size": 42, "hist": {"1": 95, "2": 91, "3": 52, "4": 34, "5": 23, "6": 12}}
+{"q": 17, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 137, "viol_lines_min": 2.0, "t": 5.0, "flips": 1730552.0, "res": "FAIL"}
+{"q": 17, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 129, "t": 3.8, "flips": 1313920.0, "res": "SOLVED", "size": 39, "hist": {"1": 106, "2": 100, "3": 52, "4": 20, "5": 14, "6": 15}, "I": [1, 2, 8, 9, 15, 16]}
+{"q": 17, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 97, "t": 0.0, "flips": 54.0, "res": "SOLVED", "size": 40, "hist": {"1": 105, "2": 95, "3": 44, "4": 33, "5": 19, "6": 11}, "I": [2, 6, 9, 10, 11, 14]}
+{"q": 17, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 97, "t": 0.0, "flips": 48.0, "res": "SOLVED", "size": 40, "hist": {"1": 100, "2": 102, "3": 49, "4": 26, "5": 15, "6": 15}, "I": [4, 5, 8, 12, 13, 16]}
+{"q": 17, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 97, "t": 0.0, "flips": 44.0, "res": "SOLVED", "size": 40, "hist": {"1": 101, "2": 99, "3": 54, "4": 19, "5": 21, "6": 13}, "I": [2, 3, 9, 11, 12, 16]}
+{"q": 17, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 109, "viol_lines_min": 1.0, "t": 5.0, "flips": 883.0, "res": "FAIL"}
+{"q": 17, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 107, "viol_lines_min": 1.0, "t": 5.0, "flips": 197.0, "res": "FAIL"}
+{"q": 17, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 107, "viol_lines_min": 1.0, "t": 5.0, "flips": 197.0, "res": "FAIL"}
+{"q": 17, "f": "pow4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 109, "t": 0.01, "flips": 2292.0, "res": "SOLVED", "size": 40, "hist": {"1": 101, "2": 100, "3": 48, "4": 31, "5": 11, "6": 16}, "I": [0, 2, 5, 6, 7, 11]}
+{"q": 17, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 112, "viol_lines_min": 1.0, "t": 5.0, "flips": 6623.0, "res": "FAIL"}
+{"q": 19, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.0, "flips": 513.0, "res": "SOLVED", "size": 51, "hist": {"1": 100, "2": 98, "3": 86, "4": 44, "5": 28, "6": 25}}
+{"q": 19, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 172, "viol_lines_min": 4.0, "t": 5.0, "flips": 1411072.0, "res": "FAIL"}
+{"q": 19, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 163, "viol_lines_min": 3.0, "t": 5.0, "flips": 1481674.0, "res": "FAIL"}
+{"q": 19, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 121, "viol_lines_min": 1.0, "t": 5.0, "flips": 56.0, "res": "FAIL"}
+{"q": 19, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 121, "t": 0.01, "flips": 2259.0, "res": "SOLVED", "size": 44, "hist": {"1": 140, "2": 106, "3": 65, "4": 30, "5": 27, "6": 13}, "I": [0, 2, 6, 9, 16, 18]}
+{"q": 19, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 123, "viol_lines_min": 2.0, "t": 5.0, "flips": 307.0, "res": "FAIL"}
+{"q": 19, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 135, "viol_lines_min": 1.0, "t": 5.0, "flips": 29953.0, "res": "FAIL"}
+{"q": 19, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 134, "viol_lines_min": 1.0, "t": 5.0, "flips": 49940.0, "res": "FAIL"}
+{"q": 19, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 132, "viol_lines_min": 1.0, "t": 5.0, "flips": 5579.0, "res": "FAIL"}
+{"q": 19, "f": "pow3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 121, "viol_lines_min": 1.0, "t": 5.0, "flips": 56.0, "res": "FAIL"}
+{"q": 19, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 136, "t": 0.06, "flips": 18729.0, "res": "SOLVED", "size": 44, "hist": {"1": 138, "2": 116, "3": 47, "4": 44, "5": 23, "6": 13}, "I": [10, 11, 12, 14, 17, 18]}
+{"q": 23, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.0, "flips": 580.0, "res": "SOLVED", "size": 66, "hist": {"1": 131, "2": 128, "3": 123, "4": 73, "5": 52, "6": 46}}
+{"q": 23, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 254, "viol_lines_min": 9.0, "t": 5.0, "flips": 1019901.0, "res": "FAIL"}
+{"q": 23, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 243, "viol_lines_min": 7.0, "t": 5.0, "flips": 1010645.0, "res": "FAIL"}
+{"q": 23, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 177, "viol_lines_min": 2.0, "t": 5.0, "flips": 946040.0, "res": "FAIL"}
+{"q": 23, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 177, "viol_lines_min": 1.0, "t": 5.0, "flips": 918321.0, "res": "FAIL"}
+{"q": 23, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 185, "viol_lines_min": 2.0, "t": 5.0, "flips": 951026.0, "res": "FAIL"}
+{"q": 23, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 200, "viol_lines_min": 3.0, "t": 5.01, "flips": 958387.0, "res": "FAIL"}
+{"q": 23, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 195, "viol_lines_min": 4.0, "t": 5.0, "flips": 949604.0, "res": "FAIL"}
+{"q": 23, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 195, "viol_lines_min": 4.0, "t": 5.0, "flips": 947560.0, "res": "FAIL"}
+{"q": 23, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 202, "viol_lines_min": 4.0, "t": 5.0, "flips": 934818.0, "res": "FAIL"}
+{"q": 29, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.0, "flips": 1158.0, "res": "SOLVED", "size": 88, "hist": {"1": 192, "2": 187, "3": 178, "4": 117, "5": 110, "6": 87}}
+{"q": 29, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 407, "viol_lines_min": 15.0, "t": 5.0, "flips": 596992.0, "res": "FAIL"}
+{"q": 29, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 393, "viol_lines_min": 14.0, "t": 5.0, "flips": 601084.0, "res": "FAIL"}
+{"q": 29, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 281, "viol_lines_min": 6.0, "t": 5.01, "flips": 585670.0, "res": "FAIL"}
+{"q": 29, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 281, "viol_lines_min": 8.0, "t": 5.0, "flips": 560074.0, "res": "FAIL"}
+{"q": 29, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 295, "viol_lines_min": 6.0, "t": 5.0, "flips": 535634.0, "res": "FAIL"}
+{"q": 29, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 324, "viol_lines_min": 10.0, "t": 5.0, "flips": 579543.0, "res": "FAIL"}
+{"q": 29, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 311, "viol_lines_min": 10.0, "t": 5.0, "flips": 576091.0, "res": "FAIL"}
+{"q": 29, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 309, "viol_lines_min": 10.0, "t": 5.01, "flips": 581746.0, "res": "FAIL"}
+{"q": 29, "f": "pow4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 302, "viol_lines_min": 11.0, "t": 5.01, "flips": 583475.0, "res": "FAIL"}
+{"q": 29, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 333, "viol_lines_min": 11.0, "t": 5.0, "flips": 582598.0, "res": "FAIL"}
+{"q": 31, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.0, "flips": 1287.0, "res": "SOLVED", "size": 97, "hist": {"1": 208, "2": 211, "3": 173, "4": 166, "5": 119, "6": 116}}
+{"q": 31, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 466, "viol_lines_min": 17.0, "t": 5.01, "flips": 529407.0, "res": "FAIL"}
+{"q": 31, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 451, "viol_lines_min": 15.0, "t": 5.0, "flips": 535542.0, "res": "FAIL"}
+{"q": 31, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 321, "viol_lines_min": 10.0, "t": 5.01, "flips": 481207.0, "res": "FAIL"}
+{"q": 31, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 321, "viol_lines_min": 10.0, "t": 5.0, "flips": 467862.0, "res": "FAIL"}
+{"q": 31, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 339, "viol_lines_min": 8.0, "t": 5.0, "flips": 487746.0, "res": "FAIL"}
+{"q": 31, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 373, "viol_lines_min": 12.0, "t": 5.0, "flips": 497627.0, "res": "FAIL"}
+{"q": 31, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 348, "viol_lines_min": 12.0, "t": 5.0, "flips": 515562.0, "res": "FAIL"}
+{"q": 31, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 346, "viol_lines_min": 11.0, "t": 5.0, "flips": 499339.0, "res": "FAIL"}
+{"q": 31, "f": "pow3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 321, "viol_lines_min": 10.0, "t": 5.01, "flips": 483255.0, "res": "FAIL"}
+{"q": 31, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 366, "viol_lines_min": 13.0, "t": 5.0, "flips": 521151.0, "res": "FAIL"}
+{"q": 37, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.01, "flips": 4147.0, "res": "SOLVED", "size": 111, "hist": {"1": 330, "2": 311, "3": 250, "4": 204, "5": 172, "6": 140}}
+{"q": 37, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 667, "viol_lines_min": 23.0, "t": 5.01, "flips": 303104.0, "res": "FAIL"}
+{"q": 37, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 649, "viol_lines_min": 22.0, "t": 5.01, "flips": 305152.0, "res": "FAIL"}
+{"q": 37, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 457, "viol_lines_min": 16.0, "t": 5.01, "flips": 281528.0, "res": "FAIL"}
+{"q": 37, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 457, "viol_lines_min": 17.0, "t": 5.01, "flips": 272316.0, "res": "FAIL"}
+{"q": 37, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 485, "viol_lines_min": 17.0, "t": 5.01, "flips": 307788.0, "res": "FAIL"}
+{"q": 37, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 532, "viol_lines_min": 20.0, "t": 5.01, "flips": 293872.0, "res": "FAIL"}
+{"q": 37, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 511, "viol_lines_min": 19.0, "t": 5.0, "flips": 307123.0, "res": "FAIL"}
+{"q": 37, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 509, "viol_lines_min": 18.0, "t": 5.0, "flips": 285269.0, "res": "FAIL"}
+{"q": 37, "f": "pow3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 457, "viol_lines_min": 16.0, "t": 5.02, "flips": 281528.0, "res": "FAIL"}
+{"q": 37, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 528, "viol_lines_min": 19.0, "t": 5.01, "flips": 285679.0, "res": "FAIL"}
+{"q": 41, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.03, "flips": 11191.0, "res": "SOLVED", "size": 127, "hist": {"1": 384, "2": 366, "3": 295, "4": 255, "5": 225, "6": 198}}
+{"q": 41, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 821, "viol_lines_min": 28.0, "t": 5.02, "flips": 211968.0, "res": "FAIL"}
+{"q": 41, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 801, "viol_lines_min": 27.0, "t": 5.01, "flips": 201724.0, "res": "FAIL"}
+{"q": 41, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 561, "viol_lines_min": 22.0, "t": 5.02, "flips": 191468.0, "res": "FAIL"}
+{"q": 41, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 561, "viol_lines_min": 22.0, "t": 5.02, "flips": 192496.0, "res": "FAIL"}
+{"q": 41, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 597, "viol_lines_min": 22.0, "t": 5.01, "flips": 191591.0, "res": "FAIL"}
+{"q": 41, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 645, "viol_lines_min": 24.0, "t": 5.01, "flips": 186346.0, "res": "FAIL"}
+{"q": 41, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 613, "viol_lines_min": 22.0, "t": 5.02, "flips": 185192.0, "res": "FAIL"}
+{"q": 41, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 608, "viol_lines_min": 23.0, "t": 5.01, "flips": 185959.0, "res": "FAIL"}
+{"q": 41, "f": "pow4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 631, "viol_lines_min": 25.0, "t": 5.01, "flips": 193435.0, "res": "FAIL"}
+{"q": 41, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 650, "viol_lines_min": 24.0, "t": 5.02, "flips": 185343.0, "res": "FAIL"}
+{"q": 43, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "t": 2.33, "flips": 1153263.0, "res": "SOLVED", "size": 129, "hist": {"1": 452, "2": 415, "3": 332, "4": 265, "5": 236, "6": 193}}
+{"q": 43, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 904, "viol_lines_min": 30.0, "t": 5.01, "flips": 186368.0, "res": "FAIL"}
+{"q": 43, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 883, "viol_lines_min": 28.0, "t": 5.01, "flips": 181248.0, "res": "FAIL"}
+{"q": 43, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 617, "viol_lines_min": 24.0, "t": 5.0, "flips": 168943.0, "res": "FAIL"}
+{"q": 43, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 617, "viol_lines_min": 25.0, "t": 5.01, "flips": 174059.0, "res": "FAIL"}
+{"q": 43, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 651, "viol_lines_min": 24.0, "t": 5.02, "flips": 173732.0, "res": "FAIL"}
+{"q": 43, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 724, "viol_lines_min": 24.0, "t": 5.0, "flips": 170986.0, "res": "FAIL"}
+{"q": 43, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 682, "viol_lines_min": 26.0, "t": 5.0, "flips": 175029.0, "res": "FAIL"}
+{"q": 43, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 669, "viol_lines_min": 25.0, "t": 5.0, "flips": 181855.0, "res": "FAIL"}
+{"q": 43, "f": "pow3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 617, "viol_lines_min": 24.0, "t": 5.03, "flips": 167919.0, "res": "FAIL"}
+{"q": 43, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 727, "viol_lines_min": 27.0, "t": 5.01, "flips": 177147.0, "res": "FAIL"}
+{"q": 47, "f": "none", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "viol_lines_min": 4.0, "t": 5.0, "flips": 2017280.0, "res": "FAIL"}
+{"q": 47, "f": "sq", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 1082, "viol_lines_min": 36.0, "t": 5.03, "flips": 166912.0, "res": "FAIL"}
+{"q": 47, "f": "inv", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 1059, "viol_lines_min": 34.0, "t": 5.02, "flips": 163840.0, "res": "FAIL"}
+{"q": 47, "f": "cube", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 737, "viol_lines_min": 30.0, "t": 5.0, "flips": 157690.0, "res": "FAIL"}
+{"q": 47, "f": "D3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 737, "viol_lines_min": 29.0, "t": 5.03, "flips": 149489.0, "res": "FAIL"}
+{"q": 47, "f": "D5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 783, "viol_lines_min": 27.0, "t": 5.01, "flips": 149307.0, "res": "FAIL"}
+{"q": 47, "f": "rand3", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 856, "viol_lines_min": 30.0, "t": 5.01, "flips": 147448.0, "res": "FAIL"}
+{"q": 47, "f": "rand4", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 801, "viol_lines_min": 30.0, "t": 5.01, "flips": 153519.0, "res": "FAIL"}
+{"q": 47, "f": "rand5", "C": 6, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 791, "viol_lines_min": 30.0, "t": 5.01, "flips": 148298.0, "res": "FAIL"}
+{"q": 47, "f": "rand3", "C": 6, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 861, "viol_lines_min": 30.0, "t": 5.02, "flips": 147453.0, "res": "FAIL"}
+{"q": 17, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.0, "flips": 616.0, "res": "SOLVED", "size": 44, "hist": {"1": 98, "2": 69, "3": 53, "4": 38, "5": 49}}
+{"q": 17, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 137, "viol_lines_min": 6.0, "t": 5.0, "flips": 2154078.0, "res": "FAIL"}
+{"q": 17, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 129, "viol_lines_min": 5.0, "t": 5.0, "flips": 2131449.0, "res": "FAIL"}
+{"q": 17, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 97, "viol_lines_min": 1.0, "t": 5.0, "flips": 1654677.0, "res": "FAIL"}
+{"q": 17, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 97, "viol_lines_min": 1.0, "t": 5.0, "flips": 1685576.0, "res": "FAIL"}
+{"q": 17, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 97, "viol_lines_min": 1.0, "t": 5.0, "flips": 759774.0, "res": "FAIL"}
+{"q": 17, "f": "rand3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 109, "viol_lines_min": 3.0, "t": 5.0, "flips": 1723020.0, "res": "FAIL"}
+{"q": 17, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 107, "viol_lines_min": 3.0, "t": 5.0, "flips": 1715414.0, "res": "FAIL"}
+{"q": 17, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 107, "viol_lines_min": 3.0, "t": 5.0, "flips": 1709293.0, "res": "FAIL"}
+{"q": 17, "f": "pow4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 109, "viol_lines_min": 3.0, "t": 5.0, "flips": 1637885.0, "res": "FAIL"}
+{"q": 17, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 112, "viol_lines_min": 3.0, "t": 5.0, "flips": 1676131.0, "res": "FAIL"}
+{"q": 19, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "t": 0.0, "flips": 6931.0, "res": "SOLVED", "size": 49, "hist": {"1": 128, "2": 79, "3": 61, "4": 54, "5": 59}}
+{"q": 19, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 172, "viol_lines_min": 9.0, "t": 5.0, "flips": 1808135.0, "res": "FAIL"}
+{"q": 19, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 163, "viol_lines_min": 7.0, "t": 5.0, "flips": 1809157.0, "res": "FAIL"}
+{"q": 19, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 121, "viol_lines_min": 4.0, "t": 5.0, "flips": 1351502.0, "res": "FAIL"}
+{"q": 19, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 121, "viol_lines_min": 4.0, "t": 5.0, "flips": 1289112.0, "res": "FAIL"}
+{"q": 19, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 123, "viol_lines_min": 5.0, "t": 5.0, "flips": 1344512.0, "res": "FAIL"}
+{"q": 19, "f": "rand3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 135, "viol_lines_min": 5.0, "t": 5.0, "flips": 1512564.0, "res": "FAIL"}
+{"q": 19, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 134, "viol_lines_min": 5.0, "t": 5.0, "flips": 1556785.0, "res": "FAIL"}
+{"q": 19, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 132, "viol_lines_min": 6.0, "t": 5.0, "flips": 1558887.0, "res": "FAIL"}
+{"q": 19, "f": "pow3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 121, "viol_lines_min": 4.0, "t": 5.0, "flips": 1410848.0, "res": "FAIL"}
+{"q": 19, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 136, "viol_lines_min": 6.0, "t": 5.0, "flips": 1566273.0, "res": "FAIL"}
+{"q": 23, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "viol_lines_min": 1.0, "t": 5.0, "flips": 5648384.0, "res": "FAIL"}
+{"q": 23, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 254, "viol_lines_min": 14.0, "t": 5.0, "flips": 1301443.0, "res": "FAIL"}
+{"q": 23, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 243, "viol_lines_min": 12.0, "t": 5.0, "flips": 1337820.0, "res": "FAIL"}
+{"q": 23, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 177, "viol_lines_min": 10.0, "t": 5.0, "flips": 1229600.0, "res": "FAIL"}
+{"q": 23, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 177, "viol_lines_min": 9.0, "t": 5.0, "flips": 1243206.0, "res": "FAIL"}
+{"q": 23, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 185, "viol_lines_min": 10.0, "t": 5.0, "flips": 1169540.0, "res": "FAIL"}
+{"q": 23, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 195, "viol_lines_min": 11.0, "t": 5.0, "flips": 1288762.0, "res": "FAIL"}
+{"q": 23, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 195, "viol_lines_min": 11.0, "t": 5.0, "flips": 1282701.0, "res": "FAIL"}
+{"q": 23, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 202, "viol_lines_min": 11.0, "t": 5.0, "flips": 1274457.0, "res": "FAIL"}
+{"q": 29, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "viol_lines_min": 14.0, "t": 5.0, "flips": 3603456.0, "res": "FAIL"}
+{"q": 29, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 407, "viol_lines_min": 21.0, "t": 5.0, "flips": 1054718.0, "res": "FAIL"}
+{"q": 29, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 393, "viol_lines_min": 20.0, "t": 5.0, "flips": 1127399.0, "res": "FAIL"}
+{"q": 29, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 281, "viol_lines_min": 18.0, "t": 5.01, "flips": 947116.0, "res": "FAIL"}
+{"q": 29, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 281, "viol_lines_min": 19.0, "t": 5.0, "flips": 937022.0, "res": "FAIL"}
+{"q": 29, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 295, "viol_lines_min": 21.0, "t": 5.0, "flips": 771394.0, "res": "FAIL"}
+{"q": 29, "f": "rand3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 324, "viol_lines_min": 19.0, "t": 5.0, "flips": 899295.0, "res": "FAIL"}
+{"q": 29, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 311, "viol_lines_min": 18.0, "t": 5.0, "flips": 900909.0, "res": "FAIL"}
+{"q": 29, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 309, "viol_lines_min": 19.0, "t": 5.0, "flips": 879340.0, "res": "FAIL"}
+{"q": 29, "f": "pow4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 302, "viol_lines_min": 20.0, "t": 5.0, "flips": 1012736.0, "res": "FAIL"}
+{"q": 29, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 333, "viol_lines_min": 18.0, "t": 5.0, "flips": 887194.0, "res": "FAIL"}
+{"q": 31, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "viol_lines_min": 17.0, "t": 5.0, "flips": 3288064.0, "res": "FAIL"}
+{"q": 31, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 466, "viol_lines_min": 23.0, "t": 5.0, "flips": 1008640.0, "res": "FAIL"}
+{"q": 31, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 451, "viol_lines_min": 22.0, "t": 5.0, "flips": 992252.0, "res": "FAIL"}
+{"q": 31, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 321, "viol_lines_min": 21.0, "t": 5.0, "flips": 804176.0, "res": "FAIL"}
+{"q": 31, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 321, "viol_lines_min": 21.0, "t": 5.0, "flips": 828744.0, "res": "FAIL"}
+{"q": 31, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 339, "viol_lines_min": 23.0, "t": 5.0, "flips": 758105.0, "res": "FAIL"}
+{"q": 31, "f": "rand3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 373, "viol_lines_min": 21.0, "t": 5.0, "flips": 812736.0, "res": "FAIL"}
+{"q": 31, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 348, "viol_lines_min": 20.0, "t": 5.01, "flips": 795008.0, "res": "FAIL"}
+{"q": 31, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 346, "viol_lines_min": 24.0, "t": 5.0, "flips": 799781.0, "res": "FAIL"}
+{"q": 31, "f": "pow3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 321, "viol_lines_min": 21.0, "t": 5.0, "flips": 793947.0, "res": "FAIL"}
+{"q": 31, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 366, "viol_lines_min": 21.0, "t": 5.0, "flips": 814799.0, "res": "FAIL"}
+{"q": 37, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "viol_lines_min": 25.0, "t": 5.0, "flips": 2340864.0, "res": "FAIL"}
+{"q": 37, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 667, "viol_lines_min": 31.0, "t": 5.0, "flips": 662528.0, "res": "FAIL"}
+{"q": 37, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 649, "viol_lines_min": 31.0, "t": 5.01, "flips": 678912.0, "res": "FAIL"}
+{"q": 37, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 457, "viol_lines_min": 29.0, "t": 5.0, "flips": 734188.0, "res": "FAIL"}
+{"q": 37, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 457, "viol_lines_min": 28.0, "t": 5.01, "flips": 730053.0, "res": "FAIL"}
+{"q": 37, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 485, "viol_lines_min": 32.0, "t": 5.01, "flips": 484955.0, "res": "FAIL"}
+{"q": 37, "f": "rand3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 532, "viol_lines_min": 28.0, "t": 5.01, "flips": 563156.0, "res": "FAIL"}
+{"q": 37, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 511, "viol_lines_min": 28.0, "t": 5.01, "flips": 605768.0, "res": "FAIL"}
+{"q": 37, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 509, "viol_lines_min": 30.0, "t": 5.0, "flips": 590807.0, "res": "FAIL"}
+{"q": 37, "f": "pow3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 457, "viol_lines_min": 29.0, "t": 5.0, "flips": 772076.0, "res": "FAIL"}
+{"q": 37, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 528, "viol_lines_min": 28.0, "t": 5.0, "flips": 522168.0, "res": "FAIL"}
+{"q": 41, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "viol_lines_min": 30.0, "t": 5.0, "flips": 1839104.0, "res": "FAIL"}
+{"q": 41, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 821, "viol_lines_min": 36.0, "t": 5.0, "flips": 473088.0, "res": "FAIL"}
+{"q": 41, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 801, "viol_lines_min": 35.0, "t": 5.0, "flips": 484352.0, "res": "FAIL"}
+{"q": 41, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 561, "viol_lines_min": 35.0, "t": 5.01, "flips": 650240.0, "res": "FAIL"}
+{"q": 41, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 561, "viol_lines_min": 35.0, "t": 5.0, "flips": 661504.0, "res": "FAIL"}
+{"q": 41, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 597, "viol_lines_min": 39.0, "t": 5.01, "flips": 331756.0, "res": "FAIL"}
+{"q": 41, "f": "rand3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 645, "viol_lines_min": 33.0, "t": 5.01, "flips": 483325.0, "res": "FAIL"}
+{"q": 41, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 613, "viol_lines_min": 33.0, "t": 5.01, "flips": 418374.0, "res": "FAIL"}
+{"q": 41, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 608, "viol_lines_min": 39.0, "t": 5.01, "flips": 577739.0, "res": "FAIL"}
+{"q": 41, "f": "pow4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 631, "viol_lines_min": 36.0, "t": 5.0, "flips": 808759.0, "res": "FAIL"}
+{"q": 41, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 650, "viol_lines_min": 34.0, "t": 5.0, "flips": 562175.0, "res": "FAIL"}
+{"q": 43, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "viol_lines_min": 32.0, "t": 5.0, "flips": 1786880.0, "res": "FAIL"}
+{"q": 43, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 904, "viol_lines_min": 38.0, "t": 5.01, "flips": 449536.0, "res": "FAIL"}
+{"q": 43, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 883, "viol_lines_min": 37.0, "t": 5.01, "flips": 446464.0, "res": "FAIL"}
+{"q": 43, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 617, "viol_lines_min": 38.0, "t": 5.01, "flips": 587775.0, "res": "FAIL"}
+{"q": 43, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 617, "viol_lines_min": 38.0, "t": 5.0, "flips": 599039.0, "res": "FAIL"}
+{"q": 43, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 651, "viol_lines_min": 46.0, "t": 5.0, "flips": 373752.0, "res": "FAIL"}
+{"q": 43, "f": "rand3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 724, "viol_lines_min": 36.0, "t": 5.0, "flips": 466943.0, "res": "FAIL"}
+{"q": 43, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 682, "viol_lines_min": 38.0, "t": 5.0, "flips": 666510.0, "res": "FAIL"}
+{"q": 43, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 669, "viol_lines_min": 45.0, "t": 5.0, "flips": 710614.0, "res": "FAIL"}
+{"q": 43, "f": "pow3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 617, "viol_lines_min": 38.0, "t": 5.01, "flips": 613375.0, "res": "FAIL"}
+{"q": 43, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 727, "viol_lines_min": 36.0, "t": 5.0, "flips": 438270.0, "res": "FAIL"}
+{"q": 47, "f": "none", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "viol_lines_min": 36.0, "t": 5.0, "flips": 1402880.0, "res": "FAIL"}
+{"q": 47, "f": "sq", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 2, "missing_lines": 1082, "viol_lines_min": 42.0, "t": 5.0, "flips": 375808.0, "res": "FAIL"}
+{"q": 47, "f": "inv", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 1059, "viol_lines_min": 41.0, "t": 5.0, "flips": 376832.0, "res": "FAIL"}
+{"q": 47, "f": "cube", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 737, "viol_lines_min": 41.0, "t": 5.0, "flips": 546815.0, "res": "FAIL"}
+{"q": 47, "f": "D3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 737, "viol_lines_min": 41.0, "t": 5.01, "flips": 517119.0, "res": "FAIL"}
+{"q": 47, "f": "D5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 783, "viol_lines_min": 52.0, "t": 5.01, "flips": 366405.0, "res": "FAIL"}
+{"q": 47, "f": "rand3", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 3, "missing_lines": 856, "viol_lines_min": 40.0, "t": 5.01, "flips": 414720.0, "res": "FAIL"}
+{"q": 47, "f": "rand4", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 4, "missing_lines": 801, "viol_lines_min": 42.0, "t": 5.0, "flips": 629654.0, "res": "FAIL"}
+{"q": 47, "f": "rand5", "C": 5, "seed": 1, "fseed": 1, "secs": 5.0, "cap_f": 5, "missing_lines": 791, "viol_lines_min": 53.0, "t": 5.01, "flips": 674550.0, "res": "FAIL"}
+{"q": 47, "f": "rand3", "C": 5, "seed": 1, "fseed": 2, "secs": 5.0, "cap_f": 3, "missing_lines": 861, "viol_lines_min": 40.0, "t": 5.0, "flips": 385024.0, "res": "FAIL"}

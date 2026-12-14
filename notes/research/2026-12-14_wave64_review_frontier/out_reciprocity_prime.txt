@@ -1,0 +1,35 @@
+== q7_cap4.txt: line spectrum {1: 23, 2: 9, 3: 13, 4: 12}
+stored blocker : p=7 n=16 E=111 (E/C(n,2)=0.93) hmean=3.28 hmax: mean_P=8.56 max_P=10; centres whose richest map preserves S: 0/16
+     k      :       1       2       3       5       8
+     U_k/nk :    4.28    3.45    2.31    1.39    0.87
+     L_k/nk :    2.56    2.88    2.31    1.39    0.87
+     L_k/E  :    0.37    0.83    1.00    1.00    1.00
+random cap-4 control (same n, 3 samples): hmean=2.97 hmax mean_P=7.96 max_P=10
+== q11_cap4.txt: line spectrum {1: 84, 3: 28, 4: 21}
+stored blocker : p=11 n=21 E=210 (E/C(n,2)=1.00) hmean=2.91 hmax: mean_P=16.00 max_P=16; centres whose richest map preserves S: 21/21
+     k      :       1       2       3       5       8
+     U_k/nk :    8.00    5.00    3.33    2.00    1.25
+     L_k/nk :    4.00    3.40    3.19    2.00    1.25
+     L_k/E  :    0.40    0.68    0.96    1.00    1.00
+random cap-4 control (same n, 3 samples): hmean=2.37 hmax mean_P=8.05 max_P=10
+== q13_cap5.txt: line spectrum {1: 71, 2: 54, 3: 24, 4: 15, 5: 19}
+stored blocker : p=13 n=29 E=352 (E/C(n,2)=0.87) hmean=4.36 hmax: mean_P=12.03 max_P=16; centres whose richest map preserves S: 0/29
+     k      :       1       2       3       5       8
+     U_k/nk :    6.02    5.66    4.05    2.43    1.52
+     L_k/nk :    2.76    3.26    3.17    2.43    1.52
+     L_k/E  :    0.23    0.54    0.78    1.00    1.00
+random cap-5 control (same n, 3 samples): hmean=3.76 hmax mean_P=10.94 max_P=14
+== q17_cap5.txt: line spectrum {1: 92, 2: 84, 3: 44, 4: 35, 5: 52}
+stored blocker : p=17 n=44 E=862 (E/C(n,2)=0.91) hmean=5.65 hmax: mean_P=14.91 max_P=18; centres whose richest map preserves S: 0/44
+     k      :       1       2       3       5       8
+     U_k/nk :    7.45    7.25    6.51    3.92    2.45
+     L_k/nk :    3.05    3.49    3.74    3.51    2.45
+     L_k/E  :    0.16    0.36    0.57    0.90    1.00
+random cap-5 control (same n, 3 samples): hmean=5.21 hmax mean_P=14.33 max_P=20
+== q19_cap5.txt: line spectrum {1: 123, 2: 77, 3: 66, 4: 50, 5: 65}
+stored blocker : p=19 n=50 E=1148 (E/C(n,2)=0.94) hmean=5.79 hmax: mean_P=15.92 max_P=20; centres whose richest map preserves S: 0/50
+     k      :       1       2       3       5       8
+     U_k/nk :    7.96    7.65    7.35    4.59    2.87
+     L_k/nk :    3.18    3.62    3.81    3.77    2.87
+     L_k/E  :    0.14    0.32    0.50    0.82    1.00
+random cap-5 control (same n, 3 samples): hmean=5.38 hmax mean_P=15.15 max_P=18

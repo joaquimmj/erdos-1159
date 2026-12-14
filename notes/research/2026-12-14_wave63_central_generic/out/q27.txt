@@ -1,0 +1,2 @@
+q=27 set#0 s=54 t=[470, 27, 52, 208] z=249 kappa_z<=55 (lb 27, TIMELIMIT) 2q-kappa=-1 |Z_L|=10
+q=27 set#0 s=54 t=[470, 27, 52, 208] z=685 kappa_z<=53 (lb 27, TIMELIMIT) 2q-kappa=1 |Z_L|=8

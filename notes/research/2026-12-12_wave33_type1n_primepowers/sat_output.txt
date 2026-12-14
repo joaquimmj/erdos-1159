@@ -1,0 +1,28 @@
+# sat_shape.py runs (CaDiCaL 1.9.5 via pysat; outer 'timeout 300/400' wall clock; 'Terminated' = killed by the outer timeout, no verdict)
+## subsetB
+subsetB q=2^3 C=4: UNSAT (instant)
+subsetB q=2^3 C=5: UNSAT (instant)
+subsetB q=2^4 C=5: UNSAT (instant)
+subsetB q=2^5 C=5: UNSAT (instant)
+subsetB q=2^4 C=4: UNSAT (instant)
+## twograph (order: p=7 C=4; p=11 C=4 [Terminated]; p=11 C=5; p=13 C=5; p=17 C=5 [Terminated]; p=13 C=6)
+twograph p=7 C=4: SAT size=12 (0.0s)
+  S = [0, 10, 12, 15, 22, 28, 36, 42, 49, 52, 54, 55]
+Terminated
+twograph p=11 C=5: SAT size=24 (0.0s)
+  S = [0, 6, 12, 21, 23, 25, 34, 48, 50, 61, 64, 67, 79, 88, 93, 101, 102, 115, 116, 121, 123, 124, 125, 127]
+twograph p=13 C=5: SAT size=29 (8.4s)
+  S = [0, 8, 23, 25, 34, 42, 48, 57, 63, 69, 80, 89, 91, 94, 110, 115, 118, 119, 132, 141, 150, 154, 156, 160, 170, 171, 173, 174, 178]
+Terminated
+twograph p=13 C=6: SAT size=32 (0.1s)
+  S = [0, 1, 13, 14, 26, 27, 39, 40, 52, 53, 65, 66, 80, 81, 93, 94, 110, 111, 120, 128, 134, 135, 152, 153, 164, 168, 170, 172, 173, 175, 176, 178]
+
+[exited with code 0]
+## independent re-check (verify_prime_sets.py)
+{'size': 12, 'min': 1, 'max': 4, 'hist': {1: 36, 2: 12, 4: 9}} vertical affine counts range: 1 2
+{'size': 24, 'min': 1, 'max': 5, 'hist': {1: 52, 2: 42, 3: 16, 4: 11, 5: 12}} vertical affine counts range: 1 2
+{'size': 29, 'min': 1, 'max': 5, 'hist': {1: 71, 2: 53, 3: 27, 4: 12, 5: 20}} vertical affine counts range: 1 2
+{'size': 32, 'min': 1, 'max': 6, 'hist': {1: 48, 2: 71, 3: 25, 4: 20, 5: 11, 6: 8}} vertical affine counts range: 2 2
+## char2 (q=32)
+char2_dirs.py 5: |D_f| distribution over (a,b)!=0 for a x^4 + b x^2: {21: 961, 31: 62}; pairs passing |D_f cap D_g|<=5: 0
+char2_random.py 5 200000 1: (|D|,maxweight): (17,3) 3640, (17,4) 199, (19,2) 12832, (21,2) 44031, (21,3) 22158, (23,2) 72829, (25,2) 36909, (25,3) 1823, (27,2) 5554, (31,1) 25; min |D| with weights<=2: 19

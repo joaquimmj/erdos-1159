@@ -1,0 +1,27 @@
+{
+ "ti:\"directions determined by a Cartesian product\"": [
+  {
+   "id": "2001.06994v2",
+   "title": "On the directions determined by a Cartesian product in an affine Galois plane",
+   "authors": [
+    "Daniel Di Benedetto",
+    "Jozsef Solymosi",
+    "Ethan P. White"
+   ],
+   "published": "2020-01-20"
+  }
+ ],
+ "ti:\"number of directions determined by less than q points\"": [
+  {
+   "id": "1407.5638v1",
+   "title": "The number of directions determined by less than $q$ points",
+   "authors": [
+    "Szabolcs L. Fancsali",
+    "Péter Sziklai",
+    "Marcella Takáts"
+   ],
+   "published": "2014-07-21"
+  }
+ ],
+ "abs:\"Redei\" AND abs:\"prime\" AND abs:directions AND cat:math.CO": []
+}

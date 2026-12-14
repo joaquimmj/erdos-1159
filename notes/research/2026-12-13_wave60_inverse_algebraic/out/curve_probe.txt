@@ -1,0 +1,20 @@
+== p97_K7 (sweep)
+|S| 237 D0 17 zeros of the curve 495  kernel dim 3
+lines contained: 2 [((0, 0, 1), 5), ((0, 1, 0), 5)]
+points of S on contained lines: 9
+D0(S minus those points) = 15 for 228 points
+points of S with a zero coordinate: 12
+degree 15 form support (a,b,c):coef -> [((0, 0, 15), 48), ((0, 3, 12), 67), ((0, 6, 9), 29), ((0, 9, 6), 29), ((0, 12, 3), 67), ((0, 15, 0), 48), ((3, 0, 12), 20), ((3, 3, 9), 6), ((3, 6, 6), 30), ((3, 9, 3), 6), ((3, 12, 0), 20), ((6, 0, 9), 69), ((6, 3, 6), 82), ((6, 6, 3), 82), ((6, 9, 0), 69), ((9, 0, 6), 96), ((9, 3, 3), 85), ((9, 6, 0), 96), ((12, 0, 3), 10), ((12, 3, 0), 10), ((15, 0, 0), 1)]
+== p53_K6_mm_4
+|S| 211 D0 17 zeros of the curve 263  kernel dim 6
+lines contained: 1 [((0, 1, 0), 2)]
+points of S on contained lines: 2
+D0(S minus those points) = 16 for 209 points
+points of S with a zero coordinate: 3
+degree 16 form support (a,b,c):coef -> [((0, 0, 16), 4), ((4, 12, 0), 1)]
+== p103_C8_f1_r0 (asymmetric)
+|S| 392 D0 27 zeros of the curve 506  kernel dim 14
+lines contained: 0 []
+points of S on contained lines: 0
+points of S with a zero coordinate: 14
+degree 27 form support (a,b,c):coef -> [((0, 0, 27), 71), ((0, 1, 26), 78), ((0, 2, 25), 37), ((0, 3, 24), 67), ((0, 4, 23), 32), ((0, 5, 22), 22), ((0, 6, 21), 96), ((0, 8, 19), 68), ((0, 9, 18), 78)

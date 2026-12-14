@@ -1,0 +1,5 @@
+M=219 K=7 nodes=15083 sols=0
+
+real	0m5.571s
+user	0m5.509s
+sys	0m0.000s

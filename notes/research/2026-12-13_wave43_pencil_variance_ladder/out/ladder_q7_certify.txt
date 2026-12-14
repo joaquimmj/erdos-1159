@@ -1,0 +1,9 @@
+# q=7 window=(10, 23)
+1 (0, 0, 6, 2) s=19 Vsum=3/2 UNSAT solve=26.6s drat=VERIFIED check=29.0s sha=5d9caa20a9f8877d
+1 (0, 2, 6, 0) s=15 Vsum=3/2 UNSAT solve=2.2s drat=VERIFIED check=2.0s sha=928e8f937655dd1e
+0 (0, 3, 5, 0) s=21 Vsum=15/8 UNSAT solve=64.4s drat=VERIFIED check=78.4s sha=ce14f3e050e49bfc
+0 (0, 5, 3, 0) s=19 Vsum=15/8 UNSAT solve=23.8s drat=VERIFIED check=27.4s sha=678f4ddee18a5bc3
+0 (3, 5, 0, 0) s=13 Vsum=15/8 UNSAT solve=1.9s drat=VERIFIED check=1.5s sha=311a9c1bb80b1e9a
+1 (0, 0, 3, 5) s=22 Vsum=15/8 UNSAT solve=42.0s drat=VERIFIED check=44.9s sha=1a31a21200031a63
+1 (0, 0, 5, 3) s=20 Vsum=15/8 UNSAT solve=29.4s drat=VERIFIED check=32.5s sha=6a598caf578b1681
+1 (0, 3, 5, 0) s=14 Vsum=15/8 UNSAT solve=1.5s drat=VERIFIED check=1.4s sha=1cb43c78ae3577cc

@@ -1,0 +1,18 @@
+shape=A q=  5 C=4  SAT          0.0s  witness=[0, 1, 5, 9, 12, 13, 15, 19, 20, 21, 25]
+shape=B q=  5 C=4  UNSAT        0.0s
+shape=A q=  7 C=4  UNSAT        3.2s
+shape=B q=  7 C=4  UNSAT        0.5s
+shape=A q=9 C=4 KILLED(timeout 75s)
+shape=B q=  9 C=4  SAT          0.7s  witness=[0, 14, 17, 21, 26, 27, 30, 42, 43, 47, 48, 55, 62, 66, 67, 72, 80, 81]
+shape=A q=11 C=4 KILLED(timeout 75s)
+shape=B q=11 C=4 KILLED(timeout 75s)
+shape=A q=13 C=4 KILLED(timeout 75s)
+shape=B q=13 C=4 KILLED(timeout 75s)
+shape=A q=17 C=4 KILLED(timeout 75s)
+shape=B q=17 C=4 KILLED(timeout 75s)
+shape=A q=27 C=4 KILLED(timeout 75s)
+shape=B q=27 C=4 KILLED(timeout 75s)
+shape=A q= 11 C=5  SAT          2.2s  witness=[0, 4, 11, 12, 24, 25, 34, 38, 50, 54, 55, 57, 72, 75, 79, 83, 91, 96, 102, 105, 116, 117, 121]
+shape=B q=11 C=5 KILLED(timeout 75s)
+shape=A q=13 C=5 KILLED(timeout 75s)
+shape=B q=13 C=5 KILLED(timeout 75s)

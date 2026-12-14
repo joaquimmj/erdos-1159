@@ -1,0 +1,6 @@
+PH(2,Z/p^2) p=3: 117 points; C=2: INFEASIBLE   t=0.3s
+PH(2,F_p[eps]) p=3: 117 points; C=2: INFEASIBLE   t=0.2s
+PH(2,Z/p^2) p=3: 117 points; C=3: UNKNOWN   t=150.0s
+PH(2,F_p[eps]) p=3: 117 points; C=3: UNKNOWN   t=150.0s
+PH(2,Z/p^2) p=3: 117 points; C=4: FEASIBLE |T|=20 (bound 0) |pi(T)|=13 fibre sizes [1, 2, 4] loads [1, 2, 3, 4]  t=150.0s
+PH(2,F_p[eps]) p=3: 117 points; C=4: FEASIBLE |T|=13 (bound 0) |pi(T)|=13 fibre sizes [1] loads [1, 4]  t=150.0s

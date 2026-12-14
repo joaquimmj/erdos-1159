@@ -1,0 +1,20 @@
+(b) exact centre, class C: smallest possible t2 and t3
+(b) q=4 s=11: exists set with t2 <= 0?  UNSAT  [0.0s]
+(b) q=4 s=11: exists set with t2 <= 1?  UNSAT  [0.2s]
+(b) q=4 s=11: exists set with t2 <= 2?  UNSAT  [0.5s]
+(b) q=4 s=11: exists set with t2 <= 3?  UNSAT  [1.1s]
+(b) q=4 s=11: exists set with t2 <= 4?  SAT  [0.0s]
+    => min t2 at q=4, s=11 is 4   (3q/4 = 3.0, q/2 = 2.0)
+(b) q=4 s=11: exists set with t3 <= 0?  UNSAT  [0.0s]
+(b) q=4 s=11: exists set with t3 <= 1?  UNSAT  [0.2s]
+(b) q=4 s=11: exists set with t3 <= 2?  UNSAT  [0.5s]
+(b) q=4 s=11: exists set with t3 <= 3?  SAT  [0.0s]
+    => min t3 at q=4, s=11 is 3   (3q/4 = 3.0, q/2 = 2.0)
+(b) q=5 s=12: exists set with t2 <= 0?  SAT  [0.0s]
+    => min t2 at q=5, s=12 is 0   (3q/4 = 3.75, q/2 = 2.5)
+(b) q=5 s=12: exists set with t3 <= 0?  UNSAT  [1.5s]
+(b) q=5 s=12: exists set with t3 <= 1?  UNSAT  [17.3s]
+(b) q=5 s=12: exists set with t3 <= 2?  UNKNOWN  [59.5s]
+(b) q=5 s=12: exists set with t3 <= 3?  UNKNOWN  [73.2s]
+(b) q=5 s=12: exists set with t3 <= 4?  SAT  [0.0s]
+    => min t3 at q=5, s=12 is in [2, 4] (UNKNOWN at [2, 3])   (3q/4 = 3.75, q/2 = 2.5)

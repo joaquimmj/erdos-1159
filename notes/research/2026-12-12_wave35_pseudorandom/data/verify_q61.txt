@@ -1,0 +1,1 @@
+q=61 brute (min,max) for search witness: (1, 8)

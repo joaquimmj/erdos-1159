@@ -1,0 +1,35 @@
+C  pattern                      margin eta (None = some law survives even at eta=0)
+ 4 M3< M4<                      None
+ 4 M3< M4>                      0.2
+ 4 M3<                          None
+ 4 M3> M4<                      None
+ 4 M3> M4>                      0.2
+ 4 M3>                          None
+ 4 M4<                          None
+ 4 M4>                          0.2
+ 5 M3< M4<                      None
+ 5 M3< M4>                      0.05
+ 5 M3<                          None
+ 5 M3> M4<                      None
+ 5 M3> M4>                      None
+ 5 M3>                          None
+ 5 M4<                          None
+ 5 M4>                          None
+ 6 M3< M4<                      None
+ 6 M3< M4>                      0.02
+ 6 M3<                          None
+ 6 M3> M4<                      None
+ 6 M3> M4>                      None
+ 6 M3>                          None
+ 6 M4<                          None
+ 6 M4>                          None
+ 7 M3< M4<                      None
+ 7 M3< M4>                      0.005
+ 7 M3<                          None
+ 7 M3> M4<                      None
+ 7 M3> M4>                      None
+ 7 M3>                          None
+ 7 M4<                          None
+ 7 M4>                          None
+ 8 M3< M4> M5< M6>              0.01
+# (run stopped by hand after C = 8: the C = 4..7 block is complete; C = 8 first line only)

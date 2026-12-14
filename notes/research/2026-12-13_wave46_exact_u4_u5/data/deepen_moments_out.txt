@@ -1,0 +1,20 @@
+q=27 d=3 variant=A  maxN=1  S2/q=1.000000 S3/q=1.000000  bound q^2*||g||_U3^8 <= 2.925926
+q=27 d=3 variant=B  maxN=1  S2/q=0.925926 S3/q=0.925926  bound q^2*||g||_U3^8 <= 2.710562
+q=27 d=4 variant=A  reps=10  max_generic N_v=27 (k=g^1)  max S3/q=729.0000  T3*q^2=676.000000  T2*q=27.000000  bound q^2*||g||_U4^16 <= 730.000000
+q=27 d=4 variant=B  reps=10  max_generic N_v=23 (k=g^1)  max S3/q=512.0000  T3*q^2=422.245389  T2*q=19.977849  bound q^2*||g||_U4^16 <= 462.201087
+q=243 d=3 variant=A  maxN=3  S2/q=1.823045 S3/q=3.962963  bound q^2*||g||_U3^8 <= 6.762197
+q=243 d=3 variant=B  maxN=3  S2/q=1.814815 S3/q=3.954733  bound q^2*||g||_U3^8 <= 6.737591
+q=243 d=4 variant=A  reps=50  max_generic N_v=8 (k=g^20)  max S3/q=35.6667  T3*q^2=10.707064  T2*q=4.979340  bound q^2*||g||_U4^16 <= 20.665743
+q=243 d=4 variant=B  reps=50  max_generic N_v=8 (k=g^20)  max S3/q=35.5556  T3*q^2=10.447101  T2*q=4.881588  bound q^2*||g||_U4^16 <= 20.210276
+q=2187 d=3 variant=A  maxN=3  S2/q=1.588935 S3/q=2.882030  bound q^2*||g||_U3^8 <= 5.468920
+q=2187 d=3 variant=B  maxN=3  S2/q=1.588020 S3/q=2.881116  bound q^2*||g||_U3^8 <= 5.466178
+q=2187 d=4 variant=A  reps=314  max_generic N_v=12 (k=g^4)  max S3/q=65.0000  T3*q^2=11.153652  T2*q=5.009650  bound q^2*||g||_U4^16 <= 21.172951
+q=2187 d=4 variant=B  reps=314  max_generic N_v=12 (k=g^4)  max S3/q=64.9877  T3*q^2=11.118532  T2*q=4.998407  bound q^2*||g||_U4^16 <= 21.115346
+q=19683 d=3 variant=A  maxN=3  S2/q=1.614540 S3/q=3.035665  bound q^2*||g||_U3^8 <= 5.649970
+q=19683 d=3 variant=B  maxN=3  S2/q=1.614439 S3/q=3.035564  bound q^2*||g||_U3^8 <= 5.649665
+q=19683 d=4 variant=A  reps=2194  max_generic N_v=27 (k=g^757)  max S3/q=102.4979  T3*q^2=11.027341  T2*q=5.001618  bound q^2*||g||_U4^16 <= 21.030577
+q=19683 d=4 variant=B  reps=2194  max_generic N_v=23 (k=g^757)  max S3/q=98.1509  T3*q^2=11.021535  T2*q=5.000300  bound q^2*||g||_U4^16 <= 21.022134
+q=177147 d=3 variant=A  maxN=3  S2/q=1.625921 S3/q=3.065539  bound q^2*||g||_U3^8 <= 5.691433
+q=177147 d=3 variant=B  maxN=3  S2/q=1.625910 S3/q=3.065527  bound q^2*||g||_U3^8 <= 5.691399
+q=177147 d=4 variant=A  reps=16106  max_generic N_v=18 (k=g^463)  max S3/q=55.6356  T3*q^2=10.999532  T2*q=4.999865  bound q^2*||g||_U4^16 <= 20.999263
+q=177147 d=4 variant=B  reps=16106  max_generic N_v=18 (k=g^463)  max S3/q=55.6354  T3*q^2=10.999110  T2*q=4.999731  bound q^2*||g||_U4^16 <= 20.998572

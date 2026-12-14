@@ -1,0 +1,2 @@
+q=27 map=frob k=2: orbit vars 249, slope vars 11, distinct line constraints 249, clauses 58639
+exit 124

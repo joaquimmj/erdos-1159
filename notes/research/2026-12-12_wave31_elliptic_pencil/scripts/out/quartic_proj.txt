@@ -1,0 +1,12 @@
+{'curve': 0, '|E(F_p)|': 39, 'planes': 993, 'miss frac': np.float64(0.2931), 'max load': 4, 'union miss frac': np.float64(0.2931), '0.375^(j+1)': 0.375, 'union max load': 4}
+{'curve': 1, '|E(F_p)|': 28, 'planes': 993, 'miss frac': np.float64(0.4139), 'max load': 4, 'union miss frac': np.float64(0.1208), '0.375^(j+1)': 0.1406, 'union max load': 8}
+{'curve': 2, '|E(F_p)|': 39, 'planes': 993, 'miss frac': np.float64(0.2981), 'max load': 4, 'union miss frac': np.float64(0.0473), '0.375^(j+1)': 0.0527, 'union max load': 10}
+{'curve': 3, '|E(F_p)|': 31, 'planes': 993, 'miss frac': np.float64(0.3797), 'max load': 4, 'union miss frac': np.float64(0.0181), '0.375^(j+1)': 0.0198, 'union max load': 14}
+{'curve': 4, '|E(F_p)|': 36, 'planes': 993, 'miss frac': np.float64(0.3202), 'max load': 4, 'union miss frac': np.float64(0.005), '0.375^(j+1)': 0.0074, 'union max load': 14}
+{'curve': 5, '|E(F_p)|': 24, 'planes': 993, 'miss frac': np.float64(0.4491), 'max load': 4, 'union miss frac': np.float64(0.002), '0.375^(j+1)': 0.0028, 'union max load': 15}
+{'curve': 0, '|E(F_p)|': 48, 'planes': 2257, 'miss frac': np.float64(0.3633), 'max load': 4, 'union miss frac': np.float64(0.3633), '0.375^(j+1)': 0.375, 'union max load': 4}
+{'curve': 1, '|E(F_p)|': 46, 'planes': 2257, 'miss frac': np.float64(0.3793), 'max load': 4, 'union miss frac': np.float64(0.1382), '0.375^(j+1)': 0.1406, 'union max load': 8}
+{'curve': 2, '|E(F_p)|': 61, 'planes': 2257, 'miss frac': np.float64(0.2614), 'max load': 4, 'union miss frac': np.float64(0.0381), '0.375^(j+1)': 0.0527, 'union max load': 10}
+{'curve': 3, '|E(F_p)|': 48, 'planes': 2257, 'miss frac': np.float64(0.3766), 'max load': 4, 'union miss frac': np.float64(0.0133), '0.375^(j+1)': 0.0198, 'union max load': 13}
+{'curve': 4, '|E(F_p)|': 47, 'planes': 2257, 'miss frac': np.float64(0.3602), 'max load': 4, 'union miss frac': np.float64(0.0058), '0.375^(j+1)': 0.0074, 'union max load': 14}
+{'curve': 5, '|E(F_p)|': 47, 'planes': 2257, 'miss frac': np.float64(0.3739), 'max load': 4, 'union miss frac': np.float64(0.0031), '0.375^(j+1)': 0.0028, 'union max load': 15}

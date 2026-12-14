@@ -1,0 +1,11 @@
+q=  7 witness        |S|=  16 loads 1..4 flags=456 const=0 margin min=0 median=3 max=4 violations=0
+q= 11 witness        |S|=  21 loads 1..4 flags=1596 const=0 margin min=1 median=3 max=6 violations=0
+q= 13 witness        |S|=  29 loads 1..5 flags=2562 const=0 margin min=1 median=6 max=9 violations=0
+q= 17 witness        |S|=  44 loads 1..5 flags=5526 const=0 margin min=6 median=10 max=12 violations=0
+q= 19 witness        |S|=  50 loads 1..5 flags=7620 const=0 margin min=7 median=11 max=13 violations=0
+q=  9 baer           |S|=  13 loads 1..4 flags=910 const=78 margin min=-4 median=0 max=3 violations=52
+q=  9 hermitian      |S|=  28 loads 1..4 flags=910 const=28 margin min=-4 median=0 max=3 violations=252
+q= 27 two_graph      |S|=  54 loads 1..4 flags=21196 const=0 margin min=0 median=9 max=11 violations=0
+q=  9 random         |S|=  30 loads 1..8 flags=910 const=0 margin min=-2 median=4 max=6 violations=2
+q= 27 random         |S|= 110 loads 1..11 flags=21196 const=0 margin min=10 median=19 max=22 violations=0
+q= 13 random         |S|=  40 loads 1..9 flags=2562 const=0 margin min=4 median=7 max=10 violations=0

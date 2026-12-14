@@ -1,0 +1,14 @@
+q=9    char=3 |Gamma(F_q)|=18  skew lines=16     skew/q^2=0.1975  (prediction 1/9=0.1111 for char>3)  max load=5
+q=27   char=3 |Gamma(F_q)|=54  skew lines=0      skew/q^2=0.0000  (prediction 1/9=0.1111 for char>3)  max load=4
+q=25   char=5 |Gamma(F_q)|=50  skew lines=64     skew/q^2=0.1024  (prediction 1/9=0.1111 for char>3)  max load=6
+q=49   char=7 |Gamma(F_q)|=98  skew lines=128    skew/q^2=0.0533  (prediction 1/9=0.1111 for char>3)  max load=6
+q=29   char=29 |Gamma(F_q)|=58  skew lines=56     skew/q^2=0.0666  (prediction 1/9=0.1111 for char>3)  max load=5
+q=31   char=31 |Gamma(F_q)|=62  skew lines=140    skew/q^2=0.1457  (prediction 1/9=0.1111 for char>3)  max load=6
+q=37   char=37 |Gamma(F_q)|=74  skew lines=168    skew/q^2=0.1227  (prediction 1/9=0.1111 for char>3)  max load=6
+q=41   char=41 |Gamma(F_q)|=82  skew lines=240    skew/q^2=0.1428  (prediction 1/9=0.1111 for char>3)  max load=5
+q=43   char=43 |Gamma(F_q)|=86  skew lines=112    skew/q^2=0.0606  (prediction 1/9=0.1111 for char>3)  max load=6
+q=47   char=47 |Gamma(F_q)|=94  skew lines=184    skew/q^2=0.0833  (prediction 1/9=0.1111 for char>3)  max load=6
+q=53   char=53 |Gamma(F_q)|=106  skew lines=208    skew/q^2=0.0740  (prediction 1/9=0.1111 for char>3)  max load=6
+q=59   char=59 |Gamma(F_q)|=118  skew lines=232    skew/q^2=0.0666  (prediction 1/9=0.1111 for char>3)  max load=6
+q=61   char=61 |Gamma(F_q)|=122  skew lines=520    skew/q^2=0.1397  (prediction 1/9=0.1111 for char>3)  max load=6
+q=101  char=101 |Gamma(F_q)|=202  skew lines=1200   skew/q^2=0.1176  (prediction 1/9=0.1111 for char>3)  max load=6

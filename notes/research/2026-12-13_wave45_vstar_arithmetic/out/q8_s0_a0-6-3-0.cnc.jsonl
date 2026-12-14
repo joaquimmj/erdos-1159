@@ -1,0 +1,3 @@
+{"cube": 0, "cnf_sha": "ab9788cbe5117cf2f2dd808c1925fd57842da11fb18ebcb8bcbc49a8efe21480", "solve": 170.02, "v": "UNKNOWN"}
+{"cube": 1, "cnf_sha": "2c4a6ea248696901f513372666845ab7483809252917fee31090ced182f1403e", "solve": 170.02, "v": "UNKNOWN"}
+{"summary": "q8_s0_a0-6-3-0", "verdict": "OPEN", "cubes": 2, "unsat_verified": 0, "unknown": 2, "wall": 340.5, "agg_sha": null}

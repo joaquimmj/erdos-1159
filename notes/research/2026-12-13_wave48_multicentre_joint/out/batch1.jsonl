@@ -1,0 +1,4 @@
+{"q": 9, "centres": [81], "d": 3, "k": 1, "exact_lines": 10, "far_lines": 81, "status": "UNKNOWN", "sec": 60.0, "solver": "cpsat", "conf": "k1", "units": [0, 1, 9]}
+{"q": 7, "centres": [49, 0, 56], "d": 2, "k": 3, "exact_lines": 21, "far_lines": 36, "status": "UNKNOWN", "sec": 150.0, "solver": "cpsat", "conf": "arc", "units": [8]}
+{"q": 8, "centres": [64], "d": 3, "k": 1, "exact_lines": 9, "far_lines": 64, "status": "UNKNOWN", "sec": 90.0, "solver": "cpsat", "conf": "k1", "units": [0, 1, 8]}
+{"q": 11, "centres": [121], "d": 3, "k": 1, "exact_lines": 12, "far_lines": 121, "status": "UNKNOWN", "sec": 90.0, "solver": "cpsat", "conf": "k1", "units": [0, 1, 11]}

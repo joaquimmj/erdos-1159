@@ -1,0 +1,47 @@
+# q=83 C=6 nspecs=46 budgets ls=4.0x1 dfs=2.0 cp=3.0
+RESULT q=83 C=6 spec=gl2t:2:-1 nP=3529 nR=3529 SKIP
+RESULT q=83 C=6 spec=gl2t:2:0 nP=1807 nR=1807 SKIP
+RESULT q=83 C=6 spec=gl2t:2:41 nP=1765 nR=1765 SKIP
+RESULT q=83 C=6 spec=gl2t:3:-1 nP=2325 nR=2325 SKIP
+RESULT q=83 C=6 spec=gl2t:3:0 nP=1205 nR=1205 SKIP
+RESULT q=83 C=6 spec=gl2t:4:-1 nP=1765 nR=1765 DUP_OF gl2t:2:41
+RESULT q=83 C=6 spec=gl2t:4:0 nP=925 nR=925 UNKNOWN by=cpsat t=11.5
+RESULT q=83 C=6 spec=gl2t:4:41 nP=883 nR=883 UNKNOWN by=cpsat t=11.5
+RESULT q=83 C=6 spec=gl2t:6:-1 nP=1177 nR=1177 UNKNOWN by=cpsat t=11.4
+RESULT q=83 C=6 spec=gl2t:6:0 nP=631 nR=631 UNKNOWN by=cpsat t=10.9
+RESULT q=83 C=6 spec=gl2t:6:41 nP=589 nR=589 UNKNOWN by=cpsat t=11.2
+RESULT q=83 C=6 spec=gl2t:8:-1 nP=883 nR=883 DUP_OF gl2t:4:41
+RESULT q=83 C=6 spec=gl2t:8:0 nP=463 nR=463 UNKNOWN by=cpsat t=11.5
+RESULT q=83 C=6 spec=gl2t:12:-1 nP=589 nR=589 UNKNOWN by=cpsat t=10.3
+RESULT q=83 C=6 spec=gl2t:12:0 nP=337 nR=337 UNKNOWN by=cpsat t=10.6
+RESULT q=83 C=6 spec=gl2t:12:41 nP=295 nR=295 TRIVIAL_UNSAT by=ls t=1.6
+RESULT q=83 C=6 spec=dg:41:1:2:- nP=173 nR=173 UNKNOWN by=cpsat t=10.4
+RESULT q=83 C=6 spec=dg:41:1:2:yz nP=129 nR=129 UNKNOWN by=cpsat t=10.7
+RESULT q=83 C=6 spec=dg:41:1:3:- nP=173 nR=173 UNKNOWN by=cpsat t=10.6
+RESULT q=83 C=6 spec=dg:41:1:4:- nP=173 nR=173 UNKNOWN by=cpsat t=10.6
+RESULT q=83 C=6 spec=dg:41:1:5:- nP=173 nR=173 DUP_OF dg:41:1:4:-
+RESULT q=83 C=6 spec=dg:41:1:6:- nP=173 nR=173 DUP_OF dg:41:1:3:-
+RESULT q=83 C=6 spec=dg:41:1:12:- nP=173 nR=173 DUP_OF dg:41:1:3:-
+RESULT q=83 C=6 spec=dg:41:1:13:- nP=173 nR=173 UNKNOWN by=cpsat t=10.4
+RESULT q=83 C=6 spec=dg:82:2:1:- nP=89 nR=89 EXHAUSTED by=dfs t=5.2
+RESULT q=83 C=6 spec=dg:82:2:1:xz nP=87 nR=87 EXHAUSTED by=dfs t=5.6
+RESULT q=83 C=6 spec=dg:82:2:1:xz:41 nP=45 nR=45 EXHAUSTED by=dfs t=5.6
+RESULT q=83 C=6 spec=dg:82:2:3:- nP=89 nR=89 EXHAUSTED by=dfs t=5.2
+RESULT q=83 C=6 spec=dg:82:2:21:- nP=89 nR=89 EXHAUSTED by=dfs t=5.3
+RESULT q=83 C=6 spec=dg:82:2:61:- nP=89 nR=89 EXHAUSTED by=dfs t=5.1
+RESULT q=83 C=6 spec=dg:82:2:55:- nP=89 nR=89 EXHAUSTED by=dfs t=5.0
+RESULT q=83 C=6 spec=dg:82:2:57:- nP=89 nR=89 DUP_OF dg:82:2:55:-
+RESULT q=83 C=6 spec=dg:82:2:53:- nP=89 nR=89 DUP_OF dg:82:2:21:-
+RESULT q=83 C=6 spec=dg:82:2:51:- nP=89 nR=89 DUP_OF dg:82:2:21:-
+RESULT q=83 C=6 spec=dg:82:2:49:- nP=89 nR=89 EXHAUSTED by=dfs t=5.4
+RESULT q=83 C=6 spec=dg:82:2:7:- nP=89 nR=89 EXHAUSTED by=dfs t=4.9
+RESULT q=83 C=6 spec=dg:82:2:9:- nP=89 nR=89 DUP_OF dg:82:2:21:-
+RESULT q=83 C=6 spec=dg:82:2:47:- nP=89 nR=89 DUP_OF dg:82:2:21:-
+RESULT q=83 C=6 spec=dg:82:2:5:- nP=89 nR=89 DUP_OF dg:82:2:49:-
+RESULT q=83 C=6 spec=dg:82:2:11:- nP=89 nR=89 DUP_OF dg:82:2:21:-
+RESULT q=83 C=6 spec=dg:82:2:45:- nP=89 nR=89 DUP_OF dg:82:2:21:-
+RESULT q=83 C=6 spec=dg:82:2:15:- nP=89 nR=89 DUP_OF dg:82:2:21:-
+RESULT q=83 C=6 spec=dg:82:2:17:- nP=89 nR=89 DUP_OF dg:82:2:7:-
+RESULT q=83 C=6 spec=dg:82:2:19:- nP=89 nR=89 DUP_OF dg:82:2:21:-
+RESULT q=83 C=6 spec=dg:82:2:13:- nP=89 nR=89 DUP_OF dg:82:2:61:-
+RESULT q=83 C=6 spec=dg:82:2:59:- nP=89 nR=89 DUP_OF dg:82:2:49:-

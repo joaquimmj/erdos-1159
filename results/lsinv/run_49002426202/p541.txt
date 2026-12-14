@@ -1,0 +1,12 @@
+# lsinv run 49002426202 job 150722107370: PARAMS chunk=27 p=541 Ks=7,8 budget=18000 cpus=4 verify_py_maxp=500
+# instances=120 skipped=4 RESULT lines=631
+# SKIP p=541 spec=tetra est_orbits=24435 > maxorb
+# SKIP p=541 spec=singer:3:1 est_orbits=32580 > maxorb
+# SKIP p=541 spec=singer:3:0 est_orbits=97741 > maxorb
+# SKIP p=541 spec=singer:7:0 est_orbits=41889 > maxorb
+# DONE p=541 K7=NOT_FOUND K8=NOT_FOUND elapsed=18001s
+K=7 NOT_FOUND exhausted(104): singer:293223:1 singer:293223:0 singer:97741:1 singer:41889:1 singer:97741:0 singer:41889:0 singer:13963:1 singer:13963:0 kr:107 kr:122 kr:134 kr:14 kr:143 kr:158 kr:179 kr:194 kr:23 kr:38 kr:59 kr:62 kr:98 kr:104 kr:123 kr:142 kr:147 kr:152 kr:159 kr:17 kr:178 kr:183 kr:188 kr:197 kr:202 kr:214 kr:219 kr:22 kr:224 kr:238 kr:267 kr:269 kr:29 kr:3 kr:32 kr:34 kr:39 kr:44 kr:53 kr:58 kr:68 kr:8 kr:87 kr:89 kr:94 kr:102 kr:103 kr:112 kr:124 kr:129 kr:146 kr:148 kr:155 kr:177 kr:184 kr:187 kr:206 kr:213 kr:215 kr:222 kr:223 kr:232 kr:237 kr:249 kr:26 kr:266 kr:268 kr:33 kr:35 kr:4 kr:42 kr:43 kr:52 kr:57 kr:67 kr:69 kr:7 kr:86 kr:88 kr:93 kr:95 kr:116 kr:125 kr:176 kr:185 kr:236 kr:245 kr:5 kr:56 kr:65 kr:115 kr:175 kr:186 kr:246 kr:6 kr:66
+K=7 NOT_FOUND unresolved_timeouts(16): kr:2 hesse torus:6 torus:5 toruscyc:6 torus:4 toruscyc:5 singer:21:1 icosa torus:3 toruscyc:4 hesse_sub toruscyc:3 octa singer:21:0 singer:7:1
+K=8 NOT_FOUND exhausted(45): singer:293223:1 singer:293223:0 singer:97741:1 singer:41889:1 singer:97741:0 singer:41889:0 singer:13963:1 singer:13963:0 kr:14 kr:38 kr:104 kr:123 kr:152 kr:17 kr:188 kr:202 kr:224 kr:267 kr:32 kr:44 kr:68 kr:8 kr:124 kr:148 kr:155 kr:184 kr:222 kr:232 kr:249 kr:266 kr:268 kr:33 kr:42 kr:57 kr:69 kr:88 kr:116 kr:125 kr:176 kr:236 kr:5 kr:65 kr:175 kr:246 kr:66
+K=8 NOT_FOUND unresolved_timeouts(75): kr:107 kr:122 kr:134 kr:143 kr:158 kr:179 kr:194 kr:2 kr:23 kr:59 kr:62 kr:98 kr:142 kr:147 kr:159 kr:178 kr:183 kr:197 kr:214 kr:219 kr:22 kr:238 kr:269 kr:29 kr:3 kr:34 kr:39 kr:53 kr:58 kr:87 kr:89 kr:94 kr:102 kr:103 kr:112 kr:129 kr:146 kr:177 kr:187 kr:206 kr:213 kr:215 kr:223 kr:237 kr:26 kr:35 kr:4 kr:43 kr:52 kr:67 kr:7 kr:86 kr:93 kr:95 kr:185 kr:245 kr:56 kr:115 kr:186 kr:6 hesse torus:6 torus:5 toruscyc:6 torus:4 toruscyc:5 singer:21:1 icosa torus:3 toruscyc:4 hesse_sub toruscyc:3 octa singer:21:0 singer:7:1
+# VERDICT p=541 NO_WITNESS (no witness file; a failed search is not evidence)

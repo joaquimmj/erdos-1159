@@ -1,0 +1,7 @@
+{"header": "q8_s0_a4-5-0-0_vnone", "raw_cubes": 15, "cubes": 5, "base_sha": "39a4e4e8585a04507d214138b9db0e0cd01eb4a4f5f603315cd60b8dc13df437"}
+{"cube": 0, "cnf_sha": "1a6960a18124537757bb00ee614212aad43c66ea058034e49cf218a5b970523b", "solve": 0.98, "v": "UNSAT", "lrat": "VERIFIED", "check": 0.28, "proof_sha": "d4297a9cb40b5a2c590dc00a086be8943ee2b1fb3a2c3615b93bbcaee31e4cbb", "proof_mb": 7.3}
+{"cube": 1, "cnf_sha": "e54684875b973b4f59f155726435ebde3149a7c6b2149d1490a61d3871e48ec8", "solve": 1.09, "v": "UNSAT", "lrat": "VERIFIED", "check": 0.19, "proof_sha": "91f3e1a6a0090e0b08be1cce3a4c1d224a0ac28c959f8824ea02b03b3d928fb0", "proof_mb": 9.2}
+{"cube": 2, "cnf_sha": "00746bc98e7c878890d6ecb71701649698f419e7d4eefdbc7c67131c155d66da", "solve": 0.67, "v": "UNSAT", "lrat": "VERIFIED", "check": 0.18, "proof_sha": "09f1871f24ee04d4e97d84d9c8e2bdee3954b651e7cef36c665bfab888d64e85", "proof_mb": 7.6}
+{"cube": 3, "cnf_sha": "b6bb88527f6ca14253939c533657640f9f73aa11a82b2cb0daa4d9f168c466d6", "solve": 0.87, "v": "UNSAT", "lrat": "VERIFIED", "check": 0.17, "proof_sha": "acd7efa618f269b896e4d3912d52cf64dd9e89ff2d1adc2b546e71df669c9e7c", "proof_mb": 8.8}
+{"cube": 4, "cnf_sha": "93b16a757dc0e563801307e09c043faaf0f861337042a73ba32cfc804de6824e", "solve": 0.76, "v": "UNSAT", "lrat": "VERIFIED", "check": 0.17, "proof_sha": "904d2ab8d33a1890564e1cf5392a2f76d08928138ca21531bbb09b254cd17907", "proof_mb": 8.2}
+{"summary": "q8_s0_a4-5-0-0_vnone", "part": null, "verdict": "UNSAT-LRAT(part)", "cubes_total": 5, "done": 5, "unsat_verified": 5, "unknown": 0, "wall": 5.4}

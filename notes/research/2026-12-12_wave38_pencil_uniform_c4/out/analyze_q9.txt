@@ -1,0 +1,15 @@
+q=9 |S|=21 (2q+3=21)  t={1: 39, 2: 9, 3: 19, 4: 24}
+off-pencil defect lines: 18 (2q=18)
+slopes with point at infinity in S: [2, 8]
+  slope  0               total-load profile {1: 5, 2: 1, 3: 1, 4: 2}  e=2  R=32  4q-2e=32
+  slope  1               total-load profile {1: 5, 2: 1, 3: 1, 4: 2}  e=2  R=32  4q-2e=32
+  slope  2 (inf pt in S) total-load profile {1: 2, 2: 1, 3: 1, 4: 5}  e=2  R=32  4q-2e=32
+  slope  3               total-load profile {1: 5, 2: 1, 3: 1, 4: 2}  e=2  R=32  4q-2e=32
+  slope  4               total-load profile {1: 5, 2: 1, 3: 1, 4: 2}  e=2  R=32  4q-2e=32
+  slope  5               total-load profile {1: 5, 2: 1, 3: 1, 4: 2}  e=2  R=32  4q-2e=32
+  slope  6               total-load profile {1: 5, 2: 1, 3: 1, 4: 2}  e=2  R=32  4q-2e=32
+  slope  7               total-load profile {1: 5, 2: 1, 3: 1, 4: 2}  e=2  R=32  4q-2e=32
+  slope  8 (inf pt in S) total-load profile {1: 2, 2: 1, 3: 1, 4: 5}  e=2  R=32  4q-2e=32
+identity R(m)=4q-2e(m) holds for all slopes: True  sum e = 18
+graph pieces: histogram of |D_f| (determined slopes) over 2^q splits: {8: 8, 9: 504}
+max number of undetermined non-vertical slopes over splits: 1 (Redei/LS needs >= (q-1)/2 to bite: 4.0 )

@@ -48,7 +48,7 @@ PRIOR_ART.md with today's date before use; sources are cited even when their nam
 
 ### 0.3 Rules that stay in force
 - Commits under "Joaquim Manji-Jung" <228074480+joaquimmj@users.noreply.github.com>; no Co-Authored-By, no mention
-  of Claude/AI in commits; work on `dev`, merge to `main` per validated step; short imperative English messages.
+  of tool attribution in commits; work on `dev`, merge to `main` per validated step; short imperative English messages.
 - No force-push or history rewrite without Joaquim's explicit yes (pending: /tmp paths in commit 3243c50).
 - Nothing sent outside (no issue/PR/comment on third-party repos, no arXiv, no email): drafts go in `drafts/`.
 - Public material: affiliation "Paris" only, no university, no personal email, no mention of AI use.

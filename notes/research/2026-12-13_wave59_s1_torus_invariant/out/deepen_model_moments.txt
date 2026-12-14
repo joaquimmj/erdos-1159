@@ -1,0 +1,504 @@
+q=2521 (s,t)=(1,2) e=1 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.1278 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9881  model=    9.0000  M_j/model=0.9987  mu^j=    8.9929
+   j=3  M_j=   23.8000  model=   24.0000  M_j/model=0.9917  mu^j=   26.9679
+   j=4  M_j=   52.9619  model=   54.0000  M_j/model=0.9808  mu^j=   80.8715  band [36.000, 54.000]  IN
+q=2521 (s,t)=(1,2) e=1 profile=frac:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.1246 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9913  model=    9.0000  M_j/model=0.9990  mu^j=    8.9929
+   j=3  M_j=   23.9810  model=   24.0000  M_j/model=0.9992  mu^j=   26.9679
+   j=4  M_j=   54.0000  model=   54.0000  M_j/model=1.0000  mu^j=   80.8715  band [36.000, 54.000]  IN
+q=2521 (s,t)=(1,2) e=1 profile=mixed:2:2 seed=2 |S0|=10080 mu=3.9984 curves=4 sum b^2/mu=1.000  P(load 0)=0.0635 e^-mu=0.0183
+   j=1  M_j=    3.9984  model=    4.0000  M_j/model=0.9996  mu^j=    3.9984
+   j=2  M_j=   15.9825  model=   16.0000  M_j/model=0.9989  mu^j=   15.9873
+   j=3  M_j=   59.6976  model=   60.0000  M_j/model=0.9950  mu^j=   63.9238
+   j=4  M_j=  201.2667  model=  204.0000  M_j/model=0.9866  mu^j=  255.5939  band [168.000, 204.000]  IN
+q=2521 (s,t)=(1,2) e=4 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.1278 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9881  model=    9.0000  M_j/model=0.9987  mu^j=    8.9929
+   j=3  M_j=   23.8000  model=   24.0000  M_j/model=0.9917  mu^j=   26.9679
+   j=4  M_j=   52.9619  model=   54.0000  M_j/model=0.9808  mu^j=   80.8715  band [36.000, 54.000]  IN
+q=2521 (s,t)=(1,2) e=4 profile=frac:12 seed=1 |S0|=7560 mu=2.9988 curves=12 sum b^2/mu=0.250  P(load 0)=0.0506 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9861  model=    9.0000  M_j/model=0.9985  mu^j=    8.9929
+   j=3  M_j=   26.6542  model=   26.8125  M_j/model=0.9941  mu^j=   26.9679
+   j=4  M_j=   77.1214  model=   78.8906  M_j/model=0.9776  mu^j=   80.8715  band [77.344, 83.531]  OUT
+q=2521 (s,t)=(1,2) e=4 profile=mixed:2:5 seed=2 |S0|=8190 mu=3.2487 curves=7 sum b^2/mu=0.712  P(load 0)=0.0758 e^-mu=0.0388
+   j=1  M_j=    3.2487  model=    3.2500  M_j/model=0.9996  mu^j=    3.2487
+   j=2  M_j=   10.5492  model=   10.5625  M_j/model=0.9987  mu^j=   10.5541
+   j=3  M_j=   32.0036  model=   32.2500  M_j/model=0.9924  mu^j=   34.2873
+   j=4  M_j=   88.8333  model=   90.6094  M_j/model=0.9804  mu^j=  111.3894  band [80.625, 91.312]  IN
+q=2521 (s,t)=(1,2) e=12 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.1278 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9881  model=    9.0000  M_j/model=0.9987  mu^j=    8.9929
+   j=3  M_j=   23.8000  model=   24.0000  M_j/model=0.9917  mu^j=   26.9679
+   j=4  M_j=   52.9619  model=   54.0000  M_j/model=0.9808  mu^j=   80.8715  band [36.000, 54.000]  IN
+q=2521 (s,t)=(1,2) e=12 profile=frac:36 seed=1 |S0|=7560 mu=2.9988 curves=36 sum b^2/mu=0.083  P(load 0)=0.0491 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9876  model=    9.0000  M_j/model=0.9986  mu^j=    8.9929
+   j=3  M_j=   26.9998  model=   26.9792  M_j/model=1.0008  mu^j=   26.9679
+   j=4  M_j=   81.7508  model=   80.7552  M_j/model=1.0123  mu^j=   80.8715  band [80.573, 82.760]  IN
+q=2521 (s,t)=(1,2) e=12 profile=mixed:2:13 seed=2 |S0|=7770 mu=3.0821 curves=15 sum b^2/mu=0.678  P(load 0)=0.0843 e^-mu=0.0459
+   j=1  M_j=    3.0821  model=    3.0833  M_j/model=0.9996  mu^j=    3.0821
+   j=2  M_j=    9.4948  model=    9.5069  M_j/model=0.9987  mu^j=    9.4994
+   j=3  M_j=   27.2526  model=   27.3056  M_j/model=0.9981  mu^j=   29.2782
+   j=4  M_j=   71.5619  model=   71.6244  M_j/model=0.9991  mu^j=   90.2386  band [64.519, 71.873]  IN
+q=2521 (s,t)=(1,2) e=36 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.1278 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9881  model=    9.0000  M_j/model=0.9987  mu^j=    8.9929
+   j=3  M_j=   23.8000  model=   24.0000  M_j/model=0.9917  mu^j=   26.9679
+   j=4  M_j=   52.9619  model=   54.0000  M_j/model=0.9808  mu^j=   80.8715  band [36.000, 54.000]  IN
+q=2521 (s,t)=(1,2) e=36 profile=frac:108 seed=1 |S0|=7560 mu=2.9988 curves=103 sum b^2/mu=0.030  P(load 0)=0.0493 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9865  model=    9.0000  M_j/model=0.9985  mu^j=    8.9929
+   j=3  M_j=   26.8980  model=   26.9970  M_j/model=0.9963  mu^j=   26.9679
+   j=4  M_j=   80.1444  model=   80.9648  M_j/model=0.9899  mu^j=   80.8715  band [80.940, 81.688]  OUT
+q=2521 (s,t)=(1,2) e=36 profile=mixed:2:37 seed=2 |S0|=7630 mu=3.0266 curves=39 sum b^2/mu=0.670  P(load 0)=0.0895 e^-mu=0.0485
+   j=1  M_j=    3.0266  model=    3.0278  M_j/model=0.9996  mu^j=    3.0266
+   j=2  M_j=    9.1562  model=    9.1674  M_j/model=0.9988  mu^j=    9.1602
+   j=3  M_j=   25.6715  model=   25.7562  M_j/model=0.9967  mu^j=   27.7239
+   j=4  M_j=   65.3074  model=   65.8102  M_j/model=0.9924  mu^j=   83.9086  band [59.465, 65.893]  IN
+q=2521 (s,t)=(1,3) e=1 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0361 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   26.9500  model=   27.0000  M_j/model=0.9981  mu^j=   26.9679
+   j=4  M_j=   77.6952  model=   78.0000  M_j/model=0.9961  mu^j=   80.8715
+   j=5  M_j=  205.7619  model=  210.0000  M_j/model=0.9798  mu^j=  242.5182
+   j=6  M_j=  474.5714  model=  510.0000  M_j/model=0.9305  mu^j=  727.2660  band [450.000, 510.000]  IN
+q=2521 (s,t)=(1,3) e=1 profile=frac:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0405 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9913  model=    9.0000  M_j/model=0.9990  mu^j=    8.9929
+   j=3  M_j=   26.7976  model=   27.0000  M_j/model=0.9925  mu^j=   26.9679
+   j=4  M_j=   76.4952  model=   78.0000  M_j/model=0.9807  mu^j=   80.8715
+   j=5  M_j=  203.0476  model=  210.0000  M_j/model=0.9669  mu^j=  242.5182
+   j=6  M_j=  488.0000  model=  510.0000  M_j/model=0.9569  mu^j=  727.2660  band [450.000, 510.000]  IN
+q=2521 (s,t)=(1,3) e=1 profile=mixed:2:2 seed=2 |S0|=10080 mu=3.9984 curves=4 sum b^2/mu=1.000  P(load 0)=0.0111 e^-mu=0.0183
+   j=1  M_j=    3.9984  model=    4.0000  M_j/model=0.9996  mu^j=    3.9984
+   j=2  M_j=   15.9794  model=   16.0000  M_j/model=0.9987  mu^j=   15.9873
+   j=3  M_j=   64.1143  model=   64.0000  M_j/model=1.0018  mu^j=   63.9238
+   j=4  M_j=  255.1429  model=  252.0000  M_j/model=1.0125  mu^j=  255.5939
+   j=5  M_j=  992.7619  model=  960.0000  M_j/model=1.0341  mu^j= 1021.9699
+   j=6  M_j= 3727.4286  model= 3480.0000  M_j/model=1.0711  mu^j= 4086.2573  band [3360.000, 3480.000]  OUT
+q=2521 (s,t)=(1,3) e=4 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0361 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   26.9500  model=   27.0000  M_j/model=0.9981  mu^j=   26.9679
+   j=4  M_j=   77.6952  model=   78.0000  M_j/model=0.9961  mu^j=   80.8715
+   j=5  M_j=  205.7619  model=  210.0000  M_j/model=0.9798  mu^j=  242.5182
+   j=6  M_j=  474.5714  model=  510.0000  M_j/model=0.9305  mu^j=  727.2660  band [450.000, 510.000]  IN
+q=2521 (s,t)=(1,3) e=4 profile=frac:12 seed=1 |S0|=7560 mu=2.9988 curves=12 sum b^2/mu=0.250  P(load 0)=0.0478 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9839  model=    9.0000  M_j/model=0.9982  mu^j=    8.9929
+   j=3  M_j=   27.0065  model=   27.0000  M_j/model=1.0002  mu^j=   26.9679
+   j=4  M_j=   81.5476  model=   80.9531  M_j/model=1.0073  mu^j=   80.8715
+   j=5  M_j=  246.1429  model=  242.3438  M_j/model=1.0157  mu^j=  242.5182
+   j=6  M_j=  727.5714  model=  723.4863  M_j/model=1.0056  mu^j=  727.2660  band [723.164, 724.453]  OUT
+q=2521 (s,t)=(1,3) e=4 profile=mixed:2:5 seed=2 |S0|=8190 mu=3.2487 curves=7 sum b^2/mu=0.712  P(load 0)=0.0293 e^-mu=0.0388
+   j=1  M_j=    3.2487  model=    3.2500  M_j/model=0.9996  mu^j=    3.2487
+   j=2  M_j=   10.5474  model=   10.5625  M_j/model=0.9986  mu^j=   10.5541
+   j=3  M_j=   34.3958  model=   34.3281  M_j/model=1.0020  mu^j=   34.2873
+   j=4  M_j=  110.5524  model=  109.5469  M_j/model=1.0092  mu^j=  111.3894
+   j=5  M_j=  343.7381  model=  337.7930  M_j/model=1.0176  mu^j=  361.8720
+   j=6  M_j= 1020.2857  model=  994.8193  M_j/model=1.0256  mu^j= 1175.6172  band [971.646, 994.966]  OUT
+q=2521 (s,t)=(1,3) e=12 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0361 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   26.9500  model=   27.0000  M_j/model=0.9981  mu^j=   26.9679
+   j=4  M_j=   77.6952  model=   78.0000  M_j/model=0.9961  mu^j=   80.8715
+   j=5  M_j=  205.7619  model=  210.0000  M_j/model=0.9798  mu^j=  242.5182
+   j=6  M_j=  474.5714  model=  510.0000  M_j/model=0.9305  mu^j=  727.2660  band [450.000, 510.000]  IN
+q=2521 (s,t)=(1,3) e=12 profile=frac:36 seed=1 |S0|=7560 mu=2.9988 curves=36 sum b^2/mu=0.083  P(load 0)=0.0505 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9856  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   26.9137  model=   27.0000  M_j/model=0.9968  mu^j=   26.9679
+   j=4  M_j=   80.9905  model=   80.9983  M_j/model=0.9999  mu^j=   80.8715
+   j=5  M_j=  247.0079  model=  242.9745  M_j/model=1.0166  mu^j=  242.5182
+   j=6  M_j=  769.0000  model=  728.7759  M_j/model=1.0552  mu^j=  727.2660  band [728.772, 728.822]  OUT
+q=2521 (s,t)=(1,3) e=12 profile=mixed:2:13 seed=2 |S0|=7770 mu=3.0821 curves=15 sum b^2/mu=0.678  P(load 0)=0.0358 e^-mu=0.0459
+   j=1  M_j=    3.0821  model=    3.0833  M_j/model=0.9996  mu^j=    3.0821
+   j=2  M_j=    9.4934  model=    9.5069  M_j/model=0.9986  mu^j=    9.4994
+   j=3  M_j=   29.3246  model=   29.3131  M_j/model=1.0004  mu^j=   29.2782
+   j=4  M_j=   88.8738  model=   88.3814  M_j/model=1.0056  mu^j=   90.2386
+   j=5  M_j=  258.3889  model=  255.8350  M_j/model=1.0100  mu^j=  278.1253
+   j=6  M_j=  701.4762  model=  701.9627  M_j/model=0.9993  mu^j=  857.2128  band [681.661, 701.968]  IN
+q=2521 (s,t)=(1,3) e=36 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0361 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   26.9500  model=   27.0000  M_j/model=0.9981  mu^j=   26.9679
+   j=4  M_j=   77.6952  model=   78.0000  M_j/model=0.9961  mu^j=   80.8715
+   j=5  M_j=  205.7619  model=  210.0000  M_j/model=0.9798  mu^j=  242.5182
+   j=6  M_j=  474.5714  model=  510.0000  M_j/model=0.9305  mu^j=  727.2660  band [450.000, 510.000]  IN
+q=2521 (s,t)=(1,3) e=36 profile=frac:108 seed=1 |S0|=7560 mu=2.9988 curves=103 sum b^2/mu=0.030  P(load 0)=0.0494 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9861  model=    9.0000  M_j/model=0.9985  mu^j=    8.9929
+   j=3  M_j=   26.9592  model=   27.0000  M_j/model=0.9985  mu^j=   26.9679
+   j=4  M_j=   81.0217  model=   80.9999  M_j/model=1.0003  mu^j=   80.8715
+   j=5  M_j=  243.9590  model=  242.9984  M_j/model=1.0040  mu^j=  242.5182
+   j=6  M_j=  736.7540  model=  728.9860  M_j/model=1.0107  mu^j=  727.2660  band [728.986, 728.988]  OUT
+q=2521 (s,t)=(1,3) e=36 profile=mixed:2:37 seed=2 |S0|=7630 mu=3.0266 curves=39 sum b^2/mu=0.670  P(load 0)=0.0381 e^-mu=0.0485
+   j=1  M_j=    3.0266  model=    3.0278  M_j/model=0.9996  mu^j=    3.0266
+   j=2  M_j=    9.1551  model=    9.1674  M_j/model=0.9987  mu^j=    9.1602
+   j=3  M_j=   27.8149  model=   27.7570  M_j/model=1.0021  mu^j=   27.7239
+   j=4  M_j=   83.1233  model=   82.0419  M_j/model=1.0132  mu^j=   83.9086
+   j=5  M_j=  240.7857  model=  232.1822  M_j/model=1.0371  mu^j=  253.9558
+   j=6  M_j=  672.6984  model=  620.7564  M_j/model=1.0837  mu^j=  768.6166  band [600.725, 620.757]  OUT
+q=2521 (s,t)=(2,3) e=1 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0373 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   27.0024  model=   27.0000  M_j/model=1.0001  mu^j=   26.9679
+   j=4  M_j=   78.9238  model=   78.0000  M_j/model=1.0118  mu^j=   80.8715
+   j=5  M_j=  217.6667  model=  210.0000  M_j/model=1.0365  mu^j=  242.5182
+   j=6  M_j=  544.0000  model=  510.0000  M_j/model=1.0667  mu^j=  727.2660  band [450.000, 510.000]  OUT
+q=2521 (s,t)=(2,3) e=1 profile=frac:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0345 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   27.0714  model=   27.0000  M_j/model=1.0026  mu^j=   26.9679
+   j=4  M_j=   79.4095  model=   78.0000  M_j/model=1.0181  mu^j=   80.8715
+   j=5  M_j=  222.3333  model=  210.0000  M_j/model=1.0587  mu^j=  242.5182
+   j=6  M_j=  582.5714  model=  510.0000  M_j/model=1.1423  mu^j=  727.2660  band [450.000, 510.000]  OUT
+q=2521 (s,t)=(2,3) e=1 profile=mixed:2:2 seed=2 |S0|=10080 mu=3.9984 curves=4 sum b^2/mu=1.000  P(load 0)=0.0095 e^-mu=0.0183
+   j=1  M_j=    3.9984  model=    4.0000  M_j/model=0.9996  mu^j=    3.9984
+   j=2  M_j=   15.9770  model=   16.0000  M_j/model=0.9986  mu^j=   15.9873
+   j=3  M_j=   64.2524  model=   64.0000  M_j/model=1.0039  mu^j=   63.9238
+   j=4  M_j=  256.2190  model=  252.0000  M_j/model=1.0167  mu^j=  255.5939
+   j=5  M_j=  988.9048  model=  960.0000  M_j/model=1.0301  mu^j= 1021.9699
+   j=6  M_j= 3578.5714  model= 3480.0000  M_j/model=1.0283  mu^j= 4086.2573  band [3360.000, 3480.000]  OUT
+q=2521 (s,t)=(2,3) e=4 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0373 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   27.0024  model=   27.0000  M_j/model=1.0001  mu^j=   26.9679
+   j=4  M_j=   78.9238  model=   78.0000  M_j/model=1.0118  mu^j=   80.8715
+   j=5  M_j=  217.6667  model=  210.0000  M_j/model=1.0365  mu^j=  242.5182
+   j=6  M_j=  544.0000  model=  510.0000  M_j/model=1.0667  mu^j=  727.2660  band [450.000, 510.000]  OUT
+q=2521 (s,t)=(2,3) e=4 profile=frac:12 seed=1 |S0|=7560 mu=2.9988 curves=12 sum b^2/mu=0.250  P(load 0)=0.0514 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9788  model=    9.0000  M_j/model=0.9976  mu^j=    8.9929
+   j=3  M_j=   26.7952  model=   27.0000  M_j/model=0.9924  mu^j=   26.9679
+   j=4  M_j=   79.6262  model=   80.9531  M_j/model=0.9836  mu^j=   80.8715
+   j=5  M_j=  234.0595  model=  242.3438  M_j/model=0.9658  mu^j=  242.5182
+   j=6  M_j=  673.5000  model=  723.4863  M_j/model=0.9309  mu^j=  727.2660  band [723.164, 724.453]  OUT
+q=2521 (s,t)=(2,3) e=4 profile=mixed:2:5 seed=2 |S0|=8190 mu=3.2487 curves=7 sum b^2/mu=0.712  P(load 0)=0.0293 e^-mu=0.0388
+   j=1  M_j=    3.2487  model=    3.2500  M_j/model=0.9996  mu^j=    3.2487
+   j=2  M_j=   10.5446  model=   10.5625  M_j/model=0.9983  mu^j=   10.5541
+   j=3  M_j=   34.5042  model=   34.3281  M_j/model=1.0051  mu^j=   34.2873
+   j=4  M_j=  112.1881  model=  109.5469  M_j/model=1.0241  mu^j=  111.3894
+   j=5  M_j=  354.8810  model=  337.7930  M_j/model=1.0506  mu^j=  361.8720
+   j=6  M_j= 1065.1429  model=  994.8193  M_j/model=1.0707  mu^j= 1175.6172  band [971.646, 994.966]  OUT
+q=2521 (s,t)=(2,3) e=12 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0373 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   27.0024  model=   27.0000  M_j/model=1.0001  mu^j=   26.9679
+   j=4  M_j=   78.9238  model=   78.0000  M_j/model=1.0118  mu^j=   80.8715
+   j=5  M_j=  217.6667  model=  210.0000  M_j/model=1.0365  mu^j=  242.5182
+   j=6  M_j=  544.0000  model=  510.0000  M_j/model=1.0667  mu^j=  727.2660  band [450.000, 510.000]  OUT
+q=2521 (s,t)=(2,3) e=12 profile=frac:36 seed=1 |S0|=7560 mu=2.9988 curves=34 sum b^2/mu=0.093  P(load 0)=0.0488 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9834  model=    9.0000  M_j/model=0.9982  mu^j=    8.9929
+   j=3  M_j=   26.8256  model=   27.0000  M_j/model=0.9935  mu^j=   26.9679
+   j=4  M_j=   79.3786  model=   80.9969  M_j/model=0.9800  mu^j=   80.8715
+   j=5  M_j=  230.6389  model=  242.9552  M_j/model=0.9493  mu^j=  242.5182
+   j=6  M_j=  647.3810  model=  728.6106  M_j/model=0.8885  mu^j=  727.2660  band [728.603, 728.666]  OUT
+q=2521 (s,t)=(2,3) e=12 profile=mixed:2:13 seed=2 |S0|=7770 mu=3.0821 curves=15 sum b^2/mu=0.678  P(load 0)=0.0361 e^-mu=0.0459
+   j=1  M_j=    3.0821  model=    3.0833  M_j/model=0.9996  mu^j=    3.0821
+   j=2  M_j=    9.4916  model=    9.5069  M_j/model=0.9984  mu^j=    9.4994
+   j=3  M_j=   29.3335  model=   29.3131  M_j/model=1.0007  mu^j=   29.2782
+   j=4  M_j=   89.3190  model=   88.3814  M_j/model=1.0106  mu^j=   90.2386
+   j=5  M_j=  264.8889  model=  255.8350  M_j/model=1.0354  mu^j=  278.1253
+   j=6  M_j=  765.4762  model=  701.9627  M_j/model=1.0905  mu^j=  857.2128  band [681.661, 701.968]  OUT
+q=2521 (s,t)=(2,3) e=36 profile=whole:3 seed=1 |S0|=7560 mu=2.9988 curves=3 sum b^2/mu=1.000  P(load 0)=0.0373 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9857  model=    9.0000  M_j/model=0.9984  mu^j=    8.9929
+   j=3  M_j=   27.0024  model=   27.0000  M_j/model=1.0001  mu^j=   26.9679
+   j=4  M_j=   78.9238  model=   78.0000  M_j/model=1.0118  mu^j=   80.8715
+   j=5  M_j=  217.6667  model=  210.0000  M_j/model=1.0365  mu^j=  242.5182
+   j=6  M_j=  544.0000  model=  510.0000  M_j/model=1.0667  mu^j=  727.2660  band [450.000, 510.000]  OUT
+q=2521 (s,t)=(2,3) e=36 profile=frac:108 seed=1 |S0|=7560 mu=2.9988 curves=100 sum b^2/mu=0.032  P(load 0)=0.0490 e^-mu=0.0498
+   j=1  M_j=    2.9988  model=    3.0000  M_j/model=0.9996  mu^j=    2.9988
+   j=2  M_j=    8.9836  model=    9.0000  M_j/model=0.9982  mu^j=    8.9929
+   j=3  M_j=   26.8757  model=   27.0000  M_j/model=0.9954  mu^j=   26.9679
+   j=4  M_j=   80.0563  model=   80.9998  M_j/model=0.9884  mu^j=   80.8715
+   j=5  M_j=  236.3082  model=  242.9976  M_j/model=0.9725  mu^j=  242.5182
+   j=6  M_j=  686.4841  model=  728.9789  M_j/model=0.9417  mu^j=  727.2660  band [728.979, 728.982]  OUT
+q=2521 (s,t)=(2,3) e=36 profile=mixed:2:37 seed=2 |S0|=7630 mu=3.0266 curves=39 sum b^2/mu=0.670  P(load 0)=0.0380 e^-mu=0.0485
+   j=1  M_j=    3.0266  model=    3.0278  M_j/model=0.9996  mu^j=    3.0266
+   j=2  M_j=    9.1531  model=    9.1674  M_j/model=0.9984  mu^j=    9.1602
+   j=3  M_j=   27.7802  model=   27.7570  M_j/model=1.0008  mu^j=   27.7239
+   j=4  M_j=   82.5590  model=   82.0419  M_j/model=1.0063  mu^j=   83.9086
+   j=5  M_j=  234.6270  model=  232.1822  M_j/model=1.0105  mu^j=  253.9558
+   j=6  M_j=  627.2619  model=  620.7564  M_j/model=1.0105  mu^j=  768.6166  band [600.725, 620.757]  OUT
+q=1009 (s,t)=(1,2) e=1 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.1280 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9782  model=    9.0000  M_j/model=0.9976  mu^j=    8.9822
+   j=3  M_j=   23.7262  model=   24.0000  M_j/model=0.9886  mu^j=   26.9197
+   j=4  M_j=   52.5952  model=   54.0000  M_j/model=0.9740  mu^j=   80.6790  band [36.000, 54.000]  IN
+q=1009 (s,t)=(1,2) e=1 profile=frac:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.1280 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9782  model=    9.0000  M_j/model=0.9976  mu^j=    8.9822
+   j=3  M_j=   23.7500  model=   24.0000  M_j/model=0.9896  mu^j=   26.9197
+   j=4  M_j=   52.7857  model=   54.0000  M_j/model=0.9775  mu^j=   80.6790  band [36.000, 54.000]  IN
+q=1009 (s,t)=(1,2) e=1 profile=mixed:2:2 seed=2 |S0|=4032 mu=3.9960 curves=4 sum b^2/mu=1.001  P(load 0)=0.0546 e^-mu=0.0184
+   j=1  M_j=    3.9960  model=    4.0000  M_j/model=0.9990  mu^j=    3.9960
+   j=2  M_j=   15.9444  model=   16.0000  M_j/model=0.9965  mu^j=   15.9683
+   j=3  M_j=   60.1310  model=   60.0000  M_j/model=1.0022  mu^j=   63.8097
+   j=4  M_j=  206.5000  model=  204.0000  M_j/model=1.0123  mu^j=  254.9856  band [168.000, 204.000]  OUT
+q=1009 (s,t)=(1,2) e=4 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.1280 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9782  model=    9.0000  M_j/model=0.9976  mu^j=    8.9822
+   j=3  M_j=   23.7262  model=   24.0000  M_j/model=0.9886  mu^j=   26.9197
+   j=4  M_j=   52.5952  model=   54.0000  M_j/model=0.9740  mu^j=   80.6790  band [36.000, 54.000]  IN
+q=1009 (s,t)=(1,2) e=4 profile=frac:12 seed=1 |S0|=3024 mu=2.9970 curves=12 sum b^2/mu=0.250  P(load 0)=0.0464 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9717  model=    9.0000  M_j/model=0.9969  mu^j=    8.9822
+   j=3  M_j=   26.8690  model=   26.8125  M_j/model=1.0021  mu^j=   26.9197
+   j=4  M_j=   81.0476  model=   78.8906  M_j/model=1.0273  mu^j=   80.6790  band [77.344, 83.531]  IN
+q=1009 (s,t)=(1,2) e=4 profile=mixed:2:5 seed=2 |S0|=3276 mu=3.2468 curves=7 sum b^2/mu=0.712  P(load 0)=0.0660 e^-mu=0.0389
+   j=1  M_j=    3.2468  model=    3.2500  M_j/model=0.9990  mu^j=    3.2468
+   j=2  M_j=   10.5248  model=   10.5625  M_j/model=0.9964  mu^j=   10.5416
+   j=3  M_j=   32.3452  model=   32.2500  M_j/model=1.0030  mu^j=   34.2261
+   j=4  M_j=   92.8274  model=   90.6094  M_j/model=1.0245  mu^j=  111.1243  band [80.625, 91.312]  OUT
+q=1009 (s,t)=(1,2) e=12 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.1280 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9782  model=    9.0000  M_j/model=0.9976  mu^j=    8.9822
+   j=3  M_j=   23.7262  model=   24.0000  M_j/model=0.9886  mu^j=   26.9197
+   j=4  M_j=   52.5952  model=   54.0000  M_j/model=0.9740  mu^j=   80.6790  band [36.000, 54.000]  IN
+q=1009 (s,t)=(1,2) e=12 profile=frac:36 seed=1 |S0|=3024 mu=2.9970 curves=35 sum b^2/mu=0.088  P(load 0)=0.0492 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9699  model=    9.0000  M_j/model=0.9967  mu^j=    8.9822
+   j=3  M_j=   26.7817  model=   26.9757  M_j/model=0.9928  mu^j=   26.9197
+   j=4  M_j=   79.6667  model=   80.7156  M_j/model=0.9870  mu^j=   80.6790  band [80.514, 82.698]  OUT
+q=1009 (s,t)=(1,2) e=12 profile=mixed:2:13 seed=2 |S0|=3108 mu=3.0803 curves=15 sum b^2/mu=0.679  P(load 0)=0.0852 e^-mu=0.0459
+   j=1  M_j=    3.0803  model=    3.0833  M_j/model=0.9990  mu^j=    3.0803
+   j=2  M_j=    9.4773  model=    9.5069  M_j/model=0.9969  mu^j=    9.4881
+   j=3  M_j=   27.1850  model=   27.3056  M_j/model=0.9956  mu^j=   29.2259
+   j=4  M_j=   71.6131  model=   71.6244  M_j/model=0.9998  mu^j=   90.0239  band [64.519, 71.873]  IN
+q=1009 (s,t)=(1,2) e=36 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.1280 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9782  model=    9.0000  M_j/model=0.9976  mu^j=    8.9822
+   j=3  M_j=   23.7262  model=   24.0000  M_j/model=0.9886  mu^j=   26.9197
+   j=4  M_j=   52.5952  model=   54.0000  M_j/model=0.9740  mu^j=   80.6790  band [36.000, 54.000]  IN
+q=1009 (s,t)=(1,2) e=36 profile=frac:108 seed=1 |S0|=3024 mu=2.9970 curves=101 sum b^2/mu=0.031  P(load 0)=0.0506 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9653  model=    9.0000  M_j/model=0.9961  mu^j=    8.9822
+   j=3  M_j=   26.5966  model=   26.9968  M_j/model=0.9852  mu^j=   26.9197
+   j=4  M_j=   77.5357  model=   80.9618  M_j/model=0.9577  mu^j=   80.6790  band [80.936, 81.689]  OUT
+q=1009 (s,t)=(1,2) e=36 profile=mixed:2:37 seed=2 |S0|=3052 mu=3.0248 curves=39 sum b^2/mu=0.671  P(load 0)=0.0893 e^-mu=0.0486
+   j=1  M_j=    3.0248  model=    3.0278  M_j/model=0.9990  mu^j=    3.0248
+   j=2  M_j=    9.1377  model=    9.1674  M_j/model=0.9968  mu^j=    9.1493
+   j=3  M_j=   25.5417  model=   25.7562  M_j/model=0.9917  mu^j=   27.6744
+   j=4  M_j=   64.4253  model=   65.8102  M_j/model=0.9790  mu^j=   83.7089  band [59.465, 65.893]  IN
+q=1009 (s,t)=(1,3) e=1 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0298 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9722  model=    9.0000  M_j/model=0.9969  mu^j=    8.9822
+   j=3  M_j=   27.2321  model=   27.0000  M_j/model=1.0086  mu^j=   26.9197
+   j=4  M_j=   80.9048  model=   78.0000  M_j/model=1.0372  mu^j=   80.6790
+   j=5  M_j=  227.7381  model=  210.0000  M_j/model=1.0845  mu^j=  241.7970
+   j=6  M_j=  585.7143  model=  510.0000  M_j/model=1.1485  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(1,3) e=1 profile=frac:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0357 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9722  model=    9.0000  M_j/model=0.9969  mu^j=    8.9822
+   j=3  M_j=   26.5952  model=   27.0000  M_j/model=0.9850  mu^j=   26.9197
+   j=4  M_j=   73.9048  model=   78.0000  M_j/model=0.9475  mu^j=   80.6790
+   j=5  M_j=  182.2619  model=  210.0000  M_j/model=0.8679  mu^j=  241.7970
+   j=6  M_j=  375.0000  model=  510.0000  M_j/model=0.7353  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(1,3) e=1 profile=mixed:2:2 seed=2 |S0|=4032 mu=3.9960 curves=4 sum b^2/mu=1.001  P(load 0)=0.0129 e^-mu=0.0184
+   j=1  M_j=    3.9960  model=    4.0000  M_j/model=0.9990  mu^j=    3.9960
+   j=2  M_j=   15.9365  model=   16.0000  M_j/model=0.9960  mu^j=   15.9683
+   j=3  M_j=   62.2679  model=   64.0000  M_j/model=0.9729  mu^j=   63.8097
+   j=4  M_j=  231.3810  model=  252.0000  M_j/model=0.9182  mu^j=  254.9856
+   j=5  M_j=  797.6190  model=  960.0000  M_j/model=0.8309  mu^j= 1018.9307
+   j=6  M_j= 2484.2857  model= 3480.0000  M_j/model=0.7139  mu^j= 4071.6794  band [3360.000, 3480.000]  OUT
+q=1009 (s,t)=(1,3) e=4 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0298 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9722  model=    9.0000  M_j/model=0.9969  mu^j=    8.9822
+   j=3  M_j=   27.2321  model=   27.0000  M_j/model=1.0086  mu^j=   26.9197
+   j=4  M_j=   80.9048  model=   78.0000  M_j/model=1.0372  mu^j=   80.6790
+   j=5  M_j=  227.7381  model=  210.0000  M_j/model=1.0845  mu^j=  241.7970
+   j=6  M_j=  585.7143  model=  510.0000  M_j/model=1.1485  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(1,3) e=4 profile=frac:12 seed=1 |S0|=3024 mu=2.9970 curves=12 sum b^2/mu=0.250  P(load 0)=0.0474 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9678  model=    9.0000  M_j/model=0.9964  mu^j=    8.9822
+   j=3  M_j=   26.7083  model=   27.0000  M_j/model=0.9892  mu^j=   26.9197
+   j=4  M_j=   77.8988  model=   80.9531  M_j/model=0.9623  mu^j=   80.6790
+   j=5  M_j=  216.9345  model=  242.3438  M_j/model=0.8952  mu^j=  241.7970
+   j=6  M_j=  559.4643  model=  723.4863  M_j/model=0.7733  mu^j=  724.6715  band [723.164, 724.453]  OUT
+q=1009 (s,t)=(1,3) e=4 profile=mixed:2:5 seed=2 |S0|=3276 mu=3.2468 curves=7 sum b^2/mu=0.712  P(load 0)=0.0308 e^-mu=0.0389
+   j=1  M_j=    3.2468  model=    3.2500  M_j/model=0.9990  mu^j=    3.2468
+   j=2  M_j=   10.5208  model=   10.5625  M_j/model=0.9961  mu^j=   10.5416
+   j=3  M_j=   33.8408  model=   34.3281  M_j/model=0.9858  mu^j=   34.2261
+   j=4  M_j=  105.9286  model=  109.5469  M_j/model=0.9670  mu^j=  111.1243
+   j=5  M_j=  322.0833  model=  337.7930  M_j/model=0.9535  mu^j=  360.7958
+   j=6  M_j=  960.3571  model=  994.8193  M_j/model=0.9654  mu^j= 1171.4231  band [971.646, 994.966]  OUT
+q=1009 (s,t)=(1,3) e=12 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0298 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9722  model=    9.0000  M_j/model=0.9969  mu^j=    8.9822
+   j=3  M_j=   27.2321  model=   27.0000  M_j/model=1.0086  mu^j=   26.9197
+   j=4  M_j=   80.9048  model=   78.0000  M_j/model=1.0372  mu^j=   80.6790
+   j=5  M_j=  227.7381  model=  210.0000  M_j/model=1.0845  mu^j=  241.7970
+   j=6  M_j=  585.7143  model=  510.0000  M_j/model=1.1485  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(1,3) e=12 profile=frac:36 seed=1 |S0|=3024 mu=2.9970 curves=35 sum b^2/mu=0.088  P(load 0)=0.0475 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9633  model=    9.0000  M_j/model=0.9959  mu^j=    8.9822
+   j=3  M_j=   26.8700  model=   27.0000  M_j/model=0.9952  mu^j=   26.9197
+   j=4  M_j=   81.0754  model=   80.9976  M_j/model=1.0010  mu^j=   80.6790
+   j=5  M_j=  248.9583  model=  242.9649  M_j/model=1.0247  mu^j=  241.7970
+   j=6  M_j=  790.1786  model=  728.6932  M_j/model=1.0844  mu^j=  724.6715  band [728.688, 728.744]  OUT
+q=1009 (s,t)=(1,3) e=12 profile=mixed:2:13 seed=2 |S0|=3108 mu=3.0803 curves=15 sum b^2/mu=0.679  P(load 0)=0.0365 e^-mu=0.0459
+   j=1  M_j=    3.0803  model=    3.0833  M_j/model=0.9990  mu^j=    3.0803
+   j=2  M_j=    9.4656  model=    9.5069  M_j/model=0.9957  mu^j=    9.4881
+   j=3  M_j=   29.0506  model=   29.3131  M_j/model=0.9910  mu^j=   29.2259
+   j=4  M_j=   86.9802  model=   88.3814  M_j/model=0.9841  mu^j=   90.0239
+   j=5  M_j=  248.4425  model=  255.8350  M_j/model=0.9711  mu^j=  277.2982
+   j=6  M_j=  663.1548  model=  701.9627  M_j/model=0.9447  mu^j=  854.1546  band [681.661, 701.968]  OUT
+q=1009 (s,t)=(1,3) e=36 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0298 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9722  model=    9.0000  M_j/model=0.9969  mu^j=    8.9822
+   j=3  M_j=   27.2321  model=   27.0000  M_j/model=1.0086  mu^j=   26.9197
+   j=4  M_j=   80.9048  model=   78.0000  M_j/model=1.0372  mu^j=   80.6790
+   j=5  M_j=  227.7381  model=  210.0000  M_j/model=1.0845  mu^j=  241.7970
+   j=6  M_j=  585.7143  model=  510.0000  M_j/model=1.1485  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(1,3) e=36 profile=frac:108 seed=1 |S0|=3024 mu=2.9970 curves=101 sum b^2/mu=0.031  P(load 0)=0.0483 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9665  model=    9.0000  M_j/model=0.9963  mu^j=    8.9822
+   j=3  M_j=   26.8857  model=   27.0000  M_j/model=0.9958  mu^j=   26.9197
+   j=4  M_j=   80.8485  model=   80.9999  M_j/model=0.9981  mu^j=   80.6790
+   j=5  M_j=  243.6409  model=  242.9982  M_j/model=1.0026  mu^j=  241.7970
+   j=6  M_j=  735.7738  model=  728.9838  M_j/model=1.0093  mu^j=  724.6715  band [728.984, 728.986]  OUT
+q=1009 (s,t)=(1,3) e=36 profile=mixed:2:37 seed=2 |S0|=3052 mu=3.0248 curves=39 sum b^2/mu=0.671  P(load 0)=0.0395 e^-mu=0.0486
+   j=1  M_j=    3.0248  model=    3.0278  M_j/model=0.9990  mu^j=    3.0248
+   j=2  M_j=    9.1305  model=    9.1674  M_j/model=0.9960  mu^j=    9.1493
+   j=3  M_j=   27.4760  model=   27.7570  M_j/model=0.9899  mu^j=   27.6744
+   j=4  M_j=   80.2361  model=   82.0419  M_j/model=0.9780  mu^j=   83.7089
+   j=5  M_j=  221.6931  model=  232.1822  M_j/model=0.9548  mu^j=  253.2006
+   j=6  M_j=  565.4762  model=  620.7564  M_j/model=0.9109  mu^j=  765.8745  band [600.725, 620.757]  OUT
+q=1009 (s,t)=(2,3) e=1 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0437 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9643  model=    9.0000  M_j/model=0.9960  mu^j=    8.9822
+   j=3  M_j=   26.5238  model=   27.0000  M_j/model=0.9824  mu^j=   26.9197
+   j=4  M_j=   75.8095  model=   78.0000  M_j/model=0.9719  mu^j=   80.6790
+   j=5  M_j=  208.4524  model=  210.0000  M_j/model=0.9926  mu^j=  241.7970
+   j=6  M_j=  545.7143  model=  510.0000  M_j/model=1.0700  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(2,3) e=1 profile=frac:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0298 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9643  model=    9.0000  M_j/model=0.9960  mu^j=    8.9822
+   j=3  M_j=   27.2143  model=   27.0000  M_j/model=1.0079  mu^j=   26.9197
+   j=4  M_j=   81.1905  model=   78.0000  M_j/model=1.0409  mu^j=   80.6790
+   j=5  M_j=  230.1190  model=  210.0000  M_j/model=1.0958  mu^j=  241.7970
+   j=6  M_j=  593.5714  model=  510.0000  M_j/model=1.1639  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(2,3) e=1 profile=mixed:2:2 seed=2 |S0|=4032 mu=3.9960 curves=4 sum b^2/mu=1.001  P(load 0)=0.0129 e^-mu=0.0184
+   j=1  M_j=    3.9960  model=    4.0000  M_j/model=0.9990  mu^j=    3.9960
+   j=2  M_j=   15.9425  model=   16.0000  M_j/model=0.9964  mu^j=   15.9683
+   j=3  M_j=   64.0000  model=   64.0000  M_j/model=1.0000  mu^j=   63.8097
+   j=4  M_j=  258.4524  model=  252.0000  M_j/model=1.0256  mu^j=  254.9856
+   j=5  M_j= 1049.1667  model=  960.0000  M_j/model=1.0929  mu^j= 1018.9307
+   j=6  M_j= 4240.7143  model= 3480.0000  M_j/model=1.2186  mu^j= 4071.6794  band [3360.000, 3480.000]  OUT
+q=1009 (s,t)=(2,3) e=4 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0437 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9643  model=    9.0000  M_j/model=0.9960  mu^j=    8.9822
+   j=3  M_j=   26.5238  model=   27.0000  M_j/model=0.9824  mu^j=   26.9197
+   j=4  M_j=   75.8095  model=   78.0000  M_j/model=0.9719  mu^j=   80.6790
+   j=5  M_j=  208.4524  model=  210.0000  M_j/model=0.9926  mu^j=  241.7970
+   j=6  M_j=  545.7143  model=  510.0000  M_j/model=1.0700  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(2,3) e=4 profile=frac:12 seed=1 |S0|=3024 mu=2.9970 curves=12 sum b^2/mu=0.250  P(load 0)=0.0454 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9578  model=    9.0000  M_j/model=0.9953  mu^j=    8.9822
+   j=3  M_j=   26.9018  model=   27.0000  M_j/model=0.9964  mu^j=   26.9197
+   j=4  M_j=   81.3571  model=   80.9531  M_j/model=1.0050  mu^j=   80.6790
+   j=5  M_j=  247.4405  model=  242.3438  M_j/model=1.0210  mu^j=  241.7970
+   j=6  M_j=  745.5357  model=  723.4863  M_j/model=1.0305  mu^j=  724.6715  band [723.164, 724.453]  OUT
+q=1009 (s,t)=(2,3) e=4 profile=mixed:2:5 seed=2 |S0|=3276 mu=3.2468 curves=7 sum b^2/mu=0.712  P(load 0)=0.0295 e^-mu=0.0389
+   j=1  M_j=    3.2468  model=    3.2500  M_j/model=0.9990  mu^j=    3.2468
+   j=2  M_j=   10.5104  model=   10.5625  M_j/model=0.9951  mu^j=   10.5416
+   j=3  M_j=   34.2426  model=   34.3281  M_j/model=0.9975  mu^j=   34.2261
+   j=4  M_j=  110.8095  model=  109.5469  M_j/model=1.0115  mu^j=  111.1243
+   j=5  M_j=  349.0179  model=  337.7930  M_j/model=1.0332  mu^j=  360.7958
+   j=6  M_j= 1042.5000  model=  994.8193  M_j/model=1.0479  mu^j= 1171.4231  band [971.646, 994.966]  OUT
+q=1009 (s,t)=(2,3) e=12 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0437 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9643  model=    9.0000  M_j/model=0.9960  mu^j=    8.9822
+   j=3  M_j=   26.5238  model=   27.0000  M_j/model=0.9824  mu^j=   26.9197
+   j=4  M_j=   75.8095  model=   78.0000  M_j/model=0.9719  mu^j=   80.6790
+   j=5  M_j=  208.4524  model=  210.0000  M_j/model=0.9926  mu^j=  241.7970
+   j=6  M_j=  545.7143  model=  510.0000  M_j/model=1.0700  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(2,3) e=12 profile=frac:36 seed=1 |S0|=3024 mu=2.9970 curves=35 sum b^2/mu=0.088  P(load 0)=0.0491 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9552  model=    9.0000  M_j/model=0.9950  mu^j=    8.9822
+   j=3  M_j=   26.7326  model=   27.0000  M_j/model=0.9901  mu^j=   26.9197
+   j=4  M_j=   79.6766  model=   80.9976  M_j/model=0.9837  mu^j=   80.6790
+   j=5  M_j=  235.0000  model=  242.9649  M_j/model=0.9672  mu^j=  241.7970
+   j=6  M_j=  669.4048  model=  728.6932  M_j/model=0.9186  mu^j=  724.6715  band [728.688, 728.744]  OUT
+q=1009 (s,t)=(2,3) e=12 profile=mixed:2:13 seed=2 |S0|=3108 mu=3.0803 curves=15 sum b^2/mu=0.679  P(load 0)=0.0341 e^-mu=0.0459
+   j=1  M_j=    3.0803  model=    3.0833  M_j/model=0.9990  mu^j=    3.0803
+   j=2  M_j=    9.4638  model=    9.5069  M_j/model=0.9955  mu^j=    9.4881
+   j=3  M_j=   29.3194  model=   29.3131  M_j/model=1.0002  mu^j=   29.2259
+   j=4  M_j=   90.0615  model=   88.3814  M_j/model=1.0190  mu^j=   90.0239
+   j=5  M_j=  268.2639  model=  255.8350  M_j/model=1.0486  mu^j=  277.2982
+   j=6  M_j=  749.0476  model=  701.9627  M_j/model=1.0671  mu^j=  854.1546  band [681.661, 701.968]  OUT
+q=1009 (s,t)=(2,3) e=36 profile=whole:3 seed=1 |S0|=3024 mu=2.9970 curves=3 sum b^2/mu=1.001  P(load 0)=0.0437 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9643  model=    9.0000  M_j/model=0.9960  mu^j=    8.9822
+   j=3  M_j=   26.5238  model=   27.0000  M_j/model=0.9824  mu^j=   26.9197
+   j=4  M_j=   75.8095  model=   78.0000  M_j/model=0.9719  mu^j=   80.6790
+   j=5  M_j=  208.4524  model=  210.0000  M_j/model=0.9926  mu^j=  241.7970
+   j=6  M_j=  545.7143  model=  510.0000  M_j/model=1.0700  mu^j=  724.6715  band [450.000, 510.000]  OUT
+q=1009 (s,t)=(2,3) e=36 profile=frac:108 seed=1 |S0|=3024 mu=2.9970 curves=92 sum b^2/mu=0.037  P(load 0)=0.0495 e^-mu=0.0499
+   j=1  M_j=    2.9970  model=    3.0000  M_j/model=0.9990  mu^j=    2.9970
+   j=2  M_j=    8.9598  model=    9.0000  M_j/model=0.9955  mu^j=    8.9822
+   j=3  M_j=   26.7728  model=   27.0000  M_j/model=0.9916  mu^j=   26.9197
+   j=4  M_j=   80.1601  model=   80.9998  M_j/model=0.9896  mu^j=   80.6790
+   j=5  M_j=  240.1323  model=  242.9966  M_j/model=0.9882  mu^j=  241.7970
+   j=6  M_j=  711.6468  model=  728.9702  M_j/model=0.9762  mu^j=  724.6715  band [728.970, 728.974]  OUT
+q=1009 (s,t)=(2,3) e=36 profile=mixed:2:37 seed=2 |S0|=3052 mu=3.0248 curves=37 sum b^2/mu=0.672  P(load 0)=0.0366 e^-mu=0.0486
+   j=1  M_j=    3.0248  model=    3.0278  M_j/model=0.9990  mu^j=    3.0248
+   j=2  M_j=    9.1262  model=    9.1674  M_j/model=0.9955  mu^j=    9.1493
+   j=3  M_j=   27.7331  model=   27.7570  M_j/model=0.9991  mu^j=   27.6744
+   j=4  M_j=   83.1885  model=   82.0419  M_j/model=1.0140  mu^j=   83.7089
+   j=5  M_j=  240.6548  model=  232.1819  M_j/model=1.0365  mu^j=  253.2006
+   j=6  M_j=  655.1190  model=  620.7541  M_j/model=1.0554  mu^j=  765.8745  band [600.712, 620.754]  OUT
+q=9 (s,t)=(1,2) e=1 profile=whole:2 seed=1 |S0|=16 mu=1.7500 curves=2 sum b^2/mu=1.143  P(load 0)=0.2500 e^-mu=0.1738
+   j=1  M_j=    1.7500  model=    2.0000  M_j/model=0.8750  mu^j=    1.7500
+   j=2  M_j=    3.0000  model=    4.0000  M_j/model=0.7500  mu^j=    3.0625
+   j=3  M_j=    3.7500  model=    6.0000  M_j/model=0.6250  mu^j=    5.3594
+   j=4  M_j=    3.0000  model=    6.0000  M_j/model=0.5000  mu^j=    9.3789  band [0.000, 6.000]  IN
+q=9 (s,t)=(1,2) e=2 profile=frac:4 seed=1 |S0|=16 mu=1.7500 curves=3 sum b^2/mu=0.857  P(load 0)=0.1250 e^-mu=0.1738
+   j=1  M_j=    1.7500  model=    2.0000  M_j/model=0.8750  mu^j=    1.7500
+   j=2  M_j=    2.6250  model=    4.0000  M_j/model=0.6562  mu^j=    3.0625
+   j=3  M_j=    3.0000  model=    6.7500  M_j/model=0.4444  mu^j=    5.3594
+   j=4  M_j=    1.5000  model=    9.3750  M_j/model=0.1600  mu^j=    9.3789  band [6.000, 9.750]  OUT
+q=9 (s,t)=(1,3) e=1 profile=whole:2 seed=1 |S0|=16 mu=1.7500 curves=2 sum b^2/mu=1.143  P(load 0)=0.0000 e^-mu=0.1738
+   j=1  M_j=    1.7500  model=    2.0000  M_j/model=0.8750  mu^j=    1.7500
+   j=2  M_j=    3.0000  model=    4.0000  M_j/model=0.7500  mu^j=    3.0625
+   j=3  M_j=    6.0000  model=    8.0000  M_j/model=0.7500  mu^j=    5.3594
+   j=4  M_j=    6.0000  model=   14.0000  M_j/model=0.4286  mu^j=    9.3789
+   j=5  M_j=    0.0000  model=   20.0000  M_j/model=0.0000  mu^j=   16.4131
+   j=6  M_j=    0.0000  model=   20.0000  M_j/model=0.0000  mu^j=   28.7229  band [0.000, 20.000]  IN
+q=9 (s,t)=(1,3) e=2 profile=frac:4 seed=1 |S0|=16 mu=1.7500 curves=3 sum b^2/mu=0.857  P(load 0)=0.1250 e^-mu=0.1738
+   j=1  M_j=    1.7500  model=    2.0000  M_j/model=0.8750  mu^j=    1.7500
+   j=2  M_j=    2.6250  model=    4.0000  M_j/model=0.6562  mu^j=    3.0625
+   j=3  M_j=    3.0000  model=    8.0000  M_j/model=0.3750  mu^j=    5.3594
+   j=4  M_j=    1.5000  model=   14.8750  M_j/model=0.1008  mu^j=    9.3789
+   j=5  M_j=    0.0000  model=   25.0000  M_j/model=0.0000  mu^j=   16.4131
+   j=6  M_j=    0.0000  model=   37.1875  M_j/model=0.0000  mu^j=   28.7229  band [31.875, 37.500]  OUT
+q=27 (s,t)=(1,2) e=1 profile=whole:2 seed=1 |S0|=52 mu=1.9231 curves=2 sum b^2/mu=1.040  P(load 0)=0.2308 e^-mu=0.1462
+   j=1  M_j=    1.9231  model=    2.0000  M_j/model=0.9615  mu^j=    1.9231
+   j=2  M_j=    3.6923  model=    4.0000  M_j/model=0.9231  mu^j=    3.6982
+   j=3  M_j=    5.5385  model=    6.0000  M_j/model=0.9231  mu^j=    7.1120
+   j=4  M_j=    5.5385  model=    6.0000  M_j/model=0.9231  mu^j=   13.6769  band [0.000, 6.000]  IN
+q=27 (s,t)=(1,2) e=2 profile=frac:4 seed=1 |S0|=52 mu=1.9231 curves=4 sum b^2/mu=0.520  P(load 0)=0.1154 e^-mu=0.1462
+   j=1  M_j=    1.9231  model=    2.0000  M_j/model=0.9615  mu^j=    1.9231
+   j=2  M_j=    3.2308  model=    4.0000  M_j/model=0.8077  mu^j=    3.6982
+   j=3  M_j=    4.5000  model=    7.5000  M_j/model=0.6000  mu^j=    7.1120
+   j=4  M_j=    4.6154  model=   12.7500  M_j/model=0.3620  mu^j=   13.6769  band [10.500, 15.000]  OUT
+q=27 (s,t)=(1,3) e=1 profile=whole:2 seed=1 |S0|=52 mu=1.9231 curves=2 sum b^2/mu=1.040  P(load 0)=0.0000 e^-mu=0.1462
+   j=1  M_j=    1.9231  model=    2.0000  M_j/model=0.9615  mu^j=    1.9231
+   j=2  M_j=    3.6923  model=    4.0000  M_j/model=0.9231  mu^j=    3.6982
+   j=3  M_j=    7.3846  model=    8.0000  M_j/model=0.9231  mu^j=    7.1120
+   j=4  M_j=    7.3846  model=   14.0000  M_j/model=0.5275  mu^j=   13.6769
+   j=5  M_j=    0.0000  model=   20.0000  M_j/model=0.0000  mu^j=   26.3017
+   j=6  M_j=    0.0000  model=   20.0000  M_j/model=0.0000  mu^j=   50.5801  band [0.000, 20.000]  IN
+q=27 (s,t)=(1,3) e=2 profile=frac:4 seed=1 |S0|=52 mu=1.9231 curves=4 sum b^2/mu=0.520  P(load 0)=0.1346 e^-mu=0.1462
+   j=1  M_j=    1.9231  model=    2.0000  M_j/model=0.9615  mu^j=    1.9231
+   j=2  M_j=    3.2308  model=    4.0000  M_j/model=0.8077  mu^j=    3.6982
+   j=3  M_j=    4.3846  model=    8.0000  M_j/model=0.5481  mu^j=    7.1120
+   j=4  M_j=    4.6154  model=   15.7500  M_j/model=0.2930  mu^j=   13.6769
+   j=5  M_j=    2.3077  model=   30.0000  M_j/model=0.0769  mu^j=   26.3017
+   j=6  M_j=    0.0000  model=   54.3750  M_j/model=0.0000  mu^j=   50.5801  band [52.500, 56.250]  OUT

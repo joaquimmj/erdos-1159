@@ -1,0 +1,2 @@
+q=27: e=5, mismatches (m != 0, b != 0) = 0; row m=0 loads (b != 0) = {2}; b=0 column loads = [1, 3]
+q=243: e=59, mismatches (m != 0, b != 0) = 0; row m=0 loads (b != 0) = {2}; b=0 column loads = [1, 3]

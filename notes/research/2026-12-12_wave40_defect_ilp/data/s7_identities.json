@@ -1,0 +1,108 @@
+{
+ "q7_cap4": {
+  "E_aligned_sets": 12,
+  "E_failures": 0,
+  "F_lines": 57,
+  "F_lines_with_free_weight_beyond_n_minus_1": 2
+ },
+ "q11_cap4": {
+  "E_aligned_sets": 133,
+  "E_failures": 0,
+  "F_lines": 133,
+  "F_lines_with_free_weight_beyond_n_minus_1": 133
+ },
+ "q13_cap5": {
+  "E_aligned_sets": 117,
+  "E_failures": 0,
+  "F_lines": 0,
+  "F_lines_with_free_weight_beyond_n_minus_1": 0
+ },
+ "q17_cap5": {
+  "E_aligned_sets": 4,
+  "E_failures": 0,
+  "F_lines": 0,
+  "F_lines_with_free_weight_beyond_n_minus_1": 0
+ },
+ "q19_cap5": {
+  "E_aligned_sets": 0,
+  "E_failures": 0,
+  "F_lines": 0,
+  "F_lines_with_free_weight_beyond_n_minus_1": 0
+ },
+ "q7_cap4_k5_s16": {
+  "E_aligned_sets": 12,
+  "E_failures": 0,
+  "F_lines": 57,
+  "F_lines_with_free_weight_beyond_n_minus_1": 4
+ },
+ "q7_cap4_k5_s17": {
+  "E_aligned_sets": 9,
+  "E_failures": 0,
+  "F_lines": 57,
+  "F_lines_with_free_weight_beyond_n_minus_1": 4
+ },
+ "q7_cap4_k6_s19": {
+  "E_aligned_sets": 9,
+  "E_failures": 0,
+  "F_lines": 57,
+  "F_lines_with_free_weight_beyond_n_minus_1": 4
+ },
+ "q7_cap4_k6_s20": {
+  "E_aligned_sets": 12,
+  "E_failures": 0,
+  "F_lines": 57,
+  "F_lines_with_free_weight_beyond_n_minus_1": 1
+ },
+ "q13nm_arc28_4external": {
+  "E_aligned_sets": 84,
+  "E_failures": 0,
+  "F_lines": 179,
+  "F_lines_with_free_weight_beyond_n_minus_1": 1
+ },
+ "q13nm_set29_one_8secant": {
+  "E_aligned_sets": 160,
+  "E_failures": 0,
+  "F_lines": 183,
+  "F_lines_with_free_weight_beyond_n_minus_1": 0
+ },
+ "q9_set0": {
+  "C3_checked": 735,
+  "C3_failures": 0
+ },
+ "q9_set1": {
+  "C3_checked": 735,
+  "C3_failures": 0
+ },
+ "q9_set2": {
+  "C3_checked": 770,
+  "C3_failures": 0
+ },
+ "q27_54set": {
+  "C3_checked": 70425,
+  "C3_failures": 0
+ },
+ "nearmiss_p17_s36_seed1": {
+  "E_aligned_sets": 3,
+  "E_failures": 0,
+  "F_lines": 263,
+  "F_lines_with_free_weight_beyond_n_minus_1": 7
+ },
+ "nearmiss_p17_s36_seed2": {
+  "E_aligned_sets": 4,
+  "E_failures": 0,
+  "F_lines": 284,
+  "F_lines_with_free_weight_beyond_n_minus_1": 9
+ },
+ "nearmiss_p19_s41_seed1": {
+  "E_aligned_sets": 1,
+  "E_failures": 0,
+  "F_lines": 241,
+  "F_lines_with_free_weight_beyond_n_minus_1": 7
+ },
+ "nearmiss_p19_s41_seed2": {
+  "E_aligned_sets": 1,
+  "E_failures": 0,
+  "F_lines": 234,
+  "F_lines_with_free_weight_beyond_n_minus_1": 7
+ }
+}

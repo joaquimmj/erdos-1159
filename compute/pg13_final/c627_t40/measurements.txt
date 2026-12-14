@@ -1,0 +1,33 @@
+# Solver measurements for case 6-27, t4 = 40 (2026-12-12). Shared 4-core machine (load average 3-12 from other work),
+# every run at nice 19 on one core; CaDiCaL 3.1.0 (commit e4d9bd93), kissat 4.0.4. "wall" = elapsed time under that
+# load, "cpu" = CaDiCaL's own process time. Frame F = 0 is F = {0,1,2,3}. Encodings are cumulative:
+#   E0 = (D1)-(D3) only (direct cardinality clauses), normalisation unit;
+#   E1 = E0 + (D5) power sums k = 1..11 (one-hot chains without at-least-one clauses);
+#   E2 = E1 + selectors on slopes 2..12 + (D6) + (D7);
+#   E3 = E2 + (D8) types;  E4 = E3 + at-least-one clauses on all one-hot chains (= gen640.py; the final gen640.py
+#        also sizes the (D8) counters to the largest listed value, a smaller but equivalent formula).
+whole F=0, E0 (273 vars, 261,078 clauses)           : stopped after ~3 min wall, no verdict
+whole F=0, E1 (48,971 vars, 487,752 clauses)        : no verdict, stopped at ~600 s wall (CaDiCaL ~600 s process time)
+whole F=0, E2                                       : no verdict, stopped at ~10 min wall
+slope-2 cube (0,0) and (0,300), E1                  : no verdict in 300 s wall each
+slope-2 cube (0,0), E2 (235,560 vars, 4,754,895 cl.): no verdict in 300 s wall
+slope-2 cube (0,0), E3 (282,711 vars, 4,893,699 cl.): no verdict in 600 s wall
+slope-2 cube (0,0), E4, K = 12                      : CaDiCaL killed at <= 900 s wall (memory pressure on the shared
+                                                      machine), kissat no verdict in 900 s wall
+slope-2 cube (0,0), E4 before the counter resizing, K = 11 (282,711 vars, 4,896,559 clauses), CaDiCaL without proof:
+                                                      s UNSATISFIABLE, 531,843 conflicts, 1,205,134 decisions,
+                                                      cpu 587.6 s, wall 1,033 s
+depth-2 cubes (slope 2 = a slope-2 cube vector, slope 3 = any vector with the same Q_1), E3/E4 without proof:
+  F=0 slope2=1111314131413 slope3=3111133311331     : UNSAT, wall 16.5 s
+  F=0 slope2=1114114313113 slope3=1111313144311     : UNSAT, wall 15.6 s
+counts: slope-2 cubes per frame 1,177 (8,239 in all); depth-2 cubes per frame 1,177 x 1,177 = 1,385,329 (all F equal).
+
+# Final gen640.py (sha256/16 592002927dce9340), slope-2 cubes, CaDiCaL without proof (process time):
+CUBE2 F=3 idx=1146 cnf_sha256=a553615289e66b83323469c2f121d62788b84c8f034d5c65fab097ee3c22fa38 s UNSATISFIABLE conflicts=878383 cpu=627.82s wall=798.2s
+# Final gen640.py, with LRAT proof streamed into both checkers (run640.sh; this run used the first version of run640.sh,
+# which kept only the gzip copy; the LRAT text sha256 and length were computed afterwards from it with zcat):
+R640	F0_c0	UNSAT	97e38726432289c3a242766a6891672c09e1a4c28c8d61914609789da3e3e1a5	8e33c402eae1cc80f3ca38cf9f649fce2590d553e5e36bbbda31fdbb2ade1e7b:3390511899,7ff627afa99ee5c844820a9cbc71ddc19ea79b348a601e59927aaee1c74b7e7c:917759392	lrat-check-strict:c VERIFIED/rc0 lrat-trim:s VERIFIED/rc20	solve=1135.1s total=1135.1s	0 --cube2 0
+#   resident memory observed during that run (ps, mid-run): cadical ~0.6 GB, lrat-check-strict ~0.15 GB, lrat-trim ~0.25 GB.
+#   accept640.py on this line with --subset 0:0: rebuilt CNF sha equal, ACCEPTED (SUBSET: does not close the case).
+# Second cube with proof (run640.sh as archived; sha256 and length of the LRAT text taken from the stream):
+R640	F6_c1176	UNSAT	1f8ac485bc073a85a8dc3e56f950cb1a3e8936e8a8cb5eae93cf0ccdc1698454	4aeef257e1fe48b5f8253499ff6491a0a82cfe2f0cb1fea0e74357838e80c019:3377705694	lrat-check-strict:c VERIFIED/rc0 lrat-trim:s VERIFIED/rc20	solve=737.6s total=737.6s	6 --cube2 1176

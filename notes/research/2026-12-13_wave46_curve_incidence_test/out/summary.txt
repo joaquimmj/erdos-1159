@@ -1,0 +1,71 @@
+m*_d = max #S-points on a degree-d curve, off its line components.  W = witness, U = uniform random (max over controls), K = random greedy with the witness cap C.  fm = first-moment prediction for a uniform random set.  conic column: value, then (exact) or (<cert: certified no irreducible conic with >= cert points).  cubic/quartic: value (exact) or [det95].
+set                           p    s  C | conic W                U       K        fm | cubic W       U    K     fm | quartic W  U    K   
+q11_cap4.txt                 11   21  4 | 8 (exact)              9       8        10 | 12 (exact)    13   13    12 | 16 [13]    17   17  
+q13_cap5.txt                 13   29  5 | 8 (exact)              10      10       11 | 14 (exact)    15   14    14 | 19 [16]    19   19  
+PG2_11_cap5_s21_1.txt        11   21  5 | 6 (exact)              9       8        10 | 12 (exact)    12   13    12 | 16 [13]    16   16  
+PG2_11_cap5_s33_1.txt        11   33  5 | 9 (exact)              10      10       11 | 15 [10]       15   15    12 | 20 [18]    20   21  
+PG2_13_cap5_s21_1.txt        13   21  5 | 6 (exact)              8       8        10 | 12 (exact)    13   12    13 | 16 [13]    17   17  
+PG2_13_cap5_s30_1.txt        13   30  5 | 9 (exact)              10      9        11 | 14 (exact)    15   15    14 | 20 [16]    19   20  
+PG2_13_cap5_s45_1.txt        13   45  5 | 12 (exact)             11      -        12 | 17 [13]       18   -     14 | 24 [22]    24   -   
+PG2_17_cap5_s33_1.txt        17   33  5 | 10 (exact)             10      10       11 | 14 [10]       15   15    15 | 22 [18]    20   20  
+PG2_17_cap5_s43_1.txt        17   43  5 | 10 (exact)             11      11       12 | 17 [12]       17   18    16 | 22 [22]    22   22  
+PG2_17_cap5_s53_1.txt        17   53  5 | 12 (exact)             12      -        13 | 18 [14]       18   -     17 | 25 [27]    24   -   
+PG2_19_cap5_s33_1.txt        19   33  5 | 8 (exact)              10      9        11 | 18 [10]       14   15    15 | 23 [18]    20   19  
+PG2_19_cap5_s45_1.txt        19   45  5 | 12 (exact)             11      11       12 | 18 [13]       17   17    17 | 24 [23]    23   23  
+PG2_19_cap5_s56_1.txt        19   56  5 | 13 (exact)             12      -        14 | 20 [15]       18   -     18 | 24 [28]    24   -   
+PG2_23_cap5_s53_1.txt        23   53  5 | 12 (exact)             12      12       13 | 19 [14]       18   18    18 | 32 [27]    23   24  
+PG2_23_cap5_s61_1.txt        23   61  5 | 16 (exact)             13      13       14 | 19 [16]       19   19    18 | 26 [31]    24   25  
+PG2_23_cap5_s69_1.txt        23   69  5 | 12 (exact)             13      -        14 | 21 [18]       20   -     19 | 26 [34]    25   -   
+PG2_29_cap5_s78_1.txt        29   78  5 | 13 (exact)             13      -        15 | 19 [20]       20   -     20 | -          -    -   
+PG2_31_cap5_s75_1.txt        31   75  5 | 14 (exact)             13      14       14 | 21 [20]       20   20    20 | -          -    -   
+PG2_31_cap5_s77_1.txt        31   77  5 | 16 (exact)             14      13       14 | 21 [20]       20   22    20 | -          -    -   
+PG2_37_cap5_s77_1.txt        37   77  5 | 12 (exact)             13      14       14 | 21 [20]       20   19    20 | -          -    -   
+PG2_37_cap5_s93_1.txt        37   93  5 | 12 (exact)             14      -        15 | 27 [24]       20   -     21 | -          -    -   
+PG2_43_cap5_s101_1.txt       43  101  5 | 14 (exact)             14      -        15 | 21 [26]       21   -     21 | -          -    -   
+p41_K5.txt                   41   99  5 | 14 (exact)             14      -        15 | 23 [25]       20   -     21 | -          -    -   
+p59_K7.txt                   59  195  7 | 20 (exact)             18      17       19 | 25 [50]       24   23    26 | -          -    -   
+p71_K7.txt                   71  189  7 | 16 (exact)             16      17       18 | 27 [49]       24   22    25 | -          -    -   
+p73_K7.txt                   73  252  7 | 20 (exact)             19      19       20 | 90 [66]       24   26    27 | -          -    -   
+p83_K7.txt                   83  304  7 | 17 (<25)               20      -        21 | 27 [81]       24   -     29 | -          -    -   
+p89_K7.txt                   89  285  7 | 24 (exact)             19      18       20 | 24 [75]       24   24    28 | -          -    -   
+p97_K7.txt                   97  237  7 | 16 (<19)               17      16       18 | 28 [62]       22   23    26 | -          -    -   
+p101_K7.txt                 101  327  7 | 24 (<28)               19      19       20 | 25 [87]       24   24    29 | -          -    -   
+p103_K7.txt                 103  315  7 | 18 (<28)               19      19       20 | 24 [84]       24   24    28 | -          -    -   
+p107_K7.txt                 107  381  7 | 17 (<34)               20      -        21 | 24 [103]      26   -     30 | -          -    -   
+p109_K7.txt                 109  399  7 | 17 (<37)               21      -        22 | 26 [109]      26   -     30 | -          -    -   
+p113_K7.txt                 113  381  7 | 24 (<34)               20      -        21 | 24 [103]      25   -     30 | -          -    -   
+p137_K7.txt                 137  438  7 | 18 (<43)               19      -        21 | 24 [120]      25   -     30 | -          -    -   
+p139_K7.txt                 139  453  7 | 21 (<46)               20      -        21 | 25 [125]      24   -     30 | -          -    -   
+p151_K8_kr_3.txt            151  602  8 | 20 (<73)               22      -        24 | 151 [171]     26   -     33 | -          -    -   
+p157_K8_kr_3.txt            157  626  8 | 22 (<76)               22      -        24 | 157 [178]     26   -     33 | -          -    -   
+p167_K8_kr_3.txt            167  666  8 | 20 (<82)               22      -        24 | 167 [191]     26   -     34 | -          -    -   
+p179_K8_kr_3.txt            179  714  8 | 20 (<91)               22      -        24 | 179 [206]     26   -     34 | -          -    -   
+p181_K8_kr_3.txt            181  722  8 | 24 (<94)               23      -        24 | 181 [209]     27   -     34 | -          -    -   
+p193_K8_kr_3.txt            193  770  8 | 22 (<103)              22      -        24 | 193 [224]     26   -     34 | -          -    -   
+
+characteristic 3 calibration
+q9 Baer                        q=  9 s= 13 loads 1..4 d=2 m*=4 (any 7) fm=8 exact  curve=[0, 2, 2, 0, 2, 0]
+q9 Baer                        q=  9 s= 13 loads 1..4 d=3 m*=9 (any 10) fm=10 exact  curve=[0, 8, 6, 4, 7, 3, 0, 1, 2, 0]
+q9 Baer                        q=  9 s= 13 loads 1..4 d=4 m*=0 (any 0) fm=10 det95=13  curve=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+q9 Baer / uniform              q=  9 s= 13 loads 0..5 d=2 m*=7 (any 8) fm=8 exact  curve=[8, 0, 1, 1, 1, 2]
+q9 Baer / uniform              q=  9 s= 13 loads 0..5 d=3 m*=10 (any 11) fm=10 exact  curve=[6, 6, 7, 6, 3, 5, 7, 1, 0, 2]
+q9 Baer / uniform              q=  9 s= 13 loads 0..5 d=4 m*=8 (any 13) fm=10 det95=13  curve=[2, 7, 3, 0, 2, 4, 5, 1, 8, 3, 2, 0, 0, 0, 2]
+q9 Baer / capped4              q=  9 s= 13 loads 0..4 d=2 m*=6 (any 8) fm=8 exact  curve=[0, 6, 8, 1, 0, 2]
+q9 Baer / capped4              q=  9 s= 13 loads 0..4 d=3 m*=10 (any 11) fm=10 exact  curve=[0, 1, 3, 1, 7, 3, 0, 3, 7, 2]
+q9 Baer / capped4              q=  9 s= 13 loads 0..4 d=4 m*=13 (any 13) fm=10 det95=13  curve=[0, 3, 2, 5, 8, 5, 2, 4, 2, 7, 0, 4, 4, 5, 2]
+q9 Hermitian unital            q=  9 s= 28 loads 1..4 d=2 m*=7 (any 8) fm=10 exact  curve=[8, 5, 3, 2, 7, 2]
+q9 Hermitian unital            q=  9 s= 28 loads 1..4 d=3 m*=12 (any 12) fm=10 det95=10  curve=[2, 2, 4, 8, 7, 3, 4, 5, 6, 2]
+q9 Hermitian unital            q=  9 s= 28 loads 1..4 d=4 m*=28 (any 28) fm=10 det95=17  curve=[2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 2]
+q9 Hermitian unital / uniform  q=  9 s= 28 loads 1..8 d=2 m*=9 (any 13) fm=10 exact  curve=[4, 1, 1, 5, 7, 2]
+q9 Hermitian unital / uniform  q=  9 s= 28 loads 1..8 d=3 m*=14 (any 17) fm=10 det95=10  curve=[3, 5, 1, 2, 4, 0, 7, 7, 2, 2]
+q9 Hermitian unital / uniform  q=  9 s= 28 loads 1..8 d=4 m*=18 (any 21) fm=10 det95=17  curve=[6, 4, 3, 2, 0, 7, 8, 4, 8, 1, 1, 2, 7, 8, 2]
+q27 two-graph                  q= 27 s= 54 loads 1..4 d=2 m*=12 (any 12) fm=13 exact  curve=[22, 0, 0, 15, 0, 2]
+q27 two-graph                  q= 27 s= 54 loads 1..4 d=3 m*=28 (any 28) fm=18 det95=16  curve=[2, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+q27 two-graph                  q= 27 s= 54 loads 1..4 d=4 m*=29 (any 31) fm=23 det95=28  curve=[20, 1, 2, 0, 0, 0, 0, 0, 20, 0, 0, 0, 1, 2, 0]
+q27 two-graph / uniform        q= 27 s= 54 loads 0..8 d=2 m*=11 (any 14) fm=13 exact  curve=[20, 10, 19, 10, 15, 2]
+q27 two-graph / uniform        q= 27 s= 54 loads 0..8 d=3 m*=18 (any 20) fm=18 det95=16  curve=[11, 9, 17, 25, 8, 16, 26, 3, 9, 2]
+q27 two-graph / uniform        q= 27 s= 54 loads 0..8 d=4 m*=22 (any 26) fm=23 det95=28  curve=[1, 14, 3, 5, 8, 12, 25, 15, 17, 18, 17, 22, 20, 1, 0]
+q243 two-graph                 q=243 s=486 loads 1..4 d=2 m*=12 (any 12) fm=19 cert<52  curve=[26, 171, 1, 94, 9, 2]
+q243 two-graph                 q=243 s=486 loads 1..4 d=3 m*=244 (any 244) fm=28 det95=135  curve=[2, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+q243 two-graph / uniform       q=243 s=486 loads 0..10 d=2 m*=17 (any 20) fm=19 cert<52  curve=[96, 126, 117, 181, 49, 2]
+q243 two-graph / uniform       q=243 s=486 loads 0..10 d=3 m*=21 (any 23) fm=28 det95=135  curve=[62, 78, 42, 2, 162, 144, 219, 59, 25, 2]

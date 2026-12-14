@@ -1,0 +1,16 @@
+RESULT p=61 K=8 group=G36 nPorb=123 nLorb=123 core=270 (orbits 8) core_empty_lines=0 remainder: no empty lines |S|=270 final_loads=[1,8] OK t=1
+RESULT p=67 K=8 group=G36 nPorb=145 nLorb=145 core=276 (orbits 10) core_empty_lines=0 remainder: no empty lines |S|=276 final_loads=[1,8] OK t=1
+RESULT p=73 K=8 group=G36 nPorb=171 nLorb=171 core=261 (orbits 10) core_empty_lines=0 remainder: no empty lines |S|=261 final_loads=[1,8] OK t=2
+RESULT p=79 K=8 group=G36 nPorb=197 nLorb=197 core=294 (orbits 10) core_empty_lines=0 remainder: no empty lines |S|=294 final_loads=[1,8] OK t=2
+RESULT p=97 K=8 group=G36 nPorb=291 nLorb=291 core=423 (orbits 14) core_empty_lines=0 remainder: no empty lines |S|=423 final_loads=[1,8] OK t=2
+RESULT p=103 K=8 group=G36 nPorb=325 nLorb=325 core=369 (orbits 13) core_empty_lines=0 remainder: no empty lines |S|=369 final_loads=[1,8] OK t=2
+RESULT p=109 K=8 group=G36 nPorb=363 nLorb=363 core=369 (orbits 14) core_empty_lines=0 remainder: no empty lines |S|=369 final_loads=[1,8] OK t=2
+RESULT p=127 K=8 group=G36 nPorb=485 nLorb=485 core=465 (orbits 16) core_empty_lines=0 remainder: no empty lines |S|=465 final_loads=[1,8] OK t=6
+RESULT p=139 K=8 group=G36 nPorb=577 nLorb=577 core=513 (orbits 17) core_empty_lines=0 remainder: no empty lines |S|=513 final_loads=[1,8] OK t=52
+RESULT p=151 K=8 group=G36 nPorb=677 nLorb=677 core=513 (orbits 17) core_empty_lines=216 remainder: UNKNOWN empty_lines=216 cand=17064 t=255
+RESULT p=157 K=8 group=G36 nPorb=731 nLorb=731 core=549 (orbits 18) core_empty_lines=180 remainder: INFEASIBLE empty_lines=180 cand=16821 t=199
+RESULT p=163 K=8 group=G36 nPorb=785 nLorb=785 core=585 (orbits 19) core_empty_lines=252 remainder: INFEASIBLE empty_lines=252 cand=20970 t=214
+RESULT Kcore=8 p=181 K=8 group=G36 nPorb=963 nLorb=963 core=684 (orbits 21) core_empty_lines=396 remainder: INFEASIBLE empty_lines=396 cand=29199 t=212
+RESULT Kcore=8 p=193 K=8 group=G36 nPorb=1091 nLorb=1091 core=0 (orbits 0) core_empty_lines=-1 NO_CORE
+RESULT Kcore=8 p=199 K=8 group=G36 nPorb=1157 nLorb=1157 core=0 (orbits 0) core_empty_lines=-1 NO_CORE
+RESULT Kcore=8 p=211 K=8 group=G36 nPorb=1297 nLorb=1297 core=0 (orbits 0) core_empty_lines=-1 NO_CORE

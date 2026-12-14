@@ -1,0 +1,6 @@
+q=169 K=9 kf=119 best_uncovered=1151 size=409   
+q=169 K=9 kf=135 best_uncovered=3988 size=281   
+q=167 K=9 kf=119 best_uncovered=1269 size=393   
+q=167 K=9 kf=135 best_uncovered=4324 size=265   
+q=173 K=9 kf=119 best_uncovered=948 size=441   
+q=173 K=9 kf=135 best_uncovered=3380 size=313   

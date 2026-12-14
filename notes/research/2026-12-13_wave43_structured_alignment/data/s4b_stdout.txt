@@ -1,0 +1,5 @@
+p29_cap5_singer_s78 lines with a u<=1 target: 0 max real/null: 0 / 0 0s
+p31_cap5_s75 lines with a u<=1 target: 0 max real/null: 0 / 0 0s
+p37_cap5_s77 lines with a u<=1 target: 0 max real/null: 0 / 0 0s
+p41_cap5_G48 lines with a u<=1 target: 2 max real/null: 1 / 1 0s
+p43_cap5_psl27_s101 lines with a u<=1 target: 0 max real/null: 0 / 0 0s

@@ -1,0 +1,30 @@
+size 92 seed 1
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 92 seed 2
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 94 seed 1
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 94 seed 2
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 96 seed 1
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 96 seed 2
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 98 seed 1
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 98 seed 2
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 100 seed 1
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE
+size 100 seed 2
+stage1 OPTIMAL
+stage2 off=True INFEASIBLE

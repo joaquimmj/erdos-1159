@@ -1,0 +1,14 @@
+sat_q7_C4.jsonl        p=  7 C= 4 n= 50 min_h4_ess(raw)=  2 min_h4(after minimalising)=  2 #h4=0:0
+ls_p11_C5.jsonl        p= 11 C= 5 n= 50 min_h4_ess(raw)=  2 min_h4(after minimalising)=  2 #h4=0:0
+sat_q11_C5.jsonl       p= 11 C= 5 n= 50 min_h4_ess(raw)=  3 min_h4(after minimalising)=  3 #h4=0:0
+sat_q11_C6.jsonl       p= 11 C= 6 n= 50 min_h4_ess(raw)=  2 min_h4(after minimalising)=  1 #h4=0:0
+ls_p13_C5.jsonl        p= 13 C= 5 n= 50 min_h4_ess(raw)=  3 min_h4(after minimalising)=  3 #h4=0:0
+sat_q13_C5.jsonl       p= 13 C= 5 n= 50 min_h4_ess(raw)=  3 min_h4(after minimalising)=  3 #h4=0:0
+ls_p13_C6.jsonl        p= 13 C= 6 n= 50 min_h4_ess(raw)=  2 min_h4(after minimalising)=  2 #h4=0:0
+sat_q13_C6.jsonl       p= 13 C= 6 n= 50 min_h4_ess(raw)=  3 min_h4(after minimalising)=  2 #h4=0:0
+ls_p17_C6.jsonl        p= 17 C= 6 n= 50 min_h4_ess(raw)=  4 min_h4(after minimalising)=  4 #h4=0:0
+ls_p19_C6.jsonl        p= 19 C= 6 n= 50 min_h4_ess(raw)=  4 min_h4(after minimalising)=  4 #h4=0:0
+ls_p23_C7.jsonl        p= 23 C= 7 n= 17 min_h4_ess(raw)=  5 min_h4(after minimalising)=  5 #h4=0:0
+ls_p23_C8.jsonl        p= 23 C= 8 n= 50 min_h4_ess(raw)=  4 min_h4(after minimalising)=  4 #h4=0:0
+ls_p29_C14.jsonl       p= 29 C=14 n= 50 min_h4_ess(raw)=  5 min_h4(after minimalising)=  5 #h4=0:0
+ls_p31_C16.jsonl       p= 31 C=16 n= 50 min_h4_ess(raw)=  5 min_h4(after minimalising)=  5 #h4=0:0

@@ -1,0 +1,21 @@
+p=7 n=7 UNSAT time=0.3s  theorem(p=3 mod 4): excluded  lhs(1)=24
+p=7 n=9 SAT time=0.1s  theorem(p=3 mod 4): allowed  lhs(1)=0  U=[(0, 0, 1), (0, 3, 1), (1, 0, 1), (1, 1, 1), (3, 1, 1), (3, 3, 1), (0, 1, 0), (3, 1, 0), (1, 0, 0)]
+p=7 n=13 UNSAT time=0.3s  theorem(p=3 mod 4): allowed  lhs(1)=-24
+p=7 n=15 UNSAT time=0.3s  theorem(p=3 mod 4): allowed  lhs(1)=-24
+p=7 n=19 UNSAT time=0.0s  theorem(p=3 mod 4): allowed  lhs(1)=0
+p=7 n=21 UNSAT time=0.0s  theorem(p=3 mod 4): excluded  lhs(1)=24
+p=7 n=25 UNSAT time=0.0s  theorem(p=3 mod 4): excluded  lhs(1)=96
+p=11 n=7 UNSAT time=0.0s  theorem(p=3 mod 4): excluded  lhs(1)=168
+p=11 n=9 UNSAT time=0.2s  theorem(p=3 mod 4): excluded  lhs(1)=120
+p=11 n=13 UNSAT time=129.5s  theorem(p=3 mod 4): excluded  lhs(1)=48
+p=11 n=15 TIMEOUT time=150.1s  theorem(p=3 mod 4): excluded  lhs(1)=24
+p=11 n=19 SAT time=4.5s  theorem(p=3 mod 4): allowed  lhs(1)=0  U=[(0, 0, 1), (0, 10, 1), (1, 1, 1), (1, 2, 1), (2, 3, 1), (2, 7, 1), (4, 2, 1), (4, 3, 1), (7, 7, 1), (7, 10, 1), (8, 1, 1), (8, 9, 1), (9, 0, 1), (9, 5, 1), (10, 5, 1), (10, 9, 1), (0, 1, 0), (7, 1, 0), (1, 0, 0)]
+p=11 n=21 TIMEOUT time=150.0s  theorem(p=3 mod 4): allowed  lhs(1)=0
+p=11 n=25 TIMEOUT time=150.0s  theorem(p=3 mod 4): excluded  lhs(1)=24
+p=11 n=27 UNSAT time=0.0s  theorem(p=3 mod 4): excluded  lhs(1)=48
+p=11 n=31 UNSAT time=0.0s  theorem(p=3 mod 4): excluded  lhs(1)=120
+p=11 n=15 TIMEOUT time=420.0s  theorem(p=3 mod 4): excluded  lhs(1)=24
+p=19 n=13 TIMEOUT time=240.0s  theorem(p=3 mod 4): excluded  lhs(1)=480
+p=19 n=15 TIMEOUT time=240.0s  theorem(p=3 mod 4): excluded  lhs(1)=408
+p=13 n=13 TIMEOUT time=60.0s  theorem(p=3 mod 4): -  lhs(1)=120
+p=13 n=15 TIMEOUT time=60.0s  theorem(p=3 mod 4): -  lhs(1)=84

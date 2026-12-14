@@ -1,0 +1,72 @@
+{
+ "description": "Lemma W check: dual multiset W = sum (x_L-1)[L] has weight T on pencils of points off S and T+p on pencils of points of S; |W| = T(p+1)+p.",
+ "script": "scripts/wdual_check.py",
+ "rows": [
+  {
+   "p": 7,
+   "set": "results/q7_cap4.txt",
+   "s": 16,
+   "T": 8,
+   "cap": 4,
+   "dual_line_weights": "[(False, 8), (True, 15)]",
+   "W": 71,
+   "predicted": 71,
+   "bhsz_thm29_hypotheses": false
+  },
+  {
+   "p": 7,
+   "set": "triangle",
+   "s": 12,
+   "T": 4,
+   "cap": 5,
+   "dual_line_weights": "[(False, 4), (True, 11)]",
+   "W": 39,
+   "predicted": 39,
+   "bhsz_thm29_hypotheses": false
+  },
+  {
+   "p": 11,
+   "set": "results/q11_cap4.txt",
+   "s": 21,
+   "T": 9,
+   "cap": 4,
+   "dual_line_weights": "[(False, 9), (True, 20)]",
+   "W": 119,
+   "predicted": 119,
+   "bhsz_thm29_hypotheses": false
+  },
+  {
+   "p": 11,
+   "set": "triangle",
+   "s": 18,
+   "T": 6,
+   "cap": 7,
+   "dual_line_weights": "[(False, 6), (True, 17)]",
+   "W": 83,
+   "predicted": 83,
+   "bhsz_thm29_hypotheses": false
+  },
+  {
+   "p": 13,
+   "set": "results/q13_cap5.txt",
+   "s": 29,
+   "T": 15,
+   "cap": 5,
+   "dual_line_weights": "[(False, 15), (True, 28)]",
+   "W": 223,
+   "predicted": 223,
+   "bhsz_thm29_hypotheses": false
+  },
+  {
+   "p": 13,
+   "set": "triangle",
+   "s": 21,
+   "T": 7,
+   "cap": 8,
+   "dual_line_weights": "[(False, 7), (True, 20)]",
+   "W": 111,
+   "predicted": 111,
+   "bhsz_thm29_hypotheses": false
+  }
+ ]
+}

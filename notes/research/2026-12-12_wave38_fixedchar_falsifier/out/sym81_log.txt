@@ -1,0 +1,14 @@
+[   0.3s] order 24 (n=24, e=2) orbits 297 [143,186] -> UNSAT 
+[  10.6s] order 24 (n=24, e=1) orbits 290 [143,186] -> UNKNOWN 
+[  11.0s] order 20 (n=6560, e=0) orbits 411 [143,186] -> UNSAT 
+[  11.7s] order 73 (n=6643, e=0) orbits 91 [143,186] -> UNSAT 
+[  12.3s] order 73 (n=6643, e=0) orbits 91 [143,186] -> UNSAT 
+[  22.7s] order 24 (n=24, e=1) orbits 290 [143,186] -> UNKNOWN 
+[  23.3s] order 40 (n=40, e=2) orbits 175 [143,186] -> UNSAT 
+[  23.9s] order 73 (n=949, e=0) orbits 91 [143,186] -> UNSAT 
+[  24.4s] order 40 (n=80, e=2) orbits 183 [143,186] -> UNSAT 
+[  24.6s] order 82 (n=1640, e=0) orbits 83 [143,186] -> UNSAT 
+[  25.1s] order 80 (n=6560, e=0) orbits 165 [143,186] -> UNSAT 
+[  35.6s] order 24 (n=24, e=1) orbits 290 [143,186] -> UNKNOWN 
+[  36.0s] order 91 (n=182, e=2) orbits 73 [143,186] -> UNSAT 
+[  36.3s] order 91 (n=6643, e=0) orbits 73 [143,186] -> UNSAT 

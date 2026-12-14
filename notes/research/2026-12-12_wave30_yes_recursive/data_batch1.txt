@@ -1,0 +1,17 @@
+rand p=113 gs=1 params=0.02654867256637168 size0=335 cap0=11 unc0=651 | Kbest=9 size=445 dels=6 adds=116
+tern p=113 gs=1 params=6 size0=362 cap0=27 unc0=147 | Kbest=9 size=375 dels=102 adds=115
+terntheta p=113 gs=1 params=6 size0=361 cap0=19 unc0=146 | Kbest=8 size=419 dels=127 adds=160
+digit p=113 gs=1 params=2,8 size0=252 cap0=17 unc0=1084 | Kbest=9 size=375 dels=28 adds=151
+mono p=113 gs=1 params=10,3 size0=337 cap0=9 unc0=561 | Kbest=9 size=436 dels=0 adds=99
+dgraph p=113 gs=1 params=3 size0=336 cap0=18 unc0=346 | Kbest=9 size=373 dels=111 adds=148
+polar p=113 gs=1 params=3 size0=338 cap0=6 unc0=1502 | Kbest=9 size=511 dels=0 adds=170
+polar p=113 gs=1 params=5 size0=553 cap0=10 unc0=381 | Kbest=8 size=453 dels=139 adds=45
+rand p=211 gs=1 params=0.014218009478672985 size0=646 cap0=13 unc0=2064 | Kbest=10 size=881 dels=24 adds=259
+tern p=211 gs=1 params=7 size0=1065 cap0=37 unc0=38 | Kbest=10 size=874 dels=394 adds=203
+terntheta p=211 gs=1 params=7 size0=1078 cap0=31 unc0=45 | Kbest=10 size=877 dels=401 adds=200
+digit p=211 gs=1 params=2,9 size0=507 cap0=15 unc0=3353 | Kbest=10 size=783 dels=53 adds=329
+mono p=211 gs=1 params=14,3 size0=631 cap0=14 unc0=2896 | Kbest=10 size=817 dels=180 adds=366
+dgraph p=211 gs=1 params=3 size0=630 cap0=19 unc0=1356 | Kbest=10 size=760 dels=278 adds=408
+polar p=211 gs=1 params=3 size0=632 cap0=6 unc0=5428 | Kbest=10 size=1027 dels=0 adds=394
+polar p=211 gs=1 params=5 size0=1044 cap0=10 unc0=1343 | Kbest=10 size=1078 dels=0 adds=57
+rand p=331 gs=1 params=0.00906344410876133 size0=1020 cap0=13 unc0=4935 | Kbest=11 size=1444 dels=10 adds=434

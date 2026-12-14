@@ -1,0 +1,6 @@
+q= 5 m3 in [20.0, 20] proved=True  Ball 3.5(q+1)=21.0  4q-1=19 (3s)
+   triangle       |W|=15 tau3=5 (exact=True, lb=5.0) |W|+tau3=20 sigma3=-1.0
+   near-triangle  |W|=13 tau3=7 (exact=True, lb=7.0) |W|+tau3=20 sigma3=-1.0
+q= 7 m3 in [26.0, 28] proved=False  Ball 3.5(q+1)=28.0  4q-1=27 (120s)
+   triangle       |W|=21 tau3=7 (exact=True, lb=7.0) |W|+tau3=28 sigma3=+0.0
+   near-triangle  |W|=19 tau3=9 (exact=True, lb=9.0) |W|+tau3=28 sigma3=+0.0

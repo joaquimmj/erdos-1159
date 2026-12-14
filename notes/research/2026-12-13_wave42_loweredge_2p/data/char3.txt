@@ -1,0 +1,6 @@
+q=9 |S|=18 (2q+0) loads {1: 50, 2: 9, 3: 16, 4: 16} ; lines not 1 mod 3: 25 of 91
+   a minimal blocking subset: size 18, loads {1: 50, 2: 9, 3: 16, 4: 16}, lines not 1 mod 3: 25
+   minimal subsets over 200 greedy orders: sizes 18..18 ; 3(q+1)/2 = 15.0
+q=27 |S|=54 (2q+0) loads {1: 470, 2: 27, 3: 52, 4: 208} ; lines not 1 mod 3: 79 of 757
+   a minimal blocking subset: size 54, loads {1: 470, 2: 27, 3: 52, 4: 208}, lines not 1 mod 3: 79
+   minimal subsets over 200 greedy orders: sizes 54..54 ; 3(q+1)/2 = 42.0

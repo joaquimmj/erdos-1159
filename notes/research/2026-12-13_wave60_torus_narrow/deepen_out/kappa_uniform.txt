@@ -1,0 +1,5 @@
+(a) d_t: odd t increasing < 1/e, even t decreasing > 1/e, min = d_3 = 1/3 (t = 2..80, exact)
+    kappa decreasing on (0,1) (grid 1e-4); kappa_t <= kappa(1/3) = 1.5 ln 3 = 1.647918
+    kappa_t, t=2..8: [1.3863, 1.6479, 1.5693, 1.5842, 1.5817, 1.582, 1.582]  limit 1/(1-1/e) = 1.582
+(b) per-curve P(Y=0|r) >= max(d_t,1-beta) and E[Y|r]=beta: 3210 exact cases ok; min slack 0.0000
+(c) 300 random profiles: nu(0) >= exp(-kappa_t mu) >= exp(-1.648 mu) always; min nu(0)/exp(-kappa_t mu) = 1.1049

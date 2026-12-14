@@ -1,0 +1,32 @@
+runs not counted (not UNSAT+VERIFIED): [('W51', 10, [0, 5], -15), ('W51', 10, [0, 4], -15), ('W51', 10, [0, 6], -15)]
+cube  0 0:0,1 1:0,1 2:0,1      split col 3: 55/55 COMPLETE solve   530.9 s max   22.5 s proofs  2.53 GB agg 125da1dd46904ed5  from {'W48': 55}
+cube  1 0:0,1 1:0,1 2:1,2      split col 3: 55/55 COMPLETE solve   380.9 s max   20.8 s proofs  2.41 GB agg d19733904f34d354  from {'W48': 55}
+cube  2 0:0,1 1:0,1 2:2,3      split col 3: 55/55 COMPLETE solve   785.3 s max   37.0 s proofs  3.31 GB agg e1b764f4f3edc6b2  from {'W48': 55}
+cube  3 0:0,1 1:0,1 2:3,4      split col 3: 55/55 COMPLETE solve  1004.2 s max   37.3 s proofs  4.54 GB agg 79c3255404a671e1  from {'W48': 55}
+cube  4 0:0,1 1:0,1 2:4,5      split col 3: 55/55 COMPLETE solve  1704.3 s max  105.6 s proofs  4.68 GB agg 90041e30e9ebb384  from {'W48': 55}
+cube  5 0:0,1 1:0,1 2:5,6      split col 3: 55/55 COMPLETE solve  1344.0 s max   67.0 s proofs  4.84 GB agg 235d5671d8f8f69a  from {'W48': 55}
+cube  6 0:0,1 1:0,1 3:0,1      split col 2: 55/55 COMPLETE solve   601.2 s max   37.8 s proofs  2.60 GB agg cfb8f0d27f74868c  from {'W48': 55}
+cube  7 0:0,1 1:0,1 3:1,2      split col 2: 55/55 COMPLETE solve  1099.5 s max   41.5 s proofs  3.37 GB agg 3ea3ed3f5931ccc5  from {'W48': 41, 'W51': 14}
+cube  8 0:0,1 1:0,1 3:2,3      split col 2: 55/55 COMPLETE solve  2120.0 s max  125.0 s proofs  3.32 GB agg 7d4d7cdf7152957e  from {'W51': 55}
+cube  9 0:0,1 1:0,1 3:3,4      split col 2: 55/55 COMPLETE solve  1758.3 s max  101.2 s proofs  3.42 GB agg 0811cbe280dfb252  from {'W51': 55}
+cube 10 0:0,1 1:0,1 3:4,5      split col 2: 55/55 COMPLETE solve  2657.4 s max  204.9 s proofs  4.97 GB agg d5959117f00b2e2f  from {'W51': 52, 'W51-retry': 3}
+cube 11 0:0,1 1:0,1 3:5,6      split col 2: 55/55 COMPLETE solve  3296.1 s max  176.8 s proofs  4.68 GB agg 42f0110de6577a4d  from {'W51': 55}
+cubes fully refuted (55/55 UNSAT + LRAT VERIFIED + empty clause): 12 of 12
+  W48 solve_s: 116.4 min
+  W48 check_s: 13.5 min
+  W51 solve_s: 169.6 min
+  W51 check_s: 18.7 min
+  W51-retry solve_s: 2.3 min
+  W51-retry check_s: 0.2 min
+independent re-check (binomial encoding, kissat 4.0.4 + drat-trim):
+  cube  7 col 2 pair [7, 9]: rc 20 VERIFIED solve 52.82 s check 37.11 s cnf bccb1433d73513ef drat 646cfd921dd7f912
+  cube  8 col 2 pair [3, 8]: rc 20 VERIFIED solve 100.29 s check 103.68 s cnf b8f5bab8e310df14 drat e1f3c7e106c76ced
+  cube  9 col 2 pair [4, 5]: rc 20 VERIFIED solve 95.29 s check 84.86 s cnf f7ae7d8aa7f3ce2c drat a5a5988239065126
+  cube 11 col 2 pair [2, 6]: rc 20 VERIFIED solve 26.58 s check 31.98 s cnf 591ee031971aa62d drat 206679f7b38c281f
+  cube 10 col 2 pair [5, 9]: rc 20 VERIFIED solve 49.38 s check 40.76 s cnf 681560682064e209 drat b1cfb22c52b98ec3
+  cube  1 col 10 pair [2, 7]: rc 20 VERIFIED solve 7.89 s check 9.7 s cnf c67dee49714e8381 drat d4e04a9c6965946a
+  cube  2 col 10 pair [3, 6]: rc 20 VERIFIED solve 29.75 s check 31.62 s cnf 1fd0fb7fbb818fe9 drat 38e19f2c14cb9c1a
+  cube  3 col 10 pair [4, 9]: rc 20 VERIFIED solve 35.45 s check 32.59 s cnf db593532216af1db drat 5f3a88e572dd0bfe
+  cube  4 col 10 pair [0, 10]: rc 20 VERIFIED solve 22.3 s check 19.44 s cnf 2ec63c6c88858878 drat 0b3d9450b1697a40
+  cube  5 col 10 pair [1, 8]: rc 20 VERIFIED solve 14.88 s check 15.18 s cnf a0ca18cbe3e8f88c drat fcf676d6439152ec
+  cube  6 col 10 pair [5, 9]: rc 20 VERIFIED solve 15.37 s check 9.77 s cnf e44608dcfd7dbca1 drat 1403e740aa628de1

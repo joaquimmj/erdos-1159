@@ -1,0 +1,58 @@
+# Review: W54-tangent-census (adversarial)
+
+Reviewer: independent reviewer, 2026-12-13. Budget: about 30 CPU-min, 1 core, nice 19. My code is in the reviewer scratchpad. It is not stored in the repo and was written without importing pgs.py, gfq.py or census_ilp.py:
+- my own parser and plane arithmetic (every line is a cross product of two points; k_t = q+1 − #distinct secants);
+- my own pruning, with a different seed and order;
+- exact Lemma V identity checks;
+- my own maximum K-free sets, using scipy/HiGHS MILP rather than CP-SAT;
+- my own GF(9) and GF(27) arithmetic for the two-graph.
+
+No other repo file was edited and nothing was committed.
+
+## Per-claim verdicts
+
+| # | Claim | Verdict | Notes |
+|---|---|---|---|
+| 1 | Lemma V identity (C−1)n_1 = Σ_{3≤j≤C−1}(j−2)(C−j)n_j + s(q+s) − (C+2)s(q+1) + 2CN, with equality iff loads ⊂ {1,2,C} | **CONFIRMED (correct, classical, NOT new to the repo)** | Re-derived: Σ(x−2)(C−x) over all lines, with x_L ≥ 1 because S is blocking. Checked as an *exact identity* (not just the inequality) on all 134 distinct sets with p ≤ 60, on 7 Singer/krmu sets at p = 461..797, and on the q = 9 and q = 27 two-graphs: 0 failures. For C = 5 the minimum over s is exactly (4q² − 44q − 9)/16, which is **W16-cap5data identity (I2) / TRIED_LOG line 3817**. For C = 4 it is the W28-p1-mod3stab / W3-supersat4 identity (at s = 2p: t1 = (2p² − 4p + 8 + t3)/3, W28 memo l.98). It is the same method as paper.tex Prop. quad, which uses the weight (x−1)(C−x) (Béres–Illés / Boros). New content: the general-C form, the mean-degree minimisation over σ (0.2190 at σ = 2√2; 0.0811 at σ = √10, both re-derived), and the C ≥ 6 window (roots re-derived: [3,4], [2.586,5.414], [2.438,6.562]). |
+| 2 | Mean tangent degree ≥ 0.219q (C = 4), ≥ 0.081q (C = 5), "up to O(1)" | CONFIRMED | Exact form: n_1/s ≥ [q(σ − (C+1) + 2C/σ) − (C+2) + 2C(q+1)/s]/(C−1). The O(1) term is about −2 for C = 4 and −7/4 for C = 5. |
+| 3 | "No lower bound on min k_t or on percentiles follows from the two moments; needs Σx³" | UNPROVED assertion | No argument or example is given. Label it HEURISTIC. Compare the W28-p2 review, item 5, which made the same kind of point about a similar claim. |
+| 4 | Corollary V+O (smooth Ess_1(7, 0.21) ⇒ c(PG(2,p)) ≥ 5; Ess_1(8, 0.08) ⇒ c ≥ 6, at p ≡ 2 mod 3, all sizes) | **CONFIRMED in substance, MIS-STATED** | The logic (Lemma V gives a point with k_t ≥ mean; W52 Prop O then gives ≥ k_t Fermat points on exactly one tangent) is correct. But Ess is a "q ≥ q0" statement, and the slack is tiny: 0.219q − 2 ≥ 0.21q needs q ≳ 230, and 0.0811q − 1.75 ≥ 0.08q needs q ≳ 1600. So the conclusion holds only for p ≥ max(q0, p1). As written ("at primes p ≡ 2 mod 3") it reads as a statement for every such prime, and p = 11 ≡ 2 mod 3 has c = 4 (Klein; README). Restate it for sufficiently large p, or use Ess_1(7, 0.219 − ε). New *as a combination*: W52 did not combine Prop O with the W16/W28 tangent counts. It remains a reduction to an open, NO-strength hypothesis. |
+| 5 | Lemma FB | CONFIRMED (trivial) | Proof correct: the non-tangent lines through t ∈ I each hold a distinct point of X \ I. The bound is weak (about 3p on 4p-point sets) and is only used as a bound in the code. |
+| 6 | Data: 290 files → 265 distinct sets at 72 primes | CONFIRMED | I parsed every inventory path myself. All sets are blocking with the stated C. The "264 vs 265" gap is not traced; the memo admits this. |
+| 7 | Pre-registered fits (y_10: M2 with LOO 5.82 / 4.54 / 3.60; y_min: M0; y_med: M2) | **CONFIRMED numerically** | I re-ran LOO from census_ilp.tsv with my own code: exact match for min / p10 / med, per-prime min and median. The pre-registration file is timestamped 12:30, before census/fit (12:33–13:14). |
+| 8 | Interpretation "U2 is the generic case among stored prime witnesses, up to O(1) exceptional points" | **OVERSTATED** | (a) W52's U2 requires **k_max = o(p)**, and the memo never tests k_max. 17 of 74 sets at p ≥ 100 (15 of 52 primes) have k_max ≥ 0.1p: torus, kr3 and sweep sets, up to 0.44p, kr3 at p = 397 (k = 133) and krmu at p = 401 (k = 201 = 0.50p). These are tangent-heavy. Prop O reaches them (Fermat at p ≡ 2 mod 3, e.g. 401; the cuspidal variant at any p), so they are *not* U2. The "exceptional points" come in two kinds, k ≤ 3 and k ≈ p/3 to p/2, and only the first kind is mentioned. (b) Aggregation bias: about 13.6 sets per prime at p < 50 against 1.1 at p ≥ 400, so the per-prime minimum is pushed down at small p. The per-prime median also selects M2, so the growth claim survives, but this should be stated. (c) C confound: C = 4–5 dominate p < 50 and C = 8–9 dominate p ≥ 200. My regression over all sets gives p10 ≈ 4.66 − 1.07C + 0.69√p, so the √p effect is not explained by C, but C belongs in the population caveat. (d) At the largest primes the orbit values are not monotone: Singer min k is 14, 12, 10 at p = 461, 499, 631, and krmu k is 12, 9, 18, 30, 33 at 461..1229. "Grows like √p" rests on 3 krmu primes, as the memo partly says. |
+| 9 | Free sets: Prop F (K = 3) covers 19/52; K = 4, 5 fail; K = 6–8 formally cover only via p < 400 | CONFIRMED (as a statement about one seeded M) | On 134 sets at p ≤ 60, wherever my minimal subset equals theirs, my exact HiGHS optimum equals their value or lies inside their [lb..ub] interval. **Pruning dependence:** at p = 19, hesse, s = 48, my M (36 points, min k = 4) has a 3-free maximum of 0, while theirs (39 points) has 8. So coverage counts at p < 400 depend on the pruning order. They are lower bounds on "the best minimal subset", not intrinsic to the witness. Say so. |
+| 10 | Exact K-free ≤ 1 for all K ≤ 8 at every p ≥ 400 | **CONFIRMED independently** | Checked at p = 461 (Singer and krmu), 499, 631, 677, 733 and 797. Singer sets: k ≡ 14, 12/13, 10 (no candidates, so 0). krmu sets: exactly 2 points with k = 1, all others at one constant (12, 9, 18, 30). The two k = 1 points span a **2-secant**, so the maximum is 1. p = 401: m_8 = 1, so the value is trivially exact. For Singer sets T = M, and krmu M = T minus 1 point, so this does not depend on pruning. |
+| 11 | "K needed grows like y_10" | MINOR WORDING | A free set of size p/20 inside |M| ≈ 4p needs K ≥ the ≈1/80-quantile of k, not y_10. These coincide on the orbit sets at p ≥ 400, where all but 1–2 points share one k, but not in general. |
+| 12 | q = 9, 27 controls | CONFIRMED with an inconsistency | My GF(9)/GF(27) two-graph: q = 9 gives loads {2:9, 3:16, 4:16}, n_1 = 50, bound 44.67, k ∈ {1², 3¹⁶}, maximum free set 9. q = 27 gives n_1 = 470, bound 452.67, k ∈ {1², 9⁵²}, maximum free set 1 (K = 3 and K = 8). Both match. Inconsistencies: verdict §5 says "all (1..4)/(1..5)-sets have free sets of 5–16 points", but the table has 0 (K = 3, q = 9, (1..5), s = 16). Verdict §5 says "17–25" for q = 27, the table says 17–22 (K = 3) and 25–26 (K = 8), and the lead summary says 17–26. Several q = 9 entries collapse to the same minimal subset (s = 19/21 → 19; s = 22/23 → 22; (1..5) s = 20/22 and 24/26), so there are fewer distinct test sets than listed. |
+| 13 | "Nothing separates primes from q = 9, 27" | CONFIRMED (weak) | The controls are tiny (q ≤ 27) and the prime data at large p are orbit sets, so the comparison has little power either way. It is fine as stated. |
+| 14 | Novelty: "Lemma V in this tangent form … not found in the repo" | **FALSE as worded** | See row 1: C = 4 and C = 5 are in the repo (W16 I2, W28 I1, W3-supersat4, paper.tex Prop. quad). Only the general-C form, the σ-optimised mean-degree constants and the C ≥ 6 window are not already there. A quick web search found no explicit statement of the general-C tangent form (not exhaustive). |
+| 15 | Hygiene | MINOR | (a) Label collision: "U2" also names the W43/W48/W51 pencil-profile U2 in BARRIERS_INDEX (rows 111, 142, 158). Write "W52-U2" in the TRIED_LOG and BARRIERS text. (b) Verdict §1 calls C ≤ 5 sets "tangent-heavy (U1)", but W52's U1 is *q ≢ 2 mod 3* with large k. Write "tangent-heavy (Prop O class at q ≡ 2 mod 3; U1 otherwise)". (c) No repeat of an earlier TRIED_LOG or BARRIERS entry, beyond the Lemma V overlap in row 1. (d) The memo's file list and compute statement are consistent with out/. |
+
+## REQUIRED edits
+
+1. **Novelty and attribution of Lemma V** (§1, §5, TRIED_LOG draft). State that the C = 4 and C = 5 cases are already in the repo: W16-cap5data (I2), t1 ≥ (4q² − 44q − 9)/16, which equals Lemma V's minimum at C = 5; the W28-p1-mod3stab / W3-supersat4 cap-4 identities; and the method of paper.tex Prop. quad (Béres–Illés / Boros). Claim only the general-C form, the σ-optimised mean-degree constants 0.219 and 0.081, and the C ≥ 6 vacuity window.
+2. **Corollary V+O**: add "for all sufficiently large p ≡ 2 mod 3 (p ≥ max(q0, p1), with p1 ≈ 230 for C = 4 and ≈ 1600 for C = 5 at the stated constants)", or replace 0.21 and 0.08 by φ_C − ε. Note that p = 11 (Klein, c = 4) shows the small-p restriction is not cosmetic.
+3. **U2 verdict** (verdict §3, §2 "Reading", §5, TRIED_LOG "Why it stopped"):
+   - Report k_max. 15/52 primes ≥ 100, including 397 (kr3, 0.34p) and 401 (krmu, 0.50p), have a witness with k_max ≥ 0.1p. These are in the Prop O class (Fermat at p ≡ 2 mod 3, cuspidal at any p), not U2.
+   - Restate as: "the stored witnesses at p ≥ 461 are W52-U2 (orbit-constant k between 9 and 33) up to 2 points with k = 1; at p ≤ 401 a sizable minority is tangent-heavy".
+   - Delete "outside every class W52's reductions reach" for the population as a whole.
+4. **Population caveat**: add the C confound (C = 4–5 at small p, 8–9 at large p) and the sets-per-prime aggregation bias (about 13.6 against 1.1).
+5. **Free-set coverage at p < 400**: state that the values depend on the pruning order (example: p = 19 hesse s = 48 gives 3-free maximum 0 or 8 for two pruning orders), so the coverage counts are lower bounds for "best minimal subset".
+6. Relabel the sentence "No lower bound on min k_t … needs Σx³" as HEURISTIC.
+7. Replace "the K needed grows like y_10" by "K must be at least the ≈ 1/80-quantile of k on M, which on the p ≥ 400 orbit sets equals the common orbit value 9–33".
+8. Fix the q = 9/27 numbers in verdict §5 so they match the table: q = 9 includes a 0 at K = 3; q = 27 is 17–22 at K = 3 and 25–26 at K = 8. Note the duplicate minimal subsets among the q = 9 test sets.
+9. Write "W52-U1/U2/U3" throughout to avoid the clash with the pencil-profile "U2" in BARRIERS_INDEX, and correct "tangent-heavy (U1)" for C ≤ 5.
+
+## GO / NO-GO
+
+**NO-GO as a route to proof** (I agree with the lead), with the edits above. What is worth keeping:
+- the general-C Lemma V with the σ-optimised constants and the C ≥ 6 window (classical method, partly already in the repo);
+- Corollary V+O as an asymptotic reduction of NO_4 and NO_5 at p ≡ 2 mod 3 to an open Ess hypothesis;
+- the independently confirmed exact fact that every stored witness at p ≥ 461 has maximum K-free set ≤ 1 for K ≤ 8.
+
+The pre-registered statistics reproduce exactly. Their reading as "U2 is generic" must be narrowed: k_max = o(p) was never tested and fails for 15 of 52 primes ≥ 100.
+
+Sources consulted (literature; no new attribution found): [Blocking sets from a union of plane curves, arXiv 2510.15332](https://arxiv.org/abs/2510.15332), [Blocking set (Wikipedia)](https://en.wikipedia.org/wiki/Blocking_set).
+
+SURVIVES AS ROUTE TO PROOF: no — Lemma V is the classical standard-equation identity, and its C = 4, 5 cases were already in the repo (W16, W28). Corollary V+O only reduces NO_4 and NO_5 asymptotically to the open Ess hypothesis. The census shows no fixed-K Prop F_K covers any stored witness at p ≥ 400. The "bounded loads ⇒ structure" gap is untouched.

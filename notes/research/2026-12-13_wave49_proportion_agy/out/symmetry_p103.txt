@@ -1,0 +1,3 @@
+cyc (y:z:x)        fixes S: True  (|S n f(S)| = 315 of 315)
+diag (x:wy:w^2z)   fixes S: True  (|S n f(S)| = 315 of 315)
+inv (y:x:z)        fixes S: True  (|S n f(S)| = 315 of 315)

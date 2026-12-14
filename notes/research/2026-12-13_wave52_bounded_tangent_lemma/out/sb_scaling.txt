@@ -1,0 +1,8 @@
+q=   8 |S_B|=23 (tangent lines of S_B: 2) |E|=9 |gT n E|=2 | T-first: |Smin|=17 loads 1..6 ess E=7 (0.875 q) | random: |Smin|=18 loads 1..6 ess E=6 (0.750 q)
+q=   8 |S_B|=23 (tangent lines of S_B: 2) |E|=9 |gT n E|=3 | T-first: |Smin|=17 loads 1..5 ess E=9 (1.125 q) | random: |Smin|=18 loads 1..6 ess E=4 (0.500 q)
+q=  32 |S_B|=95 (tangent lines of S_B: 2) |E|=33 |gT n E|=1 | T-first: |Smin|=91 loads 1..9 ess E=29 (0.906 q) | random: |Smin|=85 loads 1..9 ess E=15 (0.469 q)
+q=  32 |S_B|=95 (tangent lines of S_B: 2) |E|=33 |gT n E|=3 | T-first: |Smin|=93 loads 1..9 ess E=29 (0.906 q) | random: |Smin|=86 loads 1..9 ess E=19 (0.594 q)
+q= 128 |S_B|=383 (tangent lines of S_B: 2) |E|=129 |gT n E|=3 | T-first: |Smin|=428 loads 1..9 ess E=100 (0.781 q) | random: |Smin|=405 loads 1..9 ess E=66 (0.516 q)
+q= 128 |S_B|=383 (tangent lines of S_B: 2) |E|=129 |gT n E|=1 | T-first: |Smin|=415 loads 1..9 ess E=84 (0.656 q) | random: |Smin|=403 loads 1..9 ess E=60 (0.469 q)
+q= 512 |S_B|=1535 (tangent lines of S_B: 2) |E|=513 |gT n E|=1 | T-first: |Smin|=1691 loads 1..9 ess E=233 (0.455 q) | random: |Smin|=1604 loads 1..9 ess E=119 (0.232 q)
+q= 512 |S_B|=1535 (tangent lines of S_B: 2) |E|=513 |gT n E|=0 | T-first: |Smin|=1689 loads 1..9 ess E=229 (0.447 q) | random: |Smin|=1601 loads 1..9 ess E=118 (0.230 q)

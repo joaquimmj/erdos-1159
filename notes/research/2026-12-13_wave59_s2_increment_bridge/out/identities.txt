@@ -1,0 +1,8 @@
+Singer p=5 N=31 |D|=6  max||D^|^2-p|=2.66e-15  max|L^-S^conj(D^)|=7.12e-15  max transfer error=0.00e+00
+Singer p=7 N=57 |D|=8  max||D^|^2-p|=4.44e-15  max|L^-S^conj(D^)|=7.97e-15  max transfer error=2.84e-14
+Singer p=11 N=133 |D|=12  max||D^|^2-p|=8.88e-15  max|L^-S^conj(D^)|=1.78e-14  max transfer error=5.68e-14
+Singer p=13 N=183 |D|=14  max||D^|^2-p|=1.07e-14  max|L^-S^conj(D^)|=4.80e-14  max transfer error=5.68e-14
+Singer p=23 N=553 |D|=24  max||D^|^2-p|=2.84e-14  max|L^-S^conj(D^)|=1.27e-13  max transfer error=4.55e-13
+Torus p=7: max | |J|^2 - (p or 1) | = 1.60e-14 ; Jacobi load formula max err = 5.61e-15 ; transfer max err = 6.66e-16
+Torus p=11: max | |J|^2 - (p or 1) | = 5.33e-14 ; Jacobi load formula max err = 4.95e-15 ; transfer max err = 6.66e-16
+Torus p=13: max | |J|^2 - (p or 1) | = 1.33e-13 ; Jacobi load formula max err = 2.05e-14 ; transfer max err = 6.66e-16

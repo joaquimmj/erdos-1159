@@ -1,0 +1,160 @@
+c RoundingSat 2
+c branch master
+c commit d4edbf7
+c #variables 73 #constraints 225
+c #Conflicts:       1000 | #Constraints:       1224
+c #Conflicts:       2000 | #Constraints:       2224
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:       3000 | #Constraints:       2193
+c #Conflicts:       4000 | #Constraints:       3193
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:       5000 | #Constraints:       2598
+c #Conflicts:       6000 | #Constraints:       3598
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:       7000 | #Constraints:       2600
+c #Conflicts:       8000 | #Constraints:       3600
+c #Conflicts:       9000 | #Constraints:       4600
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      10000 | #Constraints:       3300
+c #Conflicts:      11000 | #Constraints:       4300
+c #Conflicts:      12000 | #Constraints:       5300
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      13000 | #Constraints:       3749
+c #Conflicts:      14000 | #Constraints:       4749
+c #Conflicts:      15000 | #Constraints:       5749
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      16000 | #Constraints:       3974
+c #Conflicts:      17000 | #Constraints:       4974
+c #Conflicts:      18000 | #Constraints:       5974
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      19000 | #Constraints:       3986
+c #Conflicts:      20000 | #Constraints:       4986
+c #Conflicts:      21000 | #Constraints:       5986
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      22000 | #Constraints:       3792
+c #Conflicts:      23000 | #Constraints:       4792
+c #Conflicts:      24000 | #Constraints:       5792
+c #Conflicts:      25000 | #Constraints:       6792
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      26000 | #Constraints:       4396
+c #Conflicts:      27000 | #Constraints:       5396
+c #Conflicts:      28000 | #Constraints:       6396
+c #Conflicts:      29000 | #Constraints:       7396
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      30000 | #Constraints:       4799
+c #Conflicts:      31000 | #Constraints:       5799
+c #Conflicts:      32000 | #Constraints:       6799
+c #Conflicts:      33000 | #Constraints:       7799
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      34000 | #Constraints:       5001
+c #Conflicts:      35000 | #Constraints:       6001
+c #Conflicts:      36000 | #Constraints:       7001
+c #Conflicts:      37000 | #Constraints:       8001
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      38000 | #Constraints:       5005
+c #Conflicts:      39000 | #Constraints:       6005
+c #Conflicts:      40000 | #Constraints:       7005
+c #Conflicts:      41000 | #Constraints:       8005
+c INPROCESSING
+c GARBAGE COLLECT
+c #Conflicts:      42000 | #Constraints:       4805
+c #Conflicts:      43000 | #Constraints:       5805
+c #Conflicts:      44000 | #Constraints:       6805
+c cpu time 1.60541 s
+c deterministic time 101072095 1.01e+08
+c optimization time 4.5e-05 s
+c total solve time 1.60538 s
+c core-guided solve time 0 s
+c propagation time 0.977578 s
+c conflict analysis time 0.494308 s
+c propagations 876662
+c resolve steps 282605
+c decisions 65567
+c conflicts 44724
+c restarts 126
+c inprocessing phases 13
+c input clauses 77
+c input cardinalities 79
+c input general constraints 69
+c input average constraint length 28.86
+c input average constraint degree 19.72
+c learned clauses 38654
+c learned cardinalities 145
+c learned general constraints 5924
+c learned average constraint length 21.05
+c learned average constraint degree 2.53
+c watched constraints 5347
+c counting constraints 646
+c gcd simplifications 409
+c detected cardinalities 0
+c weakened non-implied lits 486301
+c weakened non-implying lits 1222
+c original variables 73
+c clausal propagations 193849
+c cardinality propagations 580794
+c watched propagations 22431
+c counting propagations 33408
+c watch lookups 31396062
+c watch backjump lookups 18754896
+c watch checks 42770114
+c propagation checks 2507755
+c constraint additions 3714143
+c trail pops 986895
+c formula constraints 225
+c learned constraints 44723
+c bound constraints 0
+c core-guided constraints 0
+c encountered formula constraints 234280
+c encountered learned constraints 93049
+c encountered bound constraints 0
+c encountered core-guided constraints 0
+c LP total time 0 s
+c LP solve time 0 s
+c LP constraints added 0
+c LP constraints removed 0
+c LP pivots internal 0
+c LP pivots root 0
+c LP calls 0
+c LP optimalities 0
+c LP no pivot count 0
+c LP infeasibilities 0
+c LP valid Farkas constraints 0
+c LP learned Farkas constraints 0
+c LP basis resets 0
+c LP cycling count 0
+c LP singular count 0
+c LP no primal count 0
+c LP no farkas count 0
+c LP other issue count 0
+c LP Gomory cuts 0
+c LP learned cuts 0
+c LP deleted cuts 0
+c LP encountered Gomory constraints 0
+c LP encountered Farkas constraints 0
+c LP encountered learned Farkas constraints 0
+c CG auxiliary variables introduced 0
+c CG solutions found 0
+c CG cores constructed 0
+c CG core cardinality constraints returned 0
+c CG unit cores 0
+c CG single cores 0
+c CG blocks removed during cardinality reduction 0
+c CG first core best 0
+c CG decision core best 0
+c CG core reduction tie 0
+c CG core degree average 0.00
+c CG core slack average 0.00
+c CG core upper bound improvements 0
+s UNSATISFIABLE

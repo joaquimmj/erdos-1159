@@ -1,0 +1,43 @@
+q=16: sizes [25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+  q=16 s=25: budget exhausted (UNKNOWN)
+  q=16 s=25: 0 sets
+  q=16 s=26: budget exhausted (UNKNOWN)
+  q=16 s=26: 0 sets
+  q=16 s=27: budget exhausted (UNKNOWN)
+  q=16 s=27: 0 sets
+  q=16 s=28: budget exhausted (UNKNOWN)
+  q=16 s=28: 0 sets
+  q=16 s=29: budget exhausted (UNKNOWN)
+  q=16 s=29: 0 sets
+  q=16 s=30: budget exhausted (UNKNOWN)
+  q=16 s=30: 0 sets
+  q=16 s=31: budget exhausted (UNKNOWN)
+  q=16 s=31: 0 sets
+  q=16 s=32: budget exhausted (UNKNOWN)
+  q=16 s=32: 0 sets
+  q=16 s=33: budget exhausted (UNKNOWN)
+  q=16 s=33: 0 sets
+  q=16 s=34: budget exhausted (UNKNOWN)
+  q=16 s=34: 0 sets
+  q=16 s=35: budget exhausted (UNKNOWN)
+  q=16 s=35: 0 sets
+  q=16 s=36: budget exhausted (UNKNOWN)
+  q=16 s=36: 0 sets
+  q=16 s=37: budget exhausted (UNKNOWN)
+  q=16 s=37: 0 sets
+  q=16 s=38: budget exhausted (UNKNOWN)
+  q=16 s=38: 0 sets
+  q=16 s=39: budget exhausted (UNKNOWN)
+  q=16 s=39: 0 sets
+  q=16 s=40: budget exhausted (UNKNOWN)
+  q=16 s=40: 0 sets
+  q=16 s=41: budget exhausted (UNKNOWN)
+  q=16 s=41: 0 sets
+  q=16 s=42: budget exhausted (UNKNOWN)
+  q=16 s=42: 0 sets
+  q=16 s=43: budget exhausted (UNKNOWN)
+  q=16 s=43: 0 sets
+  q=16 s=44: budget exhausted (UNKNOWN)
+  q=16 s=44: 0 sets
+
+SUMMARY (q, class): #sets, min D, #Z nonempty, tests, failures

@@ -1,0 +1,30 @@
+q 9 K 1: blocking A' (with 0) 0, best cap None
+q 9 K 2: blocking A' (with 0) 0, best cap None
+q 9 K 3: blocking A' (with 0) 16, best cap 4
+q 9 K 4: blocking A' (with 0) 52, best cap 6
+q 9 K 5: blocking A' (with 0) 70, best cap 6
+q 9 K 6: blocking A' (with 0) 56, best cap 7
+q 9 exact pencil optimum over K <= 6: 4
+q 13 K 1: blocking A' (with 0) 0, best cap None
+q 13 K 2: blocking A' (with 0) 0, best cap None
+q 13 K 3: blocking A' (with 0) 15, best cap 6
+q 13 K 4: blocking A' (with 0) 160, best cap 6
+q 13 K 5: blocking A' (with 0) 465, best cap 7
+q 13 K 6: blocking A' (with 0) 786, best cap 8
+q 13 exact pencil optimum over K <= 6: 6
+q 27 K 1: blocking A' (with 0) 0, best cap None
+q 27 K 2: blocking A' (with 0) 0, best cap None
+q 27 K 3: blocking A' (with 0) 0, best cap None
+q 27 K 4: blocking A' (with 0) 468, best cap 8
+q 27 K 5: blocking A' (with 0) 8905, best cap 8
+q 27 K 6: blocking A' (with 0) 55562, best cap 9
+q 27 K 7: blocking A' (with 0) 218218, best cap 10
+q 27 exact pencil optimum over K <= 7: 8
+q 31 K 1: blocking A' (with 0) 0, best cap None
+q 31 K 2: blocking A' (with 0) 0, best cap None
+q 31 K 3: blocking A' (with 0) 0, best cap None
+q 31 K 4: blocking A' (with 0) 500, best cap 8
+q 31 K 5: blocking A' (with 0) 13965, best cap 8
+q 31 K 6: blocking A' (with 0) 113106, best cap 9
+q 31 K 7: blocking A' (with 0) 548835, best cap 10
+q 31 exact pencil optimum over K <= 7: 8

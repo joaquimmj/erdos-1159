@@ -1,0 +1,61 @@
+W19 sets_q8[0] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[1] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[2] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[3] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[4] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[5] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[6] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[7] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[8] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[9] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[10] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[11] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[12] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[13] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[14] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[15] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[16] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[17] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[18] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[19] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[20] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[21] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[22] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[23] q=8 |S|=23 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[24] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[25] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q8[26] q=8 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[0] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[1] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[2] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[3] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[4] q=9 |S|=28 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[5] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[6] q=9 |S|=22 loads 1..4  pencil-restricted points: {'U23': 3}
+W19 sets_q9[7] q=9 |S|=28 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[8] q=9 |S|=28 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[9] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[10] q=9 |S|=19 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[11] q=9 |S|=22 loads 1..4  pencil-restricted points: {'U23': 3}
+W19 sets_q9[12] q=9 |S|=22 loads 1..4  pencil-restricted points: {'U23': 3}
+W19 sets_q9[13] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[14] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[15] q=9 |S|=28 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[16] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[17] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[18] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[19] q=9 |S|=22 loads 1..4  pencil-restricted points: {'U23': 3}
+W19 sets_q9[20] q=9 |S|=20 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[21] q=9 |S|=22 loads 1..4  pencil-restricted points: {'U23': 3}
+W19 sets_q9[22] q=9 |S|=18 loads 1..4  pencil-restricted points: {}
+W19 sets_q9[23] q=9 |S|=28 loads 1..4  pencil-restricted points: {}
+W19 sets_q16[0] q=16 |S|=39 loads 1..4  pencil-restricted points: {}
+W19 sets_q16[1] q=16 |S|=39 loads 1..4  pencil-restricted points: {}
+W19 sets_q16[2] q=16 |S|=39 loads 1..4  pencil-restricted points: {}
+W19-charfilter[0] q=27 |S|=54 loads 1..4  pencil-restricted points: {}
+data[0] q=27 |S|=54 loads 1..4  pencil-restricted points: {}
+results/q7_cap4.txt q=7 |S|=16 loads 1..4  pencil-restricted points: {}
+results/q11_cap4.txt q=11 |S|=21 loads 1..4  pencil-restricted points: {}
+results/q13_cap5.txt q=13 |S|=29 loads 1..5  pencil-restricted points: {}
+results/q17_cap5.txt q=17 |S|=44 loads 1..5  pencil-restricted points: {}
+results/q19_cap5.txt q=19 |S|=50 loads 1..5  pencil-restricted points: {}

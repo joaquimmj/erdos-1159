@@ -1,0 +1,8 @@
+p=13 s=29 loads[1,5] k=4: identity max|err|=1.78e-15  max z=2.88  null median=2.98 (5%,95%)=(2.88,3.05)
+p=13 s=29 loads[1,5] k=6: identity max|err|=8.88e-16  max z=2.72  null median=2.75 (5%,95%)=(2.63,3.06)
+p=17 s=44 loads[1,5] k=4: identity max|err|=2.66e-15  max z=3.37  null median=3.37 (5%,95%)=(3.02,3.56)
+p=17 s=44 loads[1,5] k=8: identity max|err|=5.33e-15  max z=3.29  null median=3.14 (5%,95%)=(2.82,3.53)
+p=19 s=50 loads[1,5] k=4: identity max|err|=1.78e-15  max z=3.20  null median=3.35 (5%,95%)=(3.13,3.67)
+p=19 s=50 loads[1,5] k=9: identity max|err|=3.55e-15  max z=3.20  null median=3.31 (5%,95%)=(2.93,3.67)
+p=23 s=56 loads[1,5] k=4: identity max|err|=3.55e-15  max z=3.40  null median=3.58 (5%,95%)=(3.23,3.75)
+p=23 s=56 loads[1,5] k=11: identity max|err|=5.33e-15  max z=3.19  null median=3.37 (5%,95%)=(3.10,3.80)

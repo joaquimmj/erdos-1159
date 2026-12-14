@@ -1,0 +1,28 @@
+== prime witnesses: exact N_d, 20 random affine sets of equal size each ==
+p11 q11_cap4.txt [1..4] N3 =     4.255 | random n=20: mean    3.016 sd    0.068 median    3.014 range [2.89, 3.13] | z = +18.16  robust z = +14.94  z(log) = +15.24  #random >= witness: 0/20
+p11 q11_cap4.txt [1..4] N4 =     5.572 | random n=20: mean   18.953 sd   26.624 median   12.449 range [5.04, 126.13] | z =  -0.50  robust z =  -0.77  z(log) =  -1.00  #random >= witness: 18/20
+p11 q11_cap4.txt [1..4] N5 =   183.264 | random n=20: mean 627803751.876 sd 2751076608.583 median 4738021.451 range [181.20, 12315430109.74] | z =  -0.23  robust z =  -0.67  z(log) =  -1.90  #random >= witness: 19/20
+   (3s)
+p13 q13_cap5.txt [1..5] N3 =     2.946 | random n=20: mean    2.997 sd    0.057 median    3.005 range [2.92, 3.15] | z =  -0.90  robust z =  -1.07  z(log) =  -0.91  #random >= witness: 16/20
+p13 q13_cap5.txt [1..5] N4 =     5.415 | random n=20: mean    9.355 sd    9.060 median    6.512 range [5.10, 46.75] | z =  -0.43  robust z =  -0.87  z(log) =  -0.75  #random >= witness: 18/20
+p13 q13_cap5.txt [1..5] N5 =  1382.991 | random n=20: mean 121288681.002 sd 534333525.407 median 51083.904 range [635.29, 2391372667.73] | z =  -0.23  robust z =  -0.81  z(log) =  -1.41  #random >= witness: 19/20
+   (13s)
+p17 PG2_17_cap5_s33_ [1..5] N3 =     2.992 | random n=20: mean    3.008 sd    0.034 median    3.011 range [2.96, 3.08] | z =  -0.47  robust z =  -0.47  z(log) =  -0.47  #random >= witness: 11/20
+p17 PG2_17_cap5_s33_ [1..5] N4 =     6.714 | random n=20: mean   10.601 sd   11.696 median    6.226 range [4.67, 55.86] | z =  -0.33  robust z =  +0.30  z(log) =  -0.29  #random >= witness: 9/20
+p17 PG2_17_cap5_s33_ [1..5] N5 =  8151.912 | random n=20: mean 462965939.029 sd 1191054937.240 median 219437.159 range [502.71, 4422282024.41] | z =  -0.39  robust z =  -0.67  z(log) =  -0.88  #random >= witness: 18/20
+   (158s)
+p19 PG2_19_cap5_s33_ [1..5] N3 =     3.151 | random n=20: mean    3.018 sd    0.031 median    3.015 range [2.98, 3.09] | z =  +4.34  robust z =  +4.42  z(log) =  +4.26  #random >= witness: 0/20
+p19 PG2_19_cap5_s33_ [1..5] N4 =    15.061 | random n=20: mean    8.355 sd    6.628 median    6.055 range [5.05, 34.55] | z =  +1.01  robust z =  +7.14  z(log) =  +1.57  #random >= witness: 1/20
+p19 PG2_19_cap5_s33_ [1..5] N5 = 356726.804 | random n=20: mean 68956118.403 sd 236713475.033 median 571996.174 range [4865.28, 1061168121.91] | z =  -0.29  robust z =  -0.28  z(log) =  -0.29  #random >= witness: 10/20
+   (455s)
+p23 PG2_23_cap5_s69_ [1..5] N3 =     2.983 | random n=20: mean    3.002 sd    0.010 median    2.999 range [2.99, 3.02] | z =  -1.85  robust z =  -2.32  z(log) =  -1.86  #random >= witness: 20/20
+p23 PG2_23_cap5_s69_ [1..5] N4 =     4.027 | random n=20: mean    5.469 sd    1.415 median    4.958 range [4.38, 10.78] | z =  -1.02  robust z =  -1.69  z(log) =  -1.37  #random >= witness: 20/20
+   (29s)
+p31 PG2_31_cap5_s75_ [1..5] N3 =     3.000 | random n=20: mean    3.005 sd    0.009 median    3.003 range [2.99, 3.02] | z =  -0.54  robust z =  -0.45  z(log) =  -0.54  #random >= witness: 13/20
+p31 PG2_31_cap5_s75_ [1..5] N4 =     4.081 | random n=20: mean    4.687 sd    0.242 median    4.670 range [4.41, 5.47] | z =  -2.51  robust z =  -2.57  z(log) =  -2.76  #random >= witness: 20/20
+   (179s)
+== q = 27 two-graph: exact N_3, N_4 vs 20 random; N_5 vs 6 random ==
+q27 two-graph [1..4]   N3 =     4.080 | random n=20: mean    3.006 sd    0.011 median    3.007 range [2.98, 3.02] | z = +95.63  robust z = +79.83  z(log) = +81.69  #random >= witness: 0/20
+q27 two-graph [1..4]   N4 =     8.467 | random n=20: mean    5.237 sd    0.542 median    5.082 range [4.52, 6.66] | z =  +5.96  robust z =  +7.98  z(log) =  +4.88  #random >= witness: 0/20
+q27 two-graph [1..4]   N5 =     8.573 | random n=6: mean 4504100.838 sd 6466896.562 median 808416.696 range [1787.75, 15192023.52] | z =  -0.70  robust z =  -0.83  z(log) =  -3.39  #random >= witness: 6/6
+   (265s)

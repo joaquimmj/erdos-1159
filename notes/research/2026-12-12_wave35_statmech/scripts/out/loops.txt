@@ -1,0 +1,9 @@
+q=3 C=4 s=7: rho=-0.06918  q*rho=-0.208  N*rho=-0.9  #triangles*rho^3=-7.748e-02
+q=5 C=4 s=13: rho=-0.06889  q*rho=-0.344  N*rho=-2.1  #triangles*rho^3=-1.267e+00
+q=9 C=4 s=18: rho=-0.05030  q*rho=-0.453  N*rho=-4.6  #triangles*rho^3=-1.407e+01
+q=11 C=4 s=21: rho=-0.04374  q*rho=-0.481  N*rho=-5.8  #triangles*rho^3=-2.962e+01
+q=13 C=5 s=30: rho=-0.02696  q*rho=-0.350  N*rho=-4.9  #triangles*rho^3=-1.838e+01
+q=27 C=4 s=54: rho=-0.01880  q*rho=-0.508  N*rho=-14.2  #triangles*rho^3=-4.618e+02
+q=81 C=4 s=162: rho=-0.00649  q*rho=-0.526  N*rho=-43.1  #triangles*rho^3=-1.319e+04
+q=461 C=8 s=1813: rho=-0.00043  q*rho=-0.199  N*rho=-91.8  #triangles*rho^3=-1.288e+05
+q=1229 C=9 s=4915: rho=-0.00011  q*rho=-0.141  N*rho=-173.6  #triangles*rho^3=-8.714e+05

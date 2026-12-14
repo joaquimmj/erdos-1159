@@ -1,0 +1,606 @@
+43 hesse nP=17 maxorb=216 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=1.0
+43 hesse_sub nP=65 maxorb=36 C=8 edge2p+5=UNSAT min=93 proven=True calls=6 excess=7 t=2.6
+43 hesse_sub nP=65 maxorb=36 C=7 edge2p+5=UNSAT min=99 proven=True calls=6 excess=13 t=5.5
+43 hesse_sub nP=65 maxorb=36 C=6 edge2p+5=UNSAT min=117 proven=True calls=4 excess=31 t=9.4
+43 hesse_sub nP=65 maxorb=36 C=5 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=9.6
+43 hesse36 nP=129 maxorb=18 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.1
+43 hesse36 nP=129 maxorb=18 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=16.3
+43 hesse36 nP=129 maxorb=18 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=24.4
+43 hesse36 nP=129 maxorb=18 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=24.4
+43 klein nP=19 maxorb=168 C=8 edge2p+5=UNSAT min=101 proven=True calls=5 excess=15 t=0.8
+43 klein nP=19 maxorb=168 C=7 edge2p+5=UNSAT min=101 proven=True calls=3 excess=15 t=0.8
+43 klein nP=19 maxorb=168 C=6 edge2p+5=UNSAT min=101 proven=True calls=3 excess=15 t=0.9
+43 klein nP=19 maxorb=168 C=5 edge2p+5=UNSAT min=101 proven=True calls=3 excess=15 t=0.9
+43 octa nP=97 maxorb=24 C=8 edge2p+5=SAT min=81 proven=True calls=3 excess=-5 t=11.9
+43 octa nP=97 maxorb=24 C=7 edge2p+5=SAT min=89 proven=True calls=2 excess=3 t=22.8
+43 octa nP=97 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=22.8
+43 octa nP=97 maxorb=24 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=22.8
+43 tetra nP=171 maxorb=12 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.3
+43 tetra nP=171 maxorb=12 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=16.5
+43 tetra nP=171 maxorb=12 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=24.7
+43 tetra nP=171 maxorb=12 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=24.7
+43 singer:631:1 nP=3 maxorb=631 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+43 torus:2 nP=97 maxorb=24 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.2
+43 torus:2 nP=97 maxorb=24 C=7 edge2p+5=SAT min=89 proven=False calls=2 excess=3 t=20.3
+43 torus:2 nP=97 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=20.3
+43 torus:2 nP=97 maxorb=24 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=20.3
+43 torus:3 nP=49 maxorb=54 C=8 edge2p+5=UNSAT min=93 proven=True calls=6 excess=7 t=0.9
+43 torus:3 nP=49 maxorb=54 C=7 edge2p+5=UNSAT min=102 proven=True calls=4 excess=16 t=1.6
+43 torus:3 nP=49 maxorb=54 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=1.7
+43 torus:6 nP=17 maxorb=216 C=8 edge2p+5=UNSAT min=129 proven=True calls=3 excess=43 t=0.0
+43 torus:6 nP=17 maxorb=216 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+43 torus:7 nP=15 maxorb=294 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+43 torus:14 nP=7 maxorb=588 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 torus:21 nP=5 maxorb=1323 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 torus:42 nP=3 maxorb=1764 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 toruscyc:3 nP=81 maxorb=27 C=8 edge2p+5=UNSAT min=93 proven=True calls=7 excess=7 t=5.2
+43 toruscyc:3 nP=81 maxorb=27 C=7 edge2p+5=UNSAT min=102 proven=True calls=5 excess=16 t=12.4
+43 toruscyc:3 nP=81 maxorb=27 C=6 edge2p+5=UNSAT min=None proven=False calls=2 excess=None t=21.3
+43 toruscyc:3 nP=81 maxorb=27 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=21.3
+43 toruscyc:6 nP=25 maxorb=108 C=8 edge2p+5=UNSAT min=111 proven=True calls=4 excess=25 t=0.2
+43 toruscyc:6 nP=25 maxorb=108 C=7 edge2p+5=UNSAT min=111 proven=True calls=3 excess=25 t=0.3
+43 toruscyc:6 nP=25 maxorb=108 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+43 toruscyc:7 nP=21 maxorb=147 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 toruscyc:14 nP=9 maxorb=588 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 toruscyc:21 nP=5 maxorb=1323 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 toruscyc:42 nP=3 maxorb=1764 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 cnd:4 nP=507 maxorb=4 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.6
+43 cnd:4 nP=507 maxorb=4 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=17.2
+43 cnd:4 nP=507 maxorb=4 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=25.5
+43 cnd:4 nP=507 maxorb=4 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=25.5
+43 cnd:11 nP=109 maxorb=22 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 cnd:22 nP=109 maxorb=22 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 cnd:44 nP=67 maxorb=44 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 csd:3 nP=339 maxorb=6 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.2
+43 csd:3 nP=339 maxorb=6 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=16.5
+43 csd:3 nP=339 maxorb=6 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=24.8
+43 csd:3 nP=339 maxorb=6 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=24.8
+43 csd:6 nP=185 maxorb=12 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.2
+43 csd:6 nP=185 maxorb=12 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=16.5
+43 csd:6 nP=185 maxorb=12 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=24.6
+43 csd:6 nP=185 maxorb=12 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=24.6
+43 csd:7 nP=159 maxorb=14 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=8.2
+43 csd:7 nP=159 maxorb=14 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=16.3
+43 csd:7 nP=159 maxorb=14 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=24.4
+43 csd:7 nP=159 maxorb=14 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=24.4
+43 csd:14 nP=93 maxorb=28 C=8 edge2p+5=UNSAT min=120 proven=False calls=3 excess=34 t=13.5
+43 csd:14 nP=93 maxorb=28 C=7 edge2p+5=UNSAT min=120 proven=False calls=3 excess=34 t=27.9
+43 csd:14 nP=93 maxorb=28 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=27.9
+43 csd:14 nP=93 maxorb=28 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=27.9
+43 csd:21 nP=69 maxorb=42 C=8 edge2p+5=UNSAT min=None proven=False calls=2 excess=None t=8.8
+43 csd:21 nP=69 maxorb=42 C=7 edge2p+5=UNSAT min=None proven=False calls=2 excess=None t=17.9
+43 csd:21 nP=69 maxorb=42 C=6 edge2p+5=UNSAT min=None proven=False calls=2 excess=None t=26.9
+43 csd:21 nP=69 maxorb=42 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=26.9
+43 csd:42 nP=47 maxorb=84 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.4
+43 nsf:44 nP=45 maxorb=44 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 nsf:88 nP=23 maxorb=88 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+43 nsf:132 nP=17 maxorb=132 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+DONE 282s
+47 singer:37:1 nP=21 maxorb=111 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+47 singer:61:1 nP=13 maxorb=183 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 torus:23 nP=5 maxorb=1587 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 torus:46 nP=3 maxorb=2116 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 toruscyc:23 nP=5 maxorb=1587 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 toruscyc:46 nP=3 maxorb=2116 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 cnd:3 nP=401 SKIPPED (too many orbits)
+47 cnd:4 nP=601 SKIPPED (too many orbits)
+47 cnd:6 nP=401 SKIPPED (too many orbits)
+47 cnd:8 nP=313 SKIPPED (too many orbits)
+47 cnd:12 nP=217 SKIPPED (too many orbits)
+47 cnd:16 nP=169 SKIPPED (too many orbits)
+47 cnd:24 nP=121 SKIPPED (too many orbits)
+47 cnd:48 nP=73 SKIPPED (too many orbits)
+47 csd:23 nP=75 SKIPPED (too many orbits)
+47 csd:46 nP=51 maxorb=92 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.5
+47 nsf:48 nP=49 maxorb=48 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+47 nsf:96 nP=25 maxorb=96 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 singer:7:1 nP=137 SKIPPED (too many orbits)
+53 singer:409:1 nP=3 maxorb=1227 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 torus:4 nP=43 maxorb=96 C=8 edge2p+5=UNSAT min=159 proven=True calls=3 excess=53 t=0.2
+53 torus:4 nP=43 maxorb=96 C=7 edge2p+5=UNSAT min=159 proven=True calls=3 excess=53 t=0.3
+53 torus:4 nP=43 maxorb=96 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+53 torus:13 nP=9 maxorb=1014 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 torus:26 nP=5 maxorb=2028 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 torus:52 nP=3 maxorb=2704 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 toruscyc:4 nP=71 SKIPPED (too many orbits)
+53 toruscyc:13 nP=11 maxorb=507 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 toruscyc:26 nP=5 maxorb=2028 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 toruscyc:52 nP=3 maxorb=2704 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 cnd:3 nP=505 SKIPPED (too many orbits)
+53 cnd:6 nP=505 SKIPPED (too many orbits)
+53 cnd:9 nP=187 SKIPPED (too many orbits)
+53 cnd:18 nP=187 SKIPPED (too many orbits)
+53 cnd:27 nP=81 SKIPPED (too many orbits)
+53 cnd:54 nP=81 SKIPPED (too many orbits)
+53 csd:4 nP=393 SKIPPED (too many orbits)
+53 csd:13 nP=139 SKIPPED (too many orbits)
+53 csd:26 nP=85 SKIPPED (too many orbits)
+53 csd:52 nP=57 maxorb=104 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=1.0
+53 nsf:54 nP=55 maxorb=54 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+53 nsf:108 nP=29 maxorb=108 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+59 icosa nP=75 maxorb=60 C=8 edge2p+5=UNSAT min=135 proven=True calls=7 excess=17 t=2.3
+59 icosa nP=75 maxorb=60 C=7 edge2p+5=UNSAT min=135 proven=True calls=6 excess=17 t=3.8
+59 icosa nP=75 maxorb=60 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=4.8
+59 torus:29 nP=5 maxorb=2523 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+59 torus:58 nP=3 maxorb=3364 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+59 toruscyc:29 nP=5 maxorb=2523 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+59 toruscyc:58 nP=3 maxorb=3364 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+59 cnd:3 nP=621 SKIPPED (too many orbits)
+59 cnd:4 nP=931 SKIPPED (too many orbits)
+59 cnd:5 nP=385 SKIPPED (too many orbits)
+59 cnd:6 nP=621 SKIPPED (too many orbits)
+59 cnd:10 nP=385 SKIPPED (too many orbits)
+59 cnd:12 nP=331 SKIPPED (too many orbits)
+59 cnd:15 nP=149 SKIPPED (too many orbits)
+59 cnd:20 nP=211 SKIPPED (too many orbits)
+59 cnd:30 nP=149 SKIPPED (too many orbits)
+59 cnd:60 nP=91 SKIPPED (too many orbits)
+59 csd:29 nP=93 SKIPPED (too many orbits)
+59 csd:58 nP=63 SKIPPED (too many orbits)
+59 nsf:60 nP=61 SKIPPED (too many orbits)
+59 nsf:120 nP=31 maxorb=120 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 hesse nP=29 maxorb=216 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=2.0
+61 hesse_sub nP=123 SKIPPED (too many orbits)
+61 icosa nP=81 maxorb=60 C=8 edge2p+5=UNSAT min=141 proven=True calls=4 excess=19 t=4.4
+61 icosa nP=81 maxorb=60 C=7 edge2p+5=UNSAT min=147 proven=True calls=3 excess=25 t=7.7
+61 icosa nP=81 maxorb=60 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=10.3
+61 singer:13:1 nP=99 SKIPPED (too many orbits)
+61 singer:39:1 nP=33 maxorb=117 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+61 singer:97:1 nP=15 maxorb=291 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+61 singer:291:1 nP=5 maxorb=873 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+61 singer:1261:1 nP=3 maxorb=1261 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+61 torus:3 nP=89 SKIPPED (too many orbits)
+61 torus:4 nP=55 maxorb=96 C=8 edge2p+5=UNSAT min=159 proven=True calls=3 excess=37 t=0.9
+61 torus:4 nP=55 maxorb=96 C=7 edge2p+5=UNSAT min=159 proven=True calls=3 excess=37 t=1.4
+61 torus:4 nP=55 maxorb=96 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=1.6
+61 torus:5 nP=39 maxorb=150 C=8 edge2p+5=UNSAT min=143 proven=True calls=3 excess=21 t=0.1
+61 torus:5 nP=39 maxorb=150 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+61 torus:6 nP=29 maxorb=216 C=8 edge2p+5=UNSAT min=129 proven=True calls=3 excess=7 t=0.1
+61 torus:6 nP=29 maxorb=216 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+61 torus:10 nP=15 maxorb=600 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 torus:12 nP=11 maxorb=864 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 torus:15 nP=9 maxorb=1350 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 torus:20 nP=7 maxorb=1200 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 torus:30 nP=5 maxorb=2700 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 torus:60 nP=3 maxorb=3600 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 toruscyc:3 nP=155 SKIPPED (too many orbits)
+61 toruscyc:4 nP=93 SKIPPED (too many orbits)
+61 toruscyc:5 nP=63 SKIPPED (too many orbits)
+61 toruscyc:6 nP=45 maxorb=108 C=8 edge2p+5=UNSAT min=129 proven=True calls=4 excess=7 t=0.5
+61 toruscyc:6 nP=45 maxorb=108 C=7 edge2p+5=UNSAT min=147 proven=True calls=3 excess=25 t=0.8
+61 toruscyc:6 nP=45 maxorb=108 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.9
+61 toruscyc:10 nP=21 maxorb=300 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+61 toruscyc:12 nP=15 maxorb=432 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 toruscyc:15 nP=11 maxorb=675 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+61 toruscyc:20 nP=9 maxorb=1200 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+61 toruscyc:30 nP=5 maxorb=2700 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+61 toruscyc:60 nP=3 maxorb=3600 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+61 cnd:31 nP=93 SKIPPED (too many orbits)
+61 cnd:62 nP=93 SKIPPED (too many orbits)
+61 csd:3 nP=663 SKIPPED (too many orbits)
+61 csd:4 nP=513 SKIPPED (too many orbits)
+61 csd:5 nP=411 SKIPPED (too many orbits)
+61 csd:6 nP=353 SKIPPED (too many orbits)
+61 csd:10 nP=225 SKIPPED (too many orbits)
+61 csd:12 nP=193 SKIPPED (too many orbits)
+61 csd:15 nP=159 SKIPPED (too many orbits)
+61 csd:20 nP=129 SKIPPED (too many orbits)
+61 csd:30 nP=97 SKIPPED (too many orbits)
+61 csd:60 nP=65 SKIPPED (too many orbits)
+61 nsf:62 nP=63 SKIPPED (too many orbits)
+61 nsf:124 nP=33 maxorb=124 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+61 nsf:186 nP=23 maxorb=186 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+67 hesse nP=33 maxorb=216 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=2.3
+67 hesse_sub nP=145 SKIPPED (too many orbits)
+67 singer:7:1 nP=219 SKIPPED (too many orbits)
+67 singer:21:1 nP=73 SKIPPED (too many orbits)
+67 singer:31:1 nP=51 maxorb=93 C=8 edge2p+5=UNSAT min=186 proven=True calls=3 excess=52 t=0.8
+67 singer:31:1 nP=51 maxorb=93 C=7 edge2p+5=UNSAT min=186 proven=True calls=3 excess=52 t=1.1
+67 singer:31:1 nP=51 maxorb=93 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=1.6
+67 singer:49:1 nP=33 maxorb=147 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.7
+67 singer:93:1 nP=17 maxorb=279 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.4
+67 singer:147:1 nP=11 maxorb=441 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+67 singer:217:1 nP=9 maxorb=651 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+67 singer:651:1 nP=3 maxorb=1953 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+67 singer:1519:1 nP=3 maxorb=1519 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.4
+67 torus:3 nP=105 SKIPPED (too many orbits)
+67 torus:6 nP=33 maxorb=216 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+67 torus:11 nP=15 maxorb=726 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+67 torus:22 nP=7 maxorb=1452 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+67 torus:33 nP=5 maxorb=3267 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+67 torus:66 nP=3 maxorb=4356 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+67 toruscyc:3 nP=185 SKIPPED (too many orbits)
+67 toruscyc:6 nP=53 maxorb=108 C=8 edge2p+5=UNSAT min=165 proven=True calls=3 excess=31 t=0.4
+67 toruscyc:6 nP=53 maxorb=108 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.7
+67 toruscyc:11 nP=21 maxorb=363 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+67 toruscyc:22 nP=9 maxorb=1452 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+67 toruscyc:33 nP=5 maxorb=3267 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+67 toruscyc:66 nP=3 maxorb=4356 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+67 cnd:4 nP=1191 SKIPPED (too many orbits)
+67 cnd:17 nP=169 SKIPPED (too many orbits)
+67 cnd:34 nP=169 SKIPPED (too many orbits)
+67 cnd:68 nP=103 SKIPPED (too many orbits)
+67 csd:3 nP=795 SKIPPED (too many orbits)
+67 csd:6 nP=421 SKIPPED (too many orbits)
+67 csd:11 nP=243 SKIPPED (too many orbits)
+67 csd:22 nP=141 SKIPPED (too many orbits)
+67 csd:33 nP=105 SKIPPED (too many orbits)
+67 csd:66 nP=71 SKIPPED (too many orbits)
+67 nsf:68 nP=69 SKIPPED (too many orbits)
+67 nsf:136 nP=35 maxorb=136 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+67 nsf:204 nP=25 maxorb=204 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+71 klein nP=41 maxorb=168 C=8 edge2p+5=UNSAT min=189 proven=True calls=3 excess=47 t=2.2
+71 klein nP=41 maxorb=168 C=7 edge2p+5=UNSAT min=189 proven=True calls=3 excess=47 t=2.6
+71 klein nP=41 maxorb=168 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=2.7
+71 icosa nP=105 maxorb=60 C=8 edge2p+5=SAT min=147 proven=True calls=2 excess=5 t=6.1
+71 icosa nP=105 maxorb=60 C=7 edge2p+5=SAT min=147 proven=True calls=2 excess=5 t=12.1
+71 icosa nP=105 maxorb=60 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=18.9
+71 torus:5 nP=49 maxorb=150 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+71 torus:7 nP=29 maxorb=294 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+71 torus:10 nP=17 maxorb=600 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+71 torus:14 nP=11 maxorb=1176 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+71 torus:35 nP=5 maxorb=3675 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+71 torus:70 nP=3 maxorb=4900 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+71 toruscyc:5 nP=81 SKIPPED (too many orbits)
+71 toruscyc:7 nP=45 maxorb=147 C=8 edge2p+5=UNSAT min=199 proven=True calls=3 excess=57 t=0.2
+71 toruscyc:7 nP=45 maxorb=147 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.4
+71 toruscyc:10 nP=25 maxorb=300 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+71 toruscyc:14 nP=15 maxorb=588 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+71 toruscyc:35 nP=5 maxorb=3675 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+71 toruscyc:70 nP=3 maxorb=4900 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+71 cnd:3 nP=889 SKIPPED (too many orbits)
+71 cnd:4 nP=1333 SKIPPED (too many orbits)
+71 cnd:6 nP=889 SKIPPED (too many orbits)
+71 cnd:8 nP=685 SKIPPED (too many orbits)
+71 cnd:9 nP=321 SKIPPED (too many orbits)
+71 cnd:12 nP=469 SKIPPED (too many orbits)
+71 cnd:18 nP=321 SKIPPED (too many orbits)
+71 cnd:24 nP=253 SKIPPED (too many orbits)
+71 cnd:36 nP=181 SKIPPED (too many orbits)
+71 cnd:72 nP=109 SKIPPED (too many orbits)
+71 csd:5 nP=549 SKIPPED (too many orbits)
+71 csd:7 nP=403 SKIPPED (too many orbits)
+71 csd:10 nP=297 SKIPPED (too many orbits)
+71 csd:14 nP=223 SKIPPED (too many orbits)
+71 csd:35 nP=111 SKIPPED (too many orbits)
+71 csd:70 nP=75 SKIPPED (too many orbits)
+71 nsf:72 nP=73 SKIPPED (too many orbits)
+71 nsf:144 nP=37 maxorb=144 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 hesse nP=39 maxorb=216 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=3.3
+73 hesse_sub nP=171 SKIPPED (too many orbits)
+73 singer:1801:1 nP=3 maxorb=1801 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.5
+73 torus:3 nP=123 SKIPPED (too many orbits)
+73 torus:4 nP=75 SKIPPED (too many orbits)
+73 torus:6 nP=39 maxorb=216 C=8 edge2p+5=UNSAT min=201 proven=True calls=3 excess=55 t=0.1
+73 torus:6 nP=39 maxorb=216 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 torus:8 nP=25 maxorb=384 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+73 torus:9 nP=21 maxorb=486 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+73 torus:12 nP=15 maxorb=864 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+73 torus:18 nP=9 maxorb=1944 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+73 torus:24 nP=7 maxorb=1728 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+73 torus:36 nP=5 maxorb=3888 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 torus:72 nP=3 maxorb=5184 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 toruscyc:3 nP=219 SKIPPED (too many orbits)
+73 toruscyc:4 nP=129 SKIPPED (too many orbits)
+73 toruscyc:6 nP=63 SKIPPED (too many orbits)
+73 toruscyc:8 nP=39 maxorb=192 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 toruscyc:9 nP=31 maxorb=243 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 toruscyc:12 nP=21 maxorb=432 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 toruscyc:18 nP=11 maxorb=972 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 toruscyc:24 nP=9 maxorb=1728 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+73 toruscyc:36 nP=5 maxorb=3888 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+73 toruscyc:72 nP=3 maxorb=5184 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+73 cnd:37 nP=111 SKIPPED (too many orbits)
+73 cnd:74 nP=111 SKIPPED (too many orbits)
+73 csd:3 nP=939 SKIPPED (too many orbits)
+73 csd:4 nP=723 SKIPPED (too many orbits)
+73 csd:6 nP=495 SKIPPED (too many orbits)
+73 csd:8 nP=381 SKIPPED (too many orbits)
+73 csd:9 nP=339 SKIPPED (too many orbits)
+73 csd:12 nP=267 SKIPPED (too many orbits)
+73 csd:18 nP=191 SKIPPED (too many orbits)
+73 csd:24 nP=153 SKIPPED (too many orbits)
+73 csd:36 nP=115 SKIPPED (too many orbits)
+73 csd:72 nP=77 SKIPPED (too many orbits)
+73 nsf:74 nP=75 SKIPPED (too many orbits)
+73 nsf:148 nP=39 maxorb=148 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+73 nsf:222 nP=27 maxorb=222 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+79 hesse nP=43 maxorb=216 C=8 edge2p+5=UNSAT min=237 proven=True calls=3 excess=79 t=3.0
+79 hesse nP=43 maxorb=216 C=7 edge2p+5=UNSAT min=237 proven=True calls=3 excess=79 t=3.1
+79 hesse nP=43 maxorb=216 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=3.2
+79 hesse_sub nP=197 SKIPPED (too many orbits)
+79 icosa nP=127 maxorb=60 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=7.2
+79 icosa nP=127 maxorb=60 C=7 edge2p+5=UNSAT min=215 proven=False calls=3 excess=57 t=17.8
+79 icosa nP=127 maxorb=60 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=17.8
+79 icosa nP=127 maxorb=60 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=17.8
+79 singer:7:1 nP=303 SKIPPED (too many orbits)
+79 singer:21:1 nP=101 SKIPPED (too many orbits)
+79 singer:43:1 nP=51 maxorb=129 C=8 edge2p+5=UNSAT min=215 proven=True calls=3 excess=57 t=0.8
+79 singer:43:1 nP=51 maxorb=129 C=7 edge2p+5=UNSAT min=215 proven=True calls=3 excess=57 t=1.1
+79 singer:43:1 nP=51 maxorb=129 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=1.2
+79 singer:49:1 nP=45 maxorb=147 C=8 edge2p+5=UNSAT min=196 proven=True calls=3 excess=38 t=0.9
+79 singer:49:1 nP=45 maxorb=147 C=7 edge2p+5=UNSAT min=196 proven=True calls=3 excess=38 t=1.3
+79 singer:49:1 nP=45 maxorb=147 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=1.4
+79 singer:129:1 nP=17 maxorb=387 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.4
+79 singer:147:1 nP=15 maxorb=441 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+79 singer:301:1 nP=9 maxorb=903 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.4
+79 singer:903:1 nP=3 maxorb=2709 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.4
+79 singer:2107:1 nP=3 maxorb=2107 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+79 torus:3 nP=141 SKIPPED (too many orbits)
+79 torus:6 nP=43 maxorb=216 C=8 edge2p+5=UNSAT min=237 proven=True calls=3 excess=79 t=0.4
+79 torus:6 nP=43 maxorb=216 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.5
+79 torus:13 nP=15 maxorb=1014 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+79 torus:26 nP=7 maxorb=2028 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+79 torus:39 nP=5 maxorb=4563 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+79 torus:78 nP=3 maxorb=6084 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+79 toruscyc:3 nP=253 SKIPPED (too many orbits)
+79 toruscyc:6 nP=71 SKIPPED (too many orbits)
+79 toruscyc:13 nP=21 maxorb=507 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+79 toruscyc:26 nP=9 maxorb=2028 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+79 toruscyc:39 nP=5 maxorb=4563 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+79 toruscyc:78 nP=3 maxorb=6084 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+79 cnd:4 nP=1641 SKIPPED (too many orbits)
+79 cnd:5 nP=673 SKIPPED (too many orbits)
+79 cnd:8 nP=841 SKIPPED (too many orbits)
+79 cnd:10 nP=673 SKIPPED (too many orbits)
+79 cnd:16 nP=441 SKIPPED (too many orbits)
+79 cnd:20 nP=361 SKIPPED (too many orbits)
+79 cnd:40 nP=201 SKIPPED (too many orbits)
+79 cnd:80 nP=121 SKIPPED (too many orbits)
+79 csd:3 nP=1095 SKIPPED (too many orbits)
+79 csd:6 nP=575 SKIPPED (too many orbits)
+79 csd:13 nP=285 SKIPPED (too many orbits)
+79 csd:26 nP=165 SKIPPED (too many orbits)
+79 csd:39 nP=123 SKIPPED (too many orbits)
+79 csd:78 nP=83 SKIPPED (too many orbits)
+79 nsf:80 nP=81 SKIPPED (too many orbits)
+79 nsf:160 nP=41 maxorb=160 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+79 nsf:240 nP=29 maxorb=240 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+83 singer:19:1 nP=123 SKIPPED (too many orbits)
+83 singer:367:1 nP=7 maxorb=1101 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+83 torus:41 nP=5 maxorb=5043 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+83 torus:82 nP=3 maxorb=6724 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+83 toruscyc:41 nP=5 maxorb=5043 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+83 toruscyc:82 nP=3 maxorb=6724 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.0
+83 cnd:3 nP=1205 SKIPPED (too many orbits)
+83 cnd:4 nP=1807 SKIPPED (too many orbits)
+83 cnd:6 nP=1205 SKIPPED (too many orbits)
+83 cnd:7 nP=541 SKIPPED (too many orbits)
+83 cnd:12 nP=631 SKIPPED (too many orbits)
+83 cnd:14 nP=541 SKIPPED (too many orbits)
+83 cnd:21 nP=209 SKIPPED (too many orbits)
+83 cnd:28 nP=295 SKIPPED (too many orbits)
+83 cnd:42 nP=209 SKIPPED (too many orbits)
+83 cnd:84 nP=127 SKIPPED (too many orbits)
+83 csd:41 nP=129 SKIPPED (too many orbits)
+83 csd:82 nP=87 SKIPPED (too many orbits)
+83 nsf:84 nP=85 SKIPPED (too many orbits)
+83 nsf:168 nP=43 maxorb=168 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 icosa nP=157 maxorb=60 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=7.6
+89 icosa nP=157 maxorb=60 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=14.0
+89 icosa nP=157 maxorb=60 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=20.2
+89 icosa nP=157 maxorb=60 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=20.2
+89 torus:4 nP=105 SKIPPED (too many orbits)
+89 torus:8 nP=33 maxorb=384 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+89 torus:11 nP=21 maxorb=726 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 torus:22 nP=9 maxorb=2904 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 torus:44 nP=5 maxorb=5808 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 torus:88 nP=3 maxorb=7744 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 toruscyc:4 nP=185 SKIPPED (too many orbits)
+89 toruscyc:8 nP=53 maxorb=192 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.4
+89 toruscyc:11 nP=31 maxorb=363 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 toruscyc:22 nP=11 maxorb=1452 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 toruscyc:44 nP=5 maxorb=5808 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 toruscyc:88 nP=3 maxorb=7744 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+89 cnd:3 nP=1381 SKIPPED (too many orbits)
+89 cnd:5 nP=847 SKIPPED (too many orbits)
+89 cnd:6 nP=1381 SKIPPED (too many orbits)
+89 cnd:9 nP=491 SKIPPED (too many orbits)
+89 cnd:10 nP=847 SKIPPED (too many orbits)
+89 cnd:15 nP=313 SKIPPED (too many orbits)
+89 cnd:18 nP=491 SKIPPED (too many orbits)
+89 cnd:30 nP=313 SKIPPED (too many orbits)
+89 cnd:45 nP=135 SKIPPED (too many orbits)
+89 cnd:90 nP=135 SKIPPED (too many orbits)
+89 csd:4 nP=1059 SKIPPED (too many orbits)
+89 csd:8 nP=553 SKIPPED (too many orbits)
+89 csd:11 nP=411 SKIPPED (too many orbits)
+89 csd:22 nP=231 SKIPPED (too many orbits)
+89 csd:44 nP=139 SKIPPED (too many orbits)
+89 csd:88 nP=93 SKIPPED (too many orbits)
+89 nsf:90 nP=91 SKIPPED (too many orbits)
+89 nsf:180 nP=47 maxorb=180 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 hesse nP=61 SKIPPED (too many orbits)
+97 hesse_sub nP=291 SKIPPED (too many orbits)
+97 singer:3169:1 nP=3 maxorb=3169 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.5
+97 torus:3 nP=205 SKIPPED (too many orbits)
+97 torus:4 nP=123 SKIPPED (too many orbits)
+97 torus:6 nP=61 SKIPPED (too many orbits)
+97 torus:8 nP=39 maxorb=384 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 torus:12 nP=21 maxorb=864 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 torus:16 nP=15 maxorb=1536 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+97 torus:24 nP=9 maxorb=3456 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 torus:32 nP=7 maxorb=3072 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+97 torus:48 nP=5 maxorb=6912 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+97 torus:96 nP=3 maxorb=9216 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 toruscyc:3 nP=375 SKIPPED (too many orbits)
+97 toruscyc:4 nP=219 SKIPPED (too many orbits)
+97 toruscyc:6 nP=103 SKIPPED (too many orbits)
+97 toruscyc:8 nP=63 SKIPPED (too many orbits)
+97 toruscyc:12 nP=31 maxorb=432 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 toruscyc:16 nP=21 maxorb=768 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 toruscyc:24 nP=11 maxorb=1728 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 toruscyc:32 nP=9 maxorb=3072 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 toruscyc:48 nP=5 maxorb=6912 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 toruscyc:96 nP=3 maxorb=9216 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 cnd:7 nP=729 SKIPPED (too many orbits)
+97 cnd:14 nP=729 SKIPPED (too many orbits)
+97 cnd:49 nP=147 SKIPPED (too many orbits)
+97 cnd:98 nP=147 SKIPPED (too many orbits)
+97 csd:3 nP=1635 SKIPPED (too many orbits)
+97 csd:4 nP=1251 SKIPPED (too many orbits)
+97 csd:6 nP=851 SKIPPED (too many orbits)
+97 csd:8 nP=651 SKIPPED (too many orbits)
+97 csd:12 nP=451 SKIPPED (too many orbits)
+97 csd:16 nP=351 SKIPPED (too many orbits)
+97 csd:24 nP=251 SKIPPED (too many orbits)
+97 csd:32 nP=201 SKIPPED (too many orbits)
+97 csd:48 nP=151 SKIPPED (too many orbits)
+97 csd:96 nP=101 SKIPPED (too many orbits)
+97 nsf:98 nP=99 SKIPPED (too many orbits)
+97 nsf:196 nP=51 maxorb=196 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+97 nsf:294 nP=35 maxorb=294 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 icosa nP=199 maxorb=60 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=7.8
+101 icosa nP=199 maxorb=60 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=14.1
+101 icosa nP=199 maxorb=60 C=6 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=20.3
+101 icosa nP=199 maxorb=60 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=20.3
+101 torus:4 nP=131 SKIPPED (too many orbits)
+101 torus:5 nP=89 SKIPPED (too many orbits)
+101 torus:10 nP=29 maxorb=600 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 torus:20 nP=11 maxorb=2400 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 torus:25 nP=9 maxorb=3750 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 torus:50 nP=5 maxorb=7500 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 torus:100 nP=3 maxorb=10000 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 toruscyc:4 nP=235 SKIPPED (too many orbits)
+101 toruscyc:5 nP=155 SKIPPED (too many orbits)
+101 toruscyc:10 nP=45 maxorb=300 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 toruscyc:20 nP=15 maxorb=1200 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 toruscyc:25 nP=11 maxorb=1875 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 toruscyc:50 nP=5 maxorb=7500 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 toruscyc:100 nP=3 maxorb=10000 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+101 cnd:3 nP=1769 SKIPPED (too many orbits)
+101 cnd:6 nP=1769 SKIPPED (too many orbits)
+101 cnd:17 nP=355 SKIPPED (too many orbits)
+101 cnd:34 nP=355 SKIPPED (too many orbits)
+101 cnd:51 nP=153 SKIPPED (too many orbits)
+101 cnd:102 nP=153 SKIPPED (too many orbits)
+101 csd:4 nP=1353 SKIPPED (too many orbits)
+101 csd:5 nP=1083 SKIPPED (too many orbits)
+101 csd:10 nP=573 SKIPPED (too many orbits)
+101 csd:20 nP=313 SKIPPED (too many orbits)
+101 csd:25 nP=259 SKIPPED (too many orbits)
+101 csd:50 nP=157 SKIPPED (too many orbits)
+101 csd:100 nP=105 SKIPPED (too many orbits)
+101 nsf:102 nP=103 SKIPPED (too many orbits)
+101 nsf:204 nP=53 maxorb=204 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.1
+DONE 155s
+61 hesse_sub nP=123 maxorb=36 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=6.5
+61 hesse_sub nP=123 maxorb=36 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=12.6
+61 hesse_sub nP=123 maxorb=36 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.6
+61 hesse_sub nP=123 maxorb=36 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.6
+61 singer:13:1 nP=99 maxorb=39 C=8 edge2p+5=UNSAT min=156 proven=True calls=5 excess=34 t=8.6
+61 singer:13:1 nP=99 maxorb=39 C=7 edge2p+5=UNSAT min=None proven=False calls=1 excess=None t=12.3
+61 singer:13:1 nP=99 maxorb=39 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.3
+61 singer:13:1 nP=99 maxorb=39 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.3
+61 torus:3 nP=89 maxorb=54 C=8 edge2p+5=UNSAT min=129 proven=True calls=7 excess=7 t=9.0
+61 torus:3 nP=89 maxorb=54 C=7 edge2p+5=UNSAT min=156 proven=False calls=3 excess=34 t=13.8
+61 torus:3 nP=89 maxorb=54 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.8
+61 torus:3 nP=89 maxorb=54 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.8
+61 toruscyc:4 nP=93 maxorb=48 C=8 edge2p+5=UNSAT min=159 proven=True calls=4 excess=37 t=4.3
+61 toruscyc:4 nP=93 maxorb=48 C=7 edge2p+5=UNSAT min=159 proven=True calls=3 excess=37 t=6.2
+61 toruscyc:4 nP=93 maxorb=48 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=7.7
+61 toruscyc:5 nP=63 maxorb=75 C=8 edge2p+5=UNSAT min=143 proven=True calls=3 excess=21 t=0.5
+61 toruscyc:5 nP=63 maxorb=75 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.8
+DONE 47s
+67 singer:21:1 nP=73 maxorb=63 C=8 edge2p+5=UNSAT min=189 proven=True calls=3 excess=55 t=0.8
+67 singer:21:1 nP=73 maxorb=63 C=7 edge2p+5=UNSAT min=189 proven=True calls=3 excess=55 t=1.4
+67 singer:21:1 nP=73 maxorb=63 C=6 edge2p+5=UNSAT min=189 proven=True calls=3 excess=55 t=2.0
+67 singer:21:1 nP=73 maxorb=63 C=5 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=2.5
+67 torus:3 nP=105 maxorb=54 C=8 edge2p+5=UNSAT min=165 proven=True calls=4 excess=31 t=11.4
+67 torus:3 nP=105 maxorb=54 C=7 edge2p+5=UNSAT min=None proven=False calls=1 excess=None t=13.9
+67 torus:3 nP=105 maxorb=54 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.9
+67 torus:3 nP=105 maxorb=54 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.9
+DONE 16s
+71 toruscyc:5 nP=81 maxorb=75 C=8 edge2p+5=UNSAT min=193 proven=True calls=3 excess=51 t=0.7
+71 toruscyc:5 nP=81 maxorb=75 C=7 edge2p+5=UNSAT min=193 proven=True calls=3 excess=51 t=1.6
+71 toruscyc:5 nP=81 maxorb=75 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=1.9
+DONE 2s
+73 torus:3 nP=123 maxorb=54 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=6.2
+73 torus:3 nP=123 maxorb=54 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=12.3
+73 torus:3 nP=123 maxorb=54 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.3
+73 torus:3 nP=123 maxorb=54 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.3
+73 torus:4 nP=75 maxorb=96 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.7
+73 toruscyc:4 nP=129 maxorb=48 C=8 edge2p+5=UNSAT min=211 proven=False calls=3 excess=65 t=13.7
+73 toruscyc:4 nP=129 maxorb=48 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.7
+73 toruscyc:4 nP=129 maxorb=48 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.7
+73 toruscyc:4 nP=129 maxorb=48 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.7
+73 toruscyc:6 nP=63 maxorb=108 C=8 edge2p+5=UNSAT min=165 proven=True calls=4 excess=19 t=0.4
+73 toruscyc:6 nP=63 maxorb=108 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.6
+DONE 27s
+79 singer:21:1 nP=101 maxorb=63 C=8 edge2p+5=UNSAT min=189 proven=True calls=4 excess=31 t=6.7
+79 singer:21:1 nP=101 maxorb=63 C=7 edge2p+5=UNSAT min=210 proven=False calls=2 excess=52 t=12.1
+79 singer:21:1 nP=101 maxorb=63 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.1
+79 singer:21:1 nP=101 maxorb=63 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.1
+79 toruscyc:6 nP=71 maxorb=108 C=8 edge2p+5=UNSAT min=237 proven=True calls=3 excess=79 t=0.5
+79 toruscyc:6 nP=71 maxorb=108 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.7
+DONE 13s
+83 singer:19:1 nP=123 maxorb=57 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=6.2
+83 singer:19:1 nP=123 maxorb=57 C=7 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=12.3
+83 singer:19:1 nP=123 maxorb=57 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.3
+83 singer:19:1 nP=123 maxorb=57 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=12.3
+DONE 12s
+89 torus:4 nP=105 maxorb=96 C=8 edge2p+5=UNSAT min=255 proven=True calls=3 excess=77 t=3.6
+89 torus:4 nP=105 maxorb=96 C=7 edge2p+5=UNSAT min=255 proven=True calls=3 excess=77 t=5.1
+89 torus:4 nP=105 maxorb=96 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=5.8
+DONE 6s
+97 hesse nP=61 maxorb=216 C=8 edge2p+5=UNSAT min=237 proven=True calls=4 excess=43 t=3.5
+97 hesse nP=61 maxorb=216 C=7 edge2p+5=UNSAT min=237 proven=True calls=3 excess=43 t=3.7
+97 hesse nP=61 maxorb=216 C=6 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=3.8
+97 torus:4 nP=123 maxorb=96 C=8 edge2p+5=UNSAT min=287 proven=True calls=3 excess=93 t=7.9
+97 torus:4 nP=123 maxorb=96 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=10.3
+97 torus:6 nP=61 maxorb=216 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.2
+97 toruscyc:6 nP=103 maxorb=108 C=8 edge2p+5=UNSAT min=273 proven=True calls=3 excess=79 t=2.3
+97 toruscyc:6 nP=103 maxorb=108 C=7 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=2.9
+97 toruscyc:8 nP=63 maxorb=192 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.3
+DONE 17s
+101 torus:4 nP=131 maxorb=96 C=8 edge2p+5=UNSAT min=303 proven=True calls=3 excess=101 t=13.4
+101 torus:4 nP=131 maxorb=96 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.4
+101 torus:4 nP=131 maxorb=96 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.4
+101 torus:4 nP=131 maxorb=96 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=13.4
+101 torus:5 nP=89 maxorb=150 C=8 edge2p+5=UNSAT min=None proven=True calls=2 excess=None t=0.7
+DONE 14s
+47 octa nP=113 maxorb=24 C=8 edge2p+5=UNSAT min=105 proven=True calls=5 excess=11 t=78.1
+47 octa nP=113 maxorb=24 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=78.1
+47 octa nP=113 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=78.1
+47 octa nP=113 maxorb=24 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=78.1
+DONE 78s
+53 octa nP=141 maxorb=24 C=8 edge2p+5=SAT min=105 proven=False calls=2 excess=-1 t=73.8
+53 octa nP=141 maxorb=24 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=73.8
+53 octa nP=141 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=73.8
+53 octa nP=141 maxorb=24 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=73.8
+DONE 74s
+59 octa nP=171 maxorb=24 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=45.3
+59 octa nP=171 maxorb=24 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.3
+59 octa nP=171 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.3
+59 octa nP=171 maxorb=24 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.3
+DONE 45s
+61 octa nP=183 maxorb=24 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=45.4
+61 octa nP=183 maxorb=24 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.4
+61 octa nP=183 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.4
+61 octa nP=183 maxorb=24 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.4
+DONE 45s
+67 octa nP=217 maxorb=24 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=45.4
+67 octa nP=217 maxorb=24 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.4
+67 octa nP=217 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.4
+67 octa nP=217 maxorb=24 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.4
+DONE 45s
+73 octa nP=255 maxorb=24 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=45.7
+73 octa nP=255 maxorb=24 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.7
+73 octa nP=255 maxorb=24 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.7
+73 octa nP=255 maxorb=24 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=45.7
+DONE 46s
+79 icosa nP=127 maxorb=60 C=8 edge2p+5=UNSAT min=185 proven=True calls=5 excess=27 t=35.9
+79 icosa nP=127 maxorb=60 C=7 edge2p+5=UNSAT min=195 proven=False calls=3 excess=37 t=46.4
+79 icosa nP=127 maxorb=60 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=46.4
+79 icosa nP=127 maxorb=60 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=46.4
+DONE 46s
+89 icosa nP=157 maxorb=60 C=8 edge2p+5=UNSAT min=225 proven=False calls=4 excess=47 t=52.4
+89 icosa nP=157 maxorb=60 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=52.4
+89 icosa nP=157 maxorb=60 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=52.4
+89 icosa nP=157 maxorb=60 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=52.4
+DONE 52s
+101 icosa nP=199 maxorb=60 C=8 edge2p+5=TIMEOUT min=None proven=False calls=1 excess=None t=46.8
+101 icosa nP=199 maxorb=60 C=7 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=46.8
+101 icosa nP=199 maxorb=60 C=6 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=46.8
+101 icosa nP=199 maxorb=60 C=5 edge2p+5=TIMEOUT min=None proven=False calls=0 excess=None t=46.8
+DONE 47s

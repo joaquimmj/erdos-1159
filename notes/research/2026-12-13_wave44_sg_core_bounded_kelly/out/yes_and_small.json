@@ -1,0 +1,131 @@
+[
+ {
+  "name": "q9 Baer subplane",
+  "n": 13,
+  "lo": 1,
+  "hi": 4,
+  "core": 13,
+  "bound": 13,
+  "status": "OPTIMAL",
+  "spec": {
+   "4": 13
+  },
+  "random": [
+   4,
+   4
+  ]
+ },
+ {
+  "name": "q9 Hermitian unital",
+  "n": 28,
+  "lo": 1,
+  "hi": 4,
+  "core": 28,
+  "bound": 28,
+  "status": "OPTIMAL",
+  "spec": {
+   "4": 63
+  },
+  "random": [
+   7,
+   10
+  ]
+ },
+ {
+  "name": "q9 gamma {(x,x^3)} (not blocking)",
+  "n": 9,
+  "lo": 0,
+  "hi": 3,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "random": [
+   4,
+   4
+  ]
+ },
+ {
+  "name": "q27 two-graph + ideal pt",
+  "n": 54,
+  "lo": 1,
+  "hi": 4,
+  "core": 27,
+  "bound": 27,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 117
+  },
+  "random": [
+   7,
+   6
+  ]
+ },
+ {
+  "name": "p11 q11_cap4.txt",
+  "n": 21,
+  "lo": 1,
+  "hi": 4,
+  "core": 21,
+  "bound": 21,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 28,
+   "4": 21
+  },
+  "random": [
+   6,
+   6
+  ]
+ },
+ {
+  "name": "p13 q13_cap5.txt",
+  "n": 29,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "random": [
+   7,
+   6
+  ]
+ },
+ {
+  "name": "p17 q17_cap5.txt",
+  "n": 44,
+  "lo": 1,
+  "hi": 5,
+  "core": 5,
+  "bound": 5,
+  "status": "OPTIMAL",
+  "spec": {
+   "5": 1
+  },
+  "random": [
+   7,
+   9
+  ]
+ },
+ {
+  "name": "p19 q19_cap5.txt",
+  "n": 50,
+  "lo": 1,
+  "hi": 5,
+  "core": 9,
+  "bound": 9,
+  "status": "OPTIMAL",
+  "spec": {
+   "3": 12
+  },
+  "random": [
+   8,
+   7
+  ]
+ }
+]

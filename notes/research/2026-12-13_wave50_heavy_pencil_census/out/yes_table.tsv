@@ -1,0 +1,6 @@
+q	C	s	s/(q+1)	min_h4	min_h4_out	min_h4_in	min_h3	min_hC-1	mean_h4	floor_out	floor_in	R1_med	R1_max	R2_med	R2_max	B_agree	source
+9	4	18	1.8	0	0	0	0	0	1.76	0	0	0	0	0	0	True	twograph_q9_nu3
+25	6	50	1.923	0	0	0	0	0	2.4	0	0	0	0	6	8	True	twograph_q25_nu2
+27	4	54	1.929	0	0	0	0	0	7.69	0	0	0	0	7	7	True	twograph_q27_nu2
+49	8	98	1.96	0	0	0	0	0	2.28	0	0	1	2	20	21	True	twograph_q49_nu2
+81	4	162	1.976	0	0	0	0	0	25.68	0	0	3	4	42	46	True	twograph_q81_nu3

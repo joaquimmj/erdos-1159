@@ -1,0 +1,9 @@
+# (1) two-graph construction {y = x^3} u {y = nu x^3} u {(0:1:0)}
+two-graph c=(1,nu)                 q=   27 k=2  skew=0.0000 (3^-k=0.1111)  maxload=4  hist=[0, 468, 27, 0, 234]
+two-graph c=(1,nu)                 q=   29 k=2  skew=0.1332 (3^-k=0.1111)  maxload=5  hist=[112, 252, 197, 112, 140, 28]
+two-graph c=(1,nu)                 q=  101 k=2  skew=0.1078 (3^-k=0.1111)  maxload=6  hist=[1100, 3400, 2601, 1200, 1600, 0, 300]
+two-graph c=(1,nu)                 q=  233 k=2  skew=0.1154 (3^-k=0.1111)  maxload=6  hist=[6264, 17632, 13689, 6032, 9280, 0, 1392]
+two-graph c=(1,nu)                 q= 1009 k=2  skew=0.1073 (3^-k=0.1111)  maxload=6  hist=[109200, 344736, 255025, 115584, 163296, 0, 30240]
+# (2) k = 4 cubic graphs with random c (kr:3 shape); min skew over random choices
+p=  233 trials=300: skew lines min=0 mean=641.9 (N/81=670.2); min fraction=0.0000 mean fraction=0.0118
+p= 1009 trials=60: skew lines min=5376 mean=12835.2 (N/81=12568.9); min fraction=0.0053 mean fraction=0.0126

@@ -1,0 +1,4 @@
+{"q": 7, "config": "k1", "vars": 1653, "rows": 7454, "status": "Optimal", "sec": 0.9, "x_min_max": [0.0, 0.5733], "s": 16.0}
+{"q": 7, "config": "k2", "vars": 1653, "rows": 9390, "status": "Optimal", "sec": 4.0, "x_min_max": [0.0, 0.5956], "s": 16.0}
+{"q": 7, "config": "k3", "vars": 1653, "rows": 11205, "status": "Optimal", "sec": 9.6, "x_min_max": [-0.0, 0.8812], "s": 16.0}
+{"q": 7, "config": "exact", "vars": 1653, "rows": 24975, "status": "Optimal", "sec": 184.2, "x_min_max": [-0.0, 0.8256], "s": 16.0}

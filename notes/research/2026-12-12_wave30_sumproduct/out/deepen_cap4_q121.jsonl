@@ -1,0 +1,14 @@
+{"q": 121, "C": 4, "job": "singer37", "group_order": 37, "max_persp_order": 1, "orbits": 399, "line_patterns": 399, "status": "UNKNOWN", "secs": 25.0}
+{"q": 121, "C": 4, "job": "singer19", "group_order": 19, "max_persp_order": 1, "orbits": 777, "line_patterns": 777, "status": "UNKNOWN", "secs": 25.2}
+{"q": 121, "C": 4, "job": "singer111", "group_order": 111, "max_persp_order": 1, "orbits": 133, "line_patterns": 133, "status": "INFEASIBLE", "secs": 1.4}
+{"q": 121, "C": 4, "job": "singer133", "group_order": 133, "max_persp_order": 1, "orbits": 111, "line_patterns": 111, "status": "INFEASIBLE", "secs": 0.0}
+{"q": 121, "C": 4, "job": "singer7", "group_order": 7, "max_persp_order": 1, "orbits": 2109, "line_patterns": 2109, "status": "UNKNOWN", "secs": 25.0}
+{"q": 121, "C": 4, "job": "torus61", "group_order": 61, "max_persp_order": 1, "orbits": 243, "line_patterns": 243, "status": "INFEASIBLE", "secs": 0.0}
+{"q": 121, "C": 4, "job": "torus122", "group_order": 122, "max_persp_order": 2, "orbits": 123, "line_patterns": 123, "status": "INFEASIBLE", "secs": 0.0}
+{"q": 121, "C": 4, "job": "diag3a2", "group_order": 3, "max_persp_order": 1, "orbits": 4923, "line_patterns": 4923, "status": "UNKNOWN", "secs": 25.0}
+{"q": 121, "C": 4, "job": "diag5a2", "group_order": 5, "max_persp_order": 1, "orbits": 2955, "line_patterns": 2955, "status": "UNKNOWN", "secs": 25.0}
+{"q": 121, "C": 4, "job": "diag8a3", "group_order": 8, "max_persp_order": 2, "orbits": 1863, "line_patterns": 1863, "status": "UNKNOWN", "secs": 25.0}
+{"q": 121, "C": 4, "job": "psl2p", "group_order": 660, "max_persp_order": 2, "orbits": 35, "line_patterns": 35, "status": "INFEASIBLE", "secs": 0.0}
+{"q": 121, "C": 4, "job": "pgl2p", "group_order": 1320, "max_persp_order": 2, "orbits": 25, "line_patterns": 25, "status": "INFEASIBLE", "secs": 0.0}
+{"q": 121, "C": 4, "job": "frobsinger37", "group_order": 220, "max_persp_order": 11, "orbits": 80, "line_patterns": 80, "status": "INFEASIBLE", "secs": 0.0}
+{"q": 121, "C": 4, "job": "frobtorus61", "group_order": 20, "max_persp_order": 2, "orbits": 748, "line_patterns": 748, "status": "UNKNOWN", "secs": 25.0}

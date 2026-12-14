@@ -1,0 +1,7 @@
+q=27 C=5: T3(F3-rational) cap 4, k_t=9, E: y^2=x^3+x |E|=28 a(O)=[0, 28, 0, 0]
+  F3-rational g: 432 maps; over-cap lines of all-E transversal: min 0, median 7, max 17 [1s]
+  F3   g: over-cap lines (all-E) 0 | greedy yield 9 | CP-SAT yield 9 bound 9 OPTIMAL | ess E in S' 12 (k = 9, yield/q = 0.333) [1s]
+  F3   g: over-cap lines (all-E) 0 | greedy yield 9 | CP-SAT yield 9 bound 9 OPTIMAL | ess E in S' 12 (k = 9, yield/q = 0.333) [1s]
+  F3   g: over-cap lines (all-E) 0 | greedy yield 9 | CP-SAT yield 9 bound 9 OPTIMAL | ess E in S' 10 (k = 9, yield/q = 0.333) [1s]
+  rand g: over-cap lines (all-E) 11 | greedy yield None | CP-SAT yield 4 bound 4 OPTIMAL | ess E in S' 6 (k = 9, yield/q = 0.148) [1s]
+  rand g: over-cap lines (all-E) 6 | greedy yield 3 | CP-SAT yield 6 bound 6 OPTIMAL | ess E in S' 8 (k = 9, yield/q = 0.222) [1s]

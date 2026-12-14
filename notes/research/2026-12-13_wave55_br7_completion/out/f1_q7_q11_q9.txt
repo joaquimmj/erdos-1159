@@ -1,0 +1,30 @@
+# sig_add = |W|+beta-1.5(q+1); sig_in = mu-1.5(q+1); [lb,ub] if time limit hit; pencil = W contains a full pencil; nocover = W misses a point
+# set | family | |W| | sig_add W / NT / NTm / RW / DM | sig_in W / NT / NTm / RW / DM | DM hist L1
+q7_cap4        q= 7 T1    |W|=  23 | add 11 / 7 / pencil / 11 / 11 | in 4 / 2 / 0 / 1 / 2 | DM L1=0 | 0s
+q7_cap4        q= 7 T2    |W|=   9 | add 1 / 7 / 1 / 2 / 1 | in nocover / 2 / nocover / nocover / nocover | DM L1=0 | 0s
+q7_cap4        q= 7 T3    |W|=  13 | add 3 / 7 / 4 / 4 / 3 | in nocover / 2 / nocover / nocover / nocover | DM L1=0 | 0s
+q7_cap4        q= 7 T4    |W|=  12 | add 2 / 7 / 2 / 3 / 2 | in nocover / 2 / nocover / nocover / nocover | DM L1=0 | 0s
+q7_cap4        q= 7 D     |W|=  22 | add 10 / 7 / 10 / 11 / 10 | in 2 / 2 / 1 / nocover / 2 | DM L1=0 | 0s
+q7_cap4        q= 7 T>=2  |W|=  34 | add 22 / 7 / 22 / pencil / 22 | in 0 / 2 / 0 / 0 / 0 | DM L1=0 | 1s
+q7_cap4        q= 7 T<=2  |W|=  32 | add 20 / 7 / 20 / pencil / 20 | in 0 / 2 / 0 / 0 / 0 | DM L1=0 | 1s
+q11_cap4_Klein q=11 T1    |W|=  84 | add 66 / 13 / pencil / pencil / 66 | in 3 / 4 / [-5,0] / [-3,0] / [-2,0] | DM L1=62 | 31s
+q11_cap4_Klein q=11 T3    |W|=  28 | add 19 / 13 / 12 / 13 / 16 | in nocover / 4 / nocover / nocover / nocover | DM L1=56 | 1s
+q11_cap4_Klein q=11 T4    |W|=  21 | add 3 / 13 / 6 / 9 / 5 | in 3 / 4 / nocover / nocover / nocover | DM L1=40 | 1s
+q11_cap4_Klein q=11 D     |W|=  28 | add 19 / 13 / 10 / 12 / 16 | in nocover / 4 / 4 / nocover / nocover | DM L1=56 | 2s
+q11_cap4_Klein q=11 T>=2  |W|=  49 | add 31 / 13 / 31 / 31 / 31 | in 0 / 4 / 2 / 3 / 3 | DM L1=56 | 4s
+q11_cap4_Klein q=11 T<=2  |W|=  84 | add 66 / 13 / pencil / 66 / 66 | in 3 / 4 / [-5,0] / [-3,0] / 0 | DM L1=70 | 28s
+S_A(9)         q= 9 T1    |W|=  50 | add 35 / 10 / pencil / 35 / 35 | in 3 / 3 / -2 / -2 / 0 | DM L1=34 | 3s
+S_A(9)         q= 9 T2    |W|=   9 | add 2 / 10 / 1 / 2 / 2 | in nocover / 3 / nocover / nocover / nocover | DM L1=0 | 1s
+S_A(9)         q= 9 T3    |W|=  16 | add 3 / 10 / 5 / 6 / 6 | in nocover / 3 / nocover / nocover / nocover | DM L1=30 | 1s
+S_A(9)         q= 9 T4    |W|=  16 | add 3 / 10 / 4 / 6 / 2 | in nocover / 3 / nocover / nocover / nocover | DM L1=6 | 1s
+S_A(9)         q= 9 D     |W|=  25 | add 10 / 10 / 10 / 13 / 11 | in 3 / 3 / 3 / nocover / nocover | DM L1=36 | 1s
+S_A(9)         q= 9 T>=2  |W|=  41 | add 26 / 10 / 26 / 26 / 26 | in 0 / 3 / 0 / 0 / 0 | DM L1=28 | 3s
+S_A(9)         q= 9 T<=2  |W|=  59 | add pencil / 10 / pencil / 44 / pencil | in -2 / 3 / -2 / -2 / -2 | DM L1=44 | 3s
+Baer(9)        q= 9 T1    |W|=  78 | add 63 / 10 / pencil / pencil / 63 | in -2 / 3 / [-4,-2] / [-4,-2] / -2 | DM L1=0 | 21s
+Baer(9)        q= 9 T4    |W|=  13 | add -2 / 10 / 4 / 3 / -2 | in -2 / 3 / nocover / nocover / -2 | DM L1=0 | 1s
+Baer(9)        q= 9 T>=2  |W|=  13 | add -2 / 10 / 4 / 3 / 2 | in -2 / 3 / nocover / nocover / nocover | DM L1=60 | 1s
+Baer(9)        q= 9 T<=2  |W|=  78 | add 63 / 10 / pencil / pencil / pencil | in -2 / 3 / [-4,-2] / [-4,-2] / [-3,-2] | DM L1=60 | 31s
+unital(9)      q= 9 T1    |W|=  28 | add 13 / 10 / 13 / 14 / 13 | in 13 / 3 / 2 / nocover / 6 | DM L1=60 | 0s
+unital(9)      q= 9 T4    |W|=  63 | add 48 / 10 / pencil / pencil / 48 | in 0 / 3 / -2 / -2 / -2 | DM L1=60 | 12s
+unital(9)      q= 9 T>=2  |W|=  63 | add 48 / 10 / pencil / pencil / 48 | in 0 / 3 / -2 / -2 / -2 | DM L1=60 | 13s
+unital(9)      q= 9 T<=2  |W|=  28 | add 13 / 10 / 13 / 14 / 14 | in 13 / 3 / 2 / nocover / nocover | DM L1=60 | 1s

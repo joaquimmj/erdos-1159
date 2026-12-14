@@ -1,0 +1,1 @@
+{"q": 7, "centres": [49, 0], "d": 2, "units": [7, 8], "cube": [0, [0, [0, 8, 0, 0]]], "redundant": true, "vars": 453, "rows": 809, "opb": "f34dd06b6e143958", "status": "UNSATISFIABLE", "sec": 67.1, "cube_id": 0}

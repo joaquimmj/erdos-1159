@@ -1,0 +1,7 @@
+(a) deficit Theorem A (3), t = 2   [p=7, C=4, t1<=4, s<=14 is excluded by the incidence moments alone; not run]
+(a) p=5 C=4 t1<=0 s<=12: UNSAT  [0.3s]
+(a) p=5 C=3 t1<=1 s<=11: UNSAT  [0.1s]
+    controls without the cap hypothesis (C = p+1: full lines permitted): p=5, t1=0, s<=12; s<=11
+(a) p=5 C=6 t1<=0 s<=12: UNSAT  [1.0s]
+(a) p=5 C=6 t1<=0 s<=11: UNSAT  [0.3s]
+(a) p=7 C=6 t1<=0 s<=17: UNKNOWN  [186.2s]

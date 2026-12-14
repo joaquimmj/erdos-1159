@@ -1,0 +1,14 @@
+p=13 s=23 a=-3 t=3 r=8 |U|=55 (target 55, E=13) valid=True |R|=6 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=23 a=-3 t=3 r=8 |U|=63 (target 63, E=21) valid=True |R|=9 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=24 a=-2 t=4 r=8 |U|=69 (target 61, E=13) valid=False |R|=17 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=24 a=-2 t=4 r=8 |U|=71 (target 71, E=15) valid=True |R|=18 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=25 a=-1 t=4 r=8 |U|=69 (target 67, E=13) valid=False |R|=17 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=25 a=-1 t=4 r=8 |U|=78 (target 78, E=22) valid=True |R|=28 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=26 a=+0 t=4 r=9 |U|=73 (target 73, E=17) valid=True |R|=11 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=26 a=+0 t=4 r=9 |U|=85 (target 85, E=29) valid=True |R|=22 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=27 a=+1 t=5 r=9 |U|=83 (target 78, E=13) valid=False |R|=20 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=27 a=+1 t=5 r=9 |U|=91 (target 91, E=21) valid=True |R|=28 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=28 a=+2 t=5 r=9 |U|=83 (target 83, E=13) valid=True |R|=20 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=28 a=+2 t=5 r=9 |U|=96 (target 96, E=26) valid=True |R|=38 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=29 a=+3 t=5 r=10 |U|=88 (target 88, E=18) valid=True |R|=14 min blocking subset of R: None (bound None, R does not block) -> F exists: False
+p=13 s=29 a=+3 t=5 r=10 |U|=101 (target 101, E=31) valid=True |R|=24 min blocking subset of R: None (bound None, R does not block) -> F exists: False

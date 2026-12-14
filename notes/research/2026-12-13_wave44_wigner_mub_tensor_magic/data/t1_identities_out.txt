@@ -1,0 +1,4 @@
+q=  9: I1 err 4.1e-15  I2 err 9.3e-18  I3 err 1.4e-16  MUB err 2.6e-16  I4 err 5.6e-17  I5 max(|rho|-load/s) 0.0e+00 (<=0 expected)  I6 c in [2] (c = 2 at every q tested)
+q= 11: I1 err 3.4e-15  I2 err 1.4e-17  I3 err 7.3e-17  MUB err 2.4e-16  I4 err 0.0e+00  I5 max(|rho|-load/s) 6.9e-18 (<=0 expected)  I6 c in [2] (c = 2 at every q tested)
+q= 13: I1 err 7.9e-15  I2 err 1.4e-17  I3 err 8.3e-17  MUB err 2.8e-16  I4 err 5.6e-17  I5 max(|rho|-load/s) 0.0e+00 (<=0 expected)  I6 c in [2] (c = 2 at every q tested)
+q= 27: I1 err 1.2e-14  I2 err 6.9e-18  I3 err 2.2e-16  MUB err 6.9e-17  I4 err 1.1e-16  I5 max(|rho|-load/s) 0.0e+00 (<=0 expected)  I6 c in [2] (c = 2 at every q tested)

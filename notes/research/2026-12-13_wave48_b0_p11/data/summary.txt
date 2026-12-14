@@ -1,0 +1,13 @@
+lrat_cubes.jsonl: 426 subcube runs, solve 116.4 min, check 13.5 min, max solve 105.6 s
+  cube  0 0:0,1 1:0,1 2:0,1      split col  3: 55/55 pairs COMPLETE, UNSAT+lrat_check 55, SAT 0, other 0, solve  530.9 s, max  22.5 s, proof bytes 2.53 GB, agg sha256 125da1dd46904ed5
+  cube  1 0:0,1 1:0,1 2:1,2      split col  3: 55/55 pairs COMPLETE, UNSAT+lrat_check 55, SAT 0, other 0, solve  380.9 s, max  20.8 s, proof bytes 2.41 GB, agg sha256 d19733904f34d354
+  cube  2 0:0,1 1:0,1 2:2,3      split col  3: 55/55 pairs COMPLETE, UNSAT+lrat_check 55, SAT 0, other 0, solve  785.3 s, max  37.0 s, proof bytes 3.31 GB, agg sha256 e1b764f4f3edc6b2
+  cube  3 0:0,1 1:0,1 2:3,4      split col  3: 55/55 pairs COMPLETE, UNSAT+lrat_check 55, SAT 0, other 0, solve 1004.2 s, max  37.3 s, proof bytes 4.54 GB, agg sha256 79c3255404a671e1
+  cube  4 0:0,1 1:0,1 2:4,5      split col  3: 55/55 pairs COMPLETE, UNSAT+lrat_check 55, SAT 0, other 0, solve 1704.3 s, max 105.6 s, proof bytes 4.68 GB, agg sha256 90041e30e9ebb384
+  cube  5 0:0,1 1:0,1 2:5,6      split col  3: 55/55 pairs COMPLETE, UNSAT+lrat_check 55, SAT 0, other 0, solve 1344.0 s, max  67.0 s, proof bytes 4.84 GB, agg sha256 235d5671d8f8f69a
+  cube  6 0:0,1 1:0,1 3:0,1      split col  2: 55/55 pairs COMPLETE, UNSAT+lrat_check 55, SAT 0, other 0, solve  601.2 s, max  37.8 s, proof bytes 2.60 GB, agg sha256 cfb8f0d27f74868c
+  cube  7 0:0,1 1:0,1 3:1,2      split col  2: 41/55 pairs, UNSAT+lrat_check 41, SAT 0, other 0, solve  632.5 s, max  41.0 s, proof bytes 2.55 GB, agg sha256 cca1e102415ebc43
+  cubes fully refuted: 7 of 12
+binom_recheck_cube0.jsonl: 55 subcube runs, solve 7.5 min, check 7.7 min, max solve 21.9 s
+  cube  0 0:0,1 1:0,1 2:0,1      split col 10: 55/55 pairs COMPLETE, UNSAT+drat_check 55, SAT 0, other 0, solve  448.4 s, max  21.9 s, proof bytes 0.00 GB, agg sha256 e42a07e9649c30ef
+  cubes fully refuted: 1 of 12

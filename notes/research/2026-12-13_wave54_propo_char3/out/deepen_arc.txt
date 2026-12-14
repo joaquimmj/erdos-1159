@@ -1,0 +1,9 @@
+q=27 |E|=28 |A|=14, max line load of A = 2 (arc iff <= 2)
+  g0: k=9, e_M in A: 6; greedy: valid (1..6)-set, yield 6 (0.222q), ess E-points 8 [0s]
+  g1: k=9, e_M in A: 5; greedy: valid (1..6)-set, yield 4 (0.148q), ess E-points 7 [0s]
+  g2: k=9, e_M in A: 4; greedy: valid (1..6)-set, yield 4 (0.148q), ess E-points 5 [0s]
+q=243 |E|=244 |A|=122, max line load of A = 2 (arc iff <= 2)
+  g0: k=81, e_M in A: 43; greedy failed on 2 lines (no fitting point among K=60); partial yield 23 [0s]
+  g1: k=81, e_M in A: 35; greedy failed on 3 lines (no fitting point among K=60); partial yield 11 [0s]
+  g2: k=81, e_M in A: 39; greedy failed on 2 lines (no fitting point among K=60); partial yield 22 [0s]
+  g3: k=81, e_M in A: 43; greedy failed on 1 lines (no fitting point among K=60); partial yield 18 [0s]

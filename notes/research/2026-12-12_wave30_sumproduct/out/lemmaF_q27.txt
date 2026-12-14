@@ -1,0 +1,1 @@
+|H| = 27  H+H = H: True  max points of H on a line: 3

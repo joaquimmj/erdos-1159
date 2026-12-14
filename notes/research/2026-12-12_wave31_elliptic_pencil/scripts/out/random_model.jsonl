@@ -1,0 +1,5 @@
+{"q": 61, "m": 1, "lam_target": 4.0, "mean": 3.978, "var/mean": 0.921, "P0": 0.0163, "exp(-mean)": 0.0187, "avg max load": 11.75}
+{"q": 61, "m": 3, "lam_target": 4.0, "mean": 3.769, "var/mean": 0.924, "P0": 0.0227, "exp(-mean)": 0.0231, "avg max load": 12.5}
+{"q": 61, "m": 6, "lam_target": 4.0, "mean": 3.397, "var/mean": 0.93, "P0": 0.0291, "exp(-mean)": 0.0335, "avg max load": 10.75}
+{"q": 31, "m": 3, "lam_target": 4.0, "mean": 4.071, "var/mean": 0.844, "P0": 0.021, "exp(-mean)": 0.0171, "avg max load": 10.666666666666666}
+{"q": 27, "m": 3, "lam_target": 4.0, "mean": 3.693, "var/mean": 0.836, "P0": 0.0194, "exp(-mean)": 0.0249, "avg max load": 10.0}

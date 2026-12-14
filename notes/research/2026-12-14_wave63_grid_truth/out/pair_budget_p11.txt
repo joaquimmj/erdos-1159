@@ -1,0 +1,1 @@
+{'p': 11, 's': 21, 'absE': 12, 'h': 0, 'rho': 9, 'pairs': 36, 'by_line_type': {'i=1,r=2': 15, 'i=1,r=3': 18, 'i=2,r=2': 3}, 'near_steiner_frac': 0.5, 'grid': {'label': '', 'n': 9, 'triples': 6, 'uncovered_pairs': 18, 'uncovered_frac': 0.5, 'tot': 0, 'closed': 0, 'kappa': nan, 'n_kappa': nan, 'G': 0, 'G_over_n4': 0.0, 'n_G_over_n4': 0.0}}

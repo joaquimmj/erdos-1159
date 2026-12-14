@@ -1,0 +1,2 @@
+{"q": 9, "C": 4, "size": 13, "S": [0, 1, 2, 3, 10, 11, 12, 19, 20, 21, 28, 29, 30], "stab": 11232, "nframes": 5616, "nimages": 1, "t": 1.0}
+{"status": "KILLED", "note": "external timeout 200 s; solver interrupt did not fire; incomplete (Baer subplane only)"}

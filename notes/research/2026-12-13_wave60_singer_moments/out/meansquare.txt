@@ -1,0 +1,12 @@
+p=67 m=31 i=3  lhs=105096034  rhs=105096034  equal=True  generic part=272282.8  generic/#patterns=283.33  main=312.90
+p=67 m=31 i=4  lhs=16105740046  rhs=16105740046  equal=True  generic part=17674760.6  generic/#patterns=593.29  main=656.08
+p=67 m=31 i=5  lhs=2508061119034  rhs=2508061119034  equal=True  generic part=1145964810.4  generic/#patterns=1240.86  main=1354.49
+p=79 m=43 i=3  lhs=144957142  rhs=144957142  equal=True  generic part=459174.2  generic/#patterns=248.34  main=266.61
+p=79 m=43 i=4  lhs=22220610778  rhs=22220610778  equal=True  generic part=35451740.9  generic/#patterns=445.89  main=477.42
+p=211 m=111 i=3  lhs=7431066514  rhs=7431066514  equal=True  generic part=9141565.8  generic/#patterns=741.95  main=762.42
+p=211 m=111 i=4  lhs=3043561144926  rhs=3043561144926  equal=True  generic part=1911652605.0  generic/#patterns=1397.78  main=1435.54
+p=29 m=13 i=3  lhs=4493892  rhs=4493892  equal=True  generic part=19049.4  generic/#patterns=112.72  main=144.14
+p=29 m=13 i=4  lhs=326748108  rhs=326748108  equal=True  generic part=513800.9  generic/#patterns=233.86  main=299.37
+p=29 m=13 i=5  lhs=24355228260  rhs=24355228260  equal=True  generic part=13745435.8  generic/#patterns=481.27  main=598.74
+p=37 m=67 i=3  lhs=806338  rhs=806338  equal=True  generic part=48407.5  generic/#patterns=10.78  main=11.28
+p=37 m=67 i=4  lhs=24152242  rhs=24152242  equal=True  generic part=1764757.1  generic/#patterns=5.87  main=5.89

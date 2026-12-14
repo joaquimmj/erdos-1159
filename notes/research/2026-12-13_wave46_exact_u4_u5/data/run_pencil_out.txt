@@ -1,0 +1,22 @@
+== pencil-collapsed part of N_4, N_5 (witness vs 10 cap-matched random sets) ==
+p11 C=4 N4 total       N4 =     5.572 | random n=10: mean    4.929 sd    0.303 median    4.853 range [4.47, 5.41] | z =  +2.12  robust z =  +2.51  z(log) =  +2.04  #random >= witness: 0/10
+p11 C=4 N4 pencil      N4 =     0.317 | random n=10: mean    0.327 sd    0.056 median    0.347 range [0.23, 0.40] | z =  -0.18  robust z =  -0.76  z(log) =  -0.09  #random >= witness: 6/10
+p11 C=4 N4 rest        N4 =     5.255 | random n=10: mean    4.601 sd    0.258 median    4.523 range [4.25, 5.04] | z =  +2.53  robust z =  +3.65  z(log) =  +2.43  #random >= witness: 0/10
+p11 C=4 N5 total       N5 =   183.264 | random n=10: mean  148.462 sd   59.573 median  138.562 range [56.21, 254.84] | z =  +0.58  robust z =  +0.67  z(log) =  +0.65  #random >= witness: 3/10
+p11 C=4 N5 pencil      N5 =    38.126 | random n=10: mean   27.591 sd   11.186 median   28.591 range [11.22, 46.86] | z =  +0.94  robust z =  +1.02  z(log) =  +0.87  #random >= witness: 2/10
+p11 C=4 N5 rest        N5 =   145.138 | random n=10: mean  120.872 sd   48.859 median  111.830 range [44.74, 207.98] | z =  +0.50  robust z =  +0.61  z(log) =  +0.59  #random >= witness: 3/10
+   (7s)
+p13 C=5 N4 total       N4 =     5.415 | random n=10: mean    5.076 sd    0.168 median    5.051 range [4.79, 5.34] | z =  +2.02  robust z =  +2.70  z(log) =  +1.97  #random >= witness: 0/10
+p13 C=5 N4 pencil      N4 =     0.641 | random n=10: mean    0.342 sd    0.049 median    0.345 range [0.27, 0.40] | z =  +6.04  robust z =  +4.19  z(log) =  +4.30  #random >= witness: 0/10
+p13 C=5 N4 rest        N4 =     4.774 | random n=10: mean    4.734 sd    0.134 median    4.704 range [4.52, 4.96] | z =  +0.30  robust z =  +0.76  z(log) =  +0.31  #random >= witness: 3/10
+p13 C=5 N5 total       N5 =  1382.991 | random n=10: mean  419.891 sd  151.434 median  392.050 range [244.99, 761.23] | z =  +6.36  robust z =  +9.09  z(log) =  +3.74  #random >= witness: 0/10
+p13 C=5 N5 pencil      N5 =   586.616 | random n=10: mean  138.268 sd   53.501 median  136.394 range [66.85, 239.91] | z =  +8.38  robust z =  +7.45  z(log) =  +3.69  #random >= witness: 0/10
+p13 C=5 N5 rest        N5 =   796.376 | random n=10: mean  281.623 sd  101.724 median  255.656 range [178.14, 521.31] | z =  +5.06  robust z = +15.37  z(log) =  +3.46  #random >= witness: 0/10
+   (23s)
+p17 C=5 N4 total       N4 =     6.714 | random n=10: mean    4.858 sd    0.312 median    4.832 range [4.51, 5.49] | z =  +5.95  robust z =  +6.34  z(log) =  +5.17  #random >= witness: 0/10
+p17 C=5 N4 pencil      N4 =     0.851 | random n=10: mean    0.229 sd    0.079 median    0.221 range [0.14, 0.38] | z =  +7.85  robust z =  +6.42  z(log) =  +4.04  #random >= witness: 0/10
+p17 C=5 N4 rest        N4 =     5.863 | random n=10: mean    4.629 sd    0.238 median    4.595 range [4.36, 5.10] | z =  +5.19  robust z =  +6.16  z(log) =  +4.71  #random >= witness: 0/10
+p17 C=5 N5 total       N5 =  8151.912 | random n=10: mean 1044.919 sd  843.457 median  854.495 range [280.82, 2989.51] | z =  +8.43  robust z = +11.91  z(log) =  +3.05  #random >= witness: 0/10
+p17 C=5 N5 pencil      N5 =  2608.043 | random n=10: mean  501.429 sd  327.986 median  422.351 range [155.70, 1225.60] | z =  +6.42  robust z =  +7.96  z(log) =  +2.86  #random >= witness: 0/10
+p17 C=5 N5 rest        N5 =  5543.869 | random n=10: mean  543.490 sd  542.177 median  406.922 range [125.12, 1763.91] | z =  +9.22  robust z = +16.55  z(log) =  +2.97  #random >= witness: 0/10
+   (125s)

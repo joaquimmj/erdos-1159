@@ -1,0 +1,5 @@
+q=27 t=3: |S|=54, line loads in [1,4]
+q=243 t=3: |S|=486, line loads in [1,4]
+q=243 t=9: |S|=486, line loads in [1,4]
+q243_halfgraph_t9	q=243	n=243	kmax=3	rho=1.0000	rho0=0.0041	ratio=242.00	Delta=0.9478	G/n^4=0.9518	degenerate=0	samples=200000
+q243_twograph_t9	q=243	n=486	kmax=4	rho=0.0164	rho0=0.0082	ratio=1.99	Delta=0.1226	G/n^4=0.2460	degenerate=0	samples=300000

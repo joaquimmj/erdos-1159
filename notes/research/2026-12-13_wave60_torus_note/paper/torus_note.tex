@@ -1,0 +1,706 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,enumitem,array}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Fb}{\overline{\mathbb F}_p}
+\newcommand{\eu}{\mathrm{e}}
+\newcommand{\lab}[1]{\textbf{[#1]}}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\title{Split-torus-invariant $(1..C)$-sets in $\mathrm{PG}(2,q)$\\ with unbounded index}
+\author{Internal note, version 2}
+\date{13 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $q=p^r$ and let $H$ be a cyclic subgroup of the diagonal torus of $\mathrm{PGL}(3,q)$. After a permutation of
+coordinates $H$ is the index-$e$ subgroup $H^{(e)}_{s,t}$ of $H_{s,t}=\{\mathrm{diag}(a^s,a^t,1)\}$, $\gcd(s,t)=1$,
+and its orbits off the coordinate triangle are $1/e$-fractions of the curves $y^s=\kappa x^t$. Assume
+$p\nmid st(t-s)$ (in a prime field this follows from $p>t$). We prove that the factorial moments of the line loads
+of an $H$-invariant set, averaged over the lines missing the three vertices, agree with those of a Poisson variable up to order
+$t$, with error at most $5(j+4)\,t^je^{j-1}\mu^jq^{-1/2}$ (Theorem~\ref{thm:B}). Combined with an exact certificate
+for the number $j_0(C)$ of Poisson factorial moments a law on $\{1,\dots,C\}$ can have, this gives explicit
+statements: for $4\le C\le 14$, $t\ge j_0(C)$ and $t^{j_0}e^{j_0-1}\le\kappa(C)\sqrt q$ no $H$-invariant set meets
+every line in $1$ to $C$ points (Corollary~\ref{cor:C}); no $(1..C)$-set is within Hamming distance $\delta(C)q$ of
+such a set (Theorem~\ref{thm:Rstar}); and $C\ge\min\{(t-1)/\eu^2,\ \tfrac1{25}\log q/\log(te\log q),\ (q-1)/(et)\}$
+for every invariant $(1..C)$-set when $q\ge \eu^{80}$ (Theorem~\ref{thm:D}). The hypothesis $p\nmid st(t-s)$ is
+sharp for the monodromy input: if $p$ divides $st(t-s)$, the discriminant of the incidence polynomial is a monomial,
+and either all curves share one quadratic resolvent or each monodromy group lies in $A_t$
+(Proposition~\ref{prop:sharp}). Over $\F_{3^r}$, $r$ odd, the two curves $y=\pm x^3$ together with the three vertices form a $(1..4)$-set
+(Proposition~\ref{prop:E2}). Every representation of every cyclic torus group fixing this set that satisfies the
+hypothesis has $et>(q-1)/6$, so none of the results applies to it (Proposition~\ref{prop:Q}). The results
+concern only this restricted class and say nothing about general point sets. When $e$ and $t$ are both bounded they are an effective form of a case of
+Asgarli--Ghioca--Yip~\cite{AGY}; only the regimes $e\to\infty$ with unboundedly many curves met, or $t\to\infty$,
+go beyond~\cite{AGY}.
+\end{abstract}
+
+\noindent\textbf{Labels.} Every statement is labelled \lab{solid} (complete proof here; outside inputs quoted),
+\lab{solid, exact certificate} (complete proof except a finite exact computation, reproducible with the listed
+scripts), or \lab{data}. No statement in this note is heuristic.
+
+\tableofcontents
+
+\section{Setting and notation}\label{sec:setting}
+
+\begin{itemize}[leftmargin=*]
+\item $q=p^r$, $n=q-1$, $g$ a generator of $\F_q^*$, $D_e=(\F_q^*)^e$ for $e\mid n$; $\Fb$ an algebraic closure.
+\item $T=\{\mathrm{diag}(x,y,1)\}\cong(\F_q^*)^2$ is the diagonal torus of $\mathrm{PGL}(3,q)$, and
+$V=\{(1{:}0{:}0),(0{:}1{:}0),(0{:}0{:}1)\}$ is the set of vertices. The \emph{sides} are the three lines joining two vertices, and
+the \emph{torus points} are the $n^2$ points $(x{:}y{:}1)$ with $xy\neq0$.
+\item A line is \emph{generic} if it contains no vertex, i.e.\ it is $y=\alpha x+\beta$ with $\alpha\beta\ne0$. There
+are $n^2$ generic lines.
+\item For $1\le s<t$ with $\gcd(s,t)=1$, put $H_{s,t}=\{h_a=\mathrm{diag}(a^s,a^t,1):a\in\F_q^*\}$. It is cyclic of order $n$, because $a\mapsto h_a$ is
+injective. Put $H=H^{(e)}_{s,t}=\{h_a:a\in D_e\}$, which has index $e$ in $H_{s,t}$ and order $n/e$. We call $t$ the \emph{width} and $e$ the
+\emph{index}.
+\item \textbf{Hypothesis (T):} $p\nmid st(t-s)$. One of $s,t,t-s$ is even, so (T) forces $p$ odd. For $q=p$ prime and
+$t<p$, (T) holds.
+\item \textbf{Curves.} The map $(x,y)\mapsto y^sx^{-t}$, $T\to\F_q^*$, is a surjective homomorphism with kernel
+$H_{s,t}$. So the $H_{s,t}$-orbits on torus points are the $n$ curves $C_\kappa=\{y^s=\kappa x^t\}$. Fix integers
+$u,v\ge0$ with $sv-tu=1$. Then $a\mapsto(\kappa^ua^s,\kappa^va^t)$ is a bijection $\F_q^*\to C_\kappa$, and the
+$H$-orbits on $C_\kappa$ are the $e$ classes of $a$ in $\mathbb Z_e:=\F_q^*/D_e$.
+\item \textbf{Profile.} For an $H$-invariant set $S_0$ of torus points, let $B_\kappa\subset\mathbb Z_e$ be the set of classes $[a]$
+with $(\kappa^ua^s,\kappa^va^t)\in S_0$. Put $\beta_\kappa=|B_\kappa|/e$ and $\mu=\sum_\kappa\beta_\kappa=|S_0|/n$.
+\item \textbf{Moments.} $(x)_j=x(x-1)\cdots(x-j+1)$ and $M_j(S)=n^{-2}\sum_{\ell\ \mathrm{generic}}(|\ell\cap S|)_j$.
+\item A \emph{$(1..C)$-set} is a point set meeting every line in between $1$ and $C$ points.
+\item $\eu=2.718\ldots$ denotes Euler's number; the letter $e$ always denotes the index.
+\end{itemize}
+
+\paragraph{Lines in torus coordinates.} $h_\lambda$ maps $y=\alpha x+\beta$ to $y=\lambda^{t-s}\alpha x+\lambda^t\beta$.
+This action on generic lines is free. The map $(\alpha,\beta)\mapsto\beta^{t-s}\alpha^{-t}$ is a surjective
+homomorphism $(\F_q^*)^2\to\F_q^*$ (because $\gcd(t-s,t)=1$). Its fibres have $n$ elements, and each contains a free $H_{s,t}$-orbit,
+so the fibres are exactly the orbits. Fix integers $u',v'\ge0$ with $u'(t-s)-v't=1$, and put
+$\ell_0(\gamma)=\{y=\gamma^{v'}x+\gamma^{u'}\}$. Then every generic line is $h_\lambda\ell_0(\gamma)$ for a unique
+$(\lambda,\gamma)\in(\F_q^*)^2$. Since $h_\lambda$ preserves each $C_\kappa$ and multiplies the parameter $a$ by $\lambda$, the parameters of $C_\kappa\cap\ell_0(\gamma)$ are the roots in $\F_q^*$ of
+\begin{equation}\label{eq:P}
+P_\kappa(a)=\kappa^va^t-\kappa^u\gamma^{v'}a^s-\gamma^{u'} .
+\end{equation}
+
+\section{Relation to Asgarli--Ghioca--Yip and to earlier internal work}\label{sec:AGY}
+
+\cite{AGY} is S.~Asgarli, D.~Ghioca, C.~H.~Yip, \emph{Blocking sets from a union of plane curves},
+arXiv:2510.15332v2 (30 Sep 2026), Des.\ Codes Cryptogr.\ 94 (2026), Paper 217. We re-checked the statements below against the v2 text on
+13 December 2026:
+\begin{itemize}[leftmargin=*]
+\item \textbf{Thm 1.2.} There is an absolute $c_0>0$ such that no blocking set of $\mathrm{PG}(2,q)$ is a union of fewer
+than $c_0\log q$ geometrically irreducible conics.
+\item \textbf{Thm 1.3.} Let $d\ge3$, and let $\ell(q)$ be the least number of plane curves with degrees in $\{2,\dots,d\}$ whose union is a
+blocking set. Then $\ell(q)\to\infty$ as $q\to\infty$ through prime powers with $\mathrm{char}\,\F_q>d$. No rate is
+given.
+\item \textbf{Thm 3.1.} If every geometrically irreducible component of a curve of total degree $\tilde d$ has degree
+$\ge2$ and is reflexive, its $\F_q$-points are not blocking for $q$ sufficiently large in terms of $\tilde d$. The proof
+(Entin's Chebotarev theorem, their Thm 3.2) counts skew lines as $q^2\prod_i d_i^{-1}(1+O_{\tilde d}(q^{-1/2}))$. The implied
+constant is \emph{not explicit}, and the proportion $\prod_i1/d_i$ tends to $0$ as the number of components grows.
+\item \textbf{Remark 3.3.} The hypothesis $p>d$ ensures reflexivity. For \emph{nonsingular} curves it can be relaxed
+to $p\nmid d-1$ (Pardini).
+\item \textbf{Thm 1.4.} About $c_d\log q$ curves of degree $d$ do block. Their explicit family consists of vertical
+translates $y=x^d-\alpha$, not torus orbits.
+\item The v2 text contains no statement about tori, Singer groups, invariant sets or moments.
+\end{itemize}
+
+\paragraph{Position of the present class.} An $H^{(e)}_{s,t}$-invariant $(1..C)$-set with $C<(q-1)/(et)$ lies in
+$V\cup W$, where $W$ is the union of the curves $C_\kappa$ it meets (proof of Corollary~\ref{cor:C}, step 1). These are
+rational, geometrically irreducible curves of degree $t$. The number of curves met is at most $e\mu$, and at most
+$\mu/\theta$ if each curve met carries a fraction $\ge\theta$ of its points.
+
+\begin{center}
+\begin{tabular}{p{6.2cm}p{8.6cm}}
+\toprule
+case & status\\ \midrule
+$e$ and $t$ bounded & bounded total degree: the class of \cite[Thm 3.1]{AGY} for $p>t$ (vertices kept via the
+positive proportion of skew lines in the \emph{proof} of Thm 3.1, or via Lemmas~\ref{lem:M2} and~\ref{lem:W}). \textbf{Not claimed}; our
+Corollary~\ref{cor:C} is only an effective form in this case.\\
+$t$ bounded, every curve met filled to a fixed fraction $\theta$ & at most $C/\theta$ curves: again the class of
+\cite{AGY}. \textbf{Not claimed.}\\
+$e\to\infty$ with unboundedly many curves met, or $t\to\infty$ & unbounded total degree. \cite{AGY}'s statements do
+not apply. \textbf{This is the only regime claimed}, with explicit constants.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Two further differences. First, our conclusion is ``no $(1..C)$-set'', and the cap $C$ is used essentially: by
+\cite[Thm 1.4]{AGY}, unboundedly many curves of bounded degree can block. Second, for $t\ge3$ the curves $y^sz^{t-s}=\kappa x^t$ are singular at a vertex (at $(0{:}0{:}1)$ if $s\ge2$, at
+$(0{:}1{:}0)$ if $t-s\ge2$), so \cite[Remark 3.3]{AGY}, which concerns nonsingular curves, does not apply to them; the
+hypothesis of \cite{AGY} that covers them is $p>t$ (reflexivity, Thm 1.3). Our hypothesis (T) is weaker than $p>t$ for this family, and Proposition~\ref{prop:sharp}
+shows that it is sharp for the monodromy.
+
+\paragraph{Internal antecedents.} The effective bounded-index case is internal report W28 (Theorem K$^*$,
+Cor.\ K$^*$e, needing $et=o(\log p)$). The moment-LP plus Bonferroni scheme is W28 \S4, Prop.\ S. Theorem~\ref{thm:B} is the
+unconditional split-torus analogue of the Singer-group Conjecture $J_j$ of W28. Lemma~\ref{lem:M1} is classical in
+substance (S.~D.~Cohen~\cite{Cohen}, recalled and not re-read). This note collects and corrects the wave-59 and
+wave-60 torus reports W59-S1-torus (memo, deepen, deepen2), W60-torus-note, W60-monodromy-check and
+W60-torus-small, together with their reviews.
+
+\section{Which subgroups occur}\label{sec:A}
+
+\begin{proposition}[\lab{solid}]\label{prop:A}
+Let $S$ be a $(1..C)$-set of $\mathrm{PG}(2,q)$, $C\le q$, invariant under $H\le T$.
+\begin{enumerate}
+\item[(A1)] Each of the homology groups $H\cap\{\mathrm{diag}(1,y,1)\}$, $H\cap\{\mathrm{diag}(x,1,1)\}$ and
+$H\cap\{\mathrm{diag}(x,x,1)\}$ has order $\le C$.
+\item[(A2)] $|H|\le Cn$, and $H\cong\mathbb Z_a\times\mathbb Z_b$ with $b\mid a$ and $b\le C$. In particular $H$ has a cyclic
+subgroup of index $\le C$.
+\item[(A3)] A cyclic $H\le T$ of order $n/e$ is, after a permutation of coordinates, $H^{(e)}_{s,t}$ for some
+$0\le s<t$ with $\gcd(s,t)=1$. The case $s=0$ is a homology group, excluded by (A1) when $n/e>C$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(A1) Let $G=H\cap\{\mathrm{diag}(1,y,1)\}$. It consists of homologies with centre $Z=(0{:}1{:}0)$ and axis $y=0$; the other two cases
+follow by permuting coordinates. On a line through $Z$, the points other than $Z$ and the axis point form free
+$G$-orbits. If such a point is in $S$, that line has $\ge|G|$ points of $S$, so $|G|\le C$. Otherwise
+$S\subset\{Z\}\cup\{y=0\}$. The axis has at most $C<q+1$ points of $S$, so it contains a point $Q\notin S$, and any line through $Q$ other than
+the axis and $QZ$ misses $S$, a contradiction.
+
+(A2) The kernel of $H\to\F_q^*$, $\mathrm{diag}(x,y,1)\mapsto x$, is the first homology group, so $|H|\le Cn$. As a subgroup of
+$\mathbb Z_n^2$, $H\cong\mathbb Z_a\times\mathbb Z_b$ with $b\mid a$. Its $b$-torsion has order $b^2$ and lies in the
+$b$-torsion $\mu_b\times\mu_b$ of $T$, which also has order $b^2$. So $H$ contains $\{\mathrm{diag}(1,y,1):y\in\mu_b\}$, and $b\le C$ by (A1).
+
+(A3) Write $H=\langle\mathrm{diag}(g^x,g^y,1)\rangle$ with order $m=n/e$. Its entries lie in $D_e$, so $e\mid x,y$. Put $x_0=x/e$ and
+$y_0=y/e$; then $\gcd(x_0,y_0,m)=1$. By the Chinese remainder theorem there is $k$ with $\gcd(x_0+km,y_0,n)=1$, so
+$h_0=\mathrm{diag}(g^{x_0+km},g^{y_0},1)$ has order $n$ and $h_0^e$ generates $H$. An order-$n$ cyclic subgroup of $T$
+is given by its exponent triple modulo $n$, up to adding a constant, permuting, and multiplying by a unit. Translate so that one entry
+is $0$ and order the entries. This gives $\{(a^s,a^t,1)\}$ with $0\le s<t<n$ and $\gcd(s,t,n)=1$. Replacing $t$ by $t+kn$ (Chinese remainder theorem over
+the primes dividing $s$) makes $\gcd(s,t)=1$.
+\end{proof}
+
+A cyclic $H$ has many representations $H^{(e)}_{s',t'}$ (coordinate permutations, unit multiples, integer lifts).
+All results below hold for \emph{any} representation satisfying their hypotheses. If no representation does, as
+happens for instance when every admissible representation has $t'\ge q$, the results say nothing about $H$. For
+non-cyclic $H$ they apply through a cyclic subgroup of index $\le C$ (A2), with $e$ multiplied by at most $C$.
+
+\section{Monodromy}\label{sec:M}
+
+Throughout this section and the next two, (T) holds, $L=\Fb(\gamma)$, and $N_\kappa$ is the splitting field of
+$P_\kappa$ over $L$. Put
+\[
+w^*=(-1)^{t-s}\frac{s^s(t-s)^{t-s}}{t^t}\neq0,\qquad \gamma^*_\kappa=w^*/\kappa .
+\]
+
+\begin{lemma}[one curve; \lab{solid}]\label{lem:M1}
+$\mathrm{Gal}(N_\kappa/L)=S_t$, acting on the $t$ roots of $P_\kappa$. The extension $N_\kappa/L$ is unramified outside
+$\{0,\infty,\gamma^*_\kappa\}$ and tamely ramified. Its inertia groups are cyclic of orders $2$, $s(t-s)$ and $t$, all prime to $p$; they
+are generated by a transposition over $\gamma^*_\kappa$, an element of cycle type $(s)(t-s)$ over $0$, and a $t$-cycle
+over $\infty$.
+\end{lemma}
+\begin{proof}
+\emph{1. Normal form.} Let $\sigma_0^s=\kappa\gamma$ and $L_\sigma=L(\sigma_0)$. This is a Kummer extension of degree $s$ ($p\nmid s$), ramified
+only over $\gamma\in\{0,\infty\}$. Put $\rho=c\,\sigma_0^{u'-v'}$ with $c^s=\kappa^{-u-u'+v'}$. Then
+$\rho^s=\kappa^{-u}\gamma^{u'-v'}$ and $\rho\in L_\sigma$. Substituting $a=\rho Y$ gives
+$P_\kappa(\rho Y)=\gamma^{u'}(\sigma Y^t-Y^s-1)$, where $\sigma=\kappa^v\rho^t\gamma^{-u'}$ satisfies
+$\sigma^s=\kappa^{sv-tu}\gamma^{t(u'-v')-su'}=\kappa\gamma$. So $\sigma$ is $\sigma_0$ times an $s$-th root of unity, and $L(\sigma)=L_\sigma$.
+With $Z=1/Y$, the roots of $P_\kappa$ are $a_i=\rho/Z_i$, where $Z_1,\dots,Z_t$ are the roots of
+$f(Z):=Z^t+Z^{t-s}=\sigma$.
+
+\emph{2. The cover $f:\mathbb P^1_Z\to\mathbb P^1_\sigma$.} We have $f'(Z)=Z^{t-s-1}(tZ^s+(t-s))$. Since $p\nmid t(t-s)$, the $s$
+roots $Z'_i$ of $tZ^s+(t-s)$ are nonzero and simple, and since $p\nmid s$ they are pairwise distinct. The critical values are
+$f(Z'_i)=(s/t)Z_i'^{\,t-s}$. They are pairwise distinct, because $Z'_i=\zeta^iZ'_1$ with $\zeta$ a primitive $s$-th root of unity
+and $\gcd(t-s,s)=1$. They are nonzero, because $Z_i'^{\,s}=-(t-s)/t\ne-1$ as $p\nmid s$. And they satisfy $f(Z'_i)^s=w^*$. The only other finite
+critical point is $Z=0$, with value $0$. So over $\sigma'_i=f(Z'_i)$ there is one point of index $2$; over $0$ one point of index $t-s$
+and $s$ unramified points; over $\infty$ one point of index $t$. These indices are prime to $p$ (since $p$ is
+odd and $p\nmid t(t-s)$). So the cover is tame, and so is its Galois closure $M$ over $L_\sigma$ (Abhyankar's lemma). In
+a tame extension inertia is cyclic and its orbits on a fibre have the lengths of the ramification indices. Hence the inertia over $\sigma'_i$ is a
+transposition.
+
+\emph{3. Primitivity.} Suppose $\Fb(Z)\supsetneq E\supsetneq L_\sigma$. By L\"uroth, $E=\Fb(h)$. Only one place lies over
+$\sigma=\infty$, so after a M\"obius change $h$ is a polynomial and $f=g\circ h$ with $1<b:=\deg h<t$. Here
+$\deg g$ divides $t$, so $p\nmid\deg g$ and $g'$ has a root $c_0$. Every root $Z_0$ of $h-c_0$ is a critical point of
+$f$ with value $g(c_0)$. Distinct critical points have distinct values, so $h-c_0=c(Z-Z_0)^b$ and
+$\mathrm{ord}_{Z_0}f'\ge2b-1\ge3$. The $Z'_i$ are simple zeros of $f'$, so $Z_0=0$, $h=cZ^b+c_0$, and $b$ divides both
+exponents $t,t-s$ of $f$. Then $b\mid\gcd(t,t-s)=1$, a contradiction. A primitive group containing a transposition is $S_t$
+(Jordan), so $\mathrm{Gal}(M/L_\sigma)=S_t$.
+
+\emph{4. Descent.} Since $\rho\in L_\sigma$, we have $a_i=\rho/Z_i\in M$ and $M=N_\kappa(\sigma)$. Restriction
+$\mathrm{Gal}(M/L_\sigma)\to\mathrm{Gal}(N_\kappa/L)$ is injective (an element fixing $\sigma$ and every $a_i$ fixes every $Z_i$), and it is compatible with
+$a_i\leftrightarrow Z_i$. Hence $\mathrm{Gal}(N_\kappa/L)=S_t$.
+
+\emph{5. Branch points.} $M/L$ is unramified outside the images of $\{0,\infty,\sigma'_i\}$ in the $\gamma$-line, namely
+$\{0,\infty,w^*/\kappa\}$, and so is $N_\kappa\subset M$. Over $\gamma^*_\kappa$ the extension $L_\sigma/L$ is unramified, so the inertia
+of $N_\kappa/L$ there is the image of a transposition.
+
+\emph{6. Over $0$ and $\infty$.} At $\gamma=0$ the coefficients of $a^t,a^s,a^0$ in $P_\kappa$ have valuations
+$0,v',u'$. The point $(s,v')$ lies below the segment from $(0,u')$ to $(t,0)$ by $u'(t-s)/t-v'=1/t$. So there are
+$s$ roots of valuation $\nu_A=(u'-v')/s$ (the ``$A$-roots'') and $t-s$ roots of valuation $\nu_B=v'/(t-s)$, with
+$\nu_A-\nu_B=1/(s(t-s))$. Both fractions are in lowest terms, since $t(u'-v')\equiv1\bmod s$ and $-sv'\equiv1\bmod(t-s)$. The residual
+polynomials are binomials with distinct roots ($p\nmid s(t-s)$). By Puiseux and tameness, inertia permutes the $A$-roots in one $s$-cycle and the
+$B$-roots in one $(t-s)$-cycle; its order is $\mathrm{lcm}(s,t-s)=s(t-s)$. At $\gamma=\infty$ there is one edge, with slope denominator $t$
+($\gcd(u',t)=1$), which gives a $t$-cycle.
+\end{proof}
+
+\begin{lemma}[$k$ curves; \lab{solid}]\label{lem:M2}
+For distinct $\kappa_1,\dots,\kappa_k\in\F_q^*$ the compositum $N=N_{\kappa_1}\cdots N_{\kappa_k}$ satisfies
+$\mathrm{Gal}(N/L)=S_t^k$. It is tame, it is unramified outside $\{0,\infty,\gamma^*_{\kappa_1},\dots,\gamma^*_{\kappa_k}\}$, and its ramification index over $0$ is
+exactly $s(t-s)$. Its inertia groups are cyclic of orders $2$, $s(t-s)$ and $t$, all prime to $p$. The arithmetic
+monodromy group over $\F_q(\gamma)$ is also $S_t^k$.
+\end{lemma}
+\begin{proof}
+Induction on $k$. Let $A=N_{\kappa_1}\cdots N_{\kappa_{k-1}}$, $B=N_{\kappa_k}$ and $E=A\cap B$. If $E\ne L$, then
+$\mathrm{Gal}(E/L)$ is a nontrivial quotient of $S_t$ by a proper normal subgroup ($1$, $A_t$, or $V_4$ when $t=4$). None of these
+contains a transposition, so $E$ ramifies over $\gamma^*_{\kappa_k}$. But $A$ is unramified there, because the
+$\gamma^*_{\kappa_i}$ are distinct; so $E\subset A$ is unramified there too, a contradiction. By Goursat, the group is
+$S_t^{k-1}\times S_t$. Over $\gamma^*_{\kappa_i}$ only $N_{\kappa_i}$ ramifies, so the inertia there has order $2$. Over $0$ the inertia is cyclic (tame) and projects
+onto each factor's inertia, so its order is $\mathrm{lcm}=s(t-s)$; over $\infty$ it is $t$. Finally, all $P_\kappa$ are defined over
+$\F_q(\gamma)$, and the arithmetic group lies between the geometric group and $S_t^k$.
+\end{proof}
+
+\paragraph{Where the characteristic enters.} The hypothesis (T) is used exactly in the following places:
+\begin{itemize}
+\item Lemma~\ref{lem:M1}, step 2: the critical points are simple and distinct, and the critical values are distinct and nonzero.
+\item Step 3: $p\nmid\deg g$.
+\item Steps 2 and 6: the inertia orders $2$, $s(t-s)$ and $t$ are prime to $p$.
+\item Through Lemma~\ref{lem:M2}: tameness in Riemann--Hurwitz and in Weil's bound (Lemma~\ref{lem:W}).
+\end{itemize}
+Primality of $q$ is never used. The earlier version of this note stated the results for $q=p>t$ and labelled the extension
+to $\F_q$ a sketch. The proofs above are written for $\F_q$, following W60-monodromy-check \S5.3, and that check
+re-derived each step independently.
+
+\begin{proposition}[sharpness of (T); \lab{solid}]\label{prop:sharp}
+Let $p$ be odd, $\gcd(s,t)=1$, and $p\mid st(t-s)$. Then $\mathrm{disc}_a(P_\kappa)=c\,\kappa^{a_0}\gamma^{b_0}$ with
+$c\in\F_p^*$ and integers $a_0,b_0\ge0$ that do not depend on $\kappa$. Consequently:
+\begin{enumerate}
+\item if $b_0$ is odd, every $N_\kappa$ contains $L(\sqrt\gamma)$. For $\kappa\ne\kappa'$ the group
+$\mathrm{Gal}(N_\kappa N_{\kappa'}/L)$ then lies in $\{(g,g'):\mathrm{sgn}\,g=\mathrm{sgn}\,g'\}$, so Lemma~\ref{lem:M2} fails;
+\item if $b_0$ is even, $\mathrm{Gal}(N_\kappa/L)\le A_t$, so Lemma~\ref{lem:M1} fails.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For $\gcd(s,t)=1$ (Swan's trinomial formula; checked symbolically for all coprime $s<t\le 9$, \texttt{swan\_check.py}),
+\[
+\mathrm{disc}_a(Aa^t+Ba^s+C)=(-1)^{t(t-1)/2}A^{t-s-1}C^{s-1}\big[t^tA^sC^{t-s}-(-1)^t(t-s)^{t-s}s^sB^t\big].
+\]
+Here $A=\kappa^v$, $B=-\kappa^u\gamma^{v'}$ and $C=-\gamma^{u'}$ are monomials. The integers $s,t,t-s$ are pairwise coprime, so $p$
+divides exactly one of them. If $p\mid t$, the first term in the bracket vanishes and the second is a nonzero monomial. If
+$p\mid s$ or $p\mid t-s$, the second vanishes and the first is a nonzero monomial. Hence the discriminant is a nonzero monomial
+$c\kappa^{a_0}\gamma^{b_0}$, and $P_\kappa$ is separable over $L$. Constants are squares in $\Fb$. If $b_0$ is even, the
+discriminant is a square in $L$, so the group lies in $A_t$ ($p$ odd). If $b_0$ is odd, $L(\sqrt{\mathrm{disc}})=L(\sqrt\gamma)$
+for every $\kappa$. An element of the compositum's group acts on $\sqrt\gamma$ by the sign of its restriction to each
+factor, so the two signs agree.
+\end{proof}
+
+The exponents $b_0$ for all coprime $s<t\le8$ and $p\in\{3,5,7\}$ are listed in the output file
+\texttt{disc\_sharpness.txt}. Examples: $(1,3)$, $p=3$: $\mathrm{disc}=\kappa\gamma^3$ (odd). $(2,5)$,
+$p=3$: $-\kappa^{12}\gamma^8$ (even). $(3,4)$, $p=3$ ($p\mid s$): $-\kappa^9\gamma^3$ (odd). An independent numerical check
+uses distinct-degree factorisation over $\F_{3^4},\F_{3^5},\F_{5^3}$ for eleven such pairs. In every odd case the product of
+the Frobenius signs of two curves is constant in $\gamma$; in every even case the sign of one curve is constant
+\lab{data}.
+
+\section{The tuple curves, Lemma W and Lemma N}\label{sec:WN}
+
+For a sequence $\vec\kappa=(\kappa_1,\dots,\kappa_j)$, in which curve $\kappa$ occurs $j_\kappa$ times and $k$ distinct curves occur,
+consider ordered tuples $\vec a$ with $a_l$ a root of $P_{\kappa_l}$ and the pairs $(\kappa_l,a_l)$ pairwise distinct.
+Suppose every $j_\kappa\le t$. Let $X=X_{\vec\kappa}$ be the smooth projective curve over $\F_q$ with function field
+$N^{G_X}$, where $G_X$ is the stabiliser of one such tuple. Then $\pi:X\to\mathbb P^1_\gamma$ has degree
+$D=\prod_\kappa(t)_{j_\kappa}\le t^j$. Since $S_t^k$ is transitive on tuples, $X$ is geometrically irreducible.
+
+\begin{lemma}[\lab{solid}]\label{lem:W}
+Assume (T), all $j_\kappa\le t$, and $q\ge(2j+3)^2$. Let $T_0(\vec\kappa)$ be the number of pairs $(\gamma,\vec a)$ with $\gamma\in\F_q^*$ and all
+$a_l\in\F_q^*$. For a character $\chi$ of order $e$ of $\F_q^*$ and $\vec m\in\mathbb Z^j$, let
+$T(\vec\kappa,\vec m)=\sum_{\gamma\in\F_q^*}\sum_{\vec a}\chi(\prod_la_l^{m_l})$.
+\begin{enumerate}
+\item[(W1)] $2g_X-2<jD$.
+\item[(W2)] The zeros and poles of every $a_l$ lie over $\gamma\in\{0,\infty\}$, and $2g_X-2+N_F\le(j+2)D$, where $N_F\le 2D$ is the size of
+the support of $\mathrm{div}(\prod a_l^{m_l})$.
+\item[(W3)] $|T_0-q|\le(j+4)D\sqrt q$.
+\item[(W4)] If $F=\prod_la_l^{m_l}$ is not of the form $c\,G^e$ with $c$ constant and $G\in\Fb(X)$, then
+$|T(\vec\kappa,\vec m)|\le(j+4)D\sqrt q$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(W1) $\pi$ is tame, because its inertia groups are cyclic of orders $2$, $s(t-s)$ and $t$, all prime to $p$ (Lemmas~\ref{lem:M1} and~\ref{lem:M2}). By Riemann--Hurwitz,
+with at most $k+2$ branch points each contributing at most $D-1$, we get $2g-2\le-2D+(k+2)(D-1)<jD$.
+(W2) For $\gamma\in\Fb^*$ the leading and constant coefficients of $P_\kappa$ are nonzero. $X$ has at most $D$ points
+over each of $0$ and $\infty$.
+(W3) Over $\gamma\in\F_q^*\setminus\{\gamma^*_\kappa\}$ the fibre is \'etale and, compatibly with Frobenius, in bijection with the tuples. So
+the $\F_q$-points of $X$ there are exactly the tuples with all $a_l\in\F_q$. The $k+2$ special fibres contain at most
+$(k+2)D$ points and $kD$ tuples. Weil gives $|\#X(\F_q)-q-1|\le2g\sqrt q\le jD\sqrt q$, hence
+$|T_0-q|\le jD\sqrt q+(j+2)D+1\le(j+4)D\sqrt q$.
+(W4) The Weil bound for the Kummer cover $z^e=F$ gives $|\sum\chi(F(P))|\le(2g-2+N_F)\sqrt q\le(j+2)D\sqrt q$, the sum running over
+$P\in X(\F_q)$ outside the support. This sum differs from $T$ by at most $(2k+2)D\le2D\sqrt q$.
+\end{proof}
+
+\begin{lemma}[non-degeneracy; \lab{solid}]\label{lem:N}
+Let $j\le2t$, all $j_\kappa\le t$, $\sum_lm_l\equiv0\pmod e$, and suppose $F=\prod a_l^{m_l}=cG^e$ in $\Fb(X)$. Then either
+all $m_l\equiv0\pmod e$, or $j=2t$ and exactly two curves are full with $m\equiv a$ on the roots of one and $m\equiv-a$ on the roots of the other.
+In the second case $F$ is constant. In particular, for $j\le2t-1$ only $\vec m\equiv0$ is degenerate.
+\end{lemma}
+\begin{proof}
+Let $P$ be a place of $N$ over $\gamma=0$, so $\mathrm{ord}_P\gamma=s(t-s)$ (Lemma~\ref{lem:M2}). By Lemma~\ref{lem:M1}, step 6, $\mathrm{ord}_Pa=(t-s)(u'-v')$
+on $A$-roots and $sv'$ on $B$-roots, and the difference is $1$. So $\mathrm{ord}_PF\equiv\sum_{l:a_l\in A(P)}m_l\pmod e$, and this must
+vanish. Applying $S_t^k$ shows that the condition holds for every $k$-tuple of $s$-subsets. Extend $m$ by $0$ to unmarked roots. Exchanging one
+element of an $s$-subset (possible since $1\le s\le t-1$) gives $m(x)\equiv m(y)$ for any two roots of the same curve. So $m$ is constant on each curve, and
+$0$ on curves that are not full. If the full curves carry the values $a_i$, then $t\sum a_i\equiv0$ and $s\sum a_i\equiv0$, so $\sum a_i\equiv0$. For $j\le 2t-1$ there is at most
+one full curve. For $j=2t$ there are two, with $a_2\equiv-a_1$. The product of the roots of $P_\kappa$ is
+$(-1)^{t+1}\gamma^{u'}\kappa^{-v}$, so $F=(\kappa'/\kappa)^{va}$.
+\end{proof}
+
+\section{Theorem B and Theorem B$^\flat$}\label{sec:B}
+
+\paragraph{Reduction.} Expand $\mathbf 1[[a]\in B]=\sum_\psi\hat B(\psi)\psi(a)$ over the characters $\psi$ of
+$\mathbb Z_e$, where $\hat B(\psi)=e^{-1}\sum_{b\in B}\bar\psi(b)$. Summing over $\lambda$ kills every $\vec\psi$ with $\prod\psi_l\ne1$, so
+\begin{equation}\label{eq:red}
+M_j(S_0)=\frac1n\sum_{\vec\kappa}\ \sum_{\prod\psi_l=1}\ \prod_l\hat B_{\kappa_l}(\psi_l)\,T(\vec\kappa,\vec\psi).
+\end{equation}
+
+\begin{theorem}[\lab{solid}]\label{thm:B}
+Assume (T), $e\mid q-1$, $1\le j\le t$ and $q\ge(2j+3)^2$. For every $H^{(e)}_{s,t}$-invariant set $S_0$ of torus points,
+\[
+|M_j(S_0)-\mu^j|\le5(j+4)\,t^j\,e^{j-1}\,\mu^j\,q^{-1/2}.
+\]
+\end{theorem}
+\begin{proof}
+\emph{Trivial $\vec\psi$.} Here $\hat B_\kappa(1)=\beta_\kappa$ and $\sum_{\vec\kappa}\prod\beta_{\kappa_l}=\mu^j$, since every sequence has
+$j_\kappa\le t$. By (W3) this part equals $\mu^jq/n+O^*(\mu^j(j+4)t^j\sqrt q/n)$.
+\emph{Nontrivial $\vec\psi$.} By Lemma~\ref{lem:N} ($j\le t$) and (W4), $|T|\le(j+4)t^j\sqrt q$. Put
+$\nu(\psi)=\sum_\kappa|\hat B_\kappa(\psi)|\le\mu$. Parseval gives $\sum_\psi|\hat B_\kappa(\psi)|^2=\beta_\kappa$, and
+$\#\{\kappa:\beta_\kappa>0\}\le e\mu$, so $\sum_\psi\nu(\psi)\le e\mu$. Summing over $\vec\kappa$ and
+$\psi_1,\dots,\psi_{j-1}$ gives a weight $\le e^{j-1}\mu^j$.
+\emph{Total.} $|M_j-\mu^j|\le\mu^j[(j+4)t^j(1+e^{j-1})\sqrt q+1]/(q-1)\le5(j+4)t^je^{j-1}\mu^jq^{-1/2}$.
+\end{proof}
+
+\begin{lemma}[\lab{solid}]\label{lem:C}
+For each $\vec\kappa$ with $j\ge2$, writing $\sigma_\kappa=(\beta_\kappa(1-\beta_\kappa))^{1/2}$,
+\[
+\sum_{\vec\psi\ne1,\ \prod\psi_l=1}\prod_l|\hat B_{\kappa_l}(\psi_l)|\le\sum_{Q\subset[j],\,|Q|\ge2}e^{(|Q|-2)/2}\prod_{l\notin Q}\beta_{\kappa_l}\prod_{l\in Q}\sigma_{\kappa_l}.
+\]
+\end{lemma}
+\begin{proof}
+Let $Q=\{l:\psi_l\ne1\}$, so $|Q|\ge2$. On $Q$ we have $\|\hat B'_\kappa\|_2=\sigma_\kappa$ and $\|\hat B'_\kappa\|_1\le\sqrt e\sigma_\kappa$. Sum the first
+$|Q|-2$ positions in $\ell^1$, and the last two (the last is determined) by Cauchy--Schwarz.
+\end{proof}
+
+With the \emph{spread} $\tau=\sum_\kappa\sigma_\kappa/\mu\in[0,\sqrt e]$:
+
+\begin{theorem}[\lab{solid}]\label{thm:Bflat}
+Under the hypotheses of Theorem~\ref{thm:B},
+$|M_j(S_0)-\mu^j|\le5(j+4)\,t^j(1+\Phi_j)\mu^jq^{-1/2}$, where
+$\Phi_j=\sum_{i=2}^j\binom ji e^{(i-2)/2}\tau^i\le e^{-1}(1+\sqrt e\tau)^j$.
+\end{theorem}
+
+\begin{remark}
+(i) For profiles with one class per curve the triangle-inequality quantity is exactly $(e^{j-1}-1)\mu^j$ (W59
+deepen2, Prop.~L). So no method that bounds each $T$ separately gains there. (ii) If every curve met has $\beta_\kappa\ge e^{-a}$, then
+$\tau\le e^{a/2}$ and $1+\Phi_4\le12e^{1+2a}$.
+\end{remark}
+
+\section{The exact $j_0(C)$ certificate}\label{sec:J}
+
+Write a polynomial $F$ as $F(x)=\sum_ic_i(x)_i$ and put $g_F(\mu)=\sum_ic_i\mu^i$. Call $F$ \emph{valid for $C$} if $F(x)\ge0$ for
+$x=1,\dots,C$. Then $\sum_ic_iM_i\ge0$ for every law on $\{1,\dots,C\}$ with factorial moments $M_i$. Let $j_0(C)$ be
+the least $j$ such that, for every $\mu\in[1,C]$, no law on $\{1,\dots,C\}$ has factorial moments $\mu,\dots,\mu^j$.
+
+\begin{proposition}[\lab{solid, exact certificate}]\label{prop:J}
+The values of $j_0(C)$, of the witness $\mu$ at $j_0-1$, and of the constants $\kappa(C)$, $P_1(C)$, $\xi(C)$ are:
+
+\smallskip
+\begin{center}\small
+\begin{tabular}{lccccccccccc}
+\toprule
+$C$ & 4&5&6&7&8&9&10&11&12&13&14\\ \midrule
+$j_0$ & 4&4&4&4&6&6&6&6&8&8&8\\
+$\mu$ & 2&2&3&3&10/3&4&4&4&9/2&5&5\\
+$10^{4}\kappa$ & 12.0&6.62&2.34&0.687&0.976&0.368&0.110&0.00473&0.0599&0.0208&0.00624\\
+$P_1$ & 69&125&348&1157&943&2506&8191&$1.92\!\cdot\!10^5$&$1.71\!\cdot\!10^4$&$4.93\!\cdot\!10^4$&$1.61\!\cdot\!10^5$\\
+$10^2\xi$ & 3.09&3.87&3.48&1.60&3.59&2.01&0.884&0.0500&0.954&0.449&0.181\\
+\bottomrule
+\end{tabular}
+\end{center}
+\smallskip
+The value of $\kappa$ is rounded \emph{down} to three significant digits, $P_1$ is rounded up, and $\xi$ is rounded down.
+\end{proposition}
+\begin{proof}[Certificate]
+\emph{Upper bound $j_0\le j$.} \texttt{scripts/j0\_certificate.py} partitions $[1,C]$, and for \S\ref{sec:R} also $[1/2,C]$,
+into 1264 rational cells. Each cell carries a valid $F$ of degree $\le j$ and an exact bound
+$\max_{\rm cell}g_F\le-m_{\rm cell}<0$, so no law can have Poisson factorial moments with $\mu$ in that cell.
+\emph{Lower bound $j_0>j-1$.} There are exact rational witness laws at the listed $\mu$; for example, for $C=4,5$ the law
+$\tfrac23\delta_1+\tfrac13\delta_4$. \emph{Checks.} \texttt{verify\_j0\_certificate.py} redoes the computation with Newton differences and Sturm counts. A referee
+recomputed the cell maxima exactly from the real roots of $g_F'$. The constants were recomputed a third time with Stirling numbers and
+40-digit critical points (\texttt{deepen\_scripts/constants\_check.py}).
+\end{proof}
+
+The constants are defined cellwise by
+$\Psi=\sum_{i=2}^{j_0}|c_i|\,5(i+4)(1.001b)^i$, $\Psi'=\sum_{i=2}^{j_0}|c_i|\,i(1.001b)^i$,
+$\kappa(C)=\min m/(2\Psi)$, $P_1(C)=\max(2\Psi'/m+1)$ and $\xi(C)=\min m/(2.02|F(0)|)$, where $b$ is the right end of the cell.
+
+\begin{remark}[correction to version 1]
+Version 1 printed $\kappa$ rounded to nearest, which rounded up for $C\in\{4,5,6,7,10,11,13,14\}$. The exact values
+are $\kappa(4)=1.2086\cdot10^{-3}$, $\kappa(5)=6.6291\cdot10^{-4}$, $\kappa(6)=2.3460\cdot10^{-4}$,
+$\kappa(7)=6.8766\cdot10^{-5}$, $\kappa(10)=1.1061\cdot10^{-5}$, $\kappa(11)=4.7358\cdot10^{-7}$,
+$\kappa(13)=2.0891\cdot10^{-6}$ and $\kappa(14)=6.2484\cdot10^{-7}$. The cases $C=6$ and $C=10$ were not in the review's list.
+\end{remark}
+
+\section{Corollary C (explicit)}\label{sec:C}
+
+\begin{corollary}[\lab{solid}]\label{cor:C}
+Let $4\le C\le14$, $j_0=j_0(C)$, and $q=p^r$ with $q\ge\max(1009,(2j_0+3)^2)$ and $q>P_1(C)$. Let $s<t$ be coprime with
+$p\nmid st(t-s)$ and $t\ge j_0$, let $e\mid q-1$ with $C<(q-1)/(et)$, and assume
+\[
+t^{j_0}\min\big(e^{j_0-1},\,1+\Phi_{j_0}(\tau,e)\big)\le\kappa(C)\sqrt q .
+\]
+Then no $H^{(e)}_{s,t}$-invariant set is a $(1..C)$-set.
+\end{corollary}
+\begin{proof}
+1. \emph{Sides.} The $H$-orbit of a non-vertex point on a side has $\ge n/(et)$ points (on $z=0$ it is
+$\{(x{:}a^{t-s}y{:}0):a\in D_e\}$). Since $n/(et)>C$, $S\cap\text{sides}\subset V$. So the generic loads of $S$ are those of
+$S_0=S\cap\text{torus}$, and they lie in $[1,C]$.
+2. Let $M_1\in[1,C]$ be the mean generic load, and take the cell containing $M_1$, with its $F,m,\Psi,\Psi'$. Then
+$0\le\mathbb E F=g_F(M_1)+\sum_{i\ge2}c_i(M_i-M_1^i)\le-m+\sum_{i\ge2}|c_i||M_i-M_1^i|$.
+3. We have $M_1=\mu(n-1)/n$, so $\mu\le1.001b$ and $|\mu^i-M_1^i|\le i\mu^i/n$. By Theorem~\ref{thm:B} or~\ref{thm:Bflat},
+the sum is at most $t^{j_0}\min(e^{j_0-1},1+\Phi_{j_0})\Psi/\sqrt q+\Psi'/(q-1)<m/2+m/2$, a contradiction.
+\end{proof}
+
+\noindent\emph{$\varepsilon$-form.} For fixed $C\le14$ and $\varepsilon>0$ the hypotheses hold for $q\ge q_0(C,\varepsilon)$ whenever
+$t^{j_0}e^{j_0-1}\le q^{1/2-\varepsilon}$. Examples: $t$ bounded and $|H|\ge q^{5/6+\varepsilon}$ at $C\le7$; or $e$
+bounded and $j_0\le t\le q^{1/(2j_0)-\varepsilon}$.
+\emph{Profile form ($C^\flat$).} At $C\le7$, if every curve met carries at least $e^{-a}$ of its classes, the conclusion holds when
+$12t^4e^{1+2a}\le\kappa(C)\sqrt q$. For $a=1/4$ this reads $|H|\ge(q-1)q^{-1/3}(12t^4/\kappa(C))^{2/3}$.
+\emph{Size.} For $C=4$, $t=4$, $e=1$ the hypothesis is $256\le1.20\cdot10^{-3}\sqrt q$, i.e.\ $q\ge4.552\cdot10^{10}$ (so
+$q\ge4.56\cdot10^{10}$ suffices; the exact $\kappa(4)$ gives $4.487\cdot10^{10}$).
+
+\section{Theorem D (growth)}\label{sec:D}
+
+\begin{theorem}[\lab{solid}]\label{thm:D}
+Let $q=p^r\ge\eu^{80}$, let $1\le s<t$ be coprime with $p\nmid st(t-s)$, and let $e\mid q-1$. Every $H^{(e)}_{s,t}$-invariant
+$(1..C)$-set satisfies
+\[
+C\ge\min\Big\{\frac{t-1}{\eu^2},\ \frac1{25}\frac{\log q}{\log(te\log q)},\ \frac{q-1}{et}\Big\}.
+\]
+The same holds with $e$ replaced by $1+\sqrt e\,\tau$ inside the logarithm (Theorem D$^\flat$). There the constant $5$ becomes
+$10$ and the final check reads $\log(20.2\,\eu\,(9\mathcal L/25+4))=7.50<7.92$ at $\mathcal L=80$.
+\end{theorem}
+\begin{proof}
+Suppose $C$ is below all three terms, and write $\mathcal L=\log q$. As in Corollary~\ref{cor:C}, step 1, the generic loads lie in $[1,C]$ and
+$\mu\le C(1+\theta)$ with $\theta=1/(n-1)$. Let $J$ be the least odd integer with $J+1\ge\eu^2C$. Then $J\le t$, $J\le9C\le0.36\mathcal L$ and $q\ge(2J+3)^2$.
+For an integer $X\ge0$ and odd $J$, $\sum_{i\le J}(-1)^i\binom Xi\le0$ if $X\ge1$ and $=1$ if $X=0$, so
+$0\ge\sum_{i\le J}(-1)^iM_i/i!$. The main term is $\ge \eu^{-C}/2$, and by Theorem~\ref{thm:B} the error is
+$\le5.05(J+4)\eu(teC)^Jq^{-1/2}$. A contradiction follows unless
+$\tfrac12\mathcal L\le\log(10.1\eu(9C+4))+C+9C\log(teC)$. The right side is $<0.4\mathcal L+0.099\mathcal L$ for
+$\mathcal L\ge80$ ($6.80<7.92$ at $\mathcal L=80$).
+\end{proof}
+
+\section{Robust form}\label{sec:R}
+
+For a finite group $H$ of collineations and a point set $S$, put $\eta_H(S)=1-(|H||S|)^{-1}\sum_{h\in H}|S\cap hS|$.
+
+\begin{lemma}[\lab{solid}]\label{lem:H}
+If $A'$ is $H$-invariant, then $\eta_H(S)\le|S\triangle A'|/|S|$.
+\end{lemma}
+\begin{proof}
+$|S\setminus hS|\le|S\setminus A'|+|h(A'\setminus S)|=|S\triangle A'|$.
+\end{proof}
+
+\begin{lemma}[rounding, field-free; \lab{solid}]\label{lem:R}
+Let $S$ be a $(1..C)$-set in a projective plane of order $q$ with $N=q^2+q+1$ lines, and let $H$ be a finite group of collineations. Put
+$m(P)=\#\{h:h^{-1}P\in S\}$ and $A=\{P:m(P)>C|H|/(C+1)\}$. Then $A$ is $H$-invariant, every line meets $A$ in at most $C$ points,
+and at most $C(C+1)\eta_H(S)N$ lines miss $A$.
+\end{lemma}
+\begin{proof}
+For a line $\ell$, $\sum_{P\in\ell}m(P)\in[|H|,C|H|]$, so $\ell$ cannot contain $C+1$ points of $A$. From $\sum m(|H|-m)=\eta|H|^2|S|$ we get
+$\sum_{P\notin A}m\le(C+1)\eta|H||S|$. A line missing $A$ has $\sum_{P\in\ell}m\ge|H|$, and $|S|(q+1)\le CN$.
+\end{proof}
+
+\begin{theorem}[\lab{solid}]\label{thm:Rstar}
+Let $4\le C\le14$ and $\delta(C)=\xi(C)/(C(C+1))$. Let $q\ge\max(1009,(2j_0+3)^2,2P_1(C))$, and let $H$ be conjugate to
+$H^{(e)}_{s,t}$ with $p\nmid st(t-s)$, $t\ge j_0$ and $t^{j_0}e^{j_0-1}\le\frac12\kappa(C)\sqrt q$. Then no $(1..C)$-set $S$
+satisfies $|S\triangle A'|\le\delta(C)q$ for an $H$-invariant set $A'$. Numerically, $\delta(4)=1.5\cdot10^{-3}$,
+$\delta(7)=2.8\cdot10^{-4}$, $\delta(14)=8.6\cdot10^{-6}$.
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:H}, $\eta_H(S)<\delta$. Lemma~\ref{lem:R} gives an $H$-invariant $A$ with loads $\le C$ that misses fewer than $\xi N$ lines.
+As in Corollary~\ref{cor:C}, step 1, the generic-load law $\nu$ of $A\cap$torus satisfies $\nu(0)<1.01\xi$ and has mean in $[1/2,C]$. In
+the pass-R cell we have $\mathbb E_\nu F>-m/2$, while Theorem~\ref{thm:B} with the halved window gives $\mathbb E_\nu F\le-m/2$.
+\end{proof}
+
+\section{Characteristic three and the two failure modes at $q=27$}\label{sec:char3}
+
+It is known that $c(\mathrm{PG}(2,3^r))=4$ for $r\ge2$. Here $c(\Pi)$ is the least $C$ for which $\Pi$ has a $(1..C)$-set. The upper
+bound for all $r$ is Bruen--Fisher~\cite[Thm 12]{BF}. The lower bound, that no plane of order $q\ge5$ has a $(1..3)$-set, is
+due to B\'eres--Ill\'es~\cite[\'All\'it\'as 2.1]{BI} (see also \cite[Rem.\ 3.7]{AGY22}). These references are as
+recorded in the repository's literature file. For odd $r$ the upper bound is also given by the following
+self-contained construction, which is the one relevant here.
+
+\begin{proposition}[\lab{solid}]\label{prop:E2}
+Let $q=3^r$ with $r$ odd, and $S_r=\{(x{:}\pm x^3{:}1):x\ne0\}\cup V$, so $|S_r|=2q+1$. Then $S_r$ is a $(1..4)$-set. Generic lines
+have load $1$ or $4$, lines through exactly one vertex have load $3$, and sides have load $2$.
+\end{proposition}
+\begin{proof}
+\emph{Generic lines} $y=\alpha x+\beta$, $\alpha\beta\ne0$. The load is $N_1+N_{-1}$, where
+$N_c=\#\{x:cx^3-\alpha x=\beta\}$; the condition $x\ne0$ is automatic because $\beta\ne0$. In characteristic $3$ the map $L_c(x)=cx^3-\alpha x$ is
+$\F_3$-linear. Its kernel is $\{0\}\cup\{x:x^2=\alpha/c\}$, which is nontrivial (of order $3$) iff $\alpha/c$ is a
+square. So $N_c\in\{0,3\}$ if $\alpha/c$ is a square, and $N_c=1$ otherwise. For $r$ odd, $-1$ is a non-square, so exactly one of
+$\alpha,-\alpha$ is a square, and the load is $1+0$ or $1+3$.
+\emph{Lines $y=\alpha x$, $\alpha\ne0$}, through $(0{:}0{:}1)$: $cx^3=\alpha x$ with $x\ne0$ means $x^2=\alpha/c$. This has two solutions for exactly
+one $c$, so with the vertex the load is $3$.
+\emph{Lines $x=x_0\ne0$}, through $(0{:}1{:}0)$: the points $(x_0,\pm x_0^3)$ and the vertex, load $3$.
+\emph{Lines $y=\beta\ne0$}, through $(1{:}0{:}0)$: cubing is bijective, so there is one point for each sign, and with the vertex the load is $3$.
+\emph{Sides}: two vertices and no torus point.
+\end{proof}
+
+Brute force over all lines (\texttt{e2\_check.py}) gives the load law $\{1{:}468,\,2{:}3,\,3{:}78,\,4{:}208\}$ at $q=27$ and
+$\{1{:}39204,\,2{:}3,\,3{:}726,\,4{:}19360\}$ at $q=243$. The generic law at $q=2187$ is $\{1{:}3187188,\,4{:}1591408\}$. For even $r$ the set
+leaves lines empty: $16$ at $q=9$ and $1440$ at $q=81$ \lab{data}.
+
+\begin{proposition}[representations of the stabiliser; \lab{solid}]\label{prop:Q}
+Let $q=3^r$ and $n=q-1$.
+\begin{enumerate}
+\item Every representation $H^{(e)}_{s',t'}$ of $H^{(e)}_{1,3}$ (any coordinate permutation, unit multiple and lift) with
+$3\nmid s't'(t'-s')$ has $t'>n/(3e)$.
+\item $\mathrm{Stab}_T(S_r)=\{\mathrm{diag}(a,\pm a^3,1)\}$. Every representation $H^{(e)}_{s',t'}$ of a cyclic subgroup of it with
+$3\nmid s't'(t'-s')$ has $et'>n/6$.
+\end{enumerate}
+Consequently none of Theorems~\ref{thm:B}, \ref{thm:Bflat}, \ref{thm:D}, \ref{thm:Rstar} or Corollary~\ref{cor:C} applies to
+any torus group fixing $S_r$. For example, the relative error bound of Theorem~\ref{thm:B} is $\ge5(j+4)n^{j-1}/(6^j\sqrt q)\ge1$ for
+$j\ge2$ and $q\ge9$, and the window of Corollary~\ref{cor:C} at $C=4$ would need $(n/6)^4/n\le t'^4e^3\le\kappa(4)\sqrt q$, which is false.
+\end{proposition}
+\begin{proof}
+Let $K$ be cyclic of order $m=n/e$, represented as $H^{(e)}_{s',t'}$. Put $A=s'$ and $B=t'-s'$, so $A+B=t'$ and $A,B\ge1$ (tameness forces
+$s'\ne0$). The difference triple of the exponents $(s',t',0)$ is $(B,-t',A)$. A coordinate permutation maps a
+difference triple to a rotation of it, or of its reversal, times $\pm1$.
+
+(i) $K=H^{(e)}_{1,3}$ has exponent triple $e\,w(1,3,0)$ with $w$ a unit modulo $m$, and difference triple $e\,w(2,-3,1)$. Equality of the
+groups gives, as multisets modulo $n$, $e\{A,B,-t'\}\equiv\varepsilon ew\{1,2,-3\}$. Pick positions with $eA\equiv\varepsilon ewx$ and
+$eB\equiv\varepsilon ewy$, where $x\ne y$ are labels in $\{1,2,-3\}$. Then $e(yA-xB)\equiv0\pmod n$, i.e.\ $yA\equiv xB\pmod m$. If
+$t'\le m/3$, then $|yA-xB|\le|y|A+|x|B<3t'\le m$. The inequality is strict because only one label has absolute value $3$ and
+$A,B\ge1$. Hence $yA=xB$. With $A,B>0$ this forces $\{x,y\}=\{1,2\}$, so $(A,B)\in\{(\lambda,2\lambda),(2\lambda,\lambda)\}$ and
+$3\mid t'$, contradicting $3\nmid t'$.
+
+(ii) $\mathrm{diag}(a,b,1)$ fixes $S_r$ iff it permutes the two curves $y=\pm x^3$, i.e.\ $b=\pm a^3$. For a generator
+$k$ of $K$, $k^2$ lies in $H_{1,3}$, so $2e\{A,B,-t'\}\equiv\varepsilon c\{1,2,-3\}$ modulo $n$ for some integer $c$. As
+above, $2e(yA-xB)\equiv0\pmod n$, so $yA\equiv xB\pmod{n/\gcd(n,2e)}$, and $n/\gcd(n,2e)\ge m/2$. If $t'\le m/6$, the
+argument of (i) gives $3\mid t'$. So $t'>m/6$, i.e.\ $et'>n/6$.
+
+\emph{Consequences.} The relative error is
+$5(j+4)t'^je^{j-1}q^{-1/2}\ge5(j+4)(n/6)^je^{-1}q^{-1/2}\ge5(j+4)n^{j-1}6^{-j}q^{-1/2}$, using $e\le n$. For non-cyclic subgroups
+use (A2).
+\end{proof}
+
+An enumeration of all representations (\texttt{reps.py}) confirms (i) for every $e\mid n$ at $q=9,\dots,2187$ and (ii) for all
+cyclic subgroups at $q=9,\dots,729$. The least tame widths of $H_{1,3}$ ($e=1$) are $11,29,83,250,731$ for
+$q=27,\dots,2187$, against $n/3=8.7,\dots,728.7$. The minimum of $et'$ over the stabiliser is $5,14,41,122$ for
+$q=27,81,243,729$, against $n/6=4.3,13.3,40.3,121.3$. So (ii) is close to sharp \lab{data}. At $q=27$ the minimiser is the
+representation $(4,5)$, a coordinate permutation of $H_{1,5}$. The $q=27$ set $S_3$ is therefore also invariant
+under a conjugate of $H_{1,5}$.
+
+\paragraph{The two failure modes at $q=27$.} Any argument showing $c(\mathrm{PG}(2,q))\to\infty$ must fail at $q=27$. The
+results of this note fail there in two different ways.
+\begin{enumerate}
+\item[(I)] \emph{$H_{1,3}$: the monodromy lemmas fail.} The minimal width is $t=3=p$, so (T) fails. By
+Proposition~\ref{prop:sharp}, $\mathrm{disc}_aP_\kappa=\kappa\gamma^3$ ($b_0$ odd), and all curves share the resolvent
+$\overline{\F}_3(\sqrt\gamma)$. Lemma~\ref{lem:M1}, step 2, loses its finite branch point ($w^*$ has $t^t=0$ in the
+denominator), and Lemma~\ref{lem:M2} fails: the pair $\kappa=\pm1$ has monodromy of index $2$ in $S_3\times S_3$. For $r$ odd the
+Frobenius signs are opposite ($\chi_2(-1)=-1$), which forces the loads $\{1,4\}$ of Proposition~\ref{prop:E2}. This mechanism is
+due to W59-S1-torus deepen \S7; W60-monodromy-check added the sign statistics. Moreover, every representation satisfying (T)
+has $et'>n/6$ (Proposition~\ref{prop:Q}), so no theorem applies to it. (The minimal width $3$ is also below
+$j_0(4)=4$. In prime fields width $3$ is handled by the separate LP argument of W59 deepen \S6.1, Theorem F, which is not reproduced
+here. That argument uses Lemma~\ref{lem:M2} for pairs of cubics, giving $M_4=\mu^4-\mu=14$ for two whole cubics; at $q=3^r$ one has $M_4\to8$.)
+\item[(II)] \emph{$H_{1,5}$: only the quantitative threshold fails.} (T) holds ($3\nmid1\cdot5\cdot4$), so
+Lemmas~\ref{lem:M1}--\ref{lem:N} and Theorem~\ref{thm:B} hold over $\F_{27}$. But $q=27<(2j+3)^2$ for all $j\ge2$, and the
+error factor $5(j+4)t^j/\sqrt q$ is $842$ at $j=3$. For $C=4$, Corollary~\ref{cor:C} applies to $H_{1,5}$ only from
+$q\ge(625/(1.20\cdot10^{-3}))^2\approx2.7\cdot10^{11}$, i.e.\ $q=3^r$ with $r\ge24$. Consistently, the $H_{1,5}$ two-curve set
+already leaves $9680$ lines empty at $q=243$.
+\item[(III)] $H_{2,5}$ is wild ($3\mid t-s$). Proposition~\ref{prop:sharp} gives $b_0$ even, so each curve's group lies in $A_5$
+and Lemma~\ref{lem:M1} fails. Its least tame representation has width $8$ at $q=27$ and $56$ at $q=243$.
+\end{enumerate}
+
+\begin{center}\small
+\begin{tabular}{lccc}
+\toprule
+$q$ & $\{y=\pm x^3\}\cup V$ & $\{y=\pm x^5\}\cup V$ & $\{y^2=\pm x^5\}\cup V$\\ \midrule
+9 & 16 empty lines & blocking, max load 9 & 16 empty lines\\
+27 & $(1..4)$, generic $\{1{:}468,4{:}208\}$ & $(1..4)$, same law & $(1..4)$, same law\\
+31, 37 & 120, 144 empty & 180, 144 empty & 60, 72 empty\\
+243 & $(1..4)$, $\{1{:}39204,4{:}19360\}$ & 9680 empty & 9680 empty\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{A limit of the method: the planted-line barrier}\label{sec:P}
+
+Theorem~\ref{thm:B} does not use the cap $C$. The following statement (W60-torus-small) shows that no theorem of this cap-free kind
+can reach much smaller groups. It is the set-level form of two earlier remarks: W59 deepen2 \S4.1, Prop.~L (the Fourier
+weight $e^{j-1}\mu^j$ is attained), and \S4.5 (square-root cancellation across twists must fail once
+$e^{j-1}\gg q^{1+2\delta}$).
+
+\begin{theorem}[planted line; \lab{solid}]\label{thm:P}
+Let $q$ be any prime power, $\gcd(s,t)=1$, $e\mid n$, $H=H^{(e)}_{s,t}$ and $m=n/e$. Let $X$ be a set of $k$ torus points of one generic line
+$\ell_0$, lying in pairwise distinct $H$-orbits, and put $S_0=H\cdot X$. Then $\mu=k/e$, and
+$M_j(S_0)\ge m(k)_j/n^2$, i.e.\ $M_j/\mu^j\ge(e^{j-1}/n)(k)_j/k^j$, for every $j$. Such $X$ exists for every
+$k\le(q-2)/t$.
+\end{theorem}
+\begin{proof}
+$H$ acts freely on torus points and on generic lines, since $\gcd(s,t)=\gcd(t-s,t)=1$. The $m$ distinct generic lines $h\ell_0$ each carry
+$\ge k$ points of $S_0$, and $(L)_j\ge0$ is increasing in the integer $L\ge j-1$. Each orbit lies on one curve $C_\kappa$, which meets
+$\ell_0$ in at most $t$ points, so $\ell_0$ meets at least $(q-2)/t$ orbits.
+\end{proof}
+
+\begin{corollary}[\lab{solid}]
+Fix $j\ge3$ and $\eta\in(0,1)$. If $e^{j-1}\ge(1+3\eta)n$ and $e\ge e_0(j,\eta)$, a planted set has
+$M_j\ge(1+\eta)\mu^j$. So a cap-free two-sided bound $|M_j-\mu^j|\le\eta\mu^j$ valid for all $H$-invariant sets
+cannot hold once $|H|\le n^{(j-2)/(j-1)}(1+3\eta)^{-1/(j-1)}$, i.e.\ roughly for $|H|\lesssim q^{(j-2)/(j-1)}$.
+\end{corollary}
+
+\begin{remark}
+For $C\le7$ ($j_0=4$) Corollary~\ref{cor:C} reaches $|H|\ge q^{5/6+\varepsilon}$ (bounded $t$), while Theorem~\ref{thm:P} closes all
+cap-free two-sided fourth-moment arguments below about $q^{2/3}$. The gap $[q^{2/3},q^{5/6}]$ is where a square-root
+cancellation hypothesis across twists (W59 deepen2, Hypothesis SR) would be needed. Planted sets have maximal load
+$\ge k\to\infty$, so they are not $(1..C)$-sets: Theorem~\ref{thm:P} limits the \emph{method}, not the class.
+Own-code checks (\texttt{planted\_check.py}) give $M_j\ge m(k)_j/n^2$ in all cases. These cases are $q=9$, $q=27$ ($M_4/\mu^4=65.675$ at $e=13$), $p=211$ and
+$p=1009$. The bound is attained exactly at $q=9$ and at $q=27$, $e=13$ \lab{data}.
+\end{remark}
+
+\section{Numerical checks}\label{sec:num}
+
+All are \lab{data}. Version-1 scripts are in \texttt{scripts/}, with outputs in \texttt{out/}. The scripts of this version are in
+\texttt{deepen\_scripts/}, with outputs in \texttt{deepen\_out/}; the finite-field code there is written from scratch.
+\begin{enumerate}
+\item Theorem~\ref{thm:B} at primes: 136 runs at $p\le4001$, with normalised error $\sqrt p\,|M_j/\mu^j-1|/t^j\le0.034$.
+\item Theorem~\ref{thm:B} over $\F_q$ with $p\nmid st(t-s)$, including $p<t$ (\texttt{moments\_q.py}): $q=3^7$ with $(1,5),(2,7),(4,5)$; $q=5^4$ with
+$(3,7),(1,3),(2,3)$; $q=7^3$ with $(3,8),(1,9)$; $e\le6$, whole, half and thin profiles. The maximal normalised error is
+$0.018$, against a proved constant $\ge25$.
+\item Monodromy in tame cases with $p<t$ (\texttt{disc\_sharpness.py}, part C): the joint cycle-type law of two curves against
+$S_t\times S_t$ has TV ratio $0.87$--$1.26$ relative to random samples, for $(1,5)$ and $(2,7)$ over $\F_{729}$, $(3,7)$
+over $\F_{625}$ and $(3,8)$ over $\F_{343}$.
+\item Sharpness (Proposition~\ref{prop:sharp}) and $q=9,27,81,243,729,2187$ representations (Proposition~\ref{prop:Q}).
+\item Lemma~\ref{lem:N}: the degenerate set predicted at $j=2t$ is observed exactly (version 1 and W60-monodromy-check).
+\end{enumerate}
+
+\section{Summary}\label{sec:sum}
+
+\begin{center}\small
+\begin{tabular}{ll}
+\toprule
+statement & label\\ \midrule
+Prop.~\ref{prop:A}; Lemmas~\ref{lem:M1}, \ref{lem:M2}, \ref{lem:W}, \ref{lem:N} over $\F_q$ under (T) & solid\\
+Prop.~\ref{prop:sharp} (sharpness of (T), including $p\mid s$) & solid\\
+Theorems~\ref{thm:B}, \ref{thm:Bflat}; Cor.~\ref{cor:C}; Theorems~\ref{thm:D}, \ref{thm:Rstar} over $\F_q$ & solid\\
+Prop.~\ref{prop:J} and constants & solid, exact certificate\\
+Props.~\ref{prop:E2}, \ref{prop:Q}; Theorem~\ref{thm:P} & solid\\
+\S\ref{sec:num}, tables & data\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent Inputs quoted and not re-proved: Weil's bounds, Riemann--Hurwitz, L\"uroth, Jordan, Abhyankar's lemma,
+Newton polygons and Puiseux, Goursat, Swan's discriminant formula (verified symbolically for $t\le9$), and
+\cite{BF,BI,AGY22} for $c(\mathrm{PG}(2,3^r))=4$ with $r$ even.
+
+\noindent\emph{Open.} The range $|H|\le q^{5/6}$ for single-class profiles; widths $t\le3$ beyond the LP results of W59; Singer
+subgroups; and any reduction of general $(1..C)$-sets to this class.
+
+\begin{thebibliography}{9}
+\bibitem{AGY} S.~Asgarli, D.~Ghioca, C.~H.~Yip, Blocking sets from a union of plane curves, arXiv:2510.15332v2
+(2026); Des.\ Codes Cryptogr.\ 94 (2026), Paper 217.
+\bibitem{AGY22} S.~Asgarli, D.~Ghioca, C.~H.~Yip, arXiv:2208.13299, Remark 3.7.
+\bibitem{BI} T.~B\'eres, T.~Ill\'es, Alkalmaz.\ Mat.\ Lapok 17 (1993) 397--411.
+\bibitem{BF} A.~A.~Bruen, J.~C.~Fisher, Blocking sets, $k$-arcs and nets of order ten, Pacific J.\ Math.\ 53 (1974) 73--84 (doi 10.2140/pjm.1974.53.73).
+\bibitem{Cohen} S.~D.~Cohen, The Galois group of a polynomial with two indeterminate coefficients, Pacific J.\ Math.\ 90 (1980).
+\bibitem{Swan} R.~G.~Swan, Factorization of polynomials over finite fields, Pacific J.\ Math.\ 12 (1962) 1099--1106.
+\bibitem{Weil} A.~Weil (1948); W.~M.~Schmidt, \emph{Equations over finite fields} (1976).
+\end{thebibliography}
+\end{document}

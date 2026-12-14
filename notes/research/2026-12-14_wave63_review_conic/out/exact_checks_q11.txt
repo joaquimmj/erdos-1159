@@ -1,0 +1,36 @@
+q=11: sizes [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+  q=11 s=17: budget exhausted (UNKNOWN)
+  q=11 s=17: 0 sets
+  q=11 s=18: budget exhausted (UNKNOWN)
+  q=11 s=18: 0 sets
+  q=11 s=19: budget exhausted (UNKNOWN)
+  q=11 s=19: 0 sets
+  q=11 s=20: budget exhausted (UNKNOWN)
+  q=11 s=20: 0 sets
+  q=11 s=21: budget exhausted (UNKNOWN)
+  q=11 s=21: 0 sets
+  q=11 s=22: budget exhausted (UNKNOWN)
+  q=11 s=22: 0 sets
+  q=11 s=23: budget exhausted (UNKNOWN)
+  q=11 s=23: 0 sets
+  q=11 s=24: budget exhausted (UNKNOWN)
+  q=11 s=24: 0 sets
+  q=11 s=25: budget exhausted (UNKNOWN)
+  q=11 s=25: 0 sets
+  q=11 s=26: budget exhausted (UNKNOWN)
+  q=11 s=26: 0 sets
+  q=11 s=27: budget exhausted (UNKNOWN)
+  q=11 s=27: 0 sets
+  q=11 s=28: budget exhausted (UNKNOWN)
+  q=11 s=28: 0 sets
+  q=11 s=29: budget exhausted (UNKNOWN)
+  q=11 s=29: 0 sets
+  q=11 s=30: budget exhausted (UNKNOWN)
+  q=11 s=30: 0 sets
+  q=11 s=31: budget exhausted (UNKNOWN)
+  q=11 s=31: 0 sets
+  q=11 s=32: budget exhausted (UNKNOWN)
+  q=11 s=32: 0 sets
+
+SUMMARY (q, class): #sets, min D, #Z nonempty, tests, failures
+(11, 'C') 1 Dmin 28 Zne 1 E6 0 E7 0 E8 0 e_hist {} ok {} {}

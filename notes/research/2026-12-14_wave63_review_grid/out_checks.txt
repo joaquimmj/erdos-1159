@@ -1,0 +1,25 @@
+STS19 19 4104 ordered grids 57 up to row/column permutations and transpose
+W3 residual 9 0 ordered grids 0 up to row/column permutations and transpose
+W3 all triples 21 84672 ordered grids 1176 up to row/column permutations and transpose
+smooth cubic 12 1296 ordered grids 18 up to row/column permutations and transpose
+affine F27 graph 27 320112 ordered grids 4446 up to row/column permutations and transpose
+== A. (x, x^t) over F_{3^(2j+1)}, geometric check
+q=27 t=3: max points of U on a nonvertical line = 3; third point is -x-y for all pairs: True; lambda values = [1] (one = 1)
+  geometric ordered grid count at q=27: 320112 (note claims 320112)
+q=243 t=9: max points of U on a nonvertical line = 3; third point is -x-y for all pairs: True; lambda values = [1] (one = 1)
+== B. identity (3) of section 2.3, symbolic
+  N_i(z) dz - (1-t_i) N_i(z) dv_i simplifies to: 0
+  N_i(z) dz - (1-t_i) N_i(z) dv_i simplifies to: 0
+== C. kernel of det(N_i L, N_i A_i)=0, i=1..3, random data over F_10007
+  trials=2000, rank<3 or singular kernel: 0
+== D. chart (rank-one ratio) test
+  E: y^2=x^3+2x+1 over F_101, n=91: chart-rate (random ~1) = 0.960
+  E: y^2=x^3+2x+1 over F_211, n=203: chart-rate (random ~1) = 0.998
+  random 3p-subset of AG(2,101) (exact 3-lines only): chart-rate = 1.017
+== E. grid density of random STS (fraction of ordered distinct quadruples closing)
+  random STS(19): densities ['0.0463', '0.0405', '0.0614'], n*density ~ 0.94
+  random STS(31): densities ['0.0301', '0.0299', '0.0273'], n*density ~ 0.90
+  random STS(43): densities ['0.0232', '0.0229', '0.0230'], n*density ~ 0.99
+  random STS(67): densities ['0.0147', '0.0145', '0.0148'], n*density ~ 0.98
+  random STS(99): densities ['0.0099', '0.0102', '0.0096'], n*density ~ 0.98
+  planar reference: KSTTG STS(19) at p=11: 4104 ordered grids / (19*18*17*16) = 0.0441 (n*density = 0.84)

@@ -1,0 +1,26 @@
+p=19 C=6 size=38 (2p+0) maxload=6 t=26.7s it=6594328
+RESULT p=19 C=6 best=38 (2p+0)
+p=23 C=6 size=50 (2p+4) maxload=6 t=9.9s it=1644204
+RESULT p=23 C=6 best=50 (2p+4)
+p=23 C=7 size=49 (2p+3) maxload=7 t=1.0s it=151728
+RESULT p=23 C=7 best=49 (2p+3)
+p=29 C=6 size=70 (2p+12) maxload=6 t=17.9s it=1673853
+RESULT p=29 C=6 best=70 (2p+12)
+p=29 C=7 size=66 (2p+8) maxload=7 t=11.9s it=1377463
+RESULT p=29 C=7 best=66 (2p+8)
+p=29 C=8 size=65 (2p+7) maxload=8 t=5.9s it=680180
+RESULT p=29 C=8 best=65 (2p+7)
+p=31 C=6 size=77 (2p+15) maxload=6 t=3.1s it=241290
+RESULT p=31 C=6 best=77 (2p+15)
+p=31 C=8 size=70 (2p+8) maxload=8 t=19.3s it=1908473
+RESULT p=31 C=8 best=70 (2p+8)
+RESULT p=37 C=6 best=-1 (2p+0)
+p=37 C=8 size=88 (2p+14) maxload=8 t=6.4s it=458754
+RESULT p=37 C=8 best=88 (2p+14)
+p=41 C=8 size=101 (2p+19) maxload=8 t=4.3s it=255743
+RESULT p=41 C=8 best=101 (2p+19)
+p=43 C=8 size=107 (2p+21) maxload=8 t=4.2s it=230014
+RESULT p=43 C=8 best=107 (2p+21)
+RESULT p=47 C=8 best=-1 (2p+0)
+RESULT p=53 C=8 best=-1 (2p+0)
+RESULT p=53 C=10 best=-1 (2p+0)

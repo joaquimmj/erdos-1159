@@ -1,0 +1,6 @@
+A(3,2,1) q=9 loads=[0, 50, 9, 16, 16] {'n': 18, 'rich': 32, 'eqs': 48, 'hist': [0, 0, 0, 16, 16], 'ob_zero': False, 'rows_used': 96, 'rank': 56, 'iters': 1, 'unknowns_Fq': 36, 'rankJ_Fp': 56, 'dimH1_Fq': 20} 0.0
+A(3,3,1) q=27 loads=[0, 470, 27, 52, 208] {'n': 54, 'rich': 260, 'eqs': 468, 'hist': [0, 0, 0, 52, 208], 'ob_zero': False, 'rows_used': 364, 'rank': 300, 'iters': 1, 'unknowns_Fq': 108, 'rankJ_Fp': 300, 'dimH1_Fq': 368} 0.7
+A(3,4,1) q=81 loads=[0, 4322, 81, 160, 2080] {'n': 162, 'rich': 2240, 'eqs': 4320, 'hist': [0, 0, 0, 160, 2080], 'ob_zero': False, 'rows_used': 1336, 'rank': 1262, 'iters': 1, 'unknowns_Fq': 324} 10.7
+A(5,2,1) q=25 loads=[0, 254, 313, 24, 0, 12, 48] {'n': 50, 'rich': 84, 'eqs': 252, 'hist': [0, 0, 0, 24, 0, 12, 48], 'ob_zero': False, 'rows_used': 240, 'rank': 184, 'iters': 1, 'unknowns_Fq': 100, 'rankJ_Fp': 184, 'dimH1_Fq': 160} 0.2
+A(5,3,1) q=125 loads=None {'n': 250, 'rich': 1674, 'eqs': 6262, 'hist': [0, 0, 0, 124, 0, 62, 1488], 'ob_zero': False, 'rows_used': 1540, 'rank': 1451, 'iters': 1, 'unknowns_Fq': 500} 18.3
+A(7,2,1) q=49 loads=[0, 706, 1585, 48, 0, 0, 0, 16, 96] {'n': 98, 'rich': 160, 'eqs': 704, 'hist': [0, 0, 0, 48, 0, 0, 0, 16, 96], 'ob_zero': False, 'rows_used': 432, 'rank': 363, 'iters': 1, 'unknowns_Fq': 196} 0.4

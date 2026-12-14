@@ -1,0 +1,4 @@
+# R640 lines of the cubes refuted with a checked LRAT proof (2026-12-12; CaDiCaL 3.1.0 e4d9bd93, lrat-check-strict src e22e60b14e4232d0, lrat-trim 0.2.1-rc3 src 16236d5af885f24a; gen640.py 592002927dce9340).
+# F0_c0 was run with the first version of run640.sh (gzip copy only); its LRAT text sha256:length was computed from the gzip copy (zcat).
+R640	F0_c0	UNSAT	97e38726432289c3a242766a6891672c09e1a4c28c8d61914609789da3e3e1a5	8e33c402eae1cc80f3ca38cf9f649fce2590d553e5e36bbbda31fdbb2ade1e7b:3390511899,7ff627afa99ee5c844820a9cbc71ddc19ea79b348a601e59927aaee1c74b7e7c:917759392	lrat-check-strict:c VERIFIED/rc0 lrat-trim:s VERIFIED/rc20	solve=1135.1s total=1135.1s	0 --cube2 0
+R640	F6_c1176	UNSAT	1f8ac485bc073a85a8dc3e56f950cb1a3e8936e8a8cb5eae93cf0ccdc1698454	4aeef257e1fe48b5f8253499ff6491a0a82cfe2f0cb1fea0e74357838e80c019:3377705694	lrat-check-strict:c VERIFIED/rc0 lrat-trim:s VERIFIED/rc20	solve=737.6s total=737.6s	6 --cube2 1176

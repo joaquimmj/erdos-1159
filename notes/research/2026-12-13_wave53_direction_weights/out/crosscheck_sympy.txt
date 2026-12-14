@@ -1,0 +1,4 @@
+q11_cap4 D=4 C-code (solvable, rank)= (False, 101) sympy (rankA, rank[A|b], solvable)= (101, 102, False)
+q11_cap4 D=5 C-code (solvable, rank)= (True, 109) sympy (rankA, rank[A|b], solvable)= (109, 109, True)
+PG9_c4 D=2 C-code (solvable, rank)= (False, 57) sympy (rankA, rank[A|b], solvable)= (57, 115, False)
+PG9_c4 D=3 C-code (solvable, rank)= (True, 67) sympy (rankA, rank[A|b], solvable)= (67, 134, True)

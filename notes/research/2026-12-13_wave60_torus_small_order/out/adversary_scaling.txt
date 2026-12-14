@@ -1,0 +1,9 @@
+# p=241 (s,t)=(1,4) mu=2 greedy minimisation of M_4, iters=800
+e    m=|H|  N_orbits  start(M3/mu3, M4/mu4)   local-min(M3/mu3, M4/mu4)  P(L=0)  maxload  accepted  secs  curves  max_orbits_per_curve
+4    60     8         (0.960, 0.919)          (0.844, 0.566)            0.150   6       19        1     8       1
+# p=1009 (s,t)=(1,4) mu=2 greedy minimisation of M_4, iters=800
+e    m=|H|  N_orbits  start(M3/mu3, M4/mu4)   local-min(M3/mu3, M4/mu4)  P(L=0)  maxload  accepted  secs  curves  max_orbits_per_curve
+6    168    12        (0.994, 0.996)          (0.938, 0.773)            0.140   7       21        21    12      1
+# p=4001 (s,t)=(1,4) mu=2 greedy minimisation of M_4, iters=800
+e    m=|H|  N_orbits  start(M3/mu3, M4/mu4)   local-min(M3/mu3, M4/mu4)  P(L=0)  maxload  accepted  secs  curves  max_orbits_per_curve
+8    500    16        (0.993, 0.982)          (0.968, 0.874)            0.140   8       19        337   16      1

@@ -1,0 +1,11 @@
+# sig_dir(N) = 2N-3-nu_N, min over 4 lines (max-load, min-load, random, x=0 line (1:0:0)); collinear U excluded only on lines with > 2N-3 points of A (others cannot violate); [lo,hi] if not proved
+q17_cap5 q=17 |S|=44 C=5  N=[4, 5, 8, 9]  (DM load-hist L1=10)
+   W    |X|= 44  sig_dir: [-8,0]m  [-8,2]m  [-4,5]m  [-2,7]m
+   NT   |X|= 49  sig_dir: [-11,0]m  [-10,2]m  [-4,4]m  [-2,6]m
+   NTm  |X|= 44  sig_dir: [-12,0]m  [-10,2]m  [-4,5]m  [-2,0]m
+   RW   |X|= 44  sig_dir: [-10,0]m  [-10,0]m  [-4,6]m  [-2,7]m
+   DM   |X|= 44  sig_dir: [-10,0]i  [-10,2]m  [-4,6]m  [-2,7]m
+   (446s)
+S_A(27) q=27 |S|=54 C=4  N=[4, 5, 13, 14]  (DM load-hist L1=452)
+   W    |X|= 54  sig_dir: [-12,0]m  [-11,1]m  [-4,14]m  [-2,15]m
+# run stopped by hand after ~9 CPU-min on S_A(27) (compute budget); S_A(27) value derived analytically in memo Prop D2

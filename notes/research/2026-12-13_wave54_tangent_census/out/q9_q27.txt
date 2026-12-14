@@ -1,0 +1,20 @@
+q=9 two-graph      |S|=18 |M|=18 C=4  k: min 1 p10 1 med 3 mean 2.78 max 3 | maxfree K=3..8: 9 9 9 9 9 9
+q=9 C=4 size 13: none within 30s
+q=9 C=4 s=18       |S|=18 |M|=18 C=4  k: min 1 p10 1 med 3 mean 2.78 max 3 | maxfree K=3..8: 9 9 9 9 9 9
+q=9 C=4 s=19       |S|=19 |M|=19 C=4  k: min 2 p10 2 med 2 mean 2.11 max 4 | maxfree K=3..8: 9 9 9 9 9 9
+q=9 C=4 size 20: none within 30s
+q=9 C=4 s=21       |S|=21 |M|=19 C=4  k: min 2 p10 2 med 2 mean 2.11 max 4 | maxfree K=3..8: 9 9 9 9 9 9
+q=9 C=4 s=22       |S|=22 |M|=22 C=4  k: min 1 p10 1 med 1 mean 1.41 max 2 | maxfree K=3..8: 10 10 10 10 10 10
+q=9 C=4 s=23       |S|=23 |M|=22 C=4  k: min 1 p10 1 med 1 mean 1.41 max 2 | maxfree K=3..8: 10 10 10 10 10 10
+q=9 C=4 s=28       |S|=28 |M|=28 C=4  k: min 1 p10 1 med 1 mean 1.00 max 1 | maxfree K=3..8: 16 16 16 16 16 16
+q=9 C=5 s=16       |S|=16 |M|=15 C=5  k: min 4 p10 4 med 4 mean 4.00 max 4 | maxfree K=3..8: 0 5 5 5 5 5
+q=9 C=5 s=18       |S|=18 |M|=18 C=5  k: min 1 p10 1 med 3 mean 2.50 max 4 | maxfree K=3..8: 8 8 8 8 8 8
+q=9 C=5 s=20       |S|=20 |M|=19 C=5  k: min 1 p10 1 med 2 mean 2.16 max 3 | maxfree K=3..8: 9 9 9 9 9 9
+q=9 C=5 s=22       |S|=22 |M|=19 C=5  k: min 1 p10 1 med 2 mean 2.16 max 3 | maxfree K=3..8: 8 8 8 8 8 8
+q=9 C=5 s=24       |S|=24 |M|=20 C=5  k: min 1 p10 1 med 2 mean 1.85 max 4 | maxfree K=3..8: 8 9 9 9 9 9
+q=9 C=5 s=26       |S|=26 |M|=20 C=5  k: min 1 p10 1 med 2 mean 1.85 max 3 | maxfree K=3..8: 10 10 10 10 10 10
+q=27 two-graph      |S|=54 |M|=54 C=4  k: min 1 p10 9 med 9 mean 8.70 max 9 | maxfree K=3..8: 1 1 1 1 1 1
+q=27 C=6 #0         |S|=70 |M|=70 C=6  k: min 1 p10 2 med 3 mean 3.30 max 7 | maxfree K=3..8: 17 21 23 24 25 25
+q=27 C=6 #1         |S|=75 |M|=75 C=6  k: min 1 p10 1 med 3 mean 2.69 max 6 | maxfree K=3..8: 22 25..46 26..54 26..58 26..58 26..58
+q=27 C=6 #2         |S|=72 |M|=72 C=6  k: min 1 p10 1 med 3 mean 3.01 max 6 | maxfree K=3..8: 19 22 25 25 25 25
+q=27 C=6 #3         |S|=73 |M|=73 C=6  k: min 1 p10 1 med 3 mean 2.84 max 6 | maxfree K=3..8: 20 24 24 25 25 25

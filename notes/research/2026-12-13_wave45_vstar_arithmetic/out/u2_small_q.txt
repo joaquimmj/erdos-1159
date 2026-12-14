@@ -1,0 +1,8 @@
+{"cube": 0, "cnf_sha": "83e4f75f7c5cf90c65858754cee85200a2d3bb8e512b8c4566cdd5ce6af6357f", "solve": 0.0, "v": "SAT", "size": 8, "t": [1, 7, 3, 2], "set": [[0, 0, 1], [0, 1, 1], [1, 0, 1], [1, 1, 0], [
+{"summary": "q3_s0_a0-4-0-0", "verdict": "SAT", "cubes": 1, "unsat_verified": 0, "unknown": 0, "wall": 0.0, "agg_sha": null}
+{"cube": 0, "cnf_sha": "62200676f5d8d92fc61085e5455172cd917dd161bda690197eb16b27c9663b72", "solve": 0.01, "v": "SAT", "size": 10, "t": [4, 9, 4, 4], "set": [[0, 0, 1], [0, 1, 1], [1, 0, 0], [1, 0, 1],
+{"summary": "q4_s0_a0-5-0-0", "verdict": "SAT", "cubes": 1, "unsat_verified": 0, "unknown": 0, "wall": 0.0, "agg_sha": null}
+{"cube": 0, "cnf_sha": "2e0deddbda378e890bd8e00eb1e711760d928a01842f4d38b4f17338977aca1c", "solve": 0.01, "v": "SAT", "size": 12, "t": [9, 9, 7, 6], "set": [[0, 0, 1], [0, 1, 1], [1, 0, 1], [1, 4, 1],
+{"summary": "q5_s0_a0-6-0-0", "verdict": "SAT", "cubes": 1, "unsat_verified": 0, "unknown": 0, "wall": 0.0, "agg_sha": null}
+{"cube": 0, "cnf_sha": "0a22dbaf4e0b5984bcc3222f8c439e618f5e5450ea26178f41d641e248a1d2d1", "solve": 0.26, "v": "SAT", "size": 20, "t": [39, 19, 9, 24], "set": [[0, 0, 1], [0, 1, 1], [1, 0, 1], [1, 4, 
+{"summary": "q9_s0_a0-10-0-0", "verdict": "SAT", "cubes": 1, "unsat_verified": 0, "unknown": 0, "wall": 0.3, "agg_sha": null}

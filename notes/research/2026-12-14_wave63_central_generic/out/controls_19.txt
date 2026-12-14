@@ -1,0 +1,6 @@
+p=19 dispersed rep=0 s=40 |S∩curve|=0 kappa<=33 (lb 20, TIMELIMIT) 2p-kappa=5 |Z_L|=8 on curve=0 e=2 H(k=1)=3<=|Z_L|/2:True
+p=19 dispersed rep=1 s=38 |S∩curve|=0 kappa<=33 (lb 20, TIMELIMIT) 2p-kappa=5 |Z_L|=8 on curve=0 e=2 H(k=1)=3<=|Z_L|/2:True
+p=19 conic     rep=0 s=39 |S∩curve|=20 kappa<=33 (lb 20, TIMELIMIT) 2p-kappa=5 |Z_L|=8 on curve=4 e=2 H(k=1)=3<=|Z_L|/2:True
+p=19 conic     rep=1 s=39 |S∩curve|=20 kappa<=33 (lb 20, TIMELIMIT) 2p-kappa=5 |Z_L|=23 on curve=13 e=6 H(k=1)=3<=|Z_L|/2:True
+p=19 cubic     rep=0 s=39 |S∩curve|=26 kappa<=33 (lb 20, TIMELIMIT) 2p-kappa=5 |Z_L|=8 on curve=6 e=2 H(k=1)=3<=|Z_L|/2:True
+p=19 cubic     rep=1 s=39 |S∩curve|=26 kappa<=33 (lb 20, TIMELIMIT) 2p-kappa=5 |Z_L|=8 on curve=6 e=2 H(k=1)=3<=|Z_L|/2:True

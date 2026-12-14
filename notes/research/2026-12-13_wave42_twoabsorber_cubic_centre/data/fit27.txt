@@ -1,0 +1,3 @@
+|G|=26 best F_3-affine fit 26/26 coeffs (x, x^3, x^9, 1) = (0, 0, 21, 19)
+|G|=26 best F_3-affine fit 26/26 coeffs (x, x^3, x^9, 1) = (0, 0, 17, 9)
+|G|=26 best F_3-affine fit 26/26 coeffs (x, x^3, x^9, 1) = (0, 23, 0, 3)

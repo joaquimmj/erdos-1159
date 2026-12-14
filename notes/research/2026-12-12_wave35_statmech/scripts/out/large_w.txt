@@ -1,0 +1,20 @@
+Bethe/annealed log-counts at known witness sizes (true count >= 1, i.e. log >= 0)
+q=9 C=4 s=13: S_B=5.5  S_A=14.8   [Baer PG(2,3): 7560 copies, log=8.93]
+q=9 C=4 s=18: S_B=30.4  S_A=31.3   [cap-4 18-set]
+q=27 C=4 s=54: S_B=46.5  S_A=56.5   [two-graph 54-set]
+q=27 C=6 s=77: S_B=194.0  S_A=195.6   [cap-6 77-set]
+q=11 C=4 s=21: S_B=33.2  S_A=35.9   [repo cap-4 set]
+q=13 C=5 s=26: S_B=46.1  S_A=50.3   [cap-5 (size guess 2p)]
+q=13 C=5 s=39: S_B=76.4  S_A=76.8   [cap-5 (size guess 3p)]
+pure blocking (C=q+1): smallest s with S_B>=0, ratio s/q, and S_B at s=2q, 3q
+q=7: s_B=10 (=1.43 q, ln q=1.95); S_B(q+1)=-12.8 vs log N=4.04; S_B(2q)=24.1
+q=9: s_B=13 (=1.44 q, ln q=2.20); S_B(q+1)=-30.6 vs log N=4.51; S_B(2q)=32.3
+q=11: s_B=16 (=1.45 q, ln q=2.40); S_B(q+1)=-55.6 vs log N=4.89; S_B(2q)=39.9
+q=13: s_B=20 (=1.54 q, ln q=2.56); S_B(q+1)=-87.9 vs log N=5.21; S_B(2q)=46.9
+q=27: s_B=48 (=1.78 q, ln q=3.30); S_B(q+1)=-524.6 vs log N=6.63; S_B(2q)=69.5
+q=31: s_B=57 (=1.84 q, ln q=3.43); S_B(q+1)=-718.3 vs log N=6.90; S_B(2q)=66.2
+q=61: s_B=130 (=2.13 q, ln q=4.11); S_B(q+1)=-3164.8 vs log N=8.24; S_B(2q)=-114.7
+q=101: s_B=240 (=2.38 q, ln q=4.62); S_B(q+1)=-9181.3 vs log N=9.24; S_B(2q)=-811.8
+q=211: s_B=587 (=2.78 q, ln q=5.35); S_B(q+1)=-42085.6 vs log N=10.71; S_B(2q)=-5544.6
+q=461: s_B=1500 (=3.25 q, ln q=6.13); S_B(q+1)=-206486.6 vs log N=12.27; S_B(2q)=-32050.1
+q=1009: s_B=3794 (=3.76 q, ln q=6.92); S_B(q+1)=-1003300.7 vs log N=13.83; S_B(2q)=-167674.5

@@ -1,0 +1,13 @@
+# q=7 window=(10, 23)
+1 (0, 0, 6, 2) s=19 Vsum=3/2 UNKNOWN 25s sha=5d9caa20a9f8877d
+1 (0, 2, 6, 0) s=15 Vsum=3/2 UNSAT solve=2.3s (no proof check) sha=928e8f937655dd1e
+0 (0, 3, 5, 0) s=21 Vsum=15/8 UNKNOWN 25s sha=ce14f3e050e49bfc
+0 (0, 5, 3, 0) s=19 Vsum=15/8 UNSAT solve=23.7s (no proof check) sha=678f4ddee18a5bc3
+0 (3, 5, 0, 0) s=13 Vsum=15/8 UNSAT solve=2.0s (no proof check) sha=311a9c1bb80b1e9a
+1 (0, 0, 3, 5) s=22 Vsum=15/8 UNKNOWN 25s sha=1a31a21200031a63
+1 (0, 0, 5, 3) s=20 Vsum=15/8 UNKNOWN 25s sha=6a598caf578b1681
+1 (0, 3, 5, 0) s=14 Vsum=15/8 UNSAT solve=1.5s (no proof check) sha=1cb43c78ae3577cc
+0 (1, 6, 1, 0) s=16 Vsum=2 SAT solve=0.0s |S|=16 t=[22, 12, 10, 13] checked sha=2f42b9fb353f592d
+0 (4, 4, 0, 0) s=12 Vsum=2 SAT solve=0.2s |S|=12 t=[36, 12, 0, 9] checked sha=b87a7debe39698ba
+1 (0, 1, 6, 1) s=17 Vsum=2 SAT solve=0.0s |S|=17 t=[20, 10, 12, 15] checked sha=208e72e6a7fb61d4
+1 (0, 4, 4, 0) s=13 Vsum=2 SAT solve=0.2s |S|=13 t=[32, 12, 4, 9] checked sha=b824ca32901498fe

@@ -1,0 +1,3 @@
+q=7 C=3 N=57 LP interval [1/8,3/8] = [0.1250,0.3750]; k-cuts give [8/57,7/19] = [0.1404,0.3684]
+t=0.1414: best violation 0.0000 (status 1, 25.0s)
+(run stopped by hand after the first point: CPU budget)

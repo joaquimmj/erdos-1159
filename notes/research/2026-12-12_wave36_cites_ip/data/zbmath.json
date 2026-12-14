@@ -1,0 +1,4867 @@
+{
+ "IP01": {
+  "query": "ti:covering number Galois-planes",
+  "results": [
+   {
+    "zbl": "0967.90082",
+    "id": 1599230,
+    "year": "2001",
+    "title": "Upper bounds on the covering number of Galois-planes with small order",
+    "authors": [
+     "Illés, T.",
+     "Pisinger, D."
+    ],
+    "source": "J. Heuristics 7, No. 1, 59-76 (2001).",
+    "keywords": [
+     "Galois-plane",
+     "blocking sets",
+     "0-1 programming",
+     "simulated annealing",
+     "covering number of finite projective planes",
+     "integer linear programming"
+    ],
+    "msc": [
+     "90C09",
+     "51E21",
+     "51E15",
+     "05B25",
+     "90C59"
+    ],
+    "links": [
+     "10.1023/A:1026517829321"
+    ],
+    "review": [
+     {
+      "type": "summary",
+      "reviewer": null,
+      "text": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "BI93": {
+  "query": "au:Illes & py:1993",
+  "results": [
+   {
+    "zbl": "0908.90185",
+    "id": 1226313,
+    "year": "1993",
+    "title": "Computational investigation of the covering number of finite projective planes with small order",
+    "authors": [
+     "Béres, László",
+     "Illés, Tibor"
+    ],
+    "source": "Alkalmazott Mat. Lapok 17, No. 3-4, 397-411 (1993).",
+    "keywords": [
+     "finite projective plane",
+     "blocking set",
+     "0-1 programming"
+    ],
+    "msc": [
+     "90C05",
+     "90C10",
+     "65K05"
+    ],
+    "links": [],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": "Tibor Csendes",
+      "text": "The paper deals with P. Erdős' problem related to the covering number of blocking sets of finite projective planes. An integer linear programming (ILP) formulation of Erdős' problem is introduced for projective planes of given orders. Considering the complexity of exact solution methods for integer programming problems and the available computational capacity, a greedy algorithm for the constructed ILP is presented and implemented. The computational results and the comparison with the known theoretical results are presented."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "ESS83": {
+  "query": "au:Erdos & au:Silverman & au:Stein",
+  "results": [
+   {
+    "zbl": "0521.05004",
+    "id": 3823793,
+    "year": "1983",
+    "title": "Intersection properties of families containing sets of nearly the same size",
+    "authors": [
+     "Erdős, Paul",
+     "Silverman, R.",
+     "Stein, A."
+    ],
+    "source": "Ars Comb. 15, 247-259 (1983).",
+    "keywords": [
+     "families of finite sets",
+     "projective plane",
+     "binomial distribution"
+    ],
+    "msc": [
+     "05A05",
+     "05B25",
+     "60C05"
+    ],
+    "links": [],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": "Daniel Kleitman",
+      "text": "This paper addresses the question: one wants to choose a set \\(S\\) of points in a projective plane of order \\(n\\) such that every line contains at least one point of \\(S\\), and such that no line has more than \\(x\\) members of S. How small can \\(x\\) be: It is shown that \\(x\\) can be chosen of the order \\(c\\log n\\). One can argue as follows: if one chooses every point with probability P at random, the distribution of the number of points on any line obeys a binomial distribution and can be explicitly evaluated. If p is chosen such that the probability of obtaining either 0 or \\(x\\) or more points on a line is less than \\(\\left(\\frac{1}{n^2+n+1}\\right)\\) or \\(\\left(\\frac{1}{n^2+n+1}\\right)^{-1}\\), then there is a finite probability that no line in the plane falls to intersect the chosen points in at least one, but x or fewer, points. This paper contains detailed computations showing that this occurs for \\(x=c\\log n\\) and appropriate \\(c\\). It also contains discussion of a less efficient constructive example."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "AL85": {
+  "query": "au:Abbott & au:Liu & ti:Property B",
+  "results": [
+   {
+    "zbl": "0421.05063",
+    "id": 3654182,
+    "year": "1979",
+    "title": "On property B(s)",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Ars Comb. 7, 255-260 (1979).",
+    "keywords": [
+     "n-graph",
+     "least number of edges",
+     "exact values",
+     "bounds"
+    ],
+    "msc": [
+     "05C99"
+    ],
+    "links": [],
+    "review": [],
+    "n_refs": 0,
+    "references": []
+   },
+   {
+    "zbl": "0489.05044",
+    "id": 3769667,
+    "year": "1981",
+    "title": "On property B(s). II",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A. C."
+    ],
+    "source": "Discrete Math. 37, 135-141 (1981).",
+    "keywords": [
+     "n-graph",
+     "property B"
+    ],
+    "msc": [
+     "05C65",
+     "05C35",
+     "05A05"
+    ],
+    "links": [
+     "10.1016/0012-365X(81)90213-2"
+    ],
+    "review": [],
+    "n_refs": 10,
+    "references": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ]
+   },
+   {
+    "zbl": "0597.05017",
+    "id": 3961629,
+    "year": "1985",
+    "title": "Property B(s) and projective planes",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Ars Comb. 20, 217-220 (1985).",
+    "keywords": [
+     "family of sets",
+     "projective plane"
+    ],
+    "msc": [
+     "05B25",
+     "51D10",
+     "11M35"
+    ],
+    "links": [],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": "Jean Porte",
+      "text": "A family of sets is said to have property B(s) if there exists a set S such that \\(0<| F\\cap S| <s\\) for every F belonging to the family. \\textit{P. Erdős, R. Silverman} and \\textit{A. Stein} [Ars Comb. 15, 247-259 (1983; Zbl 0521.05004)] proved that if there is a constant \\(c>2e\\) and n is sufficiently large, the family of lines in a projective plane of order n has property B(c log n). The author proves that for the planes over a finite field of odd order the condition for c may be replaced by \\(c>2/\\log 2\\). In the case of PG(2,p) another result of Erdős et al. is also improved and could be much more improved if the generalized Riemann hypothesis were true."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   },
+   {
+    "zbl": "0459.05008",
+    "id": 3719148,
+    "year": "1980",
+    "title": "On property B of families of sets",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A. C."
+    ],
+    "source": "Can. Math. Bull. 23, 429-435 (1980).",
+    "keywords": [
+     "property B",
+     "finite set systems"
+    ],
+    "msc": [
+     "05A15",
+     "05A05",
+     "05A20",
+     "05C70"
+    ],
+    "links": [
+     "10.4153/CMB-1980-063-6"
+    ],
+    "review": [],
+    "n_refs": 0,
+    "references": []
+   },
+   {
+    "zbl": "0645.05002",
+    "id": 4051624,
+    "year": "1987",
+    "title": "On a problem of Erdős concerning property B",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Combinatorica 7, 215-219 (1987).",
+    "keywords": [
+     "B property",
+     "family of sets"
+    ],
+    "msc": [
+     "05A05"
+    ],
+    "links": [
+     "10.1007/BF02579298"
+    ],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": "Peter Horák",
+      "text": "Let \\({\\mathcal A}=(A_ i\\), \\(i\\in I)\\) be a family of sets. Then \\({\\mathcal A}\\) has property B (property B(s)) if there is a set S such that \\(S\\cap A_ i\\neq \\emptyset\\) and \\(S\\not\\supset A\\) \\((0<| A_ i\\cap S| <s)\\) for all \\(i\\in I\\). Let m(n) (m(n,s)) be the size of a smallest family \\({\\mathcal A}=(A_ i,\\quad i\\in I)\\) with \\(| A_ i| =n\\), \\(i\\in I\\) not possessing property B (property B(s)). \n\n\nIt has been proved by \\textit{J. Beck} [Discrete Math. 24, 127-137 (1978; Zbl 0429.05055)] that for every \\(\\epsilon >0\\) and \\(s\\geq s_ 0(\\epsilon)\\) it holds \\(m(s)>s^{1/3-\\epsilon}2\\quad s.\\) The authors show that for \\(s\\geq 1\\), \\(m(2^{s-1},s)\\leq 2\\quad s-1\\) and \\(m(n,s)\\leq 2^{s+2}-2s-4,\\) provided \\(n\\geq 5.2^{2s-3}\\) which together with the result of Beck answers in the negative the question of P. Erdős whether m(n,s)\\(\\geq m(s)\\) for all \\(n\\geq s\\)."
+     }
+    ],
+    "n_refs": 5,
+    "references": [
+     "H. L. Abbott andA. Liu, On propertyB(s),Ars Combinatoria,7 (1979), 255--260.",
+     "H. L. Abbott andA. Liu, On propertyB(s) II,Discrete. Mathematics,37 (1981), 135--141.",
+     "P. Aizley andJ. E. Selfridge,Notices, Amer. Math. Soc. 24 (1977), A-452.",
+     "J. Beck, On 3-chromatic hypergraphs,Discrete Mathematics,24 (1978), 127--137.",
+     "J. Spencer, Cloringn-sets red and blue,J. Combinatorial Theory, A,30 (1981), 112--113."
+    ]
+   },
+   {
+    "zbl": "0693.05002",
+    "id": 4134044,
+    "year": "1988",
+    "title": "On property B(4) of families of sets",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Ars Comb. 26, 59-68 (1988).",
+    "keywords": [
+     "property B(s)"
+    ],
+    "msc": [
+     "05A05",
+     "05B05"
+    ],
+    "links": [],
+    "review": [
+     {
+      "type": "summary",
+      "reviewer": null,
+      "text": "Summary: A family \\({\\mathcal F}\\) of sets is said to have property B(s) if there exists a set S such that \\(0<| S\\cap F| <s\\) for all \\(F\\in {\\mathcal F}\\). For \\(n\\geq s\\), denote by m(n,s) the least integer m for which there exists a family of m n-element sets which does not have property B(s). In this paper, it is proved that m(n,4)\\(\\leq 29\\) for \\(n\\geq 48\\) and m(n,4)\\(\\leq 33\\) for all \\(n\\geq 4\\)."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "Boros88": {
+  "query": "au:Boros & ti:property B",
+  "results": [
+   {
+    "zbl": "0646.51015",
+    "id": 4054450,
+    "year": "1988",
+    "title": "\\(PG(2,p^ 3)\\), \\(p>2\\) has property \\(B(p+2)\\)",
+    "authors": [
+     "Boros, Endre"
+    ],
+    "source": "Ars Comb. 25, 111-113 (1988).",
+    "keywords": [
+     "pappian projective plane",
+     "blocking set"
+    ],
+    "msc": [
+     "51E15",
+     "51E20",
+     "51A30"
+    ],
+    "links": [],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": null,
+      "text": "Generalizing a result of \\textit{A. Bruen} and \\textit{J. C. Fisher} [Pac. J. Math. 53, 73-84 (1974; Zbl 0295.50030)], the author shows that for every odd prime p, the pappian projective plane of order \\(p^ e\\) contains a blocking set S of size \\(2p^ e\\) having no more than \\(p+1\\) points on a line. S consists of the two curves \\(y=x^ p\\) and \\(y=tx^ p\\) together with the point at infinity of the y-axis, where the norm of t is distinct from 0 and 1."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "ISW91": {
+  "query": "au:Illes & au:Szonyi & au:Wettl",
+  "results": [
+   {
+    "zbl": "0741.51013",
+    "id": 24836,
+    "year": "1991",
+    "title": "Blocking sets and maximal strong representative systems in finite projective planes",
+    "authors": [
+     "Illés, Tibor",
+     "Szönyi, Tamás",
+     "Wettl, Ferenc"
+    ],
+    "source": "Mitt. Math. Semin. Gießen 201, 97-107 (1991).",
+    "keywords": [
+     "strong representative systems",
+     "blocking sets",
+     "projective plane",
+     "Hermitian curve"
+    ],
+    "msc": [
+     "51E21",
+     "51E20",
+     "51E15"
+    ],
+    "links": [],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": "W. E. Cherowitzo",
+      "text": "A strong representative system (SRS) is a set of flags of a finite projective plane, \n\\[\nB=\\{(P_ 1,r_ 1),(P_ 2,r_ 2),\\dots,(P_ k,r_ k)\\},\n\\]\n with the property that \\(P_ i\\in r_ j\\) iff \\(i=j\\). \\(B\\) is maximal if it is maximal with respect to inclusion as a set of flags. Maximal SRS's are a proper generalization of minimal blocking sets. It is shown that in a projective plane of order \\(q\\), \\(q+1\\leq| B|\\leq q^{3/2}+1\\) (and the bounds are sharp in the Desarguesian case). Some constructions of maximal SRS's are given.\n\n\nThe paper also contains constructions of minimal blocking sets in \\(\\text{PG}(2,q^ 2)\\) by modifying a Hermitian curve, and in \\(\\text{PG}(2,q)\\), for even \\(q\\), by selecting three conics in a pencil of conics."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "GSW03": {
+  "query": "ti:spectrum minimal blocking sets & au:Gacs",
+  "results": [
+   {
+    "zbl": "1032.51011",
+    "id": 1972492,
+    "year": "2003",
+    "title": "On the spectrum of minimal blocking sets in \\(\\text{PG}(2,q)\\)",
+    "authors": [
+     "Szőnyi, Tamás",
+     "Gács, András",
+     "Weiner, Zsuzsa"
+    ],
+    "source": "J. Geom. 76, No. 1-2, 256-281 (2003).",
+    "keywords": [
+     "blocking sets",
+     "spectrum",
+     "minimal non-trivial blocking sets"
+    ],
+    "msc": [
+     "51E21",
+     "05B25",
+     "51E15",
+     "51E20"
+    ],
+    "links": [
+     "10.1007/s00022-003-1702-2"
+    ],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": "Leo Storme",
+      "text": "A blocking set \\(B\\) in PG\\((2,q)\\) is a set of points intersecting every line in at least one point. A blocking set \\(B\\) is called trivial when it contains a line and it is called minimal when none of its proper subsets still is a blocking set. \n\n\nThis article gives a survey on the spectrum of minimal non-trivial blocking sets in PG\\((2,q)\\). This is the problem of determining the integers \\(k\\) for which minimal blocking sets of size \\(k\\) in PG\\((2,q)\\) exist. \n\n\nThe authors have collected the results according to the intervals: (1) \\(k <3(q+1)/2\\) corresponding to the sizes of small minimal blocking sets, (2) \\(3(q+1)/2 \\leq k \\leq 2q-1\\), (3) \\(k>2q-1\\), and (4) large values of \\(k\\). In the final subsection, minimal non-trivial blocking sets in planes of small order are discussed. \n\n\nRegarding the different cases, there is hope that small minimal non-trivial blocking sets can be characterized. Regarding (2), there seems to be some structure in the minimal non-trivial blocking sets of these sizes, particularly when \\(k\\) is only slightly larger than \\(3(q+1)/2\\). There are in case (3) many blocking sets of size between \\(2q-1\\) and \\(3q-3\\), but no examples of minimal non-trivial blocking sets of size \\(cq\\) are known, where \\(c\\) is a constant larger than 3. There are several constructions giving minimal blocking sets of size \\(cq \\log q\\). Very few constructions give larger blocking sets; a new construction is presented in this article. \n\n\nIn the second section, two general construction methods for minimal blocking sets are discussed. They can be used to construct blocking sets of cardinalities belonging to distinct intervals mentioned above."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "GS08": {
+  "query": "ti:Random constructions and density results",
+  "results": [
+   {
+    "zbl": "1185.51011",
+    "id": 5536735,
+    "year": "2008",
+    "title": "Random constructions and density results",
+    "authors": [
+     "Gács, András",
+     "Szőnyi, Tamás"
+    ],
+    "source": "Des. Codes Cryptography 47, No. 1-3, 267-287 (2008).",
+    "keywords": [
+     "probabilistic method",
+     "random construction",
+     "blocking set",
+     "partial spread"
+    ],
+    "msc": [
+     "51E20",
+     "51E21",
+     "05B25"
+    ],
+    "links": [
+     "10.1007/s10623-007-9149-3"
+    ],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": "Basri Çelik",
+      "text": "In this study authors outline a construction method which has been used for minimal blocking sets in \\(PG(2, q)\\) and maximal partial line spreads in \\(PG(n, q)\\) and which must have a lot of more applications. They also give a survey on what is known about the spectrum of sizes of maximal partial line spreads in \\(PG(n, q)\\). At the end they list some more elaborate random techniques used in finite geometry."
+     }
+    ],
+    "n_refs": 91,
+    "references": [
+     "Abatangelo V. (1983). A class of complete ((q + 8)/3)-arcs in PG(2, q), with q = 2 h and h 6 even. Ars Combin. 16, 103--111",
+     "Abbott H.L., Liu A. (1985). Property of B(s) and projective planes. Ars Combin. 20, 217--220",
+     "Ajtai M., Komlós J., Szemerédi E. (1981). A dense infinite Sidon sequence. Eur. J. Comb. 2, 1--11",
+     "Alon N., Spencer J. (1992). The probabilistic method. Wiley, New York",
+     "Alon N., Bollobás B., Kim J.H., Vu V.H.: Personal communication by V. H. Vu, see the preprint at: http://www.math.ucsd.edu/vanvu/papers/probmethod/ABKV.pdf .",
+     "Babai L., Gál A., Wigderson A. (1999). Superpolynomial lower bounds for monotone span programs. Combinatorica 19, 301--319",
+     "Barát J., Marcugini S., Pambianco F., Szonyi T. (2005). Note on disjoint blocking sets in Galois planes. J. Comb. Designs 14, 149--158",
+     "Bartocci U. (1983). Dense k-sets in Galois planes. Boll. Unione Mat. Ital., VI. Ser. D, Algebra Geom. 2(1): 71--77",
+     "Béres T., Illés T.: Computational investigation of the covering number of finite projective planes with small order (in Hungarian). Alk. Mat. Lapok 17, 397--411 (1993/1997).",
+     "Beutelspacher A. (1980). Blocking sets and partial spreads in finite projective spaces. Geom. Dedicata 9, 425--449",
+     "Blokhuis A. (1994). On the size of a blocking set in PG(2, p). Combinatorica 14, 273--276",
+     "Blokhuis A.: Blocking sets in Desarguesian planes. In: Paul Erdos is Eighty, vol. 2. Miklós D., Sós V.T., Szonyi T. (eds.) Bolyai Soc. Math. Studies, 2, Bolyai Society, Budapest, 133--155 (1996).",
+     "Blokhuis A., Metsch K. (1993). On the size of a maximal partial spread. Des. Codes Cryptogr. 3, 187--191",
+     "Blokhuis A., Metsch K. (1993). Large minimal blocking sets, strong representative systems and partial unitals. In: De Clerck F. et al. (eds) Finite Geometries. Cambridge University Press, Cambridge, pp. 37--52",
+     "Bollobás B., Thomason A. (1981). Graphs which contain all small graphs. Eur. J. Comb. 2, 13--15",
+     "Boros E. (1988). PG(2, p s ), p > 2 has property B(p + 2). Ars Comb. 25, 111--114",
+     "Boros E., Szonyi T., Tichler K. (2005). On defining sets for projective planes. Discrete Math. 303, 17--31",
+     "Bruen A.A. (1970). Baer subplanes and blocking sets. Bull. Am. Math. Soc. 76, 342--344",
+     "Bruen A.A. (1971). Blocking sets in finite projective planes. SIAM J. Appl. Math. 21, 380--392",
+     "Bruen A.A. (1972). Spreads and a conjecture of Bruck and Bose. J. Algebra 23, 519--537",
+     "Bruen A.A. (1971). Partial spreads and replaceable nets. Can. J. Math. 23, 381--391",
+     "Bruen A.A., Fisher J.C. (1974). Blocking sets and complete arcs. Pac. J. Math. 53, 73--84",
+     "Bruen A.A., Thas J.A. (1977). Blocking sets. Geom. Dedicata 6, 193--203",
+     "Bruen A.A., Rotschild B.L. (1982). Lower bounds on blocking sets. Pac. J. Math. 118, 303--311",
+     "Cameron P.J., Van Lint J.H.: Designs, Graphs, Codes and Their Links. Cambridge University Press (1991).",
+     "Dembowski P.: Finite Geometries. Springer, Berlin (1968 and 1997).",
+     "Drake D.A., Kitto C. (1994). Small blocking sets of Hermitian designs. J. Combin. Theory Ser. A 65, 322--329",
+     "Eisfeld J., Storme L., Sziklai P. (2005). On the spectrum of the sizes of maximal partial line spreads in PG(2n, q), n 3. Des. Codes Cryptogr. 36, 101--110",
+     "Erdos P. (1963). On a problem in graph theory. Math. Gazette 47, 220--223",
+     "Erdos P., Lovász L.: Problems and results on 3-chromatic hypergraphs and some related questions. In: Infinite and Finite Sets (Colloq., Keszthely, 1973; dedicated to P. Erdos on his 60th birthday), vol. II, vol. 10, pp. 609--627, Colloq. Math. Soc. J'anos Bolyai. North-Holland, Amsterdam (1975).",
+     "Erdos P., Silverman R., Stein A. (1983). Intersection properties of families of sets of nearly the same size. Ars Combin. 15, 247--259",
+     "Erdos P., Spencer J. Probabilistic Methods in Combinatorics. Akad. Kiadó, Academic Press, Budapest, New York (1974).",
+     "Fancsali Sz., Sziklai P. (2007). About maximal partial 2-spreads in PG(3 m - 1,q). Innovations in Incidence Geometry 4, 70--80",
+     "Frankl P., Rödl V. (1985). Near perfect covers in graphs and hypergraphs. Eur. J. Comb. 6, 317--326",
+     "Füredi Z. (1988). Matchings and covers in hypergraphs. Graphs Combin. 4, 115--206",
+     "Füredi Z., Pach J.: Traces of finite sets, extremal problems and geometric applications. In: Extremal Problems in Combinatorics. Visegrád, Hungary (1991). Bolyai Society Math. Studies 3, 251--282.",
+     "Gács A., Szonyi T. (2003). On maximal partial spreads in PG(n, q). Des. Codes Cryptogr. 29, 123--129",
+     "Glynn D.G. (1982). A lower bound for maximal partial spreads in PG(3,q). Ars Combin. 13, 39--40",
+     "Govaerts P., Heden O., Storme L.: On the spectrum of sizes of maximal partial spreads in PG(3, q), q even, (manuscript).",
+     "Govaerts P., Storme L. (2003). On a particular class of minihypers and its applications. I: the result for general q. Des. Codes Cryptogr. 28, 51--63",
+     "Graham R.L., Spencer J. (1971). A constructive solution to a tournament problem. Can. Math. Bull. 14, 45--48",
+     "Gray K. (1990). On the minimum number of blocks defining a design. Bull. Austral. Math. Soc. 41, 97--112",
+     "Haussler D., Welzl E. (1987). -nets and simple range queries. Discrete Comput. Geom. 2, 127--151",
+     "Heden O. (1993). Maximal partial spreads and the modular n-queen problem. Discrete Math. 120, 75--91",
+     "Heden O. (1995). Maximal partial spreads and the modular n-queen problem II. Discrete Math. 142, 97--106",
+     "Heden O. (2002). Maximal partial spreads and the modular n-queen problem III. Discrete Math. 243, 135--150",
+     "Heden O. (2001). A maximal partial spreads of size 45 in PG(3, 7). Des. Codes Cryptogr. 22, 331--334",
+     "Hirschfeld J.W.P.: Projective Geometries Over Finite Fields. Clarendon Press, Oxford, 1979, 2nd edn, 1998.",
+     "Hirschfeld J.W.P.: Finite Projective Spaces of Three Dimensions. Oxford University Press (1985).",
+     "Hirschfeld J.W.P., Thas J.A.: General Galois Geometries. Oxford University Press (1991).",
+     "Hirschfeld J.W.P., Storme L. (2001). The packing problem in statistics, coding theory and finite projective spaces. In: Blokhuis A., J.W.P. Hirschfeld, Jungnickel D., Thas J.A. (eds) Finite Geometries. Developments of Mathematics, Kluwer, pp. 201--246",
+     "Hirschfeld J.W.P., Szonyi T. (1991). Constructions of large arcs and blocking sets in finite planes. Eur. J. Comb. 12, 499--511",
+     "Illés T., Pisinger D. (2000). Upper bounds on the covering number of Galois-planes with small order. J. Heuristics 7, 59--76",
+     "Illés T., Szonyi T., Wettl F. (1991). Blocking sets and maximal strong representative systems in finite projective planes. Mitt. Math. Sem. Giessen 201, 97--107",
+     "Innamorati S., Maturo A. (1991). On irreducible blocking sets in projective planes. Ratio Math. 2, 151--155",
+     "Janson S.: On concentration of probability. In: Bollobás B. (eds.) Contemporary Combinatorics, vol. 10, pp. 289--301. Bolyai Society Mathematical Studies (2002).",
+     "Jungnickel D., Storme L. (2003). A note on maximal partial spreads with deficiency q + 1, q even. J. Combin. Theory Ser. A 102, 443--446",
+     "Kahn J. (1992). On a problem of Erdos and Lovász: random lines in a projective plane. Combinatorica 12, 417--423",
+     "Kahn J. (1994). On a problem of Erdos and Lovász II, n(r) = O(r). J. Am. Math. Soc 7, 125--143",
+     "Kim J.H., Vu V.H. (2003). Small complete arcs in projective planes. Combinatorica 23, 311--363",
+     "Kim J.H., Vu V.H. (2000). Concentration of multivariate polynomials and its applications. Combinatorica 20, 417--434",
+     "Kiss Gy., Marcugini S., Pambianco F. (2005). On blocking sets of inversive planes. J. Combin. Designs 13, 268--275",
+     "Komlós J., Pach J., Woeginger G. (1992). Almost tight bounds for -nets. Discrete Comput. Geom. 7, 163--173",
+     "Korchmáros G. (1983). New examples of complete k-arcs in PG(2,q). Eur. J. Comb. 4, 329--334",
+     "Kovács S.J. (1992). Small saturated sets in finite projective planes. Rend. Mat. (Roma) 12, 157--164",
+     "Lovász L. (1975). On the ratio of optimal integral and fractional covers. Discrete Math. 13, 383--390",
+     "Lunardon G. (1999). Normal spreads, Geom. Dedicata 75, 245--261",
+     "Lunardon G., Polverino O.: Linear blocking sets: a survey. In: Jungnickel D. (eds.) Finite Fields and Applications, pp. 356--362. Springer (2001).",
+     "Mazzocca F., Polverino O. (2006). Blocking sets in PG(2,q n ) from cones of PG(2n,q). J. Algebraic Combin. 24, 61--81",
+     "Mazzocca F., Polverino O., Storme L. (2007). Blocking sets in PG(r, q n ). Des. Codes Cryptogr. 44, 97--113",
+     "Metsch K., Storme L. (2002). On a particular class of minihypers and its applications: II. Improvements for q square. J. Com. Theory Ser. A 97, 269--393",
+     "Mengyán Cs. (2007). On the number of pairwise non-isomorphic minimal blocking sets in PG(2, q). Des. Codes Cryptogr. 45, 259--267",
+     "Polito P., Polverino O. (1998). On small blocking sets. Combinatorica 18, 133--137",
+     "Polverino O., Szonyi T., Weiner Zs. (1999). Blocking sets in Galois planes of square order. Acta Sci. Math. (Szeged) 65, 737--748",
+     "Rédei L. (1970). Lückenhafte Polynome über endlichen Körpern. Akadémiai Kiadó and Birkhäuser Verlag, Budapest Basel",
+     "Rödl V. (1985). On a packing and covering problem. Eur. J. Comb. 5, 69--78",
+     "Sziklai P. (2001). A lemma on the randomness of d-th powers in GF(q). d|q 1, Bull. Belg. Math. Soc. 8, 95--98",
+     "Sziklai P., On small blocking sets and their linearity. J. Comb. Theory. Ser. A (to appear).",
+     "Szonyi T. (1985). Small complete arcs in Galois planes. Geom. Dedicata 18, 161--172",
+     "Szonyi T. (1992). Blocking sets in finite planes and spaces. Ratio Math. 5, 93--106",
+     "Szonyi T. (1992). Note on the existence of large minimal blocking sets in Galois planes. Combinatorica 12, 227--235",
+     "Szonyi T. (1997). Blocking sets in Desarguesian affine and projective planes. Finite Fields Appl. 3, 187--202",
+     "Szonyi T. (1997). Some applications of algebraic curves in finite geometry and combinatorics. In: Bailey R.A. (eds) Surveys in Combinatorics. Cambridge University Press, Cambridge, pp. 198--236",
+     "Szonyi, T. (1992). Small complete arcs in André planes of square order. Graphs Comb. 8, 81--89",
+     "Szonyi T., Cossidente A., Gács A., Mengyán Cs., Siciliano A., Weiner Zs. (2005). On large minimal blocking sets in PG(2, q). J. Combin. Des. 13, 25--41",
+     "Szonyi T., Gács A., Weiner Zs. (2003). On the spectrum of minimal blocking sets in PG(2,q). J. Geom. 76, 256--281",
+     "Szonyi T., Weiner Zs.: On large minimal blocking sets (preprint).",
+     "Thomason A. (1987). Random Graphs, Strongly Regular Graphs and Pseudo-random graphs. In: Whitehead C. (eds) Surveys in Combinatorics 1987. Cambridge University Press, Cambridge, pp. 173--195",
+     "Ughi E. (1987). Saturated configurations of points in projective Galois spaces. Eur. J. Comb. 8, 325--334",
+     "Ughi E. (1988). On (k, n)-fold blocking sets which can be obtained as a union of conics. Geom. Dedicata 26, 241--246",
+     "Vu V.H. (2002). Concentration of non-Lipschitz functions and applications. Random Struct. Alg. 20, 262--316"
+    ]
+   }
+  ]
+ },
+ "AF89": {
+  "query": "ti:Legitimate colorings of projective planes",
+  "results": [
+   {
+    "zbl": "0728.51009",
+    "id": 4203154,
+    "year": "1989",
+    "title": "Legitimate colorings of projective planes",
+    "authors": [
+     "Alon, N.",
+     "Füredi, Z."
+    ],
+    "source": "Graphs Comb. 5, No. 2, 96-106 (1989).",
+    "keywords": [
+     "finite projective plane",
+     "coloring of points in k colors",
+     "minimal k"
+    ],
+    "msc": [
+     "51E15",
+     "05A17",
+     "05B25",
+     "05C65"
+    ],
+    "links": [],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": "Johannes André",
+      "text": "Bei einer K-Färbung (k\\(\\in {\\mathbb{N}})\\) einer endlichen projektiven Ebene wird jedem ihrer Punkte eine von k Farben zugeordnet derart, daß auf je zwei verschiedenen Geraden niemals dieselbe Anzahl von Punkten gleicher Farbe liegt. Mit \\(\\chi ({\\mathbb{P}}_ n)\\) wird das minimale k einer solchen k-Färbung für eine Ebene der Ordnung n bezeichnet. Verf. zeigen mit tiefliegenden kombinatorischen Methoden, daß \\(5\\leq \\chi ({\\mathbb{P}}_ n)\\leq 8\\) für hinreichend große n gilt."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "SS92": {
+  "query": "au:Silverman & au:Stein & py:1992",
+  "results": [
+   {
+    "zbl": "0776.68114",
+    "id": 417218,
+    "year": "1992",
+    "title": "An algorithm for constructing blocking sets for projective planes",
+    "authors": [
+     "Silverman, Ruth",
+     "Stein, Alan H."
+    ],
+    "source": "Int. J. Comput. Geom. Appl. 2, No. 4, 437-442 (1992).",
+    "keywords": [
+     "family of lines",
+     "blocking set",
+     "projective plane"
+    ],
+    "msc": [
+     "68U05",
+     "51E21",
+     "68Q25"
+    ],
+    "links": [
+     "10.1142/S021819599200024X"
+    ],
+    "review": [
+     {
+      "type": "review",
+      "reviewer": null,
+      "text": "The authors develop an algorithm of complexity \\(O(n^ 3)\\) for constructing a blocking set for a projective plane of order \\(n\\)."
+     }
+    ],
+    "n_refs": 0,
+    "references": []
+   }
+  ]
+ },
+ "kw_covering_number_plane": {
+  "query": "ut:covering number & ut:projective plane",
+  "results": [
+   {
+    "zbl": "0732.05019",
+    "id": 4210160,
+    "year": "1989",
+    "title": "A projective plane is an outstanding 2-cover",
+    "authors": [
+     "Füredi, Zoltán"
+    ],
+    "source": "Discrete Math. 74, No. 3, 321-324 (1989).",
+    "keywords": [
+     "minimum number of k-subsets",
+     "cover",
+     "projective plane",
+     "conjecture of Mendelsohn"
+    ],
+    "msc": [
+     "05B40",
+     "05C65",
+     "05B05",
+     "51E10",
+     "05A05"
+    ],
+    "links": [
+     "10.1016/0012-365X(89)90143-X"
+    ],
+    "review": "[not stored]",
+    "n_refs": 5,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1351.94091",
+    "id": 6390330,
+    "year": "2015",
+    "title": "New bounds on \\(\\bar{2}\\)-separable codes of length 2",
+    "authors": [
+     "Cheng, Minquan",
+     "Fu, Hung-Lin",
+     "Jiang, Jing",
+     "Lo, Yuan-Hsun",
+     "Miao, Ying"
+    ],
+    "source": "Des. Codes Cryptography 74, No. 1, 31-40 (2015).",
+    "keywords": [
+     "multimedia fingerprinting",
+     "separable code",
+     "4-cycle free bipartite graph",
+     "Zarankiewicz number",
+     "projective plane"
+    ],
+    "msc": [
+     "94B25",
+     "94A62",
+     "05B40",
+     "05C51",
+     "05B25"
+    ],
+    "links": [
+     "10.1007/s10623-013-9849-9"
+    ],
+    "review": "[not stored]",
+    "n_refs": 27,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0967.90082",
+    "id": 1599230,
+    "year": "2001",
+    "title": "Upper bounds on the covering number of Galois-planes with small order",
+    "authors": [
+     "Illés, T.",
+     "Pisinger, D."
+    ],
+    "source": "J. Heuristics 7, No. 1, 59-76 (2001).",
+    "keywords": [
+     "Galois-plane",
+     "blocking sets",
+     "0-1 programming",
+     "simulated annealing",
+     "covering number of finite projective planes",
+     "integer linear programming"
+    ],
+    "msc": [
+     "90C09",
+     "51E21",
+     "51E15",
+     "05B25",
+     "90C59"
+    ],
+    "links": [
+     "10.1023/A:1026517829321"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": null,
+    "id": 8250514,
+    "year": "2026",
+    "title": "Equivelar maps on torus, real projective plane and Klein bottle",
+    "authors": [
+     "Singh, Hardeep",
+     "Madahar, Keerti Vardhan"
+    ],
+    "source": "JP J. Geom. Topol. 32, No. 3, 227-249 (2026)",
+    "keywords": [
+     "equivelar maps",
+     "torus",
+     "real projective plane",
+     "Klein bottle"
+    ],
+    "msc": [
+     "52B05",
+     "52B70",
+     "57M10",
+     "57M15"
+    ],
+    "links": [
+     "10.17654/0972415X26014"
+    ],
+    "review": "[not stored]",
+    "n_refs": 22,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1549.05367",
+    "id": 7860373,
+    "year": "2024",
+    "title": "On domination and 2-packing numbers in intersecting linear systems.",
+    "authors": [
+     "Vázquez-Ávila, Adrián"
+    ],
+    "source": "Ars Comb. 158, 35-40 (2024).",
+    "keywords": [
+     "linear systems",
+     "domination number",
+     "transversal number",
+     "2-packing number",
+     "projective plane"
+    ],
+    "msc": [
+     "05C70",
+     "05C69"
+    ],
+    "links": [
+     "10.61091/ars158-05"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   }
+  ]
+ },
+ "kw_propertyB_plane": {
+  "query": "any:property B(s)",
+  "results": [
+   {
+    "zbl": "0642.46011",
+    "id": 4046380,
+    "year": "1986",
+    "title": "On drop property",
+    "authors": [
+     "Rolewicz, S."
+    ],
+    "source": "Stud. Math. 85, 27-35 (1986).",
+    "keywords": [
+     "each superreflexive space has the drop property",
+     "each space with the drop property is reflexive"
+    ],
+    "msc": [
+     "46B20"
+    ],
+    "links": [
+     "218754"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0684.05006",
+    "id": 4120178,
+    "year": "1988",
+    "title": "Characterizing symmetric designs by their symmetries",
+    "authors": [
+     "Lander, Eric S."
+    ],
+    "source": "J. Algebra 113, No. 1, 1-18 (1988).",
+    "keywords": [
+     "symmetric designs",
+     "genus of a curve",
+     "modular representations of PSL(2,q)",
+     "automorphism group"
+    ],
+    "msc": [
+     "05B05"
+    ],
+    "links": [
+     "10.1016/0021-8693(88)90180-9"
+    ],
+    "review": "[not stored]",
+    "n_refs": 26,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0447.54014",
+    "id": 3699782,
+    "year": "1980",
+    "title": "Whitney-reversible properties",
+    "authors": [
+     "Nadler, Sam B. jun."
+    ],
+    "source": "Fundam. Math. 109, 235-248 (1980).",
+    "keywords": [
+     "Whitney map",
+     "Whitney-reversible property",
+     "hyperspace of subcontinua",
+     "dimension",
+     "contractability",
+     "acyclicity",
+     "hereditary indecomposability"
+    ],
+    "msc": [
+     "54B20"
+    ],
+    "links": [
+     "10.4064/fm-109-3-235-248",
+     "211164"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0139.39905",
+    "id": 3226773,
+    "year": "1966",
+    "title": "Curves on surfaces of constant width",
+    "authors": [
+     "Armstrong, William W."
+    ],
+    "source": "Can. Math. Bull. 9, 15-22 (1966).",
+    "keywords": [
+     "metric geometry, convex geometry, integral geometry"
+    ],
+    "msc": [],
+    "links": [
+     "10.4153/CMB-1966-002-2"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1099.11008",
+    "id": 5072910,
+    "year": "2006",
+    "title": "The small sumsets property for solvable finite groups",
+    "authors": [
+     "Eliahou, Shalom",
+     "Kervaire, Michel"
+    ],
+    "source": "Eur. J. Comb. 27, No. 7, 1102-1110 (2006).",
+    "keywords": [
+     "nested small sumsets property",
+     "finite solvable groups"
+    ],
+    "msc": [
+     "11B75",
+     "20D60",
+     "20D10"
+    ],
+    "links": [
+     "10.1016/j.ejc.2006.06.004"
+    ],
+    "review": "[not stored]",
+    "n_refs": 7,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0041.23203",
+    "id": 3062374,
+    "year": "1950",
+    "title": "Projections in normed linear spaces",
+    "authors": [
+     "Goodner, D. B."
+    ],
+    "source": "Trans. Am. Math. Soc. 69, 89-108 (1950).",
+    "keywords": [
+     "functional analysis"
+    ],
+    "msc": [
+     "46-XX"
+    ],
+    "links": [
+     "10.2307/1990599"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0208.52402",
+    "id": 3332249,
+    "year": "1972",
+    "title": "A structure theorem for the consecutive 1's property",
+    "authors": [
+     "Tucker, Alan"
+    ],
+    "source": "J. Comb. Theory, Ser. B 12, 153-162 (1972).",
+    "keywords": [],
+    "msc": [
+     "05C50"
+    ],
+    "links": [
+     "10.1016/0095-8956(72)90019-6"
+    ],
+    "review": "[not stored]",
+    "n_refs": 7,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0186.36601",
+    "id": 3297299,
+    "year": "1969",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "52C15",
+     "11H31"
+    ],
+    "links": [
+     "10.2307/2689196"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0296.46018",
+    "id": 3464267,
+    "year": "1974",
+    "title": "Not every Banach space contains an imbedding of \\(l_p\\) or \\(c_0\\)",
+    "authors": [
+     "Cirel'son, B. S."
+    ],
+    "source": "Funct. Anal. Appl. 8, 138-141 (1974); translation from Funkts. Anal. Prilozh. 8, No. 2, 57-60 (1974).",
+    "keywords": [],
+    "msc": [
+     "46B15",
+     "46B03"
+    ],
+    "links": [
+     "10.1007/BF01078599"
+    ],
+    "review": "[not stored]",
+    "n_refs": 4,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1204.26004",
+    "id": 5822208,
+    "year": "2010",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [],
+    "msc": [
+     "26A06",
+     "97I40"
+    ],
+    "links": [
+     "10.4169/000298910X476086"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0767.54007",
+    "id": 97437,
+    "year": "1992",
+    "title": "Some noncompact hyperspaces with the almost fixed point property",
+    "authors": [
+     "Nadler, Sam B. jun."
+    ],
+    "source": "Rocky Mt. J. Math. 22, No. 2, 691-696 (1992).",
+    "keywords": [
+     "(almost) universal mappings",
+     "Hausdorff metric",
+     "solenoid",
+     "almost fixed point property",
+     "subcontinua of an arc-like continuum",
+     "circle-like continua"
+    ],
+    "msc": [
+     "54B20",
+     "54H25",
+     "54F15"
+    ],
+    "links": [
+     "10.1216/rmjm/1181072760"
+    ],
+    "review": "[not stored]",
+    "n_refs": 15,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1081.03031",
+    "id": 2113455,
+    "year": "2004",
+    "title": "Classification theory for elementary classes with the dependence property -- a modest beginning",
+    "authors": [
+     "Shelah, Saharon"
+    ],
+    "source": "Sci. Math. Jpn. 59, No. 2, 265-316 (2004).",
+    "keywords": [
+     "stable type",
+     "unstable type",
+     "complete first-order theory",
+     "dependence property",
+     "independence property",
+     "indiscernible sequences",
+     "average type",
+     "perpendicularity"
+    ],
+    "msc": [
+     "03C45",
+     "03-02",
+     "03C52"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0692.06006",
+    "id": 4132222,
+    "year": "1990",
+    "title": "Strong amalgamation of distributive lattices",
+    "authors": [
+     "Fried, E.",
+     "Grätzer, G."
+    ],
+    "source": "J. Algebra 128, No. 2, 446-455 (1990).",
+    "keywords": [
+     "Unique Amalgamation Property"
+    ],
+    "msc": [
+     "06D05"
+    ],
+    "links": [
+     "10.1016/0021-8693(90)90033-K"
+    ],
+    "review": "[not stored]",
+    "n_refs": 7,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1170.82317",
+    "id": 1526217,
+    "year": "2000",
+    "title": "Path large deviation and other typical properties of the low-temperature models, with applications to the weakly Gibbs states",
+    "authors": [
+     "Shlosman, Senya"
+    ],
+    "source": "Markov Process. Relat. Fields 6, No. 2, 121-133 (2000).",
+    "keywords": [
+     "large deviations",
+     "typical property",
+     "weakly Gibbs state",
+     "quenched correlation decay"
+    ],
+    "msc": [
+     "82B20",
+     "82B26"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0354.05045",
+    "id": 3550749,
+    "year": "1977",
+    "title": "A characterization of hypercubes",
+    "authors": [
+     "Foldes, S."
+    ],
+    "source": "Discrete Math. 17, 155-159 (1977).",
+    "keywords": [],
+    "msc": [
+     "05C99",
+     "06A06",
+     "06B05",
+     "05A10"
+    ],
+    "links": [
+     "10.1016/0012-365X(77)90145-5"
+    ],
+    "review": "[not stored]",
+    "n_refs": 5,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1205.37042",
+    "id": 5790154,
+    "year": "2010",
+    "title": "Variational shadowing",
+    "authors": [
+     "Pilyugin, Sergei Yu."
+    ],
+    "source": "Discrete Contin. Dyn. Syst., Ser. B 14, No. 2, 733-737 (2010).",
+    "keywords": [
+     "dynamical systems",
+     "shadowing",
+     "structural stability",
+     "variational property"
+    ],
+    "msc": [
+     "37C50",
+     "37C20",
+     "37D20"
+    ],
+    "links": [
+     "10.3934/dcdsb.2010.14.733"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0299.49018",
+    "id": 3469613,
+    "year": "1974",
+    "title": "Convexity and property (Q) in optimal control theory",
+    "authors": [
+     "Cesari, L.",
+     "Suryanarayana, M. B."
+    ],
+    "source": "SIAM J. Control 12, 705-720 (1974).",
+    "keywords": [],
+    "msc": [
+     "49Q20",
+     "90C25"
+    ],
+    "links": [
+     "10.1137/0312055"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0145.02402",
+    "id": 3233675,
+    "year": "1966",
+    "title": "Intersections of finitely generated subgroups in free products",
+    "authors": [
+     "Baumslag, B."
+    ],
+    "source": "J. Lond. Math. Soc. 41, 673-679 (1966).",
+    "keywords": [
+     "group theory"
+    ],
+    "msc": [],
+    "links": [
+     "10.1112/jlms/s1-41.1.673"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0096.25601",
+    "id": 3157203,
+    "year": "1959",
+    "title": "A note on complete Boolean algebras",
+    "authors": [
+     "Pierce, R. S."
+    ],
+    "source": "Proc. Am. Math. Soc. 9, 892-896 (1959).",
+    "keywords": [
+     "rings, modules, fields"
+    ],
+    "msc": [],
+    "links": [
+     "10.2307/2033324"
+    ],
+    "review": "[not stored]",
+    "n_refs": 6,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1146.22009",
+    "id": 5284649,
+    "year": "2008",
+    "title": "Kazhdan's property",
+    "authors": [
+     "Bekka, Bachir",
+     "de la Harpe, Pierre",
+     "Valette, Alain"
+    ],
+    "source": "New Mathematical Monographs 11. Cambridge: Cambridge University Press (ISBN 978-0-521-88720-5/hbk). xiii, 472~p. \\textsterling~50.00; \\$~99.00; \\$~59.99/e-book (2008).",
+    "keywords": [
+     "topological groups",
+     "Kazhdan's property (T)",
+     "unitary representations",
+     "Kazhdan constant",
+     "discrete subgroups",
+     "simple Lie groups",
+     "random walks",
+     "reduced cohomology",
+     "fixed point property",
+     "actions of groups"
+    ],
+    "msc": [
+     "22D10",
+     "22-02",
+     "22E46",
+     "22E40",
+     "22E99",
+     "05C80",
+     "05C99",
+     "53C35"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1127.54001",
+    "id": 5130024,
+    "year": "2005",
+    "title": "The fixed point property for continua",
+    "authors": [
+     "Nadler, Sam B. jun."
+    ],
+    "source": "Aportaciones Matemáticas, Textos 30 (Nivel Avanzado). México: Sociedad Matemática Mexicana (ISBN 970-32-2969-7/pbk). vi, 133~p. (2005).",
+    "keywords": [],
+    "msc": [
+     "54-01",
+     "54H25",
+     "54-02",
+     "54F15"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1036.46018",
+    "id": 2002014,
+    "year": "2003",
+    "title": "On property (b) of vector lattices",
+    "authors": [
+     "Alpay, S.",
+     "Altin, B.",
+     "Tonyali, C."
+    ],
+    "source": "Positivity 7, No. 1-2, 135-139 (2003).",
+    "keywords": [
+     "vector lattice",
+     "boundedness"
+    ],
+    "msc": [
+     "46B42"
+    ],
+    "links": [
+     "10.1023/A:1025840528211",
+     "hdl.handle.net/11511/66212"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0953.46027",
+    "id": 1423456,
+    "year": "2000",
+    "title": "On the relative Dixmier property for inclusions of \\(C^*\\)-algebras",
+    "authors": [
+     "Popa, Sorin"
+    ],
+    "source": "J. Funct. Anal. 171, No. 1, 139-154 (2000).",
+    "keywords": [
+     "inclusions of \\(C^\\ast\\)-algebras",
+     "Dixmier property",
+     "trace",
+     "inclusions of \\(C^*\\)-algebras",
+     "conditional expectation",
+     "GNS representation",
+     "crossed product",
+     "Connes' local Rohlin's theorem",
+     "outer automorphisms on type \\(\\text{II}_1\\) factors"
+    ],
+    "msc": [
+     "46L05",
+     "46L53",
+     "46L40",
+     "46L55",
+     "46L35"
+    ],
+    "links": [
+     "10.1006/jfan.1999.3536"
+    ],
+    "review": "[not stored]",
+    "n_refs": 25,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0262.28009",
+    "id": 3412983,
+    "year": "1972",
+    "title": "On the root problem in ergodic theory",
+    "authors": [
+     "Ornstein, Donald S."
+    ],
+    "source": "Proc. 6th Berkeley Sympos. math. Statist. Probab., Univ. Calif. 1970, 2, 347-356 (1972).",
+    "keywords": [],
+    "msc": [
+     "28D05"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0968.26006",
+    "id": 1602865,
+    "year": "1999",
+    "title": "Some properties of variational measures",
+    "authors": [
+     "Thomson, Brian S."
+    ],
+    "source": "Real Anal. Exch. 24(1998-99), No. 2, 845-853 (1999).",
+    "keywords": [
+     "variational measure",
+     "ACG\\(_*\\) function",
+     "VBG\\(_*\\) function",
+     "Lebesgue-Stieltjes measure"
+    ],
+    "msc": [
+     "26A46",
+     "28A12",
+     "26A45",
+     "26A39"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0081.02501",
+    "id": 3132803,
+    "year": "1958",
+    "title": "On the existence of complete Boolean algebras whose principal ideals are isomorphic to each other",
+    "authors": [
+     "Ginsburg, Seymour"
+    ],
+    "source": "Proc. Am. Math. Soc. 9, 130-132 (1958).",
+    "keywords": [
+     "rings, modules, fields"
+    ],
+    "msc": [],
+    "links": [
+     "10.2307/2033409"
+    ],
+    "review": "[not stored]",
+    "n_refs": 1,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1138.05046",
+    "id": 5255558,
+    "year": "2007",
+    "title": "The spectrum of the corona of two graphs",
+    "authors": [
+     "Barik, S.",
+     "Pati, S.",
+     "Sarma, B. K."
+    ],
+    "source": "SIAM J. Discrete Math. 21, No. 1, 47-56 (2007).",
+    "keywords": [
+     "adjacency matrix",
+     "Laplacian matrix",
+     "property (R)",
+     "property (SR)",
+     "corona"
+    ],
+    "msc": [
+     "05C50",
+     "05C05",
+     "15A18"
+    ],
+    "links": [
+     "10.1137/050624029"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0256.20074",
+    "id": 3404527,
+    "year": "1973",
+    "title": "Semilattice decompositions of semigroups",
+    "authors": [
+     "Putcha, Mohan S."
+    ],
+    "source": "Semigroup Forum 6, 12-34 (1973).",
+    "keywords": [],
+    "msc": [
+     "20M10"
+    ],
+    "links": [
+     "10.1007/BF02389104",
+     "133956",
+     "SF_1974__6_133956/"
+    ],
+    "review": "[not stored]",
+    "n_refs": 15,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0151.29902",
+    "id": 3243137,
+    "year": "1966",
+    "title": "Projections and retractions",
+    "authors": [
+     "Conway, John B."
+    ],
+    "source": "Proc. Am. Math. Soc. 17, 8433-847 (1966).",
+    "keywords": [
+     "topology"
+    ],
+    "msc": [
+     "54C15"
+    ],
+    "links": [
+     "10.2307/2036265"
+    ],
+    "review": "[not stored]",
+    "n_refs": 7,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1508.62042",
+    "id": 7405702,
+    "year": "2018",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "62E10",
+     "60E05"
+    ],
+    "links": [
+     "10.1080/03610926.2017.1376084"
+    ],
+    "review": "[not stored]",
+    "n_refs": 19,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0727.60095",
+    "id": 4201323,
+    "year": "1991",
+    "title": "Path processes and historical superprocesses",
+    "authors": [
+     "Dynkin, E. B."
+    ],
+    "source": "Probab. Theory Relat. Fields 90, No. 1, 1-36 (1991).",
+    "keywords": [
+     "superprocess",
+     "historical process",
+     "theory of superprocesses over path processes"
+    ],
+    "msc": [
+     "60J80",
+     "60G57",
+     "60J25",
+     "60J50"
+    ],
+    "links": [
+     "10.1007/BF01321132"
+    ],
+    "review": "[not stored]",
+    "n_refs": 23,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0116.39503",
+    "id": 3189936,
+    "year": "1964",
+    "title": "Common secants for families of polyhedra",
+    "authors": [
+     "Grünbaum, Branko"
+    ],
+    "source": "Arch. Math. 15, 76-80 (1964).",
+    "keywords": [
+     "metric geometry, convex geometry, integral geometry"
+    ],
+    "msc": [
+     "52-XX"
+    ],
+    "links": [
+     "10.1007/BF01589171"
+    ],
+    "review": "[not stored]",
+    "n_refs": 8,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0244.54027",
+    "id": 3386579,
+    "year": "1972",
+    "title": "A note on an iterative test of Edelstein",
+    "authors": [
+     "Nadler, Sam B. jun."
+    ],
+    "source": "Can. Math. Bull. 15, 381-386 (1972).",
+    "keywords": [],
+    "msc": [
+     "54H25",
+     "54E40",
+     "54D99"
+    ],
+    "links": [
+     "10.4153/CMB-1972-070-7"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0256.20075",
+    "id": 3404528,
+    "year": "1972",
+    "title": "On Putcha's theorem concerning semilattice of archimedean semigroups",
+    "authors": [
+     "Tamura, Takayuki"
+    ],
+    "source": "Semigroup Forum 4, 83-86 (1972).",
+    "keywords": [],
+    "msc": [
+     "20M10"
+    ],
+    "links": [
+     "10.1007/BF02570773",
+     "133881",
+     "SF_1972__4_133881/"
+    ],
+    "review": "[not stored]",
+    "n_refs": 7,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0097.02003",
+    "id": 3158007,
+    "year": "1960",
+    "title": "Boolean algebras with ordered bases",
+    "authors": [
+     "Mayer, R. D.",
+     "Pierce, R. S."
+    ],
+    "source": "Pac. J. Math. 10, 925-942 (1960).",
+    "keywords": [
+     "rings, modules, fields"
+    ],
+    "msc": [],
+    "links": [
+     "10.2140/pjm.1960.10.925"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0682.05032",
+    "id": 4116563,
+    "year": "1989",
+    "title": "There are planar graphs almost as good as the complete graph",
+    "authors": [
+     "Chew, L. Paul"
+    ],
+    "source": "J. Comput. Syst. Sci. 39, No. 2, 205-219 (1989).",
+    "keywords": [
+     "length of a path joining two vertices",
+     "planar graph",
+     "straight-line distance",
+     "Delaunay triangulation"
+    ],
+    "msc": [
+     "05C10",
+     "68R10",
+     "05C38"
+    ],
+    "links": [
+     "10.1016/0022-0000(89)90044-5"
+    ],
+    "review": "[not stored]",
+    "n_refs": 11,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0126.39501",
+    "id": 3205935,
+    "year": "1964",
+    "title": "Incidence matrices with the consecutive 1's property",
+    "authors": [
+     "Fulkerson, D.",
+     "Gross, O."
+    ],
+    "source": "Bull. Am. Math. Soc. 70, 681-684 (1964).",
+    "keywords": [
+     "topology"
+    ],
+    "msc": [],
+    "links": [
+     "10.1090/S0002-9904-1964-11160-5"
+    ],
+    "review": "[not stored]",
+    "n_refs": 5,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0622.54006",
+    "id": 4009287,
+    "year": "1987",
+    "title": "Induced universal maps and some hyperspaces with the fixed point property",
+    "authors": [
+     "Nadler, Sam B. jun."
+    ],
+    "source": "Proc. Am. Math. Soc. 100, 749-754 (1987).",
+    "keywords": [
+     "CE-map",
+     "indecomposable continuum",
+     "universal map",
+     "Hausdorff metric",
+     "monotone map",
+     "Peano continuum",
+     "inverse limit of dendrites",
+     "quasi-monotone bonding maps",
+     "fixed point property"
+    ],
+    "msc": [
+     "54B20",
+     "54F15",
+     "54C10",
+     "54H25"
+    ],
+    "links": [
+     "10.2307/2046717"
+    ],
+    "review": "[not stored]",
+    "n_refs": 16,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0675.05054",
+    "id": 4105009,
+    "year": "1989",
+    "title": "On dimensional properties of graphs",
+    "authors": [
+     "Cozzens, Margaret Barry",
+     "Roberts, Fred S."
+    ],
+    "source": "Graphs Comb. 5, No. 1, 29-46 (1989).",
+    "keywords": [
+     "dimensional property of graphs",
+     "computing",
+     "boxicity",
+     "cubicity",
+     "circular dimension",
+     "rigid circuit dimension",
+     "overlap dimension",
+     "threshold dimension"
+    ],
+    "msc": [
+     "05C75"
+    ],
+    "links": [
+     "10.1007/BF01788656"
+    ],
+    "review": "[not stored]",
+    "n_refs": 29,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1174.82303",
+    "id": 1610302,
+    "year": "2001",
+    "title": "The life of amoebas (of the Ising model)",
+    "authors": [
+     "Shlosman, S."
+    ],
+    "source": "Markov Process. Relat. Fields 7, No. 1, 113-115 (2001).",
+    "keywords": [
+     "large deviations",
+     "typical property",
+     "weakly Gibbs state",
+     "quenched correlation decay"
+    ],
+    "msc": [
+     "82B20",
+     "82B26"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0055.25201",
+    "id": 3088070,
+    "year": "1954",
+    "title": "The splitting properties of relatively free groups",
+    "authors": [
+     "Hall, P."
+    ],
+    "source": "Proc. Lond. Math. Soc., III. Ser. 4, 343-356 (1954).",
+    "keywords": [
+     "group theory"
+    ],
+    "msc": [],
+    "links": [
+     "10.1112/plms/s3-4.1.343"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0277.20062",
+    "id": 3435773,
+    "year": "1973",
+    "title": "Group properties of countable character",
+    "authors": [
+     "Neumann, Bernhard H."
+    ],
+    "source": "Izbr. Voprosy Algebry Logiki, Sbornik posvyashchen. Pamyati A. I. Mal'tseva, 197-204 (1973).",
+    "keywords": [],
+    "msc": [
+     "20F99",
+     "08Axx"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1118.11006",
+    "id": 5118843,
+    "year": "2007",
+    "title": "Midy's theorem for periodic decimals",
+    "authors": [
+     "Lewittes, Joseph"
+    ],
+    "source": "Integers 7, No. 1, Paper A02, 11 p. (2007).",
+    "keywords": [
+     "Midy's theorem",
+     "periodic decimal expansion"
+    ],
+    "msc": [
+     "11A63"
+    ],
+    "links": [
+     "10.5281/zenodo.8278440",
+     "math/0605182",
+     "127778",
+     "19855",
+     "A187040",
+     "A394717",
+     "A397207"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0201.32801",
+    "id": 3319525,
+    "year": "1961",
+    "title": "On a property of families of sets",
+    "authors": [
+     "Erdős, Paul",
+     "Hajnal, András"
+    ],
+    "source": "Acta Math. Acad. Sci. Hung. 12, 87-123 (1961).",
+    "keywords": [],
+    "msc": [
+     "05D05",
+     "03E05"
+    ],
+    "links": [
+     "10.1007/BF02066676"
+    ],
+    "review": "[not stored]",
+    "n_refs": 10,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0996.53034",
+    "id": 1732411,
+    "year": "2001",
+    "title": "Commutative homogeneous spaces and co-isotropic symplectic actions",
+    "authors": [
+     "Vinberg, È. B."
+    ],
+    "source": "Russ. Math. Surv. 56, No. 1, 1-60 (2001); translation from Usp. Mat. Nauk 56, No. 1, 3-62 (2001).",
+    "keywords": [
+     "Riemannian homogeneous spaces",
+     "Poisson algebra of invariant functions"
+    ],
+    "msc": [
+     "53C30",
+     "22F30",
+     "53D17"
+    ],
+    "links": [
+     "10.1070/rm2001v056n01ABEH000356"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0199.31801",
+    "id": 3317771,
+    "year": "1969",
+    "title": "On a combinatorial problem. III",
+    "authors": [
+     "Erdős, Pál"
+    ],
+    "source": "Can. Math. Bull. 12, 413-416 (1969).",
+    "keywords": [
+     "combinatorics"
+    ],
+    "msc": [
+     "05D05",
+     "03E05"
+    ],
+    "links": [
+     "10.4153/CMB-1969-051-5"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0294.60031",
+    "id": 3461209,
+    "year": "1972",
+    "title": "Description of Markovian random fields by Gibbsian conditional probabilities",
+    "authors": [
+     "Averincev, M. B."
+    ],
+    "source": "Theory Probab. Appl. 17, 20-33 (1972); translation from Teor. Veroyatn. Primen. 17, 21-35 (1972).",
+    "keywords": [],
+    "msc": [
+     "60G20",
+     "60K35"
+    ],
+    "links": [
+     "10.1137/1117002"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1084.54014",
+    "id": 2236867,
+    "year": "2005",
+    "title": "Fraïssé limits, Ramsey theory, and topological dynamics of automorphism groups",
+    "authors": [
+     "Kechris, A. S.",
+     "Pestov, V. G.",
+     "Todorcevic, S."
+    ],
+    "source": "Geom. Funct. Anal. 15, No. 1, 106-189 (2005).",
+    "keywords": [
+     "Fraïssé theory",
+     "language",
+     "structures"
+    ],
+    "msc": [
+     "54H20",
+     "37B10"
+    ],
+    "links": [
+     "10.1007/s00039-005-0503-1",
+     "math/0305241",
+     "resolver.caltech.edu/CaltechAUTHORS:20130517-135759630",
+     "A364026",
+     "A387346"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0479.28017",
+    "id": 3753156,
+    "year": "1980",
+    "title": "Property T and asymptotically invariant sequences",
+    "authors": [
+     "Connes, A.",
+     "Weiss, B."
+    ],
+    "source": "Isr. J. Math. 37, 209-210 (1980).",
+    "keywords": [
+     "strongly ergodic action",
+     "property T of Kazhdan",
+     "measure preserving ergodic action",
+     "asymptotically invariant sets"
+    ],
+    "msc": [
+     "28D15",
+     "28D20",
+     "46L99"
+    ],
+    "links": [
+     "10.1007/BF02760962"
+    ],
+    "review": "[not stored]",
+    "n_refs": 2,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0734.60052",
+    "id": 4215076,
+    "year": "1991",
+    "title": "Markov properties for certain random fields",
+    "authors": [
+     "Carnal, E.",
+     "Walsh, J. B."
+    ],
+    "source": "Stochastic analysis, Proc. Conf. Honor Moshe Zakai 65th Birthday, Haifa/Isr. 1991, 91-110 (1991).",
+    "keywords": [
+     "random field",
+     "Poisson sheet",
+     "sharp Markov properties for random fields",
+     "conditional independence",
+     "Two-parameter Gaussian processes",
+     "Lévy's sharp Markov property"
+    ],
+    "msc": [
+     "60G60",
+     "60J25"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1065.54021",
+    "id": 2156788,
+    "year": "2004",
+    "title": "Shift points and the fixed point property for products",
+    "authors": [
+     "McLean, T. Bruce",
+     "Nadler, Sam B. jun"
+    ],
+    "source": "Fixed Point Theory 5, No. 2, 299-302 (2004).",
+    "keywords": [
+     "absolute retract",
+     "Cartesian product",
+     "fixed point property",
+     "shift points"
+    ],
+    "msc": [
+     "54H25",
+     "54B10"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0494.15008",
+    "id": 3777671,
+    "year": "1982",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "15A21",
+     "15B33",
+     "15B36"
+    ],
+    "links": [
+     "10.1080/03081088208817486"
+    ],
+    "review": "[not stored]",
+    "n_refs": 3,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1392.46015",
+    "id": 6835372,
+    "year": "2017",
+    "title": "Systems of dilated functions: completeness, minimality, basisness",
+    "authors": [
+     "Mityagin, Boris S."
+    ],
+    "source": "Funct. Anal. Appl. 51, No. 3, 236-239 (2017); translation from Funkts. Anal. Prilozh. 51, No. 3, 94-97 (2017).",
+    "keywords": [
+     "completeness",
+     "minimality of systems of functions",
+     "bases",
+     "\\(L^p\\) spaces"
+    ],
+    "msc": [
+     "46B15",
+     "42C30",
+     "46E30"
+    ],
+    "links": [
+     "10.1007/s10688-017-0188-x",
+     "1612.06791"
+    ],
+    "review": "[not stored]",
+    "n_refs": 6,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0358.15016",
+    "id": 3557957,
+    "year": "1976",
+    "title": "M-matrices leading to semiconvergent splittings",
+    "authors": [
+     "Plemmons, R. J."
+    ],
+    "source": "Linear Algebra Appl. 15, 243-252 (1976).",
+    "keywords": [],
+    "msc": [
+     "15B48",
+     "15A06",
+     "65F10"
+    ],
+    "links": [
+     "10.1016/0024-3795(76)90030-6"
+    ],
+    "review": "[not stored]",
+    "n_refs": 21,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0733.06003",
+    "id": 4212117,
+    "year": "1990",
+    "title": "Amalgamation in small varieties of lattices",
+    "authors": [
+     "Jónsson, Bjarni"
+    ],
+    "source": "J. Pure Appl. Algebra 68, No. 1-2, 195-208 (1990).",
+    "keywords": [
+     "finitely generated varieties of lattices",
+     "amalgamation class",
+     "Amalgamation Property",
+     "congruence distributive varieties",
+     "pentagon"
+    ],
+    "msc": [
+     "06B20",
+     "08B10"
+    ],
+    "links": [
+     "10.1016/0022-4049(90)90143-6"
+    ],
+    "review": "[not stored]",
+    "n_refs": 9,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0128.34502",
+    "id": 3209528,
+    "year": "1965",
+    "title": "Summability in \\(\\ell(p_ 1, p_ 2,\\ldots)\\) spaces",
+    "authors": [
+     "Klee, V."
+    ],
+    "source": "Stud. Math. 25, 277-280 (1965).",
+    "keywords": [
+     "functional analysis"
+    ],
+    "msc": [],
+    "links": [
+     "10.4064/sm-25-3-277-280",
+     "217119"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1153.46006",
+    "id": 5292839,
+    "year": "2008",
+    "title": "Delta-semidefinite and delta-convex quadratic forms in Banach spaces",
+    "authors": [
+     "Kalton, Nigel",
+     "Konyagin, Sergei V.",
+     "Veselý, Libor"
+    ],
+    "source": "Positivity 12, No. 2, 221-240 (2008).",
+    "keywords": [
+     "Banach space",
+     "continuous quadratic form",
+     "positively semi-definite quadratic form",
+     "delta-semidefinite quadratic form",
+     "delta-convex function",
+     "Walsh-Paley martingale",
+     "UMD-space"
+    ],
+    "msc": [
+     "46B09",
+     "46B03",
+     "52A41",
+     "15A63"
+    ],
+    "links": [
+     "10.1007/s11117-007-2106-6",
+     "math/0605549"
+    ],
+    "review": "[not stored]",
+    "n_refs": 23,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0796.06002",
+    "id": 549272,
+    "year": "1993",
+    "title": "Fixed point property for 11-element sets",
+    "authors": [
+     "Schröder, Bernd S. W."
+    ],
+    "source": "Order 10, No. 4, 329-347 (1993).",
+    "keywords": [
+     "irreducible point",
+     "fixed point property",
+     "retractable point",
+     "11-element posets"
+    ],
+    "msc": [
+     "06A06"
+    ],
+    "links": [
+     "10.1007/BF01108828"
+    ],
+    "review": "[not stored]",
+    "n_refs": 15,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0608.60060",
+    "id": 3984248,
+    "year": "1986",
+    "title": "An introduction to stochastic partial differential equations",
+    "authors": [
+     "Walsh, John B."
+    ],
+    "source": "École d'été de probabilités de Saint-Flour XIV - 1984, Lect. Notes Math. 1180, 265-437 (1986).",
+    "keywords": [
+     "multiparameter processes",
+     "Brownian sheet",
+     "martingale measures",
+     "space-time Markov property"
+    ],
+    "msc": [
+     "60H15",
+     "60G60"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1317.60066",
+    "id": 6265857,
+    "year": "2014",
+    "title": "Noise as a Boolean algebra of \\(\\sigma\\)-fields",
+    "authors": [
+     "Tsirelson, Boris"
+    ],
+    "source": "Ann. Probab. 42, No. 1, 311-353 (2014).",
+    "keywords": [
+     "black noise",
+     "Boolean algebra",
+     "\\(\\sigma\\)-fields"
+    ],
+    "msc": [
+     "60G99",
+     "60A10",
+     "60G51",
+     "60G20",
+     "60G60",
+     "06E99"
+    ],
+    "links": [
+     "10.1214/13-AOP861",
+     "1111.7270",
+     "aop/1389278526"
+    ],
+    "review": "[not stored]",
+    "n_refs": 22,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "arXiv:2606.08455",
+    "id": 903067735,
+    "year": "2026",
+    "title": "On Constructive Connectedness Properties",
+    "authors": [
+     "Douglas S. Bridges"
+    ],
+    "source": "Preprint, arXiv:2606.08455 [math.LO] (2026)",
+    "keywords": [],
+    "msc": [
+     "03F60",
+     "54D05"
+    ],
+    "links": [
+     "2606.08455"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0175.14201",
+    "id": 3279543,
+    "year": "1967",
+    "title": "On some extension properties of von Neumann algebras",
+    "authors": [
+     "Hakeda, Jôsuke",
+     "Tomiyama, Jun"
+    ],
+    "source": "Tohoku Math. J. (2) 19, 315-323 (1967).",
+    "keywords": [
+     "von Neumann algebras"
+    ],
+    "msc": [
+     "46-XX"
+    ],
+    "links": [
+     "10.2748/tmj/1178243281"
+    ],
+    "review": "[not stored]",
+    "n_refs": 11,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0585.90033",
+    "id": 3939065,
+    "year": "1985",
+    "title": "Stochastic decompositions in the M/G/1 queue with generalized vacations",
+    "authors": [
+     "Fuhrmann, S. W.",
+     "Cooper, Robert B."
+    ],
+    "source": "Oper. Res. 33, 1117-1129 (1985).",
+    "keywords": [
+     "stochastic decompositions",
+     "generalized vacations",
+     "M/G/1 decomposition property",
+     "telecommunication systems"
+    ],
+    "msc": [
+     "90B22",
+     "60K25"
+    ],
+    "links": [
+     "10.1287/opre.33.5.1117"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0332.60034",
+    "id": 3519662,
+    "year": "1976",
+    "title": "A note on Strauss's model for clustering",
+    "authors": [
+     "Kelly, F. P.",
+     "Ripley, B. D."
+    ],
+    "source": "Biometrika 63, 357-360 (1976).",
+    "keywords": [],
+    "msc": [
+     "60G99",
+     "60K35"
+    ],
+    "links": [
+     "10.1093/biomet/63.2.357"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0152.32804",
+    "id": 3244870,
+    "year": "1967",
+    "title": "\\(AW^*\\)-algebras are \\(QW^*\\)-algebras",
+    "authors": [
+     "Johnson, B. E."
+    ],
+    "source": "Pac. J. Math. 23, 97-99 (1967).",
+    "keywords": [
+     "functional analysis"
+    ],
+    "msc": [],
+    "links": [
+     "10.2140/pjm.1967.23.97"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0072.37804",
+    "id": 3121294,
+    "year": "1956",
+    "title": "An extension of a theorem of Dantzig",
+    "authors": [
+     "Heller, I.",
+     "Tompkins, C. B."
+    ],
+    "source": "Ann. Math. Stud. 38, 247-254 (1956).",
+    "keywords": [
+     "Biomathematics",
+     "Insurance Mathematics",
+     "Operations Research"
+    ],
+    "msc": [],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0122.17901",
+    "id": 3197711,
+    "year": "1963",
+    "title": "Unknotting combinatorial balls",
+    "authors": [
+     "Zeeman, E. C."
+    ],
+    "source": "Ann. Math. (2) 78, 501-526 (1963).",
+    "keywords": [
+     "topology"
+    ],
+    "msc": [],
+    "links": [
+     "10.2307/1970538"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0335.05123",
+    "id": 3523602,
+    "year": "1976",
+    "title": "Edge sets contained in circuits",
+    "authors": [
+     "Reid, K. B.",
+     "Thomassen, C."
+    ],
+    "source": "Isr. J. Math. 24, 305-319 (1976).",
+    "keywords": [],
+    "msc": [
+     "05C35"
+    ],
+    "links": [
+     "10.1007/BF02834761"
+    ],
+    "review": "[not stored]",
+    "n_refs": 10,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1118.03042",
+    "id": 5145503,
+    "year": "2007",
+    "title": "Turbulence, amalgamation, and generic automorphisms of homogeneous structures",
+    "authors": [
+     "Kechris, Alexander S.",
+     "Rosendal, Christian"
+    ],
+    "source": "Proc. Lond. Math. Soc. (3) 94, No. 2, 302-350 (2007).",
+    "keywords": [
+     "Fraïssé class",
+     "automorphism group",
+     "dense conjugacy class",
+     "generic automorphism",
+     "ample generic element"
+    ],
+    "msc": [
+     "03E15",
+     "37B05"
+    ],
+    "links": [
+     "10.1112/plms/pdl007",
+     "math/0409567",
+     "resolver.caltech.edu/CaltechAUTHORS:20130522-084128445"
+    ],
+    "review": "[not stored]",
+    "n_refs": 48,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1018.60040",
+    "id": 1879950,
+    "year": "2002",
+    "title": "Spectral densities describing off-white noises",
+    "authors": [
+     "Tsirelson, Boris"
+    ],
+    "source": "Ann. Inst. Henri Poincaré, Probab. Stat. 38, No. 6, 1059-1069 (2002).",
+    "keywords": [
+     "white noise",
+     "spectral density"
+    ],
+    "msc": [
+     "60G15",
+     "46F99"
+    ],
+    "links": [
+     "10.1016/S0246-0203(02)01133-0",
+     "math/0104027",
+     "AIHPB_2002__38_6_1059_0",
+     "77738",
+     "AIHPB_2002__38_6_1059_0/"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0953.34077",
+    "id": 1514499,
+    "year": "2000",
+    "title": "Integrable systems without the Painlevé property",
+    "authors": [
+     "Ramani, A.",
+     "Grammaticos, B.",
+     "Tremblay, S."
+    ],
+    "source": "J. Phys. A, Math. Gen. 33, No. 15, 3045-3052 (2000).",
+    "keywords": [
+     "Painlevé property",
+     "nonlinear ordinary differential equations"
+    ],
+    "msc": [
+     "34M55",
+     "39A12",
+     "34A34",
+     "37J35"
+    ],
+    "links": [
+     "10.1088/0305-4470/33/15/311",
+     "0709.3108"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0854.16006",
+    "id": 902863,
+    "year": "1996",
+    "title": "The exchange property of quasi-continuous modules with the finite exchange property",
+    "authors": [
+     "Oshiro, Kiyoichi",
+     "Rizvi, S. Tariq"
+    ],
+    "source": "Osaka J. Math. 33, No. 1, 217-234 (1996).",
+    "keywords": [
+     "finite exchange property",
+     "quasi-injective modules",
+     "continuous modules",
+     "quasi-continuous modules",
+     "nonsingular modules"
+    ],
+    "msc": [
+     "16D70",
+     "16D50"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1177.22007",
+    "id": 5614814,
+    "year": "2009",
+    "title": "Group actions and Helly's theorem",
+    "authors": [
+     "Farb, Benson"
+    ],
+    "source": "Adv. Math. 222, No. 5, 1574-1588 (2009).",
+    "keywords": [
+     "Property FA",
+     "Helly's theorem",
+     "Arithmetic groups",
+     "CAT(0) spaces"
+    ],
+    "msc": [
+     "22E40",
+     "20F65"
+    ],
+    "links": [
+     "10.1016/j.aim.2009.06.004",
+     "0806.1692"
+    ],
+    "review": "[not stored]",
+    "n_refs": 25,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": null,
+    "id": 8098618,
+    "year": "2025",
+    "title": "Local form subordination without a power decay and a criterion of Riesz basesness",
+    "authors": [
+     "Mityagin, Boris",
+     "Siegl, Petr"
+    ],
+    "source": "Bol. Soc. Mat. Mex., III. Ser. 31, No. 3, Paper No. 111, 36 p. (2025)",
+    "keywords": [
+     "non-self-adjoint operators",
+     "Riesz basis"
+    ],
+    "msc": [
+     "47A55",
+     "47A70"
+    ],
+    "links": [
+     "10.1007/s40590-025-00751-7",
+     "2411.10553"
+    ],
+    "review": "[not stored]",
+    "n_refs": 27,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0584.90063",
+    "id": 3936931,
+    "year": "1985",
+    "title": "The cutting stock problem and integer rounding",
+    "authors": [
+     "Marcotte, Odile"
+    ],
+    "source": "Math. Program. 33, 82-92 (1985).",
+    "keywords": [
+     "cutting stock",
+     "knapsack problem",
+     "integer round-up property",
+     "integral decomposition property"
+    ],
+    "msc": [
+     "90C10"
+    ],
+    "links": [
+     "10.1007/BF01582013"
+    ],
+    "review": "[not stored]",
+    "n_refs": 4,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0840.03043",
+    "id": 852913,
+    "year": "1995",
+    "title": "Connectedness of the theory of non-surjective injections",
+    "authors": [
+     "Świerczkowski, S."
+    ],
+    "source": "Fundam. Math. 148, No. 3, 283-308 (1995).",
+    "keywords": [
+     "relative interpretability of theories",
+     "first-order theory",
+     "non-surjective injection",
+     "connectedness"
+    ],
+    "msc": [
+     "03F25",
+     "03C07"
+    ],
+    "links": [
+     "10.4064/fm-148-3-283-308",
+     "212103"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1077.41007",
+    "id": 2211420,
+    "year": "2005",
+    "title": "Interlacing property for B-splines",
+    "authors": [
+     "Foucart, Simon"
+    ],
+    "source": "J. Approximation Theory 135, No. 1, 1-21 (2005).",
+    "keywords": [
+     "Markov interlacing property",
+     "polynomials",
+     "divided differences",
+     "extended complete Chebyshev spaces"
+    ],
+    "msc": [
+     "41A15",
+     "65D07"
+    ],
+    "links": [
+     "10.1016/j.jat.2005.03.001"
+    ],
+    "review": "[not stored]",
+    "n_refs": 13,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0403.54020",
+    "id": 3626227,
+    "year": "1979",
+    "title": "A fixed point theorem for hyperspace suspensions",
+    "authors": [
+     "Nadler, Sam B. jun."
+    ],
+    "source": "Houston J. Math. 5, 125-132 (1979).",
+    "keywords": [
+     "hyperspace suspensions",
+     "chainable continuum",
+     "fixed point property"
+    ],
+    "msc": [
+     "54F15",
+     "54B20",
+     "54B15",
+     "54H25"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0223.05101",
+    "id": 3353305,
+    "year": "1971",
+    "title": "Graphs with forbidden subgraphs",
+    "authors": [
+     "Chartrand, Gary",
+     "Geller, Dennis",
+     "Hedetniemi, Stephen"
+    ],
+    "source": "J. Comb. Theory, Ser. B 10, 12-41 (1971).",
+    "keywords": [],
+    "msc": [
+     "05C10",
+     "05C15"
+    ],
+    "links": [
+     "10.1016/0095-8956(71)90065-7"
+    ],
+    "review": "[not stored]",
+    "n_refs": 33,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1072.37004",
+    "id": 2195993,
+    "year": "2004",
+    "title": "Mean distality and tightness",
+    "authors": [
+     "Ornstein, D.",
+     "Weiss, B."
+    ],
+    "source": "Dynamical systems and related problems of geometry. Collected papers dedicated to the memory of Academician Andrei Andreevich Bolibrukh. Transl. from the Russian. Moscow: Maik Nauka/Interperiodika. Proceedings of the Steklov Institute of Mathematics 244, 295-302 (2004) and Tr. Mat. Inst. Steklova 244, 312-319 (2004).",
+    "keywords": [
+     "mean distal points",
+     "density",
+     "entropy",
+     "finite invariant measure",
+     "mean proximal points"
+    ],
+    "msc": [
+     "37A05",
+     "37A35",
+     "37B05"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1344.47037",
+    "id": 6580518,
+    "year": "2016",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "47H09",
+     "47H10"
+    ],
+    "links": [
+     "10.1080/01630563.2015.1079533",
+     "1611.02484"
+    ],
+    "review": "[not stored]",
+    "n_refs": 14,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0961.90074",
+    "id": 1416536,
+    "year": "1998",
+    "title": "Convexity of quadratic transformations and its use in control and optimization",
+    "authors": [
+     "Polyak, B. T."
+    ],
+    "source": "J. Optimization Theory Appl. 99, No. 3, 553-583 (1998).",
+    "keywords": [
+     "quadratic forms",
+     "convexity",
+     "numerical range",
+     "\\(S\\)-procedure",
+     "nonconvex quadratic optimization",
+     "ellipsoidal bounding"
+    ],
+    "msc": [
+     "90C20",
+     "90C26",
+     "93-02",
+     "90-02"
+    ],
+    "links": [
+     "10.1023/A:1021798932766"
+    ],
+    "review": "[not stored]",
+    "n_refs": 30,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0452.90066",
+    "id": 3708117,
+    "year": "1981",
+    "title": "Invex functions and constrained local minima",
+    "authors": [
+     "Craven, B. D."
+    ],
+    "source": "Bull. Aust. Math. Soc. 24, 357-366 (1981).",
+    "keywords": [
+     "invex functions",
+     "constrained local minima",
+     "weakening of convexity",
+     "nonconvex constrained minimization",
+     "Kuhn-Tucker necessary conditions",
+     "convex cone",
+     "second order sufficient condition"
+    ],
+    "msc": [
+     "90C30",
+     "26A51"
+    ],
+    "links": [
+     "10.1017/S0004972700004895"
+    ],
+    "review": "[not stored]",
+    "n_refs": 5,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0581.58026",
+    "id": 3929993,
+    "year": "1986",
+    "title": "The Morse-Smale property for a semilinear parabolic equation",
+    "authors": [
+     "Angenent, S. B."
+    ],
+    "source": "J. Differ. Equations 62, 427-442 (1986).",
+    "keywords": [
+     "infinite dimensional dynamical systems",
+     "parabolic PDE's"
+    ],
+    "msc": [
+     "37D15"
+    ],
+    "links": [
+     "10.1016/0022-0396(86)90093-8"
+    ],
+    "review": "[not stored]",
+    "n_refs": 10,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0466.90100",
+    "id": 3731799,
+    "year": "1978",
+    "title": "A game theoretic property of Boolean algebras",
+    "authors": [
+     "Jech, Thomas"
+    ],
+    "source": "Logic colloquium '77, Proc., Wroclaw 1977, Stud. Logic Found. Math. Vol. 96, 135-144 (1978).",
+    "keywords": [
+     "Boolean algebras",
+     "determination of winning strategies",
+     "aleph- representable Boolean algebras",
+     "aleph-infinity-distributivity"
+    ],
+    "msc": [
+     "91A24",
+     "91A05",
+     "03G05",
+     "06E99"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0215.05801",
+    "id": 3341150,
+    "year": "1971",
+    "title": "A characterization of clique graphs",
+    "authors": [
+     "Roberts, Fred S.",
+     "Spencer, Joel H."
+    ],
+    "source": "J. Comb. Theory, Ser. B 10, 102-108 (1971).",
+    "keywords": [],
+    "msc": [
+     "05C99"
+    ],
+    "links": [
+     "10.1016/0095-8956(71)90070-0"
+    ],
+    "review": "[not stored]",
+    "n_refs": 4,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1395.90231",
+    "id": 6857149,
+    "year": "2018",
+    "title": "A short proof of the sticky face lemma",
+    "authors": [
+     "Robinson, Stephen M."
+    ],
+    "source": "Math. Program. 168, No. 1-2 (B), 5-9 (2018).",
+    "keywords": [
+     "normal cone",
+     "polyhedral convex set",
+     "optimization",
+     "variational analysis"
+    ],
+    "msc": [
+     "90C33",
+     "52B99"
+    ],
+    "links": [
+     "10.1007/s10107-016-1037-z"
+    ],
+    "review": "[not stored]",
+    "n_refs": 5,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0743.05065",
+    "id": 5225,
+    "year": "1990",
+    "title": "Independence properties of directed Markov fields",
+    "authors": [
+     "Lauritzen, S. L.",
+     "Dawid, A. P.",
+     "Larsen, B. N.",
+     "Leimer, H.-G."
+    ],
+    "source": "Networks 20, No. 5, 491-505 (1990).",
+    "keywords": [
+     "directed, local Markov property",
+     "directed, global Markov property"
+    ],
+    "msc": [
+     "05C99"
+    ],
+    "links": [
+     "10.1002/net.3230200503"
+    ],
+    "review": "[not stored]",
+    "n_refs": 17,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0182.03403",
+    "id": 3289485,
+    "year": "1969",
+    "title": "On the failure of the Howson property for a group with a single defining relation",
+    "authors": [
+     "Karrass, Abraham",
+     "Solitar, Donald"
+    ],
+    "source": "Math. Z. 108, 235-236 (1969).",
+    "keywords": [
+     "group theory"
+    ],
+    "msc": [],
+    "links": [
+     "10.1007/BF01112024",
+     "171107",
+     "MZ_1968__108_171107/"
+    ],
+    "review": "[not stored]",
+    "n_refs": 4,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0361.42013",
+    "id": 3561856,
+    "year": "1974",
+    "title": "Über die Summe periodischer Funktionen und einige Reihen mit kleinen Lücken",
+    "authors": [
+     "Cirel'son, B. S."
+    ],
+    "source": "Zap. Nauchn. Semin. Leningr. Otd. Mat. Inst. Steklova 39, 198-199 (1974).",
+    "keywords": [],
+    "msc": [
+     "42A55"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1476.54036",
+    "id": 7354653,
+    "year": "2022",
+    "title": "\\(\\frac{1}{2}\\)-homogeneous hyperspaces",
+    "authors": [
+     "Macías, Sergio",
+     "Nadler, Sam B. jun."
+    ],
+    "source": "Topol. Proc. 59, 177-193 (2022).",
+    "keywords": [
+     "\\(\\frac{1}{2}\\)-homogeneity",
+     "aposyndesis",
+     "continuum",
+     "decomposable continuum",
+     "first category",
+     "indecomposable continuum",
+     "homogeneity",
+     "hyperspace",
+     "hyperspace suspension",
+     "property of Kelley",
+     "property of Kelley weakly"
+    ],
+    "msc": [
+     "54F16",
+     "54C60"
+    ],
+    "links": [
+     "topology.nipissingu.ca/tp/restricted/v59/tp59012.pdf"
+    ],
+    "review": "[not stored]",
+    "n_refs": 28,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1164.46310",
+    "id": 5505064,
+    "year": "2006",
+    "title": "A note on Riesz spaces with property-\\(b\\).",
+    "authors": [
+     "Alpay, Ş.",
+     "Altin, B.",
+     "Tonyali, C."
+    ],
+    "source": "Czech. Math. J. 56, No. 2, 765-772 (2006).",
+    "keywords": [
+     "Riesz spaces",
+     "Banach lattices",
+     "\\(b\\)-property"
+    ],
+    "msc": [
+     "46B42",
+     "46B28"
+    ],
+    "links": [
+     "10.1007/s10587-006-0054-0",
+     "31065",
+     "hdl.handle.net/10338.dmlcz/128103",
+     "CMJ_2006_56_2_a37/"
+    ],
+    "review": "[not stored]",
+    "n_refs": 6,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0399.15008",
+    "id": 3620059,
+    "year": "1978",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "15A21"
+    ],
+    "links": [
+     "10.1080/03081087808817249"
+    ],
+    "review": "[not stored]",
+    "n_refs": 13,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0957.46029",
+    "id": 1522106,
+    "year": "2000",
+    "title": "Truncations of functions",
+    "authors": [
+     "Triebel, Hans"
+    ],
+    "source": "Forum Math. 12, No. 6, 731-756 (2000).",
+    "keywords": [
+     "Besov space",
+     "Triebel-Lizorkin space",
+     "truncation property",
+     "truncation couple"
+    ],
+    "msc": [
+     "46E35"
+    ],
+    "links": [
+     "10.1515/form.2000.026"
+    ],
+    "review": "[not stored]",
+    "n_refs": 13,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0132.17802",
+    "id": 3214292,
+    "year": "1965",
+    "title": "Spaces in which sequences suffice",
+    "authors": [
+     "Franklin, S. P."
+    ],
+    "source": "Fundam. Math. 57, 107-115 (1965).",
+    "keywords": [
+     "topology"
+    ],
+    "msc": [],
+    "links": [
+     "10.4064/fm-57-1-107-115",
+     "213854"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0261.06008",
+    "id": 3411101,
+    "year": "1972",
+    "title": "The class of Arguesian lattices is self-dual",
+    "authors": [
+     "Jonsson, B."
+    ],
+    "source": "Algebra Univers. 2, 396 (1972).",
+    "keywords": [],
+    "msc": [
+     "06C05"
+    ],
+    "links": [
+     "10.1007/BF02945054"
+    ],
+    "review": "[not stored]",
+    "n_refs": 1,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1404.62035",
+    "id": 6979603,
+    "year": "2018",
+    "title": "Wavelet estimation for derivative of a density in the presence of additive noise",
+    "authors": [
+     "Prakasa Rao, B. L. S."
+    ],
+    "source": "Braz. J. Probab. Stat. 32, No. 4, 834-850 (2018).",
+    "keywords": [
+     "additive noise",
+     "derivative of a probability density function",
+     "estimation",
+     "mean integrated squared error",
+     "nonparametric inference",
+     "wavelets"
+    ],
+    "msc": [
+     "62G07",
+     "42C40",
+     "62G20"
+    ],
+    "links": [
+     "10.1214/17-BJPS369",
+     "bjps/1534492904"
+    ],
+    "review": "[not stored]",
+    "n_refs": 37,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0136.18904",
+    "id": 3220990,
+    "year": "1966",
+    "title": "Families of parallels associated with sets",
+    "authors": [
+     "Robkin, E. E.",
+     "Valentine, F. A."
+    ],
+    "source": "Pac. J. Math. 16, 147-157 (1966).",
+    "keywords": [
+     "metric geometry, convex geometry, integral geometry"
+    ],
+    "msc": [],
+    "links": [
+     "10.2140/pjm.1966.16.147"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0758.58036",
+    "id": 37475,
+    "year": "1992",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "58J65",
+     "60G48",
+     "26B25"
+    ],
+    "links": [
+     "10.1080/17442509208833751"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0305.49016",
+    "id": 3477922,
+    "year": "1976",
+    "title": "Nemitsky's operators and lower closure theorems",
+    "authors": [
+     "Cesari, L.",
+     "Suryanarayana, M. B."
+    ],
+    "source": "J. Optimization Theory Appl. 19, 165-183 (1976).",
+    "keywords": [],
+    "msc": [
+     "49J45",
+     "93B05",
+     "47-00"
+    ],
+    "links": [
+     "10.1007/BF00934059",
+     "hdl.handle.net/2027.42/45208>"
+    ],
+    "review": "[not stored]",
+    "n_refs": 17,
+    "references": "[not stored]"
+   }
+  ]
+ },
+ "kw_propB_proj": {
+  "query": "ti:property B & ti:projective",
+  "results": [
+   {
+    "zbl": "0597.05017",
+    "id": 3961629,
+    "year": "1985",
+    "title": "Property B(s) and projective planes",
+    "authors": [
+     "Abbott, H. L.",
+     "Liu, A."
+    ],
+    "source": "Ars Comb. 20, 217-220 (1985).",
+    "keywords": [
+     "family of sets",
+     "projective plane"
+    ],
+    "msc": [
+     "05B25",
+     "51D10",
+     "11M35"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   }
+  ]
+ },
+ "kw_illes_all": {
+  "query": "au:Illes, Tibor",
+  "results": [
+   {
+    "zbl": "arXiv:2507.22185",
+    "id": 902795530,
+    "year": "2025",
+    "title": "Interior-Point Algorithms for Monotone Linear Complementarity Problem Based on Different Predictor Directions",
+    "authors": [
+     "Marianna E. -Nagy",
+     "Tibor Illés",
+     "Yurii Nesterov",
+     "Petra Renáta Rigó"
+    ],
+    "source": "Preprint, arXiv:2507.22185 [math.OC] (2025)",
+    "keywords": [],
+    "msc": [
+     "90C51",
+     "90C33"
+    ],
+    "links": [
+     "2507.22185"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1005.90044",
+    "id": 1746199,
+    "year": "2002",
+    "title": "Pivot versus interior point methods: Pros and cons",
+    "authors": [
+     "Illés, Tibor",
+     "Terlaky, Tamás"
+    ],
+    "source": "Eur. J. Oper. Res. 140, No. 2, 170-190 (2002).",
+    "keywords": [
+     "linear programming",
+     "pivot methods",
+     "simplex algorithms",
+     "interior point methods",
+     "complexity",
+     "sensitivity analysis"
+    ],
+    "msc": [
+     "90C05",
+     "90C51",
+     "90C49"
+    ],
+    "links": [
+     "10.1016/S0377-2217(02)00061-9"
+    ],
+    "review": "[not stored]",
+    "n_refs": 54,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1528.90002",
+    "id": 7711252,
+    "year": "2022",
+    "title": "EUR\\(O\\)pt, the continuous optimization working group of EURO: from idea to maturity",
+    "authors": [
+     "Illés, Tibor",
+     "Terlaky, Tamás"
+    ],
+    "source": "EURO J. Comput. Optim. 10, Article ID 100033, 14 p. (2022).",
+    "keywords": [
+     "EUR\\(O\\)pt",
+     "EURO",
+     "continuous optimization"
+    ],
+    "msc": [
+     "90-03",
+     "01A61"
+    ],
+    "links": [
+     "10.1016/j.ejco.2022.100033"
+    ],
+    "review": "[not stored]",
+    "n_refs": 13,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0980.90054",
+    "id": 1604143,
+    "year": "1999",
+    "title": "Maximum 4-block-free matrices and knapsack-type relaxations",
+    "authors": [
+     "Illés, Tibor",
+     "Krarup, Jakob"
+    ],
+    "source": "PU.M.A., Pure Math. Appl. 10, No. 2, 115-131 (1999).",
+    "keywords": [
+     "knapsack-type relaxations"
+    ],
+    "msc": [
+     "90C10"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1010.90082",
+    "id": 1578954,
+    "year": "2000",
+    "title": "A strongly polynomial rounding procedure yielding a maximally complementary solution for \\(P_*(\\kappa)\\) linear complementarity problems",
+    "authors": [
+     "Illés, Tibor",
+     "Peng, Jiming",
+     "Roos, Cornelis",
+     "Terlaky, Tamás"
+    ],
+    "source": "SIAM J. Optim. 11, No. 2, 320-340 (2000).",
+    "keywords": [
+     "linear complementarity problems",
+     "\\(P_*(\\kappa)\\) matrices",
+     "error bounds on the size of the variables",
+     "optimal partition",
+     "maximally complementary solution",
+     "rounding procedure"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [
+     "10.1137/S1052623498336590"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1200.90163",
+    "id": 5774203,
+    "year": "2010",
+    "title": "A polynomial path-following interior point algorithm for general linear complementarity problems",
+    "authors": [
+     "Illés, Tibor",
+     "Nagy, Marianna",
+     "Terlaky, Tamás"
+    ],
+    "source": "J. Glob. Optim. 47, No. 3, 329-342 (2010).",
+    "keywords": [
+     "sufficient matrix",
+     "\\({\\mathcal{P}_*}\\)-matrix",
+     "long-step method"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [
+     "10.1007/s10898-008-9348-0"
+    ],
+    "review": "[not stored]",
+    "n_refs": 21,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": null,
+    "id": 8257251,
+    "year": "2026",
+    "title": "Parabolic target-space interior-point algorithm for monotone weighted linear complementarity problem",
+    "authors": [
+     "E.-Nagy, Marianna",
+     "Illés, Tibor",
+     "Nesterov, Yurii",
+     "Rigó, Petra Renáta"
+    ],
+    "source": "Math. Program. 219, No. 1-2 (A), 553-582 (2026)",
+    "keywords": [
+     "interior-point algorithm",
+     "parabolic target-space",
+     "monotone weighted linear complementarity problems",
+     "bisymmetric matrices",
+     "polynomial complexity"
+    ],
+    "msc": [
+     "90C51",
+     "90C33"
+    ],
+    "links": [
+     "10.1007/s10107-025-02260-x"
+    ],
+    "review": "[not stored]",
+    "n_refs": 37,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1589.90068",
+    "id": 8171151,
+    "year": "2026",
+    "title": "New interior-point algorithm for linear optimization based on a universal tangent direction",
+    "authors": [
+     "Eisenberg-Nagy, Marianna",
+     "Illés, Tibor",
+     "Nesterov, Yurii",
+     "Rigó, Petra Renáta"
+    ],
+    "source": "SIAM J. Optim. 36, No. 1, 185-203 (2026).",
+    "keywords": [
+     "linear optimization",
+     "interior-point algorithms",
+     "parabolic target space",
+     "universal tangent direction"
+    ],
+    "msc": [
+     "90C05",
+     "90C51",
+     "65K05"
+    ],
+    "links": [
+     "10.1137/24M1705780"
+    ],
+    "review": "[not stored]",
+    "n_refs": 27,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0914.90251",
+    "id": 1086734,
+    "year": "1997",
+    "title": "Polynomial affine-scaling algorithms for \\(P_*(\\kappa)\\) linear complementary problems",
+    "authors": [
+     "Illés, Tibor",
+     "Roos, Cornelis",
+     "Terlaky, Tamás"
+    ],
+    "source": "Gritzmann, Peter (ed.) et al., Recent advances in optimization. Proceedings of the 8th French-German conference on Optimization. Trier, Germany, July 21--26, 1996. Berlin: Springer. Lect. Notes Econ. Math. Syst. 452, 119-137 (1997).",
+    "keywords": [
+     "primal-dual affine-scaling algorithms",
+     "linear complementarity",
+     "\\(P_*\\)-matrices"
+    ],
+    "msc": [
+     "90C33",
+     "90C60"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0946.90086",
+    "id": 1300014,
+    "year": "1999",
+    "title": "Theorems of the alternative and optimality conditions for convexlike and general convexlike programming",
+    "authors": [
+     "Illés, T.",
+     "Kassay, G."
+    ],
+    "source": "J. Optimization Theory Appl. 101, No. 2, 243-257 (1999).",
+    "keywords": [
+     "convexlike functions",
+     "alternative theorems of Farkas type",
+     "duality theory",
+     "constrained optimization problems"
+    ],
+    "msc": [
+     "90C30",
+     "90C25",
+     "90C40"
+    ],
+    "links": [
+     "10.1023/A:1021781308794"
+    ],
+    "review": "[not stored]",
+    "n_refs": 21,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0821.90091",
+    "id": 750721,
+    "year": "1994",
+    "title": "Farkas type theorems for generalized convexities",
+    "authors": [
+     "Illés, T.",
+     "Kassay, G."
+    ],
+    "source": "PU.M.A., Pure Math. Appl. 5, No. 2, 225-239 (1994).",
+    "keywords": [
+     "necessary optimality conditions",
+     "generalized convexities"
+    ],
+    "msc": [
+     "90C25"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0741.51013",
+    "id": 24836,
+    "year": "1991",
+    "title": "Blocking sets and maximal strong representative systems in finite projective planes",
+    "authors": [
+     "Illés, Tibor",
+     "Szönyi, Tamás",
+     "Wettl, Ferenc"
+    ],
+    "source": "Mitt. Math. Semin. Gießen 201, 97-107 (1991).",
+    "keywords": [
+     "strong representative systems",
+     "blocking sets",
+     "projective plane",
+     "Hermitian curve"
+    ],
+    "msc": [
+     "51E21",
+     "51E20",
+     "51E15"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1451.90161",
+    "id": 7258108,
+    "year": "2020",
+    "title": "Feasible corrector-predictor interior-point algorithm for \\(P_* (\\kappa)\\)-linear complementarity problems based on a new search direction",
+    "authors": [
+     "Darvay, Zsolt",
+     "Illés, Tibor",
+     "Povh, Janez",
+     "Rigó, Petra Renáta"
+    ],
+    "source": "SIAM J. Optim. 30, No. 3, 2628-2658 (2020).",
+    "keywords": [
+     "corrector-predictor interior-point algorithm",
+     "\\(P_*(\\kappa)\\)-linear complementarity problem",
+     "new search direction",
+     "polynomial iteration complexity",
+     "copositivity test"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [
+     "10.1137/19M1248972",
+     "repozitorij.uni-lj.si/IzpisGradiva.php?id=121361"
+    ],
+    "review": "[not stored]",
+    "n_refs": 73,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0813.90087",
+    "id": 710951,
+    "year": "1994",
+    "title": "Pseudoconvex optimization for a special problem of paint industry",
+    "authors": [
+     "Illés, Tibor",
+     "Mayer, János",
+     "Terlaky, Tamás"
+    ],
+    "source": "Eur. J. Oper. Res. 79, No. 3, 537-548 (1994).",
+    "keywords": [
+     "Kubelka-Munk theory",
+     "nonconvex objective function",
+     "pseudoconvexity"
+    ],
+    "msc": [
+     "90C26",
+     "90C90"
+    ],
+    "links": [
+     "10.1016/0377-2217(94)90064-7"
+    ],
+    "review": "[not stored]",
+    "n_refs": 21,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1277.90133",
+    "id": 6237529,
+    "year": "2010",
+    "title": "Polynomial interior point algorithms for general linear complementarity problems",
+    "authors": [
+     "Illés, Tibor",
+     "Nagy, Marianna",
+     "Terlaky, Tamás"
+    ],
+    "source": "Algorithmic Oper. Res. 5, No. 1, 1-12 (2010).",
+    "keywords": [
+     "linear complementarity problem",
+     "sufficient matrix",
+     "\\(\\mathcal {P}_\\ast\\)-matrix",
+     "interior point method",
+     "affine scaling method",
+     "predictor-corrector algorithm"
+    ],
+    "msc": [
+     "90C33",
+     "90C51",
+     "90C05"
+    ],
+    "links": [
+     "journals.hil.unb.ca/index.php/AOR/article/view/11067"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0967.90082",
+    "id": 1599230,
+    "year": "2001",
+    "title": "Upper bounds on the covering number of Galois-planes with small order",
+    "authors": [
+     "Illés, T.",
+     "Pisinger, D."
+    ],
+    "source": "J. Heuristics 7, No. 1, 59-76 (2001).",
+    "keywords": [
+     "Galois-plane",
+     "blocking sets",
+     "0-1 programming",
+     "simulated annealing",
+     "covering number of finite projective planes",
+     "integer linear programming"
+    ],
+    "msc": [
+     "90C09",
+     "51E21",
+     "51E15",
+     "05B25",
+     "90C59"
+    ],
+    "links": [
+     "10.1023/A:1026517829321"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1490.90286",
+    "id": 7478879,
+    "year": "2022",
+    "title": "Predictor-corrector interior-point algorithm for \\(P_*(\\kappa)\\)-linear complementarity problems based on a new type of algebraic equivalent transformation technique",
+    "authors": [
+     "Darvay, Zsolt",
+     "Illés, Tibor",
+     "Rigó, Petra Renáta"
+    ],
+    "source": "Eur. J. Oper. Res. 298, No. 1, 25-35 (2022).",
+    "keywords": [
+     "interior-point methods",
+     "\\(P_*(\\kappa)\\)-linear complementarity problem",
+     "predictor-corrector algorithm",
+     "polynomial iteration complexity"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [
+     "10.1016/j.ejor.2021.08.039"
+    ],
+    "review": "[not stored]",
+    "n_refs": 69,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1466.90108",
+    "id": 7343955,
+    "year": "2021",
+    "title": "Interior-point algorithm for sufficient LCPs based on the technique of algebraically equivalent transformation",
+    "authors": [
+     "Darvay, Zsolt",
+     "Illés, Tibor",
+     "Majoros, Csilla"
+    ],
+    "source": "Optim. Lett. 15, No. 2, 357-376 (2021).",
+    "keywords": [
+     "interior-point algorithm",
+     "sufficient linear complementarity problem",
+     "algebraic equivalent transformation",
+     "polynomial complexity"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [
+     "10.1007/s11590-020-01612-0"
+    ],
+    "review": "[not stored]",
+    "n_refs": 47,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1554.90414",
+    "id": 7904919,
+    "year": "2024",
+    "title": "Unified approach of interior-point algorithms for \\(P_* (\\kappa)\\)-LCPs using a new class of algebraically equivalent transformations",
+    "authors": [
+     "Illés, Tibor",
+     "Rigó, Petra Renáta",
+     "Török, Roland"
+    ],
+    "source": "J. Optim. Theory Appl. 202, No. 1, 27-49 (2024).",
+    "keywords": [
+     "interior-point algorithm",
+     "\\(P_* (\\kappa)\\)-linear complementarity problems",
+     "algebraic equivalent transformation technique",
+     "new class of AET functions"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [
+     "10.1007/s10957-023-02232-1"
+    ],
+    "review": "[not stored]",
+    "n_refs": 38,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1095.90109",
+    "id": 5040955,
+    "year": "2006",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "90C33"
+    ],
+    "links": [
+     "10.1080/10556780500095009"
+    ],
+    "review": "[not stored]",
+    "n_refs": 14,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1163.90032",
+    "id": 5550732,
+    "year": "2009",
+    "title": "EP theorem for dual linear complementarity problems",
+    "authors": [
+     "Illés, T.",
+     "Nagy, M.",
+     "Terlaky, T."
+    ],
+    "source": "J. Optim. Theory Appl. 140, No. 2, 233-238 (2009).",
+    "keywords": [
+     "linear complementarity problem",
+     "dual LCP",
+     "row sufficient matrix",
+     "\\(\\mathcal P_{*}\\)-matrix",
+     "EP theorem"
+    ],
+    "msc": [
+     "90C33"
+    ],
+    "links": [
+     "10.1007/s10957-008-9440-0"
+    ],
+    "review": "[not stored]",
+    "n_refs": 10,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1123.90347",
+    "id": 5148798,
+    "year": "2007",
+    "title": "A Mizuno-Todd-Ye type predictor-corrector algorithm for sufficient linear complementarity problems",
+    "authors": [
+     "Illés, Tibor",
+     "Nagy, Marianna"
+    ],
+    "source": "Eur. J. Oper. Res. 181, No. 3, 1097-1111 (2007).",
+    "keywords": [
+     "linear complementarity problem",
+     "sufficient matrix",
+     "\\(\\mathcal P_{\\ast}(\\kappa)\\)-matrix",
+     "interior point method",
+     "Mizuno-Todd-Ye predictor-corrector algorithm"
+    ],
+    "msc": [
+     "90C33",
+     "90C05",
+     "90C51"
+    ],
+    "links": [
+     "10.1016/j.ejor.2005.08.031"
+    ],
+    "review": "[not stored]",
+    "n_refs": 18,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1253.90164",
+    "id": 6119466,
+    "year": "2012",
+    "title": "The \\(s\\)-monotone index selection rules for pivot algorithms of linear programming",
+    "authors": [
+     "Csizmadia, Zsolt",
+     "Illés, Tibor",
+     "Nagy, Adrienn"
+    ],
+    "source": "Eur. J. Oper. Res. 221, No. 3, 491-500 (2012).",
+    "keywords": [
+     "linear programming problem",
+     "pivot algorithms",
+     "anti-cycling pivot rules",
+     "\\(s\\)-monotone index selection rules",
+     "\\texttt{MATLAB}"
+    ],
+    "msc": [
+     "90C05",
+     "90C49"
+    ],
+    "links": [
+     "10.1016/j.ejor.2012.02.008",
+     "strathprints.strath.ac.uk/28229/1/ORR10_02.pdf"
+    ],
+    "review": "[not stored]",
+    "n_refs": 19,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0953.90055",
+    "id": 1370722,
+    "year": "1999",
+    "title": "The finite criss-cross method for hyperbolic programming",
+    "authors": [
+     "Illés, Tibor",
+     "Szirmai, Ákos",
+     "Terlaky, Tamás"
+    ],
+    "source": "Eur. J. Oper. Res. 114, No. 1, 198-214 (1999).",
+    "keywords": [
+     "pivoting",
+     "finite criss-cross method",
+     "hyperbolic (fractional linear) programming"
+    ],
+    "msc": [
+     "90C32",
+     "90C49"
+    ],
+    "links": [
+     "10.1016/S0377-2217(98)00049-6"
+    ],
+    "review": "[not stored]",
+    "n_refs": 31,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1151.90561",
+    "id": 5244901,
+    "year": "2007",
+    "title": "An EP theorem for DLCP and interior point methods",
+    "authors": [
+     "Illés, Tibor",
+     "Nagy, Marianna",
+     "Terlaky, Tamás"
+    ],
+    "source": "Zadnik Stirn, Lidija (ed.) et al., SOR '07. Proceedings. The 9th international symposium on operational research in Slovenia, Nova Gorica, Slovenia, September 26--28, 2007. Ljubljana: Slovenian Society Informatika (SDI), Section for Operational Research (SOR) (ISBN 978-9-616165-25-9/pbk). 123-127 (2007).",
+    "keywords": [],
+    "msc": [
+     "90C33"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1554.90412",
+    "id": 7904926,
+    "year": "2024",
+    "title": "Sufficient matrices: properties, generating and testing",
+    "authors": [
+     "E.-Nagy, Marianna",
+     "Illés, Tibor",
+     "Povh, Janez",
+     "Varga, Anita",
+     "Žerovnik, Janez"
+    ],
+    "source": "J. Optim. Theory Appl. 202, No. 1, 204-236 (2024).",
+    "keywords": [
+     "sufficient matrices",
+     "\\(\\mathcal{P}_* (\\kappa)\\)-matrices",
+     "linear complementarity problems",
+     "principal pivot operations"
+    ],
+    "msc": [
+     "90C33"
+    ],
+    "links": [
+     "10.1007/s10957-023-02280-7"
+    ],
+    "review": "[not stored]",
+    "n_refs": 60,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1554.90455",
+    "id": 7252401,
+    "year": "2020",
+    "title": "A corrector-predictor interior-point method with new search direction for linear optimization",
+    "authors": [
+     "Darvay, Zs.",
+     "Illés, T.",
+     "Kheirfam, B.",
+     "Rigó, P. R."
+    ],
+    "source": "CEJOR, Cent. Eur. J. Oper. Res. 28, No. 3, 1123-1140 (2020).",
+    "keywords": [
+     "linear optimization",
+     "corrector-predictor methods",
+     "new search directions",
+     "polynomial complexity"
+    ],
+    "msc": [
+     "90C51",
+     "90C05"
+    ],
+    "links": [
+     "10.1007/s10100-019-00622-3"
+    ],
+    "review": "[not stored]",
+    "n_refs": 44,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": null,
+    "id": 8261971,
+    "year": "2027",
+    "title": "New computable algorithms for smooth multiobjective optimization problems",
+    "authors": [
+     "Grad, Sorin-Mihai",
+     "Illés, Tibor",
+     "Rigó, Petra Renáta"
+    ],
+    "source": "Eur. J. Oper. Res. 336, No. 1, 53-67 (2027)",
+    "keywords": [
+     "continuous optimization",
+     "multiple objective programming",
+     "joint decreasing direction",
+     "linear programming",
+     "weakly Pareto efficient solutions"
+    ],
+    "msc": [
+     "90C29",
+     "49M05",
+     "58E17",
+     "65K05",
+     "90B50"
+    ],
+    "links": [
+     "10.1016/j.ejor.2026.07.047"
+    ],
+    "review": "[not stored]",
+    "n_refs": 40,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1297.49055",
+    "id": 6315456,
+    "year": "2013",
+    "title": "The \\(s\\)-monotone index selection rule for criss-cross algorithms of linear complementarity problems",
+    "authors": [
+     "Csizmadia, Zsolt",
+     "Illés, Tibor",
+     "Nagy, Adrienn"
+    ],
+    "source": "Acta Univ. Sapientiae, Inform. 5, No. 1, 103-139 (2013).",
+    "keywords": [
+     "linear complementarity problem",
+     "sufficient matrix",
+     "criss-cross algorithm",
+     "bi-matrix games",
+     "Arrow-Debreu market equilibrium problems"
+    ],
+    "msc": [
+     "49M37",
+     "90C33",
+     "90C20",
+     "91B50"
+    ],
+    "links": [
+     "10.2478/ausi-2014-0007",
+     "www.acta.sapientia.ro/acta-info/C5-1/info51-7.pdf"
+    ],
+    "review": "[not stored]",
+    "n_refs": 28,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0896.90163",
+    "id": 1139561,
+    "year": "1996",
+    "title": "Perfect duality for \\(K\\)-convexlike programming problems",
+    "authors": [
+     "Illés, T.",
+     "Kassay, G."
+    ],
+    "source": "Stud. Univ. Babeș-Bolyai, Math. 41, No. 1, 69-78 (1996).",
+    "keywords": [
+     "Farkas lemma",
+     "cone-convexlike hypotheses",
+     "Lagrangian duality theorem",
+     "constrained optimization"
+    ],
+    "msc": [
+     "90C30",
+     "49N15"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0880.90094",
+    "id": 1021726,
+    "year": "1997",
+    "title": "Optimization of nuclear reactor reloading patterns",
+    "authors": [
+     "de Klerk, E.",
+     "Roos, C.",
+     "Terlaky, T.",
+     "Illés, T.",
+     "de Jong, A. J.",
+     "Valkó, J.",
+     "Hoogenboom, J. E."
+    ],
+    "source": "Ann. Oper. Res. 69, 65-84 (1997).",
+    "keywords": [
+     "nuclear reactor",
+     "loading pattern of fuel bundles",
+     "reloading",
+     "heuristic solutions"
+    ],
+    "msc": [
+     "90B90",
+     "90C11",
+     "90C90",
+     "90C30"
+    ],
+    "links": [
+     "10.1023/A:1018953616965"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1136.90485",
+    "id": 5138846,
+    "year": "2005",
+    "title": "The Mizuno-Todd-Ye predictor-corrector algorithm for sufficient matrix linear complementarity problem",
+    "authors": [
+     "Illés, Tibor",
+     "Nagy, Marianna"
+    ],
+    "source": "Alkalmazott Mat. Lapok 22, No. 1, 41-61 (2005).",
+    "keywords": [
+     "predictor-corrector interior point algorithm",
+     "matrix linear complementarity problem"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1167.90616",
+    "id": 5227923,
+    "year": "2007",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "90C20"
+    ],
+    "links": [
+     "10.1080/10556780701223541"
+    ],
+    "review": "[not stored]",
+    "n_refs": 16,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1293.90038",
+    "id": 6291232,
+    "year": "2014",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "90C05",
+     "90C49"
+    ],
+    "links": [
+     "10.1080/02331934.2013.811666"
+    ],
+    "review": "[not stored]",
+    "n_refs": 12,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": null,
+    "id": 8287972,
+    "year": "2026",
+    "title": "Predictor-corrector interior-point algorithm for sufficient linear complementarity problems based on AET functions with bounded proportional growth rate",
+    "authors": [
+     "Illés, Tibor",
+     "Rigó, Petra Renáta",
+     "Török, Roland"
+    ],
+    "source": "EURO J. Comput. Optim. 14, Article ID 100133, 17 p. (2026)",
+    "keywords": [
+     "nonlinear programming",
+     "sufficient linear complementarity problems",
+     "predictor-corrector interior-point algorithm",
+     "algebraically equivalent transformations"
+    ],
+    "msc": [
+     "90C33",
+     "90C05",
+     "90C51",
+     "65K05"
+    ],
+    "links": [
+     "10.1016/j.ejco.2026.100133"
+    ],
+    "review": "[not stored]",
+    "n_refs": 46,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1397.90289",
+    "id": 6948086,
+    "year": "2018",
+    "title": "Finiteness of the quadratic primal simplex method when \\(\\mathbf s\\)-monotone index selection rules are applied",
+    "authors": [
+     "Csizmadia, Adrienn",
+     "Csizmadia, Zsolt",
+     "Illés, Tibor"
+    ],
+    "source": "CEJOR, Cent. Eur. J. Oper. Res. 26, No. 3, 535-550 (2018).",
+    "keywords": [
+     "quadratic programming",
+     "quadratic simplex",
+     "simplex method",
+     "complementary simplex",
+     "anti-cycling"
+    ],
+    "msc": [
+     "90C20",
+     "90C25"
+    ],
+    "links": [
+     "10.1007/s10100-018-0523-1"
+    ],
+    "review": "[not stored]",
+    "n_refs": 32,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1574.90183",
+    "id": 7990458,
+    "year": "2024",
+    "title": "New predictor-corrector interior-point algorithm with AET function having inflection points",
+    "authors": [
+     "Illés, Tibor",
+     "Rigó, Petra Renáta",
+     "Török, Roland"
+    ],
+    "source": "Commun. Optim. Theory 2024, Paper No. 11, 21 p. (2024).",
+    "keywords": [
+     "complexity analysis",
+     "interior-point algorithm",
+     "linear complementarity problems",
+     "predictor-corrector"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [
+     "10.23952/cot.2024.11"
+    ],
+    "review": "[not stored]",
+    "n_refs": 42,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1106.90056",
+    "id": 2091289,
+    "year": "2004",
+    "title": "New variants of the criss-cross method for linearly constrained convex quadratic programming",
+    "authors": [
+     "Akkeleş, Arif A.",
+     "Balogh, László",
+     "Illés, Tibor"
+    ],
+    "source": "Eur. J. Oper. Res. 157, No. 1, 74-86 (2004).",
+    "keywords": [
+     "Linearly constrained convex quadratic optimization",
+     "Linear complementarity problems",
+     "Criss-cross type algorithms"
+    ],
+    "msc": [
+     "90C20",
+     "90C25"
+    ],
+    "links": [
+     "10.1016/j.ejor.2003.08.008"
+    ],
+    "review": "[not stored]",
+    "n_refs": 26,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1075.90537",
+    "id": 2010093,
+    "year": "2001",
+    "title": "A new and constructivite proof of two basic results of linear programming",
+    "authors": [
+     "Illés, Tibor",
+     "Mészáros, Katalin"
+    ],
+    "source": "Yugosl. J. Oper. Res. 11, No. 1, 15-30 (2001).",
+    "keywords": [
+     "Farkas lemma",
+     "strong duality theorem",
+     "criss-cross type pivot rules"
+    ],
+    "msc": [
+     "90C05"
+    ],
+    "links": [
+     "YJOR_2001_11_1_a1/"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1545.90185",
+    "id": 7836967,
+    "year": "2023",
+    "title": "Large-step predictor-corrector interior point method for sufficient linear complementarity problems based on the algebraic equivalent transformation",
+    "authors": [
+     "Illés, Tibor",
+     "Rigó, Petra Renáta",
+     "Török, Roland"
+    ],
+    "source": "EURO J. Comput. Optim. 11, Article ID 100072, 29 p. (2023).",
+    "keywords": [
+     "predictor-corrector interior-point algorithm",
+     "\\(P_\\ast(\\kappa)\\)-linear complementarity problems",
+     "wide neighbourhood",
+     "algebraic equivalent transformation technique"
+    ],
+    "msc": [
+     "90C33",
+     "90C51"
+    ],
+    "links": [
+     "10.1016/j.ejco.2023.100072"
+    ],
+    "review": "[not stored]",
+    "n_refs": 64,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1291.90332",
+    "id": 6291231,
+    "year": "2014",
+    "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "authors": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+    "keywords": [
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    ],
+    "msc": [
+     "90C60",
+     "90B10",
+     "90C35",
+     "05C21",
+     "90C05",
+     "05C85",
+     "90C49"
+    ],
+    "links": [
+     "10.1080/02331934.2013.800515"
+    ],
+    "review": "[not stored]",
+    "n_refs": 13,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1238.90004",
+    "id": 5299387,
+    "year": "2008",
+    "title": "Part special issue: 17th EURO mini conference ``Continuous optimization in the industry'', Pécs, Hungary, June 29--July 1, 2005",
+    "authors": [],
+    "source": "Eur. J. Oper. Res. 191, No. 3, 771-991 (2008).",
+    "keywords": [],
+    "msc": [
+     "90-06",
+     "00B25",
+     "90C90"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1351.90050",
+    "id": 6631753,
+    "year": "2016",
+    "title": "Strongly polynomial primal monotonic build-up simplex algorithm for maximal flow problems",
+    "authors": [
+     "Illés, Tibor",
+     "Molnár-Szipai, Richárd"
+    ],
+    "source": "Discrete Appl. Math. 214, 201-210 (2016).",
+    "keywords": [
+     "maximum flow problem",
+     "pivot algorithm",
+     "MBU algorithm"
+    ],
+    "msc": [
+     "90B10",
+     "90C05"
+    ],
+    "links": [
+     "10.1016/j.dam.2016.06.026",
+     "strathprints.strath.ac.uk/view/author/564789.html>"
+    ],
+    "review": "[not stored]",
+    "n_refs": 18,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1413.90318",
+    "id": 7011108,
+    "year": "2018",
+    "title": "Strongly polynomial Pivot algorithms for maximal flow problems",
+    "authors": [
+     "Illés, Tibor",
+     "Molnár-Szipai, Richárd"
+    ],
+    "source": "Alkalmazott Mat. Lapok 35, 145-182 (2018).",
+    "keywords": [
+     "labelling techniques",
+     "maximum flow problem"
+    ],
+    "msc": [
+     "90C60"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1554.91055",
+    "id": 7061311,
+    "year": "2019",
+    "title": "Market exchange models and geometric programming",
+    "authors": [
+     "Eisenberg-Nagy, Marianna",
+     "Illés, Tibor",
+     "Lovics, Gábor"
+    ],
+    "source": "CEJOR, Cent. Eur. J. Oper. Res. 27, No. 2, 415-435 (2019).",
+    "keywords": [
+     "market exchange models",
+     "homogeneous concave utility functions",
+     "geometric programming",
+     "Fisher-type homogeneous market exchange models",
+     "linear and Cobb-Douglas utility functions"
+    ],
+    "msc": [
+     "91B50",
+     "90C90"
+    ],
+    "links": [
+     "10.1007/s10100-018-0582-3"
+    ],
+    "review": "[not stored]",
+    "n_refs": 34,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0671.90075",
+    "id": 4099058,
+    "year": "1988",
+    "title": "On a general unconstrained geometric programming problem",
+    "authors": [
+     "Illés, Tibor"
+    ],
+    "source": "Alkalmazott Mat. Lapok 13 (1987/88), No. 3-4, 313-317 (1988).",
+    "keywords": [
+     "symmetric dual",
+     "general unconstrained geometric programming",
+     "conjugate function"
+    ],
+    "msc": [
+     "90C30",
+     "90C99",
+     "49N15"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1052.90055",
+    "id": 2001408,
+    "year": "2002",
+    "title": "Entropy and Young programs: Relations and self-concordance.",
+    "authors": [
+     "Boratas, Zehra",
+     "Illés, Tibor",
+     "Kas, Péter"
+    ],
+    "source": "CEJOR, Cent. Eur. J. Oper. Res. 10, No. 4, 261-276 (2002).",
+    "keywords": [
+     "separable convex functions",
+     "self-concordance",
+     "polynomially solvable problems",
+     "entropy programming problems",
+     "extended entropy programming",
+     "Young-programming"
+    ],
+    "msc": [
+     "90C25"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1363.90171",
+    "id": 6656779,
+    "year": "2013",
+    "title": "Finiteness of the quadratic simplex method with the application of index selection rules",
+    "authors": [
+     "Illés, Tibor",
+     "Nagy, Adrienn"
+    ],
+    "source": "Alkalmazott Mat. Lapok 30, 1-21 (2013).",
+    "keywords": [
+     "quadratic simplex",
+     "index selection",
+     "primal simplex"
+    ],
+    "msc": [
+     "90C05",
+     "90C20",
+     "90C25"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0734.90076",
+    "id": 4215697,
+    "year": "1991",
+    "title": "Optimality criteria for general unconstrained geometric programming problems",
+    "authors": [
+     "Illés, Tibor"
+    ],
+    "source": "Comput. Math. Appl. 21, No. 1, 103-110 (1991).",
+    "keywords": [
+     "conjugate function",
+     "primal-dual pair of geometric programs"
+    ],
+    "msc": [
+     "90C30"
+    ],
+    "links": [
+     "10.1016/0898-1221(91)90235-V"
+    ],
+    "review": "[not stored]",
+    "n_refs": 9,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1079.90149",
+    "id": 2215041,
+    "year": "2005",
+    "title": "Sufficient optimality criterion for linearly constrained, separable concave minimization problems",
+    "authors": [
+     "Illés, T.",
+     "Nagy, Á. B."
+    ],
+    "source": "J. Optimization Theory Appl. 125, No. 3, 559-575 (2005).",
+    "keywords": [
+     "Separable concave minimization problems",
+     "linear relaxation",
+     "sensitivity analysis"
+    ],
+    "msc": [
+     "90C46",
+     "90C26",
+     "90C31"
+    ],
+    "links": [
+     "10.1007/s10957-005-2089-z"
+    ],
+    "review": "[not stored]",
+    "n_refs": 26,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1135.90374",
+    "id": 5281546,
+    "year": "2007",
+    "title": "A new analysis for monotonic type simplex algorithms for feasibility problems",
+    "authors": [
+     "Csizmadia, Zsolt",
+     "Bilen, Filiz",
+     "Illés, Tibor"
+    ],
+    "source": "Alkalmazott Mat. Lapok 24, No. 2, 163-185 (2007).",
+    "keywords": [
+     "feasibility problem",
+     "monoton simplex algorithms",
+     "degeneracy",
+     "linear programming",
+     "index selection rules"
+    ],
+    "msc": [
+     "90C20"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": null,
+    "id": 7904917,
+    "year": "2024",
+    "title": "Conic optimization and interior point methods: theory, computations, and applications",
+    "authors": [],
+    "source": "J. Optim. Theory Appl. 202, No. 1, 1-10 (2024)",
+    "keywords": [],
+    "msc": [
+     "00Bxx",
+     "90Cxx",
+     "49-XX"
+    ],
+    "links": [
+     "10.1007/s10957-024-02483-6",
+     "repository.tilburguniversity.edu/bitstreams/8eddb4ff-7353-46ef-a7b4-2c9b65adfd1d/download"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "0908.90185",
+    "id": 1226313,
+    "year": "1993",
+    "title": "Computational investigation of the covering number of finite projective planes with small order",
+    "authors": [
+     "Béres, László",
+     "Illés, Tibor"
+    ],
+    "source": "Alkalmazott Mat. Lapok 17, No. 3-4, 397-411 (1993).",
+    "keywords": [
+     "finite projective plane",
+     "blocking set",
+     "0-1 programming"
+    ],
+    "msc": [
+     "90C05",
+     "90C10",
+     "65K05"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1556.00019",
+    "id": 7711255,
+    "year": "2022",
+    "title": "Special issue on 20 years of EUR\\(O\\)pt",
+    "authors": [],
+    "source": "EURO J. Comput. Optim. 10, Article ID 100036, 3 p. (2022).",
+    "keywords": [],
+    "msc": [
+     "00B15",
+     "90-06"
+    ],
+    "links": [
+     "10.1016/j.ejco.2022.100036"
+    ],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1044.90049",
+    "id": 2099987,
+    "year": "2004",
+    "title": "New variants of the criss-cross method for linear complementarity problems with bisymmetric matrices",
+    "authors": [
+     "Akkeleş, A. A.",
+     "Balogh, L.",
+     "Illés, T."
+    ],
+    "source": "Alkalmazott Mat. Lapok 21, No. 1, 35-59 (2004).",
+    "keywords": [
+     "criss-cross method",
+     "linear complementarity problems"
+    ],
+    "msc": [
+     "90C20",
+     "65K05",
+     "90C33"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1101.90400",
+    "id": 2099037,
+    "year": "2002",
+    "title": "A simple proof of the generalized Farkas lemma for oriented matroids",
+    "authors": [
+     "Balogh, L.",
+     "Erbilen, F.",
+     "Illés, T."
+    ],
+    "source": "PU.M.A., Pure Math. Appl. 13, No. 4, 423-431 (2002).",
+    "keywords": [
+     "generalized Farkas lemma",
+     "oriented matroids"
+    ],
+    "msc": [
+     "90C48"
+    ],
+    "links": [],
+    "review": "[not stored]",
+    "n_refs": 0,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1339.00029",
+    "id": 6600676,
+    "year": "2015",
+    "title": "Editorial",
+    "authors": [],
+    "source": "CEJOR, Cent. Eur. J. Oper. Res. 23, No. 4, 811-813 (2015).",
+    "keywords": [],
+    "msc": [
+     "00B25",
+     "90-06",
+     "91-06"
+    ],
+    "links": [
+     "10.1007/s10100-015-0426-3"
+    ],
+    "review": "[not stored]",
+    "n_refs": 13,
+    "references": "[not stored]"
+   },
+   {
+    "zbl": "1567.00008",
+    "id": 8070281,
+    "year": "2025",
+    "title": "Multiple faces of optimization. A tribute to Tamás Terlaky on his 70th birthday",
+    "authors": [],
+    "source": "Vietnam J. Math. 53, No. 3, 485-493 (2025).",
+    "keywords": [],
+    "msc": [
+     "00B15",
+     "01A70",
+     "00B30",
+     "90-06"
+    ],
+    "links": [
+     "10.1007/s10013-025-00750-1"
+    ],
+    "review": "[not stored]",
+    "n_refs": 42,
+    "references": "[not stored]"
+   }
+  ]
+ },
+ "kw_metszesszam": {
+  "query": "any:metszesszam",
+  "results": []
+ }
+}

@@ -1,0 +1,18 @@
+== Theorem S on random F_3-subspaces G of F_q^2 (q = 27, 81): measured ||rho_G||_1 vs q/sqrt(|G||rad G|)
+  q= 27 dim_F3 G=2: |G|=    9 |rad|=  1  ||rho||_1=  9.0000  formula=  9.0000  rank=27 (formula 27)  |nonzero eigs|=[np.float64(0.333333333)]
+  q= 27 dim_F3 G=2: |G|=    9 |rad|=  9  ||rho||_1=  3.0000  formula=  3.0000  rank=3 (formula 3)  |nonzero eigs|=[np.float64(1.0)]
+  q= 27 dim_F3 G=3: |G|=   27 |rad|=  3  ||rho||_1=  3.0000  formula=  3.0000  rank=9 (formula 9)  |nonzero eigs|=[np.float64(0.333333333)]
+  q= 27 dim_F3 G=4: |G|=   81 |rad|=  1  ||rho||_1=  3.0000  formula=  3.0000  rank=27 (formula 27)  |nonzero eigs|=[np.float64(0.111111111)]
+  q= 27 dim_F3 G=5: |G|=  243 |rad|=  3  ||rho||_1=  1.0000  formula=  1.0000  rank=9 (formula 9)  |nonzero eigs|=[np.float64(0.111111111)]
+  q= 81 dim_F3 G=2: |G|=    9 |rad|=  9  ||rho||_1=  9.0000  formula=  9.0000  rank=9 (formula 9)  |nonzero eigs|=[np.float64(1.0)]
+  q= 81 dim_F3 G=3: |G|=   27 |rad|=  3  ||rho||_1=  9.0000  formula=  9.0000  rank=27 (formula 27)  |nonzero eigs|=[np.float64(0.333333333)]
+  q= 81 dim_F3 G=4: |G|=   81 |rad|=  1  ||rho||_1=  9.0000  formula=  9.0000  rank=81 (formula 81)  |nonzero eigs|=[np.float64(0.111111111)]
+  q= 81 dim_F3 G=5: |G|=  243 |rad|=  3  ||rho||_1=  3.0000  formula=  3.0000  rank=27 (formula 27)  |nonzero eigs|=[np.float64(0.111111111)]
+  q= 81 dim_F3 G=7: |G|= 2187 |rad|=  3  ||rho||_1=  1.0000  formula=  1.0000  rank=27 (formula 27)  |nonzero eigs|=[np.float64(0.037037037)]
+
+== Gamma_r = {(x,x^3)} and the two-graph set S_r = Gamma_r cup {(x,-x^3)} (+ one ideal point)
+  r=2 q=    9: ||rho_Gamma||_1=  1.0000 sqrt(q/|F9 cap Fq|)=  1.0000 max|eig|=1.00000 (3^-d=1.00000) | S: s_aff=17 best projective max load with one ideal point = None; ||rho_S||_1=  1.3529 >= bound   0.474; random   1.8185 (n=3), RMT   1.8528; ratio to sqrt(q) 0.451  [0s]
+  r=3 q=   27: ||rho_Gamma||_1=  3.0000 sqrt(q/|F9 cap Fq|)=  3.0000 max|eig|=0.33333 (3^-d=0.33333) | S: s_aff=53 best projective max load with one ideal point = 4; ||rho_S||_1=  2.7883 >= bound   1.421; random   3.1296 (n=3), RMT   3.1481; ratio to sqrt(q) 0.537  [0s]
+  r=4 q=   81: ||rho_Gamma||_1=  3.0000 sqrt(q/|F9 cap Fq|)=  3.0000 max|eig|=0.33333 (3^-d=0.33333) | S: s_aff=161 best projective max load with one ideal point = None; ||rho_S||_1=  3.2959 >= bound   1.473; random   5.4149 (n=3), RMT   5.4186; ratio to sqrt(q) 0.366  [1s]
+  r=5 q=  243: ||rho_Gamma||_1=  9.0000 sqrt(q/|F9 cap Fq|)=  9.0000 max|eig|=0.11111 (3^-d=0.11111) | S: s_aff=485 best projective max load with one ideal point = 4; ||rho_S||_1=  8.3519 >= bound   4.418; random   9.3494 (n=3), RMT   9.3660; ratio to sqrt(q) 0.536  [19s]
+  r=6 q=  729: ||rho_Gamma||_1=  9.0000 sqrt(q/|F9 cap Fq|)=  9.0000 max|eig|=0.11111 (3^-d=0.11111) | S: s_aff=1457 loads not computed; ||rho_S||_1=  8.8567 >= bound   4.472; random  16.2114 (n=1), RMT  16.2113; ratio to sqrt(q) 0.328  [68s]

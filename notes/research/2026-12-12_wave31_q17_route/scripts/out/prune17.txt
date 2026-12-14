@@ -1,0 +1,35 @@
+9-30 t4=61..63 spectra=3 types=2 dropped=[(7, 2, 0)] items 789,600 -> 159,600
+9-31 t4=61..69 spectra=6 types=2 dropped=[(6, 3, 0)] items 2,637,600 -> 1,201,200
+10-31 t4=59..70 spectra=9 types=1 dropped=[] items 28,560 -> 28,560
+9-32 t4=63..72 spectra=10 types=3 dropped=[(5, 4, 0), (6, 2, 1)] items 7,012,320 -> 630,000
+10-32 t4=64..75 spectra=12 types=1 dropped=[] items 126,000 -> 126,000
+8-33 t4=65..66 spectra=2 types=5 dropped=[(2, 8, 0), (3, 6, 1), (4, 4, 2), (5, 2, 3)] items 102,259,920 -> 3,279,360
+9-33 t4=66..74 spectra=9 types=3 dropped=[(4, 5, 0), (5, 3, 1)] items 14,790,720 -> 4,233,600
+10-33 t4=65..80 spectra=16 types=2 dropped=[] items 596,400 -> 596,400
+9-34 t4=69..76 spectra=8 types=4 dropped=[(3, 6, 0), (4, 4, 1), (5, 2, 2)] items 26,130,720 -> 1,436,400
+10-34 t4=70..85 spectra=16 types=2 dropped=[] items 1,705,200 -> 1,705,200
+11-34 t4=69..85 spectra=17 types=1 dropped=[] items 16,800 -> 16,800
+10-35 t4=74..87 spectra=14 types=3 dropped=[(4, 4, 0)] items 4,137,840 -> 3,010,560
+11-35 t4=75..90 spectra=16 types=1 dropped=[] items 82,320 -> 82,320
+9-36 t4=79..81 spectra=3 types=5 dropped=[(1, 8, 0), (2, 6, 1), (3, 4, 2), (4, 2, 3)] items 48,760,320 -> 2,148,720
+10-36 t4=80..90 spectra=11 types=3 dropped=[] items 7,620,480 -> 7,620,480
+11-36 t4=79..96 spectra=18 types=2 dropped=[] items 329,280 -> 329,280
+10-37 t4=85..92 spectra=8 types=4 dropped=[(2, 6, 0), (3, 4, 1), (4, 2, 2)] items 12,006,960 -> 858,480
+11-37 t4=86..101 spectra=16 types=2 dropped=[] items 858,480 -> 858,480
+12-37 t4=85..102 spectra=18 types=1 dropped=[] items 16,800 -> 16,800
+11-38 t4=92..104 spectra=13 types=3 dropped=[(3, 4, 0)] items 1,811,040 -> 1,411,200
+12-38 t4=92..108 spectra=17 types=1 dropped=[] items 42,000 -> 42,000
+11-39 t4=102..107 spectra=6 types=3 dropped=[(2, 5, 0), (3, 3, 1)] items 2,940,000 -> 1,164,240
+12-39 t4=99..115 spectra=17 types=2 dropped=[] items 162,960 -> 162,960
+11-40 t4=107..110 spectra=4 types=4 dropped=[(1, 6, 0), (2, 4, 1), (3, 2, 2)] items 3,974,880 -> 399,840
+12-40 t4=108..120 spectra=13 types=2 dropped=[] items 330,960 -> 330,960
+13-40 t4=107..122 spectra=16 types=1 dropped=[] items 6,720 -> 6,720
+12-41 t4=117..123 spectra=7 types=3 dropped=[(2, 4, 0), (3, 2, 1)] items 630,000 -> 120,960
+13-41 t4=117..129 spectra=13 types=1 dropped=[] items 18,480 -> 18,480
+13-42 t4=128..133 spectra=6 types=2 dropped=[(3, 2, 0)] items 53,760 -> 18,480
+14-43 t4=141..144 spectra=4 types=1 dropped=[] items 5,040 -> 5,040
+total items 239,882,160 -> 32,019,120 [solver-only]
+
+real	0m4.129s
+user	0m3.184s
+sys	0m0.075s

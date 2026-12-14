@@ -1,0 +1,9 @@
+results/q11_cap4.txt
+results/q13_cap5.txt
+results/q13_cap5_illes_pisinger24.txt
+notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_11_cap5_s21_1.txt
+notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_11_cap5_s33_1.txt
+notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_13_cap5_s21_1.txt
+notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_13_cap5_s22_1.txt
+notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_13_cap5_s23_1.txt
+notes/research/2026-12-10_wave16_nearcube_ratio_cap5data/W16-cap5data/wit/PG2_13_cap5_s24_1.txt

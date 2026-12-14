@@ -1,0 +1,3 @@
+(a) polynomial identity holds exactly for J = 0..40
+(b) C = 1..60, J = 2*ceil(C/2): sum = 1 at L=0, 0 at L=1..C, = binom(L-1,J) >= 0 for L <= 2000: ok
+(c) 2000 random exact laws: Bonferroni sum = sum_L P(L) binom-sum; = 0 on {1..C}-laws; >= P(0) always: ok

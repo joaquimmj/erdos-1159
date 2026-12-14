@@ -1,0 +1,6 @@
+q=27: vars 23734, clauses 52817, cubes 5
+{"q": 27, "cube": 0, "m1": 1, "sub": [30, 31], "orbit": [1, 2], "solver": "cadical195", "result": "UNKNOWN", "cpu_s": 71.4, "sol": null}
+
+real	1m20.570s
+user	1m11.502s
+sys	0m0.114s

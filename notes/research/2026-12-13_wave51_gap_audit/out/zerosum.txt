@@ -1,0 +1,7 @@
+p=7 |S_aff|=13 k=3: N_k=8  (sum_d Z_k(d) - C(s,k))/p = 8.0  identity OK  random-level C(s,k)/p^2 = 5.8
+p=7 |S_aff|=13 k=6: N_k=31  (sum_d Z_k(d) - C(s,k))/p = 31.0  identity OK  random-level C(s,k)/p^2 = 35.0
+p=7 |S_aff|=13 k=7: N_k=35  (sum_d Z_k(d) - C(s,k))/p = 35.0  identity OK  random-level C(s,k)/p^2 = 35.0
+p=11 |S_aff|=18 k=3: N_k=8  (sum_d Z_k(d) - C(s,k))/p = 8.0  identity OK  random-level C(s,k)/p^2 = 6.7
+p=11 |S_aff|=18 k=10: N_k=375  (sum_d Z_k(d) - C(s,k))/p = 375.0  identity OK  random-level C(s,k)/p^2 = 361.6
+p=11 |S_aff|=18 k=11: N_k=258  (sum_d Z_k(d) - C(s,k))/p = 258.0  identity OK  random-level C(s,k)/p^2 = 263.0
+q=9 S_A: zero-sum 3-subsets = 24; (in char 3 each is an F_3-affine line inside an F_9-line, i.e. line-local)

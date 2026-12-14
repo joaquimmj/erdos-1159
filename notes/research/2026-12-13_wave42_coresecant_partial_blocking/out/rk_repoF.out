@@ -1,0 +1,6 @@
+p=13 repo cap-5 s=29 fold=False cpl=False Krange=[61,87] -> OPTIMAL |K|=81 |D|=10 K by F-load=[0, 1, 27, 23, 12, 18] D by F-load=[0, 1, 5, 0, 3, 1]
+p=13 repo cap-5 s=29 fold=False cpl=True Krange=[61,87] -> INFEASIBLE
+p=13 repo cap-5 s=29 fold=True cpl=False Krange=[61,87] -> UNKNOWN
+p=13 repo cap-5 s=29 fold=True cpl=True Krange=[61,87] -> INFEASIBLE
+control w19_q27_0 q=27 s=54 fold=True -> UNKNOWN
+control results_q11 q=11 s=21 fold=True -> OPTIMAL |K|=49 |D|=0

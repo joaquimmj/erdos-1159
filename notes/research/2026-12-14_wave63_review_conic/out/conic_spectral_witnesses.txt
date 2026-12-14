@@ -1,0 +1,10 @@
+witness q7_cap4.txt off std conic      q=   7 |R|=  15 maxload=4  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 6, 0.6364, np.float64(0.7454), 2), (1, 9, 0.532, np.float64(0.6285), 3)]
+witness q11_cap4.txt off std conic     q=  11 |R|=  18 maxload=4  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 10, 0.5747, np.float64(0.6), 3), (1, 8, 0.5872, np.float64(0.6614), 2)]  a=3 sum|A^JA|=12 main=13.5 chord-lower 2a(a-1)-4D
+witness q13_cap5.txt off std conic     q=  13 |R|=  27 maxload=5  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 14, 0.4686, np.float64(0.5151), 2), (1, 13, 0.5295, np.float64(0.5329), 3)]  a=2 sum|A^JA|=4 main=7.7 chord-lower 2a(a-1)-4D
+witness q17_cap5.txt off std conic     q=  17 |R|=  43 maxload=5  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 21, 0.3968, np.float64(0.4259), 4), (1, 22, 0.3755, np.float64(0.4166), 3)]
+witness q19_cap5.txt off std conic     q=  19 |R|=  49 maxload=5  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 25, 0.3873, np.float64(0.3919), 3), (1, 24, 0.3985, np.float64(0.3997), 3)]
+q=27 (1..4)-set (wave32 sets_q27)      q=  27 |R|=  47 maxload=4  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 20, 0.422, np.float64(0.4359), 2), (1, 27, 0.404, np.float64(0.3777), 3)]  a=7 sum|A^JA|=103 main=82.2 chord-lower 2a(a-1)-4D
+q=27 control: PG(2,3) subplane points  q=  27 |R|=   9 maxload=4  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 3, 1.0, np.float64(0.9428), 2), (1, 6, 1.0, np.float64(0.7454), 3)]
+q=9 (1..4)-set #0                      q=   9 |R|=  14 maxload=4  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 5, 0.7325, np.float64(0.8), 2), (1, 9, 0.6061, np.float64(0.6285), 3)]  a=4 sum|A^JA|=25 main=22.4 chord-lower 2a(a-1)-4D
+q=9 (1..4)-set #1                      q=   9 |R|=  13 maxload=4  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 8, 0.6171, np.float64(0.6614), 2), (1, 5, 0.8824, np.float64(0.8), 3)]  a=5 sum|A^JA|=36 main=32.5 chord-lower 2a(a-1)-4D
+q=9 (1..4)-set #2                      q=   9 |R|=  15 maxload=4  classes(cl,m,||T||,2sqrt(m-1)/m,maxpairs)=[(0, 6, 0.7234, np.float64(0.7454), 3), (1, 9, 0.5642, np.float64(0.6285), 2)]  a=3 sum|A^JA|=13 main=13.5 chord-lower 2a(a-1)-4D

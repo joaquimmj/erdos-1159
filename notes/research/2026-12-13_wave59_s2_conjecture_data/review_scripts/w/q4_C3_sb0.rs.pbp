@@ -1,0 +1,11 @@
+pseudo-Boolean proof version 2.0
+f 65
+rup >= 0 ;
+p 2 21 + 23 + 33 + s x20 + s 
+p 18 15 + 29 + x14 + s 
+p 2 31 + 3 + x19 + s 
+p 2 5 + 27 + 35 + s 18 2 * + 69 2 * + s 68 3 * + s x15 2 * + ~x12 + s 
+p 2 21 + 33 + 19 + s 70 2 * + s x19 + s 
+output NONE
+conclusion SAT : ~x1 ~x2 ~x3 ~x4 ~x5 ~x6 ~x7 ~x8 ~x9 ~x10 x11 x12 ~x13 ~x14 x15 x16 x17 x18 ~x19 ~x20 x21
+end pseudo-Boolean proof

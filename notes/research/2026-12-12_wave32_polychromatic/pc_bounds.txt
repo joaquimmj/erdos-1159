@@ -1,0 +1,22 @@
+q  prime  bound_Bruen  bound_prime(Blokhuis)  bound/q  BPRS_leading_term=(q+1)/ln(q+1)(not a bound at small q)
+3 True 2 2 0.667 2.89
+4 False 3 None 0.75 3.11
+5 True 3 3 0.6 3.35
+7 True 5 4 0.571 3.85
+8 False 6 None 0.75 4.1
+9 False 7 None 0.778 4.34
+11 True 8 7 0.636 4.83
+13 True 10 8 0.615 5.3
+16 False 13 None 0.812 6.0
+17 True 13 11 0.647 6.23
+19 True 15 12 0.632 6.68
+23 True 19 15 0.652 7.55
+25 False 21 None 0.84 7.98
+27 False 22 None 0.815 8.4
+29 True 24 19 0.655 8.82
+31 True 26 20 0.645 9.23
+49 False 43 None 0.878 12.78
+81 False 73 None 0.901 18.61
+101 True 91 67 0.663 22.05
+243 False 228 None 0.938 44.39
+1009 True 978 672 0.666 146.0

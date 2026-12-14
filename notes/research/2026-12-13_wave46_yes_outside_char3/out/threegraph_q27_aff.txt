@@ -1,0 +1,24 @@
+q=27 k=2 aff bestcap>6
+q=27 k=3 aff bestcap=4 count=351 example a2=1 u2=0 a3=2 u3=0
+q=27 k=4 aff bestcap=6 count=9 example a2=4 u2=0 a3=5 u3=0
+q=27 k=5 aff bestcap=4 count=1 example a2=1 u2=0 a3=2 u3=0
+q=27 k=6 aff bestcap=4 count=1 example a2=1 u2=0 a3=2 u3=0
+q=27 k=7 aff bestcap=6 count=18 example a2=4 u2=0 a3=5 u3=0
+q=27 k=8 aff bestcap=4 count=1 example a2=1 u2=0 a3=2 u3=0
+q=27 k=9 aff bestcap=4 count=351 example a2=1 u2=0 a3=2 u3=0
+q=27 k=10 aff bestcap=6 count=9 example a2=4 u2=0 a3=5 u3=0
+q=27 k=11 aff bestcap=4 count=1 example a2=1 u2=0 a3=2 u3=0
+q=27 k=12 aff bestcap=6 count=18 example a2=3 u2=0 a3=11 u3=0
+q=27 k=13 aff bestcap>6
+q=27 k=14 aff bestcap>6
+q=27 k=15 aff bestcap=6 count=18 example a2=3 u2=0 a3=11 u3=0
+q=27 k=16 aff bestcap=4 count=1 example a2=1 u2=0 a3=2 u3=0
+q=27 k=17 aff bestcap=6 count=9 example a2=4 u2=0 a3=5 u3=0
+q=27 k=18 aff bestcap=4 count=13 example a2=1 u2=0 a3=2 u3=0
+q=27 k=19 aff bestcap=4 count=1 example a2=1 u2=0 a3=2 u3=0
+q=27 k=20 aff bestcap=6 count=18 example a2=4 u2=0 a3=5 u3=0
+q=27 k=21 aff bestcap=4 count=1 example a2=1 u2=0 a3=2 u3=0
+q=27 k=22 aff bestcap=4 count=1 example a2=1 u2=0 a3=2 u3=0
+q=27 k=23 aff bestcap=6 count=9 example a2=4 u2=0 a3=5 u3=0
+q=27 k=24 aff bestcap=4 count=13 example a2=1 u2=0 a3=2 u3=0
+q=27 k=25 aff bestcap>6

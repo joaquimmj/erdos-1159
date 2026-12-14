@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-12/13",
+ "note": "Outcome of every attempt to reach a legal full-text copy. Metadata only; no texts stored.",
+ "attempts": [
+  {"target": "Kahn94", "url": "https://www.ams.org/jams/1994-07-01/S0894-0347-1994-1224593-5/S0894-0347-1994-1224593-5.pdf", "legal_basis": "Unpaywall/OpenAlex/S2: bronze OA at publisher (AMS free back issues)", "result": "HTML 'Verifying your connection' bot challenge, no PDF"},
+  {"target": "BST05", "url": "https://www.sciencedirect.com/science/article/pii/S0012365X05003985/pdf", "legal_basis": "Unpaywall: bronze OA (Elsevier open archive)", "result": "HTML robot challenge, no PDF"},
+  {"target": "IP01", "url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.11.6355", "legal_basis": "OpenAlex location, submittedVersion (DIKU tech. report)", "result": "host not reachable from this environment"},
+  {"target": "IP01", "url": "https://researchprofiles.ku.dk/da/publications/44f46470-74c8-11db-bee9-02004c4f4f50", "legal_basis": "OpenAlex location, submittedVersion", "result": "host not reachable (proxy 403)"},
+  {"target": "SGW03", "url": "http://eprints.sztaki.hu/5122/", "legal_basis": "OpenAlex location, submittedVersion; any_repository_has_fulltext=false", "result": "host not reachable"},
+  {"target": "GS08", "url": "http://eprints.sztaki.hu/5644/", "legal_basis": "OpenAlex location, submittedVersion; any_repository_has_fulltext=false", "result": "host not reachable"},
+  {"target": "BST05", "url": "http://eprints.sztaki.hu/4026/", "legal_basis": "OpenAlex location, submittedVersion", "result": "host not reachable"},
+  {"target": "BST05", "url": "https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/On-defining-sets-for-projective-planes/991031665473204646", "legal_basis": "OpenAlex location", "result": "not tried (host not in the allowed list)"},
+  {"target": "all", "url": "https://web.cs.elte.hu/~szonyi/ , ~gacs/ (www.cs.elte.hu redirects there)", "result": "redirect works, web.cs.elte.hu never answers (timeout)"},
+  {"target": "all", "url": "https://www.renyi.hu/~gacs/", "result": "HTTP 403"},
+  {"target": "all", "url": "https://gyuri3909.web.elte.hu/", "result": "redirect to www.math.elte.hu staff page; not followed"},
+  {"target": "all", "url": "https://cage.ugent.be/geometry/preprints2.php (authors Gacs, Szonyi)", "result": "reachable; only De Beule-Gacs 2005 and Blokhuis-Lovasz-Storme-Szonyi 2005, Eisfeld-Storme-Sziklai-Szonyi 2001: none of the targets"},
+  {"target": "all", "url": "https://cage.ugent.be/geometry/notes/intensive1998/blo.ps", "result": "read (Blokhuis, Blocking sets in projective and affine planes, Ghent 1998 lecture notes): no mention of Erdos's bounded-intersection question"},
+  {"target": "all", "url": "https://link.springer.com/article/<doi>", "result": "303 redirect to idp.springer.com (proxy 403)"},
+  {"target": "all", "url": "https://core.ac.uk/search ; https://api.core.ac.uk/v3", "result": "Cloudflare JS challenge ; proxy 403"},
+  {"target": "all", "url": "https://api.archives-ouvertes.fr/search (HAL)", "result": "proxy 403"},
+  {"target": "all", "url": "https://scholar.archive.org/search", "result": "'Rate limit reached' on every call over ~40 min"},
+  {"target": "all", "url": "https://api.semanticscholar.org/graph/v1/snippet/search", "result": "HTTP 429 on every call (18 attempts)"},
+  {"target": "all", "url": "https://eudml.org/search", "result": "reachable, query form only; nothing relevant"}
+ ]
+}

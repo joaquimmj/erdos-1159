@@ -1,0 +1,266 @@
+% Proposed edits to paper/pg13/sec_09_verification.tex and paper/pg13/app_A_reproducibility.tex (and one required
+% bibliography entry in main.tex), consolidated from the three hardening directories:
+%   compute/pg13_final/c724_t38/c724_t38_snippet.tex   (case 7-24, t4 = 38: now a certificate, no survivor)
+%   compute/pg13_final/c627_t40/paper_snippet_627.tex  (case 6-27, t4 = 40: still no certificate)  -- its formula size
+%       282,711 variables / 4,896,559 clauses is WRONG (earlier formula); the certified formulas have
+%       274,092 variables and 4,880,335 clauses (header "p cnf 274092 4880335"); corrected below
+%   compute/pg13_final/proof_archive/paper_snippet.tex (stored proofs) -- rewritten below for what is ACTUALLY stored
+%       now (no tier-1 dispatch has been run): 30 covers of 8-25, a 47-item sample, T4 (not used), one 6-27 cube
+% NOT APPLIED.  Each edit is an exact replacement: the text between "%%% OLD" and "%%% NEW" occurs exactly once in the
+% current file and is replaced by the text between "%%% NEW" and "%%% END".  check_paper_updates.py verifies this and
+% writes patched copies to compute/pg13_final/zenodo/staging/paper_patched/ (the paper files are not touched).
+% Placeholders to fill before applying: XXXX (Zenodo DOI) and the commit COMMIT-XXXX of the snapshot.
+% Edits needed OUTSIDE these two files for consistency are listed at the end (no replacement text given here for them,
+% except E-M1; sec_07 text is in c724_t38_snippet.tex and paper_snippet_627.tex).
+
+%%% EDIT S1 file=sec_09_verification.tex  (Table tab:ver, row 7-24, t4 = 38)
+%%% OLD
+$7$-$24$, $t_4=38$ (Prop.~\ref{prop:A724}) & C $+$ P & $2{,}819/2{,}820$ certified; the survivor is excluded by
+Lemma~\ref{lem:P}(P1) (written argument) & \path{compute/c724_l2box/README.md} & survivor copied from that file\\
+%%% NEW
+$7$-$24$, $t_4=38$ (Prop.~\ref{prop:A724}) & C $+$ P & written proof from (E2) and the root bound with $T=2$
+(Lemma~\ref{lem:l2T}(a)); the same inequality is a level-one Farkas certificate (multipliers $2,-2,-5$;
+$\max w\cdot x=2{,}940<3{,}105$): \path{verify_l2bbTg.py} with $T_{\max}=2$ ``CASE IMPOSSIBLE'', second checker
+\path{check_farkas_T2.py} ``FARKAS-OK'' & \path{compute/pg13_final/c724_t38/certs/T2int_p13_k7_s24_t38.json}
+(\texttt{71cc5e0676bfe1df}) & one of the two checkers\\
+%%% END
+
+%%% EDIT S2 file=sec_09_verification.tex  (proof of the conditional theorem, step (5))
+%%% OLD
+(the acceptance program rebuilt all of them). The survivor of $7$-$24$ with $t_4=38$ is excluded by Lemma~\ref{lem:P}(P1). In route~B each
+%%% NEW
+(the acceptance program rebuilt all of them). For $7$-$24$ with $t_4=38$ the level-one certificate under the root bound with $T=2$ gives the exclusion; no level-two tree is used. In route~B each
+%%% END
+
+%%% EDIT S3 file=sec_09_verification.tex  (item (2) of ssec:ver-limits; replaces proof_archive/paper_snippet.tex)
+%%% OLD
+\item \emph{Proofs not stored; logs.} The DRAT and LRAT proofs were checked on the runners of a continuous-integration service as they
+  were produced and were not stored (route~C streams each proof to both checkers; in the DRAT routes each proof file
+  was deleted after checking). The verdict lines, hashes and tool lines are in the archived job logs
+  (\path{results/q13_<ks>/xcc_<run>/} for route~C, and the files listed in Table~\ref{tab:ver} for the other routes).
+  The integrity of these logs is assumed (\ref{A:logs}); re-checking a step means re-running it, with the commands of
+  Appendix~\ref{app:repro}.
+%%% NEW
+\item \emph{Proofs mostly not stored; logs.} The DRAT and LRAT proofs were checked on the runners of a continuous-integration service as they
+  were produced and were not stored (route~C streams each proof to both checkers; in the DRAT routes each proof file
+  was deleted after checking). The verdict lines, hashes and tool lines are in the archived job logs
+  (\path{results/q13_<ks>/xcc_<run>/} for route~C, and the files listed in Table~\ref{tab:ver} for the other routes).
+  The integrity of these logs is assumed (\ref{A:logs}); re-checking a step means re-running it, with the commands of
+  Appendix~\ref{app:repro}.
+  Some proofs have since been regenerated with the pinned tools of Appendix~\ref{app:repro} (CaDiCaL~3.1.0,
+  \texttt{xccl}~1.3, \texttt{drat-trim} at commit \texttt{2e3b2dc}, \texttt{lrat-check-strict} and
+  \texttt{lrat-trim}~0.2.1-rc3) and are stored, compressed, in the archive~\cite{zenodo}
+  (\S\ref{app:repro-archive}): the DRAT proofs of the $30$ covers of $8$-$25$ (Proposition~\ref{prop:B825}), and the
+  proofs of a stratified sample of $47$ items: $19$ items of route~C, $6$ frames of Proposition~\ref{prop:tmax}(a),
+  $4$ cubes of $6$-$27$ with $t_4=39$, $4$ cube formulas and $2$ items of the primary split of $8$-$25$, and $12$
+  leaves of $9$-$28$ and $10$-$31$. Each stored proof is accepted by \texttt{drat-trim} (for a DRAT proof; it also
+  writes an LRAT proof) and by both LRAT checkers, and the formula it refutes is rebuilt from the generator and has the
+  hash logged in the original run. With these tools the solvers are deterministic: the regenerated proofs of the $30$
+  covers of $8$-$25$, of one cube of $6$-$27$ with $t_4=39$, of one frame of Proposition~\ref{prop:tmax}(a) and of one
+  item of $7$-$24$ with $t_4=39$ have the proof hashes logged in the original runs. For $9$-$28$, $10$-$31$ and
+  route~C no proof hash was logged, so the stored proofs of these families are new refutations of the logged
+  formulas, not copies of the original proofs; for route~C, the cases $7$-$25$, $8$-$27$, $9$-$29$ (logged with
+  \texttt{xccl}~1.0) and $10$-$32$, $11$-$34$ (\texttt{xccl}~1.2) give with \texttt{xccl}~1.3 different and shorter
+  proofs. For every other item assumption~\ref{A:logs} remains. Storing all proofs would need about $31$\,GB (between
+  $25$ and $88$\,GB) for the frames, $6$-$27$ with $t_4=39$ and $8$-$25$, about $220$\,GB for $7$-$24$ with $t_4=39$
+  and $8$-$26$, about $2.4$\,TB for $9$-$28$ and $10$-$31$, and about $55$\,TB for route~C \emph{[estimate]}.
+%%% END
+
+%%% EDIT S4 file=sec_09_verification.tex  (item (3) of ssec:ver-limits; from c627_t40/paper_snippet_627.tex, corrected)
+%%% OLD
+  in the $7$ frames (two of them on all $56$ items each, the third on its own division into $28$ items). No proof
+  certificate exists for this sub-case. The archived source of one of the first two programs differs from the source
+%%% NEW
+  in the $7$ frames (two of them on all $56$ items each, the third on its own division into $28$ items). No proof
+  certificate exists for this sub-case. A route to one is prepared in \path{compute/pg13_final/c627_t40/}: a CNF
+  encoding of (D1)--(D3) and (D5) of Lemma~\ref{lem:640red}, with three further consequences of the case that are
+  derived there but not in this paper, split into $7\times1{,}177=8{,}239$ formulas ($274{,}092$ variables and
+  $4{,}880{,}335$ clauses each), each to be refuted by CaDiCaL with an LRAT proof accepted by both checkers of
+  route~C. Two of the $8{,}239$ formulas have been refuted in this way (LRAT proofs of $3{,}390{,}511{,}899$ and
+  $3{,}377{,}705{,}694$ bytes, sha256 \texttt{8e33c402eae1cc80} and \texttt{4aeef257e1fe48b5}; the first is stored in
+  the archive~\cite{zenodo}); the whole split would take of the order of $2{,}300$ core-hours \emph{[estimate]}, and
+  would replace the search only together with written proofs of the three further consequences. The archived source of one of the first two programs differs from the source
+%%% END
+
+%%% EDIT S5 file=sec_09_verification.tex  (item (4), level-two certificates archived by hash)
+%%% OLD
+    $7$-$24$ with $t_4\in\{35,36,37,38,40\}$ (files of up to some tens of megabytes) and $6$-$25$ with
+%%% NEW
+    $7$-$24$ with $t_4\in\{35,36,37,40\}$ (files of up to some tens of megabytes) and $6$-$25$ with
+%%% END
+
+%%% EDIT S6 file=sec_09_verification.tex  (item (4), the t4 = 38 sentence)
+%%% OLD
+    certificate of $7$-$24$ with $t_4=33$ is archived as a file. For $7$-$24$ with
+    $t_4=38$ the type vector of the single survivor is recorded in the text of \path{compute/c724_l2box/README.md}, and
+    its exclusion is the written argument with (P1), since the verifier has no option for the bound
+    $v_1\ge2q+1-s$.
+%%% NEW
+    certificates of $7$-$24$ with $t_4=33$ and $t_4=38$ are archived as files; for $t_4=38$ this is the level-one
+    certificate with $T_{\max}=2$ (\path{compute/pg13_final/c724_t38/certs/}), and the earlier tree with
+    $T_{\max}=3$ (sha256 \texttt{2e0924568cdcf968}, $2{,}819$ of $2{,}820$ vectors certified, one survivor), which is
+    no longer used, is archived there as well.
+%%% END
+
+%%% EDIT S7 file=sec_09_verification.tex  (item (6), uses of (P1))
+%%% OLD
+  bound~\cite{BB86}, Theorem~\ref{thm:BB}) enters the case analysis in three places: the drop rule D1 with $m=2$ tangents
+  for $7$-$25$ (Lemma~\ref{lem:tancount}; $m=\max(1,2p+1-s)$ exceeds $1$ only at $s=25$); the survivor of $7$-$24$ with
+  $t_4=38$; and the side constraint $v_1\ge3$ on $S$ (option \texttt{--tan 3}) in the split of $7$-$24$ with
+%%% NEW
+  bound~\cite{BB86}, Theorem~\ref{thm:BB}) enters the case analysis in two places: the drop rule D1 with $m=2$ tangents
+  for $7$-$25$ (Lemma~\ref{lem:tancount}; $m=\max(1,2p+1-s)$ exceeds $1$ only at $s=25$); and the side constraint
+  $v_1\ge3$ on $S$ (option \texttt{--tan 3}) in the split of $7$-$24$ with
+%%% END
+
+%%% EDIT S8 file=sec_09_verification.tex  (Remark rem:ver-tmax2)
+%%% OLD
+DRAT-verified split of $7$-$24$ with $t_4=39$ and the use of (P1) for the survivor at $t_4=38$.
+%%% NEW
+DRAT-verified split of $7$-$24$ with $t_4=39$. For $t_4=38$ this is done (Proposition~\ref{prop:A724}); the same
+inequality also excludes $t_4=39$ ($70\cdot2t_2=3{,}360<3{,}990$), and certificates with $T_{\max}=2$ for $7$-$24$
+with $t_4\in\{31,\dots,37,39,40\}$ (a single root-level leaf, or an empty root box for $t_4=40$, except a tree with
+$4$ vectors for $t_4=31$), accepted by \path{verify_l2bbTg.py}, are in \path{compute/pg13_final/c724_t38/side/}.
+%%% END
+
+%%% EDIT S9 file=sec_09_verification.tex  (Remark rem:ver-627)
+%%% OLD
+has not been carried out.
+\end{remark}
+%%% NEW
+has not been carried out. A smaller computation for the sub-case $t_4=40$ alone is described in item~(3) of
+\S\ref{ssec:ver-limits}; $2$ of its $8{,}239$ formulas are refuted.
+\end{remark}
+%%% END
+
+%%% EDIT S10 file=sec_09_verification.tex  (Remark rem:ver-accept)
+%%% OLD
+$9$-$28$ and $10$-$31$ from \path{units.py}, at least on a sample; publication of the large level-two certificates;
+and a verifier option for the bound $v_1\ge2q+1-s$ so that the survivor of $7$-$24$ with $t_4=38$ is excluded by the
+verifier itself. Re-checking a sample of the DRAT proofs with a second checker would in addition reduce~\ref{A:drat}
+for route~B to the same form as~\ref{A:lrat}.
+%%% NEW
+$9$-$28$ and $10$-$31$ from \path{units.py}, at least on a sample; and publication of the large level-two
+certificates. Re-checking a sample of the DRAT proofs with a second checker would in addition reduce~\ref{A:drat}
+for route~B to the same form as~\ref{A:lrat}; for the stored proofs of item~(2) this has been done (both LRAT checkers
+on the LRAT proof written by \texttt{drat-trim}), except for $7$-$24$ with $t_4=39$ and $8$-$26$, whose kissat proofs
+contain RAT steps in the core and are accepted by \texttt{drat-trim} only.
+%%% END
+
+%%% EDIT A1 file=app_A_reproducibility.tex  (Repository and version: add the archive)
+%%% OLD
+certificate and log listed below is the same at both commits.
+%%% NEW
+certificate and log listed below is the same at both commits. The archive~\cite{zenodo} contains the files cited in
+this paper at commit \texttt{COMMIT-XXXX} (where no file under \path{compute/}, \path{src/} or \path{results/} differs
+from the commits above except \path{compute/pg13_final/}), the material of \path{compute/pg13_final/} and the stored
+proofs (\S\ref{app:repro-archive}).
+%%% END
+
+%%% EDIT A2 file=app_A_reproducibility.tex  (Route A commands: no SURVIVORS line any more)
+%%% OLD
+cert=$h$ \dots\ CASE IMPOSSIBLE \dots} (or \texttt{SURVIVORS} for $7$-$24$ with $t_4=38$, with one survivor), where $h$
+%%% NEW
+cert=$h$ \dots\ CASE IMPOSSIBLE \dots}, where $h$
+%%% END
+
+%%% EDIT A3 file=app_A_reproducibility.tex  (Route A commands: t4 = 38 by its own command)
+%%% OLD
+\item $7$-$24$, $t_4\in\{36,37,38\}$: \texttt{TMAX=3 python3 compute/c724\_l2box/item.py 7-24-$t_4$} (root bound
+%%% NEW
+\item $7$-$24$, $t_4=38$: \texttt{bash compute/pg13\_final/c724\_t38/run.sh} (standard library only, a few seconds)
+  runs \texttt{TMAX=2 python3 compute/lemmaT25/verify\_l2bbTg.py} and the second checker \path{check_farkas_T2.py}
+  on \path{certs/T2int_p13_k7_s24_t38.json}; they print \texttt{CASE IMPOSSIBLE (k,s,t4) = (7, 24, 38)} and
+  \texttt{FARKAS-OK \dots} [\path{compute/pg13_final/c724_t38/run_quick.out}]; with \texttt{FULL=1} it also
+  re-verifies the earlier tree with $T_{\max}=3$ (about $17$ minutes; $2{,}819$ of $2{,}820$ vectors certified);
+\item $7$-$24$, $t_4\in\{36,37\}$: \texttt{TMAX=3 python3 compute/c724\_l2box/item.py 7-24-$t_4$} (root bound
+%%% END
+
+%%% EDIT A4 file=app_A_reproducibility.tex  (Table tab:repro-hashes: new route-A files)
+%%% OLD
+\path{compute/lemmaT25/accept_t3.py} & \texttt{a099e37e42e8eb471e95ee2231f392568838d004105883d81e8a55783e6da19f}\\
+%%% NEW
+\path{compute/lemmaT25/accept_t3.py} & \texttt{a099e37e42e8eb471e95ee2231f392568838d004105883d81e8a55783e6da19f}\\
+\path{compute/pg13_final/c724_t38/certs/T2int_p13_k7_s24_t38.json} & \texttt{71cc5e0676bfe1df9805244ba06057cc602135f6270422bfc8a42e883a27025b}\\
+\path{compute/pg13_final/c724_t38/certs/T2_p13_k7_s24_t38.json} & \texttt{e5c609e18f839b9d8addc353064d5aa0b584cad85ec8e08ad3fbdf34bceca82d}\\
+\path{compute/pg13_final/c724_t38/check_farkas_T2.py} & \texttt{f4c49bbd9817ca4f9e93d9af8b9cdf21ac607176418f399be85298b930762d19}\\
+\path{compute/pg13_final/c724_t38/certs/T3_p13_k7_s24_t38.json.gz} (not used) & \texttt{2e0924568cdcf968a139e83efde98886876e92053660833a650a2c3f820252b9}\\
+%%% END
+
+%%% EDIT A5 file=app_A_reproducibility.tex  (Table tab:repro-hashes: archive programs and stored chunks)
+%%% OLD
+\multicolumn{2}{l}{\emph{Upper bound}}\\
+%%% NEW
+\multicolumn{2}{l}{\emph{Stored proofs (\S\ref{app:repro-archive}) and the route of item~(3) of Section~\ref{ssec:ver-limits} (not used)}}\\
+\path{compute/pg13_final/proof_archive/mkcnf.py} & \texttt{2f701710925d8a4d5c4d065ad2feb0d6466ad349607e89eec80142f0b973d424}\\
+\path{compute/pg13_final/proof_archive/items.py} & \texttt{bcf3e6155c9af943f855e4c9dcd2f847e0d28a8d42217c45661c2f5875418c2d}\\
+\path{compute/pg13_final/proof_archive/regen_item.sh} & \texttt{dbadda872f68a8ebd2bb48da52a2d0c8a3e0400ba3a97cecfc10846b3de07470}\\
+\path{compute/pg13_final/proof_archive/regen_chunk.sh} & \texttt{03de77f59199bf39dc173094b47d8ba988fa9fb7ca9940671fa9797495a120f3}\\
+\path{compute/pg13_final/proof_archive/verify_stored.sh} & \texttt{01557f7ee0a5ce1d7760230358bb0ccac3bc40446a4b0751787a1291b29bc584}\\
+\path{SHA256SUMS} of \path{B825P_0of1} & \texttt{cbee3b57ecd7610bc7a444ea9cc9b33cf7a3c60fe131b657cf67f0a842631362}\\
+\path{SHA256SUMS} of \path{SAMPLE} & \texttt{39b8e9b22cd321b7e8c711cfd66211606d9dac003b3f6f1878321cd981a84e82}\\
+\path{compute/pg13_final/c627_t40/gen640.py} & \texttt{592002927dce9340673edadedd8065ac5cdca43daad7ff357a63fde19426fd05}\\
+\path{compute/pg13_final/c627_t40/run640.sh} & \texttt{1abd039a939be1f185be7520470cc0e143b292290c627b8ee0fa098b663d3125}\\
+\path{compute/pg13_final/c627_t40/accept640.py} & \texttt{53b92737c5d4492edf7575b8eb0721e9a04a7f2448926e59a4b8b6b3c0d8e70f}\\
+\midrule
+\multicolumn{2}{l}{\emph{Upper bound}}\\
+%%% END
+
+%%% EDIT A6 file=app_A_reproducibility.tex  (new subsection before "Cost of a re-check")
+%%% OLD
+\subsection{Cost of a re-check}\label{app:repro-cost}
+%%% NEW
+\subsection{The archive and the stored proofs}\label{app:repro-archive}
+
+The archive~\cite{zenodo} holds the paper, a snapshot of the files it cites (with the sha256 of every file in
+\path{MANIFEST.tsv}), the directory \path{compute/pg13_final/} and the following stored proofs, all produced with the
+tools of \S\ref{app:repro-tools} and listed with their sha256 in the \path{manifest.tsv} and \path{SHA256SUMS} of each
+chunk (\path{compute/pg13_final/proof_archive/store/<chunk>/}):
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \path{B825P_0of1}: DRAT proofs (zstd) of the $30$ covers of $8$-$25$ ($124{,}958$ bytes);
+\item \path{SAMPLE}: LRAT proofs (zstd) of $47$ items (route~C $19$, frames $6$, $6$-$27$ with $t_4=39$ $4$, $8$-$25$
+  $6$, $9$-$28$ and $10$-$31$ $12$; $6.4$\,GB);
+\item \path{T4_0of1}: DRAT proofs of the $7{,}259$ items of Remark~\ref{rem:tmaxb} (not used; $1.1$\,GB);
+\item one LRAT proof of item~(3) of Section~\ref{ssec:ver-limits} (cube $F=\{0,1,2,3\}$, first slope-$2$ vector;
+  $0.9$\,GB compressed).
+\end{itemize}
+With the checkers built as in \S\ref{app:repro-tools} and collected in a directory \texttt{\$BIN},
+\texttt{BIN=\$BIN bash compute/pg13\_final/proof\_archive/verify\_stored.sh <chunk>} checks every stored file against
+\path{SHA256SUMS}, rebuilds its CNF with \path{mkcnf.py} and compares the hash with the manifest (whose CNF hashes were
+compared with the logged ones when the proofs were produced), runs \texttt{drat-trim} on each DRAT proof and both LRAT
+checkers on each LRAT proof, and ends with \texttt{VERIFY-SUMMARY \dots: $n$ of $n$ kept proofs re-checked OK}, with
+$n=30$, $47$ and $7{,}259$ [\path{verify_stored.out} in each chunk]. Minutes for \path{B825P_0of1}, of the order of
+hours for the others \emph{[estimate]}. The commands for the stored proof of item~(3) are in \path{README_ARCHIVE.md} of
+the archive.
+
+\subsection{Cost of a re-check}\label{app:repro-cost}
+%%% END
+
+%%% EDIT A7 file=app_A_reproducibility.tex  (Status paragraph at the end)
+%%% OLD
+step, since the DRAT and LRAT proofs themselves were not stored (item~(2) of Section~\ref{ssec:ver-limits}).
+%%% NEW
+step, since the DRAT and LRAT proofs themselves were not stored, except for those of \S\ref{app:repro-archive}
+(item~(2) of Section~\ref{ssec:ver-limits}).
+%%% END
+
+%%% EDIT M1 file=main.tex  (bibliography entry used by \cite{zenodo})
+%%% OLD
+\bibitem{repo} \texttt{erdos-1159} repository, \repo.
+%%% NEW
+\bibitem{repo} \texttt{erdos-1159} repository, \repo.
+\bibitem{zenodo} J.~Manji Jung, $c(\mathrm{PG}(2,13))=5$: programs, certificates, logs and stored clausal proofs,
+  Zenodo, doi:10.5281/zenodo.XXXX.
+%%% END
+
+% ---------------------------------------------------------------------------------------------------------------------
+% Places OUTSIDE sec_09 / app_A that must change together with these edits (line numbers of the current files):
+%  * sec_07_cases.tex: proof of Prop. prop:A724, paragraph "t_4=38" (about lines 220-300), and "Status of route A"
+%    items (i) and (iii): replacement text in compute/pg13_final/c724_t38/c724_t38_snippet.tex; around line 886
+%    ("three places" for (P1)) -> "two places"; Remark rem:A724T2 still says the T = 3 certificate is not archived.
+%  * sec_07_cases.tex, after Prop. prop:B627b: replacement text in compute/pg13_final/c627_t40/paper_snippet_627.tex,
+%    but with "$274{,}092$ variables and $4{,}880{,}335$ clauses" instead of "$282{,}711$ ... $4{,}896{,}559$".
+%  * sec_08_main.tex lines 279-281, 322, 434-442 (the survivor of 7-24, t4 = 38 and (P1)); and the item of its list
+%    that corresponds to item (2) of ssec:ver-limits (proofs not stored).
+%  * Table tab:A724 (sec_07): the t4 = 38 row, if it shows the T = 3 tree as the certificate used.
+%  * The PDF (main.pdf) must be rebuilt after the edits; the archive bundles are then rebuilt with make_bundle.sh.

@@ -1,0 +1,15 @@
+{'file': 'PG2_47_cap6_129pts.txt', 'p': 47, 'n': 129, 'lo': 1, 'hi': 6, 'core': 6, 'bound': 6, 'status': 'OPTIMAL', 'spec': {6: 1}, 'secs': 1.8}
+{'file': 'p59_K7.txt', 'p': 59, 'n': 195, 'lo': 1, 'hi': 7, 'core': 7, 'bound': 7, 'status': 'OPTIMAL', 'spec': {7: 1}, 'secs': 6.1}
+{'file': 'p71_K7.txt', 'p': 71, 'n': 189, 'lo': 1, 'hi': 7, 'core': 21, 'bound': 21, 'status': 'OPTIMAL', 'spec': {3: 28, 4: 21}, 'secs': 4.0}
+{'file': 'p73_K7.txt', 'p': 73, 'n': 252, 'lo': 1, 'hi': 7, 'core': 9, 'bound': 133, 'status': 'FEASIBLE', 'spec': {3: 12}, 'secs': 60.1}
+{'file': 'p83_K7.txt', 'p': 83, 'n': 304, 'lo': 1, 'hi': 7, 'core': 7, 'bound': 186, 'status': 'FEASIBLE', 'spec': {7: 1}, 'secs': 60.1}
+{'file': 'p89_K7.txt', 'p': 89, 'n': 285, 'lo': 1, 'hi': 7, 'core': 7, 'bound': 162, 'status': 'FEASIBLE', 'spec': {7: 1}, 'secs': 60.1}
+{'file': 'p97_K7.txt', 'p': 97, 'n': 237, 'lo': 1, 'hi': 7, 'core': 9, 'bound': 9, 'status': 'OPTIMAL', 'spec': {3: 12}, 'secs': 9.3}
+{'file': 'p101_K7.txt', 'p': 101, 'n': 327, 'lo': 1, 'hi': 7, 'core': 7, 'bound': 129, 'status': 'FEASIBLE', 'spec': {7: 1}, 'secs': 60.2}
+{'file': 'p103_K7.txt', 'p': 103, 'n': 315, 'lo': 1, 'hi': 7, 'core': 7, 'bound': 105, 'status': 'FEASIBLE', 'spec': {7: 1}, 'secs': 60.3}
+{'file': 'p107_K7.txt', 'p': 107, 'n': 381, 'lo': 1, 'hi': 7, 'core': 7, 'bound': 112, 'status': 'FEASIBLE', 'spec': {7: 1}, 'secs': 60.2}
+{'file': 'p109_K7.txt', 'p': 109, 'n': 399, 'lo': 1, 'hi': 7, 'core': 7, 'bound': 154, 'status': 'FEASIBLE', 'spec': {7: 1}, 'secs': 60.2}
+{'file': 'p113_K7.txt', 'p': 113, 'n': 381, 'lo': 1, 'hi': 7, 'core': 5, 'bound': 134, 'status': 'FEASIBLE', 'spec': {5: 1}, 'secs': 60.2}
+{'file': 'p137_K7.txt', 'p': 137, 'n': 438, 'lo': 1, 'hi': 7, 'core': 6, 'bound': 140, 'status': 'FEASIBLE', 'spec': {6: 1}, 'secs': 60.4}
+{'file': 'p139_K7.txt', 'p': 139, 'n': 453, 'lo': 1, 'hi': 7, 'core': 5, 'bound': 142, 'status': 'FEASIBLE', 'spec': {5: 1}, 'secs': 60.4}
+{'file': 'p151_K8_kr_3.txt', 'p': 151, 'n': 602, 'lo': 1, 'hi': 8, 'core': 8, 'bound': 302, 'status': 'FEASIBLE', 'spec': {8: 1}, 'secs': 60.7}

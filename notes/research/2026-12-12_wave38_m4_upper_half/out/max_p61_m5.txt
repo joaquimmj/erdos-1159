@@ -1,0 +1,1 @@
+p 61 m 5 g=diag(1,w^1,w^2) orbits 759 lineorbits 759 mode max status UNKNOWN obj None bound 240.0

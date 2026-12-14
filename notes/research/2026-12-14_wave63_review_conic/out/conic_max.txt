@@ -1,0 +1,12 @@
+q=27 (1..4)-set, |S|=54: max |S cap conic| (all triples) = 12
+q=9 set #0 |S|=18 maxload=4: max conic = 7
+q=9 set #1 |S|=18 maxload=4: max conic = 7
+q=9 set #2 |S|=18 maxload=4: max conic = 7
+q=9 set #3 |S|=18 maxload=4: max conic = 7
+q=9 set #4 |S|=28 maxload=4: max conic = 10
+q=9 set #5 |S|=18 maxload=4: max conic = 7
+p=7 q7_cap4.txt |S|=16: max conic = 7
+p=11 q11_cap4.txt |S|=21: max conic = 8
+p=13 q13_cap5.txt |S|=29: max conic = 8
+p=17 q17_cap5.txt |S|=44: max conic = 11
+p=19 q19_cap5.txt |S|=50: max conic = 11

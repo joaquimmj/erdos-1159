@@ -1,0 +1,20 @@
+p=11 r=3 C=6: SAT for 1/10 values of e; {8: (True, 44, 0.0, 24)} orbits 8 max t 0.0
+p=11 r=4 C=6: SAT for 0/10 values of e;  orbits 6 max t 0.0
+p=11 r=6 C=6: SAT for 0/10 values of e;  orbits 4 max t 0.0
+p=11 r=12 C=6: SAT for 0/10 values of e;  orbits 2 max t 0.0
+p=13 r=7 C=6: SAT for 0/12 values of e;  orbits 4 max t 0.0
+p=13 r=14 C=6: SAT for 0/12 values of e;  orbits 2 max t 0.0
+p=17 r=3 C=6: SAT for 1/16 values of e; {5: (True, 102, 0.87, 36)} orbits 12 max t 0.87
+p=17 r=6 C=6: SAT for 0/16 values of e;  orbits 6 max t 0.0
+p=17 r=9 C=6: SAT for 0/16 values of e;  orbits 4 max t 0.0
+p=17 r=18 C=6: SAT for 0/16 values of e;  orbits 2 max t 0.0
+p=19 r=4 C=6: SAT for 0/18 values of e;  orbits 10 max t 0.04
+p=19 r=5 C=6: SAT for 1/18 values of e; {14: (True, 76, 0.66, 40)} orbits 8 max t 0.66
+p=19 r=10 C=6: SAT for 0/18 values of e;  orbits 4 max t 0.0
+p=19 r=20 C=6: SAT for 0/18 values of e;  orbits 2 max t 0.0
+p=23 r=3 timeout
+p=23 r=4 C=6: SAT for 0/22 values of e;  orbits 12 max t 0.16
+p=23 r=6 C=6: SAT for 0/22 values of e;  orbits 8 max t 0.13
+p=23 r=8 C=6: SAT for 0/22 values of e;  orbits 6 max t 0.02
+p=23 r=12 C=6: SAT for 0/22 values of e;  orbits 4 max t 0.0
+p=23 r=24 C=6: SAT for 0/22 values of e;  orbits 2 max t 0.0

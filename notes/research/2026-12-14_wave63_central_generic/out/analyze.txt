@@ -1,0 +1,35 @@
+q7_cap4.txt                q= 7 s=16 t=[23, 9, 13, 12] D=22 D/q=3.14 u=-0.08 central=1 res=0 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=9 (lb 9) (2q-kappa=5) |Z_L|=9 kappaDelta=12 k=1 H_Z(k)=3<=|Z_L|/2:True e=3 solver=OPTIMAL
+q7_cap4_k5_s16.txt         q= 7 s=16 t=[23, 9, 13, 12] D=22 D/q=3.14 u=-0.08 central=1 res=0 |Z|=1 |Zout|=0 mindelta_off=1 | kappa<=9 (lb 9) (2q-kappa=5) |Z_L|=8 kappaDelta=13 k=1 H_Z(k)=3<=|Z_L|/2:True e=2 solver=OPTIMAL
+q7_cap4_k5_s17.txt         q= 7 s=17 t=[20, 10, 12, 15] D=22 D/q=3.14 u=+0.08 central=1 res=1 |Z|=0 |Zout|=2 mindelta_off=0 | kappa<=9 (lb 9) (2q-kappa=5) |Z_L|=9 kappaDelta=inf k=1 H_Z(k)=3<=|Z_L|/2:True e=3 solver=OPTIMAL
+q7_cap4_k6_s19.txt         q= 7 s=19 t=[16, 9, 10, 22] D=19 D/q=2.71 u=+0.38 central=1 res=0 |Z|=3 |Zout|=0 mindelta_off=1 | kappa<=9 (lb 9) (2q-kappa=5) |Z_L|=9 kappaDelta=11 k=1 H_Z(k)=3<=|Z_L|/2:True e=3 solver=OPTIMAL
+q7_cap4_k6_s20.txt         q= 7 s=20 t=[14, 10, 6, 27] D=16 D/q=2.29 u=+0.53 central=1 res=1 |Z|=0 |Zout|=3 mindelta_off=0 | kappa<=8 (lb 8) (2q-kappa=6) |Z_L|=12 kappaDelta=inf k=2 H_Z(k)=6<=|Z_L|/2:True e=3 solver=OPTIMAL
+q11_cap4.txt               q=11 s=21 t=[84, 0, 28, 21] D=28 D/q=2.55 u=-0.42 central=1 res=2 |Z|=0 |Zout|=28 mindelta_off=0 | kappa<=16 (lb 13) (2q-kappa=6) |Z_L|=15 kappaDelta=inf k=2 H_Z(k)=6<=|Z_L|/2:True e=4 solver=TIMELIMIT
+sets_q8#0                  q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=13 kappaDelta=14 solver=OPTIMAL
+sets_q8#1                  q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=13 kappaDelta=14 solver=OPTIMAL
+sets_q8#2                  q= 8 s=18 t=[31, 12, 13, 17] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=2 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=10 kappaDelta=inf solver=OPTIMAL
+sets_q8#3                  q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=8 kappaDelta=inf solver=OPTIMAL
+sets_q8#4                  q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=8 kappaDelta=inf solver=OPTIMAL
+sets_q8#5                  q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=8 kappaDelta=inf solver=OPTIMAL
+sets_q8#6                  q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=8 kappaDelta=inf solver=OPTIMAL
+sets_q8#7                  q= 8 s=18 t=[29, 18, 7, 19] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=10 kappaDelta=inf solver=OPTIMAL
+sets_q8#8                  q= 8 s=18 t=[31, 12, 13, 17] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=2 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=10 kappaDelta=inf solver=OPTIMAL
+sets_q8#9                  q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=13 kappaDelta=14 solver=OPTIMAL
+sets_q8#10                 q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=12 kappaDelta=14 solver=OPTIMAL
+sets_q8#11                 q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=13 kappaDelta=14 solver=OPTIMAL
+sets_q8#12                 q= 8 s=18 t=[31, 12, 13, 17] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=2 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=10 kappaDelta=inf solver=OPTIMAL
+sets_q8#13                 q= 8 s=18 t=[29, 18, 7, 19] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=8 kappaDelta=inf solver=OPTIMAL
+sets_q8#14                 q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=12 kappaDelta=14 solver=OPTIMAL
+sets_q8#15                 q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=12 kappaDelta=14 solver=OPTIMAL
+sets_q8#16                 q= 8 s=18 t=[31, 12, 13, 17] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=2 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=11 kappaDelta=inf solver=OPTIMAL
+sets_q8#17                 q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=13 kappaDelta=14 solver=OPTIMAL
+sets_q8#18                 q= 8 s=18 t=[31, 12, 13, 17] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=2 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=10 kappaDelta=inf solver=OPTIMAL
+sets_q8#19                 q= 8 s=18 t=[29, 18, 7, 19] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=9 kappaDelta=inf solver=OPTIMAL
+sets_q8#20                 q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=8 kappaDelta=inf solver=OPTIMAL
+sets_q8#21                 q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=9 kappaDelta=inf solver=OPTIMAL
+sets_q8#22                 q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=10 kappaDelta=inf solver=OPTIMAL
+sets_q8#23                 q= 8 s=23 t=[23, 1, 14, 35] D=15 D/q=1.88 u=+0.63 central=1 res=1 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=10 (lb 10) (2q-kappa=6) |Z_L|=13 kappaDelta=14 solver=OPTIMAL
+sets_q8#24                 q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=11 kappaDelta=inf solver=OPTIMAL
+sets_q8#25                 q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=10 kappaDelta=inf solver=OPTIMAL
+sets_q8#26                 q= 8 s=18 t=[30, 15, 10, 18] D=25 D/q=3.12 u=-0.07 central=1 res=2 |Z|=0 |Zout|=4 mindelta_off=0 | kappa<=11 (lb 11) (2q-kappa=5) |Z_L|=9 kappaDelta=inf solver=OPTIMAL
+sets_q9#0                  q= 9 s=18 t=[50, 9, 16, 16] D=25 D/q=2.78 u=-0.33 central=1 res=2 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=13 (lb 11) (2q-kappa=5) |Z_L|=10 kappaDelta=inf solver=OPTIMAL,TIMELIMIT
+sets_q9#1                  q= 9 s=18 t=[50, 9, 16, 16] D=25 D/q=2.78 u=-0.33 central=1 res=2 |Z|=0 |Zout|=0 mindelta_off=1 | kappa<=13 (lb 13) (2q-kappa=5) |Z_L|=11 kappaDelta=inf solver=OPTIMAL,TIMELIMIT

@@ -1,0 +1,5 @@
+twograph coset9: 26 coset18-type(|U|=18,|U+U|=18): 0 k>=6 & s<2k-1: 25974 of 121082
+ls72 coset9: 0 coset18-type(|U|=18,|U+U|=18): 0 k>=6 & s<2k-1: 23709 of 194329
+ls80 coset9: 0 coset18-type(|U|=18,|U+U|=18): 0 k>=6 & s<2k-1: 31342 of 208959
+random54 coset9: 0 coset18-type(|U|=18,|U+U|=18): 0 k>=6 & s<2k-1: 37575 of 189693
+random80 coset9: 0 coset18-type(|U|=18,|U+U|=18): 0 k>=6 & s<2k-1: 42212 of 214682

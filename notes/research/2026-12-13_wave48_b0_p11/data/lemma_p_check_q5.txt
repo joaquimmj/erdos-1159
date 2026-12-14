@@ -1,0 +1,4 @@
+0:0,1 1:0,1 2:0,1 affine=5 0.0s
+0:0,1 1:0,1 2:1,2 affine=4 0.0s
+0:0,1 1:0,1 2:2,3 affine=11 0.0s
+q=5: 3 cubes, 36 models, 10 G-orbits

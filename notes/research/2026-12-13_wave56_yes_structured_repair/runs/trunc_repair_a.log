@@ -1,0 +1,6 @@
+p=101 REPAIR K 6 fixed 1 bestcost 371 size 308 added 67 removed 0 iters 2244928 time 90.0
+p=101 REPAIR K 6 fixed 0 bestcost 288 size 301 added 295 removed 235 iters 2070080 time 90.0
+p=101 control REPAIR K 6 fixed 0 bestcost 95 size 237 added 237 removed 0 iters 2341504 time 90.0
+p=151 REPAIR K 7 fixed 1 bestcost 547 size 522 added 46 removed 0 iters 2199424 time 90.0
+p=151 REPAIR K 7 fixed 0 bestcost 286 size 512 added 503 removed 467 iters 1326912 time 90.0
+Terminated

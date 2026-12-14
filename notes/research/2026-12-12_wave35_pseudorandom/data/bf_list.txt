@@ -1,0 +1,6 @@
+q   27  agreement histogram over the q^2 non-vertical lines: {1: 469, 2: 26, 3: 26, 4: 208}  P(0) = 0.0000  max = 4
+q    9  agreement histogram over the q^2 non-vertical lines: {0: 16, 1: 5, 2: 40, 3: 16, 5: 4}  P(0) = 0.1975  max = 5
+q   31  agreement histogram over the q^2 non-vertical lines: {0: 140, 1: 241, 2: 300, 3: 90, 4: 180, 6: 10}  P(0) = 0.1457  max = 6
+q  101  agreement histogram over the q^2 non-vertical lines: {0: 1200, 1: 3251, 2: 2700, 3: 1000, 4: 1800, 5: 50, 6: 200}  P(0) = 0.1176  max = 6
+q  307  agreement histogram over the q^2 non-vertical lines: {0: 9384, 1: 33049, 2: 23256, 3: 11934, 4: 13464, 6: 3162}  P(0) = 0.0996  max = 6
+q  499  agreement histogram over the q^2 non-vertical lines: {0: 29216, 1: 80677, 2: 61752, 3: 28386, 4: 42828, 6: 6142}  P(0) = 0.1173  max = 6

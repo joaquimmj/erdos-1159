@@ -1,0 +1,18 @@
+q=47 k=2 aff bestcap>7
+q=47 k=3 aff bestcap=6 count=3 example a2=4 u2=0 a3=43 u3=0
+q=47 k=4 aff bestcap=7 count=24 example a2=2 u2=0 a3=27 u3=0
+q=47 k=5 aff bestcap=6 count=3 example a2=11 u2=0 a3=25 u3=0
+q=47 k=6 aff bestcap=7 count=6 example a2=7 u2=0 a3=22 u3=0
+q=47 k=7 aff bestcap=7 count=3 example a2=20 u2=0 a3=41 u3=0
+q=47 k=8 aff bestcap=7 count=24 example a2=3 u2=0 a3=27 u3=0
+q=47 k=9 aff bestcap=7 count=6 example a2=15 u2=0 a3=17 u3=0
+q=47 k=10 aff bestcap=6 count=3 example a2=2 u2=0 a3=38 u3=0
+q=47 k=12 aff bestcap=7 count=6 example a2=3 u2=0 a3=27 u3=0
+q=47 k=14 aff bestcap=7 count=3 example a2=4 u2=0 a3=22 u3=0
+q=47 k=23 aff bestcap>7
+q=47 k=24 aff bestcap>7
+q=47 k=39 aff bestcap=7 count=24 example a2=3 u2=0 a3=27 u3=0
+q=47 k=42 aff bestcap=6 count=3 example a2=11 u2=0 a3=25 u3=0
+q=47 k=43 aff bestcap=7 count=24 example a2=2 u2=0 a3=27 u3=0
+q=47 k=44 aff bestcap=6 count=3 example a2=4 u2=0 a3=43 u3=0
+q=47 k=45 aff bestcap>7

@@ -1,0 +1,100 @@
+q11_cap4.txt             p= 11 s= 21 d=2  m*=  8  |S∩E|=  8  |E(F_p)|= 12  rational singular pts=0  m*/p=0.73  m*/s=0.38
+q11_cap4.txt             p= 11 s= 21 d=3  m*= 12  |S∩E|= 12  |E(F_p)|= 13  rational singular pts=1  m*/p=1.09  m*/s=0.57
+q11_cap4.txt             p= 11 s= 21 d=4  m*= 16  |S∩E|= 16  |E(F_p)|= 20  rational singular pts=0  m*/p=1.45  m*/s=0.76
+q13_cap5.txt             p= 13 s= 29 d=2  m*=  8  |S∩E|=  8  |E(F_p)|= 14  rational singular pts=0  m*/p=0.62  m*/s=0.28
+q13_cap5.txt             p= 13 s= 29 d=3  m*= 14  |S∩E|= 14  |E(F_p)|= 19  rational singular pts=0  m*/p=1.08  m*/s=0.48
+q13_cap5.txt             p= 13 s= 29 d=4  m*= 19  |S∩E|= 19  |E(F_p)|= 25  rational singular pts=0  m*/p=1.46  m*/s=0.66
+PG2_11_cap5_s21_1.txt    p= 11 s= 21 d=2  m*=  6  |S∩E|=  6  |E(F_p)|= 12  rational singular pts=0  m*/p=0.55  m*/s=0.29
+PG2_11_cap5_s21_1.txt    p= 11 s= 21 d=3  m*= 12  |S∩E|= 12  |E(F_p)|= 12  rational singular pts=0  m*/p=1.09  m*/s=0.57
+PG2_11_cap5_s21_1.txt    p= 11 s= 21 d=4  m*= 16  |S∩E|= 16  |E(F_p)|= 20  rational singular pts=0  m*/p=1.45  m*/s=0.76
+PG2_11_cap5_s33_1.txt    p= 11 s= 33 d=2  m*=  9  |S∩E|=  9  |E(F_p)|= 12  rational singular pts=0  m*/p=0.82  m*/s=0.27
+PG2_11_cap5_s33_1.txt    p= 11 s= 33 d=3  m*= 15  |S∩E|= 15  |E(F_p)|= 18  rational singular pts=0  m*/p=1.36  m*/s=0.45
+PG2_11_cap5_s33_1.txt    p= 11 s= 33 d=4  m*= 20  |S∩E|= 20  |E(F_p)|= 23  rational singular pts=0  m*/p=1.82  m*/s=0.61
+PG2_13_cap5_s21_1.txt    p= 13 s= 21 d=2  m*=  6  |S∩E|=  6  |E(F_p)|= 14  rational singular pts=0  m*/p=0.46  m*/s=0.29
+PG2_13_cap5_s21_1.txt    p= 13 s= 21 d=3  m*= 12  |S∩E|= 12  |E(F_p)|= 12  rational singular pts=0  m*/p=0.92  m*/s=0.57
+PG2_13_cap5_s21_1.txt    p= 13 s= 21 d=4  m*= 16  |S∩E|= 16  |E(F_p)|= 20  rational singular pts=0  m*/p=1.23  m*/s=0.76
+PG2_13_cap5_s30_1.txt    p= 13 s= 30 d=2  m*=  9  |S∩E|=  9  |E(F_p)|= 14  rational singular pts=0  m*/p=0.69  m*/s=0.30
+PG2_13_cap5_s30_1.txt    p= 13 s= 30 d=3  m*= 14  |S∩E|= 14  |E(F_p)|= 20  rational singular pts=0  m*/p=1.08  m*/s=0.47
+PG2_13_cap5_s30_1.txt    p= 13 s= 30 d=4  m*= 20  |S∩E|= 20  |E(F_p)|= 24  rational singular pts=0  m*/p=1.54  m*/s=0.67
+PG2_13_cap5_s45_1.txt    p= 13 s= 45 d=2  m*= 12  |S∩E|= 12  |E(F_p)|= 14  rational singular pts=0  m*/p=0.92  m*/s=0.27
+PG2_13_cap5_s45_1.txt    p= 13 s= 45 d=3  m*= 17  |S∩E|= 17  |E(F_p)|= 21  rational singular pts=0  m*/p=1.31  m*/s=0.38
+PG2_13_cap5_s45_1.txt    p= 13 s= 45 d=4  m*= 24  |S∩E|= 24  |E(F_p)|= 27  rational singular pts=0  m*/p=1.85  m*/s=0.53
+PG2_17_cap5_s33_1.txt    p= 17 s= 33 d=2  m*= 10  |S∩E|= 10  |E(F_p)|= 18  rational singular pts=0  m*/p=0.59  m*/s=0.30
+PG2_17_cap5_s33_1.txt    p= 17 s= 33 d=3  m*= 14  |S∩E|= 14  |E(F_p)|= 20  rational singular pts=0  m*/p=0.82  m*/s=0.42
+PG2_17_cap5_s33_1.txt    p= 17 s= 33 d=4  m*= 22  |S∩E|= 22  |E(F_p)|= 26  rational singular pts=0  m*/p=1.29  m*/s=0.67
+PG2_17_cap5_s43_1.txt    p= 17 s= 43 d=2  m*= 10  |S∩E|= 10  |E(F_p)|= 18  rational singular pts=0  m*/p=0.59  m*/s=0.23
+PG2_17_cap5_s43_1.txt    p= 17 s= 43 d=3  m*= 17  |S∩E|= 17  |E(F_p)|= 25  rational singular pts=0  m*/p=1.00  m*/s=0.40
+PG2_17_cap5_s43_1.txt    p= 17 s= 43 d=4  m*= 22  |S∩E|= 22  |E(F_p)|= 32  rational singular pts=0  m*/p=1.29  m*/s=0.51
+PG2_17_cap5_s53_1.txt    p= 17 s= 53 d=2  m*= 12  |S∩E|= 12  |E(F_p)|= 18  rational singular pts=0  m*/p=0.71  m*/s=0.23
+PG2_17_cap5_s53_1.txt    p= 17 s= 53 d=3  m*= 18  |S∩E|= 18  |E(F_p)|= 25  rational singular pts=0  m*/p=1.06  m*/s=0.34
+PG2_17_cap5_s53_1.txt    p= 17 s= 53 d=4  m*= 25  |S∩E|= 25  |E(F_p)|= 34  rational singular pts=0  m*/p=1.47  m*/s=0.47
+PG2_19_cap5_s33_1.txt    p= 19 s= 33 d=2  m*=  8  |S∩E|=  8  |E(F_p)|= 20  rational singular pts=0  m*/p=0.42  m*/s=0.24
+PG2_19_cap5_s33_1.txt    p= 19 s= 33 d=3  m*= 18  |S∩E|= 18  |E(F_p)|= 18  rational singular pts=0  m*/p=0.95  m*/s=0.55
+PG2_19_cap5_s33_1.txt    p= 19 s= 33 d=4  m*= 23  |S∩E|= 23  |E(F_p)|= 32  rational singular pts=0  m*/p=1.21  m*/s=0.70
+PG2_19_cap5_s45_1.txt    p= 19 s= 45 d=2  m*= 12  |S∩E|= 12  |E(F_p)|= 20  rational singular pts=0  m*/p=0.63  m*/s=0.27
+PG2_19_cap5_s45_1.txt    p= 19 s= 45 d=3  m*= 18  |S∩E|= 18  |E(F_p)|= 18  rational singular pts=0  m*/p=0.95  m*/s=0.40
+PG2_19_cap5_s45_1.txt    p= 19 s= 45 d=4  m*= 24  |S∩E|= 24  |E(F_p)|= 40  rational singular pts=0  m*/p=1.26  m*/s=0.53
+PG2_19_cap5_s56_1.txt    p= 19 s= 56 d=2  m*= 13  |S∩E|= 13  |E(F_p)|= 20  rational singular pts=0  m*/p=0.68  m*/s=0.23
+PG2_19_cap5_s56_1.txt    p= 19 s= 56 d=3  m*= 20  |S∩E|= 20  |E(F_p)|= 28  rational singular pts=0  m*/p=1.05  m*/s=0.36
+PG2_19_cap5_s56_1.txt    p= 19 s= 56 d=4  m*= 24  |S∩E|= 24  |E(F_p)|= 40  rational singular pts=0  m*/p=1.26  m*/s=0.43
+PG2_23_cap5_s53_1.txt    p= 23 s= 53 d=2  m*= 12  |S∩E|= 12  |E(F_p)|= 24  rational singular pts=0  m*/p=0.52  m*/s=0.23
+PG2_23_cap5_s53_1.txt    p= 23 s= 53 d=3  m*= 19  |S∩E|= 19  |E(F_p)|= 30  rational singular pts=0  m*/p=0.83  m*/s=0.36
+PG2_23_cap5_s53_1.txt    p= 23 s= 53 d=4  m*= 32  |S∩E|= 32  |E(F_p)|= 48  rational singular pts=0  m*/p=1.39  m*/s=0.60
+PG2_23_cap5_s61_1.txt    p= 23 s= 61 d=2  m*= 16  |S∩E|= 16  |E(F_p)|= 24  rational singular pts=0  m*/p=0.70  m*/s=0.26
+PG2_23_cap5_s61_1.txt    p= 23 s= 61 d=3  m*= 19  |S∩E|= 19  |E(F_p)|= 28  rational singular pts=0  m*/p=0.83  m*/s=0.31
+PG2_23_cap5_s61_1.txt    p= 23 s= 61 d=4  m*= 26  |S∩E|= 26  |E(F_p)|= 47  rational singular pts=1  m*/p=1.13  m*/s=0.43
+PG2_23_cap5_s69_1.txt    p= 23 s= 69 d=2  m*= 12  |S∩E|= 12  |E(F_p)|= 24  rational singular pts=0  m*/p=0.52  m*/s=0.17
+PG2_23_cap5_s69_1.txt    p= 23 s= 69 d=3  m*= 21  |S∩E|= 21  |E(F_p)|= 29  rational singular pts=0  m*/p=0.91  m*/s=0.30
+PG2_23_cap5_s69_1.txt    p= 23 s= 69 d=4  m*= 26  |S∩E|= 26  |E(F_p)|= 41  rational singular pts=0  m*/p=1.13  m*/s=0.38
+PG2_29_cap5_s78_1.txt    p= 29 s= 78 d=2  m*= 13  |S∩E|= 13  |E(F_p)|= 30  rational singular pts=0  m*/p=0.45  m*/s=0.17
+PG2_29_cap5_s78_1.txt    p= 29 s= 78 d=3  m*= 19  |S∩E|= 19  |E(F_p)|= 39  rational singular pts=0  m*/p=0.66  m*/s=0.24
+PG2_31_cap5_s75_1.txt    p= 31 s= 75 d=2  m*= 14  |S∩E|= 14  |E(F_p)|= 32  rational singular pts=0  m*/p=0.45  m*/s=0.19
+PG2_31_cap5_s75_1.txt    p= 31 s= 75 d=3  m*= 21  |S∩E|= 21  |E(F_p)|= 40  rational singular pts=0  m*/p=0.68  m*/s=0.28
+PG2_31_cap5_s77_1.txt    p= 31 s= 77 d=2  m*= 16  |S∩E|= 16  |E(F_p)|= 32  rational singular pts=0  m*/p=0.52  m*/s=0.21
+PG2_31_cap5_s77_1.txt    p= 31 s= 77 d=3  m*= 21  |S∩E|= 21  |E(F_p)|= 27  rational singular pts=0  m*/p=0.68  m*/s=0.27
+PG2_37_cap5_s77_1.txt    p= 37 s= 77 d=2  m*= 12  |S∩E|= 12  |E(F_p)|= 38  rational singular pts=0  m*/p=0.32  m*/s=0.16
+PG2_37_cap5_s77_1.txt    p= 37 s= 77 d=3  m*= 21  |S∩E|= 21  |E(F_p)|= 39  rational singular pts=0  m*/p=0.57  m*/s=0.27
+PG2_37_cap5_s93_1.txt    p= 37 s= 93 d=2  m*= 12  |S∩E|= 12  |E(F_p)|= 38  rational singular pts=0  m*/p=0.32  m*/s=0.13
+PG2_37_cap5_s93_1.txt    p= 37 s= 93 d=3  m*= 27  |S∩E|= 27  |E(F_p)|= 27  rational singular pts=0  m*/p=0.73  m*/s=0.29
+PG2_43_cap5_s101_1.txt   p= 43 s=101 d=2  m*= 14  |S∩E|= 14  |E(F_p)|= 44  rational singular pts=0  m*/p=0.33  m*/s=0.14
+PG2_43_cap5_s101_1.txt   p= 43 s=101 d=3  m*= 21  |S∩E|= 21  |E(F_p)|= 48  rational singular pts=0  m*/p=0.49  m*/s=0.21
+p41_K5.txt               p= 41 s= 99 d=2  m*= 14  |S∩E|= 14  |E(F_p)|= 42  rational singular pts=0  m*/p=0.34  m*/s=0.14
+p41_K5.txt               p= 41 s= 99 d=3  m*= 23  |S∩E|= 23  |E(F_p)|= 50  rational singular pts=0  m*/p=0.56  m*/s=0.23
+p59_K7.txt               p= 59 s=195 d=2  m*= 20  |S∩E|= 20  |E(F_p)|= 60  rational singular pts=0  m*/p=0.34  m*/s=0.10
+p59_K7.txt               p= 59 s=195 d=3  m*= 25  |S∩E|= 25  |E(F_p)|= 74  rational singular pts=0  m*/p=0.42  m*/s=0.13
+p71_K7.txt               p= 71 s=189 d=2  m*= 16  |S∩E|= 16  |E(F_p)|= 72  rational singular pts=0  m*/p=0.23  m*/s=0.08
+p71_K7.txt               p= 71 s=189 d=3  m*= 27  |S∩E|= 27  |E(F_p)|= 63  rational singular pts=0  m*/p=0.38  m*/s=0.14
+p73_K7.txt               p= 73 s=252 d=2  m*= 20  |S∩E|= 20  |E(F_p)|= 74  rational singular pts=0  m*/p=0.27  m*/s=0.08
+p73_K7.txt               p= 73 s=252 d=3  m*= 90  |S∩E|= 90  |E(F_p)|= 90  rational singular pts=0  m*/p=1.23  m*/s=0.36
+p83_K7.txt               p= 83 s=304 d=2  m*= 17  |S∩E|= 17  |E(F_p)|= 84  rational singular pts=0  m*/p=0.20  m*/s=0.06
+p83_K7.txt               p= 83 s=304 d=3  m*= 27  |S∩E|= 27  |E(F_p)|= 96  rational singular pts=0  m*/p=0.33  m*/s=0.09
+p89_K7.txt               p= 89 s=285 d=2  m*= 24  |S∩E|= 24  |E(F_p)|= 90  rational singular pts=0  m*/p=0.27  m*/s=0.08
+p89_K7.txt               p= 89 s=285 d=3  m*= 24  |S∩E|= 31  |E(F_p)|=178  rational singular pts=2  m*/p=0.27  m*/s=0.08
+p97_K7.txt               p= 97 s=237 d=2  m*= 16  |S∩E|= 16  |E(F_p)|= 98  rational singular pts=0  m*/p=0.16  m*/s=0.07
+p97_K7.txt               p= 97 s=237 d=3  m*= 28  |S∩E|= 28  |E(F_p)|= 93  rational singular pts=0  m*/p=0.29  m*/s=0.12
+p101_K7.txt              p=101 s=327 d=2  m*= 24  |S∩E|= 24  |E(F_p)|=102  rational singular pts=0  m*/p=0.24  m*/s=0.07
+p101_K7.txt              p=101 s=327 d=3  m*= 25  |S∩E|= 25  |E(F_p)|=117  rational singular pts=0  m*/p=0.25  m*/s=0.08
+p103_K7.txt              p=103 s=315 d=2  m*= 18  |S∩E|= 18  |E(F_p)|=104  rational singular pts=0  m*/p=0.17  m*/s=0.06
+p103_K7.txt              p=103 s=315 d=3  m*= 24  |S∩E|= 24  |E(F_p)|=120  rational singular pts=0  m*/p=0.23  m*/s=0.08
+p107_K7.txt              p=107 s=381 d=2  m*= 17  |S∩E|= 17  |E(F_p)|=108  rational singular pts=0  m*/p=0.16  m*/s=0.04
+p107_K7.txt              p=107 s=381 d=3  m*= 24  |S∩E|= 24  |E(F_p)|=117  rational singular pts=0  m*/p=0.22  m*/s=0.06
+p109_K7.txt              p=109 s=399 d=2  m*= 17  |S∩E|= 17  |E(F_p)|=110  rational singular pts=0  m*/p=0.16  m*/s=0.04
+p109_K7.txt              p=109 s=399 d=3  m*= 26  |S∩E|= 26  |E(F_p)|=130  rational singular pts=0  m*/p=0.24  m*/s=0.07
+p113_K7.txt              p=113 s=381 d=2  m*= 24  |S∩E|= 24  |E(F_p)|=114  rational singular pts=0  m*/p=0.21  m*/s=0.06
+p113_K7.txt              p=113 s=381 d=3  m*= 24  |S∩E|= 31  |E(F_p)|=228  rational singular pts=0  m*/p=0.21  m*/s=0.06
+p137_K7.txt              p=137 s=438 d=2  m*= 18  |S∩E|= 18  |E(F_p)|=138  rational singular pts=0  m*/p=0.13  m*/s=0.04
+p137_K7.txt              p=137 s=438 d=3  m*= 24  |S∩E|= 24  |E(F_p)|=157  rational singular pts=0  m*/p=0.18  m*/s=0.05
+p139_K7.txt              p=139 s=453 d=2  m*= 21  |S∩E|= 21  |E(F_p)|=140  rational singular pts=0  m*/p=0.15  m*/s=0.05
+p139_K7.txt              p=139 s=453 d=3  m*= 25  |S∩E|= 25  |E(F_p)|=151  rational singular pts=0  m*/p=0.18  m*/s=0.06
+p151_K8_kr_3.txt         p=151 s=602 d=2  m*= 20  |S∩E|= 20  |E(F_p)|=152  rational singular pts=0  m*/p=0.13  m*/s=0.03
+p151_K8_kr_3.txt         p=151 s=602 d=3  m*=151  |S∩E|=151  |E(F_p)|=152  rational singular pts=1  m*/p=1.00  m*/s=0.25
+p157_K8_kr_3.txt         p=157 s=626 d=2  m*= 22  |S∩E|= 22  |E(F_p)|=158  rational singular pts=0  m*/p=0.14  m*/s=0.04
+p157_K8_kr_3.txt         p=157 s=626 d=3  m*=157  |S∩E|=157  |E(F_p)|=158  rational singular pts=1  m*/p=1.00  m*/s=0.25
+p167_K8_kr_3.txt         p=167 s=666 d=2  m*= 20  |S∩E|= 20  |E(F_p)|=168  rational singular pts=0  m*/p=0.12  m*/s=0.03
+p167_K8_kr_3.txt         p=167 s=666 d=3  m*=167  |S∩E|=167  |E(F_p)|=168  rational singular pts=1  m*/p=1.00  m*/s=0.25
+p179_K8_kr_3.txt         p=179 s=714 d=2  m*= 20  |S∩E|= 20  |E(F_p)|=180  rational singular pts=0  m*/p=0.11  m*/s=0.03
+p179_K8_kr_3.txt         p=179 s=714 d=3  m*=179  |S∩E|=179  |E(F_p)|=180  rational singular pts=1  m*/p=1.00  m*/s=0.25
+p181_K8_kr_3.txt         p=181 s=722 d=2  m*= 24  |S∩E|= 24  |E(F_p)|=182  rational singular pts=0  m*/p=0.13  m*/s=0.03
+p181_K8_kr_3.txt         p=181 s=722 d=3  m*=181  |S∩E|=181  |E(F_p)|=182  rational singular pts=1  m*/p=1.00  m*/s=0.25
+p193_K8_kr_3.txt         p=193 s=770 d=2  m*= 22  |S∩E|= 22  |E(F_p)|=194  rational singular pts=0  m*/p=0.11  m*/s=0.03
+p193_K8_kr_3.txt         p=193 s=770 d=3  m*=193  |S∩E|=193  |E(F_p)|=194  rational singular pts=1  m*/p=1.00  m*/s=0.25

@@ -1,0 +1,1 @@
+{"q": 7, "centres": [49], "d": 3, "k": 1, "exact_lines": 8, "far_lines": 49, "vars": 449, "rows": 701, "opb": "7fd72761b1518ced", "sec": 40.12, "status": "UNSATISFIABLE", "units": [0, 1, 7], "encoding": "unary", "solver": "roundingsat"}

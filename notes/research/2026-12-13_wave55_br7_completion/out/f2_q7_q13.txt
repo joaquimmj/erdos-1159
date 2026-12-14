@@ -1,0 +1,43 @@
+# sig_dir(N) = 2N-3-nu_N, min over 4 lines (max-load, min-load, random, x=0 line (1:0:0)); collinear U excluded only on lines with > 2N-3 points of A (others cannot violate); [lo,hi] if not proved
+q7_cap4 q=7 |S|=16 C=4  N=[3, 4]  (DM load-hist L1=0)
+   W    |X|= 16  sig_dir: 0m  0m
+   NT   |X|= 19  sig_dir: 0m  0m
+   NTm  |X|= 16  sig_dir: 0m  0m
+   RW   |X|= 16  sig_dir: 0m  0m
+   DM   |X|= 16  sig_dir: 0m  0m
+   (8s)
+q11_cap4_Klein q=11 |S|=21 C=4  N=[4, 5, 6]  (DM load-hist L1=42)
+   W    |X|= 21  sig_dir: 0m  2m  2m
+   NT   |X|= 31  sig_dir: 0m  [-3,2]m  [-1,2]m
+   NTm  |X|= 21  sig_dir: 0m  0m  1m
+   RW   |X|= 21  sig_dir: 0m  2m  2m
+   DM   |X|= 21  sig_dir: 0m  2m  2r
+   (49s)
+q13_cap5 q=13 |S|=29 C=5  N=[4, 5, 6, 7]  (DM load-hist L1=6)
+   W    |X|= 29  sig_dir: 0m  1m  2m  4m
+   NT   |X|= 37  sig_dir: [-6,0]m  [-5,0]m  [-4,0]m  [-2,2]m
+   NTm  |X|= 29  sig_dir: [-5,0]m  [-3,0]m  0m  0m
+   RW   |X|= 29  sig_dir: 0m  1m  2m  [3,4]m
+   DM   |X|= 29  sig_dir: 0m  0m  2m  [2,4]m
+   (201s)
+S_A(9) q=9 |S|=18 C=4  N=[4, 5]  (DM load-hist L1=16)
+   W    |X|= 18  sig_dir: -4m  -2m
+   NT   |X|= 25  sig_dir: -2m  0m
+   NTm  |X|= 18  sig_dir: -2m  0m
+   RW   |X|= 18  sig_dir: -1m  1m
+   DM   |X|= 18  sig_dir: -2i  0i
+   (5s)
+Baer(9) q=9 |S|=13 C=4  N=[4, 5]  (DM load-hist L1=60)
+   W    |X|= 13  sig_dir: -4m  -2m
+   NT   |X|= 25  sig_dir: -2m  0m
+   NTm  |X|= 13  sig_dir: -1m  1m
+   RW   |X|= 13  sig_dir: -1m  1m
+   DM   |X|= 13  sig_dir: 0m  2m
+   (4s)
+unital(9) q=9 |S|=28 C=4  N=[4, 5]  (DM load-hist L1=60)
+   W    |X|= 28  sig_dir: -1m  1m
+   NT   |X|= 25  sig_dir: -2m  0m
+   NTm  |X|= 28  sig_dir: -3m  -1m
+   RW   |X|= 28  sig_dir: -3r  -1r
+   DM   |X|= 28  sig_dir: -2m  0m
+   (13s)

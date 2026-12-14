@@ -1,0 +1,28 @@
+# Part 1: eps-supports on Z/p (eps = 1e-3 and 1e-6)
+p=   101 p+1=   102  gauss(eps=0.001): 19+19  interval(eps=0.001): 10+84  gauss(eps=1e-06): 28+28  interval(eps=1e-06): 10+101
+p=  1009 p+1=  1010  gauss(eps=0.001): 59+59  interval(eps=0.001): 32+753  gauss(eps=1e-06): 88+88  interval(eps=1e-06): 32+983
+p= 10007 p+1= 10008  gauss(eps=0.001): 186+186  interval(eps=0.001): 100+6184  gauss(eps=1e-06): 277+277  interval(eps=1e-06): 100+9641
+p=100003 p+1=100004  gauss(eps=0.001): 588+588  interval(eps=0.001): 316+39939  gauss(eps=1e-06): 873+873  interval(eps=1e-06): 316+94620
+# Part 2: mean / min eps-support fraction of pencil spectra on F_p^* (eps = 0.1), standard chart
+p=  7 witness  |S|=  16 mean 0.729 min 0.333
+p=  7 random   |S|=  16 mean 0.854 min 0.667
+p= 11 witness  |S|=  21 mean 0.783 min 0.500
+p= 11 random   |S|=  21 mean 0.742 min 0.400
+p= 13 witness  |S|=  29 mean 0.702 min 0.500
+p= 13 random   |S|=  29 mean 0.679 min 0.583
+p= 17 witness  |S|=  44 mean 0.635 min 0.500
+p= 17 random   |S|=  44 mean 0.670 min 0.438
+p= 19 witness  |S|=  50 mean 0.642 min 0.500
+p= 19 random   |S|=  50 mean 0.611 min 0.444
+p= 23 witness  |S|=  55 mean 0.631 min 0.545
+p= 23 random   |S|=  55 mean 0.634 min 0.455
+p= 29 witness  |S|=  78 mean 0.630 min 0.500
+p= 29 random   |S|=  78 mean 0.621 min 0.464
+p= 31 witness  |S|=  77 mean 0.473 min 0.367
+p= 31 random   |S|=  77 mean 0.636 min 0.500
+p= 41 witness  |S|=  99 mean 0.490 min 0.350
+p= 41 random   |S|=  99 mean 0.628 min 0.525
+p= 59 witness  |S|= 195 mean 0.459 min 0.345
+p= 59 random   |S|= 195 mean 0.607 min 0.483
+p=101 witness  |S|= 327 mean 0.445 min 0.350
+p=101 random   |S|= 327 mean 0.609 min 0.510

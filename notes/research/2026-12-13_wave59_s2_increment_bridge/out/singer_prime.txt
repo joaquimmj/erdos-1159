@@ -1,0 +1,5 @@
+p < 100: 23 primes, 6 with N = p^2+p+1 prime (0.261); first: [5, 17, 41, 59, 71, 89]
+p < 1000: 166 primes, 21 with N = p^2+p+1 prime (0.127); first: [5, 17, 41, 59, 71, 89, 101, 131, 167, 173, 293, 383]
+p < 10000: 1227 primes, 115 with N = p^2+p+1 prime (0.094); first: [5, 17, 41, 59, 71, 89, 101, 131, 167, 173, 293, 383]
+p < 100000: 9590 primes, 704 with N = p^2+p+1 prime (0.073); first: [5, 17, 41, 59, 71, 89, 101, 131, 167, 173, 293, 383]
+p < 3000: 258 of 428 primes have a Singer subgroup with order and index both >= sqrt(p)

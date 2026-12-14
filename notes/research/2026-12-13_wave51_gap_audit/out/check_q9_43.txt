@@ -1,0 +1,2 @@
+D: |W|=25 tau=18 status=OPTIMAL |W u A|=43 min coverage=4 (Ball prime formula (4.5)(10) = 45); points with full pencil inside W u A: 3; coverage histogram [0, 0, 0, 0, 72, 0, 0, 16, 0, 0, 3]
+U: |W|=41 tau=8 status=FEASIBLE |W u A|=49 min coverage=4 (Ball prime formula (4.5)(10) = 45); points with full pencil inside W u A: 0; coverage histogram [0, 0, 0, 0, 37, 19, 12, 12, 8, 3]

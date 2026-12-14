@@ -1,0 +1,8 @@
+q_B(C) = first q (scan) with max_s S_B < 0 ; and annealed analogue
+C=3: q_B=22
+C=4: q_B=48
+C=5: q_B=97
+C=6: q_B=185
+C=7: q_B=340
+C=8: q_B=606
+C=9: q_B=1054

@@ -1,0 +1,90 @@
+# q=101 C=6 nspecs=89 budgets ls=4.0x1 dfs=2.0 cp=3.0
+RESULT q=101 C=6 spec=gl2t:2:-1 nP=5203 nR=5203 SKIP
+RESULT q=101 C=6 spec=gl2t:2:0 nP=2653 nR=2653 SKIP
+RESULT q=101 C=6 spec=gl2t:2:50 nP=2603 nR=2603 SKIP
+RESULT q=101 C=6 spec=gl2t:3:-1 nP=3435 nR=3435 SKIP
+RESULT q=101 C=6 spec=gl2t:3:0 nP=1769 nR=1769 SKIP
+RESULT q=101 C=6 spec=gl2t:4:-1 nP=2653 nR=2653 SKIP
+RESULT q=101 C=6 spec=gl2t:4:0 nP=1353 nR=1353 SKIP
+RESULT q=101 C=6 spec=gl2t:4:25 nP=1327 nR=1327 SKIP
+RESULT q=101 C=6 spec=gl2t:5:-1 nP=2143 nR=2143 SKIP
+RESULT q=101 C=6 spec=gl2t:5:0 nP=1083 nR=1083 UNKNOWN by=cpsat t=12.1
+RESULT q=101 C=6 spec=gl2t:6:-1 nP=1735 nR=1735 SKIP
+RESULT q=101 C=6 spec=gl2t:6:0 nP=919 nR=919 UNKNOWN by=cpsat t=12.1
+RESULT q=101 C=6 spec=gl2t:6:50 nP=869 nR=869 UNKNOWN by=cpsat t=11.3
+RESULT q=101 C=6 spec=gl2t:8:-1 nP=1327 nR=1327 DUP_OF gl2t:4:25
+RESULT q=101 C=6 spec=gl2t:8:0 nP=677 nR=677 UNKNOWN by=cpsat t=10.8
+RESULT q=101 C=6 spec=gl2t:12:-1 nP=885 nR=885 UNKNOWN by=cpsat t=11.0
+RESULT q=101 C=6 spec=gl2t:12:0 nP=469 nR=469 UNKNOWN by=cpsat t=10.7
+RESULT q=101 C=6 spec=gl2t:12:25 nP=443 nR=443 UNKNOWN by=cpsat t=10.9
+RESULT q=101 C=6 spec=gl2t:15:-1 nP=715 nR=715 UNKNOWN by=cpsat t=10.8
+RESULT q=101 C=6 spec=gl2t:15:0 nP=369 nR=369 UNKNOWN by=cpsat t=10.4
+RESULT q=101 C=6 spec=gl2t:24:-1 nP=443 nR=443 UNKNOWN by=cpsat t=10.8
+RESULT q=101 C=6 spec=gl2t:24:0 nP=235 nR=235 UNKNOWN by=cpsat t=10.6
+RESULT q=101 C=6 spec=dg:10:2:1:- nP=1043 nR=1043 UNKNOWN by=cpsat t=10.9
+RESULT q=101 C=6 spec=dg:10:2:1:xz nP=573 nR=573 UNKNOWN by=cpsat t=10.8
+RESULT q=101 C=6 spec=dg:10:2:1:xz:50 nP=523 nR=523 UNKNOWN by=cpsat t=10.6
+RESULT q=101 C=6 spec=dg:10:2:3:- nP=1043 nR=1043 DUP_OF dg:10:2:1:-
+RESULT q=101 C=6 spec=dg:10:5:2:- nP=1083 nR=1083 DUP_OF gl2t:5:0
+RESULT q=101 C=6 spec=dg:20:2:1:- nP=523 nR=523 UNKNOWN by=cpsat t=11.0
+RESULT q=101 C=6 spec=dg:20:2:1:xz nP=313 nR=313 UNKNOWN by=cpsat t=11.1
+RESULT q=101 C=6 spec=dg:20:2:1:xz:50 nP=263 nR=263 UNKNOWN by=cpsat t=10.8
+RESULT q=101 C=6 spec=dg:20:2:3:- nP=523 nR=523 DUP_OF dg:20:2:1:-
+RESULT q=101 C=6 spec=dg:20:4:1:- nP=533 nR=533 UNKNOWN by=cpsat t=11.6
+RESULT q=101 C=6 spec=dg:20:5:4:- nP=553 nR=553 UNKNOWN by=cpsat t=11.0
+RESULT q=101 C=6 spec=dg:20:5:2:- nP=543 nR=543 UNKNOWN by=cpsat t=10.2
+RESULT q=101 C=6 spec=dg:20:4:7:- nP=533 nR=533 DUP_OF dg:20:4:1:-
+RESULT q=101 C=6 spec=dg:20:4:7:xz nP=293 nR=293 UNKNOWN by=cpsat t=10.6
+RESULT q=101 C=6 spec=dg:20:4:7:xz:25 nP=267 nR=267 UNKNOWN by=cpsat t=10.8
+RESULT q=101 C=6 spec=dg:20:4:7:xz:50 nP=293 nR=293 DUP_OF dg:20:4:7:xz
+RESULT q=101 C=6 spec=dg:20:4:7:xz:75 nP=267 nR=267 DUP_OF dg:20:4:7:xz:25
+RESULT q=101 C=6 spec=dg:25:1:2:- nP=415 nR=415 UNKNOWN by=cpsat t=10.5
+RESULT q=101 C=6 spec=dg:25:1:2:yz nP=259 nR=259 UNKNOWN by=cpsat t=10.4
+RESULT q=101 C=6 spec=dg:25:1:3:- nP=415 nR=415 UNKNOWN by=cpsat t=11.0
+RESULT q=101 C=6 spec=dg:25:1:4:- nP=415 nR=415 DUP_OF dg:25:1:2:-
+RESULT q=101 C=6 spec=dg:25:5:1:- nP=431 nR=431 UNKNOWN by=cpsat t=10.8
+RESULT q=101 C=6 spec=dg:25:5:2:- nP=431 nR=431 UNKNOWN by=cpsat t=11.3
+RESULT q=101 C=6 spec=dg:50:2:1:- nP=211 nR=211 UNKNOWN by=cpsat t=10.6
+RESULT q=101 C=6 spec=dg:50:2:1:xz nP=157 nR=157 UNKNOWN by=cpsat t=10.8
+RESULT q=101 C=6 spec=dg:50:2:1:xz:50 nP=107 nR=107 EXHAUSTED by=dfs t=5.6
+RESULT q=101 C=6 spec=dg:50:2:3:- nP=211 nR=211 UNKNOWN by=cpsat t=11.3
+RESULT q=101 C=6 spec=dg:50:2:13:- nP=211 nR=211 DUP_OF dg:50:2:3:-
+RESULT q=101 C=6 spec=dg:50:5:1:- nP=219 nR=219 UNKNOWN by=cpsat t=11.2
+RESULT q=101 C=6 spec=dg:50:5:6:- nP=219 nR=219 DUP_OF dg:50:5:1:-
+RESULT q=101 C=6 spec=dg:50:2:33:- nP=211 nR=211 UNKNOWN by=cpsat t=11.1
+RESULT q=101 C=6 spec=dg:50:2:31:- nP=211 nR=211 DUP_OF dg:50:2:33:-
+RESULT q=101 C=6 spec=dg:50:2:29:- nP=211 nR=211 UNKNOWN by=cpsat t=10.9
+RESULT q=101 C=6 spec=dg:50:2:9:- nP=211 nR=211 DUP_OF dg:50:2:29:-
+RESULT q=101 C=6 spec=dg:50:5:7:- nP=219 nR=219 UNKNOWN by=cpsat t=11.5
+RESULT q=101 C=6 spec=dg:50:5:2:- nP=219 nR=219 DUP_OF dg:50:5:1:-
+RESULT q=101 C=6 spec=dg:50:2:11:- nP=211 nR=211 DUP_OF dg:50:2:33:-
+RESULT q=101 C=6 spec=dg:100:2:1:- nP=107 nR=107 EXHAUSTED by=dfs t=6.9
+RESULT q=101 C=6 spec=dg:100:2:1:xz nP=105 nR=105 EXHAUSTED by=dfs t=6.5
+RESULT q=101 C=6 spec=dg:100:2:1:xz:50 nP=55 nR=55 EXHAUSTED by=dfs t=5.7
+RESULT q=101 C=6 spec=dg:100:2:3:- nP=107 nR=107 EXHAUSTED by=dfs t=5.8
+RESULT q=101 C=6 spec=dg:100:4:1:- nP=109 nR=109 EXHAUSTED by=dfs t=6.1
+RESULT q=101 C=6 spec=dg:100:5:1:- nP=113 nR=113 EXHAUSTED by=dfs t=5.5
+RESULT q=101 C=6 spec=dg:100:5:6:- nP=111 nR=111 EXHAUSTED by=dfs t=6.0
+RESULT q=101 C=6 spec=dg:100:2:19:- nP=107 nR=107 EXHAUSTED by=dfs t=5.9
+RESULT q=101 C=6 spec=dg:100:4:13:- nP=109 nR=109 DUP_OF dg:100:4:1:-
+RESULT q=101 C=6 spec=dg:100:4:37:- nP=109 nR=109 EXHAUSTED by=dfs t=6.0
+RESULT q=101 C=6 spec=dg:100:4:33:- nP=109 nR=109 EXHAUSTED by=dfs t=6.5
+RESULT q=101 C=6 spec=dg:100:2:9:- nP=107 nR=107 EXHAUSTED by=dfs t=6.4
+RESULT q=101 C=6 spec=dg:100:5:7:- nP=111 nR=111 EXHAUSTED by=dfs t=6.2
+RESULT q=101 C=6 spec=dg:100:5:12:- nP=113 nR=113 EXHAUSTED by=dfs t=6.5
+RESULT q=101 C=6 spec=dg:100:4:31:- nP=109 nR=109 EXHAUSTED by=dfs t=6.8
+RESULT q=101 C=6 spec=dg:100:2:13:- nP=107 nR=107 EXHAUSTED by=dfs t=7.6
+RESULT q=101 C=6 spec=dg:100:2:11:- nP=107 nR=107 EXHAUSTED by=dfs t=7.7
+RESULT q=101 C=6 spec=dg:100:2:23:- nP=107 nR=107 DUP_OF dg:100:2:13:-
+RESULT q=101 C=6 spec=dg:100:4:11:- nP=109 nR=109 DUP_OF dg:100:4:31:-
+RESULT q=101 C=6 spec=dg:100:4:7:- nP=109 nR=109 DUP_OF dg:100:4:33:-
+RESULT q=101 C=6 spec=dg:100:5:2:- nP=111 nR=111 EXHAUSTED by=dfs t=7.3
+RESULT q=101 C=6 spec=dg:100:5:8:- nP=113 nR=113 EXHAUSTED by=dfs t=7.3
+RESULT q=101 C=6 spec=dg:100:2:21:- nP=107 nR=107 DUP_OF dg:100:2:13:-
+RESULT q=101 C=6 spec=dg:100:5:9:- nP=113 nR=113 DUP_OF dg:100:5:8:-
+RESULT q=101 C=6 spec=dg:100:5:11:- nP=111 nR=111 DUP_OF dg:100:5:2:-
+RESULT q=101 C=6 spec=dg:100:4:27:- nP=109 nR=109 DUP_OF dg:100:4:37:-
+RESULT q=101 C=6 spec=dg:100:4:27:xz nP=81 nR=81 EXHAUSTED by=dfs t=7.3
+RESULT q=101 C=6 spec=dg:100:4:27:xz:25 nP=55 nR=55 EXHAUSTED by=dfs t=7.3
+RESULT q=101 C=6 spec=dg:100:4:27:xz:50 nP=81 nR=81 DUP_OF dg:100:4:27:xz
+RESULT q=101 C=6 spec=dg:100:4:27:xz:75 nP=55 nR=55 DUP_OF dg:100:4:27:xz:25

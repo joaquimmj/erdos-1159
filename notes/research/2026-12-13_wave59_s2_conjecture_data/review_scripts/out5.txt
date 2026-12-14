@@ -1,0 +1,20 @@
+hesse_p7_C4.txt q 7 C 4 s 12 thr 3.89 adm_best (4, 1, np.float64(7.0), 4) any_best (4, 1, True) pure 3 maxratio 1.000 null 5 maxadmclass 6 0s
+hesse_p7_C5.txt q 7 C 4 s 12 thr 3.89 adm_best (4, 1, np.float64(7.0), 4) any_best (4, 1, True) pure 3 maxratio 1.000 null 5 maxadmclass 6 0s
+A5_p11_C5.txt q 11 C 5 s 21 thr 6.11 adm_best (9, 7, np.float64(17.77), 9) any_best (9, 7, True) pure 0 maxratio 0.506 null 4 maxadmclass 9 0s
+icosa31_p11.txt q 11 C 6 s 31 thr 6.11 adm_best None any_best (6, 14, False) pure 0 maxratio 0.000 null 4 maxadmclass 0 0s
+icosa_p11_C5.txt q 11 C 5 s 21 thr 6.11 adm_best (9, 7, np.float64(17.77), 9) any_best (9, 7, True) pure 0 maxratio 0.506 null 4 maxadmclass 9 0s
+hesse_p13_C5.txt q 13 C 5 s 21 thr 7.22 adm_best (9, 3, np.float64(16.71), 9) any_best (9, 3, True) pure 4 maxratio 1.000 null 4 maxadmclass 10 0s
+p17_C5_s33.txt q 17 C 5 s 33 thr 9.44 adm_best (8, 12, np.float64(27.2), 8) any_best (8, 12, True) pure 0 maxratio 0.294 null 4 maxadmclass 12 1s
+p17_C5_s34.txt q 17 C 5 s 34 thr 9.44 adm_best (5, 12, np.float64(26.15), 5) any_best (5, 12, True) pure 0 maxratio 0.278 null 4 maxadmclass 12 1s
+p17_C5_s35.txt q 17 C 5 s 35 thr 9.44 adm_best (7, 13, np.float64(29.19), 7) any_best (7, 13, True) pure 0 maxratio 0.251 null 4 maxadmclass 13 1s
+A5_p19_C5.txt q 19 C 5 s 45 thr 10.56 adm_best (5, 13, np.float64(28.85), 5) any_best (8, 22, False) pure 0 maxratio 0.176 null 4 maxadmclass 12 2s
+icosa_p19_C5.txt q 19 C 5 s 45 thr 10.56 adm_best (5, 13, np.float64(28.85), 5) any_best (8, 22, False) pure 0 maxratio 0.176 null 4 maxadmclass 12 2s
+hesse_sub_p19_C5.txt q 19 C 5 s 33 thr 10.56 adm_best (8, 10, np.float64(34.55), 8) any_best (8, 10, True) pure 0 maxratio 0.285 null 4 maxadmclass 12 1s
+hesse_p19_C8.txt q 19 C 8 s 48 thr 10.56 adm_best None any_best (15, 24, False) pure 0 maxratio 0.000 null 4 maxadmclass 0 4s
+octa_p23_C5.txt q 23 C 5 s 57 thr 12.78 adm_best (6, 16, np.float64(26.32), 10) any_best (6, 16, True) pure 0 maxratio 0.228 null 4 maxadmclass 15 4s
+p31_K5_octa.txt q 31 C 5 s 77 thr 17.22 adm_best (4, 14, np.float64(30.33), 4) any_best (6, 26, False) pure 0 maxratio 0.133 null 4 maxadmclass 18 14s
+p37_K5_singer_7_1.txt q 37 C 5 s 84 thr 20.56 adm_best (6, 26, np.float64(45.65), 10) any_best (6, 26, True) pure 0 maxratio 0.131 null 4 maxadmclass 29 47s
+icosa_p31_C7.txt q 31 C 7 s 67 thr 17.22 adm_best (25, 29, np.float64(55.49), 25) any_best (29, 33, False) pure 0 maxratio 0.451 null 4 maxadmclass 25 239s
+hesse_p31_C8.txt q 31 C 8 s 57 thr 17.22 adm_best (24, 18, np.float64(45.55), 24) any_best (24, 18, True) pure 0 maxratio 0.538 null 4 maxadmclass 24 34s
+klein_p29_C7.txt q 29 C 7 s 87 thr 16.11 adm_best None any_best (5, 43, False) pure 0 maxratio 0.000 null 4 maxadmclass 0 29s
+icosa_p29_C7.txt q 29 C 6 s 51 thr 16.11 adm_best (22, 16, np.float64(55.48), 22) any_best (22, 16, True) pure 0 maxratio 0.397 null 4 maxadmclass 22 46s
