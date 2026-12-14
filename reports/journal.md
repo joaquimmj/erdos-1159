@@ -238,3 +238,9 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
   inv13_00 UNSAT (certifié), nst3_11_00 SAT (vérifié), nst3_11_01 UNSAT, nst3_17_00 UNSAT, nst3_17_01 UNSAT.
   Les 12 cas ouverts (0–11) n'ont pas abouti : aucun résultat sur c(17).
 - Rappels horaires supprimés.
+
+### 2026-12-14 — Vague 63 lancée (grilles + cas central)
+- Notes externes lues (research/alteration, jusqu'à fc1a5e3 : grid_dispersion, cubic_gap, cubic_joint, conic_mixing, defect_support, defect_deletion, cusp_modes). Non relues indépendamment.
+- Premier constat : la cible « les contraintes d'incidence forcent une proportion positive de grilles fermées » recoupe W5-medial (conjecture T). Les données de W5 (p=11..31) montrent des quasi-STS non cubiques qui ferment les grilles au taux aléatoire ~1/m. C'est un signal contre la cible, à vérifier.
+- Vague 63 (wf_c8f8bb68-8d9) : 3 relectures adversariales de la chaîne externe, 5 pistes (grid_truth, cb_closure, collinear_energy, central_generic, qmodel_test), juge, 2 approfondissements.
+- Les vagues 61 et 62 et le calcul c(17) restent en pause.
