@@ -244,3 +244,8 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Premier constat : la cible « les contraintes d'incidence forcent une proportion positive de grilles fermées » recoupe W5-medial (conjecture T). Les données de W5 (p=11..31) montrent des quasi-STS non cubiques qui ferment les grilles au taux aléatoire ~1/m. C'est un signal contre la cible, à vérifier.
 - Vague 63 (wf_c8f8bb68-8d9) : 3 relectures adversariales de la chaîne externe, 5 pistes (grid_truth, cb_closure, collinear_energy, central_generic, qmodel_test), juge, 2 approfondissements.
 - Les vagues 61 et 62 et le calcul c(17) restent en pause.
+
+### 2026-12-14 — Ligne directe (continuation de la chaîne externe, supposée juste)
+- Lemme 1 (prouvé, vérifié sur 5 ensembles stockés) : tout ensemble bloquant de PG(2,q) a au moins (q²−q)/2 triples colinéaires ; pour |S|≈2p, au moins (p−1)².
+- Réduction : sous les énoncés externes, les deux verrous (grilles, cas central) se ramènent à un seul énoncé E_p(C) : « pas d'ensemble dispersé de taille ≥εp, ≤C points par droite, ≥εp² triples colinéaires ». E_p(4) ⇒ pas de (1..4)-ensemble pour p grand. E_q est faux à q=3^{2j+1}, comme il se doit.
+- Note : notes/research/2026-12-14_wave63_direct/memo.md.
