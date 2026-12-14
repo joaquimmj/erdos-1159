@@ -1,0 +1,29 @@
+{
+ "q27_t3": {
+  "max_conic_sampled": 12,
+  "bezout_bound": 13,
+  "n": 54,
+  "R": 26,
+  "frac_R_pairs_on_exact_R_triples": 0.96
+ },
+ "q81_t3": {
+  "max_conic_sampled": 12,
+  "bezout_bound": 13,
+  "n": 162,
+  "R": 80,
+  "frac_R_pairs_on_exact_R_triples": 0.9873417721518988
+ },
+ "q243_t9": {
+  "max_conic_sampled": 11,
+  "bezout_bound": 37,
+  "n": 486,
+  "R": 242,
+  "frac_R_pairs_on_exact_R_triples": 0.995850622406639
+ },
+ "cusp_trace_q27": {
+  "neg_char_count": 25,
+  "bound_8": 24.392304845413264,
+  "Delta_equals_m_cubed": true,
+  "value_27_in_F27": 0
+ }
+}

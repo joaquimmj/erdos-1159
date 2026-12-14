@@ -1,0 +1,1 @@
+q=27 U=(x,x^3): n=27 L3=117 D=0 CS=0.858 Vinh=0.802 dual_density=0.1546 lam=4.007 R3=0.498 kmax=9 tot=320112 G=320112 n_kappa=27.000 G/n^4=0.6023

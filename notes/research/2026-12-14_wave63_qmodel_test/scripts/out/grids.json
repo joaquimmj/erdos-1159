@@ -1,0 +1,32 @@
+{
+ "graph1_exact3": {
+  "n": 27,
+  "grids": 320112,
+  "density": 0.6023472031702485,
+  "closure": 1.0
+ },
+ "SA27_all": {
+  "n": 54,
+  "grids": 5878080,
+  "density": 0.6912902843401243,
+  "closure": 0.08255
+ },
+ "R27_in_S": {
+  "n": 26,
+  "grids": 213408,
+  "density": 0.46700045516613564,
+  "closure": 0.94415
+ },
+ "q81_t3": {
+  "graph1_closure": 1.0,
+  "SA_all_closure": 0.0329
+ },
+ "q243_t3": {
+  "graph1_closure": 1.0,
+  "SA_all_closure": 0.01725
+ },
+ "q243_t9": {
+  "graph1_closure": 1.0,
+  "SA_all_closure": 0.01645
+ }
+}

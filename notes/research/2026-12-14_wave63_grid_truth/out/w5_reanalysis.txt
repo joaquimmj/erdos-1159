@@ -1,0 +1,15 @@
+sets: 97; medial (kappa>0.35): 17; non-medial: 80
+non-medial: D/m range 0.00..3.59, m*kappa mean 1.48 sd 0.59
+Pearson corr(D/m, m*kappa) = -0.345  (negative would support 'lower defect => more closure')
+  D/m in [0,1.5):  35 sets, m*kappa mean 1.69
+  D/m in [1.5,2.5):  37 sets, m*kappa mean 1.34
+  D/m in [2.5,3.5):   5 sets, m*kappa mean 1.11
+  D/m in [3.5,10):   3 sets, m*kappa mean 1.18
+  p=11: 1 non-medial, mean m*kappa 1.30, mean D/m 0.00
+  p=13: 16 non-medial, mean m*kappa 2.14, mean D/m 0.97
+  p=17: 23 non-medial, mean m*kappa 1.33, mean D/m 1.39
+  p=19: 28 non-medial, mean m*kappa 1.36, mean D/m 1.69
+  p=23: 4 non-medial, mean m*kappa 1.21, mean D/m 2.25
+  p=29: 4 non-medial, mean m*kappa 1.08, mean D/m 3.18
+  p=31: 4 non-medial, mean m*kappa 1.19, mean D/m 3.52
+medial sets D/m: [0.91, 0.91, 0.75, 0.75, 0.75, 0.92, 0.8, 0.8, 0.94, 0.94, 0.94, 1.0, 0.94, 0.94, 0.83, 0.93, 1.17]

@@ -1,0 +1,128 @@
+
+== results/q7_cap4.txt: p=7 s=16 D=22; cubics through >=9 S-points (unique interpolants): 4679
+  a-distribution (smooth-locus points of S on abs. irreducible cubics with >=9 S points): [(9, 1359), (10, 107), (11, 5)]
+  h-distribution: [(0, 24), (1, 165), (2, 243), (3, 656), (4, 383)]
+  cubics with negative leading term p^2/18(1-a)(2-3a): 0; their G values: []
+  cross-pair deviation sum_L kr - a|R|/2: min -19.5, max 16.5; p^1.75=30.1
+  top cubic (1, 6, 3, 2, 0, 3, 0, 5, 2, 5) [smooth, N=11] a=11 h=0 |L|=15 G=0 pred=4.22 pred(|L|,a/N)=-0.00 kr=27 vs 27.5
+     [k]=3.000 vs 3a=4.714; [k(k-1)]=6.000 vs 6a^2=14.816; [r]=0.600 vs 2-a=0.429; [kr]=1.800 vs 3a(2-a)=2.020
+     §6 traces: rho=5, rho-p-2=-4, b_P over R: [-4, -4, -1, -1, -1]; sum|b_P-target|=9 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 4, 5, 3, 2, 5, 0, 2, 0, 2) [smooth, N=11] a=11 h=0 |L|=15 G=0 pred=4.22 pred(|L|,a/N)=-0.00 kr=21 vs 27.5
+     [k]=3.000 vs 3a=4.714; [k(k-1)]=6.000 vs 6a^2=14.816; [r]=0.467 vs 2-a=0.429; [kr]=1.400 vs 3a(2-a)=2.020
+     §6 traces: rho=5, rho-p-2=-4, b_P over R: [-4, -1, -1, -1, 1]; sum|b_P-target|=14 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 6, 1, 3, 4, 6, 0, 3, 4, 3) [smooth, N=12] a=11 h=1 |L|=18 G=0 pred=4.22 pred(|L|,a/N)=-0.38 kr=35 vs 27.5
+     [k]=2.833 vs 3a=4.714; [k(k-1)]=5.333 vs 6a^2=14.816; [r]=0.722 vs 2-a=0.429; [kr]=1.944 vs 3a(2-a)=2.020
+     §6 traces: rho=5, rho-p-2=-4, b_P over R: [-5, -5, -5, -2, 1]; sum|b_P-target|=10 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 4, 5, 3, 5, 4, 0, 1, 5, 2) [smooth, N=12] a=11 h=1 |L|=19 G=0 pred=4.22 pred(|L|,a/N)=-0.40 kr=27 vs 27.5
+     [k]=2.737 vs 3a=4.714; [k(k-1)]=4.947 vs 6a^2=14.816; [r]=0.526 vs 2-a=0.429; [kr]=1.421 vs 3a(2-a)=2.020
+     §6 traces: rho=5, rho-p-2=-4, b_P over R: [-3, -3, -3, -2, 1]; sum|b_P-target|=10 (p=7, Weil range |b|<=4sqrt p=10.6)
+  absolutely irreducible cubics with >=9 S-points: 1471
+
+== results/test_sets/q7_cap4_k5_s16.txt: p=7 s=16 D=22; cubics through >=9 S-points (unique interpolants): 4706
+  a-distribution (smooth-locus points of S on abs. irreducible cubics with >=9 S points): [(9, 1391), (10, 81), (11, 8)]
+  h-distribution: [(0, 24), (1, 185), (2, 206), (3, 681), (4, 384)]
+  cubics with negative leading term p^2/18(1-a)(2-3a): 0; their G values: []
+  cross-pair deviation sum_L kr - a|R|/2: min -19.5, max 15.5; p^1.75=30.1
+  top cubic (0, 1, 3, 0, 0, 6, 2, 2, 1, 5) [smooth, N=11] a=11 h=0 |L|=15 G=0 pred=4.22 pred(|L|,a/N)=-0.00 kr=21 vs 27.5
+     [k]=3.000 vs 3a=4.714; [k(k-1)]=6.000 vs 6a^2=14.816; [r]=0.467 vs 2-a=0.429; [kr]=1.400 vs 3a(2-a)=2.020
+     §6 traces: rho=5, rho-p-2=-4, b_P over R: [-4, -1, -1, -1, 2]; sum|b_P-target|=15 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (0, 1, 0, 3, 4, 5, 5, 1, 6, 1) [smooth, N=11] a=11 h=0 |L|=15 G=0 pred=4.22 pred(|L|,a/N)=-0.00 kr=21 vs 27.5
+     [k]=3.000 vs 3a=4.714; [k(k-1)]=6.000 vs 6a^2=14.816; [r]=0.467 vs 2-a=0.429; [kr]=1.400 vs 3a(2-a)=2.020
+     §6 traces: rho=5, rho-p-2=-4, b_P over R: [-4, -1, -1, -1, 2]; sum|b_P-target|=15 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 3, 2, 3, 0, 4, 5, 2, 2, 0) [smooth, N=12] a=11 h=1 |L|=18 G=0 pred=4.22 pred(|L|,a/N)=-0.38 kr=32 vs 27.5
+     [k]=2.778 vs 3a=4.714; [k(k-1)]=5.111 vs 6a^2=14.816; [r]=0.667 vs 2-a=0.429; [kr]=1.778 vs 3a(2-a)=2.020
+     §6 traces: rho=5, rho-p-2=-4, b_P over R: [-5, -5, -2, -2, 1]; sum|b_P-target|=11 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (0, 1, 2, 1, 3, 5, 4, 4, 5, 0) [smooth, N=12] a=11 h=1 |L|=18 G=0 pred=4.22 pred(|L|,a/N)=-0.38 kr=32 vs 27.5
+     [k]=2.778 vs 3a=4.714; [k(k-1)]=5.111 vs 6a^2=14.816; [r]=0.667 vs 2-a=0.429; [kr]=1.778 vs 3a(2-a)=2.020
+     §6 traces: rho=5, rho-p-2=-4, b_P over R: [-5, -5, -2, -2, 1]; sum|b_P-target|=11 (p=7, Weil range |b|<=4sqrt p=10.6)
+  absolutely irreducible cubics with >=9 S-points: 1480
+
+== results/test_sets/q7_cap4_k5_s17.txt: p=7 s=17 D=22; cubics through >=9 S-points (unique interpolants): 8729
+  a-distribution (smooth-locus points of S on abs. irreducible cubics with >=9 S points): [(8, 8), (9, 2798), (10, 227), (11, 15)]
+  h-distribution: [(0, 55), (1, 295), (2, 458), (3, 1401), (4, 839)]
+  cubics with negative leading term p^2/18(1-a)(2-3a): 0; their G values: []
+  cross-pair deviation sum_L kr - a|R|/2: min -24.0, max 19.0; p^1.75=30.1
+  top cubic (0, 1, 6, 1, 4, 4, 3, 6, 1, 0) [smooth, N=11] a=11 h=0 |L|=15 G=0 pred=4.22 pred(|L|,a/N)=-0.00 kr=27 vs 33.0
+     [k]=3.000 vs 3a=4.714; [k(k-1)]=6.000 vs 6a^2=14.816; [r]=0.600 vs 2-a=0.429; [kr]=1.800 vs 3a(2-a)=2.020
+     §6 traces: rho=6, rho-p-2=-3, b_P over R: [-4, -4, -1, -1, -1, 2]; sum|b_P-target|=13 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (0, 1, 0, 0, 3, 6, 4, 3, 2, 4) [smooth, N=11] a=11 h=0 |L|=15 G=0 pred=4.22 pred(|L|,a/N)=-0.00 kr=21 vs 33.0
+     [k]=3.000 vs 3a=4.714; [k(k-1)]=6.000 vs 6a^2=14.816; [r]=0.467 vs 2-a=0.429; [kr]=1.400 vs 3a(2-a)=2.020
+     §6 traces: rho=6, rho-p-2=-3, b_P over R: [-4, -1, -1, -1, 1, 2]; sum|b_P-target|=16 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (0, 1, 5, 3, 2, 3, 6, 3, 1, 6) [smooth, N=11] a=11 h=0 |L|=15 G=0 pred=4.22 pred(|L|,a/N)=-0.00 kr=24 vs 33.0
+     [k]=3.000 vs 3a=4.714; [k(k-1)]=6.000 vs 6a^2=14.816; [r]=0.533 vs 2-a=0.429; [kr]=1.600 vs 3a(2-a)=2.020
+     §6 traces: rho=6, rho-p-2=-3, b_P over R: [-4, -4, -1, -1, 1, 5]; sum|b_P-target|=18 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 4, 5, 5, 3, 3, 3, 5, 5, 5) [smooth, N=11] a=11 h=0 |L|=15 G=0 pred=4.22 pred(|L|,a/N)=-0.00 kr=27 vs 33.0
+     [k]=3.000 vs 3a=4.714; [k(k-1)]=6.000 vs 6a^2=14.816; [r]=0.600 vs 2-a=0.429; [kr]=1.800 vs 3a(2-a)=2.020
+     §6 traces: rho=6, rho-p-2=-3, b_P over R: [-4, -4, -1, -1, -1, 2]; sum|b_P-target|=13 (p=7, Weil range |b|<=4sqrt p=10.6)
+  absolutely irreducible cubics with >=9 S-points: 3048
+
+== results/test_sets/q7_cap4_k6_s19.txt: p=7 s=19 D=19; cubics through >=9 S-points (unique interpolants): 25501
+  a-distribution (smooth-locus points of S on abs. irreducible cubics with >=9 S points): [(8, 38), (9, 9210), (10, 1020), (11, 92), (12, 5)]
+  h-distribution: [(0, 157), (1, 818), (2, 1687), (3, 4955), (4, 2748)]
+  cubics with negative leading term p^2/18(1-a)(2-3a): 0; their G values: []
+  cross-pair deviation sum_L kr - a|R|/2: min -32.0, max 18.0; p^1.75=30.1
+  top cubic (1, 5, 2, 2, 1, 4, 4, 0, 2, 0) [smooth, N=12] a=12 h=0 |L|=19 G=0 pred=6.11 pred(|L|,a/N)=-0.00 kr=51 vs 42.0
+     [k]=3.000 vs 3a=5.143; [k(k-1)]=6.000 vs 6a^2=17.633; [r]=0.895 vs 2-a=0.286; [kr]=2.684 vs 3a(2-a)=1.469
+     §6 traces: rho=7, rho-p-2=-2, b_P over R: [-3, -3, -3, -2, -2, -2, -2]; sum|b_P-target|=3 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 4, 3, 4, 3, 0, 4, 0, 2, 0) [smooth, N=12] a=12 h=0 |L|=18 G=0 pred=6.11 pred(|L|,a/N)=-0.00 kr=45 vs 42.0
+     [k]=3.000 vs 3a=5.143; [k(k-1)]=6.000 vs 6a^2=17.633; [r]=0.833 vs 2-a=0.286; [kr]=2.500 vs 3a(2-a)=1.469
+     §6 traces: rho=7, rho-p-2=-2, b_P over R: [-5, -5, -5, -2, -2, 1, 1]; sum|b_P-target|=15 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (0, 1, 3, 3, 1, 4, 5, 5, 6, 0) [smooth, N=12] a=12 h=0 |L|=19 G=0 pred=6.11 pred(|L|,a/N)=-0.00 kr=42 vs 42.0
+     [k]=3.000 vs 3a=5.143; [k(k-1)]=6.000 vs 6a^2=17.633; [r]=0.737 vs 2-a=0.286; [kr]=2.211 vs 3a(2-a)=1.469
+     §6 traces: rho=7, rho-p-2=-2, b_P over R: [-3, -3, -3, -2, 1, 1, 4]; sum|b_P-target|=15 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (0, 1, 1, 0, 4, 2, 1, 2, 1, 4) [smooth, N=13] a=12 h=1 |L|=22 G=0 pred=6.11 pred(|L|,a/N)=-0.43 kr=48 vs 42.0
+     [k]=2.773 vs 3a=5.143; [k(k-1)]=5.091 vs 6a^2=17.633; [r]=0.773 vs 2-a=0.286; [kr]=2.182 vs 3a(2-a)=1.469
+     §6 traces: rho=7, rho-p-2=-2, b_P over R: [-6, -3, -3, -3, -1, -1, 0]; sum|b_P-target|=11 (p=7, Weil range |b|<=4sqrt p=10.6)
+  absolutely irreducible cubics with >=9 S-points: 10365
+
+== results/test_sets/q7_cap4_k6_s20.txt: p=7 s=20 D=16; cubics through >=9 S-points (unique interpolants): 40259
+  a-distribution (smooth-locus points of S on abs. irreducible cubics with >=9 S points): [(8, 51), (9, 15091), (10, 1980), (11, 199), (12, 6)]
+  h-distribution: [(0, 213), (1, 1351), (2, 3078), (3, 8116), (4, 4569)]
+  cubics with negative leading term p^2/18(1-a)(2-3a): 0; their G values: []
+  cross-pair deviation sum_L kr - a|R|/2: min -33.0, max 18.5; p^1.75=30.1
+  top cubic (1, 5, 2, 5, 0, 4, 6, 3, 1, 0) [smooth, N=12] a=12 h=0 |L|=18 G=0 pred=6.11 pred(|L|,a/N)=-0.00 kr=45 vs 48.0
+     [k]=3.000 vs 3a=5.143; [k(k-1)]=6.000 vs 6a^2=17.633; [r]=0.833 vs 2-a=0.286; [kr]=2.500 vs 3a(2-a)=1.469
+     §6 traces: rho=8, rho-p-2=-1, b_P over R: [-2, -2, -2, -2, -2, 1, 1, 1]; sum|b_P-target|=11 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 1, 2, 1, 2, 4, 2, 4, 6, 0) [smooth, N=12] a=12 h=0 |L|=18 G=0 pred=6.11 pred(|L|,a/N)=-0.00 kr=45 vs 48.0
+     [k]=3.000 vs 3a=5.143; [k(k-1)]=6.000 vs 6a^2=17.633; [r]=0.833 vs 2-a=0.286; [kr]=2.500 vs 3a(2-a)=1.469
+     §6 traces: rho=8, rho-p-2=-1, b_P over R: [-2, -2, -2, -2, -2, 1, 1, 1]; sum|b_P-target|=11 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 5, 2, 0, 4, 4, 4, 3, 2, 0) [smooth, N=12] a=12 h=0 |L|=18 G=0 pred=6.11 pred(|L|,a/N)=-0.00 kr=45 vs 48.0
+     [k]=3.000 vs 3a=5.143; [k(k-1)]=6.000 vs 6a^2=17.633; [r]=0.833 vs 2-a=0.286; [kr]=2.500 vs 3a(2-a)=1.469
+     §6 traces: rho=8, rho-p-2=-1, b_P over R: [-2, -2, -2, -2, -2, 1, 1, 1]; sum|b_P-target|=11 (p=7, Weil range |b|<=4sqrt p=10.6)
+  top cubic (1, 2, 3, 5, 1, 6, 1, 4, 4, 4) [smooth, N=13] a=12 h=1 |L|=22 G=0 pred=6.11 pred(|L|,a/N)=-0.43 kr=58 vs 48.0
+     [k]=2.773 vs 3a=5.143; [k(k-1)]=5.091 vs 6a^2=17.633; [r]=0.955 vs 2-a=0.286; [kr]=2.636 vs 3a(2-a)=1.469
+     §6 traces: rho=8, rho-p-2=-1, b_P over R: [-6, -6, -6, -6, -3, -3, -3, 0]; sum|b_P-target|=27 (p=7, Weil range |b|<=4sqrt p=10.6)
+  absolutely irreducible cubics with >=9 S-points: 17327
+
+== results/q11_cap4.txt: p=11 s=21 D=28; cubics through >=9 S-points (unique interpolants): 103229
+  a-distribution (smooth-locus points of S on abs. irreducible cubics with >=9 S points): [(8, 84), (9, 56896), (10, 3948), (11, 420), (12, 56)]
+  h-distribution: [(0, 56), (2, 168), (3, 2744), (4, 1512), (5, 4200), (6, 9156), (7, 13440), (8, 12432), (9, 17696)]
+  cubics with negative leading term p^2/18(1-a)(2-3a): 60928; their G values: [(0, 9716), (1, 13272), (2, 13608), (3, 12656), (4, 8316), (5, 3024), (6, 168), (7, 168)]
+  cross-pair deviation sum_L kr - a|R|/2: min -21.0, max 24.0; p^1.75=66.4
+  top cubic (1, 4, 4, 7, 3, 2, 0, 7, 3, 10) [singular, N=12] a=12 h=0 |L|=19 G=0 pred=0.78 pred(|L|,a/N)=-0.00 kr=36 vs 54.0
+     [k]=3.000 vs 3a=3.273; [k(k-1)]=6.000 vs 6a^2=7.140; [r]=0.632 vs 2-a=0.909; [kr]=1.895 vs 3a(2-a)=2.975
+  top cubic (1, 0, 0, 10, 9, 5, 7, 10, 1, 6) [singular, N=12] a=12 h=0 |L|=19 G=0 pred=0.78 pred(|L|,a/N)=-0.00 kr=36 vs 54.0
+     [k]=3.000 vs 3a=3.273; [k(k-1)]=6.000 vs 6a^2=7.140; [r]=0.632 vs 2-a=0.909; [kr]=1.895 vs 3a(2-a)=2.975
+  top cubic (1, 0, 0, 8, 4, 6, 10, 8, 3, 7) [smooth, N=12] a=12 h=0 |L|=19 G=0 pred=0.78 pred(|L|,a/N)=-0.00 kr=36 vs 54.0
+     [k]=3.000 vs 3a=3.273; [k(k-1)]=6.000 vs 6a^2=7.140; [r]=0.632 vs 2-a=0.909; [kr]=1.895 vs 3a(2-a)=2.975
+     §6 traces: rho=9, rho-p-2=-4, b_P over R: [0, 0, 0, 0, 0, 0, 0, 0, 0]; sum|b_P-target|=36 (p=11, Weil range |b|<=4sqrt p=13.3)
+  top cubic (1, 2, 5, 5, 1, 8, 0, 4, 10, 2) [singular, N=12] a=12 h=0 |L|=19 G=0 pred=0.78 pred(|L|,a/N)=-0.00 kr=36 vs 54.0
+     [k]=3.000 vs 3a=3.273; [k(k-1)]=6.000 vs 6a^2=7.140; [r]=0.632 vs 2-a=0.909; [kr]=1.895 vs 3a(2-a)=2.975
+  absolutely irreducible cubics with >=9 S-points: 61404
+
+== W3 witness w_p11_C4_1_0.json: p=11 s=21 D=28; cubics through >=9 S-points (unique interpolants): 103229
+  a-distribution (smooth-locus points of S on abs. irreducible cubics with >=9 S points): [(8, 84), (9, 56896), (10, 3948), (11, 420), (12, 56)]
+  h-distribution: [(0, 56), (2, 168), (3, 2744), (4, 1512), (5, 4200), (6, 9156), (7, 13440), (8, 12432), (9, 17696)]
+  cubics with negative leading term p^2/18(1-a)(2-3a): 60928; their G values: [(0, 9716), (1, 13272), (2, 13608), (3, 12656), (4, 8316), (5, 3024), (6, 168), (7, 168)]
+  cross-pair deviation sum_L kr - a|R|/2: min -21.0, max 24.0; p^1.75=66.4
+  top cubic (1, 7, 1, 5, 3, 2, 0, 4, 10, 2) [smooth, N=12] a=12 h=0 |L|=19 G=0 pred=0.78 pred(|L|,a/N)=-0.00 kr=36 vs 54.0
+     [k]=3.000 vs 3a=3.273; [k(k-1)]=6.000 vs 6a^2=7.140; [r]=0.632 vs 2-a=0.909; [kr]=1.895 vs 3a(2-a)=2.975
+     §6 traces: rho=9, rho-p-2=-4, b_P over R: [0, 0, 0, 0, 0, 0, 0, 0, 0]; sum|b_P-target|=36 (p=11, Weil range |b|<=4sqrt p=13.3)
+  top cubic (1, 2, 4, 4, 0, 10, 5, 1, 0, 10) [singular, N=12] a=12 h=0 |L|=19 G=0 pred=0.78 pred(|L|,a/N)=-0.00 kr=36 vs 54.0
+     [k]=3.000 vs 3a=3.273; [k(k-1)]=6.000 vs 6a^2=7.140; [r]=0.632 vs 2-a=0.909; [kr]=1.895 vs 3a(2-a)=2.975
+  top cubic (1, 9, 4, 2, 10, 3, 0, 2, 6, 0) [singular, N=12] a=12 h=0 |L|=19 G=0 pred=0.78 pred(|L|,a/N)=-0.00 kr=36 vs 54.0
+     [k]=3.000 vs 3a=3.273; [k(k-1)]=6.000 vs 6a^2=7.140; [r]=0.632 vs 2-a=0.909; [kr]=1.895 vs 3a(2-a)=2.975
+  top cubic (1, 3, 9, 6, 2, 8, 0, 0, 3, 0) [smooth, N=12] a=12 h=0 |L|=19 G=0 pred=0.78 pred(|L|,a/N)=-0.00 kr=36 vs 54.0
+     [k]=3.000 vs 3a=3.273; [k(k-1)]=6.000 vs 6a^2=7.140; [r]=0.632 vs 2-a=0.909; [kr]=1.895 vs 3a(2-a)=2.975
+     §6 traces: rho=9, rho-p-2=-4, b_P over R: [0, 0, 0, 0, 0, 0, 0, 0, 0]; sum|b_P-target|=36 (p=11, Weil range |b|<=4sqrt p=13.3)
+  absolutely irreducible cubics with >=9 S-points: 61404

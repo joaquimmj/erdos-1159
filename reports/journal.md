@@ -249,3 +249,10 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Lemme 1 (prouvé, vérifié sur 5 ensembles stockés) : tout ensemble bloquant de PG(2,q) a au moins (q²−q)/2 triples colinéaires ; pour |S|≈2p, au moins (p−1)².
 - Réduction : sous les énoncés externes, les deux verrous (grilles, cas central) se ramènent à un seul énoncé E_p(C) : « pas d'ensemble dispersé de taille ≥εp, ≤C points par droite, ≥εp² triples colinéaires ». E_p(4) ⇒ pas de (1..4)-ensemble pour p grand. E_q est faux à q=3^{2j+1}, comme il se doit.
 - Note : notes/research/2026-12-14_wave63_direct/memo.md.
+
+### 2026-12-14 — Vague 63 terminée et enregistrée
+- Chaîne externe (fc1a5e3) : esquisse sérieuse, aucune erreur fatale. cubic_gap (1)–(4) démontré. defect_deletion faux pour la classe C (q = 8, D = 10). « La primalité est essentielle » est faux : une grande caractéristique suffit. Tout est propre au cap 4.
+- La cible « grilles fermées » équivaut à NoCubic4 (le cas cubique de NO_4) ; ce n'est pas une étape intermédiaire. 4 barrières : Cayley–Bacharach, bornes d'incidence, cas central, étalonnage q = 3^r.
+- Ma réduction à E_p est très probablement fausse : le recuit trouve des ensembles de cap 4, d'aspect dispersé, avec ≈ 0,17 p² triples jusqu'à p = 211. Note corrigée (§5). Le lemme 1 reste prouvé.
+- Approfondissement NoCubic4 par projections : barrière (relativisation : S_A(3^r) satisfait toutes les entrées).
+- TRIED_LOG +11, BARRIERS +4, OVERVIEW ligne 63 ; vagues 61 et 62 marquées en pause.

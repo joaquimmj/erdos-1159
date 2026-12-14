@@ -1,0 +1,54 @@
+
+===== p=101 =====
+-- smooth y^2=x^3+x+1: N=105, sing=0, |L|=1786 (N^2/6=1838)
+   (a) split lines through P off X: mean 17.338 vs N/6=17.500; max |dev|/sqrt p = 0.65; sd/sqrt p=0.17
+   (b) random   : a=84, |R|=101, E=134, E/p^1.5=0.132, E/p^1.75=0.042; sum_L kr=4223 vs a|R|/2=4242
+   (b) adversary: a=100, |R|=101, E=2822, E/p^1.5=2.780, E/p^1.75=0.877; sum_L kr=6382 vs a|R|/2=5050
+-- nodal y^2=x^3+x^2: N=100, sing=1, |L|=1617 (N^2/6=1667)
+   (a) split lines through P off X: mean 15.691 vs N/6=16.667; max |dev|/sqrt p = 1.63; sd/sqrt p=0.17
+   (b) random   : a=80, |R|=101, E=-204, E/p^1.5=-0.201, E/p^1.75=-0.063; sum_L kr=3830 vs a|R|/2=4040
+   (b) adversary: a=79, |R|=101, E=1939, E/p^1.5=1.910, E/p^1.75=0.603; sum_L kr=4879 vs a|R|/2=3990
+-- cuspidal y^2=x^3: N=101, sing=1, |L|=1650 (N^2/6=1700)
+   (a) split lines through P off X: mean 16.013 vs N/6=16.833; max |dev|/sqrt p = 1.67; sd/sqrt p=0.17
+   (b) random   : a=80, |R|=101, E=-113, E/p^1.5=-0.111, E/p^1.75=-0.035; sum_L kr=3863 vs a|R|/2=4040
+   (b) adversary: a=79, |R|=101, E=1982, E/p^1.5=1.953, E/p^1.75=0.616; sum_L kr=4870 vs a|R|/2=3990
+-- (c) two cubics (smooth y^2=x^3+x+1 and a coordinate-permuted y^2=x^3+2x+3):
+   P off both: mean joint-split lines 2.648 vs p/36=2.806; max dev/sqrt p=0.62
+   P on X1 only: mean 7.500 vs p/12=8.417; max dev/sqrt p=0.64
+   homology image X1' of X1 (centre (0:0:1)): joint split lines at the centre = 19 (p/36=2.8, p/6=16.8); median over P off both = 3.0; centre is on 2 common tangent lines (rational)
+
+===== p=211 =====
+-- smooth y^2=x^3+x+1: N=223, sing=0, |L|=8177 (N^2/6=8288)
+   (a) split lines through P off X: mean 38.396 vs N/6=37.167; max |dev|/sqrt p = 0.68; sd/sqrt p=0.17
+   (b) random   : a=178, |R|=211, E=1652, E/p^1.5=0.539, E/p^1.75=0.141; sum_L kr=19436 vs a|R|/2=18779
+   (b) adversary: a=212, |R|=211, E=10568, E/p^1.5=3.448, E/p^1.75=0.905; sum_L kr=27494 vs a|R|/2=22366
+-- nodal y^2=x^3+x^2: N=210, sing=1, |L|=7246 (N^2/6=7350)
+   (a) split lines through P off X: mean 34.015 vs N/6=35.000; max |dev|/sqrt p = 2.34; sd/sqrt p=0.17
+   (b) random   : a=168, |R|=211, E=-562, E/p^1.5=-0.183, E/p^1.75=-0.048; sum_L kr=17200 vs a|R|/2=17724
+   (b) adversary: a=167, |R|=211, E=6658, E/p^1.5=2.172, E/p^1.75=0.570; sum_L kr=20746 vs a|R|/2=17618
+-- cuspidal y^2=x^3: N=211, sing=1, |L|=7315 (N^2/6=7420)
+   (a) split lines through P off X: mean 34.340 vs N/6=35.167; max |dev|/sqrt p = 2.40; sd/sqrt p=0.17
+   (b) random   : a=168, |R|=211, E=-424, E/p^1.5=-0.138, E/p^1.75=-0.036; sum_L kr=17258 vs a|R|/2=17724
+   (b) adversary: a=168, |R|=211, E=6558, E/p^1.5=2.140, E/p^1.75=0.561; sum_L kr=20753 vs a|R|/2=17724
+-- (c) two cubics (smooth y^2=x^3+x+1 and a coordinate-permuted y^2=x^3+2x+3):
+   P off both: mean joint-split lines 5.943 vs p/36=5.861; max dev/sqrt p=0.70
+   P on X1 only: mean 17.032 vs p/12=17.583; max dev/sqrt p=0.59
+   homology image X1' of X1 (centre (0:0:1)): joint split lines at the centre = 37 (p/36=5.9, p/6=35.2); median over P off both = 7.0; centre is on 0 common tangent lines (rational)
+
+===== p=307 =====
+-- smooth y^2=x^3+x+1: N=301, sing=0, |L|=14950 (N^2/6=15100)
+   (a) split lines through P off X: mean 48.376 vs N/6=50.167; max |dev|/sqrt p = 0.69; sd/sqrt p=0.17
+   (b) random   : a=240, |R|=307, E=-2368, E/p^1.5=-0.440, E/p^1.75=-0.105; sum_L kr=35417 vs a|R|/2=36840
+   (b) adversary: a=266, |R|=307, E=12821, E/p^1.5=2.383, E/p^1.75=0.569; sum_L kr=47020 vs a|R|/2=40831
+-- nodal y^2=x^3+x^2: N=306, sing=1, |L|=15454 (N^2/6=15606)
+   (a) split lines through P off X: mean 50.010 vs N/6=51.000; max |dev|/sqrt p = 2.85; sd/sqrt p=0.17
+   (b) random   : a=244, |R|=307, E=-1102, E/p^1.5=-0.205, E/p^1.75=-0.049; sum_L kr=36502 vs a|R|/2=37454
+   (b) adversary: a=244, |R|=307, E=12071, E/p^1.5=2.244, E/p^1.75=0.536; sum_L kr=43202 vs a|R|/2=37454
+-- cuspidal y^2=x^3: N=307, sing=1, |L|=15555 (N^2/6=15708)
+   (a) split lines through P off X: mean 50.338 vs N/6=51.167; max |dev|/sqrt p = 2.90; sd/sqrt p=0.17
+   (b) random   : a=245, |R|=307, E=-70, E/p^1.5=-0.013, E/p^1.75=-0.003; sum_L kr=37229 vs a|R|/2=37608
+   (b) adversary: a=245, |R|=307, E=12028, E/p^1.5=2.236, E/p^1.75=0.534; sum_L kr=43262 vs a|R|/2=37608
+-- (c) two cubics (smooth y^2=x^3+x+1 and a coordinate-permuted y^2=x^3+2x+3):
+   P off both: mean joint-split lines 8.134 vs p/36=8.528; max dev/sqrt p=0.77
+   P on X1 only: mean 25.047 vs p/12=25.583; max dev/sqrt p=0.60
+   homology image X1' of X1 (centre (0:0:1)): joint split lines at the centre = 45 (p/36=8.5, p/6=51.2); median over P off both = 8.0; centre is on 0 common tangent lines (rational)

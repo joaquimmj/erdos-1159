@@ -154,3 +154,21 @@ Next attacks, to check against TRIED_LOG before starting:
 Novelty: Lemma 1 and the reduction to E_p were not found in TRIED_LOG or
 the literature read. W3-supersat4 T1 and W4-steiner contain related
 identities for cap-4 sets, not the triple bound for all blocking sets.
+
+## 5. Correction after the wave-63 judge (same day)
+
+- **E_p(4) is very probably FALSE (NUMERICAL).** The judge's annealing
+  (`../2026-12-14_wave63_judge/scripts/ep_anneal.py`) finds sets with
+  n = p points and cap 4, for p = 31..211. They carry
+  T3 ≈ 0.20 → 0.17·p² collinear triples, and no rich conic was seen.
+  The dispersion test was weak: random 5-point conics, no cubic test.
+- **§3 "random sets are no counterexample" was misleading.** It is true
+  that random sets do not have bounded cap. But structured,
+  dispersed-looking cap-4 sets with many triples do exist, at least up to
+  p = 211.
+- **Consequence.** Proposition 2 stays a correct implication, but its
+  hypothesis is very probably false. The reduction does not remove the
+  blocking condition: a NO argument must use blocking. The route returns
+  to the NO_C-equivalent family (BARRIERS, wave 63).
+- **What survives.** Lemma 1 (PROVED, checked) and Proposition 3, given
+  G.

@@ -479,3 +479,8 @@ Sources: AGY = Asgarli–Ghioca–Yip, arXiv:2510.15332 (v2, 30 Sep 2026), Des. 
   - W60-inverse-algebraic / W60-inverse-spectral: statements about inverse (Strategy-2) statements, unbounded degree p^θ or unbounded numbers of curves, and load-moment hierarchies (P_C, j0* for C = 15..20 by float LP, the A_J/MNO_J framing, the σ table). AGY contains no inverse statement.
 - **Repeats found in review (not AGY):** W60-inverse-algebraic Theorem A = W33-synthesis Closure Lemma (itself AGY Thm 3.1/Entin plus o(p) points); the arc inverse theorem of W60-singer-J implies NO_C via the same Closure Lemma (W30/W33); j0*(C) for C ≤ 14 = W28/W59; the q = 3^r mechanism = W59 deepen §7; Prop. 11.1 of the torus note is very likely Bruen–Fisher's construction.
 - **Not claimed anywhere in wave 60:** anything about c(PG(2,p)) for general sets. Cite AGY (arXiv:2510.15332, DCC 94 (2026) 217) in every write-up.
+
+## 2026-12-14 — wave 63
+- Lemma 1 (T3 ≥ Σ C(k−1,2) = (s²−(2q+3)s+2(q²+q+1))/2 for every blocking set): not found in TRIED_LOG / literature read; W3-supersat4 T1 and W4-steiner contain related cap-4 identities.
+- Reduction of the external obstacles to E_p: E_p very probably false (judge annealing), recorded as a barrier row.
+- External chain fc1a5e3 reviewed: see 2026-12-14_wave63_review_{grid,cubic,conic}.

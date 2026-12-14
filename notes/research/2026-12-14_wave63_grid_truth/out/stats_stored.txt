@@ -1,0 +1,10 @@
+results/q7_cap4.txt p=7 maxcubic>=12 :: n=16 maxload=4 | exact3: n*kappa=0.00 G/n^4=0.00e+00 | all: n*kappa=1.38 G/n^4=8.68e-02 || random same size: n*kappa exact3=2.06 all=2.25
+results/q11_cap4.txt p=11 maxcubic>=12 :: n=21 maxload=4 | exact3: n*kappa=nan G/n^4=0.00e+00 | all: n*kappa=3.64 G/n^4=4.35e-01 || random same size: n*kappa exact3=0.00 all=2.39
+results/q13_cap5.txt p=13 maxcubic>=15 :: n=29 maxload=5 | exact3: n*kappa=0.00 G/n^4=0.00e+00 | all: n*kappa=4.40 G/n^4=8.55e-01 || random same size: n*kappa exact3=0.00 all=3.81
+results/q17_cap5.txt p=17 maxcubic>=15 :: n=44 maxload=5 | exact3: n*kappa=0.00 G/n^4=0.00e+00 | all: n*kappa=5.43 G/n^4=1.58e+00 || random same size: n*kappa exact3=0.00 all=5.12
+results/q19_cap5.txt p=19 maxcubic>=15 :: n=50 maxload=5 | exact3: n*kappa=0.00 G/n^4=0.00e+00 | all: n*kappa=5.30 G/n^4=1.55e+00 || random same size: n*kappa exact3=0.00 all=5.65
+results/test_sets/q7_cap4_k5_s16.txt p=7 maxcubic>=12 :: n=16 maxload=4 | exact3: n*kappa=0.00 G/n^4=0.00e+00 | all: n*kappa=1.34 G/n^4=8.68e-02 || random same size: n*kappa exact3=0.00 all=2.12
+results/test_sets/q7_cap4_k5_s17.txt p=7 maxcubic>=12 :: n=17 maxload=4 | exact3: n*kappa=nan G/n^4=0.00e+00 | all: n*kappa=1.43 G/n^4=1.15e-01 || random same size: n*kappa exact3=0.00 all=2.30
+results/test_sets/q7_cap4_k6_s19.txt p=7 maxcubic>=12 :: n=19 maxload=4 | exact3: n*kappa=nan G/n^4=0.00e+00 | all: n*kappa=1.89 G/n^4=2.38e-01 || random same size: n*kappa exact3=0.00 all=3.00
+results/test_sets/q7_cap4_k6_s20.txt p=7 maxcubic>=12 :: n=20 maxload=4 | exact3: n*kappa=nan G/n^4=0.00e+00 | all: n*kappa=2.19 G/n^4=3.35e-01 || random same size: n*kappa exact3=0.00 all=3.66
+W3 w_p11_C4_1_0 (cubic + residual) p=11 maxcubic>=12 :: n=21 maxload=4 | exact3: n*kappa=nan G/n^4=0.00e+00 | all: n*kappa=3.64 G/n^4=4.35e-01 || random same size: n*kappa exact3=2.95 all=2.84

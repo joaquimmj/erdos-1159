@@ -1,0 +1,12 @@
+q=9: (1..4)-set found: a=3, b=0 (field ints), I=[] on z=0, |S|=18
+   cubic 1 y z^2 = x^3: all 9 smooth rational points in S (h=0); cubic 2: all 9 smooth points in S
+   M = a1 + a2 = 18 vs cubic_joint (2) bound k p/(2k-1) = 2q/3 = 6.0  -> Theorem 2 fails in char 3
+   residual set off cubic 1 lies on cubic 2: 8 points vs O(d^2 sqrt q) claim -> Theorem 1 fails in char 3
+   every horizontal line y=c meets y=x^3 in exactly one point (triple contact): True -> every rational centre lies on a flex tangent; 'discard O(1) flex-tangent centres' (cubic_gap §1) fails
+   over all non-vertical lines: P(split1)=0.1481, P(split2)=0.1481, P(both)=0.0000, product=0.0219, 1/36=0.0278; a is a non-square
+q=27: (1..4)-set found: a=2, b=0 (field ints), I=[] on z=0, |S|=54
+   cubic 1 y z^2 = x^3: all 27 smooth rational points in S (h=0); cubic 2: all 27 smooth points in S
+   M = a1 + a2 = 54 vs cubic_joint (2) bound k p/(2k-1) = 2q/3 = 18.0  -> Theorem 2 fails in char 3
+   residual set off cubic 1 lies on cubic 2: 26 points vs O(d^2 sqrt q) claim -> Theorem 1 fails in char 3
+   every horizontal line y=c meets y=x^3 in exactly one point (triple contact): True -> every rational centre lies on a flex tangent; 'discard O(1) flex-tangent centres' (cubic_gap §1) fails
+   over all non-vertical lines: P(split1)=0.1605, P(split2)=0.1605, P(both)=0.0000, product=0.0258, 1/36=0.0278; a is a non-square

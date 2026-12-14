@@ -1,0 +1,5 @@
+{"p": 53, "n": 53, "C": 4, "iters": 600000, "seed": 1, "T3": 554, "T3_over_p2": 0.19722321110715557, "maxload": 4, "overload": 0, "conic_max_sampled": 9, "frac_pairs_on_rich": 0.7097242380261248, "secs": 32.2}
+{"p": 101, "n": 101, "C": 4, "iters": 1000000, "seed": 1, "T3": 1838, "T3_over_p2": 0.18017841388099207, "maxload": 4, "overload": 0, "conic_max_sampled": 9, "frac_pairs_on_rich": 0.695049504950495, "secs": 63.8}
+{"p": 101, "n": 101, "C": 4, "iters": 2000000, "seed": 2, "T3": 1867, "T3_over_p2": 0.18302127242427213, "maxload": 4, "overload": 0, "conic_max_sampled": 9, "frac_pairs_on_rich": 0.698019801980198, "secs": 112.2}
+{"p": 151, "n": 151, "C": 4, "iters": 2000000, "seed": 1, "T3": 3928, "T3_over_p2": 0.17227314591465287, "maxload": 4, "overload": 0, "conic_max_sampled": 10, "frac_pairs_on_rich": 0.679205298013245, "secs": 144.0}
+{"p": 211, "n": 211, "C": 4, "iters": 3000000, "seed": 1, "T3": 7405, "T3_over_p2": 0.1663260034590418, "maxload": 5, "overload": 3, "conic_max_sampled": 9, "frac_pairs_on_rich": 0.6671631685849695, "secs": 225.8}
