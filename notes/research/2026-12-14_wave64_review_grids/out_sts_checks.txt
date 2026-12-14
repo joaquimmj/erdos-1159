@@ -1,0 +1,26 @@
+== A. exact systems ==
+AG(2,3): p=3 (p mod 4 = 3) n=9 d=1 n>d:True  identity(2) ok/bad=12/0  F==0:True  sum B^2==n p^2:True  t0=1 (t0<=n:True)  (1) lhs=-24  (zeros,|B|):{(0, 9): 1, (3, 0): 12}
+Hesse: p=7 (p mod 4 = 3) n=9 d=3 n>d:True  identity(2) ok/bad=12/0  F==0:True  sum B^2==n p^2:True  t0=9 (t0<=n:True)  (1) lhs=0  (zeros,|B|):{(0, 7): 9, (1, 0): 36, (3, 0): 12}
+Hesse: p=13 (p mod 4 = 1) n=9 d=6 n>d:True  identity(2) ok/bad=12/0  F==0:False  sum B^2==n p^2:True  t0=81 (t0<=n:False)  (1) lhs=216  (zeros,|B|):{(0, 1): 72, (0, 7): 9, (1, 0): 54, (1, 4): 36, (3, 6): 12}
+Hesse: p=19 (p mod 4 = 3) n=9 d=9 n>d:False  identity(2) ok/bad=12/0  F==0:False  sum B^2==n p^2:True  t0=225 (t0<=n:False)  (1) lhs=648  (zeros,|B|):{(0, 1): 72, (0, 3): 72, (0, 5): 72, (0, 9): 9, (1, 0): 144, (3, 0): 12}
+Hesse: p=31 (p mod 4 = 3) n=9 d=15 n>d:False  identity(2) ok/bad=12/0  F==0:False  sum B^2==n p^2:True  t0=729 (t0<=n:False)  (1) lhs=2160  (zeros,|B|):{(0, 1): 288, (0, 3): 288, (0, 5): 72, (0, 7): 81, (1, 0): 252, (3, 0): 12}
+Hesse: p=37 (p mod 4 = 1) n=9 d=18 n>d:False  identity(2) ok/bad=12/0  F==0:False  sum B^2==n p^2:True  t0=1089 (t0<=n:False)  (1) lhs=3240  (zeros,|B|):{(0, 1): 576, (0, 3): 360, (0, 5): 144, (0, 7): 9, (1, 0): 162, (1, 4): 108, (1, 8): 36, (3, 6): 12}
+Hesse: p=43 (p mod 4 = 3) n=9 d=21 n>d:False  identity(2) ok/bad=12/0  F==0:False  sum B^2==n p^2:True  t0=1521 (t0<=n:False)  (1) lhs=4536  (zeros,|B|):{(0, 1): 792, (0, 3): 288, (0, 5): 360, (0, 7): 72, (0, 9): 9, (1, 0): 360, (3, 0): 12}
+STS(19): p=11 (p mod 4 = 3) n=19 d=5 n>d:True  identity(2) ok/bad=57/0  F==0:True  sum B^2==n p^2:True  t0=19 (t0<=n:True)  (1) lhs=0  (zeros,|B|):{(0, 11): 19, (1, 0): 57, (3, 0): 57}
+STS(19), random lifts: p=11 (p mod 4 = 3) n=19 d=5 n>d:True  identity(2) ok/bad=57/0  F==0:True  sum B^2==n p^2:True  t0=19 (t0<=n:True)  (1) lhs=0  (zeros,|B|):{(0, 11): 19, (1, 0): 57, (3, 0): 57}
+== B. cosets of subgroups of smooth cubics ==
+p=19: 42 isomorphism classes; largest exact coset = 9 points; cosets with more than (p-1)/2=9 points: sizes 10..28, min number of 2-secants over them = 9, min of (2-secants)/(size) = 0.500; exact sizes seen: [3, 9]
+p=23: 46 isomorphism classes; largest exact coset = 3 points; cosets with more than (p-1)/2=11 points: sizes 12..33, min number of 2-secants over them = 9, min of (2-secants)/(size) = 0.750; exact sizes seen: [3]
+p=31: 66 isomorphism classes; largest exact coset = 9 points; cosets with more than (p-1)/2=15 points: sizes 16..43, min number of 2-secants over them = 9, min of (2-secants)/(size) = 0.500; exact sizes seen: [3, 9]
+p=43: 90 isomorphism classes; largest exact coset = 9 points; cosets with more than (p-1)/2=21 points: sizes 22..57, min number of 2-secants over them = 18, min of (2-secants)/(size) = 0.667; exact sizes seen: [3, 9]
+p=47: 94 isomorphism classes; largest exact coset = 3 points; cosets with more than (p-1)/2=23 points: sizes 24..61, min number of 2-secants over them = 21, min of (2-secants)/(size) = 0.875; exact sizes seen: [3]
+== C. section 7 pencil identity on random odd cap-4 sets ==
+p=7 (mod 4: 3): sets=40 mean n=5.0 mean h=4.0 pencil lines tested=320 failures=0
+p=11 (mod 4: 3): sets=40 mean n=7.0 mean h=5.8 pencil lines tested=552 failures=0
+p=19 (mod 4: 3): sets=40 mean n=13.0 mean h=12.0 pencil lines tested=800 failures=0
+p=23 (mod 4: 3): sets=40 mean n=15.0 mean h=14.0 pencil lines tested=960 failures=0
+p=31 (mod 4: 3): sets=40 mean n=21.0 mean h=20.0 pencil lines tested=1280 failures=0
+p=43 (mod 4: 3): sets=40 mean n=29.0 mean h=28.0 pencil lines tested=1760 failures=0
+control p=13 (mod 4: 1): pencil lines tested=574 failures=415  (identity is not expected to hold)
+control p=17 (mod 4: 1): pencil lines tested=720 failures=649  (identity is not expected to hold)
+control p=29 (mod 4: 1): pencil lines tested=1200 failures=1096  (identity is not expected to hold)

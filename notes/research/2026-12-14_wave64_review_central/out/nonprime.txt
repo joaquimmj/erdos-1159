@@ -1,0 +1,13 @@
+(1) disjoint Baer subplanes
+  q=9, k=1: s=13, loads 1..4 (k-fold blocking: True); s - kq = 4 vs q/2 = 4.5;  Theorem A (3): [(1, 0, 'VIOLATED'), (2, 12, 'vacuous')];  
+  q=9, k=2: s=26, loads 2..5 (k-fold blocking: True); s - kq = 8 vs q/2 = 4.5;  Theorem A (3): [(1, 0, 'ok'), (2, 0, 'ok'), (3, 11, 'vacuous')];  double-cover lemma: D = 26 vs 5q/2 = 22.5
+  q=9, k=3: s=39, loads 3..6 (k-fold blocking: True); s - kq = 12 vs q/2 = 4.5;  Theorem A (3): [(1, 0, 'ok'), (2, 0, 'ok'), (3, 0, 'ok'), (4, 10, 'vacuous')];  triple cover: m = 39 vs 7q/2 = 31.5
+  q=25, k=1: s=31, loads 1..6 (k-fold blocking: True); s - kq = 6 vs q/2 = 12.5;  Theorem A (3): [(1, 0, 'VIOLATED'), (2, 35, 'vacuous')];  
+  q=25, k=2: s=62, loads 2..7 (k-fold blocking: True); s - kq = 12 vs q/2 = 12.5;  Theorem A (3): [(1, 0, 'ok'), (2, 0, 'VIOLATED'), (3, 34, 'vacuous')];  double-cover lemma: D = 62 vs 5q/2 = 62.5
+  q=25, k=3: s=93, loads 3..8 (k-fold blocking: True); s - kq = 18 vs q/2 = 12.5;  Theorem A (3): [(1, 0, 'ok'), (2, 0, 'ok'), (3, 0, 'ok'), (4, 33, 'vacuous')];  triple cover: m = 93 vs 7q/2 = 87.5
+  q=49, k=1: s=57, loads 1..8 (k-fold blocking: True); s - kq = 8 vs q/2 = 24.5;  Theorem A (3): [(1, 0, 'VIOLATED'), (2, 69, 'vacuous')];  
+  q=49, k=2: s=114, loads 2..9 (k-fold blocking: True); s - kq = 16 vs q/2 = 24.5;  Theorem A (3): [(1, 0, 'ok'), (2, 0, 'VIOLATED'), (3, 68, 'vacuous')];  double-cover lemma: D = 114 vs 5q/2 = 122.5
+  q=49, k=3: s=171, loads 3..10 (k-fold blocking: True); s - kq = 24 vs q/2 = 24.5;  Theorem A (3): [(1, 0, 'ok'), (2, 0, 'ok'), (3, 0, 'VIOLATED'), (4, 67, 'vacuous')];  triple cover: m = 171 vs 7q/2 = 171.5
+(2) char-3 two-cubic-graph sets
+  q=27: s=54, loads histogram {1: 470, 2: 27, 3: 52, 4: 208}, Theorem A (3): [(1, 0, 'ok'), (2, 30, 'vacuous'), (3, 53, 'vacuous'), (4, 76, 'vacuous')]
+  q=81: s=162, loads histogram {1: 4322, 2: 81, 3: 160, 4: 2080}, Theorem A (3): [(1, 0, 'ok'), (2, 92, 'vacuous'), (3, 161, 'vacuous'), (4, 229, 'vacuous')]

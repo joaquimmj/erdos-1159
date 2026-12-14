@@ -1,0 +1,105 @@
+  q=4 s=6: 0 sets
+  q=4 s=7: 25 sets
+  q=4 s=8: 25 sets
+  q=4 s=9: 25 sets
+  q=4 s=10: 25 sets
+  q=4 s=11: 25 sets
+  q=4 s=12: 25 sets
+  q=4 s=13: 25 sets
+  q=4 s=14: 25 sets
+  q=4 s=15: 0 sets
+4 200
+  q=5 s=7: 0 sets
+  q=5 s=8: 0 sets
+  q=5 s=9: 25 sets
+  q=5 s=10: 25 sets
+  q=5 s=11: 25 sets
+  q=5 s=12: 25 sets
+  q=5 s=13: 25 sets
+  q=5 s=14: 25 sets
+  q=5 s=15: 25 sets
+  q=5 s=16: 25 sets
+  q=5 s=17: budget exhausted (UNKNOWN)
+  q=5 s=17: 0 sets
+  q=5 s=18: budget exhausted (UNKNOWN)
+  q=5 s=18: 0 sets
+5 200
+  q=7 s=10: budget exhausted (UNKNOWN)
+  q=7 s=10: 0 sets
+  q=7 s=11: budget exhausted (UNKNOWN)
+  q=7 s=11: 0 sets
+  q=7 s=12: 25 sets
+  q=7 s=13: 25 sets
+  q=7 s=14: 25 sets
+  q=7 s=15: 25 sets
+  q=7 s=16: 25 sets
+  q=7 s=17: 25 sets
+  q=7 s=18: 25 sets
+  q=7 s=19: 25 sets
+  q=7 s=20: 25 sets
+  q=7 s=21: budget exhausted (UNKNOWN)
+  q=7 s=21: 0 sets
+  q=7 s=22: budget exhausted (UNKNOWN)
+  q=7 s=22: 0 sets
+  q=7 s=23: budget exhausted (UNKNOWN)
+  q=7 s=23: 0 sets
+7 230
+  q=8 s=12: budget exhausted (UNKNOWN)
+  q=8 s=12: 0 sets
+  q=8 s=13: budget exhausted (UNKNOWN)
+  q=8 s=13: 0 sets
+  q=8 s=14: budget exhausted (UNKNOWN)
+  q=8 s=14: 0 sets
+  q=8 s=15: budget exhausted (UNKNOWN)
+  q=8 s=15: 0 sets
+  q=8 s=16: budget exhausted (UNKNOWN)
+  q=8 s=16: 0 sets
+  q=8 s=17: budget exhausted (UNKNOWN)
+  q=8 s=17: 0 sets
+  q=8 s=18: 25 sets
+  q=8 s=19: 25 sets
+  q=8 s=20: 25 sets
+  q=8 s=21: budget exhausted (UNKNOWN)
+  q=8 s=21: 0 sets
+  q=8 s=22: budget exhausted (UNKNOWN)
+  q=8 s=22: 0 sets
+  q=8 s=23: 25 sets
+  q=8 s=24: 25 sets
+  q=8 s=25: budget exhausted (UNKNOWN)
+  q=8 s=25: 0 sets
+8 125
+  q=9 s=13: budget exhausted (UNKNOWN)
+  q=9 s=13: 15 sets
+  q=9 s=14: budget exhausted (UNKNOWN)
+  q=9 s=14: 0 sets
+  q=9 s=15: budget exhausted (UNKNOWN)
+  q=9 s=15: 0 sets
+  q=9 s=16: budget exhausted (UNKNOWN)
+  q=9 s=16: 0 sets
+  q=9 s=17: budget exhausted (UNKNOWN)
+  q=9 s=17: 0 sets
+  q=9 s=18: budget exhausted (UNKNOWN)
+  q=9 s=18: 10 sets
+  q=9 s=19: budget exhausted (UNKNOWN)
+  q=9 s=19: 5 sets
+  q=9 s=20: budget exhausted (UNKNOWN)
+  q=9 s=20: 0 sets
+  q=9 s=21: budget exhausted (UNKNOWN)
+  q=9 s=21: 0 sets
+  q=9 s=22: 25 sets
+  q=9 s=23: 25 sets
+  q=9 s=24: budget exhausted (UNKNOWN)
+  q=9 s=24: 0 sets
+  q=9 s=25: budget exhausted (UNKNOWN)
+  q=9 s=25: 0 sets
+  q=9 s=26: budget exhausted (UNKNOWN)
+  q=9 s=26: 0 sets
+  q=9 s=27: budget exhausted (UNKNOWN)
+  q=9 s=27: 0 sets
+  q=9 s=28: budget exhausted (UNKNOWN)
+  q=9 s=28: 0 sets
+9 80
+
+real	1m37.922s
+user	1m35.586s
+sys	0m0.116s

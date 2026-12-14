@@ -1,0 +1,2 @@
+q=4: class-C sets tested 75, failures 0, z range 0..2, max of sum_x||P_x w||^2 / (4||w||^2) = 0.5625
+q=7: class-C sets tested 77, failures 0, z range 1..6, max of sum_x||P_x w||^2 / (4||w||^2) = 0.8214

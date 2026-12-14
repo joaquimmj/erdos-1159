@@ -1,0 +1,1 @@
+q=7 s=17 t2 <= 3: UNKNOWN (no answer within the 870 s wall-clock limit; an earlier run with 1.5M conflicts was also UNKNOWN)

@@ -1,0 +1,2 @@
+q=7 s=17 t2 <= 4: SAT [0s]
+  witness (point indices of plane.PG): [0, 2, 5, 8, 12, 20, 26, 31, 38, 43, 45, 46, 47, 50, 51, 52, 53]  loads histogram: [0, 22, 4, 18, 13]

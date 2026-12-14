@@ -266,3 +266,10 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - 3 relectures adversariales des notes externes après fc1a5e3 : frontière (rich_maps, reciprocal_axes, global_reciprocity, famille binaire), grilles (sts_sign, hexagon, pencil_capacity, grid_barrier, open_rows, five_dense, ratio_cycles), cas central (double_defects … strata).
 - 1 attaque : amplification propre aux premiers des paires réciproques (calcul de R_k sur les ensembles stockés, statistique sans Frobenius, usage du lemme 1).
 - Dossiers : notes/research/2026-12-14_wave64_*.
+
+### 2026-12-14 — Vague 64 terminée et enregistrée
+- Relecture des 20 notes externes après fc1a5e3 : aucune erreur fatale. Une lacune sérieuse : five_dense §1 (paramètres circulaires), dont dépendent five_dense §3 et ratio_cycles.
+- Solide : sts_sign (STS colinéaire exact ≤ (p−1)/2 pour p ≡ 3 mod 4 ; utilise vraiment q = p ; les cosets de cubiques ne sont pas des contre-exemples) ; cas central sans théorème faux (836 ensembles testés) mais asymptotique et limité à cap 4, classe C, p ≡ 1 mod 3 ; lemme d'interpolation à multiplicités carrées = outil propre aux premiers.
+- Frontière : rich_maps / reciprocal_axes corrects mais valables en grande caractéristique (pas la primalité). Famille binaire (1..10) vérifiée jusqu'à q = 2048.
+- Attaque « amplification » : équivalente à NO_C ; la borne inférieure Ω(nk) n'utilise pas le blocage ; données aux premiers (p ≤ 103) au niveau aléatoire. Piste arrêtée.
+- TRIED_LOG +8, BARRIERS +1, OVERVIEW ligne 64.

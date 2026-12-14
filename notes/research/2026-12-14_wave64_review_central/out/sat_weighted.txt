@@ -1,0 +1,12 @@
+p=5, s=9: weighted double cover, no full line, n <= 14 (so n <= 3p-1 and n+s <= 5p): UNSAT [2s]
+p=5, s=12: weighted double cover, no full line, n <= 13 (so n <= 3p-1 and n+s <= 5p): UNSAT [4s]
+p=5, s=10: weighted double cover, no full line, n <= 14 (so n <= 3p-1 and n+s <= 5p): UNSAT [6s]
+p=5, s=11: weighted double cover, no full line, n <= 14 (so n <= 3p-1 and n+s <= 5p): UNSAT [9s]
+p=5, s=12: weighted double cover, no full line, n <= 14 (n <= 3p-1, n+s <= 5p+1): UNSAT [13s]
+p=5, s=13: weighted double cover, no full line, n <= 13 (n <= 3p-1, n+s <= 5p+1): UNSAT [1s]
+p=7, s=12: UNKNOWN (110 s wall-clock limit)
+p=7, s=17: UNKNOWN (110 s wall-clock limit)
+p=7, s=13: UNKNOWN (110 s wall-clock limit)
+p=7, s=16: UNKNOWN (110 s wall-clock limit)
+p=7, s=14: UNKNOWN (110 s wall-clock limit)
+p=7, s=15: UNKNOWN (110 s wall-clock limit)

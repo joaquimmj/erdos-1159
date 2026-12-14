@@ -1,0 +1,42 @@
+1. pointwise inequalities (N <= 400)
+  mixed_packing (1)  198-63R-18B-(4B-R)^2 <= 108*I: violations [] (count 0), equality at [(1, 1), (0, 3), (3, 0), (2, 2)], sup over support of f = 108
+  mixed_packing      36-9N-(R-B)^2 <= 18*I: violations [] (count 0), equality at [(1, 1), (0, 3), (3, 0), (2, 2)], sup over support of f = 18
+  mesoscopic a       654-206R-71B-(7B-2R)^2 <= 352*I: violations [] (count 0), equality at [(1, 1), (0, 3), (3, 0), (2, 2)], sup over support of f = 352
+  mesoscopic b       510-134R+29B-3(7B-2R)^2 <= 330*I: violations [] (count 0), equality at [(1, 1), (3, 0), (2, 2), (4, 1)], sup over support of f = 330
+  upper_repair sec.2 N - binom(N,2) - RB <= 0: violations [] (count 0), equality at [(1, 1), (0, 3), (3, 0)], sup over support of f = 0
+2. local_tail sec.1 (exact arithmetic in Q(sqrt 33))
+   l=0: d_l=7.154642 equality at [(1, 1), (0, 3), (3, 0), (2, 2)], max(Q_l - d_l I)=0; E Q_l - claimed moment form = 0; bound at b*: 0.2712864461; at b=3/4: 0.258384; at b=3/2: 0.291459
+   l=18/11: d_l=2.245551 equality at [(1, 1), (3, 0), (2, 2), (4, 1)], max(Q_l - d_l I)=0; E Q_l - claimed moment form = 0; bound at b*: 0.2712864461; at b=3/4: 0.276712; at b=3/2: -0.164440
+   b* = 0.8138593384, x* = b*/3 = 0.2712864461, t = 0.2833494518
+3. moment algebra (E R = a = 3-b, E B = b, Var R = a, Var B = b, Cov = 0)
+   mixed_packing (1): E rhs = -25*b**2 + 60*b - 3  claimed 6+30b-(5b-3)^2: True ; at b=3/4 /108 = 149/576 (claimed 149/576)
+   mixed_packing second: E rhs = -4*b**2 + 12*b - 3  = 6-(a-b)^2: True
+   mesoscopic: E a = f: True ; E b = 3f-242b: True
+   b0 = 0.81385135, b0/3 = 0.27128378; f(b0)/352 = 0.27128378; (3f-242b)(b0)/330 = 0.27128378
+   upper_repair: K - 3/(ab) at a+b=3: 0
+   upper_repair (3): roots of 3 lam^2 + 10 lam - 1: [0.09716754070972707, -3.4305008740430605]  2-lam0 = 1.90283
+4. the 'moment barrier' of mixed_packing sec.2 (balanced case), as a linear program
+   N <= 6: min P(1,1) = 0.750000   (note's law with k=3: 0.625000)   max P(1,1) = 0.750000
+   N <= 8: min P(1,1) = 0.527778   (note's law with k=4: 0.527778)   max P(1,1) = 0.750000
+   N <= 12: min P(1,1) = 0.450000   (note's law with k=6: 0.450000)   max P(1,1) = 0.750000
+   N <= 20: min P(1,1) = 0.398148   (note's law with k=10: 0.398148)   max P(1,1) = 0.750000
+   N <= 40: min P(1,1) = 0.364035   (note's law with k=20: 0.364035)   max P(1,1) = 0.750000
+   N <= 80: min P(1,1) = 0.348291   (note's law with k=40: 0.348291)   max P(1,1) = 0.750000
+   N <= 160: min P(1,1) = 0.340717   (note's law with k=80: 0.340717)   max P(1,1) = 0.750000
+   minimiser at N<=40: [((1, 1), 0.36404), ((0, 3), 0.16667), ((3, 0), 0.16667), ((2, 2), 0.30093), ((20, 20), 0.00171)]
+   maximiser at N<=40: [((1, 1), 0.75), ((0, 6), 0.04167), ((3, 3), 0.16667), ((6, 0), 0.04167)]
+   unbalanced: (b, LP min, LP max, note lower max(.,.), local_tail x*, upper ab/3)
+    b=0.7500  LP[min,max] = [0.28278, 0.53376]   mixed_packing lower 0.25868   ab/3 = 0.56250
+    b=0.8139  LP[min,max] = [0.28174, 0.56885]   mixed_packing lower 0.27105   ab/3 = 0.59309
+    b=0.9000  LP[min,max] = [0.29666, 0.61444]   mixed_packing lower 0.28472   ab/3 = 0.63000
+    b=1.0000  LP[min,max] = [0.31114, 0.66522]   mixed_packing lower 0.29630   ab/3 = 0.66667
+    b=1.2000  LP[min,max] = [0.33182, 0.71556]   mixed_packing lower 0.31333   ab/3 = 0.72000
+    b=1.5000  LP[min,max] = [0.34322, 0.75000]   mixed_packing lower 0.33333   ab/3 = 0.75000
+   note's upper law: (Fraction(1, 1), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(0, 1))
+   note's lower law k=4: masses>=0 True, (tot,ER,EB,VarR,VarB,Cov) = (Fraction(1, 1), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(0, 1)), x = 0.527778
+   note's lower law k=10: masses>=0 True, (tot,ER,EB,VarR,VarB,Cov) = (Fraction(1, 1), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(0, 1)), x = 0.398148
+   note's lower law k=1000: masses>=0 True, (tot,ER,EB,VarR,VarB,Cov) = (Fraction(1, 1), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(3, 2), Fraction(0, 1)), x = 0.333917
+5. strata.md table (alpha = 1, c = 0)
+   d=3: mu_0=1/3, mu_1=1/2, lower=5/12, upper=71/96
+   d=4: mu_0=3/8, mu_1=1/3, lower=3/8, upper=3/4
+   d=6: mu_0=53/144, mu_1=11/30, lower=277/720, upper=2149/2880
