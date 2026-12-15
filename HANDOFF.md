@@ -62,6 +62,10 @@ d'incertitude de Tao |supp f| + |supp f̂| ≥ p + 1).
 - [ ] **c₃(p) en dimension 3.** Calculer par SAT le plus petit C tel qu'un S ⊂ PG(3,p) rencontre chaque droite de PG(3,p)
   en 1..C points, pour p = 2, 3 (puis 5 si faisable) ; comparer à c(PG(2,p)). Ensuite chercher une obstruction 3D qui
   utilise deux plans passant par une même droite. Détails : `notes/research/2026-12-15_ideas/memo.md` §2.
+- [ ] **Lean, témoin c(PG(2,13)) ≤ 5.** Compiler `lean/pg13_witness/PG13Cap5.lean` (modèle de Singer Z/183, `decide +kernel`),
+  puis le relier à `Configuration.ProjectivePlane` (énoncé formel de #1159) via `pdsProjectivePlane` de plby/lean-proofs
+  (Erdos707.lean, sans copier le code : pas de licence). Plan : `lean/pg13_witness/README.md`.
+- [ ] **Lean, borne O(log p).** Adapter les lemmes de probabilité de plby `Erdos664/` (queue supérieure + union sur les droites).
 
 ## 5. Méthode de travail
 
