@@ -356,3 +356,54 @@ neither paper addresses bounded-load blocking sets or c(Π).
 ## 2026-12-13: wave 55 (exact small-q values used by the W55-D3 review)
 
 - **M. Braun, arXiv:1808.02702, Table 1** [table consulted]: exact m_r(2,q) (largest (n,r)-arcs) for q ≤ 9, hence exact t-fold blocking numbers m₃(5, 7, 8, 9) = 20, 28, 31, 36 by complementation; these force every D3 / σ₃ verdict at q ≤ 9 (W55-D3 review); see also the Part II row above.
+
+## 2026-12-15: literature sweep (is #1159 solved anywhere, or nearly?)
+
+Answer: **not found** (a search result, not a proof of absence). Searches run: the exact problem wording; "property
+B" for projective planes; follow-ups of Erdős–Silverman–Stein; "blocking set" with bounded line intersections on arXiv
+2025–2026; sets of type (1,n) / class [1,...] in PG(2,p); Szőnyi surveys and open-problem lists; transversal and
+log-lower-bound results for lines; "Erdős problem 1159 solved / resolved / disproved"; Zenodo; result lists of the
+open-problem agents (Bolzano, ProofCouncil, QED). Not done: forward citations of ESS83 in MathSciNet / zbMATH, the
+Hungarian literature beyond Béres–Illés 1993, finite-geometry conference abstracts of 2026.
+
+Status statements (re-checked):
+- erdosproblems.com/1159: open; page last edited 10 April 2026; no partial or full solution claimed in the comments.
+- Asgarli–Ghioca–Yip, published version, Des. Codes Cryptogr. (2026), doi 10.1007/s10623-026-01958-z: "Erdős'
+  question is still wide open" (same wording as v2, row above).
+
+**Cross-link found while sweeping (W33 target m_4(p), wave 33 `nie_adapt` memo):** the C = 4 moment window is
+[2q + 2.5 ∓ √(24q+9)/2]; its top is 32.76, 37.46, 46.71, 51.28, 60.34, 73.78, 78.22 at q = 11, 13, 17, 19, 23, 29, 31.
+The W33 memo calls m_4(p) ≥ top "open" and quotes a quick search (34 at p = 13, 42 at p = 17). The arc literature
+already in this file (row "Ball 1996; Daskalov–Wassermann; Hamed thesis" and the Hamed–Hirschfeld row) gives more:
+- q = 13: a (38,4)-arc exists, so m_4(13) ≥ 38 > 37.46: the condition **holds at q = 13**.
+- q = 17: complete (k,4)-arcs with k up to 48 are reported (Hamed–Hirschfeld 2021, **unread**), which would give
+  m_4(17) ≥ 48 > 46.71. To verify from the paper before use.
+- q = 11: Ball 1996, Table 3, gives 31 ≤ m_4(2,11) ≤ 34 against a top of 32.76: undecided.
+- q ≥ 19: no value found. The asymptotic question (constructions of (k,4)-arcs of size 2q + c√q at every prime) is
+  the remaining part of the W33 target. This closes one obstruction in the container route only; W33 Thm 3.1 and
+  Prop. 2.1 still make any leaf certificate equivalent to NO_C.
+
+New citations (titles and abstracts checked; full texts not read unless marked):
+- **S. Ball, *Multiple blocking sets and arcs in finite planes*, J. London Math. Soc. 54 (1996) 581–593**
+  [manuscript read for Table 3 and Thm 4.2]: Table 3 gives m_n(2,q) for q ≤ 13, e.g. m_4(2,11) ∈ [31,34],
+  m_4(2,13) ∈ [34,40], m_5(2,13) ∈ [46,53] (later work raised m_4(2,13) to ≥ 38, row above). Thm 4.2: a t-fold
+  blocking set of PG(2,p), p > 3 prime, has |B| ≥ (t + 1/2)(p + 1) if t < p/2.
+- **N. Alon, G. Kalai, J. Matoušek, R. Meshulam, *Transversal numbers for hypergraphs arising in geometry*
+  (manuscript dated 21 May 2001; journal version Adv. Appl. Math. 29 (2002), recalled, not verified)**, §7: random
+  "half lines" (each point of a line kept with probability 1/2) in a projective plane of order p have no transversal
+  of fewer than 0.1 p log p points. Same random-deletion mechanism as Alon (#664) and Nie; no statement on sets
+  meeting every line boundedly.
+- **Yi Yu, Zenodo record 10.5281/zenodo.24732986 (1 Dec 2026)**: same deposit as the watch-list entry
+  24732985 (punctured André planes). Its page states the proof was produced and checked by automated pipelines, not
+  formalized, no human peer review; no claim about PG(2,p).
+- arXiv:2409.14213, *Avoiding secants of given size in finite projective planes* (polynomial method on secant sizes;
+  context).
+- arXiv:2610.30503, *The linearity conjecture* (small minimal blocking sets; claims a binary case; context only).
+- arXiv:1504.06748, *On bisecants of Rédei type blocking sets and applications* (context).
+- arXiv:2507.05037, *Generalizing blocking semiovals in finite projective planes* (r∞-property; context).
+- arXiv:2201.08521, *The characterization of cones as pointsets with 3 intersection numbers* (sets of type
+  (1, √q+1): square q only).
+- DIMACS/DIMATIA/Rényi working group on algebraic and geometric methods (archive.dimacs.rutgers.edu/Workshops/
+  Algebraic): states Erdős's question as open in its agenda (historical).
+- Online tables of large (n,r)-arcs in PG(2,q), Braun–Kohnert–Wassermann (algorithm.uni-bayreuth.de, Coding
+  Theory / PG_arc_table): source for m_4(p) lower bounds at p ≥ 19 (not reachable from here; redirect loop).
