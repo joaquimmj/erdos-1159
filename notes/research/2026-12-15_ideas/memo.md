@@ -56,3 +56,8 @@ the (k, C)-arc regime (W38). No new information.
 
 **Compass (from W19, restated):** any proof must use a property that holds at every prime and fails at q = 3^r,
 where cap-4 sets exist. Counting, moments, SDP, discrepancy and weight-linear p-adic tools all treat p and 3^r alike.
+
+## 5. First computations for §2 (compute/c3_pg3/README.md)
+c₃(2) = 3, c₃(3) = 4 = p + 1 (> c(PG(2,3)) = 3; two exact searches), c₃(5) = 4 (= planar value), 4 ≤ c₃(7) ≤ 6.
+So the 3D sibling is strictly harder at p = 3 but not at p = 5. Literature to check first: line-blocking sets of
+PG(3,q) that contain no line (they are exactly the C = q case).

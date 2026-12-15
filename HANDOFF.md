@@ -59,7 +59,7 @@ seulement pour p premier (théorème de Chebotarev sur les mineurs de la matrice
 d'incertitude de Tao |supp f| + |supp f̂| ≥ p + 1).
 
 **À faire (ajouté le 2026-12-15) :**
-- [ ] **c₃(p) en dimension 3.** Calculer par SAT le plus petit C tel qu'un S ⊂ PG(3,p) rencontre chaque droite de PG(3,p)
+- [~] **c₃(p) en dimension 3.** (fait : p = 2, 3, 5 ; 4 ≤ c₃(7) ≤ 6, voir `compute/c3_pg3/`) Calculer par SAT le plus petit C tel qu'un S ⊂ PG(3,p) rencontre chaque droite de PG(3,p)
   en 1..C points, pour p = 2, 3 (puis 5 si faisable) ; comparer à c(PG(2,p)). Ensuite chercher une obstruction 3D qui
   utilise deux plans passant par une même droite. Détails : `notes/research/2026-12-15_ideas/memo.md` §2.
 - [ ] **Lean, témoin c(PG(2,13)) ≤ 5.** Compiler `lean/pg13_witness/PG13Cap5.lean` (modèle de Singer Z/183, `decide +kernel`),
