@@ -410,3 +410,11 @@ New citations (titles and abstracts checked; full texts not read unless marked):
   Algebraic): states Erdős's question as open in its agenda (historical).
 - Online tables of large (n,r)-arcs in PG(2,q), Braun–Kohnert–Wassermann (algorithm.uni-bayreuth.de, Coding
   Theory / PG_arc_table): source for m_4(p) lower bounds at p ≥ 19 (not reachable from here; redirect loop).
+
+## 2026-12-15: scan of 1337isnot1337/solved-conjectures (commit 7ab4f7d)
+Full notes: `notes/research/2026-12-15_solved_conjectures_scan/memo.md`. Nothing on c(PG(2,p)) for primes, PG(2,13)
+or the C = 4 window. New leads, all unrefereed at the source: L1 `erdos-901-property-b/CODEGREES.md` (deletion core
+with internal codegrees + Cherkashin–Kozik random-order colouring: a proved "few objects ⇒ structured core" step,
+the shape of S\*); L3 `erdos-block-size-multiplicity` (line-size distributions in PG(2,p): `prime-planes.md`,
+stability of quadratic layers `quadratic-subsets.md`). Formalisation plan for c(PG(2,13)) ≤ 5 on their Lean
+definitions in the memo.
