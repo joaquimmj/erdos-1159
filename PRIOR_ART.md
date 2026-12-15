@@ -376,8 +376,11 @@ Status statements (re-checked):
 The W33 memo calls m_4(p) ≥ top "open" and quotes a quick search (34 at p = 13, 42 at p = 17). The arc literature
 already in this file (row "Ball 1996; Daskalov–Wassermann; Hamed thesis" and the Hamed–Hirschfeld row) gives more:
 - q = 13: a (38,4)-arc exists, so m_4(13) ≥ 38 > 37.46: the condition **holds at q = 13**.
-- q = 17: complete (k,4)-arcs with k up to 48 are reported (Hamed–Hirschfeld 2021, **unread**), which would give
-  m_4(17) ≥ 48 > 46.71. To verify from the paper before use.
+- q = 17: Hamed & Hirschfeld, *A complete (48,4)-arc in the projective plane over the field of order seventeen*,
+  Baghdad Sci. J. 18(4) (2021) 1238–1248 (bsj.uobaghdad.edu.iq/home/vol18/iss4/21) [title and abstract read; the
+  48 points are listed in the paper as triples over GF(17), with a point table numbered 1–307; some table rows are
+  garbled in the extracted text]. This gives m_4(17) ≥ 48 > 46.71, so the condition **holds at q = 17** once the
+  listed arc is re-checked by an independent program (load ≤ 4 on all 307 lines).
 - q = 11: Ball 1996, Table 3, gives 31 ≤ m_4(2,11) ≤ 34 against a top of 32.76: undecided.
 - q ≥ 19: no value found. The asymptotic question (constructions of (k,4)-arcs of size 2q + c√q at every prime) is
   the remaining part of the W33 target. This closes one obstruction in the container route only; W33 Thm 3.1 and
