@@ -35,3 +35,24 @@ common line (the line's load is shared, a coupling with no planar analogue).
 ## 3. Complement / t-fold view — known regime, recorded for completeness
 P \ S is a (p + 1 − C)-fold blocking set; Ball's (t + ½)(p + 1) bound needs t < p/2, whereas here t ≈ p, which is
 the (k, C)-arc regime (W38). No new information.
+
+## 4. Second pass, same evening (each idea screened before writing)
+- **Symbolic-power relaxation — killed here.** R_S · R_{P∖S} = Moore determinant M (product of all point forms), so
+  R_{P∖S} is a form of degree N − s vanishing to order ≥ p + 1 − C at every rational point of the dual plane. Dropping
+  "product of linear forms" gives a commutative-algebra relaxation (initial degree of the symbolic power I^{(m)} of the
+  ideal of all F_p-points, m = p + 1 − C). It is useless: products of m generators (x^p y − x y^p, …) already have degree
+  (p + 1)m ≤ N − s whenever s ≤ (C − 1)p + C, which holds at s ≈ 2p for C ≥ 3. Do not run it.
+- **Discrepancy rounding / Spencer / Lovett–Meka** — already W12-flat, W26-meta-spencer (Θ(log q) barrier).
+- **Symmetric (PGL-invariant) Lasserre / flag SDP, uniform in p** — already W5-sdp, W39, W33; blocked by the
+  W19 Tarski–Seidenberg barrier (≤ 6-point polynomial-in-q certificates cannot exist, because 3^r planes satisfy every
+  counting axiom).
+- **Combinatorial Nullstellensatz / permanent lemma on 0/1 vectors** — tautological (multilinear reduction of
+  Π_ℓ Π_{v=1..C}(L_ℓ − v) is inclusion–exclusion of the indicator); W13 Th. 2 already gives the mod-p form.
+- **Non-classical curves (Stöhr–Voloch, Hefez–Voloch) as the prime/3^r separator** — already W44, W54, W18 area.
+- **Cyclotomic field descent (B. Schmidt; the tool behind circulant-Hadamard and Barker nonexistence)** — no
+  occurrence in the log. Applies only where a norm equation X·X̄ = n holds, i.e. to Singer-invariant sets (the class
+  K_Singer of W60), not to arbitrary S. Close to W60's untried variant "Stickelberger plus Galois structure of the single
+  orbit". Low priority; the Singer track is closed as a route to the full problem.
+
+**Compass (from W19, restated):** any proof must use a property that holds at every prime and fails at q = 3^r,
+where cap-4 sets exist. Counting, moments, SDP, discrepancy and weight-linear p-adic tools all treat p and 3^r alike.

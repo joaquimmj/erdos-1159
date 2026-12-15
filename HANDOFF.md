@@ -58,6 +58,11 @@ rigidité de type Segre pour le cap 3 ; conteneurs / entropie ; c(17) et c(19) e
 seulement pour p premier (théorème de Chebotarev sur les mineurs de la matrice de Fourier d'ordre premier, principe
 d'incertitude de Tao |supp f| + |supp f̂| ≥ p + 1).
 
+**À faire (ajouté le 2026-12-15) :**
+- [ ] **c₃(p) en dimension 3.** Calculer par SAT le plus petit C tel qu'un S ⊂ PG(3,p) rencontre chaque droite de PG(3,p)
+  en 1..C points, pour p = 2, 3 (puis 5 si faisable) ; comparer à c(PG(2,p)). Ensuite chercher une obstruction 3D qui
+  utilise deux plans passant par une même droite. Détails : `notes/research/2026-12-15_ideas/memo.md` §2.
+
 ## 5. Méthode de travail
 
 - Chaque piste : un répertoire `notes/research/AAAA-MM-JJ_waveNN_<nom>/` avec `memo.md` (anglais), `scripts/`,
