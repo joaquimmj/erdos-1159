@@ -424,3 +424,28 @@ cite, Heinz1729 *Cross-repair* Appendix D (André planes over a fixed base field
 here; all are fixed-characteristic YES statements, none touches prime order. Leads L1 and L3 were screened: L1 does not
 transfer (lines form a linear system, and Alon/Nie linear systems already need Θ(log) caps), L3 repeats the second
 moment and Lewko (BARRIERS_INDEX row 29).
+
+## 2026-12-15 (evening): literature crawl on the blocking points, and a correction
+**Correction to the "Cross-link" paragraph of the 2026-12-15 sweep above:** it duplicates wave 38
+(`2026-12-12_wave38_m4_upper_half`, TRIED_LOG W38-m4-upper-half), which already compared Braun's m_4 records with the
+window (records ≥ the top for 7 ≤ p ≤ 23; 70 < 71 at p = 29; 75 = 75 at p = 31), proved m_4(p) ≥ 2p+3 for odd p
+(Prop. K) and closed the m_4 question as a route (NO-GO: arc sizes alone remove no size from the upper half). The
+q = 13 / 17 statements there are consistent with W38; nothing new follows from them.
+
+Searches (web, 2026-12-15 evening): arcs that are blocking sets / (k,n)-arcs without external lines; large (k,4)-arcs
+in PG(2,q), q prime; sets with few intersection numbers or of class [1,n] in PG(2,p); stability of blocking sets of
+size between 3(p+1)/2 and 2p; unions of conics as (k,n)-arcs; lower-bound tables for m_r(2,q). Already here: Ball 1996,
+Ball–Hirschfeld 2005, Braun 1808.02702 / 2106.05908, Héger–Nagy 2409.14213, Szőnyi–Weiner, Csajbók 1504.06748,
+2208.13299 (AGY curves), 2610.28541, Voloch, semiovals 2507.05037. New, all context only (none gives a
+"bounded loads ⇒ structure" step or anything specific to prime order and caps 4..C):
+- J. M. Dover, *Untouchable sets of size 2q ± 1 in PG(2,q)*, arXiv:2505.08551 (no 1-secants; constructions from
+  pencils of conics for q even and for q ≡ 3 mod 4; answers a question of Héger–Nagy). Conic-pencil constructions
+  of size ≈ 2q, comparable to W38 Prop. K.
+- N. Durante, *On sets with few intersection numbers in finite projective and affine spaces*, Electron. J. Combin.
+  21(4) (2014) #P4.13: sets of class [0,1,m]-type with one proper intersection number are subspaces or (q even)
+  maximal arcs; for odd prime q only subspaces.
+- S. Innamorati, *Symmetric point sets with few intersection numbers in PG(r,q)*, Symmetry 17 (2025) 179:
+  transitive sets with few intersection numbers via group actions (context for the Singer/torus-invariant strategy).
+- S. Alabdullah, J. W. P. Hirschfeld, *A new lower bound for the smallest complete (k,n)-arc in PG(2,q)*,
+  Des. Codes Cryptogr. (2019), doi 10.1007/s10623-018-00592-8 (Thm 1.8 summarises known m_n(2,q)).
+- Balister–Bollobás–Füredi–Thompson, odd-secants of (q+2)-sets (cited through Csajbók 1504.06748; not read).
