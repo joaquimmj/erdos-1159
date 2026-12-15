@@ -466,3 +466,16 @@ Angles searched (web), with the repository entry that already covers each:
 - (k,n)-arcs, multiple blocking sets, stability of small blocking sets: W38, Szőnyi–Weiner rows.
 Conclusion recorded: the literature found contains no "bounded loads ⇒ structure" step for prime planes; further web
 search has low expected yield. Human expertise (finite-geometry group, Budapest; S. Ball) is the remaining source.
+
+## 2026-12-15 (evening): teorth/erdosproblems and Erdosproblems-llm-hunter re-checked
+- teorth/erdosproblems (data/problems.yaml, shallow clone of default branch): #1159 still `open`, last_update 2026-01-23,
+  formalized (statement) 2026-09-07, 1 forum post, no comments field. No script for #1159; the repo's scripts are
+  per-problem certificate checkers (e.g. lower_bound_certificates.py from issue #473), a model for a future
+  certificate PR once the PG(2,13) result is public. Research updates go to the problem page via Thomas Bloom
+  (CONTRIBUTING.md), table edits via PR on data/problems.yaml.
+- Formal statement (formal-conjectures ErdosProblems/1159.lean): ∃ C > 1 for every finite projective plane
+  (Mathlib projective-plane structure); proof `sorry`. A NO answer needs one family of planes with unbounded c.
+- mehmetmars7/Erdosproblems-llm-hunter: one record, GPT 6 Astra Ultra "partial attempt" (attacks/open_problems/erdos/
+  GPT_6_Astra_Ultra/1159.tex): moment identities, C = 2 excluded, O(log q) by random sampling, PG(2,2) enumeration.
+  All classical (Erdős–Silverman–Stein level); nothing new for this repository. (Its top_problems/definitions/1159.tex
+  is an unrelated catalogue entry, the Gauss circle problem.)
