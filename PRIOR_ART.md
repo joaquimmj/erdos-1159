@@ -449,3 +449,20 @@ Ball–Hirschfeld 2005, Braun 1808.02702 / 2106.05908, Héger–Nagy 2409.14213,
 - S. Alabdullah, J. W. P. Hirschfeld, *A new lower bound for the smallest complete (k,n)-arc in PG(2,q)*,
   Des. Codes Cryptogr. (2019), doi 10.1007/s10623-018-00592-8 (Thm 1.8 summarises known m_n(2,q)).
 - Balister–Bollobás–Füredi–Thompson, odd-secants of (q+2)-sets (cited through Csajbók 1504.06748; not read).
+
+## 2026-12-15 (late): second crawl, other angles
+Angles searched (web), with the repository entry that already covers each:
+- new activity on #1159 (GitHub, erdosproblems, formal-conjectures #1986, teorth #618, erdosproblemaday): nothing new
+  since the last status check; quantavane-lean-records has a Lean-checked cap-4 set for PG(2,16) (already listed);
+- conflict-free / rainbow-free / balanced colourings of PG(2,q): Blokhuis–Markó–Szőnyi–Weiner arXiv:2610.41357
+  (already here); **new:** G. Bacsó, T. Héger, T. Szőnyi, *The 2-blocking number and the upper chromatic number of
+  PG(2,q)* (heger.web.elte.hu/publ/ucn2blFIN.pdf), and the balanced upper chromatic number of PG(2,q)
+  (real.mtak.hu/134900): line-intersection counts read as root multiplicities of the Rédei-type polynomial H(B,m),
+  the same device as the Rédei/lacunary entries here (BARRIERS_INDEX); context only;
+- load-vector / inverse-incidence-matrix formulation (x = (Aᵀy − (Σy/(q+1))·1)/q): TRIED_LOG Lovett–Meka entry, T3;
+- Nullstellensatz on ∏_{j=1}^{C}(L_ℓ(x) − j): Héger–Nagy 2409.14213 (needs C ≥ q), BARRIERS_INDEX;
+- definable / o-minimal sets, char-0 limit (question Q), SDP / flag-type relaxations: W1-A01-defin, W20/W21, wave 33;
+- Segre lemma of tangents and generalisations: W14-segre-glt;
+- (k,n)-arcs, multiple blocking sets, stability of small blocking sets: W38, Szőnyi–Weiner rows.
+Conclusion recorded: the literature found contains no "bounded loads ⇒ structure" step for prime planes; further web
+search has low expected yield. Human expertise (finite-geometry group, Budapest; S. Ball) is the remaining source.
