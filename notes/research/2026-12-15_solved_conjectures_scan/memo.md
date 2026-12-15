@@ -64,3 +64,42 @@ Reusing their code requires keeping the MIT notice and crediting the files used.
 
 ## Not found
 No folder states anything about c(PG(2,p)) for primes p, about PG(2,13), or about the C = 4 window.
+
+## Deeper pass (same day): research branch, full read of L1 and L3, screening
+
+Also read: their `research` branch (fetched 2026-12-15): `research/erdos-bounded-blocking-set/{README,TWISTS,ANDRE}.md`
+and `research/erdos-901-property-b/README.md` (earlier weighted-intersection-tail theorem); `results/
+erdos-901-property-b/CODEGREES.md` §§0–2 in full; `results/erdos-block-size-multiplicity/prime-planes.md` in full.
+
+**New prior art (YES direction, non-Desarguesian planes; not in PRIOR_ART.md before today):**
+- `TWISTS.md`: spreads with at most m semilinear exponents (x ↦ A x^{[t]}, t ∈ T, |T| = m) over F_{p^n}: a set
+  meeting every line between 1 and 1 + max(p^{es}, m R_s p^s) times, s = e·lcm(1..m), R_s = (p^{s+1}−1)/(p−1);
+  uniform in n, the spread and the exponents, for bounded p, e, m.
+- `ANDRE.md`: for André presentations, a criterion (quantity γ from the norm assignment on the base field) for when
+  boundedly many translated Frobenius graphs can carry such a set; a statement about this construction only.
+- Both cite **Heinz1729, *Cross-repair*, Appendix D, Theorems 1–2** (`Heinz1729/erdos1159-shallow-blocking`,
+  archive/milestones/cross/Cross-repair.html): André planes over a fixed base field of size q ≥ 3 have such a set
+  with cap q + 1 for all assignments (two graphs and one point at infinity). Fixed characteristic throughout; no
+  statement for prime order. Consistent with the Zenodo deposit of Yi Yu (watch list).
+
+**Screen of L1 (deletion core + adaptive exposure): does not transfer. Verdict KILLED as a route.**
+1. The 901 theorem lives in the regime |H| ≤ 2^n n^α with edges of size n; the line system of PG(2,q) has
+   q² + q + 1 ≈ n² edges of size n = q + 1, a different regime by an exponential factor.
+2. Its conclusion is a core with high internal codegrees. The line system is linear: two points lie on exactly one
+   line, so every t-set with t ≥ 2 has codegree ≤ 1. A "no structured core ⇒ good object exists" transfer would
+   therefore say every linear system of this size has a (1..C)-transversal. That is false: Alon's random sub-line
+   systems (#664) and Nie arXiv:2609.07736 are linear and need Θ(log) caps. So low codegree cannot be the
+   discriminating structure for #1159, and the obstruction must use more than codegrees (it must see the plane).
+3. Used constructively (the load-driven exposure as a way to build S), it is a random/adaptive method and meets the
+   recorded e·ln q barrier (TRIED_LOG W1-B05-nibble; Lovett–Meka entry, wave 33 synthesis).
+Kept as context only. No run needed.
+
+**Screen of L3 (line-size distributions): redundant.** The concentration lemma in `prime-planes.md` is the exact
+second moment of a random line, already the basis of the C = 4 moment window. Its sharper part uses Lewko,
+arXiv:2609.27023, Theorem 1, already analysed here (BARRIERS_INDEX row 29 and wave 30 `lit_typeset`: upper-direction
+bound on rich lines; beats the second moment only for k ≳ 30|S|/p). The quadratic-layer stability theorem
+(`quadratic-subsets.md`) needs point sets of density ≥ α in F_q² and large characteristic; a (1..C)-set has density
+≍ C/q, outside its range. No run needed.
+
+**What remains useful:** the formalisation plan above, the new prior-art rows, and the publication point: this project
+works continuously on blocking-set questions in fixed characteristic.

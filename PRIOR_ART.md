@@ -418,3 +418,9 @@ with internal codegrees + Cherkashin–Kozik random-order colouring: a proved "f
 the shape of S\*); L3 `erdos-block-size-multiplicity` (line-size distributions in PG(2,p): `prime-planes.md`,
 stability of quadratic layers `quadratic-subsets.md`). Formalisation plan for c(PG(2,13)) ≤ 5 on their Lean
 definitions in the memo.
+Deeper pass (same day, memo section "Deeper pass"): their research notes `TWISTS.md` (semilinear spreads, bounded
+caps uniform in n) and `ANDRE.md` (criterion for Frobenius-graph constructions in André planes), and the result they
+cite, Heinz1729 *Cross-repair* Appendix D (André planes over a fixed base field of size q ≥ 3: cap q + 1), are new
+here; all are fixed-characteristic YES statements, none touches prime order. Leads L1 and L3 were screened: L1 does not
+transfer (lines form a linear system, and Alon/Nie linear systems already need Θ(log) caps), L3 repeats the second
+moment and Lewko (BARRIERS_INDEX row 29).
