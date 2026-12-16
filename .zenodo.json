@@ -1,0 +1,13 @@
+{
+  "title": "erdos-1159: c(PG(2,13)) = 5 and computational work on Erdős problem #1159",
+  "upload_type": "software",
+  "description": "Research repository on Erdős problem #1159 (point sets meeting every line of a finite projective plane in between 1 and C points). Main result: c(PG(2,13)) = 5, i.e. no set of PG(2,13) meets every line in 1 to 4 points, with a certified UNSAT proof, the encoding, witnesses and the accompanying paper (paper/). Also contains the research log, barriers index and further computations.",
+  "creators": [
+    {"name": "Manji-Jung, Joaquim", "affiliation": "Paris"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["Erdős problems", "projective planes", "blocking sets", "finite geometry", "SAT", "PG(2,13)"],
+  "related_identifiers": [
+    {"identifier": "https://www.erdosproblems.com/1159", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
