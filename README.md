@@ -1,5 +1,7 @@
 # erdos1159: c(PG(2,13)) = 5, no blocking set of PG(2,13) meets every line in at most 4 points
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25298161.svg)](https://doi.org/10.5281/zenodo.25298161)
+
 Erdős problem [#1159](https://www.erdosproblems.com/1159) asks whether some constant C works for every finite
 projective plane: a point set S with 1 ≤ |S ∩ ℓ| ≤ C for every line ℓ. It is open. For one plane Π let
 c(Π) be the least such C. This repository settles the smallest open Desarguesian case: **c(PG(2,13)) = 5** (computer-assisted proof,
