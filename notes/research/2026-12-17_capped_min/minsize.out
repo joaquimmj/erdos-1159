@@ -1,0 +1,10 @@
+p=7 C=4 status=FEASIBLE best=12 lower=11 2p=14 3(p+1)/2=12.0 time=240s
+p=11 C=4 status=FEASIBLE best=21 lower=10 2p=22 3(p+1)/2=18.0 time=240s
+p=13 C=4 status=UNKNOWN best=None lower=10 2p=26 3(p+1)/2=21.0 time=240s
+p=7 C=5 status=FEASIBLE best=12 lower=11 2p=14 3(p+1)/2=12.0 time=240s
+p=11 C=5 status=FEASIBLE best=20 lower=11 2p=22 3(p+1)/2=18.0 time=240s
+p=13 C=5 status=FEASIBLE best=21 lower=10 2p=26 3(p+1)/2=21.0 time=240s
+p=7 C=6 status=FEASIBLE best=12 lower=11 2p=14 3(p+1)/2=12.0 time=240s
+p=11 C=6 status=FEASIBLE best=19 lower=11 2p=22 3(p+1)/2=18.0 time=240s
+p=13 C=6 status=FEASIBLE best=21 lower=10 2p=26 3(p+1)/2=21.0 time=240s
+p=7 C=7 status=FEASIBLE best=12 lower=11 2p=14 3(p+1)/2=12.0 time=240s
