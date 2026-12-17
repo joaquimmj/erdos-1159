@@ -290,3 +290,4 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 
 ## 2026-12-17 — capped minimum size (CP-SAT) finished
 - `notes/research/2026-12-17_capped_min/`: least blocking-set sizes with loads 1..C, p = 7, 11, 13, C = 4..8 (240 s each). Cap 4 near 2p; from cap 5 sizes reach 3(p+1)/2, so "s >= 2p − c(C)" is not a useful constraint beyond cap 4. Data only, no certificate. PG(3,7) cap 5: UNKNOWN after 1800 s; cap 4 run ongoing.
+- 2026-12-17: PG(3,7) cap 4 also UNKNOWN after 1800 s (CP-SAT). c3(7) stays in [4, 6]. Recorded in compute/c3_pg3/README.md.

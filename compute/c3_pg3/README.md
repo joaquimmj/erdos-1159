@@ -21,3 +21,7 @@ Notes.
 - Slicing lemma: c₃(p) ≥ c(PG(2,p)). At p = 5 the 3D sibling gives nothing more; at p = 3 it does.
 - Next: an exact solver for PG(3,7) at C = 4, 5 (needs a SAT solver; none in the environment used here), and the
   literature on line-blocking sets of PG(3,q) without lines.
+
+## CP-SAT attempt, 2026-12-17
+`cpsat_c3.py 3 7 C 1800` (OR-Tools 9.15, 1800 s each): C = 5 UNKNOWN, C = 4 UNKNOWN
+(`cpsat_37_c5.out`, `cpsat_37_c4.out`). No witness, no refutation: 4 <= c3(7) <= 6 unchanged.
