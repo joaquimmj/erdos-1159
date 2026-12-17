@@ -287,3 +287,6 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - NoCubic4 : non démontré. Théorème partiel aux premiers pour la cubique à pointe : tout ensemble bloquant la contenant a ≥ 2p−2 points (atteint à p = 7, 11, 13) ; moitié basse de la fenêtre exclue pour cette famille.
 - Note : un agent a installé python-flint (pip) dans l'environnement.
 - Enregistré dans TRIED_LOG, BARRIERS, OVERVIEW.
+
+## 2026-12-17 — capped minimum size (CP-SAT) finished
+- `notes/research/2026-12-17_capped_min/`: least blocking-set sizes with loads 1..C, p = 7, 11, 13, C = 4..8 (240 s each). Cap 4 near 2p; from cap 5 sizes reach 3(p+1)/2, so "s >= 2p − c(C)" is not a useful constraint beyond cap 4. Data only, no certificate. PG(3,7) cap 5: UNKNOWN after 1800 s; cap 4 run ongoing.
