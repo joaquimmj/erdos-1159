@@ -11,3 +11,4 @@ p=7 C=7 status=FEASIBLE best=12 lower=11 2p=14 3(p+1)/2=12.0 time=240s
 p=11 C=7 status=FEASIBLE best=18 lower=11 2p=22 3(p+1)/2=18.0 time=240s
 p=13 C=7 status=FEASIBLE best=21 lower=11 2p=26 3(p+1)/2=21.0 time=240s
 p=7 C=8 status=OPTIMAL best=8 lower=8 2p=14 3(p+1)/2=12.0 time=1s
+p=11 C=8 status=FEASIBLE best=18 lower=11 2p=22 3(p+1)/2=18.0 time=240s
