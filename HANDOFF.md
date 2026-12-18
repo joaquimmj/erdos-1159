@@ -59,6 +59,10 @@ seulement pour p premier (théorème de Chebotarev sur les mineurs de la matrice
 d'incertitude de Tao |supp f| + |supp f̂| ≥ p + 1).
 
 **À faire (ajouté le 2026-12-15) :**
+- [ ] **c(PG(2,17)) et c(PG(2,19)) : 4 ou 5 ?** (ajouté le 2026-12-18) Résidus finis, même méthode qu'à q = 13 :
+  bornes de comptage (nombre minimal de 4-sécantes), normalisation en un point le plus chargé, découpage en cas (k, s),
+  SAT par cas avec preuves DRAT/LRAT vérifiées. Si un cas est SAT : témoin à plafond 4, c = 4, vérifié indépendamment.
+  Les témoins à plafond 5 existent déjà (`results/q17_cap5.txt`, `results/q19_cap5.txt`).
 - [~] **c₃(p) en dimension 3.** (fait : p = 2, 3, 5 ; 4 ≤ c₃(7) ≤ 6, voir `compute/c3_pg3/`) Calculer par SAT le plus petit C tel qu'un S ⊂ PG(3,p) rencontre chaque droite de PG(3,p)
   en 1..C points, pour p = 2, 3 (puis 5 si faisable) ; comparer à c(PG(2,p)). Ensuite chercher une obstruction 3D qui
   utilise deux plans passant par une même droite. Détails : `notes/research/2026-12-15_ideas/memo.md` §2.
