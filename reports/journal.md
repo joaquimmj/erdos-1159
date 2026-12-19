@@ -317,3 +317,10 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Classes non centrales : D ≥ (8/3 − o(1))p (avant 2,618p), 2,6684p avec LEW1 ; seconde preuve par Riemann–Hurwitz sur la partie non cubique.
 - Classe centrale : aucun effet (min 2,6675). Barrière : au-delà de 8/3 = problème ouvert des doubles ensembles bloquants (3p − O(1)).
 - TRIED_LOG +3 (W68-*), BARRIERS +1.
+
+## 2026-12-20 — une droite bleue à la fois (vague 69)
+- Mémo `notes/research/2026-12-20_wave69_line_rigidity/memo.md`. Aucune contradiction, 8/3 inchangé sans condition.
+- Prouvé : A⁻¹ ≡ Aᵀ + J (mod 3) pour p ≡ 1 mod 3 (la relaxation mod 3 équivaut au problème) ; centre exact s = 2p + 3 + i ⇒ D = 3p + 1 − i(i+1)/2, atteint à p = 7 ; jet de (A, B₁, C) aux points de base ⇒ l'étape de Teissier de ZW est atteinte ; direction singulière rationnelle δ* ; Δ = B₁² − 4AC localement carré ssi δ* est une direction bleue.
+- Prouvé : identité de rigidité par droite bleue n·T′² + ρ = 0 sur l'ensemble des points doubles, 3ω ≤ p + k − 1 ; le budget de degrés s'équilibre exactement à d = 3 ; exceptions de type Pell–Abel (cosets, Dickson) ; seul τ = (p−1)/3 (résidus cubiques) a la bonne taille.
+- Conditionnel : si le 2-tissu se scinde (Δ carré), d ≥ 17/6. Non décidé.
+- Mur identifié : droites invariantes des 2-tissus en caractéristique p (Bonnet, Pereira) ; TRIED_LOG +7 (W69-*), BARRIERS +3.
