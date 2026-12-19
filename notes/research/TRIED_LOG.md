@@ -304,6 +304,10 @@ Deduplication: the 285 entries (recounted 2026-12-13 after adding wave 60, from 
 - W66-trilinear-lock — central class excluded iff the box norm of χ(det) on defect families is < 19/3240 − 0.55/H; Conjecture IT; conditional theorem IT ⇒ no central class (SKETCH); restricted IT is EQUIVALENT to the theorem (circular). §6.
 - W66-IT-status — IT FALSE over F_{q²} (Baer subplane); fixed-m version ⇒ bipartite Paley at √p; Veronese bracket identity (box phase = 1 ⇔ six points on a conic); first-moment point–conic counting BARRIER (diagonal); reduction to (ENERGY) FALSE as stated, corrected to (ENERGY*) (open); Prop. W ‖χ(det)‖⁸ ≤ 28J²/p for families on J lines. §7.
 - W66-general-C-leads — Rédei/Ball, Kummer order ℓ > C, codes/Radon, stability, real Fourier relaxation — all dead as proofs; data conjecture R(K) ⇒ c(p) ≥ ln p − (1+o(1)) ln ln p, predictions no cap 5 for p ≥ 71, cap 6 for p ≥ 191, cap 7 for p ≥ 419 (HEURISTIC). §§4, 8.
+- W67-line-support — W′: ‖ψ(det)‖⁸ ≤ 41J²/N + 54K/n for families on J lines, any field (SKETCH, self-audited 58 cases); J ≤ p^{1/3} unconditional, p^{1/2−ε} under a co-conic count bound; Baer optimal at J = √N. Memo 2026-12-19_trilinear_lock_step2 §2.
+- W67-spread — IT reduces to the spread regime (< p^{1/2+ε} per line, concurrence < 3p^{1/2+ε}) (SKETCH); subgroup dichotomy FALSE, set dichotomy SKETCH; concentration forces conic-rich families. §§3–4.
+- W67-stepA — step A: untwisted case excluded for |H| ≥ p^{4/7} modulo Stevens–de Zeeuw; gap p^{4/7}..p^{1−δ} ⇔ near-optimal F_p Szemerédi–Trotter or (DIR_H); twisted case open; Tao expanding polynomials and Rédei–Szőnyi do not apply. §4.
+- W67-noncentral — Lemma Z P(N≥5) ≤ (d−2)²/2, min d 2.6180 in non-central classes (SKETCH); jets barrier at constant 1/2 (subgroup grids); solution-line incidences give ≤ j², circular beyond. §5.
 
 ### 3. Computations and data (diagnostics, datasets, heuristic models)
 

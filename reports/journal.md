@@ -304,3 +304,9 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 ## 2026-12-19 — correction du mémo cap4_chain §7
 - La réduction IT ⇐ (ENERGIE) est fausse telle qu'énoncée (contre-exemple : droite riche + grille, R ≥ c√p) ; ENERGIE est plus forte qu'IT. Forme corrigée (ENERGIE*) ouverte. « Deux faisceaux de coniques partagent ≤ 4 membres » était faux : au plus 1.
 - Ajout Prop. W (esquisse) : famille sur J droites ⇒ ‖χ(det)‖⁸ ≤ 28J²/p ; Baer casse à J = √N.
+
+## 2026-12-19 — verrou trilinéaire, second passage (vague 67)
+- Mémo `notes/research/2026-12-19_trilinear_lock_step2/memo.md`. Aucune contradiction.
+- Borne W′ par support de droites (auto-audit 58 cas), réduction d'IT au régime étalé, étape A : cas non tordu exclu au-dessus de p^{4/7} (modulo Stevens–de Zeeuw), trou p^{4/7}..p^{1−δ}, cas tordu ouvert.
+- Classes non centrales : D ≥ 2,618p (lemme Z, esquisse) ; barrière des jets à la constante 1/2.
+- TRIED_LOG +4 (W67-*), BARRIERS +3.
