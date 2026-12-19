@@ -291,3 +291,12 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 ## 2026-12-17 — capped minimum size (CP-SAT) finished
 - `notes/research/2026-12-17_capped_min/`: least blocking-set sizes with loads 1..C, p = 7, 11, 13, C = 4..8 (240 s each). Cap 4 near 2p; from cap 5 sizes reach 3(p+1)/2, so "s >= 2p − c(C)" is not a useful constraint beyond cap 4. Data only, no certificate. PG(3,7) cap 5: UNKNOWN after 1800 s; cap 4 run ongoing.
 - 2026-12-17: PG(3,7) cap 4 also UNKNOWN after 1800 s (CP-SAT). c3(7) stays in [4, 6]. Recorded in compute/c3_pg3/README.md.
+
+## 2026-12-19 — chaîne externe plafond 4 : relecture, bornes, barrières, verrou trilinéaire (vague 66)
+- Mémo `notes/research/2026-12-19_cap4_chain/memo.md`. Aucune contradiction ; le plafond 4 (p ≡ 1 mod 3) reste ouvert.
+- Relecture : chaîne correcte sauf sélection §7 éq. (18) (fausse, hors chemin critique) et la comparaison du fichier d'état (fausse, ≈ 30 ordres de grandeur). Preuve de b ≥ 3/4 écrite.
+- Bornes : classe centrale D ≥ 21p/8 (3 relectures), 8p/3 (esquisse, 1 relecture) ; classes non centrales 2,61p ; il faudrait D > 3p+1.
+- Barrières : modèle aléatoire (J₆ entre les bornes), plafond LP d = 2,70 < 3, lemme 3 de G faux hors fenêtre, double blocage ≤ 3p−1, comptage points–coniques au 1er moment.
+- |E| ≥ 0,27023p² sans Lewko (certificat rationnel exact, scripts/cert_z.py).
+- Verrou : conjecture IT (norme boîte de χ(det)) ⇒ pas de classe centrale (esquisse) ; restreinte aux familles issues de S, IT est équivalente au théorème (circulaire). IT fausse sur F_{q²} (Baer). Réduction IT ⇐ (ENERGIE) avec un facteur p de marge.
+- TRIED_LOG +9 (W66-*), BARRIERS +5.

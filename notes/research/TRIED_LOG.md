@@ -1,6 +1,6 @@
 # Record of everything tried for Erdős #1159 (TRIED_LOG)
 
-Last update: 2026-12-13 (wave 60 added; wave 59, with its second round as W59b- entries, and waves 50, 54, 55, 51, 52, 53 before).
+Last update: 2026-12-19 (wave 66 cap-4 chain added; wave 60 on 2026-12-13; wave 59, with its second round as W59b- entries, and waves 50, 54, 55, 51, 52, 53 before).
 
 ## Purpose
 
@@ -295,6 +295,15 @@ Deduplication: the 285 entries (recounted 2026-12-13 after adding wave 60, from 
 - W65-golden-false — 's ≥ 1.618p' from Cor G2 applied outside the window (excess ≥ p) — FALSE: projective triangle violates it for p ≥ 11.
 - W65-lemma-F — exact identity for pencil sums c_g(P): SS_within = q(q²+q+1)ρ², any plane — PROVED (116 exact checks); blocks the S → low-load lines → points bootstrap for any type with three loads of positive density.
 - W65-capped-excess — conjectural cap-sensitive strengthening 'pencils ≤ C ⇒ excess ≥ p − c(C)' — HEURISTIC, untested by SAT/ILP; t = 1 would give s ≥ 2p − c(C) for cap-C blocking sets.
+- W66-cap4-review — review of the external cap-4 chain (Lewko v3 Th. 1, mixing 1/17, selection Th. 1/4/5, thresholds 2/9, 149/576, 7/384, J₆ ≤ 0.003888) — correct except selection §7 eq. (18) (FALSE, off the critical path) and the status-file comparison first moment vs order-12 energy (FALSE, ≈ 30 orders apart); b ≥ 3/4 proof written. Memo 2026-12-19_cap4_chain §1.
+- W66-central-21-8 — central class D ≥ (21/8 − o(1))p (3 reads) and mixed lemma 3 ⇒ D ≥ (8/3 − o(1))p (SKETCH, 1 read); non-central classes stay at 2.6103p; contradiction needs D > 3p + 1. §2.
+- W66-random-model — independent uniform cubic patterns on 4-secants respect all chain constraints; J₆(E) ∈ [2.7e-13, 1.4e-7] strictly between the bounds — BARRIER for combinatorics + per-line Weil + universal identity. §4.
+- W66-lp-ceiling — LP over limit type laws (types + moments + Theorem G without window + tangents) — BARRIER: min d = 2.70 < 3 (NUMERICAL, scripts/lp_types.py). Theorem G lemma 3 FALSE for j ≥ p (projective triangle, ratio → 1.19; same family as W65-golden-false). §4.
+- W66-E-certificate — z = lim |E|/p² ≥ 0.27023 at d = 3 without Lewko (exact rational dual, scripts/cert_z.py); SDP optimum (9 − √33)/12 ≈ 0.27129. §5.
+- W66-complement — r^{S^c}_P(x) = r^S_x(P) (PROVED, universal); complete-pencil identity Σ_{P∈M∖S} r_x(P) = χ(disc(S∩M))J(χ,χ) − 1 (NUMERICAL); all χ-algebra of the chain holds for every class-(p+1) set, any cap. §3.
+- W66-trilinear-lock — central class excluded iff the box norm of χ(det) on defect families is < 19/3240 − 0.55/H; Conjecture IT; conditional theorem IT ⇒ no central class (SKETCH); restricted IT is EQUIVALENT to the theorem (circular). §6.
+- W66-IT-status — IT FALSE over F_{q²} (Baer subplane); fixed-m version ⇒ bipartite Paley at √p; Veronese bracket identity (box phase = 1 ⇔ six points on a conic); first-moment point–conic counting BARRIER (diagonal); reduction IT ⇐ (ENERGY) with a factor-p margin (SKETCH). §7.
+- W66-general-C-leads — Rédei/Ball, Kummer order ℓ > C, codes/Radon, stability, real Fourier relaxation — all dead as proofs; data conjecture R(K) ⇒ c(p) ≥ ln p − (1+o(1)) ln ln p, predictions no cap 5 for p ≥ 71, cap 6 for p ≥ 191, cap 7 for p ≥ 419 (HEURISTIC). §§4, 8.
 
 ### 3. Computations and data (diagnostics, datasets, heuristic models)
 
