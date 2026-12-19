@@ -308,6 +308,9 @@ Deduplication: the 285 entries (recounted 2026-12-13 after adding wave 60, from 
 - W67-spread — IT reduces to the spread regime (< p^{1/2+ε} per line, concurrence < 3p^{1/2+ε}) (SKETCH); subgroup dichotomy FALSE, set dichotomy SKETCH; concentration forces conic-rich families. §§3–4.
 - W67-stepA — step A: untwisted case excluded for |H| ≥ p^{4/7} modulo Stevens–de Zeeuw; gap p^{4/7}..p^{1−δ} ⇔ near-optimal F_p Szemerédi–Trotter or (DIR_H); twisted case open; Tao expanding polynomials and Rédei–Szőnyi do not apply. §4.
 - W67-noncentral — Lemma Z P(N≥5) ≤ (d−2)²/2, min d 2.6180 in non-central classes (SKETCH); jets barrier at constant 1/2 (subgroup grids); solution-line incidences give ≤ j², circular beyond. §5.
+- W68-zw-generic — jets of the double-cover quotient Q in every direction (PROVED) + Teissier-type bound in characteristic p ⇒ ZW Σ_{N≥5}(N−3)x_N ≤ ν² without squarefree hypothesis (SKETCH); non-central classes D ≥ (8/3 − o(1))p, 2.6684p with LEW1. Memo 2026-12-19_noncentral_zw §§2–4.
+- W68-rh-quotient — Riemann–Hurwitz / discriminant on the non-cube part of Q_δ (degree D − 2p): second proof of 8/3; near-cube directions O(1) via the class of Y = V(Q) ∩ V(∂_δQ) in P²×P¹ (SKETCH). §5.
+- W68-central-zw — central analogue ZWc (all defects) and triple-cover versions: no change to min d 2.6675 or to the range of b (NUMERICAL). §6.
 
 ### 3. Computations and data (diagnostics, datasets, heuristic models)
 

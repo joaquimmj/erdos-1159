@@ -310,3 +310,10 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Borne W′ par support de droites (auto-audit 58 cas), réduction d'IT au régime étalé, étape A : cas non tordu exclu au-dessus de p^{4/7} (modulo Stevens–de Zeeuw), trou p^{4/7}..p^{1−δ}, cas tordu ouvert.
 - Classes non centrales : D ≥ 2,618p (lemme Z, esquisse) ; barrière des jets à la constante 1/2.
 - TRIED_LOG +4 (W67-*), BARRIERS +3.
+
+## 2026-12-19 — classes non centrales : ZW sans hypothèse (vague 68)
+- Mémo `notes/research/2026-12-19_noncentral_zw/memo.md`. Aucune contradiction.
+- Jets du quotient Q dans toute direction (prouvé) + borne de type Teissier en caractéristique p ⇒ borne pondérée ZW sans hypothèse « sans facteur carré » (esquisse).
+- Classes non centrales : D ≥ (8/3 − o(1))p (avant 2,618p), 2,6684p avec LEW1 ; seconde preuve par Riemann–Hurwitz sur la partie non cubique.
+- Classe centrale : aucun effet (min 2,6675). Barrière : au-delà de 8/3 = problème ouvert des doubles ensembles bloquants (3p − O(1)).
+- TRIED_LOG +3 (W68-*), BARRIERS +1.
