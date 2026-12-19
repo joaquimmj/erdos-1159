@@ -181,3 +181,31 @@ lines (all restrictions of the same A, B₁, C) or an exact argument for D ∈ [
 - `scripts/mod3_inverse.py` (numpy): A⁻¹ ≡ Aᵀ + J (mod 3) for p = 7, 13, 19.
 - `scripts/stieltjes_rigidity.py` (stdlib): minimal (deg n, deg ρ) for given T; usage `python3 -I stieltjes_rigidity.py 31`.
 - `scripts/dickson_check.py` (stdlib): Dickson-root identity.
+
+## Addendum (same day): partner curves, flag-variety form, calibration
+
+- **Flag-variety form (PROVED).** Using the projective ideal of PG(2,p) (Hilbert–Burch generators), Q(X;δ) =
+  L*ᵀM(X)L*, where L* = X × (δ, 0) is the line through X in direction δ and M(X) is a symmetric 3×3 matrix of forms
+  of degree k − 2, defined modulo uXᵀ + Xuᵀ. Equivalently, Ψ(X, ℓ) = ℓᵀM(X)ℓ is a (k − 2, 2) form on the flag variety
+  Fl ⊂ P² × P²* with two properties:
+  - for every non-blue rational line ℓ, Ψ(·, ℓ)|_ℓ has divisor Σ_{x∈ℓ} (N_x − 2)[x] (plus exceptional terms);
+  - for every rational point X with N_X = 2, Ψ(X, ·)|_{X*} vanishes exactly at the two blue lines through X.
+
+  Blue lines are contracted by pr₂ and base points by pr₁. These are Z ⊂ Fl containing ≈ 3p curves with self-intersection
+  −(k − 2) and (ν/3)p² disjoint (−2)-curves. The Hodge index only gives ν ≥ 1/2 when the partner graph is bipartite.
+- **Partner curves (PROVED).** On a blue line a, the second blue line through x ∈ a (N_x = 2) has direction
+  (−C, B₁)|_a / w_a, a polynomial map of degree ≤ m_a = k − ω_a. In the dual plane the 2-partners of a lie on a
+  rational monoid curve Γ_a of degree ≤ m_a + 1 ≈ (2ν − 1)p/3 with vertex a. At a base point X ∈ a the limit partner
+  is the line through X in direction δ*(X), common to the N_X curves Γ_{a_i} (a_i the blue lines through X).
+  Vieta: the two blue slopes t₁, t₂ at an N = 2 point satisfy t₁t₂ = A/C and t₁ + t₂ = −B₁/C.
+- **Split ⇒ bipartite (PROVED).** If the 2-web splits, every blue line is a leaf of one of the two foliations and
+  the two blue lines at every N = 2 point belong to different foliations. So the partner graph is bipartite.
+- **Calibration (literature).** Up to the o(p²) exceptional lines, the dual set ℒ* of blue lines is a double blocking
+  set with all intersection numbers ≡ 2 mod 3.
+  - For plain double blocking sets in PG(2,p) the best lower bound is Ball–Blokhuis 5(p + 1)/2, a problem noted as
+    stuck in arXiv:math/0304463 (Szőnyi).
+  - Csajbók–Héger, arXiv:1805.01267, construct minimal double blocking sets of size 3q − 1 for q = 13, …, 43.
+  - The mod-3 condition is what lifts 5/2 to 8/3 (ZW). Reaching 3 would be a finite-geometry theorem in its own right,
+    a mod-3 strengthening of a question open since the 1990s.
+- **Data attempt.** A scipy/HiGHS MILP for the relaxed problem at p = 13 (≤ 2p exceptions, N ≤ 7) did not finish in
+  10 min. By §1 the relaxation is not easier than the original, so this was dropped.
