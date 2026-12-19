@@ -133,8 +133,19 @@ and Λ ≥ (z − 2/9)/2 − o(1). So the conditional theorem has content only w
   ‖F‖⁸_□ = E_q |(1/|ℬ|) Σ_t χ(t) m_q(t)|², m_q(t) = profile of ℬ on the conic pencil with base q.
 - **NUMERICAL + SKETCH (diagonal barrier)** First-moment point–conic incidence counting is trivial for
   families of size Θ(p) (proved for |ℬ| ≤ (p−1)/2) and unusable in principle (LP impossibility).
-- **SKETCH** IT ⇐ (ENERGY): Σ_v ρ(v)² = (1 + o(1))(Σρ)²/(p − 1) for the spectrum ρ of μ. Measured
-  excess ≈ 1.2/p, a factor p of margin. Suggested attack: two conic pencils share ≤ 4 members (Bézout).
+- **FALSE as first stated (correction, SKETCH)** "IT ⇐ (ENERGY): Σ_v ρ(v)² = (1 + o(1))(Σρ)²/(p − 1)".
+  R − 1 = Σ_{m≠0} Box_m²/Box_0², so (ENERGY) implies IT for every character at once and is stronger
+  than IT; the "factor p of margin" was the diagonal only. Counterexample to (ENERGY): K = p^{15/16}
+  points of A and of ℛ on one line plus a √p × √p grid (concurrence o(p), conic richness O(√p)) gives
+  R ≥ c·p^{1/2}; it does not contradict IT. Corrected form (SKETCH, 1 read): (ENERGY*) = (ENERGY) with
+  the value v = 1 removed, plus a co-conic count ρ(1) ≤ n⁵(1+k) + 25n⁴K², implies IT for all
+  characters. (ENERGY*) is open; random families: R* − 1 ≈ 1.8e-7, 4e-9, 3.9e-10 at p = 31, 61, 97.
+  The earlier suggestion "two conic pencils share ≤ 4 members" was wrong: two distinct pencils
+  (lines in the P⁵ of conics) share at most one conic.
+- **SKETCH (1 read)** Prop. W: if one family lies on J lines, ‖χ(det)‖⁸_□ ≤ 28J²/p (positivity + Weil,
+  any finite field). This gives a power saving for J ≤ p^{1/3−ε}. The Baer subplane breaks it at
+  J = √N, so exponent 1/2 is optimal for any argument that ignores primality.
+  Not found in TRIED_LOG: the counterexample, (ENERGY*), Prop. W.
 
 ## 8. Data conjecture R(K)
 

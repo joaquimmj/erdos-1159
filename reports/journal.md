@@ -300,3 +300,7 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - |E| ≥ 0,27023p² sans Lewko (certificat rationnel exact, scripts/cert_z.py).
 - Verrou : conjecture IT (norme boîte de χ(det)) ⇒ pas de classe centrale (esquisse) ; restreinte aux familles issues de S, IT est équivalente au théorème (circulaire). IT fausse sur F_{q²} (Baer). Réduction IT ⇐ (ENERGIE) avec un facteur p de marge.
 - TRIED_LOG +9 (W66-*), BARRIERS +5.
+
+## 2026-12-19 — correction du mémo cap4_chain §7
+- La réduction IT ⇐ (ENERGIE) est fausse telle qu'énoncée (contre-exemple : droite riche + grille, R ≥ c√p) ; ENERGIE est plus forte qu'IT. Forme corrigée (ENERGIE*) ouverte. « Deux faisceaux de coniques partagent ≤ 4 membres » était faux : au plus 1.
+- Ajout Prop. W (esquisse) : famille sur J droites ⇒ ‖χ(det)‖⁸ ≤ 28J²/p ; Baer casse à J = √N.

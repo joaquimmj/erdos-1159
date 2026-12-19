@@ -302,7 +302,7 @@ Deduplication: the 285 entries (recounted 2026-12-13 after adding wave 60, from 
 - W66-E-certificate — z = lim |E|/p² ≥ 0.27023 at d = 3 without Lewko (exact rational dual, scripts/cert_z.py); SDP optimum (9 − √33)/12 ≈ 0.27129. §5.
 - W66-complement — r^{S^c}_P(x) = r^S_x(P) (PROVED, universal); complete-pencil identity Σ_{P∈M∖S} r_x(P) = χ(disc(S∩M))J(χ,χ) − 1 (NUMERICAL); all χ-algebra of the chain holds for every class-(p+1) set, any cap. §3.
 - W66-trilinear-lock — central class excluded iff the box norm of χ(det) on defect families is < 19/3240 − 0.55/H; Conjecture IT; conditional theorem IT ⇒ no central class (SKETCH); restricted IT is EQUIVALENT to the theorem (circular). §6.
-- W66-IT-status — IT FALSE over F_{q²} (Baer subplane); fixed-m version ⇒ bipartite Paley at √p; Veronese bracket identity (box phase = 1 ⇔ six points on a conic); first-moment point–conic counting BARRIER (diagonal); reduction IT ⇐ (ENERGY) with a factor-p margin (SKETCH). §7.
+- W66-IT-status — IT FALSE over F_{q²} (Baer subplane); fixed-m version ⇒ bipartite Paley at √p; Veronese bracket identity (box phase = 1 ⇔ six points on a conic); first-moment point–conic counting BARRIER (diagonal); reduction to (ENERGY) FALSE as stated, corrected to (ENERGY*) (open); Prop. W ‖χ(det)‖⁸ ≤ 28J²/p for families on J lines. §7.
 - W66-general-C-leads — Rédei/Ball, Kummer order ℓ > C, codes/Radon, stability, real Fourier relaxation — all dead as proofs; data conjecture R(K) ⇒ c(p) ≥ ln p − (1+o(1)) ln ln p, predictions no cap 5 for p ≥ 71, cap 6 for p ≥ 191, cap 7 for p ≥ 419 (HEURISTIC). §§4, 8.
 
 ### 3. Computations and data (diagnostics, datasets, heuristic models)
