@@ -29,7 +29,7 @@ lines in the archived logs together with the acceptance program of the case (Sec
 \subsection{The 37 cases}\label{app:cases-37}
 
 Table~\ref{tab:appB-37} lists the $37$ cases of Proposition~\ref{prop:cases37} in the order of
-\path{results/cases_q13_cap4.txt} (the output of \path{src/gen_cube.py 13 --list}, lines $1$--$37$), with the
+\path{results/cases_q13_cap4.txt} (the output of \texttt{src/gen\_cube.py 13 -{}-list}, lines $1$--$37$), with the
 a-priori range of $t_4$, the window left by Theorem~\ref{thm:count13}, and the fate of the case. Their fates are:
 \begin{itemize}[nosep]
 \item \emph{ten cases} are excluded by level-one certificates (Theorem~\ref{thm:count13}, Step~1):
@@ -157,7 +157,7 @@ the entries:
   $a/a$ means $a$ integer level-one vectors in the branch-and-bound tree and $a$ verified level-two certificates.
 \item For route B, ``Z-item'' and ``leaf'' are as in Lemma~\ref{lem:tmz}; ``pencil'' is a canonical pencil of the
   all-$t_4$ split (Lemma~\ref{lem:allt4}).
-\item For route C, ``items'' are the rows of \path{compute/allt4q/mkcaseq.py k s}; the drop rule is D1
+\item For route C, ``items'' are the rows of \texttt{compute/allt4q/mkcaseq.py k s}; the drop rule is D1
   (\path{dropd1.py}, Corollary~\ref{cor:d1}) or D1o$+$R11d (\path{dropd1o.py} with \texttt{-{}-r11d}, key table
   \path{d1o_keys.tsv}; Corollaries~\ref{cor:d1} and~\ref{cor:r11d}); $m=\max(1,2p+1-s)$ is the number of tangents used
   by the rule; the version of the (untrusted) search program \texttt{xccl} is given in brackets. The acceptance
@@ -339,7 +339,7 @@ $660$ items ($1$ pencil); $P_0$ of type $(3,0,0,11)$ & D1, $m=1$: $40$ / $620$ [
 ($8$-$25$) $+$ $6{,}600$ ($8$-$26$) DRAT-refuted formulas, $1{,}016{,}400$ ($9$-$28$) $+$ $435{,}600$ ($10$-$31$)
 DRAT-refuted leaf formulas, and an exhaustive search of $7$ frames ($6$-$27$, $t_4=40$: $56$ items for each of two programs, $28$ for the third). Route A: the level-two
 certificates listed above and the $1{,}711$ DRAT-refuted frames of T3. The numbers of pencils in the column
-``split / items'' of route C are the numbers of rows of \path{mkcaseq.py k s} divided by $660=3\cdot220$ (three values of
+``split / items'' of route C are the numbers of rows of \texttt{mkcaseq.py k s} divided by $660=3\cdot220$ (three values of
 $t$ and $220$ sets $Z$ per canonical pencil, Lemma~\ref{lem:allt4}); they are broken down by type in
 Table~\ref{tab:appB-types}.
 
@@ -366,8 +366,8 @@ $(3,1,2)$; all entries are single digits since $v_1+v_2+v_3=14-k\le7$), followed
 list \texttt{[]} means that the type is excluded. For the three cases with $|\mathcal T(k,s)|=1$ the acceptance file
 prints \texttt{plan: none (all P0 types kept)}.
 
-The pencil counts were obtained by counting, for each type, the rows of \path{compute/allt4/mkcase.py k s} (all types)
-and of \path{compute/allt4q/mkcaseq.py k s} (kept types) and dividing by $660$; every count is an integer, and the sums
+The pencil counts were obtained by counting, for each type, the rows of \texttt{compute/allt4/mkcase.py k s} (all types)
+and of \texttt{compute/allt4q/mkcaseq.py k s} (kept types) and dividing by $660$; every count is an integer, and the sums
 agree with the item numbers of Tables~\ref{tab:plans} and~\ref{tab:routeC}.
 
 \begingroup

@@ -737,7 +737,7 @@ $(5,1,0,8)$, whatever $t_4$ is. This is the all-$t_4$ split of Lemma~\ref{lem:al
 $10$ canonical pencils (\path{compute/c826_all/reps.txt}; the program \path{split826.py} counts the orbits by
 Burnside's lemma over the $2{,}184$ elements of $\PGL(2,13)$), $t\in\{2,3,4\}$, and $220$ sets $Z$; $6{,}600$ items with
 index $((\mathrm{rep}-1)\cdot3+\mathrm{pos}(t))\cdot220+\mathrm{pos}(Z)$. The CNF of an item
-(\path{gen826all.py 13 8 26 --p0type 5,1,0 --l1 t --l2 Z --p0 M --pencil "M;T;B2;-"}) is the base encoding (line
+(\texttt{gen826all.py 13 8 26 -{}-p0type 5,1,0 -{}-l1 t -{}-l2 Z -{}-p0 M -{}-pencil "M;T;B2;-"}) is the base encoding (line
 counters, units of the normal form, exactly $8$ four-secants through $P_0$, $v_4\le8$ on $S\setminus\{P_0\}$, $|S|=26$)
 with the type of $P_0$ and the units of the item, and no constraint on $t_4$ or $t_3$; it is a relaxation of the
 formula of every $t_4$ sub-case (its clause list is a prefix of the latter, tested for $t_4=48,47,43,39,36$). By
@@ -768,7 +768,7 @@ for route C).
 %======================================================================================================================
 \subsection{Route C: the all-\texorpdfstring{$t_4$}{t4} exact-cover route with LRAT proofs}\label{ssec:routeC}
 
-For a case $(k,s)$ the items of route C are the rows of \path{compute/allt4q/mkcaseq.py k s}: the items
+For a case $(k,s)$ the items of route C are the rows of \texttt{compute/allt4q/mkcaseq.py k s}: the items
 $(\theta,\tau,t,Z)$ of the all-$t_4$ split (Lemma~\ref{lem:allt4}; $660=3\cdot220$ items per canonical pencil $\tau$)
 whose type $\theta$ of $P_0$ lies in the set $\mathcal K$ of kept types of Lemma~\ref{lem:typeprune} (all types if
 $|\mathcal T(k,s)|=1$). A drop rule removes further items: rule D1 (Corollary~\ref{cor:d1}, lexicographic key) or
@@ -786,7 +786,7 @@ $11$-$34$.
 
 \begin{proof}
 By Theorem~\ref{thm:coverC} it suffices to show, for each of the $16$ cases, that the direct CNF $\Psi_i$ of every
-item $i$ of \path{mkcaseq.py k s} outside the drop set of the case is unsatisfiable. (Theorem~\ref{thm:coverC} rests on
+item $i$ of \texttt{mkcaseq.py k s} outside the drop set of the case is unsatisfiable. (Theorem~\ref{thm:coverC} rests on
 the chain Lemma~\ref{lem:typeprune} $\to$ Lemma~\ref{lem:allt4} $\to$ Lemma~\ref{lem:lexleader} $\to$
 Corollaries~\ref{cor:d1} and~\ref{cor:r11d} $\to$ Lemma~\ref{lem:direct}; for the plan cases the certified plan of
 Lemma~\ref{lem:typeprune}(b) enters through the set of kept types; for $7$-$25$ the rule D1 uses $m=2$, i.e.\

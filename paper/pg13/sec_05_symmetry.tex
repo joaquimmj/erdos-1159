@@ -273,7 +273,7 @@ $x\circ\sigma_h$ is a model. Now apply (a) with $\mathcal{M}$ the set of models,
 
 For classes $1$--$7$ the formulas of Table~\ref{tab:sym-classes} consist of $\Phi_{R_n}$ and the clauses of (b) for the
 permutations $\sigma_h$ of a sample of $\min(300,|N|)$ elements $h\in N$, drawn by a seeded pseudo-random generator
-(\path{orbsat.py}, option \texttt{--lex 300}). The program computes $N$ exactly, by solving the linear systems
+(\path{orbsat.py}, option \texttt{-{}-lex 300}). The program computes $N$ exactly, by solving the linear systems
 $XA=\mu A^kX$ for all $\mu\in\F_{13}^*$, $1\le k<r$, and asserts for each sampled $h$ that it permutes the orbits. By
 Lemma~\ref{lem:sym-lex}(c) the choice of the sample is irrelevant for soundness.
 
@@ -405,7 +405,7 @@ For $n=0$ all $18$ formulas of Table~\ref{tab:sym-inv} are unsatisfiable with \t
 in the two \texttt{jsonl} files. The generators are deterministic (the samples of normaliser elements come from a
 generator with fixed seed $1159$), and regenerating the $7+18$ formulas from \path{orbsat.py} and \path{split.py},
 without running the solver, reproduces all $25$ logged CNF hashes. The commands are
-\texttt{python3 classes.py 13}, \texttt{python3 orbsat.py 13 4 1200 --lex 300 1 2 3 4 5 6 7} and
+\texttt{python3 classes.py 13}, \texttt{python3 orbsat.py 13 4 1200 -{}-lex 300 1 2 3 4 5 6 7} and
 \texttt{python3 split.py 13 4 0 1800 5 300} in \path{results/q13_symmetric/} (the solver and \texttt{drat-trim} are
 taken from the directory named by the environment variable \texttt{TOOLS}).
 

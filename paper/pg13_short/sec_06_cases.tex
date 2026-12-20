@@ -256,7 +256,7 @@ a superset of what is needed: $14\times6\times220=18{,}480$ items, all DRAT-refu
 
 \subsection{Route C: the all-\texorpdfstring{$t_4$}{t4} exact-cover route with LRAT proofs}\label{ssec:routeC}
 
-For a case $(k,s)$ the items of route C are the rows of \path{compute/allt4q/mkcaseq.py k s}: the items
+For a case $(k,s)$ the items of route C are the rows of \path{compute/allt4q/mkcaseq.py} for $(k,s)$: the items
 $(\theta,\tau,t,Z)$ of the all-$t_4$ split (Lemma~\ref{lem:allt4}; $660=3\cdot220$ items per canonical pencil $\tau$)
 whose type $\theta$ of $P_0$ lies in the set $\mathcal K$ of kept types of Lemma~\ref{lem:typeprune} (all types if
 $|\mathcal T(k,s)|=1$). A drop rule removes further items: rule D1 (Corollary~\ref{cor:d1}, lexicographic key) or
@@ -273,7 +273,7 @@ $11$-$34$.
 
 \begin{proof}
 By Theorem~\ref{thm:coverC} it suffices to show, for each of the $16$ cases, that the direct CNF $\Psi_i$ of every
-item $i$ of \path{mkcaseq.py k s} outside the drop set of the case is unsatisfiable. (Theorem~\ref{thm:coverC} rests on
+item $i$ of \path{mkcaseq.py} for $(k,s)$ outside the drop set of the case is unsatisfiable. (Theorem~\ref{thm:coverC} rests on
 the chain Lemma~\ref{lem:typeprune} $\to$ Lemma~\ref{lem:allt4} $\to$ Lemma~\ref{lem:lexleader} $\to$
 Corollaries~\ref{cor:d1} and~\ref{cor:r11d} $\to$ Lemma~\ref{lem:direct}; for the plan cases the certified plan of
 Lemma~\ref{lem:typeprune}(b) enters through the set of kept types; for $7$-$25$ the rule D1 uses $m=2$, i.e.\

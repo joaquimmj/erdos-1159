@@ -325,7 +325,7 @@ by Step~2.
 and \texttt{Fraction} arithmetic. It does not import the program that produced the certificates; it enumerates the
 admissible types $T_s$ (and $T_{k,s}$) itself, rebuilds every column $M_\tau$ and the right side $r$, checks that the
 recorded $t$ satisfies Lemma~\ref{lem:std}, $z\ge0$ and the inequalities~\eqref{eq:farkas}, and then, for every case
-of the list printed by \path{src/gen_cube.py 13 --list}, enumerates the spectra with $4t_4\le ks$ and prints the
+of the list printed by \texttt{src/gen\_cube.py 13 -{}-list}, enumerates the spectra with $4t_4\le ks$ and prints the
 values of $t_4$ not certified impossible. Its output \path{results/counting/verify_out_p13.txt} begins with
 ``\texttt{67 certificates verified exactly}'' and ends with ``\texttt{27 cases remain open of 37 ; 10 excluded by
 exact certificates}''; the $27$ open cases are those of Table~\ref{tab:windows}, with the windows given there. A
