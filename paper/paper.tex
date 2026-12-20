@@ -30,7 +30,7 @@
 counting certificates, symmetry, and SAT reductions with DRAT-checked cases\ifarxiv\else\\[4pt]
 \large Working draft --- updated as computations finish\fi}
 \author{Joaquim Manji-Jung\\ Paris}
-\date{\ifarxiv December 2026\else Version of 4 December 2026\fi}
+\date{\ifarxiv December 2026\else Version of 20 December 2026\fi}
 
 \begin{document}
 \sloppy
@@ -86,7 +86,8 @@ $7$-$25$, $7$-$26$, $7$-$27$, $7$-$28$, $8$-$27$, $8$-$28$, $8$-$29$, $8$-$30$, 
 by an exact-cover search whose LRAT proof is accepted by two independent checkers, \S\ref{sec:xcc}). \S\ref{sec:handoff} records the full state of the work.
 Each result states its status (exact certificate, DRAT- or LRAT-verified solver run, proof by hand, solver verdict, or
 estimate), and \S\ref{sec:status} lists the steps that are not machine-checked. Nothing here decides
-$c(\PG(2,13))$.
+$c(\PG(2,13))$. Later versions add the proof that $c(\PG(2,13))=5$ (\path{paper/pg13/}) and, in
+\S\ref{sec:asympt}, a summary of the work on large primes.
 \fi
 \end{abstract}
 
@@ -1017,6 +1018,78 @@ reproduces the full histogram of missed lines for $q\le13$; random quartics from
 with a blocking cap-$4$ zero set ($q=5,7$) all normalise onto a found form. At $q=13$ the best quartic misses $7$ lines ($25$ points). We did not find this answered in the sources
 we could search, and $q=16$ is not covered. For $\PG(2,13)$ this excludes one natural family only.
 
+\ifarxiv\else
+\section{Towards large primes (9--20 December 2026)}\label{sec:asympt}
+This section summarises the research on~\#1159 itself (all $p$), done after $c(\PG(2,13))=5$. Nothing here decides
+\#1159, and nothing here is a theorem about $c(\PG(2,p))$ as $p\to\infty$. Each item gives its status and the memo in
+\path{notes/research/}; every attempted route has a row in \path{notes/research/TRIED_LOG.md} (W1--W70), and every
+proved obstruction to a class of methods has a row in \path{notes/research/BARRIERS_INDEX.md}. The literature anchor
+throughout is~\cite{AGY}: unions of boundedly many curves of bounded degree never block for large $q$, while about
+$c_d\log q$ curves of degree $d$ can.
+
+\subsection{Established facts used as calibration}
+\begin{itemize}
+\item $c(\PG(2,q))=3$ for $q=2,3,4$ and $4$ for $q=5,7,8,9,11,16$; $c(\PG(2,13))=5$ (\path{paper/pg13/}).
+\item $c(\PG(2,3^r))=4$ for every $r$ (characteristic-$3$ families, waves~25 and~33). Hence any argument for
+``$c(\PG(2,p))\to\infty$'' must fail at $q=3^r$: it has to use primality, the absence of subfields, or $p>C-4$.
+\item Verified witnesses: $c(\PG(2,59))\le6$, $c(\PG(2,71))\le6$, cap~$8$ at $p=571$, cap~$9$ at eight primes up to
+$1229$. The data follow $c\approx1.07\ln p$, and witnesses at primes look random (trivial stabiliser).
+\item A cap-$4$ blocking set of $\PG(2,17)$ has stabiliser of order at most $2$ (order~$3$ excluded with LRAT; the
+involution cases were dispatched and then stopped, so they remain open). $c(\PG(2,17)),c(\PG(2,19))\in\{4,5\}$.
+\end{itemize}
+
+\subsection{Restricted classes (waves 59--60, 65)}
+\begin{itemize}
+\item \emph{Torus-invariant sets} (solid): sets invariant under a subgroup of the split torus with unbounded index or
+width are not $(1..C)$-sets for large primes (Poisson moments, monodromy, exact certificate $j_0(C)$). There is a
+barrier at $|H|\approx p^{2/3}$, and the thresholds are astronomical ($p\ge4.55\cdot10^{10}$ for $C=4$). Note:
+\path{2026-12-13_wave60_torus_note/note.md}.
+\item \emph{Singer-invariant sets}: closed as a route (Gauss sums in a thin family).
+\item \emph{Cuspidal cubic}: a blocking set of $\PG(2,p)$ that contains $y=x^3$ has at least $2p-2$ points
+(proved; attained at $p=7,11,13$).
+\item \emph{Inverse step} ``bounded loads $\Rightarrow$ structure'': all versions tried (algebraic, spectral, Singer,
+almost-invariant, containers) are equivalent to the problem itself or vacuous (waves 59--62b).
+\end{itemize}
+
+\subsection{The cap-4 chain (waves 63--70)}
+An external chain of notes, reviewed adversarially here, attacks $C=4$ at $p\equiv1\bmod3$. Let $S$ have loads
+$1..4$, $s=|S|$, $D$ the number of $2$- and $3$-secants (``defects''), and $c=(s-p-1)\bmod3$ the class. Counting
+gives $8D=24p+9-(2s-4p-5)^2$, so $D\le3p+1$ with equality at the centre $s=2p+3$ (W69-centre: attained at $p=7$).
+A contradiction needs $D>3p+1$. The chain gives lower bounds on $d=\lim D/p$.
+\begin{itemize}
+\item \emph{Central class $c=0$}: $D\ge21p/8$ (proved, three reviews); a linear program over limit type laws gives
+$\min d=2.6675$ and leaves $d=3$ feasible for $b=\lim\min(t_2,t_3)/p\in[0.76,1.50]$ (numerical). Proved:
+$b\ge3/4$ and $|E|\ge0.27023p^2$ (exact rational certificate).
+\item \emph{Non-central classes}: $D\ge(8/3-o(1))p$ (sketch, not independently reviewed). This uses jets of the
+double-cover quotient in every direction and a Teissier-type bound in characteristic $p$
+(\path{2026-12-19_noncentral_zw}). Going further needs a solution of the open minimum-size problem for double blocking
+sets ($3p-O(1)$).
+\item \emph{One blue line at a time} (wave 69, \path{2026-12-20_wave69_line_rigidity}): a per-line rigidity
+identity $n\,T'^2+\rho=0$ on the doubly covered set; its degree budget balances exactly at $d=3$. The mod-$3$
+relaxation is equivalent to the problem ($A^{-1}\equiv A^{\mathsf T}+J\bmod3$). If the $2$-web splits, then
+$d\ge17/6$ (conditional).
+\item \emph{Trilinear lock} (wave 66--67): the central class would follow from a box-norm bound for $\chi(\det)$ (IT).
+IT is false over $\F_{q^2}$ (Baer subplanes), and restricted to families coming from $S$ it is equivalent to the
+theorem. Proposition W (sketch) bounds the box norm for families on few lines.
+\item \emph{Phantom arrangement} (wave 70, \path{2026-12-20_central_phantom}, proved and checked for $p=13,31,61$):
+three cyclotomic pencils on a triangle and one full pencil give a weighted line arrangement with $d\to3$, $b\to1$
+and weight $\equiv0\bmod3$ off three lines, with $O(p)$ exceptions. Every constraint that sees only the defects is
+therefore satisfied at $d=3$, and the central class cannot be closed without the cap on $S$ itself. The forced
+cubic-character correlation of the chain is a lower bound; the matching upper bound is not expected in the central
+class (heuristic).
+\end{itemize}
+Author's estimates (guesses, not evidence): central class about $2\%$, cap~$4$ for all large $p\equiv1\bmod3$ below
+$1\%$, full~\#1159 well below that. The publishable parts are the torus note, the non-central bound $8/3$ and the
+negative results above.
+
+\subsection{Barriers that recur}
+(i) Any statistic valid for all dense sets at primes cannot separate a $(1..C)$-set from a random set (waves 30--35,
+62b). (ii) Counting-level ``prime axioms'' are satisfied by characteristic-$3$ two-graph sets (Tarski--Seidenberg
+barrier, waves 19 and 33). (iii) Absolute mod-$3$ load stability implies the cap-$4$ statement and is false at
+$q=7,8,11,16$ (wave 28). (iv) Moment methods without the cap stop at $|H|\approx p^{2/3}$ (wave 60). (v) Bounds on the
+defect arrangement alone stop at $d=3$ (wave 70).
+\fi
+
 \section{Status and outlook}\label{sec:status}
 
 \begin{itemize}
@@ -1028,7 +1101,7 @@ VERIFIED}; this implies roughly $3{,}300$ CPU-hours in total (an estimate from o
 was run with the $P_0$ split alone (run 46814187932, \path{results/q11_p0/5-20-2.tsv}): $2$ of $84$ items
 \texttt{s VERIFIED}, $76$ without a verdict at $3{,}600$\,s, $6$ not reached; the runs for $t=3,5,7,10$ were
 cancelled.
-\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}); $13$ of them are closed (\S\ref{sec:handoff}), five by the route of \S\ref{sec:xcc}. For $s=24$ and $25$, Lemma~\ref{lem:T} on a line $\ell$ with
+\item (Q1): $24$ cases remain (Theorem~\ref{thm:poly}); all $24$ are closed (\S\ref{sec:handoff}), most of them by the route of \S\ref{sec:xcc}; the full proof is in \path{paper/pg13/}. For $s=24$ and $25$, Lemma~\ref{lem:T} on a line $\ell$ with
 $|S\setminus\ell|=22=13+3\cdot3$ (a $2$-secant at $s=24$, a $3$-secant at $s=25$) shows that $\ell$ carries at most $6$
 triple points (Corollary~\ref{cor:n6}); DRAT-checked computations lower this to $3$ at $s=24$ and to $2$ at
 $s\in\{24,25,26\}$ (Proposition~\ref{prop:tmax}). With these bounds, level-$2$ certificates and the root bound (B4)

@@ -332,3 +332,7 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - La stabilité mod 3 « absolue » est déjà une impasse connue (vague 28). Cotes : centre ~2 %, plafond 4 < 1 %.
 - TRIED_LOG +3 (W70-*), BARRIERS +1.
 - Ajout (vague 70) : `HANDOFF.md` (état du verrou central, question précise, voies fermées, 3 pistes non testées) et `scripts/lp_phantom_laws.py` (lois extrémales du PL central à d = 3, 2,9, 2,8).
+
+## 2026-12-20 — working notes et passation mises à jour
+- `paper/paper.tex` (version du 20 décembre, PDF recompilé) : nouvelle section « Towards large primes (9–20 December 2026) » (hors version arXiv) : faits de calibration, classes restreintes, chaîne plafond 4 (vagues 63–70), barrières récurrentes ; ligne (Q1) corrigée (24/24 cas fermés) ; résumé complété.
+- `HANDOFF.md` : état au 2026-12-20, section 3 bis (chaîne plafond 4, point de reprise du verrou central).

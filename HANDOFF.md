@@ -1,4 +1,4 @@
-# Passation — reprendre le travail sur Erdős #1159 (état au 2026-12-13, branche `dev`)
+# Passation — reprendre le travail sur Erdős #1159 (état au 2026-12-20, branche `dev` = `main`)
 
 Ce document donne à un nouveau collaborateur tout ce qu'il faut pour reprendre le travail sans relire tout le dépôt.
 Il complète `OVERVIEW.md` (index détaillé) et `reports/journal.md` (journal de bord chronologique).
@@ -50,6 +50,22 @@ les unions de courbes irréductibles de degrés ≥ 2 avec produit des degrés �
 bloquant. Correct au niveau esquisse, 5 réparations à faire ; version effective d'AGY Thm 3.1 ; l'assertion ouverte §6
 (concentration sur une courbe) est plus forte que le problème. Cible fusionnée proposée Q\*(C) : classe des courbes
 (curve_sieve A) ∪ classe tore (vagues 59–60). Voir `reports/journal.md`, entrée du 2026-12-13 20:10.
+
+## 3 bis. Chaîne plafond 4 (vagues 63–70, 14–20 décembre)
+
+Résumé détaillé : `paper/paper.pdf`, section « Towards large primes ». Cible : pas d'ensemble (1..4) dans PG(2,p),
+p ≡ 1 mod 3, p grand. On note D le nombre de 2- et 3-sécantes ; 8D = 24p + 9 − (2s − 4p − 5)², donc D ≤ 3p + 1 ; il
+faudrait D > 3p + 1.
+- Classe centrale (s ≡ p + 1 mod 3) : D ≥ 21p/8 (prouvé, 3 relectures) ; PL des types : min d = 2,6675, d = 3
+  réalisable. Arrangement fantôme exact à d = 3 (vague 70, `notes/research/2026-12-20_central_phantom/`) : aucune
+  contrainte sur les seuls défauts ne peut fermer le centre ; il faut utiliser le plafond sur S.
+  Point de reprise : `notes/research/2026-12-20_central_phantom/HANDOFF.md`.
+- Classes non centrales : D ≥ (8/3 − o(1))p (esquisse, `2026-12-19_noncentral_zw`) ; au-delà, problème ouvert des
+  doubles ensembles bloquants.
+- Vague 69 (`2026-12-20_wave69_line_rigidity`) : identité de rigidité par droite bleue, équilibre exact à d = 3 ;
+  relaxation mod 3 équivalente au problème ; d ≥ 17/6 si le 2-tissu se scinde (conditionnel).
+- Verrou trilinéaire (vagues 66–67) : IT ⇒ classe centrale ; IT fausse sur F_{q²} ; circulaire restreinte à S.
+- Estimations : centre ~2 %, plafond 4 complet < 1 %.
 
 ## 4. En cours
 
