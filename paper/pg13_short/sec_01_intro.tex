@@ -1,0 +1,172 @@
+% sec_01_intro.tex -- Introduction (short version)
+\section{Introduction}\label{sec:intro}
+
+\subsection{The problem}\label{sec:intro-problem}
+
+A \emph{blocking set} of a projective plane is a set of points that meets every line. Following Erdős
+problem~\#1159~\cite{erdos1159} (see also~\cite{fc,Er81,ESS83}) we bound the intersections from above as well.
+
+\begin{definition}\label{def:capC}
+Let $\Pi$ be a finite projective plane and $C\ge1$ an integer. A point set $S$ of $\Pi$ is a
+\emph{cap-$C$ blocking set} if
+\[
+  1\ \le\ |S\cap\ell|\ \le\ C\qquad\text{for every line $\ell$ of $\Pi$.}
+\]
+We write $c(\Pi)$ for the least $C$ for which $\Pi$ has a cap-$C$ blocking set.
+\end{definition}
+
+The set of all points shows $c(\Pi)\le q+1$ for a plane of order $q$. If $S$ is a cap-$C$ blocking set, so is every
+blocking set $S'\subseteq S$; hence $\Pi$ has a cap-$C$ blocking set if and only if it has an inclusion-minimal one.
+Erdős problem~\#1159 asks whether $c(\Pi)$ is bounded by an absolute constant over all finite projective planes. It
+is open, and this paper does not decide it. Erdős, Silverman and Stein~\cite{ESS83} gave an upper bound of order
+$\log q$; constructions from unions of plane curves are in~\cite{AGY,Ug88,Sz92}, and constructions in translation
+planes in~\cite{tp1337}. The design version of the question (Erdős problem~\#664) was answered negatively by
+Alon~\cite{Alon}, and Nie~\cite{Nie} settled the random-deletion form of Alon's conjecture at deletion probability
+$1/2$; neither result decides \#1159, which concerns full planes. Green~\cite{Gr68} (Problem~68) suspects that
+$c(\PG(2,p))\to\infty$ for primes $p$.
+
+\subsection{Known values}\label{sec:intro-known}
+
+A second-moment argument (Proposition~\ref{prop:quad}) gives $c(\Pi)\ge3$ for every plane and $c(\Pi)\ge4$ for every
+plane of order $q\ge5$ (Bruen and Fisher~\cite{BF74}, Theorem~6(iv)). This argument uses only the first two moments of
+the intersection numbers, and these depend on $|S|$ alone; so every lower bound $c\ge5$ needs finer information. In
+every fixed characteristic $c$ is bounded: Bruen and Fisher~\cite{BF74} (Theorem~12) give $c(\PG(2,3^r))=4$ for
+$r\ge2$, Boros~\cite{Bo88} gives cap $p+1$ in $\PG(2,p^r)$ for odd $p$, and Illés, Szőnyi and Wettl~\cite{ISW91}
+treat $q=2^r$ (see also~\cite{BI93,Sz92s}); for primes $p$, Abbott and Liu~\cite{AL85} give a bound in terms of the
+longest run of quadratic non-residues. The open part of the problem is large characteristic, in particular large
+primes. Table~\ref{tab:known} lists the values we found recorded; ``$\{4,5\}$'' means that a cap-$5$ set is known and
+a cap-$4$ set is undecided.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{llp{10.4cm}}
+\toprule
+$q$ & $c(\PG(2,q))$ & upper bound: source \\
+\midrule
+$2,\ 3,\ 4$ & $3$ & a line; the projective triangle; a Baer subplane (Proposition~\ref{prop:smallq-intro}) \\
+$5$ & $4$ & \cite{pw,plasma,quantavane} \\
+$7$ & $4$ & \cite{IP97,pw,plasma,quantavane} \\
+$8$ & $4$ & \cite{BI93} ($18$ points), \cite{IP97} \\
+$9$ & $4$ & Baer subplane; \cite{BF74} \\
+$11$ & $4$ & Klein's $(21_4)$ configuration~\cite{Klein1879}, identified in~\cite{pw}; \cite{IP97} \\
+$13$ & $\mathbf{5}$ & Theorem~\ref{thm:main}; earlier cap-$5$ sets of $30$, $24$ and $21$ points~\cite{BI93,IP97,BBW03} \\
+$16$ & $4$ & \cite{quantavane} \\
+$17,\ 19$ & $\{4,5\}$ & \cite{IP97} (as recorded in~\cite{pw}); see Section~\ref{sec:further} \\
+$3^r$, $r\ge2$ & $4$ & Bruen--Fisher~\cite{BF74}, Theorem~12 \\
+\bottomrule
+\end{tabular}
+\caption{Values of $c(\PG(2,q))$, with the source of the upper bound. All lower bounds below $5$ are the moment bound
+(Proposition~\ref{prop:quad}).}
+\label{tab:known}
+\end{table}
+
+\begin{proposition}\label{prop:smallq-intro}
+$c(\PG(2,2))=c(\PG(2,3))=c(\PG(2,4))=3$ and $c(\PG(2,9))=4$.
+\end{proposition}
+
+\begin{proof}
+The lower bounds are Proposition~\ref{prop:quad}. For $q=2$ take a line. For $q=r^2$ ($r=2,3$) take a Baer subplane
+$B$, the points with a representative in $\F_r^3$: a line fixed by the Frobenius $x\mapsto x^r$ meets $B$ in $r+1$
+points, and any other line $\ell$ meets $B$ in the single point $\ell\cap\ell^\sigma$, since two points of $B$ span a
+Frobenius-invariant line. For $q=3$ take $E_1,E_2,E_3$ (the unit points) and $F_1=(0,1,2)$, $F_2=(1,0,2)$, $F_3=(1,2,0)$,
+with $F_i$ on the side $E_jE_k$. The three sides and the line $F_1F_2F_3$ (determinant $6\equiv0$) are $3$-secants
+covering $12$ of the $15$ pairs of points. A line meeting the set in at least $4$ points would contain at least $6$
+pairs, none on these four lines, but only the three pairs $\{E_i,F_i\}$ remain; and $E_iF_i$ contains no third point
+$X$ of the set, since $\{E_i,X\}$ already lies on a side. So the lines $E_iF_i$ are three distinct $2$-secants, and
+$\sum_ii\,t_i=24$ gives $t_1=6$, $t_0=13-4-3-6=0$.
+\end{proof}
+
+Among all projective planes of order below $13$: there are none of orders $6$ and $10$~\cite{BR49,LTS89,Bright},
+every plane of order $2,3,4,5,7,8$ is Desarguesian, and the non-Desarguesian planes of order $9$ have
+$c=4$~\cite{quantavane}. Before this work the value at $q=13$ was undecided. The earliest computational study is that
+of Béres and Illés~\cite{BI93}, improved by Illés and Pisinger~\cite{IP97,IP01}; the journal tables of~\cite{IP01}
+were not available to us. Recent independent computational projects~\cite{pw,quantavane,plasma,plasmalead,gacha,dvgyl}
+studied $q=13$ with SAT encodings, orbit models and bounds, without a verdict; we credit them where their results are
+compared with ours and reuse none of their code.
+
+\subsection{Main result}\label{sec:intro-main}
+
+\begin{theorem}\label{thm:main}
+Every set of points of $\PG(2,13)$ that meets every line meets some line in at least five points. Moreover,
+$\PG(2,13)$ has a set of $29$ points meeting every line in at least one and at most five points. Hence
+\[
+  c(\PG(2,13))=5 .
+\]
+\end{theorem}
+
+So $\PG(2,13)$ is the smallest Desarguesian projective plane with $c>4$, and $13$ is the smallest prime with
+$c(\PG(2,p))>4$. The upper bound is an explicit set, checked line by line in Section~\ref{sec:main}. The lower bound
+is a computer-assisted proof. Every computational step is either an exact certificate re-checked in rational
+arithmetic, or a SAT refutation whose DRAT or LRAT proof was accepted by an independent proof checker, with two
+exceptions stated in Section~\ref{sec:verif}: one sub-case rests on an exhaustive search by three independently
+written programs, and one orbit list on two enumeration programs. All data, programs and logs are in the public
+repository~\cite{repo}. An extended version of this paper~\cite{ext}, in the same repository, contains all per-case
+data, certificate hashes, commands and tests; we refer to it for details that are not needed to follow the proof.
+
+\subsection{Structure of the proof}\label{sec:intro-roadmap}
+
+Let $S$ be a minimal cap-$4$ blocking set of $\PG(2,13)$, $s=|S|$, $t_i$ the number of $i$-secants and $v_i(P)$ the
+number of $i$-secants through a point $P$. The \emph{case} of $S$ is the pair $(k,s)$ with $k=\max_{P\in S}v_4(P)$,
+written $k$-$s$. The proof has four stages (Table~\ref{tab:roadmap}).
+
+\begin{enumerate}[label=\arabic*.]
+\item \emph{$37$ cases} (Section~\ref{sec:prelim}). The moment bound gives $20\le s\le37$, and the standard equations
+  leave $37$ admissible pairs $(k,s)$.
+\item \emph{$37\to26$} (Section~\ref{sec:counting}). Linear equations obtained by counting pairs of lines through
+  points of given types are infeasible, with rational Farkas certificates, in ten cases; case $7$-$22$ is excluded by
+  hand.
+\item \emph{$26\to24$} (Section~\ref{sec:polynomial}). Two lemmas from the polynomial method, a pencil lemma and a
+  discriminant bound for a reduced Rédei polynomial, exclude $6$-$23$ and $7$-$23$.
+\item \emph{The $24$ cases} (Section~\ref{sec:cases}), by three routes. \emph{Route A} ($6$-$24$, $6$-$25$, most of
+  $7$-$24$): counting certificates with a bound on ``cube directions'' of a line, a Rédei-type lemma proved by Newton's
+  identities and $1{,}711$ DRAT-verified frame refutations. \emph{Route B} ($6$ cases): case-specific normal forms and
+  splits into items, each refuted by a DRAT-verified SAT run. \emph{Route C} ($16$ cases): a split over the type and
+  the pencil of a point $P_0$ with $v_4(P_0)=k$, valid for all values of $t_4$ at once, with symmetry-reducing drop
+  rules; each of the $575{,}148$ kept items is refuted by an exact-cover search that emits an LRAT proof, accepted by
+  two independent checkers.
+\end{enumerate}
+The soundness arguments that turn the computations into a proof are in Sections~\ref{sec:prelim}--\ref{sec:encodings}.
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{p{3.1cm}p{1.8cm}p{5.2cm}p{4.0cm}}
+\toprule
+stage & cases left & tool & kind of proof \\
+\midrule
+moment bound & $37$ & Prop.~\ref{prop:quad}, Lemma~\ref{lem:tsol}, Prop.~\ref{prop:cases37} & written proof \\
+line-pair equations & $26$ & Thm.~\ref{thm:count13} ($10$ cases certified, $7$-$22$ by hand) & exact certificates \\
+polynomial method & $24$ & Thm.~\ref{thm:poly} ($6$-$23$, $7$-$23$) & exact certificates \\
+route A & $-2$ ($+$ part of $7$-$24$) & Lemmas~\ref{lem:T}, \ref{lem:triple}; Prop.~\ref{prop:tmax} & certificates $+$ DRAT \\
+route B & $-6$ & case splits & DRAT (one sub-case: search) \\
+route C & $-16$ & all-$t_4$ split, exact cover & LRAT, two checkers \\
+\midrule
+total & $0$ & & \\
+\bottomrule
+\end{tabular}
+\caption{Roadmap of the proof that $\PG(2,13)$ has no cap-$4$ blocking set. Routes A and B together close $7$-$24$,
+so the three routes close $2+6+16=24$ cases.}
+\label{tab:roadmap}
+\end{table}
+
+\subsection{Other results}\label{sec:intro-other}
+
+The same methods give (Section~\ref{sec:further}): no cap-$4$ blocking set of $\PG(2,13)$ has a non-trivial
+collineation, by a proof independent of the case analysis (Theorem~\ref{thm:sym}); the minimum size of a cap-$4$
+blocking set of $\PG(2,11)$ is $21$, so Klein's configuration is smallest possible (Theorem~\ref{thm:q11}); for
+$q\in\{11,13,17,19\}$ no plane quartic curve blocks with cap $4$, which answers a question of Asgarli, Ghioca and
+Yip~\cite{AGY22} for $q=11,13,17$ (Theorem~\ref{thm:quartic}); and a minimal cap-$4$ blocking set has $30$ to $43$
+points in $\PG(2,17)$ and $34$ to $47$ in $\PG(2,19)$ (Theorem~\ref{thm:count1719}).
+
+\subsection{Credits}\label{sec:intro-credits}
+
+The standard equations and the moment bound are classical~\cite{BI93,BF74,Hir}. Part (P1) of the pencil lemma is the
+bound of Blokhuis and Brouwer~\cite{BB86}, reproved here; (P2) and (P3) use the derivative device for lacunary
+polynomials going back to Rédei~\cite{Blo02}. The discriminant lemma starts from the reduced Rédei polynomial of
+Szőnyi and Weiner~\cite{SzW19} (also written with multiplicities in~\cite{plasmalead}) and is a variant of the
+resultant lemma of~\cite{We04,SzW19}; related results on multisets are in~\cite{ASW24}. The SAT methodology follows
+established practice, for instance the SAT-based resolution of Lam's problem~\cite{Bright}. For the remaining
+ingredients (the systematic use of line-pair certificates, (P2), (P3), the squarefreeness step of the discriminant
+lemma, the cube-direction lemma, the normal forms, the all-$t_4$ split and the drop rules) we did not find them in
+the literature we searched (listed in~\cite{repo}), and we make no claim beyond that.

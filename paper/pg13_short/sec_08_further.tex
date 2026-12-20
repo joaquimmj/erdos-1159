@@ -1,0 +1,57 @@
+\section{Further results}\label{sec:further}
+
+The methods of Sections~\ref{sec:prelim}--\ref{sec:encodings} apply to other planes. Nothing in this section is used
+in the proof of Theorem~\ref{thm:main}. Full proofs, with the data of every computation, are in~\cite{ext}
+(Sections~5 and~10).
+
+\begin{theorem}[No symmetric cap-$4$ blocking set]\label{thm:sym}
+If $S$ is a cap-$4$ blocking set of $\PG(2,13)$, then its stabiliser in $\PGL(3,13)=\mathrm{P\Gamma L}(3,13)$ is
+trivial.
+\end{theorem}
+
+Theorem~\ref{thm:main} makes this statement vacuous, but its proof is independent of the case analysis: it shows
+that no orbit construction could have produced a cap-$4$ blocking set. By Cauchy's theorem it suffices to treat the
+subgroups of prime order, and $|\PGL(3,13)|=2^5\cdot3^3\cdot7\cdot13^3\cdot61$; up to conjugacy there are exactly eight
+of them: one of order $2$ (the homologies), three of order $3$ (diagonal, Singer type, homologies), one of order $7$,
+two of order $13$ (elations, and regular unipotent elements) and one of order $61$ (Singer type), which we determine by
+characteristic and minimal polynomials. For each class the invariant
+sets are unions of orbits, and a CNF on one variable per orbit, with counters on the lines, is satisfiable if and only
+if an invariant cap-$4$ blocking set exists. The involutions are split by their fixed points. All $7+18=25$ formulas
+are unsatisfiable, with DRAT proofs accepted by \texttt{drat-trim}; a second, separately written encoding agrees. At
+$q=11$ the same programs find $21$-point cap-$4$ blocking sets with Klein's spectrum exactly for the classes of order
+$2$, $3$ and $7$ (positive control).
+
+\begin{theorem}[Minimum size at $q=11$]\label{thm:q11}
+The minimum size of a cap-$4$ blocking set of $\PG(2,11)$ is $21$. In particular Klein's $(21_4)$
+configuration~\cite{Klein1879} is a cap-$4$ blocking set of least size.
+\end{theorem}
+
+It was known that the minimum lies in $\{19,20,21\}$~\cite{pw}. A minimal cap-$4$ blocking set of $\PG(2,11)$ with at
+most $20$ points lies in one of eight cases; $55$ level-one certificates exclude five of them, the certificates of
+Theorem~\ref{thm:poly}(a) exclude $(5,20)$, and a split of $(6,19)$ and $(6,20)$ by the representative $t$ and the set
+$M$ of four-secant slopes through $P_0$ gives $1{,}260$ DRAT-verified refutations.
+
+\begin{theorem}[No blocking quartic with cap $4$]\label{thm:quartic}
+For $q\in\{11,13,17,19\}$ there is no ternary quartic form $f$ over $\F_q$ whose zero set in $\PG(2,q)$ meets every line
+in $1$ to $4$ points. In particular no plane quartic curve over $\F_q$ without an $\F_q$-line component (smooth or
+singular, irreducible or reducible) has a set of $\F_q$-points that blocks every line.
+\end{theorem}
+
+Asgarli, Ghioca and Yip~\cite{AGY22} (Remark~3.8) did not know whether a smooth or an irreducible blocking quartic
+exists for $q\in\{11,13,16,17\}$, and excluded smooth blocking quartics for $q\ge19$; Theorem~\ref{thm:quartic} settles
+the prime values among these for all quartics. The proof reduces, by a collineation that maps a $4$-secant of the zero set to
+$\{z=0\}$ with its four points at $(0,1,0),(1,0,0),(1,1,0),(\lambda,1,0)$, and by a further normalisation, to a family of
+$|\Lambda_q|(q+2)q^6$ forms ($\lambda$ ranging over representatives $\Lambda_q$ of the anharmonic orbits), between
+$4.6\cdot10^7$ forms for $q=11$ and $4.0\cdot10^9$ for $q=19$. Two separately written programs test all of them and find
+no blocking zero set; at $q=5,7$ the same programs serve as positive controls.
+
+\begin{theorem}[Size windows at $q=17,19$]\label{thm:count1719}
+A minimal cap-$4$ blocking set of $\PG(2,17)$ has $30\le s\le43$, and one of $\PG(2,19)$ has $34\le s\le47$. For
+$q\in\{17,19\}$ no cap-$4$ blocking set of $\PG(2,q)$ is invariant under a collineation of prime order at least $5$.
+\end{theorem}
+
+The size windows come from $87$ (resp.\ $100$) level-one certificates and, at $q=19$, three level-two certificates;
+the symmetry statement from orbit CNFs refuted with DRAT proofs. The classes of order $2$ and $3$ are not decided, and
+$c(\PG(2,17))$, $c(\PG(2,19))$ remain in $\{4,5\}$: cap-$5$ sets of $44$ and $50$ points are known, and we found
+cap-$5$ sets for every prime $p\le43$, so $c(\PG(2,p))\in\{4,5\}$ for $17\le p\le43$. We expect that extending Theorem~\ref{thm:main} to
+$q=17$ or $19$ by the present methods would require a much larger computation than for $q=13$.

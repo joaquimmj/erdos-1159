@@ -1,0 +1,47 @@
+\section{What the proof rests on}\label{sec:verif}
+
+The written parts of the proof are complete. The computer-assisted parts hold under the following assumptions; the
+extended version~\cite{ext} (Section~9) states them as a conditional theorem and lists, step by step, the files,
+hashes and commands.
+
+\begin{enumerate}[label=\textup{(A\arabic*)}]
+\item \emph{Exact verifiers.} The verifiers of the exact certificates (Sections~\ref{sec:counting},
+  \ref{sec:polynomial} and route A) accept a certificate only if it satisfies the definition in the paper. They use the
+  Python standard library and rational arithmetic only; the level-one certificates of Theorem~\ref{thm:count13} are
+  checked by two separately written verifiers.
+\item \emph{Proof checkers.} \texttt{drat-trim} prints \texttt{s VERIFIED} only on a valid DRAT refutation of the
+  formula it read; for route C, at least one of \texttt{lrat-check-strict} and \texttt{lrat-trim} (both are required for
+  every item) accepts only valid LRAT refutations. The SAT solvers and the search program \texttt{xccl} are not
+  trusted.
+\item \emph{Generators.} Each generator emits exactly the formula described in the paper, and the programs that list
+  items and drop sets compute the sets defined here. The direct CNF of route C was compared with three other builders;
+  the normal forms of the known cap-$4$ sets of $\PG(2,7)$ and $\PG(2,11)$ satisfy the generated formulas.
+\item \emph{Logs.} The archived job logs are faithful records of the runs. DRAT and LRAT proofs were checked as they
+  were produced and were not stored; re-checking a step means re-running it.
+\item \emph{One exhaustive search and one orbit list.} At least one of the three programs of
+  Proposition~\ref{prop:B627a} explores its whole search space; and the orbit list of Lemma~\ref{lem:t3frame} is
+  complete (computed by one program and recomputed by a second, archived one). These are the only steps that rest on
+  enumeration programs without a proof certificate.
+\end{enumerate}
+
+The acceptance programs bind the checked formulas to the generators in the repository to different extents: every
+formula is rebuilt and its hash compared for route C, for $8$-$26$, for $6$-$27$ with $t_4=39$, for the cube-and-conquer
+closure of $8$-$25$, and for the $1{,}711$ frames of Proposition~\ref{prop:tmax}; for $9$-$28$ and $10$-$31$ the base
+formulas are rebuilt and the leaf formulas bound to them by a digest; for $7$-$24$ with $t_4=39$ the acceptance checks
+indices and verdicts only. Some level-two certificates of route A (files of up to some tens of megabytes) are archived
+by hash and regeneration command; each was generated and verified on two machines with equal hashes. The
+Blokhuis--Brouwer bound enters only through its proof as (P1) of Lemma~\ref{lem:P}; Blokhuis' bound~\cite{Blo94} and
+the classification of~\cite{BBW03} are not used.
+
+A re-check of the whole proof is a substantial computation, dominated by route C; the commands, and our estimates of
+the cost, are in the appendix of~\cite{ext}. The steps that need no large computation (the written proofs, the upper
+bound, the counting certificates and Theorem~\ref{thm:poly}) can be checked in minutes.
+
+\section{Concluding remarks}\label{sec:concl}
+
+Theorem~\ref{thm:main} gives the first Desarguesian plane with $c(\PG(2,q))>4$. It does not decide Erdős
+problem~\#1159: we know of no prime $p\ge17$ for which $c(\PG(2,p))$ is known, and the methods here use $q=13$ in an
+essential way (the size of the case analysis, and the bound $|S\setminus\ell|=22$ behind the cube-direction lemma).
+Two ingredients may be of independent interest: the discriminant inequality~\eqref{eq:Delta} for minimal cap-$4$
+blocking sets, and the cube-direction lemma (Lemma~\ref{lem:T}), which encodes the line sizes of a point set in
+the directions of a fixed line by a polynomial of low degree.

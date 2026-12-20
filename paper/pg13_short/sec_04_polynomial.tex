@@ -1,0 +1,481 @@
+\section{Lemmas from the polynomial method}\label{sec:polynomial}
+
+In this section $q=p$ is a prime. Linear identities in $\F_p$ between the line sizes add nothing to the counting of
+Section~\ref{sec:counting}: one checks, using the $p$-rank of the incidence matrix of $\PG(2,p)$~\cite{GM66}, that
+every such identity valid for all point sets follows from the pencil sums $\sum_{\ell\ni P}|\ell\cap S|\equiv s\pmod p$
+(details in~\cite{ext}). The lemmas of this section use non-linear information instead: multiplicities of roots, a
+discriminant, and Newton's identities.
+
+We use the notation of Section~\ref{sec:prelim}: $S$ is a set of points of $\PG(2,p)$, $s=|S|$, $t_i$ is the number of
+$i$-secants and $v_i(P)$ the number of $i$-secants through the point $P$. Points are written in homogeneous
+coordinates $(x,y,z)$, and lines as coordinate vectors $u=(u_0,u_1,u_2)$, the line $u$ being
+$\{u_0x+u_1y+u_2z=0\}$. When a line $\ell_\infty=\{z=0\}$ is fixed, the \emph{affine points} are the points $(a,b,1)$,
+written $(a,b)$; the points of $\ell_\infty$ are $V=(0,1,0)$ (the \emph{vertical direction}) and $R_m=(1,m,0)$,
+$m\in\F_p$ (the \emph{direction of slope $m$}). The lines through $R_m$ other than $\ell_\infty$ are the affine lines
+$y=mx+c$, $c\in\F_p$ (we call $c$ the \emph{intercept}); the lines through $V$ other than $\ell_\infty$ are the
+\emph{columns} $x=a$. An affine point $(a,b)$ lies on exactly one line of slope $m$, namely the one with intercept
+$c=b-ma$.
+
+\subsection{The pencil lemma}\label{ssec:poly-pencil}
+
+For a point $P\in S$ and a line $\ell\ni P$ put $m_\ell=|\ell\cap S|-1$, and for $j\ge1$ let
+$\mu_j(P)=\#\{\ell\ni P:\ m_\ell\ge j\}$. For a cap-$4$ blocking set, $\mu_1=v_2+v_3+v_4$, $\mu_2=v_3+v_4$ and
+$\mu_3=v_4$.
+
+\begin{lemma}[pencil]\label{lem:P}
+Let $p\ge5$ be prime and let $S$ be a minimal cap-$4$ blocking set of $\PG(2,p)$ with $s\ge p+1$. Let $P\in S$ and
+$e=s-p-1\ (\ge0)$. Then:
+\begin{enumerate}[label=\textup{(P\arabic*)}]
+\item $v_2(P)+v_3(P)+v_4(P)\le e+1$, i.e.\ $v_1(P)\ge 2p+1-s$;
+\item if $p\nmid e$, then $v_3(P)+v_4(P)\le e$; if $p\mid e$, then $v_3(P)+v_4(P)\le e-1$ or $v_2(P)=0$;
+\item if $p\nmid e(e-1)$, then $v_4(P)\le e-1$; if $p\mid e(e-1)$, then $v_4(P)\le e-2$ or $v_3(P)=0$.
+\end{enumerate}
+\end{lemma}
+
+The hypothesis $s\ge p+1$ always holds: by Lemma~\ref{lem:minimal}(c) some point $Q$ is not in $S$, and the $p+1$
+lines through $Q$ contain pairwise disjoint non-empty subsets of $S$. We state it because the proof uses $e\ge0$.
+Part (P1) is the bound of Blokhuis and Brouwer (Theorem~\ref{thm:BB}); we reprove it because (P2) and (P3) come out of
+the same polynomial, and because the proof of Theorem~\ref{thm:main} then does not depend on the citation.
+
+We first record the reduction step that is used in the proof.
+
+\begin{lemma}\label{lem:poly-reduce}
+Let $f\in\F_p[X,Y]$ have total degree at most $p+e$ with $e\ge0$, and assume $f(x,y)=0$ for all $(x,y)\in\F_p^2$. Then
+$f=(X^p-X)A+(Y^p-Y)B$ with $A,B\in\F_p[X,Y]$ of total degree at most $e$.
+\end{lemma}
+
+\begin{proof}
+As long as $f$ contains a monomial $X^iY^j$ with $i\ge p$, replace it by $X^{i-p+1}Y^j$ and add the multiple
+$X^{i-p}Y^j$ of $X^p-X$ to the quotient $A$: the new monomial has total degree $i+j-(p-1)$, and the quotient
+monomial has total degree $i+j-p\le e$. The total degree never increases and the $X$-degree of each replaced
+monomial drops, so the process ends; then do the same with $Y$, collecting into $B$. The remainder $r$ has degree
+$<p$ in each variable and vanishes on $\F_p^2$, because $f$, $X^p-X$ and $Y^p-Y$ do. For each $y\in\F_p$, $r(X,y)$ has
+degree $<p$ and $p$ roots, so all its coefficients, which are polynomials in $y$ of degree $<p$, vanish at every
+$y\in\F_p$; hence they are zero, and $r=0$.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:P}]
+\emph{Coordinates.} By Lemma~\ref{lem:minimal}(b), $P$ lies on a tangent; by Lemma~\ref{lem:flag} we may
+assume $P=(0,0,1)$ and that this tangent is the line $\{x=0\}$, i.e.\ $u=(1,0,0)$. A line $u$ passes through $P$ iff
+$u_2=0$; the lines through $P$ are $(1,0,0)$ and $(x,1,0)$, $x\in\F_p$.
+
+\emph{The polynomial.} Put
+\[
+  F(U_0,U_1,U_2)=\prod_{b\in S\setminus\{P\}}\bigl(b_0U_0+b_1U_1+b_2U_2\bigr),
+\]
+a form of degree $s-1=p+e$ (one representative vector is fixed for each point $b$). Every line $u$ with $u_2\ne0$
+misses $P$, so, $S$ being blocking, it contains a point $b\in S\setminus\{P\}$, and $F(u_0,u_1,u_2)=0$. In particular
+$F(x,y,1)=0$ for all $(x,y)\in\F_p^2$. Lemma~\ref{lem:poly-reduce} gives $F(X,Y,1)=(X^p-X)A+(Y^p-Y)B$ with $\deg
+A,\deg B\le e$. Let $A^h=U_2^eA(U_0/U_2,U_1/U_2)$ and $B^h$ be the homogenisations to degree $e$ (polynomials, as
+$\deg A,\deg B\le e$). The forms $F$ and $(U_0^p-U_0U_2^{p-1})A^h+(U_1^p-U_1U_2^{p-1})B^h$ both have degree $p+e$ and
+agree after setting $U_2=1$; since a form is determined by its dehomogenisation, they are equal. Setting $U_2=0$:
+\[
+  F(U_0,U_1,0)=U_0^p\,A_0(U_0,U_1)+U_1^p\,B_0(U_0,U_1),
+\]
+where $A_0,B_0$ are the homogeneous parts of degree $e$ of $A,B$. Put $g(X)=F(X,1,0)$, $a(X)=A_0(X,1)$ and
+$b(X)=B_0(X,1)$; then $g=X^pa+b$ with $\deg a,\deg b\le e$.
+
+\emph{Roots of $g$.} On the other hand $g(X)=\prod_{b\in S\setminus\{P\}}(b_0X+b_1)$. A point $b\ne P$ with $b_0=0$
+lies on the line $\{x=0\}$, which is a tangent at $P$; so $b_0\ne0$ for all $b\in S\setminus\{P\}$, $\deg g=p+e$, and
+$g=c\prod_b(X-x_b)$ with $c\ne0$ and $x_b=-b_1/b_0$. The point $b$ lies on the line $(x,1,0)$ iff $x=x_b$. Hence the
+roots of $g$ are elements of $\F_p$, and the multiplicity of $x\in\F_p$ as a root of $g$ is $m_\ell$ for $\ell=(x,1,0)$.
+As every line through $P$ other than the tangent $\{x=0\}$ is of this form, the number of roots of $g$ of multiplicity
+at least $j$ is $\mu_j(P)$. Since $\deg b\le e<p+e$, the coefficient of $X^{p+e}$ in $g$ is the leading coefficient
+$a_e$ of $a$ at $X^e$, and $a_e\ne0$.
+
+\emph{Derivatives.} Because $(X^p)'=pX^{p-1}=0$, the Leibniz rule gives $g^{(i)}=X^pa^{(i)}+b^{(i)}$ for all $i\ge0$, and
+since $x^p=x$ for $x\in\F_p$,
+\[
+  g^{(i)}(x)=h_i(x)\quad(x\in\F_p),\qquad h_i:=X\,a^{(i)}+b^{(i)} .
+\]
+The polynomial $h_i$ has degree at most $e+1-i$, and its coefficient at $X^{e+1-i}$ is $e(e-1)\cdots(e-i+1)\,a_e$
+(the term $b^{(i)}$ has degree $\le e-i$). If $x$ is a root of $g$ of multiplicity $r$, write $g=(X-x)^ru$ with
+$u(x)\ne0$; then $g^{(i)}(x)=0$ for $i<r$ and $g^{(r)}(x)=r!\,u(x)$. All multiplicities are $m_\ell\le3<p$ (cap $4$ and
+$p\ge5$), so $r!\ne0$ in $\F_p$, and for $1\le j\le 4$: \emph{$x$ has multiplicity $\ge j$ if and only if
+$h_0(x)=\dots=h_{j-1}(x)=0$.} Consequently $\mu_j(P)$ is at most the number of roots of $h_{j-1}$ in $\F_p$, whenever
+$h_{j-1}\ne0$.
+
+(P1) $h_0=Xa+b$ has degree exactly $e+1$ (leading coefficient $a_e\ne0$), so $\mu_1\le e+1$. Since
+$v_1+\mu_1=p+1$, this is $v_1(P)\ge p-e=2p+1-s$.
+
+(P2) The coefficient of $h_1$ at $X^e$ is $e\,a_e$. If $p\nmid e$, $h_1$ has degree exactly $e$, and $\mu_2\le e$. If
+$p\mid e$, either $h_1\ne0$ has degree $\le e-1$ and $\mu_2\le e-1$, or $h_1=0$; in the latter case every root of $g$ in
+$\F_p$ is at least double, i.e.\ no line through $P$ has $m_\ell=1$, and $v_2(P)=0$.
+
+(P3) The coefficient of $h_2$ at $X^{e-1}$ is $e(e-1)a_e$. If $p\nmid e(e-1)$, $\mu_3\le e-1$. Otherwise either
+$h_2\ne0$ and $\mu_3\le e-2$, or $h_2=0$, every root of multiplicity $\ge2$ has multiplicity $\ge3$, and $v_3(P)=0$.
+\end{proof}
+
+\subsection{The discriminant lemma}\label{ssec:poly-delta}
+
+\begin{lemma}[discriminant]\label{lem:Delta}
+Let $p$ be prime, $S$ a minimal cap-$4$ blocking set of $\PG(2,p)$ with $s$ points, and $\ell_\infty$ a line with
+$w=|\ell_\infty\cap S|\ge1$. Put $e=s-w-p$ and assume
+\[
+  \text{(a)}\ \ 0\le e\le p-2,\qquad\qquad \text{(b)}\ \ s<3p+3-2w .
+\]
+Then
+\begin{equation}\tag{$\Delta$}\label{eq:Delta}
+  \sum_{R\in\ell_\infty\setminus S}\ \ \sum_{\ell\ni R,\ \ell\ne\ell_\infty}\bigl(|\ell\cap S|-2\bigr)_+\ \le\ e(e-1).
+\end{equation}\stepcounter{Htag}
+Equivalently,
+\begin{equation}\label{eq:beta}
+  \sum_{Q\in\ell_\infty\cap S}v_1(Q)\ \ge\ \beta_w:=t_3+2t_4+(w-1)(w-2)-w(s-p-2)-e(e-1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{Set-up.} By Lemma~\ref{lem:flag} (transitivity on flags) we may take $\ell_\infty=\{z=0\}$ and $V=(0,1,0)\in S\cap\ell_\infty$. Let
+$A=S\setminus\ell_\infty$, a set of affine points with $|A|=s-w=p+e$, and $M=\{m\in\F_p:\ R_m\notin S\}$; as $V\in S$,
+$\ell_\infty\setminus S=\{R_m: m\in M\}$ and $|M|=p+1-w$. For $m\in M$ the line $y=mx+c$ meets $\ell_\infty$ only in
+$R_m\notin S$, so it meets $S$ only in $A$, in $n_m(c)\in\{1,2,3,4\}$ points ($S$ is a cap-$4$ blocking set). Put
+$e_m(c)=n_m(c)-1\in\{0,1,2,3\}$; as every point of $A$ lies on one line of slope $m$, $\sum_cn_m(c)=p+e$ and
+$\sum_ce_m(c)=e$. If $e\le1$, then $e_m(c)\le1$ for all $m,c$, the left side of~\eqref{eq:Delta} is $0=e(e-1)$, and there is
+nothing to prove; so assume $e\ge2$.
+
+\emph{(i) The reduced Rédei polynomial.} Let
+\[
+  R(X,Y)=\prod_{(a,b)\in A}\bigl(X-b+aY\bigr)=\sum_{j=0}^{p+e}(-1)^j\sigma_j(Y)\,X^{p+e-j},
+\]
+where $\sigma_j$ is the $j$-th elementary symmetric function of the $p+e$ linear polynomials $b-aY$; so
+$\sigma_j\in\F_p[Y]$, $\deg\sigma_j\le j$, $\sigma_0=1$. For $m\in M$ the factor $X-b+am$ is $X-c$ with $c$ the
+intercept of the line of slope $m$ through $(a,b)$, hence
+\[
+  R(X,m)=\prod_{c\in\F_p}(X-c)^{n_m(c)}=(X^p-X)\,Q_m(X),\qquad Q_m=\prod_c(X-c)^{e_m(c)},
+\]
+using $n_m(c)\ge1$ and $\prod_c(X-c)=X^p-X$; $Q_m$ is monic of degree $e$. In $(X^p-X)Q_m=X^pQ_m-XQ_m$ the polynomial
+$XQ_m$ has degree $e+1\le p-1$ by (a), so the coefficients of $X^{p+e},\dots,X^{p}$ in $R(X,m)$ are those of
+$X^e,\dots,X^0$ in $Q_m$. Therefore
+\[
+  G(X,Y):=\sum_{j=0}^{e}(-1)^j\sigma_j(Y)\,X^{e-j}\qquad\text{satisfies}\qquad G(X,m)=Q_m(X)\ \text{ for every } m\in M.
+\]
+$G$ is monic in $X$ of $X$-degree $e$, and its total degree is exactly $e$ (each term $\sigma_j(Y)X^{e-j}$ has total
+degree $\le e$, and $X^e$ occurs).
+
+\emph{(ii) $G$ is squarefree in $\F_p(Y)[X]$.} Suppose not. Since $G$ is monic with coefficients in the factorial ring
+$\F_p[Y]$, its monic irreducible factors in $\F_p(Y)[X]$ lie in $\F_p[Y][X]$ (Gauss's lemma); so there is
+$\pi\in\F_p[X,Y]$, monic in $X$ of $X$-degree $h\ge1$ and irreducible, with $G=\pi^2K$ and $K\in\F_p[X,Y]$ (monic in
+$X$, by division by a monic polynomial). \emph{The total degree of $\pi$ is $h$.} Indeed the total degree is additive
+on products of non-zero polynomials (the product of the top-degree homogeneous parts is non-zero), and for a
+polynomial monic in $X$ the total degree is at least the $X$-degree; hence
+\[
+  e=\deg G=2\deg\pi+\deg K\ \ge\ 2h+\deg_XK=2h+(e-2h)=e,
+\]
+so equality holds throughout and $\deg\pi=h$. Thus $\pi=X^h+\sum_{i<h}\pi_i(Y)X^i$ with $\deg\pi_i\le h-i$.
+
+For $m\in M$, $\pi(X,m)$ is monic of degree $h$ and $\pi(X,m)^2$ divides $G(X,m)=\prod_c(X-c)^{e_m(c)}$. So $\pi(X,m)$
+splits into linear factors over $\F_p$, and if $(X-c)^r$ exactly divides $\pi(X,m)$ then $2r\le e_m(c)\le3$, so $r\le1$.
+Hence $\pi(X,m)$ has $h$ distinct roots $c$, each with $e_m(c)\ge2$: the $h$ lines $y=mx+c$ are lines of slope $m$
+meeting $A$ in at least $3$ points. Let $L_\pi$ be the set of these lines over all $m\in M$; it has $h|M|$ elements.
+
+\emph{Case $h\ge2$.} Let $Q=(a,b)$ be an affine point and $\eta_Q(Y)=\pi(b-aY,Y)\in\F_p[Y]$; $\deg\eta_Q\le h$ because
+$\pi$ has total degree $h$. If $\eta_Q=0$, then $b-aY$ is a root of $\pi$ in $\F_p(Y)$, so the monic linear polynomial
+$X-b+aY$ divides $\pi$, which is impossible for an irreducible $\pi$ of $X$-degree $h\ge2$. So $\eta_Q\ne0$ has at most
+$h$ roots. The line of slope $m$ through $Q$ has intercept $b-am$, and it lies in $L_\pi$ iff $m\in M$ and
+$\pi(b-am,m)=0$, i.e.\ $\eta_Q(m)=0$; so $Q$ lies on at most $h$ lines of $L_\pi$. Counting incidences between $A$ and
+$L_\pi$ in two ways,
+\[
+  3h\,|M|\ \le\ \sum_{\ell\in L_\pi}|\ell\cap A|\ =\ \sum_{Q\in A}\#\{\ell\in L_\pi: Q\in\ell\}\ \le\ h\,|A|,
+\]
+i.e.\ $3(p+1-w)\le s-w$, or $s\ge 3p+3-2w$, contradicting (b).
+
+\emph{Case $h=1$.} Then $\pi=X-\alpha Y-\beta$ with $\alpha,\beta\in\F_p$, and for every $m\in M$ the line
+$y=mx+\alpha m+\beta$ belongs to $L_\pi$; all these lines pass through $Q_0=(-\alpha,\beta)$. The $p+1$ lines through
+the affine point $Q_0$ are the lines $Q_0R$, $R\in\ell_\infty$. If $Q_0\in S$: the $p+1-w$ lines $Q_0R_m$, $m\in M$, meet
+$S$ in at least $3$ points, and the $w$ lines joining $Q_0$ to the points of $\ell_\infty\cap S$ contain at least two
+points of $S$; so $Q_0$ lies on no tangent, contradicting Lemma~\ref{lem:minimal}(b). If $Q_0\notin S$: the lines
+through $Q_0$ partition $S$, so $s\ge3(p+1-w)+w=3p+3-2w$, contradicting (b).
+
+\emph{(iii) The discriminant.} Every irreducible factor of $G$ in $\F_p(Y)[X]$ has $X$-degree $d\le e<p$, so its
+derivative has the non-zero leading term $dX^{d-1}$ and the factor is separable. With (ii), $G$ is a product of
+distinct separable irreducible polynomials, hence $D(Y):=\mathrm{Disc}_X(G)\in\F_p[Y]$ is non-zero. The discriminant of a
+monic polynomial $X^e+c_1X^{e-1}+\dots+c_e$ is a polynomial with integer coefficients in $c_1,\dots,c_e$ which is
+isobaric of weight $e(e-1)$ when $c_j$ is given weight $j$ (scaling all roots by $\lambda$ multiplies $c_j$ by
+$\lambda^j$ and the discriminant $\prod_{i<j}(r_i-r_j)^2$ by $\lambda^{e(e-1)}$). Here $c_j=(-1)^j\sigma_j(Y)$ has
+degree $\le j$ in $Y$, so every monomial $\prod_jc_j^{k_j}$ with $\sum_j jk_j=e(e-1)$ has degree $\le e(e-1)$, and
+$\deg D\le e(e-1)$.
+
+\emph{(iv) Local orders.} Fix $m\in M$ and let $T$ be an indeterminate. The polynomial $f(X)=G(X,m+T)$ is monic in
+$\F_p[[T]][X]$ and $f\equiv\prod_c(X-c)^{e_m(c)}\pmod T$. The factors $(X-c)^{e_m(c)}$ for distinct $c$ are pairwise
+coprime over $\F_p$, so by Hensel's lemma (over the complete local ring $\F_p[[T]]$) $f=\prod_cf_c$ with $f_c$ monic,
+$f_c\equiv(X-c)^{e_m(c)}\pmod T$ (and $f_c=1$ when $e_m(c)=0$). For monic polynomials
+$\mathrm{Disc}(gh)=\mathrm{Disc}(g)\,\mathrm{Disc}(h)\,\mathrm{Res}(g,h)^2$, so
+\[
+  \mathrm{Disc}(f)=\prod_c\mathrm{Disc}(f_c)\cdot\prod_{\{c,c'\}}\mathrm{Res}(f_c,f_{c'})^2 .
+\]
+Modulo $T$, $\mathrm{Res}(f_c,f_{c'})\equiv\mathrm{Res}\bigl((X-c)^{\mu},(X-c')^{\mu'}\bigr)=(c-c')^{\mu\mu'}\ne0$ (with
+$\mu=e_m(c)$, $\mu'=e_m(c')$, $c\ne c'$), so these resultants are units. For $\mathrm{Disc}(f_c)$, $\mu=e_m(c)\ge1$,
+translate $X\mapsto X+c$ (which does not change the discriminant): $f_c(X+c)=X^\mu+\sum_{i<\mu}\alpha_iX^i$ with
+$T\mid\alpha_i$ for all $i$. The discriminant is isobaric of weight $\mu(\mu-1)$ in the $\alpha_i$, with $\alpha_i$ of
+weight $\mu-i\le\mu$; so each of its monomials has at least $\mu(\mu-1)/\mu=\mu-1$ factors $\alpha_i$, and
+$T^{\mu-1}\mid\mathrm{Disc}(f_c)$. As the discriminant of a monic polynomial of fixed degree commutes with the ring
+homomorphism $\F_p[Y]\to\F_p[[T]]$, $Y\mapsto m+T$, we get $\mathrm{Disc}(f)=D(m+T)$ and
+\[
+  \mathrm{ord}_{Y=m}D\ \ge\ \sum_{c\in\F_p}\bigl(e_m(c)-1\bigr)_+ .
+\]
+
+\emph{(v) Summation.} $D\ne0$ has at most $\deg D\le e(e-1)$ roots counted with multiplicity, so
+$\sum_{m\in M}\sum_c(e_m(c)-1)_+\le e(e-1)$. For $R=R_m$, $m\in M$, the lines through $R$ other than $\ell_\infty$ are the
+lines $y=mx+c$, and $(e_m(c)-1)_+=(|\ell\cap S|-2)_+$. This is~\eqref{eq:Delta}.
+
+\emph{(vi) The form~\eqref{eq:beta}.} For $R\in\ell_\infty\setminus S$ the inner sum of~\eqref{eq:Delta} is
+$v_3(R)+2v_4(R)-(w-2)_+$, the last term being the contribution of $\ell_\infty$ itself. By (E3) of
+Lemma~\ref{lem:pairs} on $\ell_\infty$, $\sum_{Q\in\ell_\infty}(v_3+2v_4)(Q)=t_3+2t_4+p(w-2)_+$. On $S$, (E0) gives
+$\sum_iv_i=p+1$ and $v_2+2v_3+3v_4=s-1$, hence $v_3+2v_4=s-p-2+v_1$. So the left side of~\eqref{eq:Delta} equals
+\[
+  t_3+2t_4+p(w-2)_+-w(s-p-2)-\!\!\sum_{Q\in\ell_\infty\cap S}\!\!v_1(Q)-(p+1-w)(w-2)_+,
+\]
+and $p(w-2)_+-(p+1-w)(w-2)_+=(w-1)(w-2)_+=(w-1)(w-2)$ for $w\ge1$. Thus~\eqref{eq:Delta} is equivalent
+to~\eqref{eq:beta}.
+\end{proof}
+
+Minimality is used only once, in the case $h=1$, $Q_0\in S$ of step (ii); the cap-$4$ condition is used in (ii)
+($e_m(c)\le3$) and in (vi); the blocking property is used in (i) ($n_m(c)\ge1$).
+
+\begin{corollary}\label{cor:Delta-lin}
+Let $S$ be a minimal cap-$4$ blocking set of $\PG(2,p)$, $s=|S|$, and let $w\in\{1,2,3,4\}$ satisfy $0\le s-w-p\le p-2$
+and $s<3p+3-2w$. Then
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $\sum_{P\in S}v_w(P)\,v_1(P)\ \ge\ t_w\,\beta_w$;
+\item for $w=1$: $v_1(P)\ge\beta_1$ for every $P\in S$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(a) Sum~\eqref{eq:beta} over the $t_w$ lines $\ell$ with $|\ell\cap S|=w$: the left side becomes
+$\sum_\ell\sum_{Q\in\ell\cap S}v_1(Q)=\sum_{Q\in S}v_1(Q)\cdot\#\{w\text{-secants through }Q\}$. (b) Apply
+Lemma~\ref{lem:Delta} to a tangent at $P$ (Lemma~\ref{lem:minimal}(b)); then $\ell_\infty\cap S=\{P\}$.
+\end{proof}
+
+At $q=13$ the hypotheses of Lemma~\ref{lem:Delta} hold for $w=4$ if $s\le28$, for $w=3$ if $s\le27$, for $w=2$ if
+$s\le26$ and for $w=1$ if $s\le25$ (condition (b) is then automatic); so Lemmas~\ref{lem:P} and~\ref{lem:Delta} say
+nothing for $s\ge29$.
+
+All the statements of this subsection were also tested on Klein's set of $\PG(2,11)$ and on random minimal blocking
+sets of $\PG(2,p)$, $p\le13$, without counterexample; these tests are not part of the proofs.
+
+\subsection{Exact certificates using Lemmas P and \texorpdfstring{$\Delta$}{Delta}}\label{ssec:poly-certs}
+
+We add the conditions of Lemmas~\ref{lem:P} and~\ref{lem:Delta} to the level-one systems of
+Section~\ref{sec:counting}. The \emph{extended system} for $(k,s,t)$ is the level-one system of
+Definition~\ref{def:level1} in which the types $(1;v)$ are restricted to the \emph{admitted} ones, those satisfying
+(P1)--(P3) and, when the hypotheses of Corollary~\ref{cor:Delta-lin} hold for $w=1$, $v_1\ge\beta_1$; and to which are
+added, for each $w\in\{2,3,4\}$ for which these hypotheses hold, the inequalities
+$\sum_{\tau=(1;v)}x_\tau\,v_wv_1\ge t_w\beta_w$. A \emph{certificate} is a vector $y$ with multipliers
+$\lambda_k\ge0$ (for $g\cdot x\ge1$) and $\lambda_{\Delta w}\ge0$ such that
+$M_\tau\cdot y+\lambda_kg_\tau+\sum_w\lambda_{\Delta w}\,b\,v_wv_1\le0$ for every admitted type $\tau=(b;v)$, while
+$r\cdot y+\lambda_k+\sum_w\lambda_{\Delta w}t_w\beta_w>0$.
+
+\begin{lemma}[soundness]\label{lem:poly-sound}
+If a certificate for $(k,s,t)$ exists, no minimal cap-$4$ blocking set of $\PG(2,p)$ is in case $(k,s)$ with spectrum $t$.
+\end{lemma}
+
+\begin{proof}
+Let $S$ be such a set and $x_\tau$ the number of its points of type $\tau$. Every point of $S$ has an admitted
+$S$-type, by (E0), the definition of the case, Lemma~\ref{lem:P} and Corollary~\ref{cor:Delta-lin}(b), and $x$ satisfies the
+extended system, by Lemma~\ref{lem:pairs}, the definition of the case and Corollary~\ref{cor:Delta-lin}(a). Multiply the
+column inequality of type $\tau$ by $x_\tau\ge0$ and sum: $0\ge y\cdot r+\lambda_k\sum_{v_4=k}x_\tau+
+\sum_w\lambda_{\Delta w}\sum_{\tau\in S}x_\tau v_wv_1\ge y\cdot r+\lambda_k+\sum_w\lambda_{\Delta w}t_w\beta_w>0$, a
+contradiction.
+\end{proof}
+
+\begin{theorem}[Exact certificates using Lemmas~\ref{lem:P} and~\ref{lem:Delta}]\label{thm:poly}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item At $q=11$ no minimal cap-$4$ blocking set is in case $(5,20)$ or $(6,19)$; case $(6,20)$ loses $t_4\in\{22,27\}$.
+\item At $q=13$ no minimal cap-$4$ blocking set is in case $6$-$23$, $7$-$23$ or $7$-$22$, and none is in case $7$-$24$
+  with $t_4=31$. Together with Theorem~\ref{thm:count13}, a minimal cap-$4$ blocking set of $\PG(2,13)$ has
+  $24\le s\le 34$, and it lies in one of the following $24$ cases:
+  \[
+  \begin{array}{l}
+  6\text{-}24,\ 7\text{-}24,\ 6\text{-}25,\ 7\text{-}25,\ 8\text{-}25,\ 7\text{-}26,\ 8\text{-}26,\ 6\text{-}27,\ 7\text{-}27,\
+  8\text{-}27,\ 7\text{-}28,\ 8\text{-}28,\\ 9\text{-}28,\ 8\text{-}29,\ 9\text{-}29,\ 8\text{-}30,\ 9\text{-}30,\ 8\text{-}31,\
+  9\text{-}31,\ 10\text{-}31,\ 9\text{-}32,\ 10\text{-}32,\ 10\text{-}33,\ 11\text{-}34.
+  \end{array}
+  \]
+\item At $q=17$ the case $9$-$30$ loses $t_4\in\{61,62\}$ and $9$-$31$ loses $t_4\in\{60,61\}$; at $q=19$ the case
+  $10$-$33$ is excluded, $10$-$34$ loses $t_4=80$ and $11$-$34$ loses $t_4=86$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:poly-sound} it suffices to exhibit a certificate for every spectrum of the cases and windows in
+question. For $q=13$ the windows left by Theorem~\ref{thm:count13} are $t_4=29$ for $7$-$22$, $t_4\in\{32,33,34\}$ for
+$6$-$23$ and $t_4\in\{33,34,35\}$ for $7$-$23$; together with $7$-$24$, $t_4=31$, these are eight spectra, and the eight
+certificates are stored in \path{results/counting/polynomial/certs_o_p13.json} (and similarly for $q=11,17,19$). They are
+checked by an exact verifier that re-derives the admitted $S$-types from the statements of Lemma~\ref{lem:P} and
+Corollary~\ref{cor:Delta-lin}(b) and accepts a multiplier $\lambda_{\Delta w}$ only if the hypotheses of
+Lemma~\ref{lem:Delta} hold for that $w$. Removing the three excluded cases from the $26$ of Theorem~\ref{thm:count13}
+leaves the $24$ cases listed.
+\end{proof}
+
+The exclusions of $6$-$23$ and $7$-$23$ depend on Lemma~\ref{lem:Delta}; case $7$-$22$ is also excluded by hand
+(Theorem~\ref{thm:count13}), and $7$-$24$ with $t_4=31$ by Proposition~\ref{prop:l2kills}. The lemmas say nothing at
+$q=13$ for $s\ge29$; the cases with $s\in\{24,25\}$ are attacked with a different polynomial, below.
+
+\subsection{Cube directions}\label{ssec:poly-cube}
+
+The next lemma uses neither minimality nor the cap-$4$ condition.
+
+\paragraph{Setting.} Let $p\ge5$ be prime, $S$ a set of points of $\PG(2,p)$, $\ell=\ell_\infty=\{z=0\}$ a line,
+$V=(0,1,0)$, and $A=S\setminus\ell$; assume $|A|=p+3f$ with $f\ge1$ and $3f\le p-2$. For $m\in\F_p$ and $c\in\F_p$ let
+$n_m(c)=|A\cap\{y=mx+c\}|$. A direction $R_m\notin S$ is a \emph{cube direction} of $\ell$ if $n_m(c)\in\{1,4\}$ for
+all $c$. Since $\sum_cn_m(c)=p+3f$, exactly $f$ intercepts $c$ have $n_m(c)=4$; the corresponding lines are the
+\emph{F-lines} of $R_m$ and their intercepts the \emph{roots} of $R_m$. (Below $V\in S$, so $V$ is never a cube
+direction.)
+
+\begin{lemma}[T, cube directions]\label{lem:T}
+In this setting:
+\begin{enumerate}[label=\textup{(T\arabic*)}]
+\item There are $e_j\in\F_p[Y]$ with $\deg e_j\le j$ $(1\le j\le f)$ such that
+  $H(X,Y)=X^f-e_1(Y)X^{f-1}+e_2(Y)X^{f-2}-\dots+(-1)^fe_f(Y)$, a polynomial of total degree $\le f$, satisfies
+  $H(X,m)=\prod_d(X-d)$, the product over the roots $d$ of $R_m$, at every cube direction $R_m$.
+\item Let $Q=(x_0,y_0)$ be an affine point. Either $Q$ lies on at most $f$ F-lines (of all cube directions together),
+  or $X+x_0Y-y_0$ divides $H$; in the second case ($Q$ is a \emph{centre}) the line $QR_m$ is an F-line of $R_m$ at every
+  cube direction $R_m$. There are at most $f$ centres.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(T1) As $p\ge5$, $3$ is invertible in $\F_p$. For $1\le k\le f$ let $\pi_k(Y)=\frac13\sum_{(a,b)\in A}(b-aY)^k$, a
+polynomial of degree $\le k$. Let $e_0=1$ and, for $1\le j\le f$, $e_j=\frac1j\sum_{i=1}^{j}(-1)^{i-1}e_{j-i}\pi_i$
+(possible since $j\le f<p$); by induction $\deg e_j\le j$. Let $R_m$ be a cube direction. The point $(a,b)$ lies on the
+line of slope $m$ with intercept $b-ma$, so for $1\le k\le f$
+\[
+  3\pi_k(m)=\sum_cn_m(c)\,c^k=\sum_cc^k+\sum_c\bigl(n_m(c)-1\bigr)c^k=0+3\sum_dd^k,
+\]
+because $\sum_{c\in\F_p}c^k=0$ for $1\le k\le p-2$ (and $k\le f\le p-2$), and $n_m(c)-1$ is $3$ at the roots and $0$
+elsewhere. So $\pi_1(m),\dots,\pi_f(m)$ are the power sums of the $f$ roots $d$ (which are distinct). Newton's identities
+$je_j=\sum_{i=1}^j(-1)^{i-1}e_{j-i}p_i$ determine the elementary symmetric functions from the power sums when
+$1,\dots,f$ are invertible; hence $e_j(m)$ is the $j$-th elementary symmetric function of the roots, and
+$H(X,m)=\prod_d(X-d)$. Each term $e_j(Y)X^{f-j}$ has total degree $\le f$.
+
+(T2) The line through $Q$ of slope $m$ has intercept $y_0-mx_0$. Let $\eta_Q(Y)=H(y_0-x_0Y,Y)$, of degree $\le f$ by
+(T1). If $Q$ is on an F-line of a cube direction $R_m$, then $y_0-mx_0$ is a root of $R_m$, so $\eta_Q(m)=0$. Through
+$Q$ there is exactly one line of each slope, so if $\eta_Q\ne0$, then $Q$ lies on at most $f$ F-lines. If $\eta_Q=0$, then
+$y_0-x_0Y$ is a root of $H$ in $\F_p(Y)$, i.e.\ the monic linear polynomial $X+x_0Y-y_0$ divides $H$; then at every cube
+direction $y_0-mx_0$ is a root of $H(X,m)$, i.e.\ $QR_m$ is an F-line. Distinct centres give distinct monic factors
+$X+x_0Y-y_0$, which are pairwise coprime; their product divides $H$, whose $X$-degree is $f$. So there are at most $f$
+centres.
+\end{proof}
+
+From now on $p=13$, $S$ is a cap-$4$ blocking set of $\PG(2,13)$ (minimality is not assumed until
+Corollary~\ref{cor:624t36}), and a line $\ell$ is an \emph{LI-secant} if $|S\setminus\ell|=22$, i.e.\ $f=3$ in
+Lemma~\ref{lem:T}. For $s=|S|\in\{24,25,26\}$ the LI-secants are the $w$-secants with $w=s-22$: the $2$-secants at
+$s=24$, the $3$-secants at $s=25$ and the $4$-secants at $s=26$. Whenever we apply Lemma~\ref{lem:T} to an LI-secant
+$\ell$, we first choose coordinates (Lemma~\ref{lem:flag}, transitivity on flags) with $\ell=\{z=0\}$ and $V=(0,1,0)\in S\cap\ell$.
+
+\begin{lemma}[triple points]\label{lem:triple}
+Let $s=|S|\in\{24,25\}$, $w=s-22$, and let $\ell$ be an LI-secant. A point $R\in\ell\setminus S$ is a cube direction of
+$\ell$ if and only if $R$ has type $(v_1,v_2,v_3,v_4)=(10,1,0,3)$ if $s=24$, resp.\ $(10,0,1,3)$ if $s=25$. A point
+$R\notin S$ of this type (a \emph{triple point}) lies on exactly one LI-secant, and is a cube direction of it. Hence, if
+every LI-secant carries at most $T$ triple points, then
+\begin{equation}\tag{RB}\label{eq:B4}
+  x_{\mathrm{tr}}\ \le\ T\,t_w,
+\end{equation}\stepcounter{Htag}
+where $x_{\mathrm{tr}}$ is the number of triple points.
+\end{lemma}
+
+\begin{proof}
+Let $R\in\ell\setminus S$. A line through $R$ other than $\ell$ meets $\ell$ only in $R\notin S$, so its intersection with
+$S$ lies in $A=S\setminus\ell$; these $13$ lines partition $A$ and each meets it in $1$ to $4$ points. They all have size
+$1$ or $4$ if and only if there are $a$ tangents and $b$ four-secants among them with $a+b=13$ and $a+4b=22$, i.e.\
+$(a,b)=(10,3)$; adding $\ell$, a $w$-secant, gives the type. Conversely, let $R\notin S$ have this type. Then
+$v_w(R)=1$, so $R$ lies on exactly one $w$-secant $\ell'$, and the $w$-secants are exactly the LI-secants; the other
+$13$ lines through $R$ are $10$ tangents and three $4$-secants, and they meet $S$ only in $S\setminus\ell'$, so $R$ is a
+cube direction of $\ell'$. Inequality~\eqref{eq:B4} follows by counting the pairs (triple point, LI-secant through it):
+each triple point gives exactly one pair, each LI-secant at most $T$.
+\end{proof}
+
+
+
+
+
+\begin{proposition}[at most two cube directions]\label{prop:tmax}
+Let $S$ be a cap-$4$ blocking set of $\PG(2,13)$ with $|S|\in\{24,25,26\}$ and let $\ell$ be a line with
+$|S\setminus\ell|=22$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \textup{(T3)} $\ell$ has at most $2$ cube directions.
+\end{enumerate}
+\end{proposition}
+
+The proof is a reduction to $1{,}711$ frames (Lemma~\ref{lem:t3frame}, whose last step is a finite orbit computation)
+and one DRAT-verified unsatisfiability proof per frame.
+
+Let $Z$ be the set of the $22$ three-element subsets $\{d_1,d_2,d_3\}\subseteq\F_{13}$ with $d_1+d_2+d_3=0$. A
+\emph{zero-sum configuration} is a pair $(T,\rho)$ of a set $T=\{m_1,m_2,m_3\}$ of three slopes and a map $\rho$ assigning
+to each $m\in T$ an element $\rho(m)\in Z$; there are $\binom{13}{3}\cdot22^3=286\cdot22^3=3{,}045{,}328$ of them. Let
+$G_0$ be the group of the collineations $(a,b)\mapsto(\alpha a,\ \gamma a+\delta b)$, $\alpha,\delta\in\F_{13}^*$,
+$\gamma\in\F_{13}$, of order $12\cdot13\cdot12=1{,}872$. It fixes $\ell_\infty$ and $V$. The point $(a,ma+c)$ goes to
+$(\alpha a,(\gamma+\delta m)a+\delta c)$, so $G_0$ maps the line of slope $m$ and intercept $c$ to the line of slope
+$(\gamma+\delta m)/\alpha$ and intercept $\delta c$; hence it acts on zero-sum configurations, and on slopes as the full
+affine group $\mathrm{AGL}(1,13)$.
+
+\begin{lemma}[frames for T3]\label{lem:t3frame}
+Assume that $\ell$ has three cube directions. Then there is a collineation $h$ such that $h(\ell)=\ell_\infty$,
+$h(S)\ni V$, and the three cube directions are mapped to directions $R_m$, $m\in T$, whose roots (for the set $h(S)$)
+form one of the $1{,}711$ zero-sum configurations listed in \path{compute/lemmaT25/canon3.txt} (sha256
+\texttt{11c4e44a88150d52\ldots}). In these, $T=\{0,1,2\}$ ($485$ frames), $\{0,1,3\}$ ($916$) or $\{0,1,4\}$ ($310$).
+\end{lemma}
+
+\begin{proof}
+\emph{Step 1.} Choose $V'\in S\cap\ell$ (it exists, as $|S\cap\ell|=s-22\ge2$). By Lemma~\ref{lem:flag} a collineation
+maps the flag $(V',\ell)$ to $(V,\ell_\infty)$. The image of $S$ is again a cap-$4$ blocking set with $|S\setminus\ell_\infty|=22$,
+and cube directions are mapped to cube directions (the definition only involves line sizes). Since $V\in S$, the three
+cube directions are $R_{m_1},R_{m_2},R_{m_3}$ for three distinct slopes, with root sets $D_1,D_2,D_3$ of three distinct
+elements each.
+
+\emph{Step 2 (translation).} By Lemma~\ref{lem:T}(T1) with $f=3$, $e_1(Y)$ has degree $\le1$, and $e_1(m_i)=\sum_{d\in
+D_i}d$; write $e_1(Y)=c_0+c_1Y$. A translation $(a,b)\mapsto(a+\beta,b+\varepsilon)$ fixes every direction and maps the line
+of slope $m$ and intercept $c$ to the line of slope $m$ and intercept $c+\varepsilon-m\beta$, so it changes each root sum by
+$3\varepsilon-3m\beta$. With $\varepsilon=-c_0/3$ and $\beta=c_1/3$ all three root sums become $0$. (This uses the linearity of
+$e_1$: for three arbitrary root sets the sums need not lie on a line.) Now $(\{m_1,m_2,m_3\},\,m_i\mapsto D_i)$ is a
+zero-sum configuration.
+
+\emph{Step 3 (orbits).} Elements of $G_0$ preserve all the properties used, so it suffices that every $G_0$-orbit of
+zero-sum configurations contains one of the listed ones. Since $G_0$ induces the sharply $2$-transitive group
+$\mathrm{AGL}(1,13)$ on slopes, every slope set can be moved to $\{0,1,2\}$, $\{0,1,3\}$ or $\{0,1,4\}$; the scalars
+$(a,b)\mapsto(\alpha a,\alpha b)$ fix the slopes and multiply all roots by $\alpha$; and the program
+\path{compute/lemmaT25/enum3.py} keeps, for each slope set, the configurations that are lexicographically least among
+their images under the stabiliser of the slope set, asserting that every image of a candidate is again reduced to a
+candidate. That the $G_0$-orbits of the $1{,}711$ listed configurations are pairwise disjoint and cover all
+$3{,}045{,}328=286\cdot22^3$ zero-sum configurations was in addition verified by a separately written brute-force
+program, \path{paper/pg13/checks/orbit_check.py} in~\cite{repo}, which applies all $1{,}872$ elements of $G_0$ to the
+listed configurations by mapping points and recomputing slopes and intercepts.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:tmax}(a)]
+Suppose $\ell$ has $n\ge3$ cube directions, and choose three of them. By Lemma~\ref{lem:t3frame} we may assume that
+$\ell=\ell_\infty$, $V\in S$, and that the three cube directions have slopes $T$ and roots $\rho$ for one of the
+$1{,}711$ listed frames $(T,\rho)$. For each frame the CNF built by \path{compute/lemmaT25/cnfr.py} (with the base encoding
+of Section~\ref{sec:encodings}: one variable per point, sequential counters, auxiliary variables defined from the point
+variables) has the following constraints: every line meets $S$ in $1$ to $4$ points; $|S\setminus\ell_\infty|=22$; $V\in S$;
+$R_m\notin S$ for $m\in T$; for $m\in T$ the line of slope $m$ and intercept $c$ meets $S$ in $4$ points if $c\in\rho(m)$ and
+in $1$ point otherwise; and between $1$ and $3$ of the ten directions $R_m$, $m\notin T$, are in $S$. The set $S$ (in the
+coordinates of Lemma~\ref{lem:t3frame}) satisfies all of these: the last condition because $|S\cap\ell_\infty|=s-22\in\{2,3,4\}$
+and $V$ is one of these points, and the X-ray conditions because a line through $R_m\notin S$ meets $S$ only in $A$. Only
+the three chosen directions are constrained, so nothing is assumed about the other points of $\ell_\infty$, and the three
+sizes $|S|\in\{24,25,26\}$ are covered by one CNF. Hence the assignment given by $S$, extended to the auxiliary variables,
+is a model. All $1{,}711$ CNFs are unsatisfiable, with \texttt{drat-trim} printing \texttt{s VERIFIED} for each
+(CaDiCaL and \texttt{drat-trim} at pinned commits); an acceptance program rebuilds every CNF and compares its hash
+with the logged one ($1{,}711$ verified, $0$ missing, $0$ hash mismatches). This contradiction shows $n\le2$.
+\end{proof}
+
+Every level-two certificate used in Section~\ref{sec:cases} with the filter ``at most $T_{\max}$ triple points on an
+LI-secant'' (and the root bound~\eqref{eq:B4} with $T=T_{\max}$) remains valid for every smaller value of $T_{\max}$,
+because a smaller bound only removes columns and lowers the box. All certificates of that kind use $T_{\max}\in\{2,3,4,5\}$,
+so by Proposition~\ref{prop:tmax}(a) they need only Lemmas~\ref{lem:T}, \ref{lem:triple} and the $1{,}711$ frame refutations above.
+
+\begin{corollary}\label{cor:624t36}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ is in case $6$-$24$ with $t_4=36$.
+\end{corollary}
+
+\begin{proof}
+Lemma~\ref{lem:tsol} gives $t=(117,15,15,36)$. By~\eqref{eq:4t4}, $\sum_{P\in S}v_4(P)=4t_4=144=6\cdot24$, and $v_4\le
+k=6$ on $S$, so every point of $S$ has $v_4=6$. By (E1) and (E2) of Lemma~\ref{lem:pairs},
+$\sum_{P\notin S}v_4(P)=14\cdot36-144=360$ and $\sum_{P\notin S}\binom{v_4(P)}{2}=\binom{36}{2}-24\binom62=630-360=270$. A point
+outside $S$ has $v_4\le3$, since $\sum_iv_i=14$ and $\sum_i(i-1)v_i=s-14=10\ge3v_4$. With $y_j$ the number of points outside $S$ with $v_4=j$,
+$y_1+2y_2+3y_3=360$ and $y_2+3y_3=270$, so $y_1=3y_3-180\ge0$ and $y_3\ge60$. A point outside $S$ with $v_4=3$ has
+$v_1+v_2+v_3=11$ and $v_1+2v_2+3v_3=12$, hence $v_2+2v_3=1$ and its type is $(10,1,0,3)$: it is a triple point. By
+\eqref{eq:B4} and Proposition~\ref{prop:tmax}(a), $y_3\le2t_2=30$,
+a contradiction.
+\end{proof}

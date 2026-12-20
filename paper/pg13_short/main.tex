@@ -1,0 +1,173 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+% unique hyperlink anchors for equations displayed with \tag (they do not advance the equation counter)
+\newcounter{Htag}
+\renewcommand{\theHequation}{\thesection.\arabic{equation}.\arabic{Htag}}
+\usepackage{url}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\PG}{\mathrm{PG}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\repo}{\url{https://github.com/joaquimmj/erdos-1159}}
+
+\title{The plane $\PG(2,13)$ has no cap-$4$ blocking set: $c(\PG(2,13))=5$\\[6pt]
+\large (a computer-assisted proof, with exact certificates and DRAT/LRAT-checked case refutations)}
+\author{Joaquim Manji-Jung\\ Paris}
+\date{December 12, 2026}
+
+
+% more room between tables and the surrounding text
+\setlength{\textfloatsep}{22pt plus 4pt minus 4pt}
+\setlength{\floatsep}{18pt plus 4pt minus 2pt}
+\setlength{\intextsep}{20pt plus 4pt minus 2pt}
+\setlength{\abovecaptionskip}{8pt}
+\setlength{\belowcaptionskip}{8pt}
+\setlength{\LTpre}{16pt}
+\setlength{\LTpost}{16pt}
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{abstract}
+Erdős problem \#1159 asks whether there is a constant $C$ such that every finite projective plane contains a set of
+points meeting every line in at least $1$ and at most $C$ points. For a plane $\Pi$ let $c(\Pi)$ be the least such
+$C$. The second-moment bound gives $c(\Pi)\ge4$ for every plane of order at least $5$, and $c(\PG(2,q))\le4$ was known
+for every prime power $q<13$. We prove $c(\PG(2,13))=5$, so $\PG(2,13)$ is the smallest Desarguesian plane with
+$c>4$. The proof is computer-assisted. A minimal cap-$4$ blocking set of $\PG(2,13)$ would fall into one of $37$ cases;
+exact Farkas certificates for line-pair equations, one argument by hand, and two lemmas from the polynomial method (a
+pencil lemma and a discriminant bound for a reduced Rédei polynomial) reduce these to $24$ cases. They are refuted by
+counting certificates combined with a Rédei-type lemma on ``cube directions'', by case splits whose SAT refutations
+are checked by \texttt{drat-trim}, and by an exact-cover search emitting LRAT proofs, each accepted by two
+independent checkers, for $575{,}148$ items. The upper bound is an explicit $29$-point set. We also show that no
+cap-$4$ blocking set of $\PG(2,13)$ has a non-trivial collineation, that the minimum size of a cap-$4$ blocking set
+of $\PG(2,11)$ is $21$, and that no plane quartic curve blocks with cap $4$ for $q\in\{11,13,17,19\}$.
+\end{abstract}
+
+
+\input{sec_01_intro.tex}
+\input{sec_02_prelim.tex}
+\input{sec_03_counting.tex}
+\input{sec_04_polynomial.tex}
+\input{sec_05_encodings.tex}
+\input{sec_06_cases.tex}
+\input{sec_07_main.tex}
+\input{sec_08_further.tex}
+\input{sec_09_verif.tex}
+
+\begin{thebibliography}{99}
+\bibitem{ext} J.~Manji-Jung, The plane $\PG(2,13)$ has no cap-$4$ blocking set: extended version, with all
+computational data, \path{paper/pg13/main.pdf} in~\cite{repo}.
+\bibitem{erdos1159} T.~F.~Bloom, Erdős problem \#1159, \url{https://www.erdosproblems.com/1159}.
+\bibitem{Er81} P.~Erdős, On the combinatorial problems which I would most like to see solved, \emph{Combinatorica}
+1 (1981) 25--42.
+\bibitem{fc} google-deepmind, \texttt{formal-conjectures}, file \path{FormalConjectures/ErdosProblems/1159.lean},
+\url{https://github.com/google-deepmind/formal-conjectures}, commit d0fda09.
+\bibitem{ESS83} P.~Erdős, R.~Silverman, A.~Stein, Intersection properties of families containing sets of nearly
+the same size, \emph{Ars Combin.}\ 15 (1983) 247--259.
+\bibitem{Klein1879} F.~Klein, Ueber die Transformation siebenter Ordnung der elliptischen Functionen,
+\emph{Math.\ Ann.}\ 14 (1879) 428--471; English translation by S.~Levy in \emph{The Eightfold Way}, MSRI Publ.\ 35,
+Cambridge University Press, 1998.
+\bibitem{BF74} A.~A.~Bruen, J.~C.~Fisher, Blocking sets and complete $k$-arcs, \emph{Pacific J.\ Math.}\ 53
+(1974) 73--84, doi:10.2140/pjm.1974.53.73.
+\bibitem{BI93} L.~Béres, T.~Illés, Computational investigation of the covering number of finite projective planes
+with small order, \emph{Alkalmazott Matematikai Lapok} 17(3/4) (1993) 397--411 (in Hungarian, English abstract
+p.~411), \url{https://real-j.mtak.hu/456/1/ALKMAT_17.pdf}.
+\bibitem{Bo88} E.~Boros, $\PG(2,p^s)$, $p>2$, has property $B(p+2)$, \emph{Ars Combin.}\ 25 (1988) 111--113.
+\bibitem{ISW91} T.~Illés, T.~Szőnyi, F.~Wettl, Blocking sets and maximal strong representative systems in finite
+projective planes, in: \emph{Proceedings of the First International Conference on Blocking Sets (Giessen, 1989)},
+Mitt.\ Math.\ Sem.\ Giessen 201 (1991) 97--107.
+\bibitem{AL85} H.~L.~Abbott, A.~Liu, Property $B(s)$ and projective planes, \emph{Ars Combin.}\ 20 (1985)
+217--220.
+\bibitem{Sz92} T.~Szőnyi, Note on the existence of large minimal blocking sets in Galois planes,
+\emph{Combinatorica} 12 (1992) 227--235, doi:10.1007/BF01204725.
+\bibitem{Sz92s} T.~Szőnyi, Blocking sets in finite planes and spaces, \emph{Ratio Math.}\ 5 (1992) 93--106.
+\bibitem{Ug88} E.~Ughi, On $(k,n)$-blocking sets which can be obtained as a union of conics, \emph{Geom.\
+Dedicata} 26 (1988) 241--245, doi:10.1007/BF00183016.
+\bibitem{Alon} N.~Alon, Blocking partial designs and block-compatible sequences, note,
+\url{https://web.math.princeton.edu/~nalon/PDFS/remark191.pdf}, Conjecture~3.2.
+\bibitem{Nie} J.~Nie, Block designs with large transversal--block intersections, arXiv:2609.07736 (2026).
+\bibitem{Bright} C.~Bright, K.~K.~H.~Cheung, B.~Stevens, I.~Kotsireas, V.~Ganesh, A SAT-based resolution of
+Lam's problem, in: \emph{Proc.\ AAAI 2021}, 3669--3676, doi:10.1609/aaai.v35i5.16483, arXiv:2012.04715.
+\bibitem{BR49} R.~H.~Bruck, H.~J.~Ryser, The nonexistence of certain finite projective planes, \emph{Canad.\ J.\
+Math.}\ 1 (1949) 88--93.
+\bibitem{LTS89} C.~W.~H.~Lam, L.~Thiel, S.~Swiercz, The non-existence of finite projective planes of order $10$,
+\emph{Canad.\ J.\ Math.}\ 41 (1989) 1117--1123.
+\bibitem{ASW24} S.~Adriaensen, T.~Szőnyi, Zs.~Weiner, Multisets with few special directions and small weight
+codewords in Desarguesian planes, \emph{Des.\ Codes Cryptogr.}\ 94 (2026), paper no.~35, arXiv:2411.19201.
+\bibitem{Gr68} B.~Green, 100 open problems, Problem~68 and its commentary,
+\url{https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf}.
+\bibitem{plasmalead} plasma-ai, \texttt{erdos}, \path{wiki/research/leads/projective_plane_bounded_blocking/_index.md},
+\url{https://github.com/plasma-ai/erdos} (marked unreviewed there).
+\bibitem{IP97} T.~Illés, D.~Pisinger, Upper bounds on the covering number of Galois-planes with small order,
+technical report DIKU 97-13, Copenhagen (1997) (cited after the verification files of~\cite{pw}; our copy of the
+$24$-point set is taken from those files).
+\bibitem{IP01} T.~Illés, D.~Pisinger, Upper bounds on the covering number of Galois-planes with small order,
+\emph{J.\ Heuristics} 7 (2001) 59--76, doi:10.1023/A:1026517829321.
+\bibitem{BBW03} A.~Blokhuis, A.~E.~Brouwer, H.~A.~Wilbrink, Blocking sets in $\PG(2,p)$ for small $p$, and partial
+spreads in $\PG(3,7)$, \emph{Adv.\ Geom.}\ 3 (2003), special issue, S245--S253, doi:10.1515/advg.2003.2003.s1.245.
+\bibitem{Blo94} A.~Blokhuis, On the size of a blocking set in $\PG(2,p)$, \emph{Combinatorica} 14 (1994)
+111--114, doi:10.1007/BF01305953.
+\bibitem{Hir} J.~W.~P.~Hirschfeld, \emph{Projective Geometries over Finite Fields}, 2nd ed., Oxford University
+Press, 1998.
+\bibitem{pw} pw, \texttt{erdosproblemaday-verification}, directory
+\path{1159/1159-klein-blocks-pg2-11-and-the-q13-question},
+\url{https://github.com/pw/erdosproblemaday-verification}, commit e1a026a.
+\bibitem{quantavane} A.~Canli, Computational results on Erdős problems, Quantavane, 2026,
+\url{https://github.com/arhancanli/quantavane-erdos-results}, directory \texttt{1159}, commit 6a4c61d.
+\bibitem{dvgyl} D.~D.~Goyal, Blocking sets of $\PG(2,13)$ invariant under a fixed-point-free Singer subgroup meet
+some line in five points, preprint, 2026, \url{https://github.com/dvgyl/math-and-theory}, directory
+\path{papers/mathematics/singer-orbit-blocking}, commit 35f81bf (with Lean proof).
+\bibitem{plasma} plasma-ai, \texttt{erdos}, \url{https://github.com/plasma-ai/erdos}, commit 6ca84ee: page
+\path{wiki/problems/set_systems/E1159} and lead \path{wiki/theory/combinatorics/L27_blocking_set_cap}.
+\bibitem{gacha} zxl0714, \texttt{proof-by-gacha}, file \path{docs/research-iterations.md},
+\url{https://github.com/zxl0714/proof-by-gacha} (contains an argument excluding $s=36,37$ at $q=13$ that we have
+not checked).
+\bibitem{AGY22} S.~Asgarli, D.~Ghioca, C.~H.~Yip, Plane curves giving rise to blocking sets over finite fields,
+\emph{Des.\ Codes Cryptogr.}\ 91 (2023) 3643--3669, arXiv:2208.13299.
+\bibitem{AGY} S.~Asgarli, D.~Ghioca, C.~H.~Yip, Blocking sets from a union of plane curves, arXiv:2510.15332v2;
+\emph{Des.\ Codes Cryptogr.}\ 94 (2026), article 217, doi:10.1007/s10623-026-01958-z.
+\bibitem{tp1337} 1337isnot1337, \texttt{solved-conjectures}, directory \path{results/erdos-bounded-blocking-set},
+\url{https://github.com/1337isnot1337/solved-conjectures}.
+\bibitem{Blo02} A.~Blokhuis, Combinatorial problems in finite geometry and lacunary polynomials, \emph{Proc.\
+ICM 2002}, vol.~III, 537--545, arXiv:math/0304463.
+\bibitem{BB86} A.~Blokhuis, A.~E.~Brouwer, Blocking sets in Desarguesian projective planes, \emph{Bull.\ London
+Math.\ Soc.}\ 18 (1986) 132--134.
+\bibitem{We04} Zs.~Weiner, On $(k,p^e)$-arcs in Galois planes of order $p^h$, \emph{Finite Fields Appl.}\ 10 (2004)
+390--404 (Lemma~3.4, as quoted in~\cite{SzW19}).
+\bibitem{SzW19} T.~Szőnyi, Zs.~Weiner, Stability of $k$ mod $p$ multisets and small weight codewords of the code
+generated by the lines of $\PG(2,q)$, arXiv:1901.09649.
+\bibitem{GM66} R.~L.~Graham, F.~J.~MacWilliams, On the number of information symbols in difference-set cyclic
+codes, \emph{Bell System Tech.\ J.}\ 45 (1966) 1057--1070.
+\bibitem{Sinz05} C.~Sinz, Towards an optimal CNF encoding of Boolean cardinality constraints, in: \emph{Principles
+and Practice of Constraint Programming (CP 2005)}, LNCS 3709, Springer, 2005, 827--831.
+\bibitem{WHH14} N.~Wetzler, M.~J.~H.~Heule, W.~A.~Hunt, Jr., DRAT-trim: efficient checking and trimming using
+expressive clausal proofs, in: \emph{Theory and Applications of Satisfiability Testing (SAT 2014)}, LNCS 8561,
+Springer, 2014, 422--429.
+\bibitem{CHHKS17} L.~Cruz-Filipe, M.~J.~H.~Heule, W.~A.~Hunt, Jr., M.~Kaufmann, P.~Schneider-Kamp, Efficient
+certified RAT verification, in: \emph{Automated Deduction (CADE-26)}, LNCS 10395, Springer, 2017, 220--236.
+\bibitem{drattrim} \texttt{drat-trim} (with \texttt{lrat-check.c}), \url{https://github.com/marijnheule/drat-trim};
+the commits used are listed in~\cite{ext}.
+\bibitem{lrattrim} A.~Biere, \texttt{lrat-trim}, version 0.2.1-rc3, distributed as \path{test/cnf/lrat-trim.c} in
+CaDiCaL, \url{https://github.com/arminbiere/cadical}; the commit used is listed in~\cite{ext}.
+\bibitem{repo} \texttt{erdos-1159} repository, \repo.
+\end{thebibliography}
+\end{document}

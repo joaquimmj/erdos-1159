@@ -1,0 +1,217 @@
+\section{The upper bound and the proof of the main theorem}\label{sec:main}
+
+\subsection{A cap-5 blocking set with 29 points}\label{ssec:main-upper}
+
+Points of $\PG(2,13)$ are written $(x,y,z)$ with $x,y,z\in\F_{13}$, not all zero, up to a non-zero scalar factor.
+Every line of $\PG(2,13)$ is exactly one of the following $183=13^2+13+1$ lines:
+\begin{equation}\label{eq:linelist}
+  \ell_\infty:\ Z=0;\qquad
+  \ell_c:\ X=cZ\quad(c\in\F_{13});\qquad
+  \ell_{m,b}:\ Y=mX+bZ\quad(m,b\in\F_{13}).
+\end{equation}
+Indeed, a line $uX+vY+wZ=0$ with $v\ne0$ can be scaled to $v=-1$ and is then $\ell_{u,w}$; if $v=0\ne u$ it can be
+scaled to $u=1$ and is then $\ell_{-w}$; if $u=v=0$ it is $\ell_\infty$; and distinct parameters give distinct lines.
+An affine point $(x,y,1)$ lies on $\ell_c$ if and only if $x=c$, on $\ell_{m,b}$ if and only if $b=y-mx$, and never
+on $\ell_\infty$. A point $(x,y,0)$ at infinity lies on $\ell_\infty$, on no $\ell_c$ unless $x=0$, and on
+$\ell_{m,b}$ (for every $b$) if and only if $y=mx$.
+
+Let $S_{29}$ be the set of the $29$ points listed in Table~\ref{tab:cap5pts}: the $28$ affine points
+$(x,y,1)$ with $(x,y)$ in the set
+\begin{multline*}
+A=\{(0,3),(0,10),(1,0),(2,1),(2,2),(3,2),(3,4),(3,6),(3,8),(3,12),\\
+(4,1),(4,4),(5,6),(6,1),(6,2),(6,5),(6,6),(6,11),(7,4),\\
+(7,9),(8,7),(9,10),(10,8),(11,2),(11,4),(11,5),(11,11),(12,4)\}
+\end{multline*}
+and the point $R=(3,1,0)$ at infinity. This is the content of the file \path{results/q13_cap5.txt} of~\cite{repo}
+(sha256 \texttt{5c886ee7d79fe1334152f833a6b3d303}\allowbreak\texttt{22ba630e3e09205f13af4488d0baba92}), in the same
+order. Since $3\cdot9=27\equiv1\pmod{13}$, the point $R$ lies on $\ell_\infty$ and on the $13$ lines
+$\ell_{9,b}$, $b\in\F_{13}$, and on no other line.
+
+\begin{table}[ht]
+\centering
+\caption{The $29$ points of $S_{29}$ (homogeneous coordinates, in the order of \texttt{results/q13\_cap5.txt}).}
+\label{tab:cap5pts}
+\small
+\begin{tabular}{lllllll}
+\toprule
+$(0,3,1)$ & $(0,10,1)$ & $(1,0,1)$ & $(2,1,1)$ & $(2,2,1)$ & $(3,2,1)$ & $(3,4,1)$\\
+$(3,6,1)$ & $(3,8,1)$ & $(3,12,1)$ & $(4,1,1)$ & $(4,4,1)$ & $(5,6,1)$ & $(6,1,1)$\\
+$(6,2,1)$ & $(6,5,1)$ & $(6,6,1)$ & $(6,11,1)$ & $(7,4,1)$ & $(7,9,1)$ & $(8,7,1)$\\
+$(9,10,1)$ & $(10,8,1)$ & $(11,2,1)$ & $(11,4,1)$ & $(11,5,1)$ & $(11,11,1)$ & $(12,4,1)$\\
+$(3,1,0)$ & & & & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[A cap-$5$ blocking set]\label{thm:upper}
+Every line of $\PG(2,13)$ meets $S_{29}$ in at least $1$ and at most $5$ points. The numbers $t_i$ of lines meeting
+$S_{29}$ in exactly $i$ points are
+\[
+  (t_1,t_2,t_3,t_4,t_5)=(71,54,24,15,19),\qquad t_0=t_i=0\ \ (i\ge6).
+\]
+In particular $c(\PG(2,13))\le5$.
+\end{theorem}
+
+\begin{proof}
+We compute $|\ell\cap S_{29}|$ for each of the $183$ lines of~\eqref{eq:linelist}.
+
+\emph{The line $\ell_\infty$.} All points of $A$ have $z=1$, so $\ell_\infty\cap S_{29}=\{R\}$: a $1$-secant.
+
+\emph{The lines $\ell_c$.} $R\notin\ell_c$, so $|\ell_c\cap S_{29}|$ is the number of points of $A$ with first
+coordinate $c$. Reading off $A$, these numbers are, for $c=0,1,\dots,12$,
+\[
+  2,\ 1,\ 2,\ 5,\ 2,\ 1,\ 5,\ 2,\ 1,\ 1,\ 1,\ 4,\ 1
+\]
+(they sum to $28$). All lie in $[1,5]$: the $13$ lines $\ell_c$ comprise six $1$-secants, four $2$-secants, one
+$4$-secant and two $5$-secants ($\ell_3$ and $\ell_6$).
+
+\emph{The lines $\ell_{m,b}$.} For a fixed slope $m$, the $13$ lines $\ell_{m,b}$ partition the affine plane, and the
+point $(x,y,1)$ lies on the one with $b=y-mx$. So
+\[
+  |\ell_{m,b}\cap S_{29}|=\#\{(x,y)\in A:\ y-mx=b\}+\delta_{m,9},
+\]
+where $\delta_{m,9}$ is $1$ if $m=9$ and $0$ otherwise. Computing the intercept $y-mx\bmod13$ of the $28$ points of
+$A$ for every slope $m$, counting the occurrences of each value $b$, and adding $1$ for $m=9$ (the point $R$), gives
+Table~\ref{tab:linecounts}. Every entry lies in $\{1,\dots,5\}$, so no line $\ell_{m,b}$ misses $S_{29}$ and none meets
+it in more than $5$ points.
+
+\emph{Spectrum.} The last five columns of Table~\ref{tab:linecounts} give, for each row, the number of lines of that
+row meeting $S_{29}$ in $1,\dots,5$ points. Summing them over the $14$ rows gives $(70,54,24,15,19)$, and adding the
+$1$-secant $\ell_\infty$ gives $(t_1,\dots,t_5)=(71,54,24,15,19)$.
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\caption{Intersection numbers $|\ell\cap S_{29}|$. Row $m$, column $b$: the line $\ell_{m,b}$ (in row $m=9$ the point
+$R=(3,1,0)$ is included); last row: the lines $\ell_c$, column $c$. The columns $n_1,\dots,n_5$ count the entries of
+the row equal to $1,\dots,5$. The line $\ell_\infty$ (a $1$-secant) is not in the table.}
+\label{tab:linecounts}
+\small
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{l*{13}{r}@{\qquad}rrrrr}
+\toprule
+$m\ \backslash\ b$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & $n_1$ & $n_2$ & $n_3$ & $n_4$ & $n_5$\\
+\midrule
+$0$ & 1 & 3 & 4 & 1 & 5 & 2 & 3 & 1 & 2 & 1 & 2 & 2 & 1 & 5 & 4 & 2 & 1 & 1 \\
+$1$ & 4 & 3 & 1 & 2 & 1 & 3 & 1 & 1 & 1 & 2 & 3 & 1 & 5 & 6 & 2 & 3 & 1 & 1 \\
+$2$ & 1 & 1 & 3 & 3 & 1 & 1 & 5 & 1 & 2 & 4 & 2 & 3 & 1 & 6 & 2 & 3 & 1 & 1 \\
+$3$ & 1 & 2 & 1 & 2 & 3 & 1 & 2 & 1 & 3 & 5 & 5 & 1 & 1 & 6 & 3 & 2 & 0 & 2 \\
+$4$ & 4 & 2 & 1 & 3 & 1 & 1 & 2 & 5 & 2 & 2 & 2 & 1 & 2 & 4 & 6 & 1 & 1 & 1 \\
+$5$ & 2 & 2 & 3 & 1 & 3 & 1 & 2 & 3 & 3 & 1 & 5 & 1 & 1 & 5 & 3 & 4 & 0 & 1 \\
+$6$ & 1 & 4 & 2 & 5 & 2 & 1 & 2 & 2 & 2 & 1 & 4 & 1 & 1 & 5 & 5 & 0 & 2 & 1 \\
+$7$ & 2 & 1 & 2 & 5 & 1 & 1 & 2 & 2 & 1 & 1 & 2 & 3 & 5 & 5 & 5 & 1 & 0 & 2 \\
+$8$ & 1 & 2 & 1 & 2 & 1 & 5 & 3 & 1 & 4 & 1 & 3 & 2 & 2 & 5 & 4 & 2 & 1 & 1 \\
+$9$ & 5 & 2 & 1 & 5 & 4 & 2 & 2 & 5 & 1 & 5 & 4 & 3 & 2 & 2 & 4 & 1 & 2 & 4 \\
+$10$ & 2 & 1 & 1 & 4 & 2 & 2 & 1 & 2 & 3 & 1 & 2 & 4 & 3 & 4 & 5 & 2 & 2 & 0 \\
+$11$ & 2 & 3 & 4 & 2 & 1 & 4 & 1 & 1 & 1 & 1 & 5 & 1 & 2 & 6 & 3 & 1 & 2 & 1 \\
+$12$ & 1 & 1 & 3 & 5 & 2 & 3 & 1 & 2 & 2 & 2 & 1 & 4 & 1 & 5 & 4 & 2 & 1 & 1 \\
+\midrule
+$\ell_c$ & 2 & 1 & 2 & 5 & 2 & 1 & 5 & 2 & 1 & 1 & 1 & 4 & 1 & 6 & 4 & 0 & 1 & 2 \\
+\midrule
+\multicolumn{14}{r}{sum over the $14$ rows} & 70 & 54 & 24 & 15 & 19\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The spectrum satisfies the standard equations of Lemma~\ref{lem:std} with $s=29$ ($\sum_it_i=183$,
+$\sum_i i\,t_i=406=14\cdot29$, $\sum_i i(i-1)\,t_i=812=29\cdot28$), and two separately written programs, using
+different incidence tests, reproduce the spectrum from the file \path{results/q13_cap5.txt} of~\cite{repo}. Smaller
+cap-$5$ sets are known~\cite{BI93,IP97,BBW03} (of $30$, $24$ and $21$ points); any of them would serve, and we print
+$S_{29}$ because it is the set our files refer to. By Proposition~\ref{prop:quad} with $C=5$, a cap-$5$ blocking set of
+$\PG(2,13)$ has at least $17$ points.
+
+\subsection{Assembly of the proof}\label{ssec:main-proof}
+
+\begin{theorem}[The $24$ cases]\label{thm:cases24}
+No minimal cap-$4$ blocking set of $\PG(2,13)$ lies in any of the $24$ cases of Theorem~\ref{thm:poly}(b).
+\end{theorem}
+
+\begin{proof}
+Route A: $6$-$24$ (Proposition~\ref{prop:A624}) and $6$-$25$ (Proposition~\ref{prop:A625}). Case $7$-$24$: its window
+is contained in $\{31,32,33,35,\dots,40\}$; every value other than $39$ is excluded by Proposition~\ref{prop:A724}
+and $39$ by Proposition~\ref{prop:B739}. Route B: $6$-$27$ (window $\{39,40\}$; Proposition~\ref{prop:B627a}), $8$-$25$, $9$-$28$, $10$-$31$ (Proposition~\ref{prop:B825}) and $8$-$26$ (Proposition~\ref{prop:B826}); the last four do not use the window at all. Route C: the remaining $16$ cases
+(Proposition~\ref{prop:routeC}), for every value of $t_4$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+\emph{Lower bound.} Suppose, for a contradiction, that $\PG(2,13)$ has a cap-$C$ blocking set $S$ with $C\le4$. Since
+$|S\cap\ell|\le C\le4$ for every line $\ell$, $S$ is a cap-$4$ blocking set.
+
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item By Lemma~\ref{lem:minimal}(a) (applicable as $C=4\le13$), $S$ contains a minimal blocking set $S'$, and $S'$ is a
+  cap-$4$ blocking set. Let $s=|S'|$ and $k=\max_{P\in S'}v_4(P)$; then $S'$ is in case $(k,s)$
+  (Definition~\ref{def:case}).
+\item By Proposition~\ref{prop:cases37}, $(k,s)$ is one of the $37$ cases of Table~\ref{tab:cases37}.
+\item By Theorem~\ref{thm:count13}, $(k,s)$ is none of $6$-$20$, $6$-$21$, $6$-$22$, $7$-$22$, $6$-$26$, $7$-$29$,
+  $9$-$33$, $10$-$34$, $11$-$35$, $11$-$36$, $12$-$37$; so it is one of $26$ cases. 
+\item By Theorem~\ref{thm:poly}(b), $(k,s)$ is neither $6$-$23$ nor $7$-$23$; so it is one of the $24$ cases listed
+  there.
+\item By Theorem~\ref{thm:cases24}, $(k,s)$ is none of these $24$ cases.
+\end{enumerate}
+This is a contradiction. Hence $\PG(2,13)$ has no cap-$C$ blocking set with $C\le4$, that is,
+$c(\PG(2,13))\ge5$; this is the first assertion of Theorem~\ref{thm:main}: every blocking set
+of $\PG(2,13)$ meets some line in at least five points.
+
+\emph{Upper bound.} By Theorem~\ref{thm:upper}, $S_{29}$ is a cap-$5$ blocking set with $29$ points, so
+$c(\PG(2,13))\le5$.
+
+Together, $c(\PG(2,13))=5$.
+\end{proof}
+
+\paragraph{Structure of the dependencies.} Figure~\ref{fig:deps} shows the chain of the lower bound; each arrow is
+labelled by the statement that justifies it and by its kind of proof. The proof is computer-assisted. The written
+parts, which contain all soundness arguments, are Sections~\ref{sec:prelim}, \ref{sec:counting},
+\ref{sec:polynomial} and~\ref{sec:encodings}; the computations on which steps (3)--(5) rest are listed, one row per
+step, in Section~\ref{sec:verif}.
+
+\begin{figure}[ht]
+\centering
+\small
+\[
+\begin{array}{c}
+\text{cap-$4$ blocking set $S$}\\[2pt]
+\Big\downarrow\ \text{Lemma~\ref{lem:minimal}: minimal subset}\quad[\text{proof in the paper}]\\[2pt]
+\text{minimal cap-$4$ set $S'$ in some case $(k,s)$}\\[2pt]
+\Big\downarrow\ \text{Lemmas~\ref{lem:std}, \ref{lem:tsol}; Prop.~\ref{prop:quad}, \ref{prop:cases37}}\quad
+  [\text{proof in the paper}]\\[2pt]
+\text{$37$ cases},\ 20\le s\le37\\[2pt]
+\Big\downarrow\ \text{Thm.~\ref{thm:count13} (Lemma~\ref{lem:pairs}, $67$ certificates; $7$-$22$ by hand)}\quad
+  [\text{exact certificate $+$ proof}]\\[2pt]
+\text{$26$ cases},\ 23\le s\le34\\[2pt]
+\Big\downarrow\ \text{Thm.~\ref{thm:poly} (Lemmas~\ref{lem:P}, \ref{lem:Delta})}\quad[\text{exact certificate $+$
+  proof}]\\[2pt]
+\text{$24$ cases},\ 24\le s\le34\\[2pt]
+\swarrow\qquad\qquad\Big\downarrow\qquad\qquad\searrow\\[2pt]
+\begin{tabular}{p{4.5cm}p{4.5cm}p{4.5cm}}
+\centering route A: $6$-$24$, $6$-$25$, $7$-$24$ ($t_4\ne39$)\\
+  Lemmas~\ref{lem:T}, \ref{lem:triple}, \ref{lem:P}; Prop.~\ref{prop:l2kills}, \ref{prop:tmax};
+  Cor.~\ref{cor:624t36}\\ {[C $+$ P $+$ D]} &
+\centering route B: $6$ cases and $7$-$24$ ($t_4=39$)\\
+  normal forms; Lemmas~\ref{lem:norm}, \ref{lem:allt4}, \ref{lem:relax}\\
+  {[D $+$ P; one sub-case E]} &
+\centering route C: $16$ cases\\
+  Thm.~\ref{thm:coverC}; Lemmas~\ref{lem:typeprune}, \ref{lem:lexleader}, \ref{lem:direct}\\ {[L $+$ C $+$ P]}
+\end{tabular}\\[2pt]
+\searrow\qquad\qquad\Big\downarrow\qquad\qquad\swarrow\\[2pt]
+\text{no case remains (Thm.~\ref{thm:cases24})}\ \Longrightarrow\ c(\PG(2,13))\ge5\\[6pt]
+\text{Thm.~\ref{thm:upper}}\ \Longrightarrow\ c(\PG(2,13))\le5
+\end{array}
+\]
+\caption{Dependencies of the proof of Theorem~\ref{thm:main}. Abbreviations: C exact certificate, P proof in the paper, D DRAT, L LRAT, E exhaustive search. Theorem~\ref{thm:sym} (no symmetric cap-$4$ set) is not used anywhere in this chain.}
+\label{fig:deps}
+\end{figure}
+
+\begin{corollary}\label{cor:fivesecant}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Every blocking set of $\PG(2,13)$ has a line meeting it in at least $5$ points.
+\item Every set of points of $\PG(2,13)$ meeting every line in at most $4$ points misses some line; in the language of
+  arcs, every $(n,4)$-arc of $\PG(2,13)$ has an external line.
+\item The largest integer $C$ such that $\PG(2,13)$ has no cap-$C$ blocking set is $4$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(a) is the first assertion of Theorem~\ref{thm:main}. (b) If a set meets every line in at most $4$ points and misses
+no line, it is a cap-$4$ blocking set, which (a) excludes. (c) A cap-$C$ blocking set with $C\le4$ does not exist by
+(a), and $S_{29}$ is a cap-$5$ blocking set (Theorem~\ref{thm:upper}).
+\end{proof}
