@@ -1,0 +1,15 @@
+# python3 -I small_sizes.py 7 10 23 60   (CP-SAT, 60 s per size, 8 workers)
+p=7 s=10 class=2 D=1.0 UNSAT t=None
+p=7 s=11 class=0 D=7.0 UNSAT t=None
+p=7 s=12 class=1 D=12.0 SAT t=[0, 36, 12, 0, 9]
+p=7 s=13 class=2 D=16.0 SAT t=[0, 32, 12, 4, 9]
+p=7 s=14 class=0 D=19.0 SAT t=[0, 28, 13, 6, 10]
+p=7 s=15 class=1 D=21.0 SAT t=[0, 25, 12, 9, 11]
+p=7 s=16 class=2 D=22.0 SAT t=[0, 22, 12, 10, 13]
+p=7 s=17 class=0 D=22.0 SAT t=[0, 18, 16, 6, 17]
+p=7 s=18 class=1 D=21.0 SAT t=[0, 18, 9, 12, 18]
+p=7 s=19 class=2 D=19.0 SAT t=[0, 16, 9, 10, 22]
+p=7 s=20 class=0 D=16.0 SAT t=[0, 14, 10, 6, 27]
+p=7 s=21 class=1 D=12.0 UNKNOWN t=None
+p=7 s=22 class=2 D=7.0 UNKNOWN t=None
+p=7 s=23 class=0 D=1.0 UNKNOWN t=None

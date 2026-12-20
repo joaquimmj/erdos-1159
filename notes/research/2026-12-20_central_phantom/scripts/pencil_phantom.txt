@@ -1,0 +1,9 @@
+p=13: red=25 blue=11 D/p=2.769 b=0.846 | off-side points 144, violations 4
+   types off sides: {(0, 0): 0.021, (1, 1): 0.361, (2, 2): 0.278, (3, 0): 0.333, (13, 0): 0.007}
+   residues of w on the 3 sides: {1: 15, 2: 12, 0: 12}
+p=31: red=61 blue=29 D/p=2.903 b=0.935 | off-side points 900, violations 10
+   types off sides: {(0, 0): 0.01, (1, 1): 0.344, (2, 2): 0.311, (3, 0): 0.333, (31, 0): 0.001}
+   residues of w on the 3 sides: {1: 33, 2: 30, 0: 30}
+p=61: red=121 blue=59 D/p=2.951 b=0.967 | off-side points 3600, violations 20
+   types off sides: {(0, 0): 0.005, (1, 1): 0.339, (2, 2): 0.322, (3, 0): 0.333, (61, 0): 0.0}
+   residues of w on the 3 sides: {1: 63, 2: 60, 0: 60}

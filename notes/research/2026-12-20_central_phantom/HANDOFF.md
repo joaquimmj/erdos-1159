@@ -5,7 +5,7 @@ Literature anchor: Asgarli–Ghioca–Yip, arXiv:2510.15332 (DCC 94 (2026) 217).
 ## Where things stand
 - Non-central classes: D ≥ (8/3 − o(1))p (SKETCH, `2026-12-19_noncentral_zw`; not independently reviewed).
 - Central class (s ≡ p + 1 mod 3): type LP minimum (d, b) = (2.6675, 1.33375); d = 3 feasible for b ∈ [0.76, 1.50].
-  Extremal laws at d = 3, 2.9, 2.8: `scripts/lp_phantom_laws.out` (z = P(1,1) ∈ [0.28, 0.75]; zmin laws need rays).
+  Extremal laws at d = 3, 2.9, 2.8: `scripts/lp_phantom_laws.txt` (z = P(1,1) ∈ [0.28, 0.75]; zmin laws need rays).
 - The exact centre s = 2p + 3 gives D = 3p + 1 (W69-centre), attained at p = 7.
 
 ## Why the centre does not close (this folder, memo §§2–3)

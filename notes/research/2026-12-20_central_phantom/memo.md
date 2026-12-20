@@ -34,7 +34,7 @@ Weight 1 = red, 2 = blue, 0 = absent.
   ind(abc) + 2 = 2, and the line PQ4 adds 1: w(P) ≡ 0 mod 3. Lines of weight 0 contribute nothing, so P is
   covered unless all four lines through it vanish. That happens on (p − 1)/3 − 1 points, plus Q4 itself
   (w(Q4) = p + 1 ≡ 2). So the exceptional set is O(p).
-- **NUMERICAL** For p = 13, 31, 61 (exact count, `scripts/pencil_phantom.out`): D/p = 2.769, 2.903, 2.951 → 3,
+- **NUMERICAL** For p = 13, 31, 61 (exact count, `scripts/pencil_phantom.txt`): D/p = 2.769, 2.903, 2.951 → 3,
   min(red, blue)/p = 0.846, 0.935, 0.967 → 1, and 4, 10, 20 exceptional points off the sides. The types (R, B)
   off the sides tend to (1,1), (2,2) and (3,0), each with mass 1/3. On the three sides w takes the residues
   0, 1, 2 in equal parts.
@@ -72,7 +72,7 @@ For E = off-S points on exactly one red and one blue line, the external notes pr
   kernels on F_p² restricted to sets of p points. This is the square-root regime, where only 100 % structures
   are known to be treatable; here the correlation is about 0.4 %.
 
-## 4. Small orders (NUMERICAL, `scripts/small_sizes.py`, output `scripts/small_sizes_p7.out`)
+## 4. Small orders (NUMERICAL, `scripts/small_sizes.py`, output `scripts/small_sizes_p7.txt`)
 
 p = 7, CP-SAT, 60 s per size: cap-4 blocking sets exist for every s = 12, ..., 20, in all three classes,
 including the exact centre s = 17 (t1..t4 = 18, 16, 6, 17; consistent with W69-centre, D = 3p + 1 at p = 7). s = 10, 11 are infeasible, and s = 21..23 are
