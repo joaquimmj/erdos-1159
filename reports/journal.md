@@ -331,3 +331,4 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Relecture de (6) : l'estimation opposée n'est pas attendue au centre (heuristique). p = 7 : plafond 4 pour s = 12..20.
 - La stabilité mod 3 « absolue » est déjà une impasse connue (vague 28). Cotes : centre ~2 %, plafond 4 < 1 %.
 - TRIED_LOG +3 (W70-*), BARRIERS +1.
+- Ajout (vague 70) : `HANDOFF.md` (état du verrou central, question précise, voies fermées, 3 pistes non testées) et `scripts/lp_phantom_laws.py` (lois extrémales du PL central à d = 3, 2,9, 2,8).
