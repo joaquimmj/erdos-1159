@@ -324,3 +324,10 @@ lrat-trim; acceptance `python3 compute/xcc/accept.py K S <logs> --drop d1or11d`.
 - Prouvé : identité de rigidité par droite bleue n·T′² + ρ = 0 sur l'ensemble des points doubles, 3ω ≤ p + k − 1 ; le budget de degrés s'équilibre exactement à d = 3 ; exceptions de type Pell–Abel (cosets, Dickson) ; seul τ = (p−1)/3 (résidus cubiques) a la bonne taille.
 - Conditionnel : si le 2-tissu se scinde (Δ carré), d ≥ 17/6. Non décidé.
 - Mur identifié : droites invariantes des 2-tissus en caractéristique p (Bonnet, Pereira) ; TRIED_LOG +7 (W69-*), BARRIERS +3.
+
+## 2026-12-20 — classe centrale : arrangement fantôme exact à d = 3 (vague 70)
+- Mémo `notes/research/2026-12-20_central_phantom/memo.md`. Aucune contradiction ; le centre n'est pas fermé.
+- Arrangement exact (3 faisceaux cyclotomiques + 1 faisceau rouge, Ceva) : w ≡ 0 mod 3 hors de 3 droites, D/p → 3, b → 1, vérifié p = 13, 31, 61. Toute contrainte ne voyant que les défauts est satisfaite. Pendant global de l'exception τ = (p − 1)/3 de la vague 69.
+- Relecture de (6) : l'estimation opposée n'est pas attendue au centre (heuristique). p = 7 : plafond 4 pour s = 12..20.
+- La stabilité mod 3 « absolue » est déjà une impasse connue (vague 28). Cotes : centre ~2 %, plafond 4 < 1 %.
+- TRIED_LOG +3 (W70-*), BARRIERS +1.
